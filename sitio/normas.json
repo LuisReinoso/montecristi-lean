@@ -47,6 +47,21 @@
     ]
   },
   {
+    "clave": "logjcc",
+    "nombre": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
+    "corto": "LOGJCC",
+    "detalle": "Registro Oficial Segundo Suplemento 52, 22 de octubre de 2009, con sus reformas hasta 2023",
+    "carpeta": "LOGJCC",
+    "norma_citas": "logjcc",
+    "prefijos": [
+      "LOGJCC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-logjcc.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

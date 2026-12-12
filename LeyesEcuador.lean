@@ -83,3 +83,13 @@ import LeyesEcuador.CodigoTrabajo.ContratoColectivoVigencia
 import LeyesEcuador.CodigoTrabajo.TrabajoDelHogar
 import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
+import LeyesEcuador.LOGJCC.NormasComunes
+import LeyesEcuador.LOGJCC.MedidasCautelares
+import LeyesEcuador.LOGJCC.AccionProteccion
+import LeyesEcuador.LOGJCC.HabeasCorpus
+import LeyesEcuador.LOGJCC.InformacionYDatos
+import LeyesEcuador.LOGJCC.Incumplimiento
+import LeyesEcuador.LOGJCC.AccionExtraordinaria
+import LeyesEcuador.LOGJCC.ControlAbstracto
+import LeyesEcuador.LOGJCC.CorteConstitucional
+import LeyesEcuador.LOGJCC.Repeticion

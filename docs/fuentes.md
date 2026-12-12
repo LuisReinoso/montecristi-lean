@@ -181,3 +181,33 @@ febrero de 2024, tabla 4) y la del Distrito Metropolitano de Quito (2.679.722, I
 Generales 2025), R.O.-S. 642, 12-IX-2024. Esa resolución cita el Art. 150 del Código de la
 Democracia: en una provincia con distrito metropolitano, los asambleístas de la provincia "se
 determinará sin contar la población del distrito metropolitano".
+
+## Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional (LOGJCC)
+
+R.O.-2S. 52, 22-X-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por SENADI | 7-II-2023 | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/17.-Ley-Org%C3%A1nica-de-Garant%C3%ADas-Jurisdiccionales-y-Control-Constitucional.pdf> |
+| Ediciones Legales, publicado por la Defensoría Pública | 9-V-2024 | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3823/3/Ley%20Org%c3%a1nica%20de%20Garant%c3%adas%20Jurisdiccionales%20y%20Control%20Constitucional.%20%c3%9altima%20reforma.pdf> |
+
+Las citas se comparan con la copia de Lexis (`logjcc-lexis-2023.pdf`), que tiene 202 artículos.
+
+Notas:
+
+- **Referéndum del 21-IV-2024.** Reformó los Arts. 7, 24, 44, 48 y 166 a 169 y agregó dos
+  disposiciones transitorias (R.O.-S. 554, 9-V-2024). Las reformas rigen desde un año después de
+  su publicación. La copia de Lexis es anterior y no las recoge; la de Ediciones Legales las trae
+  como nota. Cambian el juez competente (juezas y jueces constitucionales especializados, Salas
+  Especializadas de lo Constitucional) y no los plazos. Las citas de los Arts. 24 y 44 están
+  palabra por palabra en los dos textos. Los Arts. 7, 48 y 166 a 169 no se formalizan.
+- **Art. 9.** La Resolución 170 de la Corte Constitucional (R.O.-S. 8, 10-VII-2017) declaró
+  inconstitucional la frase ", vulnerada o amenazada en uno o más de sus derechos
+  constitucionales" del literal a).
+- **Art. 19.** La Resolución 4 de la Corte Constitucional (R.O.-S. 22, 25-VI-2013) sustituyó su
+  frase final.
+- **Arts. 40 y 42.** La Resolución 102 de la Corte Constitucional (R.O.-S. 152, 27-XII-2013) fija
+  cuándo se declaran los requisitos y las causales de improcedencia (auto o sentencia). El modelo
+  no decide ese momento.
+- No se pudo descartar una reforma entre 2024 y diciembre de 2026. En 2025 y 2026 la Asamblea
+  tramitó proyectos de reforma; no se encontró ninguno publicado.
