@@ -693,18 +693,18 @@ articulo,estado,archivo,nota
 627,sin_regla,,regla de trámite o definición sin cifra ni plazo
 628,sin_regla,,regla de trámite o definición sin cifra ni plazo
 629,sin_regla,,regla de trámite o definición sin cifra ni plazo
-630,pendiente,,"plazo, cifra o requisito sin formalizar"
+630,formalizado,LeyesEcuador/COIP/Procedimientos.lean,suspensión condicional: pena del tipo hasta cinco años y 72 horas (I-515)
 631,sin_regla,,regla de trámite o definición sin cifra ni plazo
 632,pendiente,,"plazo, cifra o requisito sin formalizar"
 633,sin_regla,,regla de trámite o definición sin cifra ni plazo
 633.1,pendiente,,"plazo, cifra o requisito sin formalizar"
 634,sin_regla,,regla de trámite o definición sin cifra ni plazo
-635,pendiente,,"plazo, cifra o requisito sin formalizar"
-636,pendiente,,"plazo, cifra o requisito sin formalizar"
+635,formalizado,LeyesEcuador/COIP/Procedimientos.lean,abreviado hasta diez años; la pena no supera la sugerida (I-515)
+636,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"rebaja hasta un tercio del mínimo, igual que dos atenuantes"
 637,pendiente,,"plazo, cifra o requisito sin formalizar"
 638,sin_regla,,regla de trámite o definición sin cifra ni plazo
 639,sin_regla,,regla de trámite o definición sin cifra ni plazo
-640,pendiente,,"plazo, cifra o requisito sin formalizar"
+640,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"directo: flagrancia, cinco años o treinta salarios básicos; 20 y 15 días (I-515)"
 641,sin_regla,,regla de trámite o definición sin cifra ni plazo
 642,pendiente,,"plazo, cifra o requisito sin formalizar"
 643,pendiente,,"plazo, cifra o requisito sin formalizar"
@@ -733,7 +733,7 @@ articulo,estado,archivo,nota
 660,pendiente,,"plazo, cifra o requisito sin formalizar"
 661,pendiente,,"plazo, cifra o requisito sin formalizar"
 662,sin_regla,,regla de trámite o definición sin cifra ni plazo
-663,pendiente,,"plazo, cifra o requisito sin formalizar"
+663,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"conciliación: cinco años, tránsito o treinta salarios básicos (I-515)"
 664,sin_regla,,regla de trámite o definición sin cifra ni plazo
 665,pendiente,,"plazo, cifra o requisito sin formalizar"
 666,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
