@@ -85,3 +85,4 @@ import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.LOSEP.Ingreso
 import LeyesEcuador.LOSEP.Nepotismo
+import LeyesEcuador.LOSEP.Licencias
