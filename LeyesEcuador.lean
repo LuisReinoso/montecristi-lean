@@ -90,3 +90,4 @@ import LeyesEcuador.COIP.Responsabilidad
 import LeyesEcuador.COIP.MedidasCautelares
 import LeyesEcuador.COIP.Instruccion
 import LeyesEcuador.COIP.Procedimientos
+import LeyesEcuador.COIP.Ejecucion

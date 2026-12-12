@@ -78,7 +78,7 @@ articulo,estado,archivo,nota
 72,sin_regla,,definición o principio de la parte general sin cifra
 72.1,formalizado,LeyesEcuador/COIP/Prescripcion.lean,el tiempo en el Estado requirente no corre
 73,sin_regla,,definición o principio de la parte general sin cifra
-74,pendiente,,"plazo, cifra o requisito sin formalizar"
+74,formalizado,LeyesEcuador/COIP/Ejecucion.lean,nueva solicitud de indulto tras un año más de pena y conducta ejemplar
 75,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"pena impuesta más el cincuenta por ciento, cinco años, declaración, imprescriptibles (I-508)"
 76,sin_regla,,definición o principio de la parte general sin cifra
 77,sin_regla,,definición o principio de la parte general sin cifra
@@ -687,8 +687,8 @@ articulo,estado,archivo,nota
 621,pendiente,,"plazo, cifra o requisito sin formalizar"
 622,pendiente,,"plazo, cifra o requisito sin formalizar"
 623,sin_regla,,regla de trámite o definición sin cifra ni plazo
-624,pendiente,,"plazo, cifra o requisito sin formalizar"
-625,pendiente,,"plazo, cifra o requisito sin formalizar"
+624,formalizado,LeyesEcuador/COIP/Ejecucion.lean,noventa días después del parto; adultos mayores en establecimientos adaptados (CRE 38.7)
+625,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"dos votos concordantes, mayoría absoluta de tres"
 626,sin_regla,,regla de trámite o definición sin cifra ni plazo
 627,sin_regla,,regla de trámite o definición sin cifra ni plazo
 628,sin_regla,,regla de trámite o definición sin cifra ni plazo
@@ -737,7 +737,7 @@ articulo,estado,archivo,nota
 664,sin_regla,,regla de trámite o definición sin cifra ni plazo
 665,pendiente,,"plazo, cifra o requisito sin formalizar"
 666,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-667,pendiente,,"plazo, cifra o requisito sin formalizar"
+667,formalizado,LeyesEcuador/COIP/Ejecucion.lean,cinco días para objetar el cómputo
 667.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
 668,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
 668.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
@@ -774,8 +774,8 @@ articulo,estado,archivo,nota
 695,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
 696,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
 697,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-698,pendiente,,"plazo, cifra o requisito sin formalizar"
-699,pendiente,,"plazo, cifra o requisito sin formalizar"
+698,formalizado,LeyesEcuador/COIP/Ejecucion.lean,semiabierto: 60 % de la pena impuesta (I-516)
+699,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"abierto: 80 % de la pena, sin fuga (I-516)"
 699.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 700,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
 701,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
