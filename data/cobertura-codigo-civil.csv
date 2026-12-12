@@ -20,12 +20,12 @@ articulo,estado,archivo,nota
 19,sin_regla,,definición o declaración general; sin regla computable
 20,sin_regla,,definición o declaración general; sin regla computable
 21,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
-22,pendiente,,
-23,pendiente,,
+22,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
+23,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
 24,sin_regla,,definición o declaración general; sin regla computable
 25,sin_regla,,definición o declaración general; sin regla computable
-26,pendiente,,
-27,pendiente,,
+26,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
+27,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
 28,sin_regla,,definición o declaración general; sin regla computable
 29,sin_regla,,definición o declaración general; sin regla computable
 30,sin_regla,,definición o declaración general; sin regla computable
@@ -80,9 +80,9 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 78,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 79,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 80,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-81,pendiente,,
+81,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 82,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-83,pendiente,,
+83,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 84,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 85,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 86,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
@@ -94,24 +94,24 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 92,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 93,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 94,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-95,pendiente,,
-96,pendiente,,
+95,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
+96,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 97,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 98,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-99,pendiente,,
+99,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 100,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
 101,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
 102,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
-103,pendiente,,
+103,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 104,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
 105,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
-106,pendiente,,
+106,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 107,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
 108,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
 109,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-110,pendiente,,
+110,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 111,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-112,pendiente,,
+112,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 113,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 114,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 115,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
@@ -119,11 +119,11 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 117,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 118,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 119,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-120,pendiente,,
+120,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 121,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
 122,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 123,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-124,pendiente,,
+124,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 125,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 126,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 127,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable

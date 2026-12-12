@@ -85,3 +85,5 @@ import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.CodigoCivil.Plazos
 import LeyesEcuador.CodigoCivil.Personas
+import LeyesEcuador.CodigoCivil.Parentesco
+import LeyesEcuador.CodigoCivil.Matrimonio
