@@ -88,3 +88,4 @@ import LeyesEcuador.LOGJCC.MedidasCautelares
 import LeyesEcuador.LOGJCC.AccionProteccion
 import LeyesEcuador.LOGJCC.HabeasCorpus
 import LeyesEcuador.LOGJCC.InformacionYDatos
+import LeyesEcuador.LOGJCC.Incumplimiento
