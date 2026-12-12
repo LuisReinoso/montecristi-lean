@@ -84,7 +84,7 @@ innumerado-tras-62-2,pendiente,,
 76,sin_regla,,obligaciones de recaudación y responsabilidad; sin cifra
 77,sin_regla,,obligaciones de recaudación y responsabilidad; sin cifra
 78,derogado,,"Derogado por la disposición derogatoria décima de la ley del R.O.-S. 180, 10-II-2014"
-79,pendiente,,
+79,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
 80,pendiente,,
 81,sin_regla,,órgano que declara la afiliación fraudulenta
 82,pendiente,,
@@ -300,34 +300,34 @@ innumerado-tras-219-17,pendiente,,
 271,derogado,,"Título VIII (fondos de ahorro previsional) derogado por la Ley 1, R.O.-S. 587, 11-V-2009"
 272,derogado,,"Título VIII (fondos de ahorro previsional) derogado por la Ley 1, R.O.-S. 587, 11-V-2009"
 273,derogado,,"Título VIII (fondos de ahorro previsional) derogado por la Ley 1, R.O.-S. 587, 11-V-2009"
-274,pendiente,,
-275,pendiente,,
-275.1,pendiente,,
-innumerado-tras-275.1-1,pendiente,,
-innumerado-tras-275.1-2,pendiente,,
-innumerado-tras-275.1-3,pendiente,,
-innumerado-tras-275.1-4,pendiente,,
-innumerado-tras-275.1-5,pendiente,,
-innumerado-tras-275.1-6,pendiente,,
-innumerado-tras-275.1-7,pendiente,,
-innumerado-tras-275.1-8,pendiente,,
-innumerado-tras-275.1-9,pendiente,,
-innumerado-tras-275.1-10,pendiente,,
+274,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+275,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+275.1,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-275.1-1,sin_regla,,definición del seguro de desempleo
+innumerado-tras-275.1-2,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-275.1-3,sin_regla,,opciones excluyentes entre desempleo y cesantía; ver FondoReservaCesantia.lean
+innumerado-tras-275.1-4,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-275.1-5,sin_regla,,rendimiento a la tasa pasiva referencial del Banco Central; dato externo
+innumerado-tras-275.1-6,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-275.1-7,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-275.1-8,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-275.1-9,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-275.1-10,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
 276,derogado,,"Derogado por la ley del R.O.-S. 720, 28-III-2016"
 277,derogado,,"Derogado por la ley del R.O.-S. 720, 28-III-2016"
 278,derogado,,"Derogado por la ley del R.O.-S. 720, 28-III-2016"
-279,pendiente,,
-280,pendiente,,
-innumerado-tras-280-1,pendiente,,
-281,pendiente,,
-282,pendiente,,
+279,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+280,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+innumerado-tras-280-1,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+281,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+282,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
 283,derogado,,"Derogado por la ley del R.O.-S. 720, 28-III-2016"
-innumerado-tras-283-1,pendiente,,
+innumerado-tras-283-1,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
 innumerado-tras-283-2,derogado,,"Agregado en 2009 y derogado por la ley del R.O.-S. 720, 28-III-2016"
 innumerado-tras-283-3,derogado,,"Agregado en 2009 y derogado por la ley del R.O.-S. 720, 28-III-2016"
-innumerado-tras-283-4,pendiente,,
-284,pendiente,,
-285,pendiente,,
+innumerado-tras-283-4,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
+284,sin_regla,,la cuantía de la cesantía la regula el Consejo Directivo
+285,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
 286,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 287,pendiente,,
 288,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
