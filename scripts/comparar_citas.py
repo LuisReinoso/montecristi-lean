@@ -52,7 +52,14 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "ley-seguridad-social": (
+        "LeySeguridadSocial",
+        "ley-seguridad-social-lexis-iess-2025.pdf",
+    ),
 }
+# Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
+# Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados.
+max_gaps = {"ley-seguridad-social": 20}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
@@ -125,7 +132,10 @@ for norm, file_name in current_files.items():
         "articulos": split_articles(current, strict=True)
         if norm == "constitucion-2008"
         else {
-            key: to_words(body) for key, body in split_labor_articles(current).items()
+            key: to_words(body)
+            for key, body in split_labor_articles(
+                current, max_gaps.get(norm, 5)
+            ).items()
         },
     }
 
