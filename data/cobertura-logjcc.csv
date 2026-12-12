@@ -76,26 +76,26 @@ articulo,estado,archivo,nota
 75,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
 76,sin_regla,,"declaración de objeto, principios o definiciones; sin regla computable"
 77,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
-78,pendiente,,
+78,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 79,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
-80,pendiente,,
+80,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 81,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 82,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
-83,pendiente,,
-84,pendiente,,
-85,pendiente,,
-86,pendiente,,
-87,pendiente,,
-88,pendiente,,
-89,pendiente,,
-90,pendiente,,
+83,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+84,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+85,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+86,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+87,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+88,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+89,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+90,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 91,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
-92,pendiente,,
-93,pendiente,,
-94,pendiente,,
+92,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+93,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+94,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 95,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 96,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
-97,pendiente,,
+97,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 98,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 99,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
 100,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
@@ -103,44 +103,44 @@ articulo,estado,archivo,nota
 102,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 103,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
 104,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
-105,pendiente,,
-106,pendiente,,
+105,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+106,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 107,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
 108,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
-109,pendiente,,
-110,pendiente,,
-111,pendiente,,
+109,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+110,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+111,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 112,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 113,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 114,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 115,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
 116,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
-117,pendiente,,
+117,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 118,sin_regla,,"declaración de objeto, principios o definiciones; sin regla computable"
 119,sin_regla,,"declaración de objeto, principios o definiciones; sin regla computable"
 120,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
 121,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
 122,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
 123,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
-124,pendiente,,
+124,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 125,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 126,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 127,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 128,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 129,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 130,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
-131,pendiente,,
-132,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
+131,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
+132,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 133,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
-134,pendiente,,
+134,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 135,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 136,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
 137,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
-138,pendiente,,
+138,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 139,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 140,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 141,sin_regla,,"declaración de objeto, principios o definiciones; sin regla computable"
-142,pendiente,,
+142,formalizado,LeyesEcuador/LOGJCC/ControlAbstracto.lean,
 143,sin_regla,,"declaración de objeto, principios o definiciones; sin regla computable"
 144,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
 145,sin_regla,,"competencia u organización; sin plazo, umbral ni condición computable"
