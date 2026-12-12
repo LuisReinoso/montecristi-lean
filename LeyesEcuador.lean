@@ -90,3 +90,4 @@ import LeyesEcuador.CodigoCivil.Matrimonio
 import LeyesEcuador.CodigoCivil.Sucesiones
 import LeyesEcuador.CodigoCivil.Prescripcion
 import LeyesEcuador.CodigoCivil.Mutuo
+import LeyesEcuador.CodigoCivil.UnionDeHecho
