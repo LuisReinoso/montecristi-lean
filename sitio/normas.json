@@ -62,6 +62,21 @@
     "referencias": []
   },
   {
+    "clave": "ley-seguridad-social",
+    "nombre": "Ley de Seguridad Social",
+    "corto": "Ley de Seguridad Social",
+    "detalle": "Ley 2001-55, Registro Oficial Suplemento 465, 30 de noviembre de 2001, con sus reformas hasta 2025",
+    "carpeta": "LeySeguridadSocial",
+    "norma_citas": "ley-seguridad-social",
+    "prefijos": [
+      "LSS"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-ley-seguridad-social.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

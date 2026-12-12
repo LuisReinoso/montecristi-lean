@@ -211,3 +211,26 @@ Notas:
   no decide ese momento.
 - No se pudo descartar una reforma entre 2024 y diciembre de 2026. En 2025 y 2026 la Asamblea
   tramitó proyectos de reforma; no se encontró ninguno publicado.
+## Ley de Seguridad Social
+
+Ley 2001-55, R.O.-S. 465, 30-XI-2001.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el IESS | 26-VI-2025 | <https://www.iess.gob.ec/documents/10162/34738848/12.+Ley+de+Seguridad+Social> |
+
+Se bajó el 12 de diciembre de 2026 (PDF generado el 5-VIII-2025). Solo se leyó esta copia. No
+se pudo descartar una reforma posterior: la Ley de Fortalecimiento y Sostenibilidad Crediticia
+(octubre de 2025) habría reformado artículos de esta ley.
+
+Notas sobre el texto:
+
+- **Título VIII del Libro Segundo (Arts. 255 a 273).** Lo derogó la Ley 1 (R.O.-S. 587,
+  11-V-2009) y Lexis no deja sus encabezados. `scripts/comparar_citas.py` acepta un salto de
+  numeración de hasta 20 artículos en esta ley para que el Art. 274 abra su propio artículo.
+- **Arts. 176 y 204, inciso segundo.** El Tribunal Constitucional los declaró inconstitucionales
+  de fondo (Res. 52, R.O.-S. 525, 16-II-2005). Lexis conserva el texto. No se formalizan.
+- **Art. 237.** Lexis trae dos textos: el que modificó la Ley Orgánica para la Justicia Laboral
+  (2015) y el anterior, que la Corte Constitucional mandó aplicar al modular sus efectos en 2018.
+- **Arts. 199 a 203.** Son del régimen solidario del sistema mixto de pensiones. Se formalizan
+  tal como están escritos.

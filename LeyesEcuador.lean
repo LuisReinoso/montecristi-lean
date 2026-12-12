@@ -93,3 +93,12 @@ import LeyesEcuador.LOGJCC.AccionExtraordinaria
 import LeyesEcuador.LOGJCC.ControlAbstracto
 import LeyesEcuador.LOGJCC.CorteConstitucional
 import LeyesEcuador.LOGJCC.Repeticion
+import LeyesEcuador.LeySeguridadSocial.Jubilacion
+import LeyesEcuador.LeySeguridadSocial.FondoReservaCesantia
+import LeyesEcuador.LeySeguridadSocial.Salud
+import LeyesEcuador.LeySeguridadSocial.SeguroCampesino
+import LeyesEcuador.LeySeguridadSocial.Cobertura
+import LeyesEcuador.LeySeguridadSocial.Aportes
+import LeyesEcuador.LeySeguridadSocial.Recaudacion
+import LeyesEcuador.LeySeguridadSocial.Organizacion
+import LeyesEcuador.LeySeguridadSocial.TrabajoHogar
