@@ -647,24 +647,24 @@ articulo,estado,archivo,nota
 582,sin_regla,,regla de trámite o definición sin cifra ni plazo
 583,sin_regla,,regla de trámite o definición sin cifra ni plazo
 584,sin_regla,,regla de trámite o definición sin cifra ni plazo
-585,pendiente,,"plazo, cifra o requisito sin formalizar"
-586,pendiente,,"plazo, cifra o requisito sin formalizar"
-587,pendiente,,"plazo, cifra o requisito sin formalizar"
+585,formalizado,LeyesEcuador/COIP/Instruccion.lean,investigación previa: uno o dos años según el corte de cinco años; sin plazo en desapariciones
+586,formalizado,LeyesEcuador/COIP/Instruccion.lean,diez días para pedir el archivo
+587,formalizado,LeyesEcuador/COIP/Instruccion.lean,tres días para pronunciarse sobre el archivo
 588,pendiente,,"plazo, cifra o requisito sin formalizar"
 589,sin_regla,,regla de trámite o definición sin cifra ni plazo
 590,sin_regla,,regla de trámite o definición sin cifra ni plazo
 591,sin_regla,,regla de trámite o definición sin cifra ni plazo
-592,pendiente,,"plazo, cifra o requisito sin formalizar"
-593,pendiente,,"plazo, cifra o requisito sin formalizar"
-594,pendiente,,"plazo, cifra o requisito sin formalizar"
+592,formalizado,LeyesEcuador/COIP/Instruccion.lean,"instrucción de 90, 45 o 30 días con topes de 120, 75 o 60 (I-514)"
+593,formalizado,LeyesEcuador/COIP/Instruccion.lean,vinculación: audiencia en cinco días y treinta días más (I-514)
+594,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en 24 horas y audiencia en cinco días
 595,sin_regla,,regla de trámite o definición sin cifra ni plazo
-596,pendiente,,"plazo, cifra o requisito sin formalizar"
+596,formalizado,LeyesEcuador/COIP/Instruccion.lean,"reformulación: treinta días más, una sola vez"
 597,sin_regla,,regla de trámite o definición sin cifra ni plazo
 598,sin_regla,,regla de trámite o definición sin cifra ni plazo
 599,pendiente,,"plazo, cifra o requisito sin formalizar"
-600,pendiente,,"plazo, cifra o requisito sin formalizar"
+600,formalizado,LeyesEcuador/COIP/Instruccion.lean,"audiencia preparatoria, consulta de la abstención y plazos del sobreseimiento"
 601,sin_regla,,regla de trámite o definición sin cifra ni plazo
-602,pendiente,,"plazo, cifra o requisito sin formalizar"
+602,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en cinco días y audiencia en quince
 603,sin_regla,,regla de trámite o definición sin cifra ni plazo
 604,sin_regla,,regla de trámite o definición sin cifra ni plazo
 605,sin_regla,,regla de trámite o definición sin cifra ni plazo
