@@ -19,7 +19,7 @@ articulo,estado,archivo,nota
 18,sin_regla,,definición o declaración general; sin regla computable
 19,sin_regla,,definición o declaración general; sin regla computable
 20,sin_regla,,definición o declaración general; sin regla computable
-21,pendiente,,
+21,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 22,pendiente,,
 23,pendiente,,
 24,sin_regla,,definición o declaración general; sin regla computable
@@ -61,14 +61,14 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 59,sin_regla,,definición o declaración general; sin regla computable
 60,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 61,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-62,pendiente,,
+62,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 63,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 64,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 65,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 66,sin_regla,,definición o declaración general; sin regla computable
-67,pendiente,,
-68,pendiente,,
-69,pendiente,,
+67,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
+68,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
+69,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 70,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 71,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 72,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
@@ -1461,8 +1461,8 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1459,pendiente,,
 1460,pendiente,,
 1461,pendiente,,
-1462,pendiente,,
-1463,pendiente,,
+1462,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
+1463,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 1464,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1465,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1466,pendiente,,
