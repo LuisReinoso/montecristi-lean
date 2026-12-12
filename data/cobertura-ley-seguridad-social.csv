@@ -2,14 +2,14 @@ articulo,estado,archivo,nota
 1,sin_regla,,principios rectores; definiciones sin regla computable
 1.1,pendiente,,
 2,sin_regla,,lista de sujetos obligados a afiliarse
-3,pendiente,,
+3,formalizado,LeyesEcuador/LeySeguridadSocial/Cobertura.lean,
 4,sin_regla,,lista de recursos del seguro
 5,sin_regla,,lista de recursos del seguro
 6,sin_regla,,declaración general o remisión; sin regla computable
 7,sin_regla,,declaración general o remisión; sin regla computable
 8,sin_regla,,declaración general o remisión; sin regla computable
 9,sin_regla,,declaración general o remisión; sin regla computable
-10,pendiente,,
+10,formalizado,LeyesEcuador/LeySeguridadSocial/Cobertura.lean,
 11,pendiente,,
 12,sin_regla,,declaración general o remisión; sin regla computable
 13,pendiente,,
@@ -164,7 +164,7 @@ innumerado-tras-62-2,pendiente,,
 156,pendiente,,
 157,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
 158,pendiente,,
-159,pendiente,,
+159,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 160,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
 161,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
 162,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
@@ -182,12 +182,12 @@ innumerado-tras-62-2,pendiente,,
 174,sin_regla,,definiciones y administración del régimen de pensiones
 175,sin_regla,,definiciones y administración del régimen de pensiones
 176,sin_regla,,"declarado inconstitucional de fondo (TC, Res. 52, R.O.-S. 525, 16-II-2005)"
-177,pendiente,,
-178,pendiente,,
+177,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
+178,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,literal a y tramo de US$ 165 a US$ 248
 179,sin_regla,,remite al reglamento del IESS
 180,pendiente,,
-181,pendiente,,
-182,pendiente,,
+181,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
+182,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 183,sin_regla,,definiciones y administración del régimen de pensiones
 184,sin_regla,,clasificación de las jubilaciones; el literal d está derogado
 185,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
@@ -213,8 +213,8 @@ innumerado-tras-62-2,pendiente,,
 203,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
 204,sin_regla,,"el IESS fija mínimos y ajustes; el inciso segundo fue declarado inconstitucional (TC, Res. 52, 2005)"
 205,pendiente,,
-206,pendiente,,
-207,pendiente,,
+206,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
+207,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 208,sin_regla,,régimen de ahorro individual: remisiones y administración
 209,sin_regla,,régimen de ahorro individual: remisiones y administración
 210,sin_regla,,régimen de ahorro individual: remisiones y administración
