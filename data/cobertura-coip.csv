@@ -3,8 +3,8 @@ articulo,estado,archivo,nota
 2,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 3,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 4,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-5,pendiente,,"plazo, cifra o requisito sin formalizar"
-6,pendiente,,"plazo, cifra o requisito sin formalizar"
+5,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,favorabilidad (igual al Art. 76.5 de la Constitución) y prohibición de empeorar la situación
+6,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,presunción de minoría de edad (I-511)
 7,pendiente,,"plazo, cifra o requisito sin formalizar"
 8,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 9,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
@@ -14,7 +14,7 @@ articulo,estado,archivo,nota
 13,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 14,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 15,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-16,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"imprescriptibles en la acción y la pena; coincide con los Arts. 80, 233 y 396 de la Constitución"
+16,formalizado,LeyesEcuador/COIP/Prescripcion.lean LeyesEcuador/COIP/Responsabilidad.lean,"ley más benigna; imprescriptibles en la acción y la pena, como los Arts. 80, 233 y 396 de la Constitución"
 17,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 18,sin_regla,,definición o principio de la parte general sin cifra
 19,formalizado,LeyesEcuador/COIP/Penas.lean,delitos y contravenciones
@@ -24,7 +24,7 @@ articulo,estado,archivo,nota
 23,sin_regla,,definición o principio de la parte general sin cifra
 24,sin_regla,,definición o principio de la parte general sin cifra
 25,sin_regla,,definición o principio de la parte general sin cifra
-26,pendiente,,"plazo, cifra o requisito sin formalizar"
+26,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,preterintencional: dos tercios de la pena
 27,sin_regla,,definición o principio de la parte general sin cifra
 28,sin_regla,,definición o principio de la parte general sin cifra
 28.1,sin_regla,,definición o principio de la parte general sin cifra
@@ -32,15 +32,15 @@ articulo,estado,archivo,nota
 30,sin_regla,,definición o principio de la parte general sin cifra
 30.1,sin_regla,,definición o principio de la parte general sin cifra
 30.2,sin_regla,,definición o principio de la parte general sin cifra
-31,pendiente,,"plazo, cifra o requisito sin formalizar"
+31,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,exceso: mínimo reducido en un tercio
 32,sin_regla,,definición o principio de la parte general sin cifra
 33,sin_regla,,definición o principio de la parte general sin cifra
 34,sin_regla,,definición o principio de la parte general sin cifra
 35,sin_regla,,definición o principio de la parte general sin cifra
-35.1,pendiente,,"plazo, cifra o requisito sin formalizar"
-36,pendiente,,"plazo, cifra o requisito sin formalizar"
-37,pendiente,,"plazo, cifra o requisito sin formalizar"
-38,pendiente,,"plazo, cifra o requisito sin formalizar"
+35.1,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"error de prohibición: invencible sin responsabilidad, vencible con el mínimo reducido"
+36,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,trastorno mental: medida de seguridad o mínimo reducido (I-512)
+37,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"embriaguez: sin responsabilidad, mínimo reducido, sin efecto o agravante"
+38,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,menores de dieciocho años fuera del COIP (I-511)
 39,formalizado,LeyesEcuador/COIP/Penas.lean,tentativa: uno a dos tercios; contravenciones solo consumadas (I-504)
 40,sin_regla,,definición o principio de la parte general sin cifra
 41,sin_regla,,definición o principio de la parte general sin cifra

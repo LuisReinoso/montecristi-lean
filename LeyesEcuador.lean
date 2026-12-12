@@ -86,3 +86,4 @@ import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.COIP.Penas
 import LeyesEcuador.COIP.Multas
 import LeyesEcuador.COIP.Prescripcion
+import LeyesEcuador.COIP.Responsabilidad
