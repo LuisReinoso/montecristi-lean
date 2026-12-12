@@ -52,6 +52,7 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "logjcc": ("LOGJCC", "logjcc-lexis-2023.pdf"),
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
@@ -99,6 +100,8 @@ for norm, file_name in current_files.items():
         " ",
         current,
     )
+    # Pie de la copia de Lexis de la LOGJCC: solo "LEXIS S.A." en su línea.
+    current = re.sub(r"\n\s*LEXIS S\.A\.\s*\n", "\n", current)
     current = re.sub(
         r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+",
         " ",
