@@ -56,15 +56,15 @@ articulo,estado,archivo,nota
 55,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
 56,formalizado,LeyesEcuador/LOGJCC/Incumplimiento.lean,
 57,formalizado,LeyesEcuador/LOGJCC/Incumplimiento.lean,
-58,pendiente,,
-59,pendiente,,
-60,pendiente,,
-61,pendiente,,
-62,pendiente,,
-63,pendiente,,
+58,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
+59,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
+60,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
+61,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
+62,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
+63,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
 64,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
-65,pendiente,,
-66,pendiente,,
+65,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
+66,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
 67,pendiente,,
 68,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 69,pendiente,,
