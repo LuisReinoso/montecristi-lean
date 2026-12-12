@@ -89,3 +89,5 @@ import LeyesEcuador.LeySeguridadSocial.Salud
 import LeyesEcuador.LeySeguridadSocial.SeguroCampesino
 import LeyesEcuador.LeySeguridadSocial.Cobertura
 import LeyesEcuador.LeySeguridadSocial.Aportes
+import LeyesEcuador.LeySeguridadSocial.Recaudacion
+import LeyesEcuador.LeySeguridadSocial.Organizacion

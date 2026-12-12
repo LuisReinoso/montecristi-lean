@@ -28,26 +28,26 @@ articulo,estado,archivo,nota
 25,sin_regla,,organización y competencias del IESS; sin regla computable
 26,sin_regla,,organización y competencias del IESS; sin regla computable
 27,sin_regla,,organización y competencias del IESS; sin regla computable
-28,pendiente,,
-28.1,pendiente,,
+28,formalizado,LeyesEcuador/LeySeguridadSocial/Organizacion.lean,
+28.1,sin_regla,,"elección del Consejo Directivo; la CC declaró inconstitucional por la forma el artículo que lo sustituyó (Res. 72, R.O.-S. 2, 20-III-2025)"
 28.2,sin_regla,,organización y competencias del IESS; sin regla computable
-28.3,pendiente,,
-29,pendiente,,
+28.3,formalizado,LeyesEcuador/LeySeguridadSocial/Organizacion.lean,
+29,formalizado,LeyesEcuador/LeySeguridadSocial/Organizacion.lean,
 30,sin_regla,,organización y competencias del IESS; sin regla computable
 31,sin_regla,,organización y competencias del IESS; sin regla computable
-32,pendiente,,
+32,formalizado,LeyesEcuador/LeySeguridadSocial/Organizacion.lean,
 33,sin_regla,,organización y competencias del IESS; sin regla computable
 34,sin_regla,,causales de destitución; sin cifra
 35,sin_regla,,organización y competencias del IESS; sin regla computable
 36,sin_regla,,organización y competencias del IESS; sin regla computable
-37,pendiente,,
+37,formalizado,LeyesEcuador/LeySeguridadSocial/Organizacion.lean,
 38,sin_regla,,organización y competencias del IESS; sin regla computable
 39,sin_regla,,causales de destitución; sin cifra
 40,sin_regla,,organización y competencias del IESS; sin regla computable
 41,sin_regla,,organización y competencias del IESS; sin regla computable
-42,pendiente,,
+42,formalizado,LeyesEcuador/LeySeguridadSocial/Organizacion.lean,
 43,sin_regla,,organización y competencias del IESS; sin regla computable
-44,pendiente,,
+44,formalizado,LeyesEcuador/LeySeguridadSocial/Organizacion.lean,
 45,sin_regla,,organización y competencias del IESS; sin regla computable
 46,derogado,,"Parágrafo 2 (Comisión Técnica de Inversiones) derogado por la Ley 1, R.O.-S. 587, 11-V-2009"
 47,derogado,,"Parágrafo 2 (Comisión Técnica de Inversiones) derogado por la Ley 1, R.O.-S. 587, 11-V-2009"
@@ -68,7 +68,7 @@ articulo,estado,archivo,nota
 62,pendiente,,
 innumerado-tras-62-1,pendiente,,
 innumerado-tras-62-2,pendiente,,
-63,pendiente,,
+63,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 64,sin_regla,,inversiones y bienes del IESS; sin regla computable
 65,sin_regla,,inversiones y bienes del IESS; sin regla computable
 66,sin_regla,,proceso presupuestario o financiero del IESS; sin regla computable
@@ -78,7 +78,7 @@ innumerado-tras-62-2,pendiente,,
 70,sin_regla,,inembargabilidad de inmuebles con préstamo del IESS; sin cifra
 71,sin_regla,,inversiones y bienes del IESS; sin regla computable
 72,sin_regla,,proceso presupuestario o financiero del IESS; sin regla computable
-73,pendiente,,
+73,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 74,sin_regla,,obligaciones de recaudación y responsabilidad; sin cifra
 75,sin_regla,,obligaciones de recaudación y responsabilidad; sin cifra
 76,sin_regla,,obligaciones de recaudación y responsabilidad; sin cifra
@@ -94,14 +94,14 @@ innumerado-tras-62-2,pendiente,,
 86,pendiente,,
 87,pendiente,,
 88,pendiente,,
-89,pendiente,,
+89,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 90,pendiente,,
 91,pendiente,,
 92,pendiente,,
 93,pendiente,,
-94,pendiente,,
-95,pendiente,,
-96,pendiente,,
+94,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
+95,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
+96,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 97,pendiente,,
 98,pendiente,,
 99,pendiente,,
@@ -154,12 +154,12 @@ innumerado-tras-62-2,pendiente,,
 146,sin_regla,,obligaciones de inscripción e información; sin plazo ni cifra
 147,sin_regla,,obligaciones de inscripción e información; sin plazo ni cifra
 148,pendiente,,
-149,pendiente,,
+149,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 150,pendiente,,
 151,sin_regla,,obligaciones de inscripción e información; sin plazo ni cifra
-152,pendiente,,
-153,pendiente,,
-154,pendiente,,
+152,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
+153,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
+154,sin_regla,,remite a las prestaciones de los afiliados obligados
 155,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
 156,pendiente,,
 157,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
