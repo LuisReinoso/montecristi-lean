@@ -86,3 +86,4 @@ import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.LOGJCC.NormasComunes
 import LeyesEcuador.LOGJCC.MedidasCautelares
 import LeyesEcuador.LOGJCC.AccionProteccion
+import LeyesEcuador.LOGJCC.HabeasCorpus
