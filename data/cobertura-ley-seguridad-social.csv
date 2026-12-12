@@ -14,7 +14,7 @@ articulo,estado,archivo,nota
 12,sin_regla,,declaración general o remisión; sin regla computable
 13,pendiente,,
 14,pendiente,,
-15,pendiente,,
+15,formalizado,LeyesEcuador/LeySeguridadSocial/SeguroCampesino.lean,solo el inciso cuarto (aporte campesino del 2 al 3 %)
 15.1,pendiente,,
 16,sin_regla,,organización y competencias del IESS; sin regla computable
 17,sin_regla,,organización y competencias del IESS; sin regla computable
@@ -107,12 +107,12 @@ innumerado-tras-62-2,pendiente,,
 99,pendiente,,
 100,pendiente,,
 101,sin_regla,,responsabilidad de los funcionarios del IESS
-102,sin_regla,,alcance y lista de prestaciones de salud
-103,sin_regla,,alcance y lista de prestaciones de salud
-104,pendiente,,
-105,pendiente,,
-106,pendiente,,
-107,pendiente,,
+102,formalizado,LeyesEcuador/LeySeguridadSocial/Salud.lean,
+103,sin_regla,,lista de prestaciones de salud
+104,formalizado,LeyesEcuador/LeySeguridadSocial/Salud.lean,
+105,formalizado,LeyesEcuador/LeySeguridadSocial/Salud.lean,
+106,formalizado,LeyesEcuador/LeySeguridadSocial/Salud.lean,
+107,formalizado,LeyesEcuador/LeySeguridadSocial/Salud.lean,
 108,sin_regla,,administración del Seguro General de Salud; sin regla computable
 109,derogado,,"Derogado por la disposición derogatoria sexta de la ley del R.O.-3S. 68, 26-VI-2025"
 110,sin_regla,,administración del Seguro General de Salud; sin regla computable
@@ -122,7 +122,7 @@ innumerado-tras-62-2,pendiente,,
 114,sin_regla,,administración del Seguro General de Salud; sin regla computable
 115,sin_regla,,administración del Seguro General de Salud; sin regla computable
 116,sin_regla,,administración del Seguro General de Salud; sin regla computable
-117,pendiente,,
+117,formalizado,LeyesEcuador/LeySeguridadSocial/Salud.lean,
 118,sin_regla,,administración del Seguro General de Salud; sin regla computable
 119,sin_regla,,administración del Seguro General de Salud; sin regla computable
 120,sin_regla,,administración del Seguro General de Salud; sin regla computable
@@ -133,13 +133,13 @@ innumerado-tras-62-2,pendiente,,
 125,sin_regla,,administración del Seguro General de Salud; sin regla computable
 126,sin_regla,,administración del Seguro General de Salud; sin regla computable
 127,sin_regla,,administración del Seguro General de Salud; sin regla computable
-128,pendiente,,
+128,formalizado,LeyesEcuador/LeySeguridadSocial/SeguroCampesino.lean,
 129,sin_regla,,administración del Seguro Social Campesino; sin regla computable
 130,sin_regla,,administración del Seguro Social Campesino; sin regla computable
-131,pendiente,,
-132,pendiente,,
+131,formalizado,LeyesEcuador/LeySeguridadSocial/SeguroCampesino.lean,
+132,formalizado,LeyesEcuador/LeySeguridadSocial/SeguroCampesino.lean,
 133,sin_regla,,administración del Seguro Social Campesino; sin regla computable
-134,pendiente,,
+134,formalizado,LeyesEcuador/LeySeguridadSocial/SeguroCampesino.lean,
 135,derogado,,"Derogado por el artículo 66, numeral 10, de la ley del R.O.-S. 483, 20-IV-2015"
 136,sin_regla,,administración del Seguro Social Campesino; sin regla computable
 137,pendiente,,

@@ -85,3 +85,5 @@ import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.LeySeguridadSocial.Jubilacion
 import LeyesEcuador.LeySeguridadSocial.FondoReservaCesantia
+import LeyesEcuador.LeySeguridadSocial.Salud
+import LeyesEcuador.LeySeguridadSocial.SeguroCampesino
