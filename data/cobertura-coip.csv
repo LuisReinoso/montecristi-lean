@@ -57,7 +57,7 @@ articulo,estado,archivo,nota
 52,sin_regla,,definición o principio de la parte general sin cifra
 53,sin_regla,,definición o principio de la parte general sin cifra
 54,sin_regla,,definición o principio de la parte general sin cifra
-55,formalizado,LeyesEcuador/COIP/Penas.lean,acumulación hasta cuarenta años
+55,formalizado,LeyesEcuador/COIP/Penas.lean LeyesEcuador/COIP/Multas.lean,acumulación hasta cuarenta años y multas hasta el doble de la máxima
 56,sin_regla,,definición o principio de la parte general sin cifra
 57,formalizado,LeyesEcuador/COIP/Penas.lean,reincidencia: máximo más un tercio
 58,formalizado,LeyesEcuador/COIP/Penas.lean,tres clases de pena
@@ -66,14 +66,14 @@ articulo,estado,archivo,nota
 61,pendiente,,"plazo, cifra o requisito sin formalizar"
 61.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 62,sin_regla,,definición o principio de la parte general sin cifra
-63,pendiente,,"plazo, cifra o requisito sin formalizar"
+63,formalizado,LeyesEcuador/COIP/Multas.lean,"servicio comunitario: 240, 180 y 120 horas; tres horas diarias y quince semanales (I-507)"
 64,sin_regla,,definición o principio de la parte general sin cifra
 65,sin_regla,,definición o principio de la parte general sin cifra
 66,sin_regla,,definición o principio de la parte general sin cifra
 67,sin_regla,,definición o principio de la parte general sin cifra
 68,pendiente,,"plazo, cifra o requisito sin formalizar"
-69,pendiente,,"plazo, cifra o requisito sin formalizar"
-70,pendiente,,"plazo, cifra o requisito sin formalizar"
+69,formalizado,LeyesEcuador/COIP/Multas.lean,formas de pago de la multa; servicio comunitario solo con penas de hasta seis meses
+70,formalizado,LeyesEcuador/COIP/Multas.lean,tabla de multas en salarios básicos por rango de pena (I-506)
 71,sin_regla,,definición o principio de la parte general sin cifra
 72,sin_regla,,definición o principio de la parte general sin cifra
 72.1,sin_regla,,definición o principio de la parte general sin cifra
