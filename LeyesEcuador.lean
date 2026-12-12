@@ -88,3 +88,4 @@ import LeyesEcuador.LOSEP.Nepotismo
 import LeyesEcuador.LOSEP.Licencias
 import LeyesEcuador.LOSEP.JornadaYHorasExtra
 import LeyesEcuador.LOSEP.CompensacionYSupresion
+import LeyesEcuador.LOSEP.RegimenDisciplinario

@@ -24,7 +24,7 @@ innumerado-tras-4.1-2,pendiente,,
 20,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 21,pendiente,,
 22,sin_regla,,Lista de deberes
-23,pendiente,,
+23,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
 24,pendiente,,
 innumerado-tras-24-1,sin_regla,,Definición de violencia y acoso laboral
 24.1,sin_regla,,Remite la sanción a la ley y al reglamento
@@ -46,15 +46,15 @@ innumerado-tras-25-1,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Desc
 39,pendiente,,
 40,pendiente,,
 41,sin_regla,,Responsabilidad administrativa en general
-42,pendiente,,
-43,pendiente,,
-innumerado-tras-43-1,pendiente,,
+42,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+43,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+innumerado-tras-43-1,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
 44,sin_regla,,Procedimiento del sumario administrativo
-45,pendiente,,
-46,pendiente,,
-47,pendiente,,
-48,pendiente,,
-49,pendiente,,
+45,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+46,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+47,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+48,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,"Insuficiente: una vez en el Art. 80, dos en el Art. 48 (I-910)"
+49,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
 innumerado-tras-49-1,pendiente,,
 innumerado-tras-49-2,sin_regla,,Independencia de las organizaciones
 innumerado-tras-49-3,sin_regla,,Lista de derechos de organización
@@ -111,10 +111,10 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 74,pendiente,,
 75,sin_regla,,Honorarios de instructores según escala del Ministerio
 76,sin_regla,,Definición del subsistema de evaluación
-77,pendiente,,
-78,pendiente,,
+77,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+78,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
 79,sin_regla,,Objetivos de la evaluación
-80,pendiente,,
+80,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,"Insuficiente: una vez en el Art. 80, dos en el Art. 48 (I-910)"
 80.1,derogado,,Agregado por la Ley Orgánica de Integridad Pública y derogado por la sentencia 52-25-IN/25
 81,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
 82,sin_regla,,Definición de la carrera
@@ -125,9 +125,9 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 87,sin_regla,,Amparo de la carrera
 88,sin_regla,,Pérdida de la carrera por cesación
 89,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
-90,pendiente,,
-91,pendiente,,
-92,pendiente,,
+90,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+91,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+92,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
 93,sin_regla,,Declaración de prescripción o caducidad por el juez
 94,sin_regla,,Ámbito del título
 95,sin_regla,,Objeto del título
