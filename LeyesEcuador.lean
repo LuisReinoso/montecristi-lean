@@ -88,3 +88,4 @@ import LeyesEcuador.CodigoCivil.Personas
 import LeyesEcuador.CodigoCivil.Parentesco
 import LeyesEcuador.CodigoCivil.Matrimonio
 import LeyesEcuador.CodigoCivil.Sucesiones
+import LeyesEcuador.CodigoCivil.Prescripcion
