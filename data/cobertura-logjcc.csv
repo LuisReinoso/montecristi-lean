@@ -38,9 +38,9 @@ articulo,estado,archivo,nota
 37,formalizado,LeyesEcuador/LOGJCC/MedidasCautelares.lean,
 38,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 39,sin_regla,,"declaración de objeto, principios o definiciones; sin regla computable"
-40,pendiente,,
-41,pendiente,,
-42,pendiente,,
+40,formalizado,LeyesEcuador/LOGJCC/AccionProteccion.lean,
+41,formalizado,LeyesEcuador/LOGJCC/AccionProteccion.lean,
+42,formalizado,LeyesEcuador/LOGJCC/AccionProteccion.lean,
 43,pendiente,,
 44,pendiente,,
 45,pendiente,,
