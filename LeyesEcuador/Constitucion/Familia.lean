@@ -5,7 +5,8 @@ import LeyesEcuador.Basico
 
 Autor: Daniel Sánchez
 
-Matrimonio según el Art. 67 y la Corte Constitucional, y adopción según el Art. 68.
+Matrimonio según el Art. 67, leído con el criterio de la Corte Constitucional (I-254), y
+adopción según el Art. 68.
 La duración mínima de la unión de hecho la fija la ley y no se codifica aquí (I-47).
 -/
 
@@ -70,6 +71,28 @@ theorem art67_lecturas_difieren_iff (p : ParejaArt67) :
       p.mismoSexo = true ∧ p.consentimientoLibreA = true ∧ p.consentimientoLibreB = true := by
   rcases p with ⟨s, a, b⟩
   cases s <;> cases a <;> cases b <;> decide
+
+/-- Lectura que adopta el proyecto para el Art. 67: el criterio de la Corte
+Constitucional (I-254, decidida). -/
+def lecturaAdoptadaArt67 : LecturaArt67 := .corteConstitucional
+
+/-- Art. 67 según la lectura adoptada (I-254). -/
+def matrimonioArt67 (p : ParejaArt67) : Bool :=
+  cumpleCondicionesArt67 lecturaAdoptadaArt67 p
+
+/-- Con la lectura adoptada, el matrimonio depende solo del libre consentimiento
+de las dos personas, no del sexo de la pareja. -/
+theorem matrimonioArt67_iff (p : ParejaArt67) :
+    matrimonioArt67 p = true ↔
+      p.consentimientoLibreA = true ∧ p.consentimientoLibreB = true := by
+  rcases p with ⟨s, a, b⟩
+  cases a <;> cases b <;> simp [matrimonioArt67, lecturaAdoptadaArt67, cumpleCondicionesArt67]
+
+theorem matrimonioArt67_sin_distincion_de_sexo (p : ParejaArt67) (s : Bool) :
+    matrimonioArt67 { p with mismoSexo := s } = matrimonioArt67 p := rfl
+
+example : matrimonioArt67 ⟨true, true, true⟩ = true := by decide
+example : matrimonioArt67 ⟨false, true, false⟩ = false := by decide
 
 example : cumpleCondicionesArt67 .mencionExpresa ⟨true, true, true⟩ = false := by decide
 example : cumpleCondicionesArt67 .corteConstitucional ⟨true, true, true⟩ = true := by decide
