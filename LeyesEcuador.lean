@@ -84,3 +84,4 @@ import LeyesEcuador.CodigoTrabajo.TrabajoDelHogar
 import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.LOGJCC.NormasComunes
+import LeyesEcuador.LOGJCC.MedidasCautelares
