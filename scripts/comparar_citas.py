@@ -52,6 +52,7 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
@@ -107,6 +108,10 @@ for norm, file_name in current_files.items():
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
+    # El Código Civil escribe "Art. 121.Nota:" en los derogados y "Art.
+    # 67.1. La presunción" con el numeral 1 pegado al encabezado.
+    if norm == "codigo-civil":
+        current = re.sub(r"\bArt\. (\d+)\.(?=Nota:|1\. [A-Z])", r"Art. \1.- ", current)
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.
