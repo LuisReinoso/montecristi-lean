@@ -52,6 +52,7 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
@@ -104,6 +105,13 @@ for norm, file_name in current_files.items():
         " ",
         current,
     )
+    current = re.sub(r"Piense en el medio ambiente[^\n]*", " ", current)
+    # La LOSEP de Ediciones Legales escribe algunos encabezados sin guion
+    # ("Art. 118.Intransferibilidad"), sin punto ("Art. (...)- Directiva") o
+    # con el carácter "…" ("Art. (…).- Derecho de organización").
+    if norm == "losep":
+        current = re.sub(r"\bArt\. (118|133)\.(?=[A-Z])", r"Art. \1.- ", current)
+        current = re.sub(r"\bArt\. \((?:…|\.\.\.)\)\.?\s?-", "Art. (...).-", current)
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
