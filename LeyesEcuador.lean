@@ -83,3 +83,4 @@ import LeyesEcuador.CodigoTrabajo.ContratoColectivoVigencia
 import LeyesEcuador.CodigoTrabajo.TrabajoDelHogar
 import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
+import LeyesEcuador.COIP.Penas

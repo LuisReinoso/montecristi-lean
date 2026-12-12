@@ -17,9 +17,9 @@ articulo,estado,archivo,nota
 16,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 17,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 18,sin_regla,,definición o principio de la parte general sin cifra
-19,sin_regla,,definición o principio de la parte general sin cifra
-20,pendiente,,"plazo, cifra o requisito sin formalizar"
-21,sin_regla,,definición o principio de la parte general sin cifra
+19,formalizado,LeyesEcuador/COIP/Penas.lean,delitos y contravenciones
+20,formalizado,LeyesEcuador/COIP/Penas.lean,"concurso real: suma, doble de la más grave y cuarenta años (I-503)"
+21,formalizado,LeyesEcuador/COIP/Penas.lean,concurso ideal: la pena más grave
 22,sin_regla,,definición o principio de la parte general sin cifra
 23,sin_regla,,definición o principio de la parte general sin cifra
 24,sin_regla,,definición o principio de la parte general sin cifra
@@ -41,14 +41,14 @@ articulo,estado,archivo,nota
 36,pendiente,,"plazo, cifra o requisito sin formalizar"
 37,pendiente,,"plazo, cifra o requisito sin formalizar"
 38,pendiente,,"plazo, cifra o requisito sin formalizar"
-39,pendiente,,"plazo, cifra o requisito sin formalizar"
+39,formalizado,LeyesEcuador/COIP/Penas.lean,tentativa: uno a dos tercios; contravenciones solo consumadas (I-504)
 40,sin_regla,,definición o principio de la parte general sin cifra
 41,sin_regla,,definición o principio de la parte general sin cifra
 42,sin_regla,,definición o principio de la parte general sin cifra
-43,pendiente,,"plazo, cifra o requisito sin formalizar"
-44,pendiente,,"plazo, cifra o requisito sin formalizar"
+43,formalizado,LeyesEcuador/COIP/Penas.lean,cómplice: un tercio a la mitad; sin complicidad culposa (I-504)
+44,formalizado,LeyesEcuador/COIP/Penas.lean,"atenuantes y agravantes: mínimo menos un tercio, máximo más un tercio (I-505)"
 45,sin_regla,,definición o principio de la parte general sin cifra
-46,pendiente,,"plazo, cifra o requisito sin formalizar"
+46,formalizado,LeyesEcuador/COIP/Penas.lean,atenuante trascendental: un tercio de la pena
 47,pendiente,,"plazo, cifra o requisito sin formalizar"
 48,sin_regla,,definición o principio de la parte general sin cifra
 49,sin_regla,,definición o principio de la parte general sin cifra
@@ -57,11 +57,11 @@ articulo,estado,archivo,nota
 52,sin_regla,,definición o principio de la parte general sin cifra
 53,sin_regla,,definición o principio de la parte general sin cifra
 54,sin_regla,,definición o principio de la parte general sin cifra
-55,pendiente,,"plazo, cifra o requisito sin formalizar"
+55,formalizado,LeyesEcuador/COIP/Penas.lean,acumulación hasta cuarenta años
 56,sin_regla,,definición o principio de la parte general sin cifra
-57,pendiente,,"plazo, cifra o requisito sin formalizar"
-58,sin_regla,,definición o principio de la parte general sin cifra
-59,pendiente,,"plazo, cifra o requisito sin formalizar"
+57,formalizado,LeyesEcuador/COIP/Penas.lean,reincidencia: máximo más un tercio
+58,formalizado,LeyesEcuador/COIP/Penas.lean,tres clases de pena
+59,formalizado,LeyesEcuador/COIP/Penas.lean,cuarenta años; descuento de la prisión preventiva
 60,sin_regla,,definición o principio de la parte general sin cifra
 61,pendiente,,"plazo, cifra o requisito sin formalizar"
 61.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
@@ -146,11 +146,11 @@ articulo,estado,archivo,nota
 137,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 138,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 139,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-140,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+140,formalizado,LeyesEcuador/COIP/Penas.lean,"solo el rango de pena, para ilustrar el techo de cuarenta años"
 141,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 142,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 143,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-144,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+144,formalizado,LeyesEcuador/COIP/Penas.lean,"solo el rango de pena, para ilustrar atenuantes y tentativa"
 145,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 146,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 147,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
