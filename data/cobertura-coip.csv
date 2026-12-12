@@ -4,7 +4,7 @@ articulo,estado,archivo,nota
 3,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 4,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 5,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,favorabilidad (igual al Art. 76.5 de la Constitución) y prohibición de empeorar la situación
-6,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,presunción de minoría de edad (I-511)
+6,formalizado,LeyesEcuador/COIP/Responsabilidad.lean LeyesEcuador/COIP/MedidasCautelares.lean,audiencia de flagrancia en 24 horas (igual al Art. 77.1 de la Constitución); presunción de minoría de edad (I-511)
 7,pendiente,,"plazo, cifra o requisito sin formalizar"
 8,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 9,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
@@ -581,24 +581,24 @@ articulo,estado,archivo,nota
 524,pendiente,,"plazo, cifra o requisito sin formalizar"
 525,sin_regla,,regla de trámite o definición sin cifra ni plazo
 526,sin_regla,,regla de trámite o definición sin cifra ni plazo
-527,pendiente,,"plazo, cifra o requisito sin formalizar"
+527,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,persecución ininterrumpida hasta 48 horas
 528,sin_regla,,regla de trámite o definición sin cifra ni plazo
-529,pendiente,,"plazo, cifra o requisito sin formalizar"
+529,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"audiencia de calificación en 24 horas, igual al Art. 77.1 de la Constitución"
 529.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
 530,sin_regla,,regla de trámite o definición sin cifra ni plazo
 531,sin_regla,,regla de trámite o definición sin cifra ni plazo
-532,pendiente,,"plazo, cifra o requisito sin formalizar"
+532,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,detención hasta 24 horas; retención de vehículos hasta 72 horas
 533,sin_regla,,regla de trámite o definición sin cifra ni plazo
 533.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-534,pendiente,,"plazo, cifra o requisito sin formalizar"
+534,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,requisitos de la prisión preventiva: acción pública y pena superior a un año
 534.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-535,sin_regla,,regla de trámite o definición sin cifra ni plazo
-536,pendiente,,"plazo, cifra o requisito sin formalizar"
-537,pendiente,,"plazo, cifra o requisito sin formalizar"
+535,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,tras la caducidad no se ordena de nuevo
+536,pendiente,,frase declarada inconstitucional (8-20-CN/21) marcada en negrita; el texto extraído no dice cuál
+537,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"arresto domiciliario: embarazo y 90 o 180 días tras el parto, 65 años (Art. 38.7 de la Constitución, I-513)"
 538,sin_regla,,regla de trámite o definición sin cifra ni plazo
-539,pendiente,,"plazo, cifra o requisito sin formalizar"
+539,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"improcedencia: acción privada, contravención, pena hasta un año"
 540,sin_regla,,regla de trámite o definición sin cifra ni plazo
-541,pendiente,,"plazo, cifra o requisito sin formalizar"
+541,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"caducidad en 180 o 365 días, igual al Art. 77.9 de la Constitución; tiempo excluido"
 542,sin_regla,,regla de trámite o definición sin cifra ni plazo
 542.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 543,sin_regla,,regla de trámite o definición sin cifra ni plazo

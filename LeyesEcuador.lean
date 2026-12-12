@@ -87,3 +87,4 @@ import LeyesEcuador.COIP.Penas
 import LeyesEcuador.COIP.Multas
 import LeyesEcuador.COIP.Prescripcion
 import LeyesEcuador.COIP.Responsabilidad
+import LeyesEcuador.COIP.MedidasCautelares
