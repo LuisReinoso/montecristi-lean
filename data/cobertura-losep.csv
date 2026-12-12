@@ -5,7 +5,7 @@ articulo,estado,archivo,nota
 4,sin_regla,,Definición de servidor público
 4.1,sin_regla,,Protección del denunciante; la licencia dura lo que estime la autoridad
 innumerado-tras-4.1-1,sin_regla,,Deber de protección judicial y administrativa
-innumerado-tras-4.1-2,pendiente,,
+innumerado-tras-4.1-2,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Igual al Art. 326.3 de la Constitución
 5,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,Requisitos; literal h igual al Art. 228 de la Constitución (I-901)
 6,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,Cuarto grado de consanguinidad y segundo de afinidad (I-905)
 7,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
@@ -131,10 +131,10 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 93,sin_regla,,Declaración de prescripción o caducidad por el juez
 94,sin_regla,,Ámbito del título
 95,sin_regla,,Objeto del título
-96,pendiente,,
-97,pendiente,,
-98,pendiente,,
-99,pendiente,,
+96,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+97,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Fórmula igual al Art. 111 del Código del Trabajo; fecha anterior
+98,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Fórmula igual al Art. 113 del Código del Trabajo; fecha de la Costa distinta
+99,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Igual al Art. 196 del Código del Trabajo (I-122)
 100,sin_regla,,Escala del nivel jerárquico superior la fija el Ministerio
 101,sin_regla,,Aprobación de escalas
 102,sin_regla,,Determinación de rangos por estudio técnico
@@ -142,10 +142,10 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 104,sin_regla,,Principios de la remuneración
 105,sin_regla,,Sin partida presupuestaria no rige la remuneración
 106,sin_regla,,Pago mensual o quincenal
-107,pendiente,,
-108,pendiente,,
+107,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+108,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
 109,sin_regla,,Partida de imputación del pago
-110,pendiente,,
+110,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
 111,sin_regla,,Remite a las normas presupuestarias
 112,sin_regla,,Remuneración variable según indicadores del Ministerio
 113,sin_regla,,Bonificación geográfica según norma técnica
@@ -153,15 +153,15 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 115,sin_regla,,Compensación según resolución del Ministerio
 116,pendiente,,
 117,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
-118,pendiente,,
+118,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Igual al Art. 328 de la Constitución
 119,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,Igual a la indemnización por supresión
 120,sin_regla,,Control de remuneraciones
 121,sin_regla,,Responsabilidad por pago indebido
 122,sin_regla,,Presupuestos
 123,sin_regla,,Viáticos según acuerdo del Ministerio
-124,pendiente,,
+124,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
 125,sin_regla,,Dietas según regulaciones del Ministerio
-126,pendiente,,
+126,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
 127,sin_regla,,Encargo en puesto vacante
 128,sin_regla,,Remite a las leyes de seguridad social
 129,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,"Cinco salarios básicos por año, tope de 150 (I-908, I-909)"
@@ -170,5 +170,5 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 132,sin_regla,,Competencias del Ministerio de Finanzas
 133,sin_regla,,Omitido en el texto publicado en el Registro Oficial
 134,sin_regla,,Destitución por comprometer recursos fuera de las resoluciones del Ministerio
-135,pendiente,,
-136,pendiente,,
+135,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+136,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
