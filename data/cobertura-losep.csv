@@ -94,7 +94,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 57,sin_regla,,Procedimiento de creación de puestos
 58,pendiente,,
 59,sin_regla,,Pasantías sin relación laboral; el reconocimiento lo fija el Ministerio
-60,pendiente,,
+60,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
 61,sin_regla,,Definición del subsistema de clasificación
 62,sin_regla,,Obligatoriedad del subsistema de clasificación
 63,sin_regla,,Definición del subsistema de selección
@@ -116,7 +116,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 79,sin_regla,,Objetivos de la evaluación
 80,pendiente,,
 80.1,derogado,,Agregado por la Ley Orgánica de Integridad Pública y derogado por la sentencia 52-25-IN/25
-81,pendiente,,
+81,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
 82,sin_regla,,Definición de la carrera
 83,pendiente,,
 84,sin_regla,,Remite a las leyes de carrera docente
@@ -124,7 +124,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 86,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 87,sin_regla,,Amparo de la carrera
 88,sin_regla,,Pérdida de la carrera por cesación
-89,pendiente,,
+89,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
 90,pendiente,,
 91,pendiente,,
 92,pendiente,,
@@ -154,7 +154,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 116,pendiente,,
 117,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
 118,pendiente,,
-119,pendiente,,
+119,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,Igual a la indemnización por supresión
 120,sin_regla,,Control de remuneraciones
 121,sin_regla,,Responsabilidad por pago indebido
 122,sin_regla,,Presupuestos
@@ -164,7 +164,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 126,pendiente,,
 127,sin_regla,,Encargo en puesto vacante
 128,sin_regla,,Remite a las leyes de seguridad social
-129,pendiente,,
+129,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,"Cinco salarios básicos por año, tope de 150 (I-908, I-909)"
 130,sin_regla,,Normas técnicas de certificación de calidad
 131,sin_regla,,Organismos de control de remuneraciones
 132,sin_regla,,Competencias del Ministerio de Finanzas
