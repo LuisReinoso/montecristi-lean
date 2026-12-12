@@ -65,9 +65,9 @@ articulo,estado,archivo,nota
 64,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 65,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
 66,formalizado,LeyesEcuador/LOGJCC/AccionExtraordinaria.lean,
-67,pendiente,,
+67,formalizado,LeyesEcuador/LOGJCC/Repeticion.lean,
 68,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
-69,pendiente,,
+69,formalizado,LeyesEcuador/LOGJCC/Repeticion.lean,
 70,sin_regla,,lista de contenidos o de criterios que valora el juez; sin regla computable
 71,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable
 72,sin_regla,,regla de trámite sin plazo ni umbral; sin regla computable

@@ -92,3 +92,4 @@ import LeyesEcuador.LOGJCC.Incumplimiento
 import LeyesEcuador.LOGJCC.AccionExtraordinaria
 import LeyesEcuador.LOGJCC.ControlAbstracto
 import LeyesEcuador.LOGJCC.CorteConstitucional
+import LeyesEcuador.LOGJCC.Repeticion
