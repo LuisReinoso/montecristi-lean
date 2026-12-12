@@ -14,7 +14,7 @@ articulo,estado,archivo,nota
 13,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 14,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 15,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-16,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+16,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"imprescriptibles en la acción y la pena; coincide con los Arts. 80, 233 y 396 de la Constitución"
 17,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 18,sin_regla,,definición o principio de la parte general sin cifra
 19,formalizado,LeyesEcuador/COIP/Penas.lean,delitos y contravenciones
@@ -76,10 +76,10 @@ articulo,estado,archivo,nota
 70,formalizado,LeyesEcuador/COIP/Multas.lean,tabla de multas en salarios básicos por rango de pena (I-506)
 71,sin_regla,,definición o principio de la parte general sin cifra
 72,sin_regla,,definición o principio de la parte general sin cifra
-72.1,sin_regla,,definición o principio de la parte general sin cifra
+72.1,formalizado,LeyesEcuador/COIP/Prescripcion.lean,el tiempo en el Estado requirente no corre
 73,sin_regla,,definición o principio de la parte general sin cifra
 74,pendiente,,"plazo, cifra o requisito sin formalizar"
-75,pendiente,,"plazo, cifra o requisito sin formalizar"
+75,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"pena impuesta más el cincuenta por ciento, cinco años, declaración, imprescriptibles (I-508)"
 76,sin_regla,,definición o principio de la parte general sin cifra
 77,sin_regla,,definición o principio de la parte general sin cifra
 77.1,sin_regla,,definición o principio de la parte general sin cifra
@@ -451,9 +451,9 @@ articulo,estado,archivo,nota
 414,sin_regla,,regla de trámite o definición sin cifra ni plazo
 415,pendiente,,"plazo, cifra o requisito sin formalizar"
 416,sin_regla,,regla de trámite o definición sin cifra ni plazo
-417,pendiente,,"plazo, cifra o requisito sin formalizar"
-418,sin_regla,,regla de trámite o definición sin cifra ni plazo
-419,pendiente,,"plazo, cifra o requisito sin formalizar"
+417,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"máximo de la pena con piso de cinco años, seis meses, dos años, tres meses y un año (I-508)"
+418,formalizado,LeyesEcuador/COIP/Prescripcion.lean,extinción por pago del máximo de la multa
+419,formalizado,LeyesEcuador/COIP/Prescripcion.lean,interrupción por otro proceso iniciado antes del vencimiento (I-509)
 420,sin_regla,,regla de trámite o definición sin cifra ni plazo
 421,sin_regla,,regla de trámite o definición sin cifra ni plazo
 422,sin_regla,,regla de trámite o definición sin cifra ni plazo
