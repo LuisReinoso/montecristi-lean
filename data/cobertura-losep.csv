@@ -7,14 +7,14 @@ articulo,estado,archivo,nota
 innumerado-tras-4.1-1,sin_regla,,Deber de protección judicial y administrativa
 innumerado-tras-4.1-2,pendiente,,
 5,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,Requisitos; literal h igual al Art. 228 de la Constitución (I-901)
-6,pendiente,,
-7,pendiente,,
-8,pendiente,,
+6,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,Cuarto grado de consanguinidad y segundo de afinidad (I-905)
+7,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
+8,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
 9,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
-10,pendiente,,
-11,pendiente,,
-12,pendiente,,
-13,pendiente,,
+10,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,Cubre la lista del Art. 233 de la Constitución
+11,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
+12,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,Comparado con el Art. 230.1 de la Constitución (I-904)
+13,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
 14,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,I-902
 15,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 16,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,I-903
@@ -152,7 +152,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 114,pendiente,,
 115,sin_regla,,Compensación según resolución del Ministerio
 116,pendiente,,
-117,pendiente,,
+117,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
 118,pendiente,,
 119,pendiente,,
 120,sin_regla,,Control de remuneraciones
