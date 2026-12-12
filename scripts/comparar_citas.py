@@ -52,6 +52,7 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "coip": ("COIP", "coip-defensoria-2026.pdf"),
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
@@ -100,7 +101,8 @@ for norm, file_name in current_files.items():
         current,
     )
     current = re.sub(
-        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+",
+        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+"
+        r"|Piense en el medio ambiente\.[^\n]*",
         " ",
         current,
     )
@@ -116,6 +118,15 @@ for norm, file_name in current_files.items():
         current,
         flags=re.DOTALL,
     )
+    # En la copia del COIP algunos encabezados no llevan guion ("Art. 19.Clasificación",
+    # "Art. 270.1. Obstrucción").
+    if norm == "coip":
+        current = re.sub(
+            r"^(\f?)Art\. (\d+(?:\.\d+)?)\.\s?(?=[^\s\d-])",
+            r"\1Art. \2.- ",
+            current,
+            flags=re.MULTILINE,
+        )
     # El texto original del Registro Oficial es opcional para una ley nueva.
     base_path = text_dir / f"{norm}.txt"
     base = base_path.read_text(encoding="utf-8") if base_path.exists() else ""

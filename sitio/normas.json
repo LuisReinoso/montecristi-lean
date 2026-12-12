@@ -47,6 +47,21 @@
     ]
   },
   {
+    "clave": "coip",
+    "nombre": "Código Orgánico Integral Penal",
+    "corto": "COIP",
+    "detalle": "Registro Oficial Suplemento 180, 10 de febrero de 2014, con sus reformas hasta el 2 de octubre de 2026",
+    "carpeta": "COIP",
+    "norma_citas": "coip",
+    "prefijos": [
+      "COIP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-coip.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
