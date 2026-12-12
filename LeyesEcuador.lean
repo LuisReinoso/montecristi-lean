@@ -86,3 +86,4 @@ import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.LOSEP.Ingreso
 import LeyesEcuador.LOSEP.Nepotismo
 import LeyesEcuador.LOSEP.Licencias
+import LeyesEcuador.LOSEP.JornadaYHorasExtra

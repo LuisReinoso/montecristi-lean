@@ -28,8 +28,8 @@ innumerado-tras-4.1-2,pendiente,,
 24,pendiente,,
 innumerado-tras-24-1,sin_regla,,Definición de violencia y acoso laboral
 24.1,sin_regla,,Remite la sanción a la ley y al reglamento
-25,pendiente,,
-innumerado-tras-25-1,pendiente,,
+25,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Cabe en el Art. 47 del Código del Trabajo
+innumerado-tras-25-1,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Desconexión de doce horas
 26,sin_regla,,Régimen general de licencias y permisos
 27,formalizado,LeyesEcuador/LOSEP/Licencias.lean,"Maternidad, paternidad, adopción e hijos hospitalizados iguales al Art. 152 del Código del Trabajo"
 28,formalizado,LeyesEcuador/LOSEP/Licencias.lean,"Cuidado de hijos: doce meses, dentro de los quince del Art. 152.1 del Código"
@@ -149,7 +149,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 111,sin_regla,,Remite a las normas presupuestarias
 112,sin_regla,,Remuneración variable según indicadores del Ministerio
 113,sin_regla,,Bonificación geográfica según norma técnica
-114,pendiente,,
+114,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Recargos comparados con el Art. 55 del Código del Trabajo (I-907)
 115,sin_regla,,Compensación según resolución del Ministerio
 116,pendiente,,
 117,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
