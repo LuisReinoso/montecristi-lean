@@ -91,3 +91,4 @@ import LeyesEcuador.LOGJCC.InformacionYDatos
 import LeyesEcuador.LOGJCC.Incumplimiento
 import LeyesEcuador.LOGJCC.AccionExtraordinaria
 import LeyesEcuador.LOGJCC.ControlAbstracto
+import LeyesEcuador.LOGJCC.CorteConstitucional
