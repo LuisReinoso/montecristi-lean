@@ -5,8 +5,7 @@ import LeyesEcuador.Basico
 
 Autor: Daniel Sánchez
 
-Matrimonio según el Art. 67, leído con el criterio de la Corte Constitucional (I-254), y
-adopción según el Art. 68.
+Matrimonio según el Art. 67 con el criterio de la Corte (I-254) y adopción según el Art. 68.
 La duración mínima de la unión de hecho la fija la ley y no se codifica aquí (I-47).
 -/
 
