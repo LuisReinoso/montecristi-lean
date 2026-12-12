@@ -31,9 +31,9 @@ articulo,estado,archivo,nota
 30,sin_regla,,definición o declaración general; sin regla computable
 31,sin_regla,,definición o declaración general; sin regla computable
 32,sin_regla,,definición o declaración general; sin regla computable
-33,pendiente,,
-34,pendiente,,
-35,pendiente,,
+33,formalizado,LeyesEcuador/CodigoCivil/Plazos.lean,
+34,formalizado,LeyesEcuador/CodigoCivil/Plazos.lean,
+35,formalizado,LeyesEcuador/CodigoCivil/Plazos.lean,
 36,sin_regla,,definición o declaración general; sin regla computable
 innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla computable
 37,sin_regla,,definición o declaración general; sin regla computable
