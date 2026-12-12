@@ -6,22 +6,22 @@ articulo,estado,archivo,nota
 4.1,sin_regla,,Protección del denunciante; la licencia dura lo que estime la autoridad
 innumerado-tras-4.1-1,sin_regla,,Deber de protección judicial y administrativa
 innumerado-tras-4.1-2,pendiente,,
-5,pendiente,,
+5,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,Requisitos; literal h igual al Art. 228 de la Constitución (I-901)
 6,pendiente,,
 7,pendiente,,
 8,pendiente,,
-9,pendiente,,
+9,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 10,pendiente,,
 11,pendiente,,
 12,pendiente,,
 13,pendiente,,
-14,pendiente,,
-15,pendiente,,
-16,pendiente,,
-17,pendiente,,
-18,pendiente,,
+14,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,I-902
+15,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+16,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,I-903
+17,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+18,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 19,sin_regla,,Señalamiento de domicilio
-20,pendiente,,
+20,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 21,pendiente,,
 22,sin_regla,,Lista de deberes
 23,pendiente,,
@@ -121,7 +121,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 83,pendiente,,
 84,sin_regla,,Remite a las leyes de carrera docente
 85,sin_regla,,Libre remoción; no es sanción
-86,pendiente,,
+86,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 87,sin_regla,,Amparo de la carrera
 88,sin_regla,,Pérdida de la carrera por cesación
 89,pendiente,,
