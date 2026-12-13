@@ -87,3 +87,4 @@ import LeyesEcuador.RegimenTributario.Iva
 import LeyesEcuador.RegimenTributario.RentaPersonas
 import LeyesEcuador.RegimenTributario.Exenciones
 import LeyesEcuador.RegimenTributario.Deducciones
+import LeyesEcuador.RegimenTributario.Ice

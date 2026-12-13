@@ -158,11 +158,11 @@ innumerado-tras-75-1,sin_regla,,No sujeción al ICE de adquisiciones del sector 
 79,sin_regla,,Sujeto activo del ICE
 80,sin_regla,,Sujetos pasivos del ICE
 81,sin_regla,,Facturación del ICE
-82,pendiente,,
-innumerado-tras-82-1,pendiente,,
-83,pendiente,,
+82,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,"Tarifas de vehículos con descuento por seguridad, cigarrillos, bebidas azucaradas y fundas"
+innumerado-tras-82-1,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Un decreto solo puede bajar la tarifa del ICE
+83,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Mes de declaración; difiere del IVA con crédito de un mes exacto
 84,sin_regla,,Liquidación del ICE
-85,pendiente,,
+85,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Pago en el plazo de la declaración
 86,sin_regla,,ICE en importaciones
 87,sin_regla,,Control del ICE por el SRI
 88,sin_regla,,Sanciones del ICE: remite al ordenamiento
@@ -170,11 +170,11 @@ innumerado-tras-82-1,pendiente,,
 innumerado-tras-89-1,sin_regla,,Facultad determinadora sobre el ICE
 innumerado-tras-89-2,sin_regla,,Objeto del impuesto a las botellas plásticas
 innumerado-tras-89-3,sin_regla,,Hecho generador del impuesto a las botellas plásticas
-innumerado-tras-89-4,pendiente,,
+innumerado-tras-89-4,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Botellas plásticas: hasta dos centavos por unidad
 innumerado-tras-89-5,sin_regla,,Sujeto activo del impuesto a las botellas plásticas
 innumerado-tras-89-6,sin_regla,,Sujetos pasivos del impuesto a las botellas plásticas
-innumerado-tras-89-7,pendiente,,
-innumerado-tras-89-8,pendiente,,
+innumerado-tras-89-7,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Exención de lácteos y medicamentos
+innumerado-tras-89-8,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Liquidación por unidades y declaración en el mes subsiguiente
 innumerado-tras-89-9,sin_regla,,El impuesto a las botellas no es deducible
 innumerado-tras-89-10,sin_regla,,Facultad determinadora
 innumerado-tras-89-11,sin_regla,,Glosario
