@@ -2105,3 +2105,127 @@ UnionDeHecho.lean,43,codigo-civil,15,sí,no,1.0,223,223,sí,verificará que no s
 UnionDeHecho.lean,77,codigo-civil,23,sí,no,1.0,231,231,sí,en lo que concierne al cónyuge se aplicarán al conviviente que sobreviviere del mismo modo que los preceptos relacionado
 UnionDeHecho.lean,95,codigo-civil,19,sí,no,1.0,233,233,sí,el hijo que nace después de expirados los ciento ochenta días subsiguientes al matrimonio se reputa concebido en él
 UnionDeHecho.lean,96,codigo-civil,21,sí,no,1.0,233,233,sí,esta presunción se extenderá al conviviente en los casos de unión de hecho que reúna los requisitos previstos en este có
+CompaniasAdministracionYControl.lean,21,ley-companias,22,sí,no,1.0,13,13,sí,inscribirá su nombramiento con la razón de su aceptación en el registro mercantil dentro de los treinta días posteriores
+CompaniasAdministracionYControl.lean,27,ley-companias,33,sí,no,1.0,13,13,sí,con excepción de lo que se refiere a las compañías en nombre colectivo y en comandita simple no podrá exceder de cinco a
+CompaniasAdministracionYControl.lean,38,ley-companias,28,sí,no,1.0,14 457,14,sí,con multa de diez a doscientos sucres por cada día de retardo sin que la multa pueda exceder del monto fijado en el art
+CompaniasAdministracionYControl.lean,48,ley-companias,24,sí,no,1.0,134,134,sí,toda acción contra los gerentes o administradores prescribirá en el plazo de tres meses cuando se trate de solicitar la
+CompaniasAdministracionYControl.lean,53,ley-companias,19,sí,no,1.0,135,135,sí,en las compañías en las que el número de socios exceda de diez podrá designarse una comisión de vigilancia
+CompaniasAdministracionYControl.lean,54,ley-companias,12,sí,no,1.0,135,135,sí,la comisión de vigilancia estará integrada por tres miembros socios o no
+CompaniasAdministracionYControl.lean,65,ley-companias,38,sí,no,1.0,innumerado-tras-20-1,innumerado-tras-20-1,sí,todas las especies de compañías amparadas en esta ley al momento de la conformación de sus directorios cuando estos teng
+CompaniasAdministracionYControl.lean,100,ley-companias,28,sí,no,1.0,318,318,sí,cuyos activos excedan del monto que fije por resolución la superintendencia de compañías valores y seguros deberán conta
+CompaniasAdministracionYControl.lean,109,ley-companias,44,sí,no,1.0,321,321,sí,la contratación de los auditores externos se efectuará hasta noventa días antes de la fecha de cierre del ejercicio econ
+CompaniasAdministracionYControl.lean,121,ley-companias,20,sí,no,1.0,323,323,sí,por lo menos con cuarenta y cinco días de anticipación a la fecha en que éstos deban presentar su informe
+CompaniasAdministracionYControl.lean,122,ley-companias,8,sí,no,1.0,323,323,sí,con un mínimo de veinte días de anticipación
+CompaniasAdministracionYControl.lean,123,ley-companias,21,sí,no,1.0,323,323,sí,estará a disposición de los socios o accionistas por lo menos ocho días antes de la junta general que lo conocerá
+CompaniasAdministracionYControl.lean,138,ley-companias,18,sí,no,1.0,324,324,sí,por los socios o accionistas que representen por lo menos el diez por ciento del capital social pagado
+CompaniasAdministracionYControl.lean,140,ley-companias,10,sí,no,1.0,324,324,sí,hasta ocho días después de su presentación a la compañía
+CompaniasAdministracionYControl.lean,150,ley-companias,16,sí,no,1.0,449,449,sí,la contribución anual de cada compañía no excederá del uno por mil de sus activos reales
+CompaniasAdministracionYControl.lean,151,ley-companias,38,sí,no,1.0,449,449,sí,pagarán la mitad de la contribución las compañías en las que el cincuenta por ciento o más del capital estuviere represe
+CompaniasAdministracionYControl.lean,174,ley-companias,8,sí,no,1.0,449,449,sí,hasta el treinta de septiembre de cada año
+CompaniasAdministracionYControl.lean,175,ley-companias,35,sí,no,1.0,449,449,sí,las compañías que hubieren pagado por lo menos el cincuenta por ciento de la contribución podrán solicitar al superinten
+CompaniasAdministracionYControl.lean,189,ley-companias,29,sí,no,1.0,457,457,sí,las multas previstas en esta ley podrán imponerse hasta por un monto de doce salarios básicos unificados del trabajador
+CompaniasDisolucionYLiquidacion.lean,25,ley-companias,32,sí,no,1.0,359,359,sí,las sociedades se disuelven a de pleno derecho b por voluntad de los socios o accionistas c por decisión de la superinte
+CompaniasDisolucionYLiquidacion.lean,50,ley-companias,43,sí,no,1.0,360,360,sí,que en las compañías de responsabilidad limitada el número de socios excediere de quince y que transcurrido el plazo de
+CompaniasDisolucionYLiquidacion.lean,58,ley-companias,71,sí,no,1.0,360,360,sí,son causales de disolución de pleno derecho de las compañías las siguientes 1 el vencimiento del plazo de duración fijad
+CompaniasDisolucionYLiquidacion.lean,64,ley-companias,20,sí,no,1.0,360,360,sí,3 no elevar el capital social a los mínimos establecidos en esta ley dentro del plazo establecido por la superintendenci
+CompaniasDisolucionYLiquidacion.lean,65,ley-companias,21,sí,no,1.0,360,360,sí,5 la aprobación del plan de liquidación en los términos previstos en la ley para la liquidación simplificada de una comp
+CompaniasDisolucionYLiquidacion.lean,115,ley-companias,26,sí,no,1.0,20,20,sí,enviarán a ésta en el primer cuatrimestre de cada año o según lo establezcan los períodos de presentación aprobados por
+CompaniasDisolucionYLiquidacion.lean,123,ley-companias,18,sí,no,1.0,377,377,sí,incumplir por el lapso de dos años seguidos con lo dispuesto en el artículo 20 de esta ley
+CompaniasDisolucionYLiquidacion.lean,128,ley-companias,33,sí,no,1.0,innumerado-tras-317-57,innumerado-tras-317-57,sí,son causales de disolución de pleno derecho de las sociedades por acciones simplificadas las siguientes 1 incumplir por
+CompaniasDisolucionYLiquidacion.lean,149,ley-companias,16,sí,no,1.0,183.3,183.3,sí,cuando la sociedad registre pérdidas operacionales y disponga de reservas éstas serán llamadas a enjugarlas automáticame
+CompaniasDisolucionYLiquidacion.lean,150,ley-companias,21,sí,no,1.0,183.3,183.3,sí,las utilidades obtenidas en un ejercicio económico no podrán ser distribuidas mientras no se cubran las pérdidas operaci
+CompaniasDisolucionYLiquidacion.lean,179,ley-companias,32,sí,no,1.0,365 393,365,sí,en un término no mayor de treinta días contado a partir de la inscripción de la resolución de liquidación en el registro
+CompaniasDisolucionYLiquidacion.lean,182,ley-companias,14,sí,no,1.0,365 393,393,sí,en un término no mayor a treinta días desde la inscripción de su nombramiento
+CompaniasDisolucionYLiquidacion.lean,186,ley-companias,21,sí,no,1.0,380,362 374 380,sí,con el fin de que en el término de sesenta días presenten a la compañía los documentos que justifiquen sus acreencias
+CompaniasDisolucionYLiquidacion.lean,191,ley-companias,18,sí,no,1.0,366 394,366,sí,dispondrá de un término no mayor a sesenta días para calificarlas y hacerlas constar en un nuevo balance
+CompaniasDisolucionYLiquidacion.lean,192,ley-companias,14,sí,no,1.0,366 394,394,sí,el liquidador en un término no mayor a sesenta días elaborará un nuevo balance
+CompaniasDisolucionYLiquidacion.lean,200,ley-companias,26,sí,no,1.0,368,368,sí,extinguido el pasivo el representante legal a cargo de la liquidación en un plazo no mayor a sesenta días deberá elabora
+CompaniasDisolucionYLiquidacion.lean,206,ley-companias,45,sí,no,1.0,368,368,sí,se distribuirá o adjudicará el remanente en proporción a lo que a cada socio o accionista le corresponda de acuerdo con
+CompaniasDisolucionYLiquidacion.lean,222,ley-companias,22,sí,no,1.0,383,383,sí,dispondrá del término de cinco días contados a partir de dicha inscripción para actualizar el registro único de contribu
+CompaniasDisolucionYLiquidacion.lean,227,ley-companias,26,sí,no,1.0,404,404,sí,las cuotas no reclamadas dentro de los noventa días siguientes a la aprobación del balance final se depositarán a orden
+CompaniasDisolucionYLiquidacion.lean,236,ley-companias,57,sí,no,1.0,410,410,sí,si no hubiere terminado el trámite de disolución y liquidación en el lapso de nueve meses desde que se inscribió la reso
+CompaniasDisolucionYLiquidacion.lean,249,ley-companias,35,sí,no,1.0,414.1,414.1,sí,cualquiera que haya sido la causa de disolución la compañía puede reactivarse hasta antes de que se cancele su inscripci
+CompaniasDisolucionYLiquidacion.lean,261,ley-companias,33,sí,no,1.0,420 421,420,sí,la responsabilidad de los socios o de sus sucesores en derecho en las compañías prescribirá a los cinco años contados de
+CompaniasDisolucionYLiquidacion.lean,264,ley-companias,21,sí,no,1.0,420 421,421,sí,la prescripción de que trata el artículo anterior no tiene lugar en el caso de que la compañía termine por quiebra
+CompaniasJuntasGenerales.lean,25,ley-companias,30,sí,no,1.0,119,119,sí,las juntas generales serán convocadas por correo electrónico por lo menos con cinco días de anticipación al fijado para
+CompaniasJuntasGenerales.lean,30,ley-companias,30,sí,no,1.0,236,236,sí,las juntas generales serán convocadas por correo electrónico con cinco días de anticipación por lo menos al fijado para
+CompaniasJuntasGenerales.lean,32,ley-companias,26,sí,no,1.0,236,236,sí,en las sociedades que cotizan sus acciones en bolsa las juntas generales serán convocadas con al menos veintiún días de
+CompaniasJuntasGenerales.lean,39,ley-companias,31,sí,no,1.0,innumerado-tras-317-31,innumerado-tras-317-31,sí,las asambleas de accionistas serán convocadas por correo electrónico con cinco días de anticipación por lo menos al fija
+CompaniasJuntasGenerales.lean,63,ley-companias,15,sí,no,1.0,237,237,sí,no podrá demorarse más de treinta días de la fecha fijada para la primera reunión
+CompaniasJuntasGenerales.lean,69,ley-companias,24,sí,no,1.0,240,240,sí,no podrá demorar más de sesenta días contados a partir de la fecha fijada para la primera reunión ni modificar el objeto
+CompaniasJuntasGenerales.lean,75,ley-companias,35,sí,no,1.0,innumerado-tras-317-33,innumerado-tras-317-33,sí,la segunda reunión no podrá ser fijada para una fecha anterior a los diez 10 días hábiles siguientes a la primera reunió
+CompaniasJuntasGenerales.lean,88,ley-companias,13,sí,no,1.0,26 234,26,sí,el ejercicio económico de las compañías terminará cada treinta y uno de diciembre
+CompaniasJuntasGenerales.lean,89,ley-companias,28,sí,no,1.0,26 234,234,sí,las juntas generales ordinarias se reunirán por lo menos una vez al año dentro de los tres meses posteriores a la finali
+CompaniasJuntasGenerales.lean,108,ley-companias,41,sí,no,1.0,116,116,sí,la junta general no podrá considerarse válidamente constituida para deliberar en primera convocatoria si los concurrente
+CompaniasJuntasGenerales.lean,119,ley-companias,43,sí,no,1.0,237,237,sí,la junta general no podrá considerarse constituida para deliberar en primera convocatoria si no está representada por lo
+CompaniasJuntasGenerales.lean,131,ley-companias,23,sí,no,1.0,240,240,sí,habrá de concurrir a ella la mitad del capital pagado en segunda convocatoria bastará la representación de la tercera pa
+CompaniasJuntasGenerales.lean,133,ley-companias,8,sí,no,1.0,240,240,sí,se constituirá con el número de accionistas presentes
+CompaniasJuntasGenerales.lean,141,ley-companias,46,sí,no,1.0,innumerado-tras-317-35,innumerado-tras-317-35,sí,la asamblea se instalará en primera convocatoria con uno o varios accionistas que representen cuando menos la mitad del
+CompaniasJuntasGenerales.lean,153,ley-companias,5,sí,no,1.0,116 237,237,sí,por lo menos la mitad
+CompaniasJuntasGenerales.lean,176,ley-companias,33,sí,no,1.0,117 241,117,sí,salvo disposición en contrario de la ley o del contrato las resoluciones se tomarán por mayoría absoluta de los socios p
+CompaniasJuntasGenerales.lean,179,ley-companias,26,sí,no,1.0,117 241,241,sí,serán tomadas por mayoría de votos del capital pagado concurrente a la reunión los votos en blanco y las abstenciones se
+CompaniasJuntasGenerales.lean,197,ley-companias,50,sí,no,1.0,innumerado-tras-317-35,innumerado-tras-317-35,sí,las resoluciones se adoptarán con el voto favorable de uno o varios accionistas que representen cuando menos la mitad má
+CompaniasJuntasGenerales.lean,221,ley-companias,18,sí,no,1.0,120 213,213,sí,el o los accionistas que representen por lo menos el diez por ciento del capital social podrán pedir
+CompaniasJuntasGenerales.lean,223,ley-companias,10,sí,no,1.0,120 213,120 133 213 324,sí,por lo menos el diez por ciento del capital social
+CompaniasJuntasGenerales.lean,228,ley-companias,33,sí,no,1.0,212 213,213,sí,si el administrador rehusare hacer la convocatoria o no la hiciere dentro del plazo de quince días contados desde el rec
+CompaniasJuntasGenerales.lean,231,ley-companias,30,sí,no,1.0,212 213,212,sí,si dicha convocatoria no tuviere lugar en el plazo de quince días cualquier accionista podrá pedir a la superintendencia
+CompaniasJuntasGenerales.lean,243,ley-companias,38,sí,no,1.0,235,235,sí,los accionistas minoritarios que sean titulares de por lo menos el cinco por ciento del capital social podrán solicitar
+CompaniasJuntasGenerales.lean,246,ley-companias,16,sí,no,1.0,235,235,sí,dentro del plazo improrrogable de 72 horas desde que se realizó el llamamiento a junta general
+CompaniasJuntasGenerales.lean,247,ley-companias,15,sí,no,1.0,235,235,sí,no se podrá incluir más de cinco puntos adicionales a los convocados por junta general
+CompaniasJuntasGenerales.lean,272,ley-companias,37,sí,no,1.0,248,248,sí,hasta el tercer día anterior al previsto para la celebración de la junta los accionistas podrán solicitar de los adminis
+CompaniasJuntasGenerales.lean,279,ley-companias,21,sí,no,1.0,248,248,sí,no procederá la negación de la información cuando la solicitud esté constituida por lo menos con el 50 del capital pagad
+CompaniasJuntasGenerales.lean,285,ley-companias,13,sí,no,1.0,248,248,sí,podrá pedir que el conocimiento de ellos se difiera por hasta tres días
+CompaniasParticipacionesYAcciones.lean,19,ley-companias,17,sí,no,1.0,113,113,sí,es libremente transferible por acto entre vivos en beneficio de otro u otros socios de la compañía
+CompaniasParticipacionesYAcciones.lean,20,ley-companias,16,sí,no,1.0,113,113,sí,para la cesión de participaciones a terceras personas se requerirá el consentimiento unánime del capital social
+CompaniasParticipacionesYAcciones.lean,41,ley-companias,14,sí,no,1.0,160,160,sí,la compañía podrá aceptar suscripciones y emitir acciones hasta el monto de ese capital
+CompaniasParticipacionesYAcciones.lean,49,ley-companias,30,sí,no,1.0,181,181,sí,los accionistas tendrán derecho preferente en proporción a sus acciones para suscribir las que se emitan en cada caso de
+CompaniasParticipacionesYAcciones.lean,72,ley-companias,31,sí,no,1.0,181,181,sí,se ejercerá dentro de los treinta días siguientes a la publicación en el portal de la superintendencia de compañías valo
+CompaniasParticipacionesYAcciones.lean,75,ley-companias,33,sí,no,1.0,181,181,sí,deberán ser puestos a disposición de los accionistas que consten en el libro de acciones y accionistas dentro de los qui
+CompaniasParticipacionesYAcciones.lean,86,ley-companias,10,sí,no,1.0,192,192,sí,la mayoría de los accionistas concurrentes a la reunión respectiva
+CompaniasParticipacionesYAcciones.lean,87,ley-companias,9,sí,no,1.0,192,192,sí,consentimiento expreso del accionista cuyas acciones se pretenden readquirir
+CompaniasParticipacionesYAcciones.lean,88,ley-companias,10,sí,no,1.0,192,192,sí,no se efectuare con cargo al capital de la compañía
+CompaniasParticipacionesYAcciones.lean,89,ley-companias,6,sí,no,1.0,192,192,sí,que las acciones adquiridas estén liberadas
+CompaniasParticipacionesYAcciones.lean,115,ley-companias,16,sí,no,1.0,192,192,sí,las acciones deberán ser enajenadas en el plazo máximo de cinco años contado desde su adquisición
+CompaniasParticipacionesYAcciones.lean,121,ley-companias,23,sí,no,1.0,192,192,sí,las acciones que no hubieren sido readquiridas por la compañía conformarán el 100 del capital habilitado para ejercer lo
+CompaniasParticipacionesYAcciones.lean,129,ley-companias,14,sí,no,1.0,210,210,sí,las acciones con derecho a voto lo tendrán en proporción a su valor pagado
+CompaniasReservasYDividendos.lean,45,ley-companias,40,sí,no,1.0,109,109,sí,la compañía formará un fondo de reserva hasta que éste alcance por lo menos al veinte por ciento del capital social en c
+CompaniasReservasYDividendos.lean,52,ley-companias,42,sí,no,1.0,297,297,sí,de las utilidades liquidas que resulten de cada ejercicio se tomará un porcentaje no menor de un diez por ciento destina
+CompaniasReservasYDividendos.lean,55,ley-companias,21,sí,no,1.0,297,297,sí,en la misma forma debe ser reintegrado el fondo de reserva si éste después de constituido resultare disminuido por cualq
+CompaniasReservasYDividendos.lean,123,ley-companias,18,sí,no,1.0,innumerado-tras-317-68,innumerado-tras-317-68,sí,en las sociedades por acciones simplificadas la constitución de reserva legal en el documento constitutivo no es obligat
+CompaniasReservasYDividendos.lean,125,ley-companias,13,sí,no,1.0,innumerado-tras-317-68,innumerado-tras-317-68,sí,no obstante en dicha especie societaria la constitución de reserva legal es obligatoria
+CompaniasReservasYDividendos.lean,134,ley-companias,54,sí,no,1.0,297,297,sí,salvo resolución unánime del capital concurrente a la junta general de accionistas de los beneficios líquidos anuales qu
+CompaniasReservasYDividendos.lean,145,ley-companias,16,sí,no,1.0,297,297,sí,esta asignación se efectuará en proporción a su participación en el capital social de la sociedad
+CompaniasReservasYDividendos.lean,148,ley-companias,17,sí,no,1.0,297,297,sí,se registrará el valor que corresponda a cada accionista que no hubiere hecho uso de ese derecho
+CompaniasReservasYDividendos.lean,187,ley-companias,45,sí,no,1.0,297,297,sí,en las compañías emisoras cuyas acciones se encuentren inscritas en el catastro público del mercado de valores obligator
+CompaniasReservasYDividendos.lean,194,ley-companias,54,sí,no,1.0,297,297,sí,no podrán destinar más del 30 de las utilidades líquidas y realizadas que obtuvieren en el respectivo ejercicio económic
+CompaniasReservasYDividendos.lean,199,ley-companias,8,sí,no,1.0,297,297,sí,no podrán exceder del 50 del capital social
+CompaniasReservasYDividendos.lean,223,ley-companias,17,sí,no,1.0,208,208,sí,la distribución de las utilidades al accionista se hará en proporción al valor pagado de las acciones
+CompaniasReservasYDividendos.lean,238,ley-companias,39,sí,no,1.0,298,298,sí,dentro de los 90 días siguientes a la fecha en que la junta general acordó dicha distribución salvo pacto en contrario e
+CompaniasReservasYDividendos.lean,252,ley-companias,13,sí,no,1.0,298,298,sí,la acción para solicitar el pago de dividendos vencidos prescribe en cinco años
+CompaniasReservasYDividendos.lean,262,ley-companias,36,sí,no,1.0,innumerado-tras-317-69,innumerado-tras-317-69,sí,las sociedades por acciones simplificadas previa autorización unánime de los concurrentes a la asamblea de accionistas p
+CompaniasReservasYDividendos.lean,266,ley-companias,29,sí,no,1.0,innumerado-tras-317-69,innumerado-tras-317-69,sí,la sociedad no podrá volver a entregar al accionista anticipos adicionales o repartir dividendo alguno en su favor hasta
+CompaniasReservasYDividendos.lean,273,ley-companias,16,sí,no,1.0,innumerado-tras-317-69,innumerado-tras-317-69,sí,presentare pérdidas o utilidades menores que los anticipos entregados por concepto de utilidades a sus accionistas
+CompaniasSociosYCapital.lean,23,ley-companias,41,sí,no,1.0,2 59,2,sí,hay seis especies de sociedades mercantiles a saber la compañía en nombre colectivo la compañía en comandita simple y di
+CompaniasSociosYCapital.lean,54,ley-companias,9,sí,no,1.0,2,2,sí,estas seis especies de sociedades mercantiles constituyen personas jurídicas
+CompaniasSociosYCapital.lean,63,ley-companias,10,sí,no,1.0,1 36 59 92 143 301 308,1,sí,por contrato entre dos o más personas naturales o jurídicas
+CompaniasSociosYCapital.lean,64,ley-companias,10,sí,no,1.0,1 36 59 92 143 301 308,1,sí,por acto unilateral por una sola persona natural o jurídica
+CompaniasSociosYCapital.lean,66,ley-companias,26,sí,no,1.0,1 36 59 92 143 301 308,36,sí,la compañía en nombre colectivo se constituye por una persona natural o entre dos o más personas naturales que hacen el
+CompaniasSociosYCapital.lean,69,ley-companias,13,sí,no,1.0,1 36 59 92 143 301 308,92,sí,la compañía de responsabilidad limitada se puede constituir mediante contrato o acto unilateral
+CompaniasSociosYCapital.lean,71,ley-companias,14,sí,no,1.0,1 36 59 92 143 301 308,143,sí,la compañía anónima se podrá constituir a través de contrato o mediante acto unilateral
+CompaniasSociosYCapital.lean,74,ley-companias,19,sí,no,1.0,1 36 59 92 143 301 308,59,sí,se contrae entre uno o varios socios solidaria e ilimitadamente responsables y otro u otros simples suministradores de f
+CompaniasSociosYCapital.lean,86,ley-companias,17,sí,no,1.0,innumerado-tras-317-5,innumerado-tras-317-5,sí,la sociedad por acciones simplificada se creará mediante contrato o acto unilateral que conste en documento privado
+CompaniasSociosYCapital.lean,89,ley-companias,32,sí,no,1.0,95,95,sí,la compañía de responsabilidad limitada no podrá funcionar como tal si sus socios exceden del número de quince si excedi
+CompaniasSociosYCapital.lean,138,ley-companias,20,sí,no,1.0,43 61 102 147 307 311,43,sí,para la constitución de la compañía será necesario el pago de no menos del cincuenta por ciento del capital suscrito
+CompaniasSociosYCapital.lean,140,ley-companias,22,sí,no,1.0,43 61 102 147 307 311,102,sí,al constituirse la compañía el capital estará íntegramente suscrito y pagado por lo menos en el cincuenta por ciento de
+CompaniasSociosYCapital.lean,143,ley-companias,34,sí,no,1.0,43 61 102 147 307 311,147,sí,ninguna compañía anónima podrá constituirse sin que se halle suscrito totalmente su capital el cual deberá ser pagado en
+CompaniasSociosYCapital.lean,149,ley-companias,9,sí,no,1.0,43 61 102 147 307 311,61,sí,en la misma forma y con las mismas solemnidades
+CompaniasSociosYCapital.lean,162,ley-companias,24,sí,no,1.0,innumerado-tras-317-13,innumerado-tras-317-13,sí,la suscripción y el pago del capital en numerario podrán hacerse en condiciones proporciones y plazos distintos a los re
+CompaniasSociosYCapital.lean,208,ley-companias,24,sí,no,1.0,102,102,sí,el saldo del capital deberá integrarse en un plazo no mayor de doce meses a contarse desde la fecha de constitución de l
+CompaniasSociosYCapital.lean,214,ley-companias,17,sí,no,1.0,innumerado-tras-317-13,innumerado-tras-317-13,sí,no obstante en ningún caso el plazo para el pago de las acciones excederá de 24 meses
+CompaniasSociosYCapital.lean,227,ley-companias,19,sí,no,1.0,171,171,sí,el monto de las acciones preferidas no podrá exceder del cincuenta por ciento del capital suscrito de la compañía
+CompaniasSociosYCapital.lean,241,ley-companias,28,sí,no,1.0,175,175,sí,siempre que se haya pagado el cincuenta por ciento por lo menos del capital inicial o del aumento anterior la compañía p
+CompaniasSociosYCapital.lean,251,ley-companias,34,sí,no,1.0,175 181,175,sí,los accionistas que estuvieren en mora del pago de la suscripción anterior no podrán ejercer el derecho preferente previ
+CompaniasSociosYCapital.lean,263,ley-companias,18,sí,no,1.0,301,301,sí,la décima parte del capital social por lo menos debe ser aportada por los socios solidariamente responsables comanditado
+CompaniasSociosYCapital.lean,265,ley-companias,8,sí,no,1.0,301,59 301,sí,solamente las personas naturales podrán ser socios comanditados
+CompaniasSociosYCapital.lean,276,ley-companias,26,sí,no,1.0,innumerado-tras-317-15,innumerado-tras-317-15,sí,las acciones de una sociedad por acciones simplificada tendrán el valor nominal de un dólar o múltiplos de un dólar de l
+CompaniasSociosYCapital.lean,282,ley-companias,12,sí,no,1.0,innumerado-tras-317-15,innumerado-tras-317-15,sí,la sociedad por acciones simplificada no tendrá un requerimiento de capital mínimo

@@ -1,95 +1,95 @@
 articulo,estado,archivo,nota
 1,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,contrato entre dos o más o acto unilateral
 2,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,seis especies de compañías
-3,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-4,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-5,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+3,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+4,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+5,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 6,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-7,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+7,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 8,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 9,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 10,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-11,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-12,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+11,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+12,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 13,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,inscripción en 30 días y cargo de hasta 5 años
 14,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,multa por falta de inscripción con tope del Art. 457 (I-1222)
 15,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-16,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+16,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 17,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 17A,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 17B,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar; encabezado con letra que el comparador no reconoce"
 18,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-19,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+19,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 20,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,información anual en el primer cuatrimestre
 innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,mujeres en el directorio (I-1221)
 21,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-22,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+22,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 23,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-24,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+24,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 25,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 26,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,ejercicio al 31 de diciembre (I-1214)
 27,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-28,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-29,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+28,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+29,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 29.1,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-29.2,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-29.3,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+29.2,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+29.3,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 30,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 31,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-32,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-33,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-34,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-35,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+32,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+33,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+34,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
+35,pendiente,,disposiciones generales: sin leer; la clasificación automática no cuenta como revisión
 36,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,colectiva: una o más personas naturales
-37,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+37,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 38,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
 39,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
-40,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+40,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 41,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
-42,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+42,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 43,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,colectiva: pago del 50 % al constituir
-44,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
-45,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+44,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
+45,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 46,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
 47,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
 48,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
-49,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+49,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 50,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
 51,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
-52,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+52,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 53,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
-54,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+54,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 55,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
 56,pendiente,,"compañía en nombre colectivo: plazo, cifra o mayoría por formalizar"
-57,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
-58,sin_regla,,"compañía en nombre colectivo: regla cualitativa o remisión, sin plazo ni cifra"
+57,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
+58,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
 59,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,comandita simple: dos clases de socios (I-1201)
-60,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
+60,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
 61,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,comandita simple: forma de la colectiva (I-1203)
-62,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
+62,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
 63,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
-64,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
+64,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
 65,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
 66,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
-67,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-68,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-69,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-70,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
+67,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+68,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+69,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+70,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
 71,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
-72,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-73,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-74,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-75,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-76,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-77,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-78,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
+72,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+73,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+74,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+75,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+76,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+77,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+78,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
 79,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
-80,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-81,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
+80,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+81,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
 82,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
 83,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
-84,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
-85,sin_regla,,"comandita simple: regla cualitativa o remisión, sin plazo ni cifra"
+84,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
+85,pendiente,,comandita simple: sin leer; la clasificación automática no cuenta como revisión
 86,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
 87,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
 88,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
@@ -97,32 +97,32 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 90,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
 91,pendiente,,"comandita simple: plazo, cifra o mayoría por formalizar"
 92,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,limitada por contrato o acto unilateral
-93,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-94,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+93,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+94,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 95,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,limitada: máximo quince socios
-96,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+96,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 97,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-98,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-99,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-100,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+98,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+99,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+100,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 101,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 102,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,limitada: 50 % de cada participación y saldo en doce meses (I-1205)
-103,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-104,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-105,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-106,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-107,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-108,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-108.1,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+103,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+104,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+105,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+106,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+107,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+108,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+108.1,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 108.2,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 108.3,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-108.4,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+108.4,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 109,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,"limitada: 5 % anual hasta el 20 % del capital (I-1206, I-1207)"
-110,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-111,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+110,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+111,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 112,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 113,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,cesión a terceros con consentimiento unánime
-113.1,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+113.1,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 114,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 115,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 116,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: más de la mitad del capital en primera convocatoria (I-1215)
@@ -130,14 +130,14 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 118,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 119,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: convocatoria con cinco días (I-1213)
 120,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: 10 % para pedir junta
-121,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-122,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-123,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+121,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+122,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+123,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 124,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-125,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-126,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+125,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+126,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 127,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-128,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+128,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 129,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 130,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 131,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
@@ -145,104 +145,104 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 133,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 134,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,remoción prescribe en 3 meses (I-1223)
 135,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,comisión de vigilancia con más de 10 socios
-136,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+136,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 137,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 137.1,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 137.2,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 138,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-139,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+139,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
 140,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 141,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 142,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 143,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,anónima por contrato o acto unilateral
 144,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-145,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-146,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+145,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+146,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 146.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-146.2,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+146.2,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 147,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,anónima: suscripción total y pago de una cuarta parte
-148,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-149,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+148,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+149,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 150,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-151,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+151,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 152,derogado,,derogado; solo queda la nota de Lexis
 153,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-154,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-155,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+154,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+155,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 156,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 157,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 158,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 159,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 160,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,suscripción hasta el capital autorizado
-161,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+161,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 162,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 163,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-164,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-165,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+164,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+165,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 166,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 167,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-168,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-169,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-170,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+168,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+169,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+170,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 170.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 170.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 170.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-170.4,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+170.4,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 171,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,preferidas hasta el 50 % del capital suscrito
-172,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+172,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 173,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 174,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 175,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,aumento con el 50 % pagado; mora sin preferencia
 176,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-177,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-178,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-179,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+177,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+178,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+179,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 180,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 181,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,"preferencia proporcional, 30 días y 15 días hábiles (I-1225)"
-181.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+181.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 181.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-181.3,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-182,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+181.3,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+182,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 183,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-183.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-183.2,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+183.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+183.2,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 183.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,pérdidas sin cubrir impiden repartir utilidades (I-1218)
 184,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 185,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-186,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-187,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-188,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+186,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+187,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+188,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 189,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 190,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-190.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-191,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+190.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+191,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 192,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,readquisición de acciones propias y 5 años (I-1226)
 192.1,derogado,,derogado; solo queda la nota de Lexis
 193,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-194,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-195,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+194,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+195,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 196,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 197,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 198,derogado,,derogado; solo queda la nota de Lexis
 199,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 199.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 199.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-199.3,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-200,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+199.3,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+200,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 201,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-202,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+202,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 203,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-204,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+204,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 205,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-206,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+206,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 207,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 208,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,utilidades en proporción al valor pagado
-209,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+209,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 210,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,voto en proporción al valor pagado
 211,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 212,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,quince días para convocar si no se conoció el balance
 213,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: 10 % para pedir junta; quince días
-214,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+214,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 215,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 215.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 216,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
@@ -254,20 +254,20 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 216.6,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 216.7,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 217,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-218,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+218,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 219,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 220,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-221,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+221,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-221-1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 222,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 223,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 224,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-225,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-226,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+225,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+226,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 227,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-228,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+228,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 229,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-230,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+230,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 231,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 232,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 233,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
@@ -277,74 +277,74 @@ innumerado-tras-221-1,pendiente,,"compañía anónima: plazo, cifra o mayoría p
 237,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: mitad del capital pagado; segunda convocatoria en 30 días
 238,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 238.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-239,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+239,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 240,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"reformas: mitad, tercera parte y tercera convocatoria en 60 días"
 241,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: mayoría del capital pagado concurrente (I-1211)
-242,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+242,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 243,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 244,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-245,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+245,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 246,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 247,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 248,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,información hasta el tercer día; 50 % impide negarla; diferir tres días
 249,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-249.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+249.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 249.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 249.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-250,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-251,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-252,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-253,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-254,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-255,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+250,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+251,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+252,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+253,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+254,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+255,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 256,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-257,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-258,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+257,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+258,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 259,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-260,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+260,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 261,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 261.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 261.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-261.3,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-262,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+261.3,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+262,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 262.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 262.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 262.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-262.4,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+262.4,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 262.5,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 262.6,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-262.7,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+262.7,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 262.8,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 263,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 264,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 265,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-266,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+266,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 267,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-268,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+268,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 269,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-269.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-270,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-271,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-271.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+269.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+270,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+271,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+271.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 271.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 271.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 272,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 272.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 272.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 272.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.4,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-272.5,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-272.6,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-272.7,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+272.4,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+272.5,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+272.6,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+272.7,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 272.8,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 272.9,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 272.10,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 272.11,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.12,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-272.13,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+272.12,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+272.13,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 272.14,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 273,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-274,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+274,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 275,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 276,derogado,,derogado; solo queda la nota de Lexis
 277,derogado,,derogado; solo queda la nota de Lexis
@@ -358,228 +358,228 @@ innumerado-tras-221-1,pendiente,,"compañía anónima: plazo, cifra o mayoría p
 285,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 286,derogado,,derogado; solo queda la nota de Lexis
 287,derogado,,derogado; solo queda la nota de Lexis
-288,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+288,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 289,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-290,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+290,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 291,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 292,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-293,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-294,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-295,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-296,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+293,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+294,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+295,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+296,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 297,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,"anónima: reserva del 10 % hasta el 50 %, dividendo mínimo del 50 % y reglas de emisores (I-1206 a I-1208)"
 298,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,entrega en 90 días; prescripción en cinco años (I-1210)
-299,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+299,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 300,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 innumerado-tras-300-1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 301,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,comandita por acciones: décima parte de los comanditados
-302,sin_regla,,"comandita por acciones: regla cualitativa o remisión, sin plazo ni cifra"
-303,sin_regla,,"comandita por acciones: regla cualitativa o remisión, sin plazo ni cifra"
+302,pendiente,,comandita por acciones: sin leer; la clasificación automática no cuenta como revisión
+303,pendiente,,comandita por acciones: sin leer; la clasificación automática no cuenta como revisión
 304,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
 305,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
 306,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
 307,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
-308,sin_regla,,"economía mixta: regla cualitativa o remisión, sin plazo ni cifra"
-309,sin_regla,,"economía mixta: regla cualitativa o remisión, sin plazo ni cifra"
+308,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
+309,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
 310,pendiente,,"economía mixta: plazo, cifra o mayoría por formalizar"
-311,sin_regla,,"economía mixta: regla cualitativa o remisión, sin plazo ni cifra"
+311,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
 312,pendiente,,"economía mixta: plazo, cifra o mayoría por formalizar"
-313,sin_regla,,"economía mixta: regla cualitativa o remisión, sin plazo ni cifra"
-314,sin_regla,,"economía mixta: regla cualitativa o remisión, sin plazo ni cifra"
-315,sin_regla,,"economía mixta: regla cualitativa o remisión, sin plazo ni cifra"
-316,sin_regla,,"economía mixta: regla cualitativa o remisión, sin plazo ni cifra"
+313,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
+314,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
+315,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
+316,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
 317,pendiente,,"economía mixta: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-1,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-2,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-3,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-4,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-1,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-2,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-3,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-4,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-5,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,SAS por contrato o acto unilateral
-innumerado-tras-317-6,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-6,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-7,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-8,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-9,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-10,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-11,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-12,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-9,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-10,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-11,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-12,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-13,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,SAS: pago libre en 24 meses (I-1204)
 innumerado-tras-317-14,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-15,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,"SAS: valor nominal de un dólar, sin capital mínimo"
 innumerado-tras-317-16,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-17,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-18,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-17,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-18,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-19,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-20,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-21,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-22,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-23,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-24,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-25,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-26,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-27,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-22,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-23,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-24,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-25,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-26,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-27,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-28,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-29,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-29,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-30,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-31,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: convocatoria con cinco días
 innumerado-tras-317-32,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-33,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: segunda reunión entre 10 y 30 días hábiles
-innumerado-tras-317-34,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-34,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-35,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: quórum de la mitad y mitad más uno de los presentes (I-1212)
-innumerado-tras-317-36,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-36,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-37,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-38,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-39,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-40,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-41,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-41,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-42,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-43,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-43,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-44,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-45,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-46,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-47,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-46,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-47,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-48,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-49,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-49,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-50,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-51,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-52,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-53,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-54,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-55,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-51,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-52,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-53,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-54,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-55,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-56,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-57,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,SAS: disolución de pleno derecho por tres ejercicios sin informar (I-1219)
 innumerado-tras-317-58,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-59,derogado,,derogado; solo queda la nota de Lexis
-innumerado-tras-317-60,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-61,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-60,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-61,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-62,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-63,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-64,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-63,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-64,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-65,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-66,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-67,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-68,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: reserva legal no obligatoria (I-1209)
 innumerado-tras-317-69,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: anticipos con unanimidad y reposición
-innumerado-tras-317-70,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-71,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-70,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-71,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-72,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-73,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-74,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-75,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-75,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-76,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-77,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-78,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-79,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-317-77,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-78,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-79,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-317-80,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 318,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,auditoría externa sobre el monto fijado
-319,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
-320,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
+319,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
+320,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
 321,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,contratar auditores 90 días antes del cierre
-322,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
+322,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
 323,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,"plazos de 45, 20 y 8 días"
 324,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,10 % del capital pagado llama al auditor; 8 días
 325,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
 326,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
-327,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
+327,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
 328,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
-329,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-1,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-2,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-3,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
+329,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-1,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-2,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-3,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-329-4,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-5,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-6,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-329-6,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-329-7,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-8,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-9,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-10,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-11,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-12,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-13,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-14,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-15,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-16,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-329-17,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-329-12,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-13,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-14,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-15,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-16,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-329-17,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-329-18,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-19,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-20,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-21,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-329-21,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
 innumerado-tras-329-22,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
 innumerado-tras-329-23,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-24,sin_regla,,"sociedades BIC: regla cualitativa o remisión, sin plazo ni cifra"
-330,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-329-24,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
+330,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
 331,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 332,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 333,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 333.1,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 334,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 335,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-336,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-337,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-338,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-339,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-340,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-341,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
+336,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+337,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+338,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+339,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+340,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+341,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
 342,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-343,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-344,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-344.1,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
+343,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+344,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+344.1,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
 344.2,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 344.3,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 344.4,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-344.5,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-345,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
+344.5,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+345,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
 345.1,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-345.2,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-345.3,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-345.4,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
+345.2,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+345.3,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+345.4,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
 345.5,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-345.6,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-345.7,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-345.8,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-346,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-347,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
+345.6,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+345.7,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+345.8,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+346,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+347,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
 348,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-349,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-350,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-351,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-352,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-352-1,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-352-2,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-352-3,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-352-4,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-352-5,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-352-6,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-352-7,sin_regla,,"transformación, fusión y escisión: regla cualitativa o remisión, sin plazo ni cifra"
+349,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+350,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+351,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+352,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+innumerado-tras-352-1,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+innumerado-tras-352-2,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+innumerado-tras-352-3,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+innumerado-tras-352-4,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+innumerado-tras-352-5,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+innumerado-tras-352-6,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
+innumerado-tras-352-7,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
 innumerado-tras-352-8,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
 353,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
 354,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
 355,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
-356,sin_regla,,"intervención: regla cualitativa o remisión, sin plazo ni cifra"
+356,pendiente,,intervención: sin leer; la clasificación automática no cuenta como revisión
 357,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
-358,sin_regla,,"intervención: regla cualitativa o remisión, sin plazo ni cifra"
+358,pendiente,,intervención: sin leer; la clasificación automática no cuenta como revisión
 359,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cuatro causas de disolución
 360,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,causales de pleno derecho; seis meses con más de quince socios (I-1216)
-361,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+361,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 362,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-363,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+363,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 364,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 365,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance inicial en treinta días (I-1217)
 366,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sesenta días para calificar acreencias (I-1217)
 367,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 368,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance final en sesenta días; remanente proporcional
-369,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-370,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+369,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+370,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 371,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-372,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+372,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 373,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 374,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-375,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+375,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 376,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 377,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,disolución por dos años sin informar (I-1219)
-378,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+378,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 379,derogado,,derogado; solo queda la nota de Lexis
 380,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sesenta días para los acreedores (I-1217)
-381,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+381,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 382,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 382A,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 382B,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
@@ -587,11 +587,11 @@ innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, c
 382D,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 382E,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 383,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,RUC en cinco días
-384,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-385,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+384,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+385,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 386,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-387,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-388,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+387,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+388,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 389,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 390,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 391,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
@@ -599,60 +599,60 @@ innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, c
 393,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance inicial del liquidador en treinta días
 394,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,nuevo balance en sesenta días
 395,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-396,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+innumerado-tras-395-1,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+396,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 397,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-398,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-399,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-400,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-401,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-402,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+398,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+399,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+400,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+401,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+402,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 403,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 404,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cuotas no reclamadas en noventa días
-405,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+405,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 406,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-407,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-408,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-409,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+407,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+408,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+409,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 410,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cancelación tras nueve meses sin terminar
-411,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+411,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 412,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-413,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+413,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 414,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 414.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,reactivación antes de la cancelación
-414.2,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.3,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.4,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+414.2,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.3,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.4,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 414.5,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.6,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.7,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.8,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.9,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.10,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+414.6,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.7,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.8,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.9,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.10,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 414.11,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.12,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.13,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.14,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.15,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.16,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+414.12,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.13,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.14,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.15,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.16,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 414.17,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 414.18,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 414.19,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.20,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+414.20,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 414.21,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 414.22,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 414.23,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 414.24,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.25,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+414.25,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 414.26,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.27,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.28,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-414.29,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+414.27,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.28,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+414.29,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
 415,pendiente,,"compañías extranjeras: plazo, cifra o mayoría por formalizar"
-415.1,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra"
-416,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra"
+415.1,pendiente,,compañías extranjeras: sin leer; la clasificación automática no cuenta como revisión
+416,pendiente,,compañías extranjeras: sin leer; la clasificación automática no cuenta como revisión
 417,derogado,,derogado; solo queda la nota de Lexis
-418,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra"
+418,pendiente,,compañías extranjeras: sin leer; la clasificación automática no cuenta como revisión
 419,pendiente,,"compañías extranjeras: plazo, cifra o mayoría por formalizar"
 419A,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 419B,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
@@ -666,40 +666,40 @@ innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa 
 419J,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 420,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,responsabilidad de socios prescribe en cinco años (I-1220)
 421,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sin esa prescripción en la quiebra
-422,sin_regla,,"prescripción: regla cualitativa o remisión, sin plazo ni cifra"
+422,pendiente,,prescripción: sin leer; la clasificación automática no cuenta como revisión
 423,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
 424,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
 425,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
 426,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
 427,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
 428,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
-429,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
-429.1,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
-429.2,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
+429,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
+429.1,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
+429.2,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
 429.3,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.4,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
-429.5,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
-429.6,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
+429.4,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
+429.5,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
+429.6,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
 429.7,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.8,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
+429.8,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
 429.9,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
 429.10,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.11,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
-429.12,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
-429.13,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
+429.11,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
+429.12,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
+429.13,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
 429.14,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.15,sin_regla,,"holding y grupos empresariales: regla cualitativa o remisión, sin plazo ni cifra"
-430,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
-431,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+429.15,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
+430,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
+431,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 432,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 433,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 433-A,derogado,,"derogado por el R.O.-3S. 347, 2020; encabezado con letra"
-434,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
-435,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+434,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
+435,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 436,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-437,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
-438,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
-439,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+437,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
+438,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
+439,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 440,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 441,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 442,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
@@ -707,18 +707,18 @@ innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa 
 444,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 445,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 446,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-447,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
-448,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+447,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
+448,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 449,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,contribución hasta el uno por mil (I-1224)
 450,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-451,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+451,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 452,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-453,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+453,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 454,derogado,,derogado; solo queda la nota de Lexis
-455,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+455,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 456,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 457,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,multas hasta 12 salarios básicos
 innumerado-tras-457-1,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-458,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
-459,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+458,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
+459,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
 460,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
