@@ -132,7 +132,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 100,sin_regla,,principio o declaración general; sin regla computable
 101,sin_regla,,deberes formales y de terceros; sin plazo ni monto
 102,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
-103,pendiente,,"Reformado por la ley del r.o.-9s. 392, 19-x-2026; el consolidado de lexis aún no lo recoge"
+103,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,multa de 30 a 1.500 dólares y destitución por reincidencia; el R.O.-9S. 392 (19-X-2026) reformó otra parte
 104,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,aceptación tácita con el plazo del Art. 132 como dato
 105,sin_regla,,definición
 106,sin_regla,,formas de notificación; sin plazo ni monto
@@ -334,7 +334,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 301,pendiente,,
 302,pendiente,,
 303,sin_regla,,requisitos del escrito de queja
-304,pendiente,,
+304,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,multa de 40 a 400 dólares por queja infundada
 305,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,tres años desde el pago; interrupción por el reclamo
 306,sin_regla,,procedimiento contencioso sin plazo ni monto
 307,sin_regla,,procedimiento contencioso sin plazo ni monto
@@ -359,13 +359,13 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 326,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 327,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 328,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
-329,pendiente,,
-innumerado-tras-329-1,pendiente,,
+329,sin_regla,,sanción proporcional al tributo evadido; remite a las cuantías de cada infracción
+innumerado-tras-329-1,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,clausura de hasta tres meses (I-410)
 innumerado-tras-329-2,sin_regla,,penas accesorias sin plazo ni monto
 innumerado-tras-329-3,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 innumerado-tras-329-4,sin_regla,,penas accesorias sin plazo ni monto
 innumerado-tras-329-5,sin_regla,,penas accesorias sin plazo ni monto
-innumerado-tras-329-6,pendiente,,
+innumerado-tras-329-6,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,"suspensión de hasta treinta días, desde el mes siguiente, sin remuneración"
 innumerado-tras-329-7,sin_regla,,penas accesorias sin plazo ni monto
 innumerado-tras-329-8,sin_regla,,penas accesorias sin plazo ni monto
 330,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
@@ -404,7 +404,7 @@ innumerado-tras-358-1,derogado,,"Derogado por la disposición derogatoria décim
 360,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 361,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 362,sin_regla,,competencia para imponer sanciones; sin plazo ni monto
-363,pendiente,,
+363,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,cinco días de defensa
 364,sin_regla,,competencia para imponer sanciones; sin plazo ni monto
 365,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 366,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
