@@ -146,19 +146,19 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 141,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
 142,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
 143,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
-144,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+144,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 145,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
-146,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+146,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 147,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
 148,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
 149,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
-150,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-151,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+150,formalizado,LeyesEcuador/COGEP/Demanda.lean,
+151,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 152,sin_regla,,"contestación y reconvención: sin plazo, monto ni conteo que calcular"
 153,sin_regla,,"contestación y reconvención: sin plazo, monto ni conteo que calcular"
 154,sin_regla,,"contestación y reconvención: sin plazo, monto ni conteo que calcular"
 155,sin_regla,,"contestación y reconvención: sin plazo, monto ni conteo que calcular"
-156,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+156,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 157,sin_regla,,"contestación y reconvención: sin plazo, monto ni conteo que calcular"
 158,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
 159,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
@@ -170,7 +170,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 165,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
 166,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
 167,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
-168,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+168,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 169,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
 170,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
 171,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"

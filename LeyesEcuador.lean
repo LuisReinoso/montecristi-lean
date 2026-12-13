@@ -139,3 +139,4 @@ import LeyesEcuador.COGEP.EjecucionYRemate
 import LeyesEcuador.COGEP.Apremios
 import LeyesEcuador.COGEP.Concursal
 import LeyesEcuador.COGEP.Recusacion
+import LeyesEcuador.COGEP.Demanda
