@@ -20,13 +20,13 @@ articulo,estado,archivo,nota
 19,sin_regla,,"acumulación: sin plazo, monto ni conteo que calcular"
 20,sin_regla,,"acumulación: sin plazo, monto ni conteo que calcular"
 21,sin_regla,,"acumulación: sin plazo, monto ni conteo que calcular"
-22,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-23,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-24,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-25,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+22,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
+23,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
+24,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
+25,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
 26,sin_regla,,"excusa y recusación: sin plazo, monto ni conteo que calcular"
-27,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-28,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+27,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
+28,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
 29,sin_regla,,"excusa y recusación: sin plazo, monto ni conteo que calcular"
 30,sin_regla,,"sujetos del proceso, reglas generales: sin plazo, monto ni conteo que calcular"
 31,sin_regla,,"sujetos del proceso, reglas generales: sin plazo, monto ni conteo que calcular"
@@ -42,11 +42,11 @@ articulo,estado,archivo,nota
 41,sin_regla,,"procuración judicial: sin plazo, monto ni conteo que calcular"
 42,sin_regla,,"procuración judicial: sin plazo, monto ni conteo que calcular"
 43,sin_regla,,"procuración judicial: sin plazo, monto ni conteo que calcular"
-44,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+44,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
 45,sin_regla,,"procuración judicial: sin plazo, monto ni conteo que calcular"
 46,sin_regla,,"tercerías: sin plazo, monto ni conteo que calcular"
 47,sin_regla,,"tercerías: sin plazo, monto ni conteo que calcular"
-48,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+48,formalizado,LeyesEcuador/COGEP/Recusacion.lean,
 49,sin_regla,,"tercerías: sin plazo, monto ni conteo que calcular"
 50,sin_regla,,"tercerías: sin plazo, monto ni conteo que calcular"
 51,sin_regla,,"litis consorcio: sin plazo, monto ni conteo que calcular"
