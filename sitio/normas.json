@@ -47,6 +47,21 @@
     ]
   },
   {
+    "clave": "codigo-tributario",
+    "nombre": "Código Tributario",
+    "corto": "Código Tributario",
+    "detalle": "Codificación 2005-009, Registro Oficial Suplemento 38, 14 de junio de 2005, con sus reformas",
+    "carpeta": "CodigoTributario",
+    "norma_citas": "codigo-tributario",
+    "prefijos": [
+      "CTRIB"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-tributario.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

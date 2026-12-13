@@ -52,7 +52,11 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "codigo-tributario": ("CodigoTributario", "codigo-tributario-lexis-2025.pdf"),
 }
+# Saltos de numeración mayores que cinco: en el Código Tributario, el COGEP
+# derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015) sin dejar encabezados.
+max_gaps = {"codigo-tributario": 55}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
@@ -125,7 +129,10 @@ for norm, file_name in current_files.items():
         "articulos": split_articles(current, strict=True)
         if norm == "constitucion-2008"
         else {
-            key: to_words(body) for key, body in split_labor_articles(current).items()
+            key: to_words(body)
+            for key, body in split_labor_articles(
+                current, max_gaps.get(norm, 5)
+            ).items()
         },
     }
 
