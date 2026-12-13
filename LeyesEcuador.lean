@@ -149,3 +149,12 @@ import LeyesEcuador.LeyCompanias.CompaniasJuntasGenerales
 import LeyesEcuador.LeyCompanias.CompaniasDisolucionYLiquidacion
 import LeyesEcuador.LeyCompanias.CompaniasAdministracionYControl
 import LeyesEcuador.LeyCompanias.CompaniasParticipacionesYAcciones
+import LeyesEcuador.COGEP.Terminos
+import LeyesEcuador.COGEP.Recursos
+import LeyesEcuador.COGEP.TiposDeProceso
+import LeyesEcuador.COGEP.FormasDeConclusion
+import LeyesEcuador.COGEP.EjecucionYRemate
+import LeyesEcuador.COGEP.Apremios
+import LeyesEcuador.COGEP.Concursal
+import LeyesEcuador.COGEP.Recusacion
+import LeyesEcuador.COGEP.Demanda

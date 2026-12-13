@@ -2346,3 +2346,201 @@ CompaniasSociosYCapital.lean,263,ley-companias,18,sí,no,1.0,301,301,sí,la déc
 CompaniasSociosYCapital.lean,265,ley-companias,8,sí,no,1.0,301,59 301,sí,solamente las personas naturales podrán ser socios comanditados
 CompaniasSociosYCapital.lean,276,ley-companias,26,sí,no,1.0,innumerado-tras-317-15,innumerado-tras-317-15,sí,las acciones de una sociedad por acciones simplificada tendrán el valor nominal de un dólar o múltiplos de un dólar de l
 CompaniasSociosYCapital.lean,282,ley-companias,12,sí,no,1.0,innumerado-tras-317-15,innumerado-tras-317-15,sí,la sociedad por acciones simplificada no tendrá un requerimiento de capital mínimo
+Apremios.lean,21,cogep,20,sí,sí,1.0,127,127,sí,la o el juzgador en el término de cuarenta y ocho horas convocará audiencia en la que resolverá dicha solicitud
+Apremios.lean,25,cogep,8,sí,sí,1.0,130,130,sí,podrá impugnarse en el término de tres días
+Apremios.lean,28,cogep,42,sí,sí,1.0,133,133,sí,las providencias preventivas si no se propone la demanda en lo principal caducarán en el término de quince días de orden
+Apremios.lean,49,cogep,18,sí,sí,1.0,135 137,135,sí,la o el juzgador puede ordenar la aplicación de un apremio personal cuando la ley expresamente lo autorice
+Apremios.lean,62,cogep,61,sí,no,1.0,137,137,sí,en caso de que el alimentante incumpla el pago de dos o más pensiones alimenticias sean o no sucesivas la o el juzgador
+Apremios.lean,75,cogep,38,sí,no,1.0,137,137,sí,no cabe apremio personal en contra de las o los obligados subsidiarios ni garantes o en contra de personas discapacitada
+Apremios.lean,82,cogep,12,sí,no,1.0,137,137,sí,la o el juzgador dispondrá el apremio total hasta por treinta días
+Apremios.lean,82,cogep,22,sí,no,1.0,137,137,sí,en caso de reincidencia el apremio personal total se extenderá por sesenta días más y hasta un máximo de ciento ochenta
+Apremios.lean,102,cogep,58,sí,no,1.0,137,137,sí,el apremio personal parcial consistirá en la privación de la libertad entre las veintidós horas de cada día hasta las se
+Apremios.lean,140,cogep,19,sí,no,1.0,137,137,sí,si el alimentante no compareciere a la audiencia la o el juzgador aplicará el régimen de apremio personal total
+Apremios.lean,141,cogep,14,sí,no,1.0,137,137,sí,en caso de incumplimiento del compromiso de pago el juzgador dispondrá el apremio parcial
+Apremios.lean,142,cogep,24,sí,no,1.0,137,137,sí,en los casos de reincidencia en el incumplimiento del pago o incumplimiento del apremio personal parcial la o el juzgado
+Apremios.lean,156,cogep,33,sí,sí,1.0,139,139,sí,transcurra el término de treinta días desde la fecha en que se emitió la providencia y no se haya hecho efectiva dejando
+Apremios.lean,164,cogep,19,sí,sí,1.0,138,138,sí,podrán cesar si la o el obligado rinde garantía real o personal estimada suficiente por la o el juzgador
+Apremios.lean,165,cogep,17,sí,sí,1.0,138,138,sí,los demás apremios e inhabilidades sólo cesarán con la totalidad del pago adeudado y sus respectivos intereses
+Concursal.lean,21,cogep,12,sí,sí,1.0,415 419,415,sí,solventar sus acreencias en un plazo razonable no mayor a tres años
+Concursal.lean,22,cogep,13,sí,sí,1.0,415 419,419,sí,el tiempo de espera que solicita que no podrá exceder de tres años
+Concursal.lean,31,cogep,14,sí,sí,1.0,420,420,sí,dentro del término máximo de diez días desde la fecha de nombramiento y posesión
+Concursal.lean,35,cogep,57,sí,sí,1.0,420,420,sí,si del informe de la o del auditor aparece que había uno o más créditos cuyo vencimiento se produjo antes de la presenta
+Concursal.lean,47,cogep,17,sí,sí,1.0,420,420,sí,se realizará no antes de diez días ni después de veinte de la fecha de la convocatoria
+Concursal.lean,52,cogep,28,sí,sí,1.0,420,420,sí,las o los acreedores serán citados en persona o mediante tres boletas en sus domicilios o lugares de trabajo no estando
+Concursal.lean,60,cogep,14,sí,sí,1.0,425 426,425,sí,el término para deducir oposición será de diez días a partir de la citación
+Concursal.lean,61,cogep,16,sí,sí,1.0,425 426,426,sí,en el término de diez días a partir de la citación podrá oponerse pagando la deuda
+Concursal.lean,95,cogep,14,sí,sí,1.0,427,427,sí,se votará por porcentajes de las acreencias frente a la masa total del pasivo
+Concursal.lean,96,cogep,30,sí,sí,1.0,427,427,sí,si una mayoría de acreedores que representen más de la mitad de los créditos autoriza la espera solicitada las y los acr
+Concursal.lean,97,cogep,25,sí,sí,1.0,427,427,sí,si una o un solo acreedor representa más de la mitad de los créditos será necesario el voto de al menos otra u otro acre
+Concursal.lean,112,cogep,14,sí,sí,1.0,427,427,sí,si las o los acreedores hipotecarios o privilegiados votan perderán su preferencia o privilegio
+Concursal.lean,122,cogep,23,sí,sí,1.0,428,428,sí,dentro del término de diez días contados a partir de la notificación a las o los acreedores con lo resuelto en la junta
+Concursal.lean,123,cogep,20,sí,sí,1.0,428,428,sí,en el término de diez días se efectuará la audiencia en la que la o el juzgador resolverá el incidente
+Concursal.lean,127,cogep,26,sí,sí,1.0,428,428,sí,una espera con capitalización de intereses ordinarios con una duración máxima igual a la menor que asuman las o los acre
+Concursal.lean,139,cogep,26,sí,sí,1.0,430,430,sí,si los bienes alcanzan para pagar la totalidad de los créditos la o el juzgador declarará extinguida la obligación y reh
+Concursal.lean,141,cogep,24,sí,sí,1.0,430,430,sí,si este se encuentra en estado de abandono por más de diez años siempre que no se haya dado antes la declaración de frau
+Concursal.lean,154,cogep,28,sí,sí,1.0,432,432,sí,el 50 pasará a la masa común repartible entre acreedores y quedará el otro 50 para los gastos personales de la o del fal
+Concursal.lean,166,cogep,27,sí,sí,1.0,435,435,sí,quince días después de su posesión la o el síndico informará acerca del estado de los negocios de la o del fallido y de
+Demanda.lean,17,cogep,32,sí,sí,1.0,144,144,sí,en los procesos provenientes de arrendamiento la cuantía se determinará por el importe de la pensión de un año o por lo
+Demanda.lean,23,cogep,24,sí,sí,1.0,144,144,sí,en los procesos de alimentos se fijará la cuantía atendiendo al máximo de la pensión reclamada por la o el actor durante
+Demanda.lean,28,cogep,18,sí,sí,1.0,150,150,sí,para efectos de la fijación de la cuantía se considerará solo el monto de la mayor reclamación individual
+Demanda.lean,51,cogep,28,sí,sí,1.0,146,146,sí,presentada la demanda la o el juzgador en el término máximo de cinco días examinará si cumple los requisitos legales gen
+Demanda.lean,55,cogep,26,sí,no,1.0,146,146,sí,la o el juzgador dispondrá que la o el actor la complete o aclare en el término de cinco días determinando explícitament
+Demanda.lean,59,cogep,22,sí,no,1.0,146,146,sí,no se ordenará el archivo de la demanda si el actor aclaró o completó en el término legal previsto en este artículo
+Demanda.lean,71,cogep,40,sí,sí,1.0,151,151,sí,en el término de tres días de calificada la contestación se notificará con su contenido a la parte actora quien en el té
+Demanda.lean,73,cogep,36,sí,sí,1.0,151,151,sí,en materia de niñez y adolescencia en el término de un día de calificada la contestación se notificará con su contenido
+Demanda.lean,85,cogep,24,sí,no,1.0,151,151,sí,se le concederá un término de diez días para anunciar prueba nueva en materia de niñez y adolescencia ese término será d
+Demanda.lean,106,cogep,11,sí,sí,1.0,156,156,sí,en el mismo término previsto para la calificación de la demanda
+Demanda.lean,107,cogep,25,sí,sí,1.0,156,156,sí,ordenará que la contestación o la reconvención se aclaren o completen en el término de tres días con la advertencia de t
+Demanda.lean,120,cogep,12,sí,sí,1.0,168,168,sí,la audiencia se podrá suspender hasta por el término de quince días
+EjecucionYRemate.lean,23,cogep,6,sí,sí,1.0,363,363,sí,son títulos de ejecución los siguientes
+EjecucionYRemate.lean,54,cogep,24,sí,sí,1.0,366 372,372,sí,pagar o cumplir con la obligación en el término de cinco días bajo prevención que de no hacerlo se procederá a la ejecuc
+EjecucionYRemate.lean,56,cogep,8,sí,sí,1.0,366 372,366,sí,lo entregue en el término de cinco días
+EjecucionYRemate.lean,72,cogep,19,sí,no,1.0,373,373,sí,excepción de existencia de convenio arbitral para los casos del artículo 363 numerales 3 4 6 7 y 10
+EjecucionYRemate.lean,77,cogep,22,sí,sí,1.0,373,373,sí,la o el deudor únicamente podrá oponerse al mandamiento de ejecución dentro del término de cinco días señalados en el ar
+EjecucionYRemate.lean,78,cogep,32,sí,sí,1.0,373,373,sí,la causa que se invoque deberá estar debidamente justificada así como el hecho de haberse producido luego de la ejecutor
+EjecucionYRemate.lean,91,cogep,11,sí,sí,1.0,375 379,375,sí,deberá llevarse a cabo en el término máximo de quince días
+EjecucionYRemate.lean,92,cogep,19,sí,sí,1.0,375 379,379,sí,en el término de tres días o en la audiencia de ejecución la o el notificado podrá oponerse fundadamente
+EjecucionYRemate.lean,96,cogep,20,sí,sí,1.0,393,393,sí,por una sola vez un nuevo día y hora para llevarla a cabo en un término máximo de diez días
+EjecucionYRemate.lean,104,cogep,9,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,del dinero de propiedad de la o del deudor
+EjecucionYRemate.lean,106,cogep,11,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los bienes hipotecados prendados o gravados con otra garantía real
+EjecucionYRemate.lean,108,cogep,10,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los bienes sobre los cuales se dictó providencia preventiva
+EjecucionYRemate.lean,110,cogep,10,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los demás bienes que señale la o el acreedor
+EjecucionYRemate.lean,114,cogep,8,sí,sí,1.0,377,377,sí,el embargo se practicará en el siguiente orden
+EjecucionYRemate.lean,146,cogep,30,sí,sí,1.0,390,390,sí,hasta antes del cierre del remate puede la o el ejecutado liberar los bienes consignando el valor que corresponda a la d
+EjecucionYRemate.lean,153,cogep,35,sí,sí,1.0,399,399,sí,el aviso del remate deberá ser publicado en la plataforma única de la página web del consejo de la judicatura con el tér
+EjecucionYRemate.lean,159,cogep,41,sí,sí,1.0,399,399,sí,en el remate en línea las o los postores deberán entregar mediante depósito bancario o transferencia bancaria electrónic
+EjecucionYRemate.lean,175,cogep,34,sí,sí,1.0,404,404,sí,la o el acreedor puede hacer postura con la misma libertad que cualquier otra persona y si no hay tercerías coadyuvantes
+EjecucionYRemate.lean,177,cogep,30,sí,sí,1.0,404,404,sí,las o los trabajadores pueden hacer postura con la misma libertad que cualquier otra persona e imputarla al valor de su
+EjecucionYRemate.lean,179,cogep,28,sí,sí,1.0,404,404,sí,si el avalúo de los bienes embargados es superior al valor del crédito materia de la ejecución consignará el 10 de lo qu
+EjecucionYRemate.lean,213,cogep,39,sí,no,1.0,400,400,sí,las posturas presentadas para primer y segundo señalamiento no podrán ser inferiores al 100 del avalúo pericial efectuad
+EjecucionYRemate.lean,243,cogep,44,sí,sí,1.0,401,401,sí,en el remate de bienes inmuebles no se admitirán posturas en que se fije plazos que excedan de cinco años contados desde
+EjecucionYRemate.lean,245,cogep,34,sí,sí,1.0,401,401,sí,en el remate de bienes muebles todo pago se hará al contado sin que puedan admitirse ofertas a plazo a menos que la o el
+EjecucionYRemate.lean,260,cogep,17,sí,sí,1.0,402,402,sí,se notificará dentro de las cuarenta y ocho horas siguientes al de la realización de la audiencia
+EjecucionYRemate.lean,261,cogep,27,sí,sí,1.0,402,402,sí,la corte provincial fallará en el término de quince días sin ninguna tramitación por el mérito del proceso y de su fallo
+EjecucionYRemate.lean,270,cogep,26,sí,sí,1.0,407 408,407,sí,dentro del término de diez días de ejecutoriado el auto de calificación de posturas a la o al postor preferente consigna
+EjecucionYRemate.lean,272,cogep,15,sí,sí,1.0,407 408,408,sí,para que consigne en el término de diez días la cantidad ofrecida y así sucesivamente
+EjecucionYRemate.lean,276,cogep,35,sí,sí,1.0,409,409,sí,se llama quiebra del remate la diferencia entre el precio aceptado por la o el postor cuya oferta se declaró preferente
+EjecucionYRemate.lean,282,cogep,32,sí,sí,1.0,408,408,sí,pagará las costas y la quiebra del remate ocasionadas por la falta de pago con la cantidad que haya consignado al tiempo
+EjecucionYRemate.lean,301,cogep,47,sí,sí,1.0,412,412,sí,de la cantidad que se consigne por el precio de la cosa rematada se pagará a la o al acreedor inmediatamente los valores
+EjecucionYRemate.lean,330,cogep,14,sí,sí,1.0,413,413,sí,serán apelables exclusivamente el auto de calificación de postura y el auto de adjudicación
+FormasDeConclusion.lean,18,cogep,13,sí,sí,1.0,236,236,sí,la parte actora podrá retirar su demanda antes que esta haya sido citada
+FormasDeConclusion.lean,18,cogep,12,sí,no,1.0,236,236,sí,la misma demanda podrá ser retirada hasta un máximo de dos ocasiones
+FormasDeConclusion.lean,30,cogep,27,sí,sí,1.0,237 239,237,sí,en cualquier estado del proceso antes de la sentencia de primera instancia la parte actora podrá desistir de su pretensi
+FormasDeConclusion.lean,34,cogep,8,sí,sí,1.0,237 239,239,sí,el consentimiento de la parte contraria para admitirlo
+FormasDeConclusion.lean,40,cogep,8,sí,sí,1.0,240,240,sí,quienes no pueden comprometer la causa en arbitraje
+FormasDeConclusion.lean,42,cogep,8,sí,sí,1.0,240,240,sí,quienes sean actores en los procesos de alimentos
+FormasDeConclusion.lean,52,cogep,21,sí,sí,1.0,238,238,sí,la firmeza de la providencia impugnada salvo que la contraparte también haya recurrido en cuyo caso requerirá que ella t
+FormasDeConclusion.lean,60,cogep,32,sí,sí,1.0,243,243,sí,para que el estado y sus instituciones puedan allanarse será requisito que la o el procurador general del estado lo auto
+FormasDeConclusion.lean,68,cogep,24,sí,no,1.0,245 246,245,sí,hayan cesado en su prosecución durante el plazo de seis meses contados desde el día siguiente de la notificación de la ú
+FormasDeConclusion.lean,70,cogep,11,sí,no,1.0,245 246,245,sí,este plazo se contará conforme al artículo 33 del código civil
+FormasDeConclusion.lean,70,cogep,19,sí,sí,1.0,245 246,246,sí,el término para el abandono contará desde el día siguiente de la última notificación de la última providencia dictada
+FormasDeConclusion.lean,106,cogep,8,sí,sí,1.0,247,247,sí,no cabe el abandono en los siguientes casos
+FormasDeConclusion.lean,111,cogep,26,sí,no,1.0,245 248,245,sí,no se podrá declarar el abandono transcurrido el plazo fijado en el inciso anterior cuando se encuentre pendiente el des
+FormasDeConclusion.lean,113,cogep,36,sí,no,1.0,245 248,248,sí,el abandono no podrá ser declarado por la o el juzgador ni de oficio ni a solicitud de parte luego que se haya realizado
+FormasDeConclusion.lean,142,cogep,10,sí,no,1.0,249,249,sí,se extinguirá el derecho y no podrá interponerse nueva demanda
+FormasDeConclusion.lean,144,cogep,15,sí,sí,1.0,249,249,sí,se tendrá por desistida la apelación o dicho recurso y por firme la resolución recurrida
+FormasDeConclusion.lean,149,cogep,56,sí,no,1.0,249,249,sí,si se declara el abandono por primera vez en primera instancia el demandante podrá presentar una nueva demanda sobre las
+FormasDeConclusion.lean,170,cogep,22,sí,sí,1.0,325,325,sí,la declaración de abandono termina el proceso en favor del sujeto activo del tributo y queda firme el acto o resolución
+Recursos.lean,18,cogep,14,sí,sí,1.0,251,251,sí,se prevén los siguientes recursos aclaración reforma ampliación revocatoria apelación casación y de hecho
+Recursos.lean,42,cogep,21,sí,sí,1.0,252,252,sí,es improcedente interponer en el mismo acto procesal recursos horizontales y verticales sucesivos excepto en el caso de
+Recursos.lean,53,cogep,13,sí,sí,1.0,251,251,sí,concedido o negado cualquier recurso no se lo podrá interponer por segunda vez
+Recursos.lean,68,cogep,14,sí,sí,1.0,255,255,sí,se formulará por escrito dentro del término de tres días siguientes a su notificación
+Recursos.lean,72,cogep,25,sí,sí,1.0,255,255,sí,a la contraparte por el término de cuarenta y ocho horas vencido este término y dentro de las veinticuatro horas siguien
+Recursos.lean,79,cogep,32,sí,sí,1.0,255,255,sí,si se ha solicitado la aclaración o ampliación de la sentencia o auto definitivo los términos para interponer los recurs
+Recursos.lean,92,cogep,22,sí,no,1.0,257,257,sí,se presentará por escrito dentro del término de diez días contados a partir de la notificación de la sentencia o auto es
+Recursos.lean,93,cogep,13,sí,no,1.0,257,257,sí,en materia de la niñez y adolescencia el término será de cinco días
+Recursos.lean,99,cogep,32,sí,sí,1.0,258,258,sí,con la fundamentación se notificará a la contraparte para que la conteste en el término de diez días en materia de niñez
+Recursos.lean,106,cogep,14,sí,sí,1.0,260,260,sí,recibido el expediente el tribunal convocará a audiencia en el término de quince días
+Recursos.lean,107,cogep,16,sí,sí,1.0,260,260,sí,en materia de niñez y adolescencia la audiencia se convocará en el término de diez días
+Recursos.lean,114,cogep,20,sí,sí,1.0,79,79,sí,para la interposición de recursos los términos se contarán a partir de la notificación de la sentencia o auto escrito
+Recursos.lean,151,cogep,13,sí,sí,1.0,261,261,sí,sin efecto suspensivo es decir se cumple lo ordenado en la resolución impugnada
+Recursos.lean,153,cogep,13,sí,sí,1.0,261,261,sí,con efecto suspensivo es decir no se continúa con la sustanciación del proceso
+Recursos.lean,155,cogep,14,sí,sí,1.0,261,261,sí,con efecto diferido es decir que se continúa con la tramitación de la causa
+Recursos.lean,169,cogep,11,sí,sí,1.0,261 262,262,sí,sin efecto suspensivo únicamente en los casos previstos en la ley
+Recursos.lean,170,cogep,21,sí,sí,1.0,261 262,262,sí,con efecto suspensivo cuando se trate de sentencias y de autos interlocutorios que pongan fin al proceso haciendo imposi
+Recursos.lean,171,cogep,33,sí,sí,1.0,261 262,262,sí,especialmente cuando se la interponga contra una resolución dictada dentro de la audiencia preliminar en la que se denie
+Recursos.lean,174,cogep,10,sí,sí,1.0,261 262,261,sí,por regla general la apelación se concederá con efecto suspensivo
+Recursos.lean,191,cogep,11,sí,sí,1.0,259,259,sí,a falta de expresión se entenderá que el efecto es suspensivo
+Recursos.lean,194,cogep,6,sí,sí,1.0,264,264,sí,se ejecutará la parte no impugnada
+Recursos.lean,203,cogep,30,sí,no,1.0,266,266,sí,se interpondrá de manera escrita dentro del término de treinta días posteriores a la ejecutoria del auto o sentencia o d
+Recursos.lean,208,cogep,35,sí,no,1.0,270,270,sí,en el término de quince días examinará exclusivamente que el recurso se lo haya presentado en el término legal y que la
+Recursos.lean,210,cogep,6,sí,sí,1.0,270,28 146 270 281 366 372,sí,en el término de cinco días
+Recursos.lean,232,cogep,12,sí,no,1.0,270 272,270,sí,el término de treinta días para que sea contestado de manera fundada
+Recursos.lean,233,cogep,6,sí,sí,1.0,270 272,105 196 272,sí,en el término de treinta días
+Recursos.lean,239,cogep,10,sí,sí,1.0,271,271,sí,en el término máximo de tres días desde su presentación
+Recursos.lean,240,cogep,40,sí,sí,1.0,271,271,sí,si la caución es consignada dentro del término de diez días posteriores a la notificación del auto de calificación del r
+Recursos.lean,253,cogep,38,sí,sí,1.0,271 274,274,sí,la admisión del recurso no impedirá que la sentencia o auto se cumpla salvo que el proceso verse sobre el estado civil d
+Recursos.lean,270,cogep,17,sí,sí,1.0,275,275,sí,la caución será devuelta por la o el juzgador de instancia si el recurso es aceptado totalmente
+Recursos.lean,272,cogep,25,sí,sí,1.0,275,275,sí,si el fallo rechaza el recurso totalmente la o el juzgador entregará el valor total de la caución a la parte perjudicada
+Recursos.lean,289,cogep,57,sí,sí,1.0,277,277,sí,el recurso solo podrá interponerse por la parte que haya recibido agravio en la sentencia o auto no podrá interponer el
+Recursos.lean,303,cogep,31,sí,sí,1.0,280,280,sí,dentro del término de tres días siguientes al de la notificación de la providencia denegatoria el recurrente podrá inter
+Recursos.lean,308,cogep,13,sí,sí,1.0,279,279,sí,cuando la ley niegue expresamente este recurso o los de apelación o casación
+Recursos.lean,309,cogep,17,sí,sí,1.0,279,279,sí,cuando el recurso de apelación o el mismo de hecho no se interpongan dentro del término legal
+Recursos.lean,310,cogep,20,sí,sí,1.0,279,279,sí,cuando concedido el recurso de apelación en el efecto no suspensivo se interponga el de hecho con respecto al suspensivo
+Recursos.lean,316,cogep,28,sí,sí,1.0,281,281,sí,recibido el recurso en el término de cinco días lo remitirá al tribunal competente para la tramitación del mismo excepto
+Recusacion.lean,19,cogep,17,sí,sí,1.0,22,22,sí,ser pariente hasta el cuarto grado de consanguinidad o segundo de afinidad de alguna de las partes
+Recusacion.lean,38,cogep,32,sí,no,1.0,23,23,sí,la o el juzgador deberá presentar su excusa en el término de 2 días ante la autoridad competente cuando se encuentre inc
+Recusacion.lean,43,cogep,52,sí,sí,1.0,24,24,sí,no se admitirá demanda de recusación contra la o el juzgador que conoce de esta tampoco se admitirá más de dos recusacio
+Recusacion.lean,57,cogep,10,sí,sí,1.0,25,25,sí,la recusación no suspenderá el progreso de la causa principal
+Recusacion.lean,57,cogep,11,sí,sí,1.0,25,25,sí,una vez citada la recusación se suspenderá la competencia del juez
+Recusacion.lean,58,cogep,22,sí,no,1.0,25,25,sí,salvo cuando se fundamente en el retardo injustificado en cuyo caso sólo se suspenderá la competencia cuando la recusaci
+Recusacion.lean,64,cogep,6,sí,no,1.0,25,25,sí,en el término de veinticuatro horas
+Recusacion.lean,67,cogep,35,sí,no,1.0,27,27,sí,presentada la demanda dentro del término de tres días la o el juzgador admitirá a trámite y dará traslado en el mismo té
+Recusacion.lean,72,cogep,18,sí,sí,1.0,28,28,sí,la audiencia se realizará en el término de cinco días y conforme las reglas previstas en este código
+Recusacion.lean,82,cogep,41,sí,no,1.0,28,28,sí,si la o el juzgador resuelve que la demanda de recusación tuvo por objeto retardar indebidamente el progreso de la litis
+Recusacion.lean,93,cogep,21,sí,sí,1.0,44,44,sí,contará con un plazo de quince días para nombrar nuevo procurador o procuradora este cambio no suspende los términos del
+Recusacion.lean,116,cogep,28,sí,sí,1.0,48,48,sí,en el caso de los procesos ordinarios la tercería se propondrá dentro del término de diez días después de la notificació
+Recusacion.lean,117,cogep,27,sí,sí,1.0,48,48,sí,en el caso de los procesos sumarios la tercería se propondrá dentro del término de cinco días antes de la fecha de reali
+Recusacion.lean,119,cogep,13,sí,sí,1.0,48,48,sí,esta se propondrá desde la convocatoria a audiencia de ejecución hasta su realización
+Recusacion.lean,120,cogep,12,sí,sí,1.0,48,48,sí,no serán admisibles las tercerías cuando exista resolución de adjudicación en firme
+Terminos.lean,25,cogep,11,sí,sí,1.0,78,78,sí,no correrán los términos en los días sábados domingos y feriados
+Terminos.lean,73,cogep,6,sí,sí,1.0,73 77,73,sí,los términos correrán en días hábiles
+Terminos.lean,73,cogep,36,sí,sí,1.0,73 77,77,sí,el término empieza a correr en forma común con respecto a todas las partes desde el día hábil siguiente a la última cita
+Terminos.lean,152,cogep,45,sí,sí,1.0,74,74,sí,si la ley no señala expresamente un término para dictar una determinada providencia estas se expedirán dentro del términ
+Terminos.lean,181,cogep,10,sí,sí,1.0,75 76,75,sí,los términos señalados en la ley son irrenunciables e improrrogables
+Terminos.lean,182,cogep,13,sí,sí,1.0,75 76,76,sí,las partes podrán reducir suspender o ampliar los términos judiciales de común acuerdo
+Terminos.lean,187,cogep,26,sí,sí,1.0,76,76,sí,si el término judicial es común la abreviación o la renuncia requerirá el consentimiento de todas las partes y la aproba
+Terminos.lean,197,cogep,9,sí,sí,1.0,76,76,sí,la suspensión no podrá durar más de ocho días
+Terminos.lean,200,cogep,32,sí,sí,1.0,76,76,sí,por fuerza mayor caso fortuito enfermedad grave o impedimento físico de alguna de las partes o de sí mismos o por calami
+Terminos.lean,214,cogep,14,sí,sí,1.0,65,65,sí,las providencias judiciales deberán notificarse dentro de las veinticuatro horas siguientes a su pronunciamiento
+Terminos.lean,268,cogep,30,sí,no,1.0,64,64,sí,interrumpir la prescripción si la demanda es citada dentro de los seis meses de presentada la interrupción de la prescri
+Terminos.lean,298,cogep,8,sí,sí,1.0,82,82,sí,que no podrá ser mayor a dos días
+Terminos.lean,299,cogep,7,sí,sí,1.0,82,82,sí,no podrá ser mayor a diez días
+Terminos.lean,305,cogep,22,sí,sí,1.0,82,82,sí,transcurrido el término indicado en cada caso sin que la audiencia se haya reanudado se dejará sin efecto y deberá reali
+Terminos.lean,316,cogep,17,sí,sí,1.0,83,83,sí,el contenido de la grabación oficial podrá ser objetado hasta veinticuatro horas después de realizada la audiencia
+Terminos.lean,321,cogep,16,sí,sí,1.0,93,93,sí,podrá suspender la audiencia por el término de hasta diez días para emitir su decisión oral
+Terminos.lean,322,cogep,13,sí,sí,1.0,93,93,sí,la resolución escrita motivada se notificará en el término de hasta diez días
+TiposDeProceso.lean,42,cogep,14,sí,sí,1.0,291,291,sí,la o el demandado tendrá treinta días para presentar su contestación a la demanda
+TiposDeProceso.lean,46,cogep,66,sí,no,1.0,333,333,sí,para contestar la demanda y la reconvención se tendrá un término de quince días a excepción de la materia de niñez y ado
+TiposDeProceso.lean,56,cogep,11,sí,no,1.0,351,351,sí,el demandado contestará la demanda en el término de quince días
+TiposDeProceso.lean,59,cogep,19,sí,sí,1.0,358,358,sí,concederá el término de quince días para el pago y mandará que se cite a la o al deudor
+TiposDeProceso.lean,80,cogep,18,sí,sí,1.0,291,291,sí,este término se contará desde que se practicó la última citación cuando las o los demandados son varios
+TiposDeProceso.lean,94,cogep,42,sí,sí,1.0,292,292,sí,en el término de tres días posteriores al vencimiento de los términos previstos en el artículo anterior la o el juzgador
+TiposDeProceso.lean,106,cogep,23,sí,sí,1.0,297,297,sí,la audiencia de juicio se realizará en el término máximo de treinta días contados a partir de la culminación de la audie
+TiposDeProceso.lean,117,cogep,24,sí,sí,1.0,291,291,sí,la o el juzgador en los tres días siguientes notificará y concederá a la o al actor el término de treinta días para cont
+TiposDeProceso.lean,125,cogep,24,sí,sí,1.0,293,293,sí,las partes por una sola vez y de mutuo acuerdo podrán diferir la audiencia y se fijará nuevo día y hora para su celebrac
+TiposDeProceso.lean,132,cogep,11,sí,sí,1.0,295,295,sí,se declarará sin lugar la demanda y se ordenará su archivo
+TiposDeProceso.lean,140,cogep,22,sí,sí,1.0,295,295,sí,dentro del término de seis días otorgando a la parte demandada el término de diez días para completar o reemplazar su co
+TiposDeProceso.lean,142,cogep,11,sí,sí,1.0,295,295,sí,se concederá un término de diez días para subsanar el defecto
+TiposDeProceso.lean,160,cogep,7,sí,sí,1.0,333 359,333,sí,no procede la reforma de la demanda
+TiposDeProceso.lean,160,cogep,6,sí,sí,1.0,333 359,333,sí,solo se admitirá la reconvención conexa
+TiposDeProceso.lean,161,cogep,13,sí,sí,1.0,333 359,359,sí,en este proceso no procede la reforma a la demanda ni la reconvención
+TiposDeProceso.lean,167,cogep,17,sí,sí,1.0,333,333,sí,se realizará en el término máximo de treinta días a partir de la contestación a la demanda
+TiposDeProceso.lean,169,cogep,18,sí,no,1.0,333,333,sí,la audiencia única se realizará en el término máximo de veinte días contados a partir de la citación
+TiposDeProceso.lean,191,cogep,24,sí,sí,1.0,333,333,sí,en materia tributaria en acción especial por clausura de establecimientos la audiencia única se realizará en el término
+TiposDeProceso.lean,198,cogep,24,sí,sí,1.0,335,335,sí,la o el juzgador convocará a audiencia en un término no menor a diez días ni mayor a veinte días siguientes a la citació
+TiposDeProceso.lean,203,cogep,14,sí,sí,1.0,336,336,sí,se entenderá que ha surgido una controversia que deberá sustanciarse por la vía sumaria
+TiposDeProceso.lean,204,cogep,18,sí,sí,1.0,336,336,sí,la o el juzgador concederá a las partes el término de quince días para que anuncien las pruebas
+TiposDeProceso.lean,211,cogep,13,sí,sí,1.0,351,351,sí,la o el juzgador calificará la demanda en el término de tres días
+TiposDeProceso.lean,233,cogep,53,sí,sí,1.0,352 354,352,sí,si la o el deudor dentro del respectivo término no cumple la obligación ni propone excepciones o si las excepciones prop
+TiposDeProceso.lean,236,cogep,6,sí,sí,1.0,352 354,354,sí,si se formula oposición debidamente fundamentada
+TiposDeProceso.lean,243,cogep,6,sí,sí,1.0,352,352,sí,no será susceptible de recurso alguno
+TiposDeProceso.lean,251,cogep,29,sí,sí,1.0,354,354,sí,deberá realizarse en el término máximo de veinte días contados a partir de la fecha en que concluyó el término para pres
+TiposDeProceso.lean,253,cogep,10,sí,sí,1.0,354,354,sí,de la sentencia cabrá apelación únicamente con efecto no suspensivo
+TiposDeProceso.lean,258,cogep,12,sí,sí,1.0,354,354,sí,no será admisible el recurso de casación para este tipo de procesos
+TiposDeProceso.lean,265,cogep,19,sí,sí,1.0,356,356,sí,cuyo monto no exceda de cincuenta salarios básicos unificados del trabajador en general que no conste en título ejecutiv
+TiposDeProceso.lean,270,cogep,9,sí,sí,1.0,356,356,sí,determinada de dinero líquida exigible y de plazo vencido
+TiposDeProceso.lean,277,cogep,24,sí,sí,1.0,357,357,sí,si la cantidad demandada no excede de los tres salarios básicos unificados del trabajador en general no se requerirá el
+TiposDeProceso.lean,325,cogep,46,sí,sí,1.0,358 359 361,358,sí,si la o el deudor no comparece dentro del término concedido para el efecto o si lo hace sin manifestar oposición el auto
+TiposDeProceso.lean,327,cogep,10,sí,sí,1.0,358 359 361,359,sí,formula excepciones la o el juzgador convocará a audiencia única
+TiposDeProceso.lean,338,cogep,28,sí,no,1.0,360,360,sí,desde que se cite el reclamo la deuda devengará el máximo interés convencional y de mora legalmente permitido salvo que
