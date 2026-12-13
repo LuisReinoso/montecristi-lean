@@ -35,7 +35,7 @@ site_dir = project_root / "sitio"
 lean_dir = project_root / "LeyesEcuador"
 citas_path = project_root / "data" / "verificacion-citas.csv"
 interpretations_path = project_root / "docs" / "interpretaciones.md"
-repo_url = "https://github.com/dsanchezp18/leyes-ecuador-lean"
+repo_url = "https://github.com/dsanchezp18/montecristi-lean"
 
 # Un teorema o una definición empieza al inicio de la línea; su docstring, si
 # lo tiene, es el bloque /-- ... -/ que lo precede inmediatamente.
