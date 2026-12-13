@@ -47,6 +47,21 @@
     ]
   },
   {
+    "clave": "comf",
+    "nombre": "Código Orgánico Monetario y Financiero, Libro I",
+    "corto": "Código Monetario",
+    "detalle": "Segundo Suplemento del Registro Oficial 332, 12 de septiembre de 2014, con sus reformas hasta el 13 de octubre de 2025",
+    "carpeta": "CodigoMonetario",
+    "norma_citas": "comf",
+    "prefijos": [
+      "COMF"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-comf.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
