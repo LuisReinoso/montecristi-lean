@@ -64,8 +64,8 @@ articulo,estado,archivo,nota
 61,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
 62,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
 63,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
-64,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-65,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+64,formalizado,LeyesEcuador/COGEP/Terminos.lean,
+65,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 66,sin_regla,,"notificación: sin plazo, monto ni conteo que calcular"
 67,sin_regla,,"notificación: sin plazo, monto ni conteo que calcular"
 68,sin_regla,,"notificación: sin plazo, monto ni conteo que calcular"
@@ -74,17 +74,17 @@ articulo,estado,archivo,nota
 70,sin_regla,,"comunicaciones de los órganos jurisdiccionales: sin plazo, monto ni conteo que calcular"
 71,sin_regla,,"comunicaciones de los órganos jurisdiccionales: sin plazo, monto ni conteo que calcular"
 72,sin_regla,,"comunicaciones de los órganos jurisdiccionales: sin plazo, monto ni conteo que calcular"
-73,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-74,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-75,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-76,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-77,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-78,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+73,formalizado,LeyesEcuador/COGEP/Terminos.lean,
+74,formalizado,LeyesEcuador/COGEP/Terminos.lean,
+75,formalizado,LeyesEcuador/COGEP/Terminos.lean,
+76,formalizado,LeyesEcuador/COGEP/Terminos.lean,
+77,formalizado,LeyesEcuador/COGEP/Terminos.lean,
+78,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 79,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 80,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 81,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
-82,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-83,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+82,formalizado,LeyesEcuador/COGEP/Terminos.lean,
+83,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 84,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 85,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 86,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
@@ -94,7 +94,7 @@ articulo,estado,archivo,nota
 90,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 91,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 92,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
-93,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+93,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 94,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 95,sin_regla,,contenido de la sentencia; el R.O.-8S. 347 (14-VIII-2026) agregó un inciso que este texto vigente no trae
 96,pendiente,,"tiene plazos, montos o conteos; sin formalizar"

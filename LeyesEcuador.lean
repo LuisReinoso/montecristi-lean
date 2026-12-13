@@ -102,3 +102,4 @@ import LeyesEcuador.LeySeguridadSocial.Aportes
 import LeyesEcuador.LeySeguridadSocial.Recaudacion
 import LeyesEcuador.LeySeguridadSocial.Organizacion
 import LeyesEcuador.LeySeguridadSocial.TrabajoHogar
+import LeyesEcuador.COGEP.Terminos
