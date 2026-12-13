@@ -21,16 +21,16 @@ articulo,estado,archivo,nota
 19,sin_regla,,indicación del precio sin criterio computable adicional al Art. 9
 20,sin_regla,,"opciones del consumidor ante vicios ocultos, sin cifra"
 21,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,comprobante adicional
-22,pendiente,,
+22,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorGarantias.lean,"reparación defectuosa: 90 y 30 días, garantía mayor (I-1303)"
 23,sin_regla,,"restitución del valor declarado e indemnización, sin cuantía"
-24,pendiente,,
+24,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorGarantias.lean,repuestos nuevos salvo pacto
 25,sin_regla,,repuestos por un período razonable que fija el INEN
-26,pendiente,,
+26,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorGarantias.lean,reposición por partes
 27,sin_regla,,deber de calidad y ética profesional
 28,sin_regla,,"responsabilidad solidaria, sin cuantía"
 29,sin_regla,,derecho de repetición del Estado
 30,sin_regla,,"resolución por mora, sin plazo"
-31,pendiente,,
+31,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorGarantias.lean,"prescripción de doce meses o la garantía mayor (I-1303, I-1304)"
 32,sin_regla,,deber de calidad de los servicios públicos domiciliarios
 33,pendiente,,
 34,pendiente,,
@@ -40,11 +40,11 @@ articulo,estado,archivo,nota
 38,pendiente,,
 39,pendiente,,
 40,pendiente,,
-41,pendiente,,
-42,pendiente,,
-43,pendiente,,
-44,pendiente,,
-45,pendiente,,
+41,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,"contrato de adhesión: fuente, términos de 3 y 5 días, aviso de 15 días, canal de terminación (I-1305, I-1306)"
+42,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,castellano y cláusulas agregadas
+43,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,cláusulas nulas
+44,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,"terminación anticipada con 15 días de aviso, sin multas"
+45,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorGarantias.lean,"devolución o cambio en 15 días de término, restitución en dinero (I-1305, I-1307)"
 46,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,"promociones, concursos y sorteos"
 47,pendiente,,
 48,pendiente,,
