@@ -11,8 +11,8 @@ articulo,estado,archivo,nota
 10,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 11,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
 12,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-13,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-14,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
+13,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,inscripción en 30 días y cargo de hasta 5 años
+14,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,multa por falta de inscripción con tope del Art. 457 (I-1222)
 15,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 16,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
 17,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
@@ -21,7 +21,7 @@ articulo,estado,archivo,nota
 18,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 19,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
 20,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,información anual en el primer cuatrimestre
-innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
+innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,mujeres en el directorio (I-1221)
 21,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 22,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
 23,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
@@ -143,8 +143,8 @@ innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayorí
 131,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 132,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 133,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-134,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-135,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
+134,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,remoción prescribe en 3 meses (I-1223)
+135,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,comisión de vigilancia con más de 10 socios
 136,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 137,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 137.1,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
@@ -469,13 +469,13 @@ innumerado-tras-317-77,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo
 innumerado-tras-317-78,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-79,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-80,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-318,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
+318,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,auditoría externa sobre el monto fijado
 319,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
 320,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
-321,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
+321,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,contratar auditores 90 días antes del cierre
 322,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
-323,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
-324,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
+323,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,"plazos de 45, 20 y 8 días"
+324,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,10 % del capital pagado llama al auditor; 8 días
 325,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
 326,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
 327,sin_regla,,"auditoría externa: regla cualitativa o remisión, sin plazo ni cifra"
@@ -709,7 +709,7 @@ innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa 
 446,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 447,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
 448,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
-449,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
+449,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,contribución hasta el uno por mil (I-1224)
 450,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 451,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
 452,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
@@ -717,7 +717,7 @@ innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa 
 454,derogado,,derogado; solo queda la nota de Lexis
 455,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
 456,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-457,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
+457,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,multas hasta 12 salarios básicos
 innumerado-tras-457-1,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
 458,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
 459,sin_regla,,"Superintendencia: regla cualitativa o remisión, sin plazo ni cifra"
