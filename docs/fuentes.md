@@ -339,3 +339,6 @@ Notas sobre artículos formalizados:
 - **Art. 164, literal b.** Lo sustituyó la reforma del R.O.-2S. 88, 24-VII-2025 (copia en
   <https://www.asambleanacional.gob.ec/es/system/files/ro_15.pdf>). Desde la página 3 esa edición
   no tiene una capa de texto legible; se leyó con OCR en español y la cita está palabra por palabra.
+- **Arts. 95 y 99.** Reformados por la misma ley de 2025. Las citas de `Candidaturas.lean` (residencia
+  de dos años, paridad de las listas, encabezamiento por mujeres, jóvenes y binomios) están en el OCR
+  de esa edición.

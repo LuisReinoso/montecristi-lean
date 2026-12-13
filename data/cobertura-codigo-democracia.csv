@@ -1,7 +1,7 @@
 articulo,estado,archivo,nota
 1,sin_regla,,declaración de principios o del objeto de la ley
 2,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
-3,pendiente,,
+3,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,"Cuota de jóvenes del 25 %, igual al Art. 99; el resto es declarativo"
 4,sin_regla,,declaración de principios o del objeto de la ley
 5,sin_regla,,declaración de principios o del objeto de la ley
 6,sin_regla,,declaración de principios o del objeto de la ley
@@ -84,8 +84,8 @@ articulo,estado,archivo,nota
 83,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
 84,pendiente,,
 84.1,pendiente,,
-85,pendiente,,
-86,pendiente,,
+85,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Convocatoria con 120 días de anticipación
+86,sin_regla,,reitera principios de paridad y alternancia en la convocatoria
 87,pendiente,,
 88,pendiente,,
 89,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Segunda vuelta: misma regla que el Art. 143 de la Constitución
@@ -94,24 +94,24 @@ articulo,estado,archivo,nota
 92,pendiente,,
 93,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
 94,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
-95,pendiente,,
-96,pendiente,,
+95,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Requisitos: igual al Art. 142 de la Constitución; residencia de dos años
+96,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Renuncias seis meses antes o antes de inscribir
 97,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
-98,pendiente,,
-99,pendiente,,
+98,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Inscripción 100 días antes (I-1006)
+99,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,"Listas alternadas, 50 % encabezadas por mujeres, 25 % de jóvenes, binomios (I-1007)"
 100,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
-101,pendiente,,
-102,pendiente,,
-103,pendiente,,
-104,pendiente,,
-105,pendiente,,
-106,pendiente,,
-107,pendiente,,
-108,pendiente,,
+101,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,"Plazos de objeción, impugnación y apelación: 39 días como máximo (I-1006)"
+102,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,"Plazos de objeción, impugnación y apelación: 39 días como máximo (I-1006)"
+103,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,"Plazos de objeción, impugnación y apelación: 39 días como máximo (I-1006)"
+104,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Nueva lista y recursos ante el Tribunal (I-1006)
+105,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Causas para negar la inscripción; subsanar en 48 horas
+106,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Nueva lista y recursos ante el Tribunal (I-1006)
+107,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Comunicación en 24 horas
+108,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Una sola dignidad: dos candidaturas se anulan
 109,sin_regla,,organización de la votación y de las juntas; sin cifras
 110,sin_regla,,organización de la votación y de las juntas; sin cifras
 111,sin_regla,,organización de la votación y de las juntas; sin cifras
-112,pendiente,,
+112,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Votos del candidato reemplazado
 113,sin_regla,,organización de la votación y de las juntas; sin cifras
 114,pendiente,,
 115,pendiente,,
@@ -163,7 +163,7 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 160,pendiente,,
 161,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,"Binomio presidencial, mayoría absoluta y plazo de 45 días para la segunda vuelta (I-17)"
 162,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Mayoría simple
-163,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Prefectura y alcaldía por mayoría simple
+163,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Mayoría simple y binomio de mujer y hombre
 164,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,"Método de divisores 1, 2, 3, 4 (reforma de 2025); asigna todos los escaños (I-1005)"
 165,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Empate en el último escaño: preferencia de la candidata o sorteo
 166,sin_regla,,escrutinio y proclamación; sin cifras
@@ -361,7 +361,7 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 333,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 334,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 335,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-336,pendiente,,
+336,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Renuncia 90 días antes del cierre de inscripciones
 337,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
 338,pendiente,,
 339,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"

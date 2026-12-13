@@ -133,3 +133,4 @@ import LeyesEcuador.CodigoCivil.LesionEnorme
 import LeyesEcuador.CodigoCivil.Guardas
 import LeyesEcuador.CodigoDemocracia.Integracion
 import LeyesEcuador.CodigoDemocracia.Adjudicacion
+import LeyesEcuador.CodigoDemocracia.Candidaturas
