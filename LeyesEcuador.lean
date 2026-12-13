@@ -53,6 +53,7 @@ import LeyesEcuador.CodigoTrabajo.DespidoIneficaz
 import LeyesEcuador.CodigoTrabajo.CausasTerminacion
 import LeyesEcuador.CodigoTrabajo.Indemnizaciones
 import LeyesEcuador.CodigoTrabajo.FondoReserva
+import LeyesEcuador.CodigoTrabajo.ReformaEjemplo
 import LeyesEcuador.CodigoTrabajo.Remisiones
 import LeyesEcuador.CodigoTrabajo.ClasesContrato
 import LeyesEcuador.CodigoTrabajo.ContratoGrupo

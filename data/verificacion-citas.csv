@@ -859,14 +859,6 @@ IndemnizacionAccidente.lean,424,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales 
 IndemnizacionAccidente.lean,429,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
 IndemnizacionAccidente.lean,446,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
 IndemnizacionAccidente.lean,456,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
-IndemnizacionRiesgos.lean,34,codigo-trabajo,22,sí,sí,1.0,401,401,sí,lo que se deba por concepto de indemnizaciones según este título se tendrá como crédito privilegiado con preferencia aun
-IndemnizacionRiesgos.lean,57,codigo-trabajo,20,sí,sí,1.0,402,402,sí,dentro del plazo que se le conceda el que no podrá exceder de sesenta días ni ser menor de treinta
-IndemnizacionRiesgos.lean,67,codigo-trabajo,9,sí,sí,1.0,402,402,sí,se recargarán las indemnizaciones en un cincuenta por ciento
-IndemnizacionRiesgos.lean,72,codigo-trabajo,26,sí,sí,1.0,402,402,sí,se abonen dobladas las rentas o pensiones vencidas desde la fecha en que feneció el plazo dado por el inspector hasta el
-IndemnizacionRiesgos.lean,126,codigo-trabajo,18,sí,no,1.0,403,403,sí,las acciones provenientes de este título prescribirán en tres años contados desde que sobrevino el accidente o enfermeda
-IndemnizacionRiesgos.lean,128,codigo-trabajo,13,sí,no,1.0,403,403,sí,desde la fecha del informe médico conferido por un facultativo autorizado del iess
-IndemnizacionRiesgos.lean,129,codigo-trabajo,15,sí,no,1.0,403,403,sí,en ningún caso podrá presentarse la reclamación después de cuatro años de producido el mismo
-IndemnizacionRiesgos.lean,172,codigo-trabajo,17,sí,sí,1.0,409,409,sí,cuando la cuantía de la demanda excediere de us 200 dólares de los estados unidos de américa
 Indemnizaciones.lean,31,codigo-trabajo,29,sí,no,1.0,184,184,sí,dicha notificación se realizará con al menos quince días del cese definitivo de las labores dicho plazo puede reducirse
 Indemnizaciones.lean,47,codigo-trabajo,33,sí,no,1.0,185,185,sí,el empleador en el plazo de quince días posteriores al aviso del desahucio procederá a liquidar el valor que representan
 Indemnizaciones.lean,65,codigo-trabajo,38,sí,sí,1.0,188,188,sí,si el trabajo fuere a destajo se fijará la remuneración mensual a base del promedio percibido por el trabajador en el añ
@@ -881,6 +873,14 @@ Indemnizaciones.lean,207,codigo-trabajo,21,sí,sí,1.0,193,193,sí,deberá pagar
 Indemnizaciones.lean,215,codigo-trabajo,41,sí,sí,1.0,193,193,sí,si el empleador reabriere la misma empresa o negocio dentro del plazo de un año sea directamente o por interpuesta perso
 Indemnizaciones.lean,224,codigo-trabajo,34,sí,sí,1.0,194,194,sí,si el empleador no cumpliere el contrato o lo interrumpiere pagará al trabajador el valor de la parte ejecutada con más
 Indemnizaciones.lean,239,codigo-trabajo,40,sí,sí,1.0,195,195,sí,podrá ser compelido por la respectiva autoridad del trabajo a llevarla a cabo o a indemnizar al empleador mediante la re
+IndemnizacionRiesgos.lean,34,codigo-trabajo,22,sí,sí,1.0,401,401,sí,lo que se deba por concepto de indemnizaciones según este título se tendrá como crédito privilegiado con preferencia aun
+IndemnizacionRiesgos.lean,57,codigo-trabajo,20,sí,sí,1.0,402,402,sí,dentro del plazo que se le conceda el que no podrá exceder de sesenta días ni ser menor de treinta
+IndemnizacionRiesgos.lean,67,codigo-trabajo,9,sí,sí,1.0,402,402,sí,se recargarán las indemnizaciones en un cincuenta por ciento
+IndemnizacionRiesgos.lean,72,codigo-trabajo,26,sí,sí,1.0,402,402,sí,se abonen dobladas las rentas o pensiones vencidas desde la fecha en que feneció el plazo dado por el inspector hasta el
+IndemnizacionRiesgos.lean,126,codigo-trabajo,18,sí,no,1.0,403,403,sí,las acciones provenientes de este título prescribirán en tres años contados desde que sobrevino el accidente o enfermeda
+IndemnizacionRiesgos.lean,128,codigo-trabajo,13,sí,no,1.0,403,403,sí,desde la fecha del informe médico conferido por un facultativo autorizado del iess
+IndemnizacionRiesgos.lean,129,codigo-trabajo,15,sí,no,1.0,403,403,sí,en ningún caso podrá presentarse la reclamación después de cuatro años de producido el mismo
+IndemnizacionRiesgos.lean,172,codigo-trabajo,17,sí,sí,1.0,409,409,sí,cuando la cuantía de la demanda excediere de us 200 dólares de los estados unidos de américa
 Jornada.lean,13,codigo-trabajo,26,sí,sí,1.0,47,47,sí,la jornada máxima de trabajo será de ocho horas diarias de manera que no exceda de cuarenta horas semanales salvo dispos
 Jornada.lean,19,codigo-trabajo,38,sí,sí,1.0,47,47,sí,el tiempo máximo de trabajo efectivo en el subsuelo será de seis horas diarias y solamente por concepto de horas supleme
 Jornada.lean,43,codigo-trabajo,17,sí,sí,1.0,55,55,sí,las horas suplementarias no podrán exceder de cuatro en un día ni de doce en la semana
@@ -1055,6 +1055,7 @@ ProteccionMenores.lean,365,codigo-trabajo,17,sí,sí,1.0,136 150,150,sí,prohíb
 ProteccionMenores.lean,399,codigo-trabajo,8,sí,no,1.0,156,156,sí,pena que se doblará en caso de reincidencia
 ProteccionMenores.lean,411,codigo-trabajo,34,sí,no,1.0,innumerado-tras-156-2,innumerado-tras-156-2,sí,tales exámenes médicos se practicarán al menos una vez al año o cuando el menor o sus padres lo solicitaren serán gratui
 ProteccionMenores.lean,425,codigo-trabajo,28,sí,no,1.0,innumerado-tras-156-3,innumerado-tras-156-3,sí,previo a la incorporación de adolescentes mayores de quince años a las actividades permitidas por la legislación ecuator
+ReformaEjemplo.lean,29,constitucion-2008,7,sí,sí,1.0,326,326,sí,los derechos laborales son irrenunciables e intangibles
 ReglasIndemnizacion.lean,18,codigo-trabajo,5,sí,sí,1.0,389 390 391 392 393 394 395 396 397 398 399 400,393,sí,por acuerdo de los interesados
 ReglasIndemnizacion.lean,24,codigo-trabajo,6,sí,sí,1.0,389 390 391 392 393 394 395 396 397 398 399 400,389,sí,cuadros estadísticos de accidentes de trabajo
 ReglasIndemnizacion.lean,46,codigo-trabajo,30,sí,sí,1.0,389,389,sí,el inspector del trabajo impondrá una multa de conformidad con lo previsto en este código al empleador que no hubiere de
