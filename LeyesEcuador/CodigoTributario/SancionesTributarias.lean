@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Sanciones con montos y plazos (Código Tributario, Arts. 103, 304, 363 y los innumerados tras el 329)

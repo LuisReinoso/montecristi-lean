@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 161, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)

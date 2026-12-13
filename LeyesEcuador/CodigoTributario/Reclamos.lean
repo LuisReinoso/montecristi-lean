@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Reclamos, consultas y recursos administrativos (Código Tributario, Arts. 104, 115 a 117, 120, 126, 129, 130, 137, 141 y 144)

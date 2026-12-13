@@ -53,10 +53,19 @@ norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
     "codigo-tributario": ("CodigoTributario", "codigo-tributario-lexis-2025.pdf"),
+    "logjcc": ("LOGJCC", "logjcc-lexis-2023.pdf"),
+    "ley-seguridad-social": (
+        "LeySeguridadSocial",
+        "ley-seguridad-social-lexis-iess-2025.pdf",
+    ),
+    "coip": ("COIP", "coip-defensoria-2026.pdf"),
+    "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
+    "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
 }
-# Saltos de numeración mayores que cinco: en el Código Tributario, el COGEP
-# derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015) sin dejar encabezados.
-max_gaps = {"codigo-tributario": 55}
+# Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
+# Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
+# Tributario, el COGEP derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015).
+max_gaps = {"ley-seguridad-social": 20, "codigo-tributario": 55}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
@@ -103,14 +112,27 @@ for norm, file_name in current_files.items():
         " ",
         current,
     )
+    # Pie de la copia de Lexis de la LOGJCC: solo "LEXIS S.A." en su línea.
+    current = re.sub(r"\n\s*LEXIS S\.A\.\s*\n", "\n", current)
     current = re.sub(
-        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+",
+        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+"
+        r"|Piense en el medio ambiente\.[^\n]*",
         " ",
         current,
     )
+    # La LOSEP de Ediciones Legales escribe algunos encabezados sin guion
+    # ("Art. 118.Intransferibilidad"), sin punto ("Art. (...)- Directiva") o
+    # con el carácter "…" ("Art. (…).- Derecho de organización").
+    if norm == "losep":
+        current = re.sub(r"\bArt\. (118|133)\.(?=[A-Z])", r"Art. \1.- ", current)
+        current = re.sub(r"\bArt\. \((?:…|\.\.\.)\)\.?\s?-", "Art. (...).-", current)
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
+    # El Código Civil escribe "Art. 121.Nota:" en los derogados y "Art.
+    # 67.1. La presunción" con el numeral 1 pegado al encabezado.
+    if norm == "codigo-civil":
+        current = re.sub(r"\bArt\. (\d+)\.(?=Nota:|1\. [A-Z])", r"Art. \1.- ", current)
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.
@@ -120,6 +142,15 @@ for norm, file_name in current_files.items():
         current,
         flags=re.DOTALL,
     )
+    # En la copia del COIP algunos encabezados no llevan guion ("Art. 19.Clasificación",
+    # "Art. 270.1. Obstrucción").
+    if norm == "coip":
+        current = re.sub(
+            r"^(\f?)Art\. (\d+(?:\.\d+)?)\.\s?(?=[^\s\d-])",
+            r"\1Art. \2.- ",
+            current,
+            flags=re.MULTILINE,
+        )
     # El texto original del Registro Oficial es opcional para una ley nueva.
     base_path = text_dir / f"{norm}.txt"
     base = base_path.read_text(encoding="utf-8") if base_path.exists() else ""

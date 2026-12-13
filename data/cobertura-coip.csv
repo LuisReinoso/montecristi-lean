@@ -1,0 +1,822 @@
+articulo,estado,archivo,nota
+1,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+2,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+3,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+4,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+5,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,favorabilidad (igual al Art. 76.5 de la Constitución) y prohibición de empeorar la situación
+6,formalizado,LeyesEcuador/COIP/Responsabilidad.lean LeyesEcuador/COIP/MedidasCautelares.lean,audiencia de flagrancia en 24 horas (igual al Art. 77.1 de la Constitución); presunción de minoría de edad (I-511)
+7,pendiente,,"plazo, cifra o requisito sin formalizar"
+8,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+9,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+10,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+11,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+12,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+13,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+14,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+15,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+16,formalizado,LeyesEcuador/COIP/Prescripcion.lean LeyesEcuador/COIP/Responsabilidad.lean,"ley más benigna; imprescriptibles en la acción y la pena, como los Arts. 80, 233 y 396 de la Constitución"
+17,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+18,sin_regla,,definición o principio de la parte general sin cifra
+19,formalizado,LeyesEcuador/COIP/Penas.lean,delitos y contravenciones
+20,formalizado,LeyesEcuador/COIP/Penas.lean,"concurso real: suma, doble de la más grave y cuarenta años (I-503)"
+21,formalizado,LeyesEcuador/COIP/Penas.lean,concurso ideal: la pena más grave
+22,sin_regla,,definición o principio de la parte general sin cifra
+23,sin_regla,,definición o principio de la parte general sin cifra
+24,sin_regla,,definición o principio de la parte general sin cifra
+25,sin_regla,,definición o principio de la parte general sin cifra
+26,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,preterintencional: dos tercios de la pena
+27,sin_regla,,definición o principio de la parte general sin cifra
+28,sin_regla,,definición o principio de la parte general sin cifra
+28.1,sin_regla,,definición o principio de la parte general sin cifra
+29,sin_regla,,definición o principio de la parte general sin cifra
+30,sin_regla,,definición o principio de la parte general sin cifra
+30.1,sin_regla,,definición o principio de la parte general sin cifra
+30.2,sin_regla,,definición o principio de la parte general sin cifra
+31,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,exceso: mínimo reducido en un tercio
+32,sin_regla,,definición o principio de la parte general sin cifra
+33,sin_regla,,definición o principio de la parte general sin cifra
+34,sin_regla,,definición o principio de la parte general sin cifra
+35,sin_regla,,definición o principio de la parte general sin cifra
+35.1,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"error de prohibición: invencible sin responsabilidad, vencible con el mínimo reducido"
+36,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,trastorno mental: medida de seguridad o mínimo reducido (I-512)
+37,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"embriaguez: sin responsabilidad, mínimo reducido, sin efecto o agravante"
+38,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,menores de dieciocho años fuera del COIP (I-511)
+39,formalizado,LeyesEcuador/COIP/Penas.lean,tentativa: uno a dos tercios; contravenciones solo consumadas (I-504)
+40,sin_regla,,definición o principio de la parte general sin cifra
+41,sin_regla,,definición o principio de la parte general sin cifra
+42,sin_regla,,definición o principio de la parte general sin cifra
+43,formalizado,LeyesEcuador/COIP/Penas.lean,cómplice: un tercio a la mitad; sin complicidad culposa (I-504)
+44,formalizado,LeyesEcuador/COIP/Penas.lean,"atenuantes y agravantes: mínimo menos un tercio, máximo más un tercio (I-505)"
+45,sin_regla,,definición o principio de la parte general sin cifra
+46,formalizado,LeyesEcuador/COIP/Penas.lean,atenuante trascendental: un tercio de la pena
+47,pendiente,,"plazo, cifra o requisito sin formalizar"
+48,sin_regla,,definición o principio de la parte general sin cifra
+49,sin_regla,,definición o principio de la parte general sin cifra
+50,sin_regla,,definición o principio de la parte general sin cifra
+51,sin_regla,,definición o principio de la parte general sin cifra
+52,sin_regla,,definición o principio de la parte general sin cifra
+53,sin_regla,,definición o principio de la parte general sin cifra
+54,sin_regla,,definición o principio de la parte general sin cifra
+55,formalizado,LeyesEcuador/COIP/Penas.lean LeyesEcuador/COIP/Multas.lean,acumulación hasta cuarenta años y multas hasta el doble de la máxima
+56,sin_regla,,definición o principio de la parte general sin cifra
+57,formalizado,LeyesEcuador/COIP/Penas.lean,reincidencia: máximo más un tercio
+58,formalizado,LeyesEcuador/COIP/Penas.lean,tres clases de pena
+59,formalizado,LeyesEcuador/COIP/Penas.lean,cuarenta años; descuento de la prisión preventiva
+60,sin_regla,,definición o principio de la parte general sin cifra
+61,pendiente,,"plazo, cifra o requisito sin formalizar"
+61.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+62,sin_regla,,definición o principio de la parte general sin cifra
+63,formalizado,LeyesEcuador/COIP/Multas.lean,"servicio comunitario: 240, 180 y 120 horas; tres horas diarias y quince semanales (I-507)"
+64,sin_regla,,definición o principio de la parte general sin cifra
+65,sin_regla,,definición o principio de la parte general sin cifra
+66,sin_regla,,definición o principio de la parte general sin cifra
+67,sin_regla,,definición o principio de la parte general sin cifra
+68,pendiente,,"plazo, cifra o requisito sin formalizar"
+69,formalizado,LeyesEcuador/COIP/Multas.lean,formas de pago de la multa; servicio comunitario solo con penas de hasta seis meses
+70,formalizado,LeyesEcuador/COIP/Multas.lean,tabla de multas en salarios básicos por rango de pena (I-506)
+71,sin_regla,,definición o principio de la parte general sin cifra
+72,sin_regla,,definición o principio de la parte general sin cifra
+72.1,formalizado,LeyesEcuador/COIP/Prescripcion.lean,el tiempo en el Estado requirente no corre
+73,sin_regla,,definición o principio de la parte general sin cifra
+74,formalizado,LeyesEcuador/COIP/Ejecucion.lean,nueva solicitud de indulto tras un año más de pena y conducta ejemplar
+75,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"pena impuesta más el cincuenta por ciento, cinco años, declaración, imprescriptibles (I-508)"
+76,sin_regla,,definición o principio de la parte general sin cifra
+77,sin_regla,,definición o principio de la parte general sin cifra
+77.1,sin_regla,,definición o principio de la parte general sin cifra
+78,sin_regla,,definición o principio de la parte general sin cifra
+78.1,sin_regla,,definición o principio de la parte general sin cifra
+79,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+80,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+81,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+82,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+83,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+84,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+85,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+86,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+87,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+88,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+89,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+90,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+91,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+92,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+93,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+94,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+95,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+96,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+97,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+98,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+99,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+100,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+101,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+102,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+103,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+104,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+105,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+106,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+107,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+108,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+109,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+110,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+111,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+112,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+113,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+114,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+115,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+116,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+117,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+118,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+119,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+120,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+121,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+122,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+123,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+124,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+125,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+126,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+127,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+128,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+129,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+130,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+131,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+132,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+133,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+134,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+135,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+136,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+137,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+138,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+139,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+140,formalizado,LeyesEcuador/COIP/Penas.lean,"solo el rango de pena, para ilustrar el techo de cuarenta años"
+141,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+142,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+143,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+144,formalizado,LeyesEcuador/COIP/Penas.lean,"solo el rango de pena, para ilustrar atenuantes y tentativa"
+145,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+146,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+147,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+148,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+149,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+150,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+151,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+152,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+153,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+154,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+154.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+154.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+154.3,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+155,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+156,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+157,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+158,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+159,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+160,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+161,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+162,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+163,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+163.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+164,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+165,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+166,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+167,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+168,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+169,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+170,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+171,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+171.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+172,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+172.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+173,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+174,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+175,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+176,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+177,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+178,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+179,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+180,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+181,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+182,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+183,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+184,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+185,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+186,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+187,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+188,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+189,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+190,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+191,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+192,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+193,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+194,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+195,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+196,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+197,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+198,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+199,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+200,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+201,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+202,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+203,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+204,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+205,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+206,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+207,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+208,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+208A,pendiente,,tipo penal con letra en el número; rango de pena sin formalizar
+208B,pendiente,,tipo penal con letra en el número; rango de pena sin formalizar
+208C,pendiente,,tipo penal con letra en el número; rango de pena sin formalizar
+209,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+210,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+211,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+212,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+213,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+214,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+215,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+216,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+217,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+217.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+218,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+219,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+220,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+221,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+222,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+223,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+224,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+225,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+226,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+227,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+228,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+229,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+230,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+231,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+232,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+233,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+234,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+234.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+234.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+234.3,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+234.4,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+235,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+236,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+237,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+238,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+239,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+240,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+241,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+242,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+243,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+244,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+245,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+246,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+247,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+248,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+249,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+250,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+250.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+250.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+250.3,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+250.4,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+251,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+252,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+253,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+254,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+255,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+256,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+257,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+258,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+259,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+260,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+261,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+262,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+263,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+264,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+265,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+266,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+267,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+267.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+268,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+269,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+270,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+270.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+271,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+272,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+273,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+274,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+275,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+276,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+277,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+278,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+279,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+280,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+281,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+282,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+283,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+284,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+285,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+286,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+287,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+288,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+289,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+290,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+291,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+292,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+293,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+294,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+294.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+295,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+296,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+297,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+298,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+299,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+300,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+301,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+302,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+303,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+304,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+305,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+306,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+307,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+308,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+309,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+310,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+311,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+312,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+313,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+314,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+315,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+316,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+317,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+318,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+319,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+320,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+320.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+321,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+322,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+323,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+324,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+325,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+326,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+327,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+328,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+328.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+329,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+330,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+331,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+332,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+333,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+334,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+335,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+336,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+337,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+338,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+339,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+340,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+341,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+342,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+343,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+344,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+345,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+346,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+347,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+348,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+349,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+350,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+351,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+352,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+353,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+354,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+355,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+356,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+357,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+358,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+359,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+360,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+360.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+361,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+362,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+362.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+362.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+363,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+364,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+365,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+366,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+367,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+368,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+369,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+369.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+370,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+370.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+371,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+372,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+373,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+374,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+375,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+376,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+377,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+378,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+379,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+380,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+381,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+382,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+383,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+384,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+385,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+386,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+387,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+388,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+389,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+390,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+391,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+392,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+393,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+394,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+395,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+396,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+397,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+398,sin_regla,,regla de trámite o definición sin cifra ni plazo
+399,sin_regla,,regla de trámite o definición sin cifra ni plazo
+400,sin_regla,,regla de trámite o definición sin cifra ni plazo
+401,sin_regla,,regla de trámite o definición sin cifra ni plazo
+402,sin_regla,,regla de trámite o definición sin cifra ni plazo
+403,sin_regla,,regla de trámite o definición sin cifra ni plazo
+404,sin_regla,,regla de trámite o definición sin cifra ni plazo
+405,sin_regla,,regla de trámite o definición sin cifra ni plazo
+406,sin_regla,,regla de trámite o definición sin cifra ni plazo
+407,sin_regla,,regla de trámite o definición sin cifra ni plazo
+408,sin_regla,,regla de trámite o definición sin cifra ni plazo
+409,sin_regla,,regla de trámite o definición sin cifra ni plazo
+410,sin_regla,,regla de trámite o definición sin cifra ni plazo
+411,sin_regla,,regla de trámite o definición sin cifra ni plazo
+412,pendiente,,"plazo, cifra o requisito sin formalizar"
+413,pendiente,,"plazo, cifra o requisito sin formalizar"
+414,sin_regla,,regla de trámite o definición sin cifra ni plazo
+415,pendiente,,"plazo, cifra o requisito sin formalizar"
+416,sin_regla,,regla de trámite o definición sin cifra ni plazo
+417,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"máximo de la pena con piso de cinco años, seis meses, dos años, tres meses y un año (I-508)"
+418,formalizado,LeyesEcuador/COIP/Prescripcion.lean,extinción por pago del máximo de la multa
+419,formalizado,LeyesEcuador/COIP/Prescripcion.lean,interrupción por otro proceso iniciado antes del vencimiento (I-509)
+420,sin_regla,,regla de trámite o definición sin cifra ni plazo
+421,sin_regla,,regla de trámite o definición sin cifra ni plazo
+422,sin_regla,,regla de trámite o definición sin cifra ni plazo
+422.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+423,pendiente,,"plazo, cifra o requisito sin formalizar"
+424,sin_regla,,regla de trámite o definición sin cifra ni plazo
+425,sin_regla,,regla de trámite o definición sin cifra ni plazo
+426,sin_regla,,regla de trámite o definición sin cifra ni plazo
+427,sin_regla,,regla de trámite o definición sin cifra ni plazo
+428,sin_regla,,regla de trámite o definición sin cifra ni plazo
+429,sin_regla,,regla de trámite o definición sin cifra ni plazo
+430,pendiente,,"plazo, cifra o requisito sin formalizar"
+430.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+430.2,pendiente,,"plazo, cifra o requisito sin formalizar"
+431,sin_regla,,regla de trámite o definición sin cifra ni plazo
+432,sin_regla,,regla de trámite o definición sin cifra ni plazo
+433,pendiente,,"plazo, cifra o requisito sin formalizar"
+434,pendiente,,"plazo, cifra o requisito sin formalizar"
+435,pendiente,,"plazo, cifra o requisito sin formalizar"
+436,pendiente,,"plazo, cifra o requisito sin formalizar"
+437,pendiente,,"plazo, cifra o requisito sin formalizar"
+438,pendiente,,"plazo, cifra o requisito sin formalizar"
+439,sin_regla,,regla de trámite o definición sin cifra ni plazo
+440,sin_regla,,regla de trámite o definición sin cifra ni plazo
+441,sin_regla,,regla de trámite o definición sin cifra ni plazo
+442,sin_regla,,regla de trámite o definición sin cifra ni plazo
+443,sin_regla,,regla de trámite o definición sin cifra ni plazo
+444,pendiente,,"plazo, cifra o requisito sin formalizar"
+445,sin_regla,,regla de trámite o definición sin cifra ni plazo
+446,sin_regla,,regla de trámite o definición sin cifra ni plazo
+447,sin_regla,,regla de trámite o definición sin cifra ni plazo
+448,sin_regla,,regla de trámite o definición sin cifra ni plazo
+449,sin_regla,,regla de trámite o definición sin cifra ni plazo
+450,sin_regla,,regla de trámite o definición sin cifra ni plazo
+451,sin_regla,,regla de trámite o definición sin cifra ni plazo
+452,sin_regla,,regla de trámite o definición sin cifra ni plazo
+453,sin_regla,,regla de trámite o definición sin cifra ni plazo
+454,sin_regla,,regla de trámite o definición sin cifra ni plazo
+455,sin_regla,,regla de trámite o definición sin cifra ni plazo
+456,sin_regla,,regla de trámite o definición sin cifra ni plazo
+457,sin_regla,,regla de trámite o definición sin cifra ni plazo
+458,sin_regla,,regla de trámite o definición sin cifra ni plazo
+459,sin_regla,,regla de trámite o definición sin cifra ni plazo
+460,pendiente,,"plazo, cifra o requisito sin formalizar"
+461,sin_regla,,regla de trámite o definición sin cifra ni plazo
+462,sin_regla,,regla de trámite o definición sin cifra ni plazo
+463,pendiente,,"plazo, cifra o requisito sin formalizar"
+464,pendiente,,"plazo, cifra o requisito sin formalizar"
+465,pendiente,,"plazo, cifra o requisito sin formalizar"
+466,pendiente,,"plazo, cifra o requisito sin formalizar"
+467,sin_regla,,regla de trámite o definición sin cifra ni plazo
+468,sin_regla,,regla de trámite o definición sin cifra ni plazo
+469,pendiente,,"plazo, cifra o requisito sin formalizar"
+470,sin_regla,,regla de trámite o definición sin cifra ni plazo
+471,sin_regla,,regla de trámite o definición sin cifra ni plazo
+472,sin_regla,,regla de trámite o definición sin cifra ni plazo
+473,sin_regla,,regla de trámite o definición sin cifra ni plazo
+474,pendiente,,"plazo, cifra o requisito sin formalizar"
+474.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+474.2,pendiente,,"plazo, cifra o requisito sin formalizar"
+474.3,pendiente,,"plazo, cifra o requisito sin formalizar"
+474.4,pendiente,,"plazo, cifra o requisito sin formalizar"
+474.5,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+475,sin_regla,,regla de trámite o definición sin cifra ni plazo
+476,pendiente,,"plazo, cifra o requisito sin formalizar"
+477,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+477.2,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.3,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.4,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.5,pendiente,,"plazo, cifra o requisito sin formalizar"
+477.6,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.7,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.8,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.9,pendiente,,"plazo, cifra o requisito sin formalizar"
+477.10,sin_regla,,regla de trámite o definición sin cifra ni plazo
+478,pendiente,,"plazo, cifra o requisito sin formalizar"
+479,pendiente,,"plazo, cifra o requisito sin formalizar"
+480,sin_regla,,regla de trámite o definición sin cifra ni plazo
+481,sin_regla,,regla de trámite o definición sin cifra ni plazo
+482,sin_regla,,regla de trámite o definición sin cifra ni plazo
+483,sin_regla,,regla de trámite o definición sin cifra ni plazo
+483.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+484,pendiente,,"plazo, cifra o requisito sin formalizar"
+484.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+485,sin_regla,,regla de trámite o definición sin cifra ni plazo
+486,sin_regla,,regla de trámite o definición sin cifra ni plazo
+487,sin_regla,,regla de trámite o definición sin cifra ni plazo
+488,sin_regla,,regla de trámite o definición sin cifra ni plazo
+489,sin_regla,,regla de trámite o definición sin cifra ni plazo
+490,sin_regla,,regla de trámite o definición sin cifra ni plazo
+491,sin_regla,,regla de trámite o definición sin cifra ni plazo
+492,sin_regla,,regla de trámite o definición sin cifra ni plazo
+493,pendiente,,"plazo, cifra o requisito sin formalizar"
+494,sin_regla,,regla de trámite o definición sin cifra ni plazo
+495,sin_regla,,regla de trámite o definición sin cifra ni plazo
+496,sin_regla,,regla de trámite o definición sin cifra ni plazo
+497,sin_regla,,regla de trámite o definición sin cifra ni plazo
+498,sin_regla,,regla de trámite o definición sin cifra ni plazo
+499,sin_regla,,regla de trámite o definición sin cifra ni plazo
+500,sin_regla,,regla de trámite o definición sin cifra ni plazo
+501,sin_regla,,regla de trámite o definición sin cifra ni plazo
+502,pendiente,,"plazo, cifra o requisito sin formalizar"
+503,pendiente,,"plazo, cifra o requisito sin formalizar"
+504,sin_regla,,regla de trámite o definición sin cifra ni plazo
+505,sin_regla,,regla de trámite o definición sin cifra ni plazo
+506,sin_regla,,regla de trámite o definición sin cifra ni plazo
+507,sin_regla,,regla de trámite o definición sin cifra ni plazo
+508,sin_regla,,regla de trámite o definición sin cifra ni plazo
+509,sin_regla,,regla de trámite o definición sin cifra ni plazo
+510,sin_regla,,regla de trámite o definición sin cifra ni plazo
+511,pendiente,,"plazo, cifra o requisito sin formalizar"
+512,sin_regla,,regla de trámite o definición sin cifra ni plazo
+513,sin_regla,,regla de trámite o definición sin cifra ni plazo
+514,pendiente,,"plazo, cifra o requisito sin formalizar"
+515,sin_regla,,regla de trámite o definición sin cifra ni plazo
+516,sin_regla,,regla de trámite o definición sin cifra ni plazo
+517,pendiente,,"plazo, cifra o requisito sin formalizar"
+518,sin_regla,,regla de trámite o definición sin cifra ni plazo
+519,sin_regla,,regla de trámite o definición sin cifra ni plazo
+520,sin_regla,,regla de trámite o definición sin cifra ni plazo
+521,pendiente,,"plazo, cifra o requisito sin formalizar"
+522,sin_regla,,regla de trámite o definición sin cifra ni plazo
+523,sin_regla,,regla de trámite o definición sin cifra ni plazo
+524,pendiente,,"plazo, cifra o requisito sin formalizar"
+525,sin_regla,,regla de trámite o definición sin cifra ni plazo
+526,sin_regla,,regla de trámite o definición sin cifra ni plazo
+527,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,persecución ininterrumpida hasta 48 horas
+528,sin_regla,,regla de trámite o definición sin cifra ni plazo
+529,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"audiencia de calificación en 24 horas, igual al Art. 77.1 de la Constitución"
+529.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+530,sin_regla,,regla de trámite o definición sin cifra ni plazo
+531,sin_regla,,regla de trámite o definición sin cifra ni plazo
+532,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,detención hasta 24 horas; retención de vehículos hasta 72 horas
+533,sin_regla,,regla de trámite o definición sin cifra ni plazo
+533.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+534,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,requisitos de la prisión preventiva: acción pública y pena superior a un año
+534.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+535,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,tras la caducidad no se ordena de nuevo
+536,pendiente,,frase declarada inconstitucional (8-20-CN/21) marcada en negrita; el texto extraído no dice cuál
+537,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"arresto domiciliario: embarazo y 90 o 180 días tras el parto, 65 años (Art. 38.7 de la Constitución, I-513)"
+538,sin_regla,,regla de trámite o definición sin cifra ni plazo
+539,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"improcedencia: acción privada, contravención, pena hasta un año"
+540,sin_regla,,regla de trámite o definición sin cifra ni plazo
+541,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"caducidad en 180 o 365 días, igual al Art. 77.9 de la Constitución; tiempo excluido"
+542,sin_regla,,regla de trámite o definición sin cifra ni plazo
+542.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+543,sin_regla,,regla de trámite o definición sin cifra ni plazo
+544,pendiente,,"plazo, cifra o requisito sin formalizar"
+545,sin_regla,,regla de trámite o definición sin cifra ni plazo
+546,sin_regla,,regla de trámite o definición sin cifra ni plazo
+547,pendiente,,"plazo, cifra o requisito sin formalizar"
+548,sin_regla,,regla de trámite o definición sin cifra ni plazo
+549,sin_regla,,regla de trámite o definición sin cifra ni plazo
+550,sin_regla,,regla de trámite o definición sin cifra ni plazo
+550.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+551,pendiente,,"plazo, cifra o requisito sin formalizar"
+552,sin_regla,,regla de trámite o definición sin cifra ni plazo
+552.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+553,sin_regla,,regla de trámite o definición sin cifra ni plazo
+554,sin_regla,,regla de trámite o definición sin cifra ni plazo
+555,sin_regla,,regla de trámite o definición sin cifra ni plazo
+556,sin_regla,,regla de trámite o definición sin cifra ni plazo
+557,pendiente,,"plazo, cifra o requisito sin formalizar"
+558,pendiente,,"plazo, cifra o requisito sin formalizar"
+558.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+559,sin_regla,,regla de trámite o definición sin cifra ni plazo
+560,sin_regla,,regla de trámite o definición sin cifra ni plazo
+561,sin_regla,,regla de trámite o definición sin cifra ni plazo
+562,sin_regla,,regla de trámite o definición sin cifra ni plazo
+563,pendiente,,"plazo, cifra o requisito sin formalizar"
+564,sin_regla,,regla de trámite o definición sin cifra ni plazo
+565,sin_regla,,regla de trámite o definición sin cifra ni plazo
+566,sin_regla,,regla de trámite o definición sin cifra ni plazo
+567,sin_regla,,regla de trámite o definición sin cifra ni plazo
+568,pendiente,,"plazo, cifra o requisito sin formalizar"
+569,pendiente,,"plazo, cifra o requisito sin formalizar"
+570,pendiente,,"plazo, cifra o requisito sin formalizar"
+571,sin_regla,,regla de trámite o definición sin cifra ni plazo
+572,pendiente,,"plazo, cifra o requisito sin formalizar"
+573,pendiente,,"plazo, cifra o requisito sin formalizar"
+574,pendiente,,"plazo, cifra o requisito sin formalizar"
+575,pendiente,,"plazo, cifra o requisito sin formalizar"
+576,sin_regla,,regla de trámite o definición sin cifra ni plazo
+577,sin_regla,,regla de trámite o definición sin cifra ni plazo
+578,sin_regla,,regla de trámite o definición sin cifra ni plazo
+579,sin_regla,,regla de trámite o definición sin cifra ni plazo
+580,sin_regla,,regla de trámite o definición sin cifra ni plazo
+581,sin_regla,,regla de trámite o definición sin cifra ni plazo
+581.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+582,sin_regla,,regla de trámite o definición sin cifra ni plazo
+583,sin_regla,,regla de trámite o definición sin cifra ni plazo
+584,sin_regla,,regla de trámite o definición sin cifra ni plazo
+585,formalizado,LeyesEcuador/COIP/Instruccion.lean,investigación previa: uno o dos años según el corte de cinco años; sin plazo en desapariciones
+586,formalizado,LeyesEcuador/COIP/Instruccion.lean,diez días para pedir el archivo
+587,formalizado,LeyesEcuador/COIP/Instruccion.lean,tres días para pronunciarse sobre el archivo
+588,pendiente,,"plazo, cifra o requisito sin formalizar"
+589,sin_regla,,regla de trámite o definición sin cifra ni plazo
+590,sin_regla,,regla de trámite o definición sin cifra ni plazo
+591,sin_regla,,regla de trámite o definición sin cifra ni plazo
+592,formalizado,LeyesEcuador/COIP/Instruccion.lean,"instrucción de 90, 45 o 30 días con topes de 120, 75 o 60 (I-514)"
+593,formalizado,LeyesEcuador/COIP/Instruccion.lean,vinculación: audiencia en cinco días y treinta días más (I-514)
+594,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en 24 horas y audiencia en cinco días
+595,sin_regla,,regla de trámite o definición sin cifra ni plazo
+596,formalizado,LeyesEcuador/COIP/Instruccion.lean,"reformulación: treinta días más, una sola vez"
+597,sin_regla,,regla de trámite o definición sin cifra ni plazo
+598,sin_regla,,regla de trámite o definición sin cifra ni plazo
+599,pendiente,,"plazo, cifra o requisito sin formalizar"
+600,formalizado,LeyesEcuador/COIP/Instruccion.lean,"audiencia preparatoria, consulta de la abstención y plazos del sobreseimiento"
+601,sin_regla,,regla de trámite o definición sin cifra ni plazo
+602,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en cinco días y audiencia en quince
+603,sin_regla,,regla de trámite o definición sin cifra ni plazo
+604,sin_regla,,regla de trámite o definición sin cifra ni plazo
+605,sin_regla,,regla de trámite o definición sin cifra ni plazo
+606,sin_regla,,regla de trámite o definición sin cifra ni plazo
+607,sin_regla,,regla de trámite o definición sin cifra ni plazo
+608,sin_regla,,regla de trámite o definición sin cifra ni plazo
+609,sin_regla,,regla de trámite o definición sin cifra ni plazo
+610,sin_regla,,regla de trámite o definición sin cifra ni plazo
+611,sin_regla,,regla de trámite o definición sin cifra ni plazo
+612,pendiente,,"plazo, cifra o requisito sin formalizar"
+613,sin_regla,,regla de trámite o definición sin cifra ni plazo
+614,pendiente,,"plazo, cifra o requisito sin formalizar"
+615,sin_regla,,regla de trámite o definición sin cifra ni plazo
+616,sin_regla,,regla de trámite o definición sin cifra ni plazo
+616.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+617,sin_regla,,regla de trámite o definición sin cifra ni plazo
+618,sin_regla,,regla de trámite o definición sin cifra ni plazo
+619,sin_regla,,regla de trámite o definición sin cifra ni plazo
+620,sin_regla,,regla de trámite o definición sin cifra ni plazo
+621,pendiente,,"plazo, cifra o requisito sin formalizar"
+622,pendiente,,"plazo, cifra o requisito sin formalizar"
+623,sin_regla,,regla de trámite o definición sin cifra ni plazo
+624,formalizado,LeyesEcuador/COIP/Ejecucion.lean,noventa días después del parto; adultos mayores en establecimientos adaptados (CRE 38.7)
+625,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"dos votos concordantes, mayoría absoluta de tres"
+626,sin_regla,,regla de trámite o definición sin cifra ni plazo
+627,sin_regla,,regla de trámite o definición sin cifra ni plazo
+628,sin_regla,,regla de trámite o definición sin cifra ni plazo
+629,sin_regla,,regla de trámite o definición sin cifra ni plazo
+630,formalizado,LeyesEcuador/COIP/Procedimientos.lean,suspensión condicional: pena del tipo hasta cinco años y 72 horas (I-515)
+631,sin_regla,,regla de trámite o definición sin cifra ni plazo
+632,pendiente,,"plazo, cifra o requisito sin formalizar"
+633,sin_regla,,regla de trámite o definición sin cifra ni plazo
+633.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+634,sin_regla,,regla de trámite o definición sin cifra ni plazo
+635,formalizado,LeyesEcuador/COIP/Procedimientos.lean,abreviado hasta diez años; la pena no supera la sugerida (I-515)
+636,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"rebaja hasta un tercio del mínimo, igual que dos atenuantes"
+637,pendiente,,"plazo, cifra o requisito sin formalizar"
+638,sin_regla,,regla de trámite o definición sin cifra ni plazo
+639,sin_regla,,regla de trámite o definición sin cifra ni plazo
+640,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"directo: flagrancia, cinco años o treinta salarios básicos; 20 y 15 días (I-515)"
+641,sin_regla,,regla de trámite o definición sin cifra ni plazo
+642,pendiente,,"plazo, cifra o requisito sin formalizar"
+643,pendiente,,"plazo, cifra o requisito sin formalizar"
+644,pendiente,,"plazo, cifra o requisito sin formalizar"
+645,pendiente,,"plazo, cifra o requisito sin formalizar"
+646,sin_regla,,regla de trámite o definición sin cifra ni plazo
+647,sin_regla,,regla de trámite o definición sin cifra ni plazo
+648,pendiente,,"plazo, cifra o requisito sin formalizar"
+649,pendiente,,"plazo, cifra o requisito sin formalizar"
+650,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651,pendiente,,"plazo, cifra o requisito sin formalizar"
+651.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+651.2,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651.3,pendiente,,"plazo, cifra o requisito sin formalizar"
+651.4,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651.5,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651.6,pendiente,,"plazo, cifra o requisito sin formalizar"
+652,sin_regla,,regla de trámite o definición sin cifra ni plazo
+653,sin_regla,,regla de trámite o definición sin cifra ni plazo
+654,pendiente,,"plazo, cifra o requisito sin formalizar"
+655,pendiente,,"plazo, cifra o requisito sin formalizar"
+656,sin_regla,,regla de trámite o definición sin cifra ni plazo
+657,pendiente,,"plazo, cifra o requisito sin formalizar"
+658,pendiente,,"plazo, cifra o requisito sin formalizar"
+659,sin_regla,,regla de trámite o definición sin cifra ni plazo
+660,pendiente,,"plazo, cifra o requisito sin formalizar"
+661,pendiente,,"plazo, cifra o requisito sin formalizar"
+662,sin_regla,,regla de trámite o definición sin cifra ni plazo
+663,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"conciliación: cinco años, tránsito o treinta salarios básicos (I-515)"
+664,sin_regla,,regla de trámite o definición sin cifra ni plazo
+665,pendiente,,"plazo, cifra o requisito sin formalizar"
+666,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+667,formalizado,LeyesEcuador/COIP/Ejecucion.lean,cinco días para objetar el cómputo
+667.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+668,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+668.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+668.2,pendiente,,"plazo, cifra o requisito sin formalizar"
+669,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+670,pendiente,,"plazo, cifra o requisito sin formalizar"
+671,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+672,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+673,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+674,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+675,pendiente,,"plazo, cifra o requisito sin formalizar"
+676,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+677,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+678,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+678-A,sin_regla,,clasificación sin cifra; artículo con letra en el número
+678-B,sin_regla,,clasificación sin cifra; artículo con letra en el número
+679,pendiente,,"plazo, cifra o requisito sin formalizar"
+680,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+681,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+682,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+683,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+684,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+685,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+686,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+687,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+688,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+689,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+690,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+691,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+692,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+693,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+694,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+694-A,sin_regla,,clasificación sin cifra; artículo con letra en el número
+695,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+696,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+697,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+698,formalizado,LeyesEcuador/COIP/Ejecucion.lean,semiabierto: 60 % de la pena impuesta (I-516)
+699,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"abierto: 80 % de la pena, sin fuga (I-516)"
+699.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+700,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+701,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+702,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+703,pendiente,,"plazo, cifra o requisito sin formalizar"
+704,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+705,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+706,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+707,pendiente,,"plazo, cifra o requisito sin formalizar"
+708,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+709,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+710,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+711,pendiente,,"plazo, cifra o requisito sin formalizar"
+712,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+713,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+714,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+715,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+716,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+717,pendiente,,"plazo, cifra o requisito sin formalizar"
+718,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+719,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+720,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+721,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+722,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+723,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+724,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+725.2,pendiente,,"plazo, cifra o requisito sin formalizar"
+725.3,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725.4,pendiente,,"plazo, cifra o requisito sin formalizar"
+725.5,pendiente,,"plazo, cifra o requisito sin formalizar"
+725.6,pendiente,,"plazo, cifra o requisito sin formalizar"
+725.7,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725.8,pendiente,,"plazo, cifra o requisito sin formalizar"
+726,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+727,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+728,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+729,pendiente,,"plazo, cifra o requisito sin formalizar"
+730,pendiente,,"plazo, cifra o requisito sin formalizar"
+731,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+732,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+733,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+734,pendiente,,"plazo, cifra o requisito sin formalizar"

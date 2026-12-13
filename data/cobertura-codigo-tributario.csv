@@ -11,14 +11,14 @@ articulo,estado,archivo,nota
 10,sin_regla,,principio o declaración general; sin regla computable
 11,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
 11.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
-12,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,"días hábiles, meses y años, prórroga al día hábil siguiente (I-401, I-402)"
+12,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,"días hábiles, meses y años, prórroga al día hábil siguiente (I-401, I-402)"
 13,sin_regla,,principio o declaración general; sin regla computable
 14,sin_regla,,principio o declaración general; sin regla computable
 15,sin_regla,,definición
 16,sin_regla,,definición
 17,sin_regla,,definición
 18,sin_regla,,definición
-19,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,exigibilidad a falta de fecha legal (I-403)
+19,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,exigibilidad a falta de fecha legal (I-403)
 20,sin_regla,,las estipulaciones con terceros no modifican la obligación; sin plazo ni monto
 21,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,"interés por mora con la tasa del BCE como dato y 1,3 veces tras determinación (I-404)"
 22,pendiente,,"Lexis trae el texto de la Ley Orgánica de Integridad Pública (2025), declarada inconstitucional por la forma (R.O. Edición Constitucional 96, 3-X-2025); no está claro qué texto rige"
@@ -63,9 +63,9 @@ articulo,estado,archivo,nota
 52.1,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 53,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 54,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
-55,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,"cinco años desde la exigibilidad, la cuota o la firmeza; alegación expresa (I-405)"
-56,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,interrupción por reconocimiento o citación; ejecución parada más de dos años
-innumerado-tras-56-1,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,extinción masiva hasta un SBU
+55,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,"cinco años desde la exigibilidad, la cuota o la firmeza; alegación expresa (I-405)"
+56,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,interrupción por reconocimiento o citación; ejecución parada más de dos años
+innumerado-tras-56-1,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,extinción masiva hasta un SBU
 56.1,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.2,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.3,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
@@ -104,16 +104,16 @@ innumerado-tras-71-1,sin_regla,,"transacción: alcance, requisitos y efectos; si
 75,sin_regla,,organización y facultades de la administración; sin plazo ni monto
 76,sin_regla,,organización y facultades de la administración; sin plazo ni monto
 77,sin_regla,,organización y facultades de la administración; sin plazo ni monto
-78,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,tres días para declararse incompetente y tres para enviar
-79,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,tres días para avocar conocimiento
-80,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,ocho días para resolver el conflicto de competencia
+78,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,tres días para declararse incompetente y tres para enviar
+79,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,tres días para avocar conocimiento
+80,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,ocho días para resolver el conflicto de competencia
 81,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 82,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 83,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 84,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 85,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
-86,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,desde el día hábil siguiente a la notificación
-innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,suspensión de plazos por fuerza mayor
+86,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,desde el día hábil siguiente a la notificación
+innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,suspensión de plazos por fuerza mayor
 87,sin_regla,,definición
 88,sin_regla,,definición
 89,sin_regla,,sistemas de determinación; sin plazo ni monto
@@ -132,7 +132,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 100,sin_regla,,principio o declaración general; sin regla computable
 101,sin_regla,,deberes formales y de terceros; sin plazo ni monto
 102,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
-103,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,multa de 30 a 1.500 dólares y destitución por reincidencia; el R.O.-9S. 392 (19-X-2026) reformó otra parte
+103,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,multa de 30 a 1.500 dólares y destitución por reincidencia; el R.O.-9S. 392 (19-X-2026) reformó otra parte
 104,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,aceptación tácita con el plazo del Art. 132 como dato
 105,sin_regla,,definición
 106,sin_regla,,formas de notificación; sin plazo ni monto
@@ -140,7 +140,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 108,sin_regla,,formas de notificación; sin plazo ni monto
 109,sin_regla,,formas de notificación; sin plazo ni monto
 110,sin_regla,,formas de notificación; sin plazo ni monto
-111,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,tres publicaciones; efecto desde el día hábil siguiente a la última
+111,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,tres publicaciones; efecto desde el día hábil siguiente a la última
 112,sin_regla,,formas de notificación; sin plazo ni monto
 113,sin_regla,,formas de notificación; sin plazo ni monto
 114,sin_regla,,formas de notificación; sin plazo ni monto
@@ -334,8 +334,8 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 301,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,48 horas para remitir el conflicto de competencia
 302,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,queja ante el tribunal: cinco y cinco días
 303,sin_regla,,requisitos del escrito de queja
-304,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,multa de 40 a 400 dólares por queja infundada
-305,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,tres años desde el pago; interrupción por el reclamo
+304,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,multa de 40 a 400 dólares por queja infundada
+305,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,tres años desde el pago; interrupción por el reclamo
 306,sin_regla,,procedimiento contencioso sin plazo ni monto
 307,sin_regla,,procedimiento contencioso sin plazo ni monto
 308,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,reembolso en sesenta días desde la ejecutoria
@@ -360,12 +360,12 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 327,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 328,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 329,sin_regla,,sanción proporcional al tributo evadido; remite a las cuantías de cada infracción
-innumerado-tras-329-1,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,clausura de hasta tres meses (I-410)
+innumerado-tras-329-1,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,clausura de hasta tres meses (I-410)
 innumerado-tras-329-2,sin_regla,,penas accesorias sin plazo ni monto
 innumerado-tras-329-3,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 innumerado-tras-329-4,sin_regla,,penas accesorias sin plazo ni monto
 innumerado-tras-329-5,sin_regla,,penas accesorias sin plazo ni monto
-innumerado-tras-329-6,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,"suspensión de hasta treinta días, desde el mes siguiente, sin remuneración"
+innumerado-tras-329-6,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,"suspensión de hasta treinta días, desde el mes siguiente, sin remuneración"
 innumerado-tras-329-7,sin_regla,,penas accesorias sin plazo ni monto
 innumerado-tras-329-8,sin_regla,,penas accesorias sin plazo ni monto
 330,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
@@ -379,8 +379,8 @@ innumerado-tras-330-1,derogado,,"Derogado por la disposición derogatoria décim
 337,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 338,sin_regla,,modos de extinción de las acciones y penas
 339,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
-340,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,tres años desde la infracción
-341,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,cinco años desde la ejecutoria de la pena
+340,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,tres años desde la infracción
+341,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,cinco años desde la ejecutoria de la pena
 342,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 343,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 344,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
@@ -404,7 +404,7 @@ innumerado-tras-358-1,derogado,,"Derogado por la disposición derogatoria décim
 360,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 361,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 362,sin_regla,,competencia para imponer sanciones; sin plazo ni monto
-363,formalizado,LeyesEcuador/CodigoTributario/Sanciones.lean,cinco días de defensa
+363,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,cinco días de defensa
 364,sin_regla,,competencia para imponer sanciones; sin plazo ni monto
 365,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 366,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"

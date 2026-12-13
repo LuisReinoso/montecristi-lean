@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Imputación del pago y facilidades de pago (Código Tributario, Arts. 47, 48, 153, 155 y 156)

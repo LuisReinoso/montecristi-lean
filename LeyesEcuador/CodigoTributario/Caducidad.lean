@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Caducidad de la facultad determinadora (Código Tributario, Arts. 94 y 95)

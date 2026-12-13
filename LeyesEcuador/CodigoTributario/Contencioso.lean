@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Plazos del procedimiento contencioso que siguen en el Código (Código Tributario, Arts. 279, 286 a 288, 295, 301, 302 y 308)

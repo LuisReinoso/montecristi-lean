@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 import LeyesEcuador.Acuerdos.SalarioBasico
 
 /-!

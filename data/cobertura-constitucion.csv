@@ -65,7 +65,7 @@ articulo,estado,archivo,nota
 64,formalizado,DerechosPoliticos.lean,voto de extranjeros y suspensión de derechos políticos
 65,formalizado,DerechosPoliticos.lean,listas alternadas y paridad
 66,formalizado,Garantias.lean,"pena de muerte, prisión por deudas, salida del país, expulsión, datos, correspondencia, domicilio, peticiones"
-67,formalizado,Familia.lean,matrimonio según la mención expresa y el criterio de la Corte (I-254)
+67,formalizado,Familia.lean,matrimonio según el criterio de la Corte; se compara con la mención expresa (I-254)
 68,formalizado,Familia.lean,adopción solo por parejas de distinto sexo
 69,sin_regla,,remite a la ley la cuantía del patrimonio familiar
 70,sin_regla,,declaración o principio

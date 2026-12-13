@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Responsables como adquirentes y transacción extraprocesal (Código Tributario, Arts. 28, 56.7 y 56.9)

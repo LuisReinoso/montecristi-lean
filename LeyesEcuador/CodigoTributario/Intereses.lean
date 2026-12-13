@@ -1,4 +1,4 @@
-import LeyesEcuador.CodigoTributario.Plazos
+import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
 # Interés por mora, recargo y remisión (Código Tributario, Arts. 21, 49.1 y 90)

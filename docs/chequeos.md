@@ -2,8 +2,6 @@
 
 ## Citas de los archivos Lean
 
-El consolidado constitucional respalda 477 citas, incluidas las de los artículos 92 y 365.
-
 `scripts/comparar_citas.py` busca cada texto citado en los comentarios de
 los archivos Lean (bloques "> ..." y frases entre comillas de cinco palabras
 o más) en dos textos de cada norma: el vigente consolidado (Lexis; ver
@@ -20,7 +18,8 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 777 citas laborales. Los controles de ambas normas
+El informe contiene 1.254 citas: 477 de la Constitución y 777 del Código
+del Trabajo. Los controles de ambas normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
 usa el CSV del repositorio y textos ficticios. Para verificar el texto
@@ -64,10 +63,10 @@ frase. Elige el siguiente artículo existente que el comentario no nombra y
 vuelve al primero al llegar al final. Si no hay otro, omite esa prueba. El
 destino puede contener la misma frase. En ese caso la mutación sobrevive.
 
-Con los módulos de `c85994c`, el [informe](../data/mutacion-citas.csv)
-registra 474 citas y 2.011 mutaciones. Se detectan 2.008 y sobreviven tres.
+Tras fusionar los PRs #10 a #15, el [informe](../data/mutacion-citas.csv)
+registra 476 citas y 2.019 mutaciones. Se detectan 2.017 y sobreviven dos.
 
-- Dos frases también aparecen en el artículo siguiente (35 y 36, 262 y 263).
+- Una frase del Art. 35 también aparece en el Art. 36.
 - Al cambiar «tercera» por «cuarta» en una cita del Art. 129 se obtiene una
   frase del Art. 131. El control de artículo sí distingue esa atribución.
 
