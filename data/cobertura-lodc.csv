@@ -32,14 +32,14 @@ articulo,estado,archivo,nota
 30,sin_regla,,"resolución por mora, sin plazo"
 31,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorGarantias.lean,"prescripción de doce meses o la garantía mayor (I-1303, I-1304)"
 32,sin_regla,,deber de calidad de los servicios públicos domiciliarios
-33,pendiente,,
-34,pendiente,,
+33,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,seguro de vida no menor al del Código del Trabajo (I-1308)
+34,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,reciprocidad en reintegros y recargos
 35,sin_regla,,el plazo para atender reclamos lo fija el Reglamento
 36,sin_regla,,deber de informar sobre seguridad de instalaciones
-37,pendiente,,
-38,pendiente,,
-39,pendiente,,
-40,pendiente,,
+37,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,factura diez días antes del vencimiento
+38,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,reintegro en 30 días por interrupción (I-1309)
+39,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,"facturación excesiva: promedio de seis meses, plazos de 10 y 30 días"
+40,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,rubros de la planilla y estimación por promedio
 41,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,"contrato de adhesión: fuente, términos de 3 y 5 días, aviso de 15 días, canal de terminación (I-1305, I-1306)"
 42,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,castellano y cláusulas agregadas
 43,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,cláusulas nulas
@@ -85,7 +85,7 @@ innumerado-tras-59-8,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), q
 75,pendiente,,
 76,pendiente,,
 77,pendiente,,
-78,pendiente,,
+78,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,sin cobro durante la suspensión (I-1309)
 79,pendiente,,
 80,pendiente,,
 81,sin_regla,,"competencia de la Defensoría del Pueblo, sin plazo"
@@ -98,8 +98,8 @@ innumerado-tras-59-8,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), q
 88,sin_regla,,acción popular
 89,sin_regla,,planes de estudio
 90,sin_regla,,difusión pública
-91,pendiente,,
+91,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,"telefonía por tiempo real, sin redondeo"
 92,sin_regla,,centros de acopio
-93,pendiente,,
+93,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorServiciosPublicos.lean,interés por el tiempo efectivo de mora (I-1310)
 94,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 481, 6-V-2019"
 95,sin_regla,,supletoriedad
