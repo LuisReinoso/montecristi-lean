@@ -22,19 +22,19 @@ articulo,estado,archivo,nota
 21,sin_regla,,funciones y organización de los órganos electorales
 22,sin_regla,,funciones y organización de los órganos electorales
 23,sin_regla,,"regla de competencia, interpretación o supletoriedad"
-24,pendiente,,
+24,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,"Cinco consejeros por seis años, renovación 2 y 3, cinco suplentes: igual al Art. 218"
 25,sin_regla,,funciones y organización de los órganos electorales
 26,pendiente,,
 27,pendiente,,
 28,pendiente,,
-29,pendiente,,
-30,pendiente,,
+29,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Quórum de tres y mayoría de presentes; desempate de quien preside (I-1018)
+30,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Reconsideración con tres votos; lo reconsiderado por unanimidad de cinco
 31,pendiente,,
 32,sin_regla,,funciones y organización de los órganos electorales
-33,pendiente,,
+33,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Orden del día con el apoyo de dos consejeros
 34,pendiente,,
 35,sin_regla,,funciones y organización de los órganos electorales
-36,pendiente,,
+36,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Juntas electorales: quórum de tres y desempate (I-1018)
 37,sin_regla,,funciones y organización de los órganos electorales
 38,pendiente,,
 39,pendiente,,
@@ -61,10 +61,10 @@ articulo,estado,archivo,nota
 60,sin_regla,,funciones y organización de los órganos electorales
 61,sin_regla,,funciones y organización de los órganos electorales
 62,sin_regla,,funciones y organización de los órganos electorales
-63,pendiente,,
+63,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Tribunal de cinco jueces por seis años y cinco suplentes: igual al Art. 220
 64,pendiente,,
-65,pendiente,,
-66,pendiente,,
+65,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,"Presidencia del Tribunal por tres años, reelegible sin límite"
+66,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,"Quórum de tres; tres votos en gestión, cinco presentes en sentencias (I-1019)"
 67,pendiente,,
 68,pendiente,,
 69,pendiente,,
@@ -72,7 +72,7 @@ articulo,estado,archivo,nota
 71,sin_regla,,funciones y organización de los órganos electorales
 72,pendiente,,
 73,sin_regla,,funciones y organización de los órganos electorales
-74,pendiente,,
+74,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Tribunal de cinco jueces por seis años y cinco suplentes: igual al Art. 220
 75,pendiente,,
 76,sin_regla,,funciones y organización de los órganos electorales
 77,sin_regla,,funciones y organización de los órganos electorales
@@ -87,7 +87,7 @@ articulo,estado,archivo,nota
 85,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Convocatoria con 120 días de anticipación
 86,sin_regla,,reitera principios de paridad y alternancia en la convocatoria
 87,pendiente,,
-88,pendiente,,
+88,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,La Corte Constitucional convoca tras 48 horas
 89,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Segunda vuelta: misma regla que el Art. 143 de la Constitución
 90,pendiente,,
 91,pendiente,,
