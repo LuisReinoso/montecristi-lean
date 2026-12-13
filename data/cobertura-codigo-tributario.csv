@@ -11,14 +11,14 @@ articulo,estado,archivo,nota
 10,sin_regla,,principio o declaración general; sin regla computable
 11,pendiente,,"Reformado por la ley del r.o.-9s. 392, 19-x-2026; el consolidado de lexis aún no lo recoge"
 11.1,pendiente,,"Reformado por la ley del r.o.-9s. 392, 19-x-2026; el consolidado de lexis aún no lo recoge"
-12,pendiente,,
+12,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,"días hábiles, meses y años, prórroga al día hábil siguiente (I-401, I-402)"
 13,sin_regla,,principio o declaración general; sin regla computable
 14,sin_regla,,principio o declaración general; sin regla computable
 15,sin_regla,,definición
 16,sin_regla,,definición
 17,sin_regla,,definición
 18,sin_regla,,definición
-19,pendiente,,
+19,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,exigibilidad a falta de fecha legal (I-403)
 20,sin_regla,,las estipulaciones con terceros no modifican la obligación; sin plazo ni monto
 21,pendiente,,
 22,pendiente,,"Lexis trae el texto de la Ley Orgánica de Integridad Pública (2025), declarada inconstitucional por la forma (R.O. Edición Constitucional 96, 3-X-2025); no está claro qué texto rige"
@@ -104,16 +104,16 @@ innumerado-tras-71-1,sin_regla,,"transacción: alcance, requisitos y efectos; si
 75,sin_regla,,organización y facultades de la administración; sin plazo ni monto
 76,sin_regla,,organización y facultades de la administración; sin plazo ni monto
 77,sin_regla,,organización y facultades de la administración; sin plazo ni monto
-78,pendiente,,
-79,pendiente,,
-80,pendiente,,
+78,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,tres días para declararse incompetente y tres para enviar
+79,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,tres días para avocar conocimiento
+80,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,ocho días para resolver el conflicto de competencia
 81,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 82,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 83,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 84,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
 85,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
-86,pendiente,,
-innumerado-tras-86-1,pendiente,,
+86,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,desde el día hábil siguiente a la notificación
+innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,suspensión de plazos por fuerza mayor
 87,sin_regla,,definición
 88,sin_regla,,definición
 89,sin_regla,,sistemas de determinación; sin plazo ni monto
