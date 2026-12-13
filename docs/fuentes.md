@@ -259,3 +259,32 @@ Notas sobre la copia:
 - Varias reformas de 2025 (Ley Orgánica de Solidaridad Nacional y Ley Orgánica de Integridad
   Pública) fueron declaradas inconstitucionales por las sentencias 51-25-IN/25 y 52-25-IN/25
   (R.O. E.C. 96, 3-X-2025). La copia las marca como derogadas.
+## Ley Orgánica del Servicio Público (LOSEP)
+
+R.O.-2S. 294, 6-X-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL | 9-IV-2026 | <https://www.dspace.espol.edu.ec/bitstreams/7f89109f-4f9f-4634-9286-f809fde0c358/download> |
+
+Copia guardada como `data/raw/comparacion/losep-edicioneslegales-2026.pdf`. La
+copia del SERCOP (<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-ORGANICA-DE-SERVICIO-PUBLICO-LOSEP.pdf>)
+no se pudo bajar: el servidor cortó la conexión.
+
+Notas:
+
+- **Ley Orgánica de Integridad Pública** (R.O.-3S. 68, 26-VI-2025). Los 26
+  numerales de su Art. 6 reformaron la LOSEP y su Disposición
+  Derogatoria Quinta derogó el Art. 89. Según la nota de la copia bajo el
+  Art. 81, la sentencia 52-25-IN/25 de la Corte Constitucional (R.O. E.C. 96,
+  3-X-2025) la declaró inconstitucional en su totalidad. La copia marca esos
+  artículos como "Reformado por la Sentencia 52-25-IN/25", vuelve a incluir el
+  Art. 89 y deja como derogados los literales que la ley había agregado
+  (Arts. 5.j, 51.m y 79.c) y el Art. 80.1.
+- **Art. 81.** La reforma de la Ley Orgánica para el Fortalecimiento de las
+  Áreas Protegidas (R.O.-4S. 80, 14-VII-2025) recaía sobre el texto de la Ley
+  de Integridad Pública y no se integra al texto vigente (nota de la copia).
+- **Art. 133.** No existe en el texto publicado en el Registro Oficial.
+- En la copia, los encabezados de los Arts. 118 y 133 no llevan guion, y
+  ocho artículos innumerados se escriben "Art. (…).-" o "Art. (...)-".
+  `scripts/comparar_citas.py` los normaliza para identificar los artículos.

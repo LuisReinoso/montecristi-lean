@@ -110,3 +110,13 @@ import LeyesEcuador.COIP.MedidasCautelares
 import LeyesEcuador.COIP.Instruccion
 import LeyesEcuador.COIP.Procedimientos
 import LeyesEcuador.COIP.Ejecucion
+import LeyesEcuador.LOSEP.Ingreso
+import LeyesEcuador.LOSEP.Nepotismo
+import LeyesEcuador.LOSEP.Licencias
+import LeyesEcuador.LOSEP.JornadaYHorasExtra
+import LeyesEcuador.LOSEP.CompensacionYSupresion
+import LeyesEcuador.LOSEP.RegimenDisciplinario
+import LeyesEcuador.LOSEP.RemuneracionUnificada
+import LeyesEcuador.LOSEP.OrganizacionYHuelga
+import LeyesEcuador.LOSEP.MovilidadYOcasionales
+import LeyesEcuador.LOSEP.AmbitoYProhibiciones

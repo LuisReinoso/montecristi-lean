@@ -58,6 +58,7 @@ norms = {
         "ley-seguridad-social-lexis-iess-2025.pdf",
     ),
     "coip": ("COIP", "coip-defensoria-2026.pdf"),
+    "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados.
@@ -116,6 +117,12 @@ for norm, file_name in current_files.items():
         " ",
         current,
     )
+    # La LOSEP de Ediciones Legales escribe algunos encabezados sin guion
+    # ("Art. 118.Intransferibilidad"), sin punto ("Art. (...)- Directiva") o
+    # con el carácter "…" ("Art. (…).- Derecho de organización").
+    if norm == "losep":
+        current = re.sub(r"\bArt\. (118|133)\.(?=[A-Z])", r"Art. \1.- ", current)
+        current = re.sub(r"\bArt\. \((?:…|\.\.\.)\)\.?\s?-", "Art. (...).-", current)
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )

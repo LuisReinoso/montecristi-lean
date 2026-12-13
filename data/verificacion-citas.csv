@@ -1728,3 +1728,223 @@ Responsabilidad.lean,168,coip,35,sí,sí,1.0,26,26,sí,responde por delito prete
 Responsabilidad.lean,179,coip,34,sí,sí,1.0,5 16,5,sí,favorabilidad en caso de conflicto entre dos normas de la misma materia que contemplen sanciones diferentes para un mism
 Responsabilidad.lean,183,coip,29,sí,sí,1.0,5 16,16,sí,se aplicará la ley penal posterior más benigna sin necesidad de petición de preferencia sobre la ley penal vigente al ti
 Responsabilidad.lean,194,coip,23,sí,sí,1.0,5,5,sí,al resolver la impugnación de una sanción no se podrá empeorar la situación de la persona procesada cuando esta es la ún
+AmbitoYProhibiciones.lean,21,losep,35,sí,no,1.0,3,3,sí,no excederán los techos y pisos para cada puesto o grupo ocupacional establecidos por el ministerio del trabajo en ningú
+AmbitoYProhibiciones.lean,31,losep,22,sí,no,1.0,3,3,sí,cuya participación en el capital o patrimonio esté compuesto por más del cincuenta por ciento por aporte de las instituc
+AmbitoYProhibiciones.lean,48,losep,32,sí,no,1.0,21,21,sí,desempeñen funciones de recepción inversión control administración y custodia de recursos públicos tienen obligación de
+AmbitoYProhibiciones.lean,63,losep,22,sí,no,1.0,24 116,24,sí,su cónyuge o conviviente en unión de hecho legalmente reconocida sus parientes hasta el cuarto grado de consanguinidad o
+AmbitoYProhibiciones.lean,78,losep,7,sí,no,1.0,116,116,sí,por el cumplimiento de sus deberes oficiales
+AmbitoYProhibiciones.lean,80,losep,12,sí,no,1.0,116,116,sí,será destituido con apego a la ley previo el sumario administrativo correspondiente
+AmbitoYProhibiciones.lean,91,losep,7,sí,no,1.0,24,24,sí,paralizar a cualquier título los servicios públicos
+AmbitoYProhibiciones.lean,92,losep,29,sí,no,1.0,24,24,sí,suspender el trabajo salvo el caso de huelga declarada de conformidad con las causales requisitos procedimiento y las co
+AmbitoYProhibiciones.lean,105,losep,10,sí,no,1.0,24,24,sí,negar las vacaciones injustificadamente a las servidoras y servidores públicos
+AmbitoYProhibiciones.lean,111,losep,12,sí,no,1.0,56,56,sí,se presentará treinta días posteriores a la expedición de las directrices presupuestarias
+AmbitoYProhibiciones.lean,133,losep,35,sí,no,1.0,56,56,sí,esta norma no se aplicará a los miembros activos de las fuerzas armadas y policía nacional universidades y escuelas poli
+AmbitoYProhibiciones.lean,136,losep,5,sí,no,1.0,56,56,sí,a su respectivo órgano legislativo
+AmbitoYProhibiciones.lean,144,losep,16,sí,no,1.0,67,67,sí,la designación se hará en base a los mejores puntajes que hayan obtenido en el concurso
+AmbitoYProhibiciones.lean,156,losep,14,sí,no,1.0,58 83,83,sí,las o los que ejerzan funciones con nombramiento a período fijo por mandato legal
+AmbitoYProhibiciones.lean,157,losep,8,sí,no,1.0,58 83,83,sí,las o los dignatarios elegidos por votación popular
+AmbitoYProhibiciones.lean,176,losep,20,sí,no,1.0,83,83,sí,perderá su condición de carrera y podrá ser libremente removido salvo que se desempeñe por encargo subrogación o nombram
+AmbitoYProhibiciones.lean,182,losep,14,sí,no,1.0,83,83,sí,no estarán sujetos a los procesos de evaluación de desempeño determinados en esta ley
+CompensacionYSupresion.lean,23,losep,42,sí,no,1.0,129,129,sí,tendrán derecho a recibir por una sola vez cinco salarios básicos unificados del trabajador privado por cada año de serv
+CompensacionYSupresion.lean,37,losep,14,sí,no,1.0,129,129,sí,de conformidad con el salario básico unificado vigente al 1 de enero del 2015
+CompensacionYSupresion.lean,76,losep,20,sí,no,1.0,129,129,sí,en caso de reingreso al sector público el jubilado que ya recibió este beneficio no tendrá derecho a recibirlo nuevament
+CompensacionYSupresion.lean,82,losep,44,sí,no,1.0,129,129,sí,los jubilados y quienes reciban pensiones de retiro solamente podrán reingresar al sector público en caso de ocupar pues
+CompensacionYSupresion.lean,99,losep,36,sí,no,1.0,119,119,sí,de suscitarse el fallecimiento o incapacidad total permanente la servidora o servidor o sus herederos en su caso serán i
+CompensacionYSupresion.lean,113,losep,41,sí,no,1.0,60,60,sí,para la supresión de puestos no se considerarán los puestos que ocupen las personas con discapacidad severa o quienes te
+CompensacionYSupresion.lean,116,losep,25,sí,no,1.0,60,60,sí,los puestos que ocupen las mujeres embarazadas aquellas que se encuentren gozando de su licencia de maternidad o del per
+CompensacionYSupresion.lean,137,losep,29,sí,no,1.0,60,60,sí,la supresión de puesto implica la eliminación de la partida respectiva y la prohibición de crearla nuevamente durante do
+CompensacionYSupresion.lean,144,losep,22,sí,no,1.0,60,60,sí,la entidad que suprima partidas no podrá celebrar contratos ocasionales en el ejercicio fiscal en curso en puestos de la
+CompensacionYSupresion.lean,150,losep,20,sí,no,1.0,89,89,sí,derecho preferente a que en caso de supresión de su actual puesto sea trasladado a puestos vacantes de naturaleza simila
+CompensacionYSupresion.lean,162,losep,16,sí,no,1.0,89,89,sí,solo serán destituidos por las causas determinadas en esta ley y luego del correspondiente sumario administrativo
+CompensacionYSupresion.lean,169,losep,33,sí,no,1.0,81,81,sí,los sesenta y cinco 65 años de edad habrán llegado al tope máximo de su carrera en el servicio público independientement
+CompensacionYSupresion.lean,174,losep,27,sí,no,1.0,81,81,sí,cumplan los requisitos establecidos en las leyes de la seguridad social para la jubilación y requieran retirarse volunta
+CompensacionYSupresion.lean,180,losep,38,sí,no,1.0,81,81,sí,las servidoras y servidores a los setenta 70 años de edad que cumplan los requisitos establecidos en las leyes de la seg
+Ingreso.lean,49,losep,30,sí,no,1.0,5,5,sí,haber sido declarado triunfador en el concurso de méritos y oposición salvo en los casos de las servidoras y servidores
+Ingreso.lean,62,losep,21,sí,no,1.0,5,5,sí,ser mayor de 18 años y estar en el pleno ejercicio de los derechos previstos por la constitución de la república
+Ingreso.lean,65,losep,13,sí,no,1.0,5,5,sí,los demás requisitos señalados en la constitución de la república y la ley
+Ingreso.lean,96,losep,27,sí,no,1.0,5,5,sí,para ocupar puestos de carrera deberán tener una residencia en el país de al menos 5 años y haber cumplido el respectivo
+Ingreso.lean,108,losep,16,sí,no,1.0,9,9,sí,entidades de derecho privado financiadas con el cincuenta por ciento 50 o más con recursos públicos
+Ingreso.lean,113,losep,15,sí,no,1.0,9,9,sí,sean deudores del estado por contribución o servicio que tenga un año de ser exigible
+Ingreso.lean,119,losep,17,sí,no,1.0,9,9,sí,se exceptúan los nombramientos expedidos o contratos celebrados a favor de personas que se encuentran en mora
+Ingreso.lean,120,losep,31,sí,no,1.0,9,9,sí,se hace constar en la declaración patrimonial juramentada de inicio de gestión el detalle de la deuda y del convenio o f
+Ingreso.lean,123,losep,11,sí,no,1.0,9,9,sí,no podrá aducirse inhabilidad especial por mora en ejercicio de funciones
+Ingreso.lean,138,losep,38,sí,no,1.0,14,14,sí,podrá reingresar al sector público solamente si devuelve el monto de la indemnización recibida menos el valor resultante
+Ingreso.lean,169,losep,9,sí,no,1.0,5 9 14 228 231,14,sí,retiro voluntario venta de renuncia y otras figuras similares
+Ingreso.lean,171,losep,5,sí,no,1.0,5 9 14 228 231,14,sí,compra de renuncia con indemnización
+Ingreso.lean,179,losep,8,sí,no,1.0,14,14,sí,si devolviere el valor de la indemnización percibida
+Ingreso.lean,181,losep,11,sí,no,1.0,14,14,sí,deberá devolver en forma previa la totalidad de la indemnización percibida
+Ingreso.lean,182,losep,20,sí,no,1.0,14,14,sí,las ex servidoras o los ex servidores que habiendo renunciado voluntariamente no recibieron indemnización alguna podrán
+Ingreso.lean,186,losep,20,sí,no,1.0,14,14,sí,únicamente a cargos de nombramiento provisional y a cargos o funciones de libre nombramiento y remoción establecidos en
+Ingreso.lean,218,losep,42,sí,no,1.0,15,15,sí,la servidora o servidor público legalmente destituido no podrá reingresar al sector público en un período de dos años co
+Ingreso.lean,234,losep,24,sí,no,1.0,16,16,sí,el término para posesionarse del cargo público será de quince días contados a partir de la notificación y en caso de no
+Ingreso.lean,244,losep,23,sí,no,1.0,18,18,sí,los nombramientos deberán ser registrados dentro del plazo de quince días en la unidad de administración de talento huma
+Ingreso.lean,253,losep,36,sí,no,1.0,17,17,sí,se encuentra sujeto a evaluación durante un periodo de tres meses superado el cual o en caso de no haberse practicado se
+Ingreso.lean,267,losep,10,sí,no,1.0,17,17,sí,serán evaluados dentro de un periodo máximo de seis meses
+Ingreso.lean,273,losep,10,sí,no,1.0,17,17,sí,no podrá exceder el tiempo determinado para la señalada licencia
+Ingreso.lean,280,losep,17,sí,no,1.0,20,20,sí,no inscribirá nombramientos o contratos de las personas que no cumplan los requisitos previstos en esta ley
+Ingreso.lean,287,losep,18,sí,no,1.0,86,86,sí,haber sido declarado ganador del concurso de méritos y oposición lo que debe constar en el acta respectiva
+Ingreso.lean,288,losep,6,sí,no,1.0,86,86,sí,haber sido posesionado en el cargo
+JornadaYHorasExtra.lean,19,losep,25,sí,no,1.0,25,25,sí,se cumple por ocho horas diarias efectivas y continuas de lunes a viernes y durante los cinco días de cada semana con cu
+JornadaYHorasExtra.lean,33,losep,23,sí,no,1.0,25,25,sí,con períodos de descanso desde treinta minutos hasta dos horas diarias para el almuerzo que no estarán incluidos en la j
+JornadaYHorasExtra.lean,49,losep,34,sí,no,1.0,25,25,sí,ejecuten trabajos peligrosos realicen sus actividades en ambientes insalubres o en horarios nocturnos tendrán derecho a
+JornadaYHorasExtra.lean,62,losep,18,sí,no,1.0,innumerado-tras-25-1,innumerado-tras-25-1,sí,el tiempo de desconexión deberá ser de al menos doce horas continuas en un periodo de veinticuatro horas
+JornadaYHorasExtra.lean,71,losep,25,sí,no,1.0,innumerado-tras-25-1,innumerado-tras-25-1,sí,en ningún caso el empleador podrá establecer comunicaciones ni formular órdenes u otros requerimientos en días de descan
+JornadaYHorasExtra.lean,80,losep,18,sí,no,1.0,114,114,sí,hasta por cuatro horas posteriores a la misma hasta por un total máximo de sesenta horas al mes
+JornadaYHorasExtra.lean,85,losep,31,sí,no,1.0,114,114,sí,a partir de las 24h00 hasta las 06h00 durante los días hábiles y durante los días feriados y de descanso obligatorio has
+JornadaYHorasExtra.lean,108,losep,13,sí,no,1.0,114,114,sí,serán pagadas respectivamente con un recargo equivalente al 25 y 60 por ciento
+JornadaYHorasExtra.lean,109,losep,45,sí,no,1.0,114,114,sí,el trabajo que se desarrollare en sábados domingos o días de descanso obligatorio será pagado con el 100 de recargo y el
+JornadaYHorasExtra.lean,120,losep,27,sí,no,1.0,114,114,sí,para el cálculo de dichas horas se tomará como base la remuneración que perciba la servidora o servidor público que corr
+JornadaYHorasExtra.lean,123,losep,10,sí,no,1.0,114,114,sí,comprendidos dentro de la escala remunerativa del nivel jerárquico superior
+JornadaYHorasExtra.lean,159,losep,28,sí,no,1.0,114,114,sí,en caso que una servidora o servidor sea obligado a laborar sobre los límites establecidos en este artículo se le recono
+Licencias.lean,25,losep,28,sí,no,1.0,27,27,sí,por enfermedad que determine imposibilidad física o psicológica debidamente comprobada para la realización de sus labore
+Licencias.lean,38,losep,37,sí,no,1.0,27,27,sí,por maternidad toda servidora pública tiene derecho a una licencia con remuneración de doce 12 semanas por el nacimiento
+Licencias.lean,50,losep,47,sí,no,1.0,27,27,sí,por paternidad el servidor público tiene derecho a licencia con remuneración por el plazo de quince 15 días contados des
+Licencias.lean,55,losep,54,sí,no,1.0,27,27,sí,en los casos de nacimientos prematuros o en condiciones de cuidado especial se prolongará la licencia por paternidad con
+Licencias.lean,70,losep,27,sí,no,1.0,27,27,sí,los padres adoptivos tendrán derecho a una licencia adopción por treinta 30 días a partir del egresamiento de la persona
+Licencias.lean,77,losep,42,sí,no,1.0,27,27,sí,la servidora o servidor público tendrá derecho a veinte y cinco días de licencia con remuneración para atender los casos
+Licencias.lean,98,losep,12,sí,no,1.0,27,27,sí,los parientes hasta el segundo grado de consanguinidad o segundo de afinidad
+Licencias.lean,99,losep,18,sí,no,1.0,27,27,sí,para el caso del cónyuge o conviviente en unión de hecho legalmente reconocida del padre madre o hijos
+Licencias.lean,101,losep,42,sí,no,1.0,27,27,sí,hasta por ocho días al igual que para el caso de siniestros que afecten gravemente la propiedad o los bienes de la servi
+Licencias.lean,128,losep,13,sí,no,1.0,27,27,sí,en caso de requerir tiempo adicional se lo contabilizará con cargo a vacaciones
+Licencias.lean,134,losep,6,sí,no,1.0,27,27,sí,por matrimonio tres días en total
+Licencias.lean,139,losep,40,sí,no,1.0,28,28,sí,la jefa o el jefe de una oficina podrá conceder licencia sin remuneración hasta por quince días calendario y con aprobac
+Licencias.lean,154,losep,19,sí,no,1.0,28,28,sí,siempre que la servidora o servidor hubiere cumplido al menos dos años de servicio en la institución donde trabaja
+Licencias.lean,160,losep,36,sí,no,1.0,28,28,sí,tendrán derecho a una licencia opcional y voluntaria sin remuneración hasta por doce 12 meses adicionales para atender a
+Licencias.lean,180,losep,47,sí,no,1.0,28 152.1,28,sí,podrán solicitar dentro de los 3 días posteriores a la terminación de la licencia o permiso de paternidad o maternidad l
+Licencias.lean,196,losep,23,sí,no,1.0,29,29,sí,toda servidora o servidor público tendrá derecho a disfrutar de treinta días de vacaciones anuales pagadas después de on
+Licencias.lean,220,losep,9,sí,no,1.0,29 32,29,sí,las vacaciones podrán ser acumuladas hasta por sesenta días
+Licencias.lean,221,losep,12,sí,no,1.0,29 32,32,sí,con excepción de las vacaciones que podrán acumularse hasta por dos períodos
+Licencias.lean,229,losep,37,sí,no,1.0,29,29,sí,este derecho no podrá ser compensado en dinero salvo en el caso de cesación de funciones en que se liquidarán las vacaci
+Licencias.lean,257,losep,24,sí,no,1.0,33,33,sí,la autoridad nominadora concederá permisos hasta por tres horas diarias para estudios regulares siempre y cuando se acre
+Licencias.lean,259,losep,15,sí,no,1.0,33,33,sí,no se concederán estos permisos a las o los servidores que laboren en jornada especial
+Licencias.lean,265,losep,31,sí,no,1.0,33,33,sí,las servidoras públicas tendrán permiso para el cuidado del recién nacido por dos horas diarias durante durante quince 1
+Licencias.lean,272,losep,37,sí,no,1.0,33,33,sí,tendrán derecho a permiso de dos horas diarias para el cuidado de familiares dentro del cuarto grado de consanguinidad y
+Licencias.lean,289,losep,17,sí,no,1.0,33,33,sí,los permisos previstos en este artículo se considerarán sin cargo a vacaciones ni reducción de las remuneraciones
+Licencias.lean,295,losep,29,sí,no,1.0,34,34,sí,podrán concederse permisos imputables a vacaciones siempre que éstos no excedan los días de vacación a los que la servid
+MovilidadYOcasionales.lean,24,losep,21,sí,no,1.0,30,30,sí,con su aceptación por escrito previo el dictamen favorable de la unidad de administración del talento humano hasta por d
+MovilidadYOcasionales.lean,25,losep,26,sí,no,1.0,30,30,sí,siempre que la servidora o servidor hubiere cumplido un año de servicio en la institución donde trabaja y cumpla con los
+MovilidadYOcasionales.lean,33,losep,17,sí,no,1.0,30,30,sí,la servidora o servidor público en goce de esta comisión tendrá derecho a percibir la remuneración mayor
+MovilidadYOcasionales.lean,40,losep,33,sí,no,1.0,30,30,sí,una vez concluida la comisión de servicios la servidora o servidor deberá prestar sus servicios para la administración p
+MovilidadYOcasionales.lean,46,losep,14,sí,no,1.0,31,31,sí,previa su aceptación por escrito y hasta por seis años durante su carrera administrativa
+MovilidadYOcasionales.lean,47,losep,15,sí,no,1.0,31,31,sí,se exceptúan de esta disposición los períodos para el ejercicio de puestos de elección popular
+MovilidadYOcasionales.lean,68,losep,31,sí,no,1.0,35 36,35,sí,de un puesto a otro vacante de igual clase y categoría o de distinta clase pero de igual remuneración dentro de la misma
+MovilidadYOcasionales.lean,70,losep,5,sí,no,1.0,35 36,36,sí,ambos puestos tengan igual remuneración
+MovilidadYOcasionales.lean,71,losep,12,sí,no,1.0,35 36,36,sí,cumpla los requerimientos para el puesto al cual va a ser trasladado
+MovilidadYOcasionales.lean,78,losep,11,sí,no,1.0,38,38,sí,por un período máximo de diez meses en un año calendario
+MovilidadYOcasionales.lean,92,losep,15,sí,no,1.0,39,39,sí,siempre que sean puestos de los mismos niveles profesionales administrativos o técnicos en ambas instituciones
+MovilidadYOcasionales.lean,95,losep,11,sí,no,1.0,39,39,sí,por el intercambio voluntario de puestos no podrá mediar pago alguno
+MovilidadYOcasionales.lean,99,losep,20,sí,no,1.0,39,39,sí,en caso de comprobarse el pago previo sumario administrativo se procederá a la destitución de las o los servidores sumar
+MovilidadYOcasionales.lean,103,losep,22,sí,no,1.0,40,40,sí,a un lugar distinto del domicilio civil de la servidora o servidor público se podrá hacer solamente con su aceptación po
+MovilidadYOcasionales.lean,111,losep,34,sí,no,1.0,58,58,sí,no podrá sobrepasar el veinte por ciento de la totalidad del personal de la entidad contratante en caso de que se supera
+MovilidadYOcasionales.lean,124,losep,28,sí,no,1.0,58,58,sí,derecho a todos los beneficios económicos contemplados para el personal de nombramiento permanente con excepción de las
+MovilidadYOcasionales.lean,135,losep,20,sí,no,1.0,58,58,sí,en el caso de las mujeres embarazadas la vigencia del contrato durará hasta el fin del del período de lactancia
+MovilidadYOcasionales.lean,145,losep,29,sí,no,1.0,58,58,sí,se considerará que las necesidades institucionales pasan a ser permanentes cuando luego de un año de contratación ocasio
+MovilidadYOcasionales.lean,151,losep,34,sí,no,1.0,58,58,sí,no se concederá licencias y comisiones de servicios con o sin remuneración para estudios regulares o de postgrados dentr
+MovilidadYOcasionales.lean,159,losep,13,sí,no,1.0,64,64,sí,que cuenten con más de veinte y cinco servidoras o servidores en total
+MovilidadYOcasionales.lean,161,losep,13,sí,no,1.0,64,64,sí,de manera progresiva y hasta un 4 del total de servidores o servidoras
+MovilidadYOcasionales.lean,187,losep,36,sí,no,1.0,64,64,sí,una multa equivalente a cinco salarios básicos unificados del trabajador privado en general en caso de mantenerse el inc
+MovilidadYOcasionales.lean,196,losep,7,sí,no,1.0,64,64,sí,esto constituirá causal de remoción o destitución
+MovilidadYOcasionales.lean,201,losep,12,sí,no,1.0,64,64,sí,el cincuenta por ciento de la misma ingresará al ministerio del trabajo
+MovilidadYOcasionales.lean,202,losep,11,sí,no,1.0,64,64,sí,el restante cincuenta por ciento ingresará al consejo nacional de discapacidades
+MovilidadYOcasionales.lean,221,losep,12,sí,no,1.0,73,73,sí,por un lapso igual al triple del tiempo de formación o capacitación
+MovilidadYOcasionales.lean,231,losep,23,sí,no,1.0,73 74,74,sí,el valor total o la parte proporcional de lo invertido en su formación o capacitación en un plazo no mayor a 60 días
+Nepotismo.lean,45,losep,24,sí,no,1.0,6,6,sí,a sus parientes comprendidos hasta el cuarto grado de consanguinidad y segundo de afinidad a su cónyuge o con quien mant
+Nepotismo.lean,79,losep,10,sí,no,1.0,6,6,sí,designar nombrar posesionar y o contratar en la misma entidad
+Nepotismo.lean,80,losep,20,sí,no,1.0,6,6,sí,la prohibición señalada se extiende a los parientes de los miembros de cuerpos colegiados o directorios de la respectiva
+Nepotismo.lean,82,losep,36,sí,no,1.0,6,6,sí,se exceptúa a las servidoras y servidores de carrera que mantengan una relación de parentesco con las autoridades siempr
+Nepotismo.lean,95,losep,34,sí,no,1.0,6,6,sí,los contratos seguirán vigentes hasta la culminación de su plazo y la autoridad nominadora estará impedida de renovarlos
+Nepotismo.lean,113,losep,37,sí,no,1.0,6,6,sí,en ningún caso se podrá contratar asesoras o asesores que tengan parentesco dentro de cuarto grado de consanguinidad o s
+Nepotismo.lean,119,losep,41,sí,no,1.0,6,6,sí,el cónyuge o parientes hasta el cuarto grado de consanguinidad y segundo de afinidad del presidente de la república o vi
+Nepotismo.lean,135,losep,13,sí,no,1.0,7,7,sí,carecerán de validez jurídica no causarán egreso económico alguno y serán considerados nulos
+Nepotismo.lean,137,losep,25,sí,no,1.0,7,7,sí,la autoridad nominadora que designe o contrate personal contraviniendo la prohibición de nepotismo establecida en esta l
+Nepotismo.lean,158,losep,31,sí,no,1.0,7,7,sí,se excluye de esta sanción a los servidores que previo al registro y posesión del nombramiento o contrato notificaron po
+Nepotismo.lean,168,losep,24,sí,no,1.0,8,8,sí,comprendidos hasta el cuarto grado de consanguinidad o segundo de afinidad con el contralor subcontralor y directores re
+Nepotismo.lean,212,constitucion-2008,5,sí,no,1.0,233,233,sí,desempeñar empleos o cargos públicos
+Nepotismo.lean,219,losep,33,sí,no,1.0,10,10,sí,delitos de peculado enriquecimiento ilícito concusión cohecho tráfico de influencias oferta de realizar tráfico de influ
+Nepotismo.lean,223,losep,6,sí,no,1.0,10,10,sí,defraudaciones a las instituciones del estado
+Nepotismo.lean,224,losep,22,sí,no,1.0,10,10,sí,delitos aduaneros tráfico de sustancias estupefacientes y psicotrópicas lavado de activos acoso sexual explotación sexua
+Nepotismo.lean,232,losep,25,sí,no,1.0,10,10,sí,estarán prohibidos de ejercer un cargo un puesto función o dignidad en el sector público las personas que tengan bienes
+Nepotismo.lean,253,losep,30,sí,no,1.0,11,11,sí,si el infractor no fuere separado en el plazo máximo de cuarenta y cinco días contados a partir de la solicitud de remoc
+Nepotismo.lean,278,losep,13,sí,no,1.0,12,12,sí,ninguna persona desempeñará al mismo tiempo más de un puesto o cargo público
+Nepotismo.lean,279,losep,19,sí,no,1.0,12,12,sí,siempre que el ejercicio de la docencia lo permita y no interfiera con el desempeño de la función pública
+Nepotismo.lean,281,losep,14,sí,no,1.0,12,12,sí,igual excepción se aplicará a los músicos profesionales de las orquestas sinfónicas del país
+Nepotismo.lean,282,losep,16,sí,no,1.0,12,12,sí,que por el ejercicio de sus cargos deban integrar directorios y organismos similares del sector público
+Nepotismo.lean,284,losep,9,sí,no,1.0,12,12,sí,siempre y cuando su horario de trabajo lo permita
+Nepotismo.lean,311,losep,19,sí,no,1.0,12,12,sí,se le otorgará de manera obligatoria licencia sin remuneración por el periodo de tiempo para el cual fue electo
+Nepotismo.lean,317,losep,22,sí,no,1.0,13,13,sí,quien desempeñare dos o más puestos cuya simultaneidad prohíbe esta ley será removido de aquellos y perderá de hecho tod
+Nepotismo.lean,328,losep,25,sí,no,1.0,117,117,sí,percibirá dos o más remuneraciones provenientes de funciones puestos o empleos desempeñados en las entidades y organismo
+Nepotismo.lean,331,losep,17,sí,no,1.0,117,117,sí,siempre que existan disponibilidades presupuestarias y las labores se realicen fuera de la jornada ordinaria de trabajo
+Nepotismo.lean,339,losep,13,sí,no,1.0,117,117,sí,no se procederá al pago de dietas por su participación en los mismos
+OrganizacionYHuelga.lean,39,losep,72,sí,no,1.0,innumerado-tras-49-1,innumerado-tras-49-1,sí,se excluye de este derecho a los miembros en servicio activo de las fuerzas armadas y de la policía nacional así como a
+OrganizacionYHuelga.lean,50,losep,24,sí,no,1.0,innumerado-tras-49-5,innumerado-tras-49-5,sí,por un comité cuyas afiliadas y afiliados representen al menos la mitad más uno de todas las y los servidores de la mism
+OrganizacionYHuelga.lean,72,losep,24,sí,no,1.0,innumerado-tras-49-6,innumerado-tras-49-6,sí,la directiva deberá estar integrada únicamente por servidoras y servidores públicos de carrera de una misma institución
+OrganizacionYHuelga.lean,83,losep,46,sí,no,1.0,innumerado-tras-49-11,innumerado-tras-49-11,sí,los mecanismos de aportación para el financiamiento del comité de las y los servidores públicos podrán ser de hasta el u
+OrganizacionYHuelga.lean,96,losep,29,sí,no,1.0,innumerado-tras-49-14,innumerado-tras-49-14,sí,la máxima autoridad de la institución pública convocará al comité de las y los servidores públicos en el término de cuar
+OrganizacionYHuelga.lean,101,losep,17,sí,no,1.0,innumerado-tras-49-14,innumerado-tras-49-14,sí,el diálogo social se llevará a cabo dentro de un tiempo no mayor a treinta 30 días
+OrganizacionYHuelga.lean,102,losep,15,sí,no,1.0,innumerado-tras-49-14,innumerado-tras-49-14,sí,por acuerdo entre las partes se podrá ampliar dicho plazo por quince 15 días más
+OrganizacionYHuelga.lean,107,losep,19,sí,no,1.0,innumerado-tras-49-14,innumerado-tras-49-14,sí,deberá comunicarse al ministerio de trabajo en el término de cinco 5 días contados a partir de su suscripción
+OrganizacionYHuelga.lean,145,losep,8,sí,no,1.0,innumerado-tras-49-18,innumerado-tras-49-18,sí,esta prohibición de paralización incluye los servicios administrativos
+OrganizacionYHuelga.lean,160,losep,17,sí,no,1.0,innumerado-tras-49-19,innumerado-tras-49-19,sí,el comité de las y los servidores públicos por decisión de la mayoría absoluta de sus miembros
+OrganizacionYHuelga.lean,176,losep,10,sí,no,1.0,innumerado-tras-49-20,innumerado-tras-49-20,sí,la huelga se podrá declarar únicamente en los siguientes casos
+OrganizacionYHuelga.lean,177,losep,15,sí,no,1.0,innumerado-tras-49-20,innumerado-tras-49-20,sí,por falta de pago de la remuneración mensual unificada por más de tres meses consecutivos
+OrganizacionYHuelga.lean,195,losep,15,sí,no,1.0,innumerado-tras-49-21,innumerado-tras-49-21,sí,procederá la suspensión de labores únicamente después de veinte 20 días de declarada la huelga
+OrganizacionYHuelga.lean,201,losep,36,sí,no,1.0,innumerado-tras-49-22,innumerado-tras-49-22,sí,dentro de las cuarenta y ocho 48 horas de recibida por la institución del estado la notificación con la declaratoria de
+OrganizacionYHuelga.lean,204,losep,20,sí,no,1.0,innumerado-tras-49-22,innumerado-tras-49-22,sí,a falta de acuerdo la modalidad de la prestación de los servicios mínimos será establecida por el ministerio del trabajo
+OrganizacionYHuelga.lean,223,losep,35,sí,no,1.0,innumerado-tras-49-23,innumerado-tras-49-23,sí,se considerarán huelgas ilegales a todas aquellas suspensiones colectivas de trabajo distintas a las establecidas en est
+OrganizacionYHuelga.lean,226,losep,13,sí,no,1.0,innumerado-tras-49-23,innumerado-tras-49-23,sí,es ilegal la huelga en la que no se presten los servicios mínimos
+OrganizacionYHuelga.lean,232,losep,15,sí,no,1.0,innumerado-tras-49-23,innumerado-tras-49-23,sí,las y los servidores públicos huelguistas no percibirán sus remuneraciones por los días no laborados
+OrganizacionYHuelga.lean,249,losep,21,sí,no,1.0,innumerado-tras-49-28,innumerado-tras-49-28,sí,para que dentro del término de veinte 20 días contados desde la notificación del conflicto se busque una solución al mis
+OrganizacionYHuelga.lean,251,losep,7,sí,no,1.0,innumerado-tras-49-28,innumerado-tras-49-28,sí,en el término de veinticuatro 24 horas
+OrganizacionYHuelga.lean,252,losep,9,sí,no,1.0,innumerado-tras-49-28,innumerado-tras-49-28,sí,hasta con cuarenta y ocho 48 horas de anticipación
+RegimenDisciplinario.lean,22,losep,8,sí,no,1.0,42,42,sí,las faltas se clasifican en leves y graves
+RegimenDisciplinario.lean,28,losep,10,sí,no,1.0,43,43,sí,las sanciones disciplinarias por orden de gravedad son las siguientes
+RegimenDisciplinario.lean,46,losep,21,sí,no,1.0,42,42,sí,las faltas leves darán lugar a la imposición de sanciones de amonestación verbal amonestación escrita o sanción pecuniar
+RegimenDisciplinario.lean,48,losep,19,sí,no,1.0,42,42,sí,las faltas graves darán lugar a la imposición de sanciones de suspensión o destitución previo el correspondiente sumario
+RegimenDisciplinario.lean,67,losep,11,sí,no,1.0,42,42,sí,la reincidencia del cometimiento de faltas leves se considerará falta grave
+RegimenDisciplinario.lean,72,losep,22,sí,no,1.0,43,43,sí,la amonestación escrita se impondrá cuando la servidora o servidor haya recibido durante un mismo mes calendario dos o m
+RegimenDisciplinario.lean,78,losep,17,sí,no,1.0,43,43,sí,la sanción pecuniaria administrativa o multa no excederá el monto del diez por ciento de la remuneración
+RegimenDisciplinario.lean,97,losep,60,sí,no,1.0,innumerado-tras-43-1,innumerado-tras-43-1,sí,el cien por ciento de la sanción pecuniaria administrativa o multa que se imponga a una o un servidor público de una ins
+RegimenDisciplinario.lean,115,losep,13,sí,no,1.0,45,45,sí,no se suspenderá y continuará aún en ausencia de la servidora o servidor
+RegimenDisciplinario.lean,120,losep,38,sí,no,1.0,46,46,sí,los valores que dejó de recibir con los correspondientes intereses valores a los cuales deberá imputarse y descontarse l
+RegimenDisciplinario.lean,128,losep,28,sí,no,1.0,46,46,sí,el pago se efectuará dentro de un término no mayor de sesenta días contado a partir de la fecha en que se ejecutorió el
+RegimenDisciplinario.lean,137,losep,15,sí,no,1.0,23,23,sí,dentro del término de cinco días posteriores a la ejecutoria de la sentencia o resolución
+RegimenDisciplinario.lean,143,losep,14,sí,no,1.0,23,23,sí,podrá ejercitarse hasta treinta días después de haber sido licenciados de las fuerzas armadas
+RegimenDisciplinario.lean,148,losep,24,sí,no,1.0,23,23,sí,mantener a sus hijos e hijas hasta los cinco 5 años en un centro de cuidado infantil pagado y elegido por la entidad púb
+RegimenDisciplinario.lean,172,losep,5,sí,no,1.0,43 47,47,sí,la remoción no constituye sanción
+RegimenDisciplinario.lean,192,losep,11,sí,no,1.0,48,48,sí,abandono injustificado del trabajo por tres o más días laborables consecutivos
+RegimenDisciplinario.lean,193,losep,22,sí,no,1.0,48,48,sí,incurrir durante el lapso de un año en más de dos infracciones que impliquen sanción disciplinaria de suspensión sin goc
+RegimenDisciplinario.lean,195,losep,17,sí,no,1.0,48,48,sí,haber obtenido la calificación de insuficiente en el proceso de evaluación del desempeño por segunda vez consecutiva
+RegimenDisciplinario.lean,209,losep,32,sí,no,1.0,49,49,sí,por asuntos relacionados con una indebida administración manejo custodia o depósito de recursos públicos bienes públicos
+RegimenDisciplinario.lean,218,losep,15,sí,no,1.0,78,78,sí,el resultado de la evaluación del desempeño se sujetará a la siguiente escala de calificaciones
+RegimenDisciplinario.lean,228,losep,19,sí,no,1.0,78,78,sí,los resultados de la evaluación serán notificados a la servidora o servidor evaluado en un plazo de ocho días
+RegimenDisciplinario.lean,230,losep,7,sí,no,1.0,78,78,sí,en un plazo máximo de ocho días
+RegimenDisciplinario.lean,233,losep,22,sí,no,1.0,78,78,sí,un tribunal integrado por tres servidores incluidos en la escala del nivel jerárquico superior que no hayan intervenido
+RegimenDisciplinario.lean,249,losep,20,sí,no,1.0,80,80,sí,la servidora o servidor que obtuviere la calificación de insuficiente será destituido de su puesto previo el respectivo
+RegimenDisciplinario.lean,251,losep,23,sí,no,1.0,80,80,sí,será nuevamente evaluado en el plazo de tres meses y si nuevamente mereciere la calificación de regular dará lugar a que
+RegimenDisciplinario.lean,254,losep,8,sí,no,1.0,80,80,sí,será considerado para los ascensos promociones o reconocimientos
+RegimenDisciplinario.lean,262,losep,28,sí,no,1.0,77,77,sí,las evaluaciones a las y los servidores públicos se realizarán una vez al año a excepción de las y los servidores que hu
+RegimenDisciplinario.lean,282,losep,13,sí,no,1.0,90,90,sí,en el término de noventa días contados desde la notificación del acto administrativo
+RegimenDisciplinario.lean,287,losep,25,sí,no,1.0,91,91,sí,caducarán en el término de noventa días contados desde la fecha en que pudieron hacerse efectivos salvo que tuvieren otr
+RegimenDisciplinario.lean,294,losep,51,sí,no,1.0,92,92,sí,igualmente prescribirán en el término de noventa días las acciones de la autoridad para imponer las sanciones disciplina
+RemuneracionUnificada.lean,28,losep,33,sí,no,1.0,innumerado-tras-4.1-2,innumerado-tras-4.1-2,sí,en caso de duda sobre el alcance de las disposiciones de esta ley las y los funcionarios judiciales y administrativos la
+RemuneracionUnificada.lean,62,losep,16,sí,no,1.0,96,96,sí,en esta remuneración mensual unificada no se sumarán aquellos ingresos que correspondan a los siguientes conceptos
+RemuneracionUnificada.lean,69,losep,12,sí,no,1.0,96,96,sí,resulta de dividir para doce la suma de todos los ingresos anuales
+RemuneracionUnificada.lean,87,losep,18,sí,no,1.0,97,97,sí,tienen derecho a percibir la doceava parte del valor de su remuneración adicional a la que recibe mensualmente
+RemuneracionUnificada.lean,95,losep,25,sí,no,1.0,97,97,sí,a pedido escrito de la servidora o el servidor público este valor podrá recibirse de forma acumulada hasta el 20 de dici
+RemuneracionUnificada.lean,115,losep,23,sí,no,1.0,98,98,sí,una bonificación adicional anual equivalente a una remuneración básica unificada vigente a la fecha de pago que será can
+RemuneracionUnificada.lean,126,losep,38,sí,no,1.0,98,98,sí,para el caso de las servidoras y servidores públicos del régimen especial de galápagos se pagará una remuneración básica
+RemuneracionUnificada.lean,135,losep,30,sí,no,1.0,98,98,sí,hasta el 15 de abril de cada año en las regiones de la costa e insular y hasta el 15 de agosto en las regiones de la sie
+RemuneracionUnificada.lean,155,losep,28,sí,no,1.0,99 196,99,sí,tienen derecho a recibir anualmente y a partir del segundo año por concepto de fondos de reserva una remuneración mensua
+RemuneracionUnificada.lean,167,losep,38,sí,no,1.0,107,107,sí,la remuneración se pagará desde el primer día del mes siguiente al de la fecha de registro del nombramiento o contrato s
+RemuneracionUnificada.lean,170,losep,12,sí,no,1.0,107,107,sí,desde el día en que inicie el ejercicio efectivo de sus funciones
+RemuneracionUnificada.lean,175,losep,33,sí,no,1.0,108 110,110,sí,serán fraccionables dentro de un mismo mes entre dos personas por lo que el servidor cesante percibirá la remuneración í
+RemuneracionUnificada.lean,179,losep,6,sí,no,1.0,108 110,108,sí,será proporcional al tiempo efectivamente trabajado
+RemuneracionUnificada.lean,199,losep,28,sí,no,1.0,118,118,sí,los valores de remuneraciones y pensiones de las servidoras y servidores sujetos a esta ley son intransferibles e inemba
+RemuneracionUnificada.lean,211,losep,26,sí,no,1.0,118,118,sí,se prohíbe toda clase de descuentos de las remuneraciones de la servidora o servidor público que no sean expresamente au
+RemuneracionUnificada.lean,219,losep,18,sí,no,1.0,124,124,sí,no podrá superar los tres salarios básicos unificados por mes para los trabajadores en general del sector privado
+RemuneracionUnificada.lean,229,losep,19,sí,no,1.0,126,126,sí,recibirá la diferencia de la remuneración mensual unificada que corresponda al subrogado durante el tiempo que dure el r
+RemuneracionUnificada.lean,244,losep,32,sí,no,1.0,135,135,sí,se fija una pensión vitalicia mensual equivalente al setenta y cinco por ciento de la remuneración vigente a favor de la
+RemuneracionUnificada.lean,247,losep,14,sí,no,1.0,135,135,sí,no hubiesen concluido el período para el que fueron electos por haber sido cesados
+RemuneracionUnificada.lean,259,losep,17,sí,no,1.0,135,135,sí,tendrá derecho a la pensión establecida en este título correspondiente a la del presidente de la república
+RemuneracionUnificada.lean,274,losep,17,sí,no,1.0,136,136,sí,el mismo derecho se reconocerá a favor del cónyuge o conviviente en unión de hecho legalmente reconocido
+RemuneracionUnificada.lean,275,losep,24,sí,no,1.0,136,136,sí,a falta del cónyuge o conviviente se harán acreedores a tal beneficio los hijos menores de edad o mayores de edad con di
