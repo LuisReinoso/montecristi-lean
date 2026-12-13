@@ -1948,3 +1948,160 @@ RemuneracionUnificada.lean,247,losep,14,sí,no,1.0,135,135,sí,no hubiesen concl
 RemuneracionUnificada.lean,259,losep,17,sí,no,1.0,135,135,sí,tendrá derecho a la pensión establecida en este título correspondiente a la del presidente de la república
 RemuneracionUnificada.lean,274,losep,17,sí,no,1.0,136,136,sí,el mismo derecho se reconocerá a favor del cónyuge o conviviente en unión de hecho legalmente reconocido
 RemuneracionUnificada.lean,275,losep,24,sí,no,1.0,136,136,sí,a falta del cónyuge o conviviente se harán acreedores a tal beneficio los hijos menores de edad o mayores de edad con di
+Guardas.lean,8,codigo-civil,24,sí,no,1.0,21 33 520 525 532 533 535 537 539 545,545,sí,el tutor o curador tendrá en general en recompensa de su trabajo la décima parte de los frutos de los bienes pupilares q
+Guardas.lean,26,codigo-civil,13,sí,no,1.0,520,520,sí,no pueden ser tutores o curadores los que no hayan cumplido dieciocho años
+Guardas.lean,32,codigo-civil,9,sí,no,1.0,520,520,sí,se aguardará que los cumpla para conferirle el cargo
+Guardas.lean,33,codigo-civil,28,sí,no,1.0,520,520,sí,pero será inválido el nombramiento del tutor o curador menor cuando llegando a los dieciocho sólo tendría que ejercer la
+Guardas.lean,62,codigo-civil,6,sí,no,1.0,533 535 537,533,sí,han cumplido sesenta y cinco años
+Guardas.lean,63,codigo-civil,21,sí,no,1.0,533 535 537,533,sí,los que ejercen ya dos guardas y los que estando casados o teniendo hijos bajo patria potestad ejercen ya una guarda
+Guardas.lean,64,codigo-civil,11,sí,no,1.0,533 535 537,533,sí,los que tienen bajo su patria potestad cinco o más hijos
+Guardas.lean,65,codigo-civil,21,sí,no,1.0,533 535 537,535,sí,la excusa del numeral 8 del art 533 no podrá alegarse para no servir la tutela o curaduría de un descendiente
+Guardas.lean,67,codigo-civil,16,sí,no,1.0,533 535 537,537,sí,el que por diez o más años continuos haya servido la guarda de un mismo pupilo
+Guardas.lean,68,codigo-civil,13,sí,no,1.0,533 535 537,537,sí,pero no podrán alegar esta excusa el cónyuge ni un ascendiente o descendiente
+Guardas.lean,93,codigo-civil,47,sí,no,1.0,539,539,sí,las alegará dentro de los treinta días subsiguientes a aquel en que se le ha hecho saber su nombramiento y si no se hall
+Guardas.lean,104,codigo-civil,43,sí,no,1.0,532 539,532,sí,dentro de los tres días subsiguientes a aquel en que dicha incapacidad haya empezado a existir o hubiere llegado a su co
+Guardas.lean,122,codigo-civil,12,sí,no,1.0,545,545,sí,la décima parte de los frutos de los bienes pupilares que administre
+Guardas.lean,123,codigo-civil,18,sí,no,1.0,545,545,sí,si hubiere varios tutores o curadores que administren conjuntamente se dividirá entre ellos la décima por partes iguales
+LesionEnorme.lean,8,codigo-civil,52,sí,no,1.0,1828 1829 1830 1831 1832 1833 1834 1835 1836,1829,sí,el vendedor sufre lesión enorme cuando el precio que recibe es inferior a la mitad del justo precio de la cosa que vende
+LesionEnorme.lean,28,codigo-civil,18,sí,no,1.0,1829,1829,sí,cuando el precio que recibe es inferior a la mitad del justo precio de la cosa que vende
+LesionEnorme.lean,32,codigo-civil,20,sí,no,1.0,1829,1829,sí,cuando el justo precio de la cosa que compra es inferior a la mitad del precio que paga por ella
+LesionEnorme.lean,47,codigo-civil,28,sí,no,1.0,1831 1832 1833 1836,1831,sí,no habrá lugar a la acción rescisoria por lesión enorme en las ventas de bienes muebles ni en las que se hubieren hecho
+LesionEnorme.lean,49,codigo-civil,21,sí,no,1.0,1831 1832 1833 1836,1833,sí,perdida la cosa en poder del comprador no habrá derecho por una ni por otra parte para la rescisión del contrato
+LesionEnorme.lean,51,codigo-civil,16,sí,no,1.0,1831 1832 1833 1836,1836,sí,la acción rescisoria por lesión enorme expira en cuatro años contados desde la fecha del contrato
+LesionEnorme.lean,52,codigo-civil,17,sí,no,1.0,1831 1832 1833 1836,1832,sí,si se estipulare que no podrá intentarse la acción rescisoria por lesión enorme no valdrá la estipulación
+LesionEnorme.lean,75,codigo-civil,10,sí,no,1.0,1830,1830,sí,completar el justo precio con deducción de una décima parte
+LesionEnorme.lean,80,codigo-civil,15,sí,no,1.0,1830,1830,sí,restituir el exceso del precio recibido sobre el justo precio aumentando en una décima parte
+LesionEnorme.lean,107,codigo-civil,9,sí,no,1.0,1833,1833,sí,por más de lo que había pagado por ella
+LesionEnorme.lean,108,codigo-civil,18,sí,no,1.0,1833,1833,sí,reclamar este exceso pero sólo hasta el justo valor de la cosa con deducción de una décima parte
+Matrimonio.lean,9,codigo-civil,21,sí,no,1.0,33 67 81 83 91 95 96 99 100 103 106 110 112 120 124,81,sí,matrimonio es un contrato solemne por el cual dos personas se unen con el fin de vivir juntos y auxiliarse mutuamente
+Matrimonio.lean,13,codigo-civil,5,sí,no,1.0,33 67 81 83 91 95 96 99 100 103 106 110 112 120 124,81,sí,un hombre y una mujer
+Matrimonio.lean,38,codigo-civil,22,sí,no,1.0,96,96,sí,es igualmente causa de nulidad del matrimonio la falta de libre y espontáneo consentimiento por parte de alguno o de amb
+Matrimonio.lean,43,codigo-civil,11,sí,no,1.0,83,83,sí,las personas que no hubieren cumplido dieciocho años no podrán casarse
+Matrimonio.lean,74,codigo-civil,7,sí,no,1.0,95,95,sí,los parientes por consanguinidad en línea recta
+Matrimonio.lean,75,codigo-civil,9,sí,no,1.0,95,95,sí,los parientes colaterales en segundo grado civil de consanguinidad
+Matrimonio.lean,122,codigo-civil,22,sí,no,1.0,99,99,sí,como excepción la acción de nulidad no prescribe en los casos de los ordinales 1 3 5 y 6 del artículo 95
+Matrimonio.lean,128,codigo-civil,37,sí,no,1.0,99,99,sí,la acción de nulidad del matrimonio prescribe en el plazo de dos años contados desde la fecha de la celebración del mome
+Matrimonio.lean,131,codigo-civil,13,sí,no,1.0,99,99,sí,disuelto el matrimonio por cualquier causa no podrá iniciarse la acción de nulidad
+Matrimonio.lean,148,codigo-civil,13,sí,no,1.0,103,103,sí,cualquier persona mayor de dieciocho años podrá ser testigo del matrimonio salvo que
+Matrimonio.lean,158,codigo-civil,35,sí,no,1.0,106,106,sí,no podrá contraer matrimonio dentro del año siguiente a la fecha en que se ejecutorió la sentencia quien fue actor en el
+Matrimonio.lean,160,codigo-civil,18,sí,no,1.0,106,106,sí,estas prohibiciones no se extienden al caso en que el nuevo matrimonio se efectúa con el último cónyuge
+Matrimonio.lean,167,codigo-civil,32,sí,no,1.0,120,120,sí,dentro del año inmediato posterior contado desde la media noche del día en que la sentencia quedó ejecutoriada tiempo de
+Matrimonio.lean,188,codigo-civil,13,sí,no,1.0,110,110,sí,la condena ejecutoriada a pena privativa de la libertad mayor a diez años
+Matrimonio.lean,192,codigo-civil,14,sí,no,1.0,110,110,sí,el abandono injustificado de cualquiera de los cónyuges por más de seis meses ininterrumpidos
+Matrimonio.lean,214,codigo-civil,19,sí,no,1.0,124,124,sí,la acción de divorcio por las causales previstas en el artículo 110 prescribe en el plazo de un año
+Matrimonio.lean,215,codigo-civil,22,sí,no,1.0,124,124,sí,en las causales uno cinco y seis contado desde que el cónyuge perjudicado tuvo conocimiento de la causa de que se trate
+Matrimonio.lean,217,codigo-civil,14,sí,no,1.0,124,124,sí,en las causales dos tres y cuatro contado desde que se realizó el hecho
+Matrimonio.lean,218,codigo-civil,12,sí,no,1.0,124,124,sí,en la causal siete contado desde que se ejecutorió la sentencia respectiva
+Matrimonio.lean,242,codigo-civil,36,sí,no,1.0,112,112,sí,en todo divorcio el cónyuge que carece de lo necesario para su congrua sustentación tiene derecho a que se le entregue l
+Matrimonio.lean,244,codigo-civil,17,sí,no,1.0,112,112,sí,si tuviere bienes pero no de tanto valor como esa quinta parte sólo tendrá derecho al complemento
+Mutuo.lean,9,codigo-civil,35,sí,no,1.0,308 2103 2107 2109 2110 2111 2113 2115,2109,sí,el interés convencional civil o mercantil no podrá exceder de los tipos máximos que se fijaren de acuerdo con la ley y e
+Mutuo.lean,28,codigo-civil,24,sí,no,1.0,2103,2103,sí,si no se hubiere fijado término para el pago no habrá derecho de exigirlo sino después de los diez días subsiguientes a
+Mutuo.lean,35,codigo-civil,19,sí,no,1.0,2107,2107,sí,podrá el mutuario pagar toda la cantidad prestada aún antes del término estipulado salvo que se hayan pactado intereses
+Mutuo.lean,44,codigo-civil,15,sí,no,1.0,2110,2110,sí,si se estipulan en general intereses sin determinar la cuota se entenderán los intereses legales
+Mutuo.lean,51,codigo-civil,9,sí,no,1.0,2109 2110,2109,sí,lo reducirán los tribunales aún sin solicitud del deudor
+Mutuo.lean,52,codigo-civil,11,sí,no,1.0,2109 2110,2110,sí,interés legal es el que determine el organismo competente del estado
+Mutuo.lean,73,codigo-civil,13,sí,no,1.0,2111,2111,sí,si se han pagado intereses no estipulados podrán repetirse o imputarse al capital
+Mutuo.lean,80,codigo-civil,6,sí,no,1.0,2113,2113,sí,se prohíbe estipular intereses de intereses
+Mutuo.lean,107,codigo-civil,46,sí,no,1.0,2115,2115,sí,el acreedor que pactare o percibiere intereses superiores al máximo permitido con arreglo a la ley aún cuando fuere en c
+Nulidad.lean,8,codigo-civil,9,sí,no,1.0,1463 1697 1698 1699 1700 1708 1709,1708,sí,el plazo para pedir la rescisión dura cuatro años
+Nulidad.lean,48,codigo-civil,40,sí,no,1.0,1698,1698,sí,la nulidad producida por un objeto o causa ilícita y la nulidad producida por la omisión de algún requisito o formalidad
+Nulidad.lean,51,codigo-civil,13,sí,no,1.0,1698,1698,sí,hay asimismo nulidad absoluta en los actos y contratos de personas absolutamente incapaces
+Nulidad.lean,52,codigo-civil,18,sí,no,1.0,1698,1698,sí,cualquiera otra especie de vicio produce nulidad relativa y da derecho a la rescisión del acto o contrato
+Nulidad.lean,79,codigo-civil,19,sí,no,1.0,1699,1699,sí,no puede sanearse por la ratificación de las partes ni por un lapso que no pase de quince años
+Nulidad.lean,95,codigo-civil,36,sí,no,1.0,1708,1708,sí,este cuadrienio se contará en el caso de violencia desde el día en que ésta hubiere cesado y en el caso de error o de do
+Nulidad.lean,97,codigo-civil,21,sí,no,1.0,1708,1708,sí,cuando la nulidad proviene de una incapacidad legal se contará el cuadrienio desde el día en que haya cesado esta incapa
+Nulidad.lean,120,codigo-civil,22,sí,no,1.0,1709,1709,sí,los herederos mayores de edad gozarán del cuadrienio completo si no hubiere principiado a correr y gozarán del residuo e
+Nulidad.lean,124,codigo-civil,20,sí,no,1.0,1709,1709,sí,a los herederos menores empieza a correr el cuadrienio o su residuo desde que hubieren llegado a la mayor edad
+Nulidad.lean,125,codigo-civil,22,sí,no,1.0,1709,1709,sí,pero en este caso no se podrá pedir la declaración de nulidad pasados quince años desde la celebración del acto o contra
+Parentesco.lean,8,codigo-civil,37,sí,no,1.0,22 23 24 25 26 27,22,sí,los grados de consanguinidad entre dos personas se cuentan por el número de generaciones así el nieto está en segundo gr
+Parentesco.lean,37,codigo-civil,14,sí,no,1.0,22,22,sí,los grados de consanguinidad entre dos personas se cuentan por el número de generaciones
+Parentesco.lean,41,codigo-civil,45,sí,no,1.0,22,22,sí,cuando una de las dos personas es ascendiente de la otra la consanguinidad es en línea recta y cuando las dos personas p
+Parentesco.lean,70,codigo-civil,22,sí,no,1.0,22,22,sí,el nieto está en segundo grado de consanguinidad con el abuelo y dos primos hermanos en cuarto grado de consanguinidad e
+Parentesco.lean,83,codigo-civil,19,sí,no,1.0,23,23,sí,la línea y grado de afinidad entre dos personas se determina por la línea y grado de consanguinidad respectivos
+Parentesco.lean,90,codigo-civil,25,sí,no,1.0,23,23,sí,así entre suegros y yernos hay línea recta o directa de afinidad en primer grado y entre cuñados línea colateral de afin
+Parentesco.lean,104,codigo-civil,27,sí,no,1.0,26,26,sí,se denominan carnales los hermanos que lo son por parte de padre y por parte de madre y medios hermanos los que son simp
+Parentesco.lean,125,codigo-civil,41,sí,no,1.0,27,27,sí,se entenderán comprendidos en esta denominación el cónyuge de dicha persona y sus consanguíneos hasta el cuarto grado de
+Parentesco.lean,162,codigo-civil,17,sí,no,1.0,27,27,sí,serán preferidos los descendientes y ascendientes a los colaterales y entre éstos los de más cercano parentesco
+Personas.lean,10,codigo-civil,57,sí,no,1.0,21 35 62 65 67 68 69 70 1462 1463,21,sí,llámese infante niña o niño hasta los siete años impúber a la niña o niño hasta los doce años adolescente el que ha deja
+Personas.lean,36,codigo-civil,9,sí,no,1.0,21,21,sí,llámese infante niña o niño hasta los siete años
+Personas.lean,39,codigo-civil,10,sí,no,1.0,21,21,sí,impúber a la niña o niño hasta los doce años
+Personas.lean,42,codigo-civil,12,sí,no,1.0,21,21,sí,adolescente el que ha dejado de ser impúber hasta los dieciocho años
+Personas.lean,46,codigo-civil,12,sí,no,1.0,21,21,sí,mayor de edad o simplemente mayor el que ha cumplido dieciocho años
+Personas.lean,50,codigo-civil,14,sí,no,1.0,21,21,sí,y menor de edad o simplemente menor el que no ha llegado a cumplirlos
+Personas.lean,87,codigo-civil,22,sí,no,1.0,1462 1463,1463,sí,los impúberes y la persona sorda que no pueda darse a entender de manera verbal por escrito o por lengua de señas
+Personas.lean,89,codigo-civil,20,sí,no,1.0,1462 1463,1463,sí,son también incapaces los menores adultos los que se hallan en interdicción de administrar sus bienes y las personas jur
+Personas.lean,91,codigo-civil,12,sí,no,1.0,1462 1463,1462,sí,toda persona es legalmente capaz excepto las que la ley declara incapaces
+Personas.lean,106,codigo-civil,11,sí,no,1.0,1463,1463,sí,pero la incapacidad de estas clases de personas no es absoluta
+Personas.lean,153,codigo-civil,37,sí,no,1.0,62,62,sí,se presume de derecho que la concepción ha precedido al nacimiento no menos de ciento ochenta días cabales y no más de t
+Personas.lean,176,codigo-civil,22,sí,no,1.0,67,67,sí,desde la fecha de las últimas noticias que se tuvieron de la existencia del desaparecido han transcurrido por lo menos d
+Personas.lean,178,codigo-civil,14,sí,no,1.0,67,67,sí,con tal que hayan transcurrido tres meses a lo menos desde la última citación
+Personas.lean,179,codigo-civil,6,sí,no,1.0,67,67,sí,han transcurrido desde entonces seis meses
+Personas.lean,200,codigo-civil,16,sí,no,1.0,67 68,67,sí,transcurridos tres años desde la misma fecha concederá la posesión provisional de los bienes del desaparecido
+Personas.lean,202,codigo-civil,10,sí,no,1.0,67 68,67,sí,concederá inmediatamente la posesión definitiva de los bienes del desaparecido
+Personas.lean,203,codigo-civil,16,sí,no,1.0,67 68,68,sí,si cumplidos los tres años se probare que han transcurrido ochenta desde el nacimiento del desaparecido
+Personas.lean,204,codigo-civil,12,sí,no,1.0,67 68,68,sí,transcurridos que sean diez años desde la fecha de las últimas noticias
+Personas.lean,214,codigo-civil,7,sí,no,1.0,69,69,sí,se mirará el desaparecimiento como mera ausencia
+Personas.lean,240,codigo-civil,22,sí,no,1.0,33 67,67,sí,el juez fijará como día presuntivo de la muerte el último del primer año contado desde la fecha de las últimas noticias
+Plazos.lean,8,codigo-civil,110,sí,no,1.0,33 34 35,33,sí,todos los plazos de días meses o años de que se haga mención en las leyes o en los decretos del presidente de la repúbli
+Plazos.lean,81,codigo-civil,61,sí,no,1.0,33,33,sí,si el mes en que ha de principiar un plazo de meses o años constare de más días que el mes en que ha de terminar el plaz
+Plazos.lean,104,codigo-civil,22,sí,no,1.0,33,33,sí,el primero y el último día de un plazo de meses o años deberán tener una misma fecha en los respectivos meses
+Plazos.lean,214,codigo-civil,18,sí,no,1.0,33,33,sí,el plazo de un mes podrá ser por consiguiente de veintiocho veintinueve treinta o treinta y un días
+Plazos.lean,239,codigo-civil,19,sí,no,1.0,33,33,sí,el plazo de un año de trescientos sesenta y cinco o trescientos sesenta y seis días según los casos
+Plazos.lean,263,codigo-civil,34,sí,no,1.0,34,34,sí,cuando se dice que un acto debe ejecutarse en o dentro de cierto plazo se entenderá que vale si se ejecuta antes de la m
+Plazos.lean,269,codigo-civil,26,sí,no,1.0,34,34,sí,se entenderá que estos derechos no nacen o expiran sino después de la media noche en que termina el último día de dicho
+Plazos.lean,292,codigo-civil,27,sí,no,1.0,35,35,sí,se comprenderán aún los días feriados a menos que el plazo señalado sea de días útiles expresándose así pues en tal caso
+Prescripcion.lean,9,codigo-civil,21,sí,no,1.0,33 2392 2403 2408 2409 2411 2412 2414 2415 2420 2421 2422 2423,2408,sí,el tiempo necesario en la prescripción ordinaria es de tres años para los bienes muebles y de cinco para los raíces
+Prescripcion.lean,28,codigo-civil,20,sí,no,1.0,2403,2403,sí,interrupción civil es todo recurso judicial intentado por el que se pretende verdadero dueño de la cosa contra el poseed
+Prescripcion.lean,30,codigo-civil,13,sí,no,1.0,2403,2403,sí,si la citación de la demanda no ha sido hecha en forma legal
+Prescripcion.lean,30,codigo-civil,18,sí,no,1.0,2403,2403,sí,si el recurrente desistió expresamente de la demanda o cesó en la persecución por más de tres años
+Prescripcion.lean,32,codigo-civil,7,sí,no,1.0,2403,2403,sí,si el demandado obtuvo sentencia de absolución
+Prescripcion.lean,47,codigo-civil,13,sí,no,1.0,2412,2412,sí,el derecho de herencia se adquiere por la prescripción extraordinaria de quince años
+Prescripcion.lean,52,codigo-civil,17,sí,no,1.0,2408 2411,2411,sí,el tiempo necesario para adquirir por esta especie de prescripción es de quince años contra toda persona
+Prescripcion.lean,61,codigo-civil,7,sí,no,1.0,2409 2411,2409,sí,la prescripción ordinaria puede suspenderse sin extinguirse
+Prescripcion.lean,62,codigo-civil,12,sí,no,1.0,2409 2411,2411,sí,no se suspende a favor de las enumeradas en el art 2409
+Prescripcion.lean,68,codigo-civil,16,sí,no,1.0,2408,2408,sí,cada dos días se cuenta entre ausentes por uno solo para el cómputo de los años
+Prescripcion.lean,70,codigo-civil,6,sí,no,1.0,2408,2408,sí,los que residen en nación extranjera
+Prescripcion.lean,75,codigo-civil,19,sí,no,1.0,2409,2409,sí,cesando la causa de la suspensión se le cuenta al poseedor el tiempo anterior a ella si hubo alguno
+Prescripcion.lean,112,codigo-civil,18,sí,no,1.0,2414 2415,2415,sí,este tiempo es en general de cinco años para las acciones ejecutivas y de diez para las ordinarias
+Prescripcion.lean,113,codigo-civil,21,sí,no,1.0,2414 2415,2415,sí,la acción ejecutiva se convierte en ordinaria por el lapso de cinco años y convertida en ordinaria durará solamente otro
+Prescripcion.lean,115,codigo-civil,12,sí,no,1.0,2414 2415,2414,sí,se cuenta este tiempo desde que la obligación se haya hecho exigible
+Prescripcion.lean,134,codigo-civil,21,sí,no,1.0,2409 2420,2420,sí,la prescripción que extingue las obligaciones se suspende en favor de las personas designadas en el numeral 1o del art 2
+Prescripcion.lean,136,codigo-civil,17,sí,no,1.0,2409 2420,2420,sí,transcurridos quince años no se tomarán en cuenta las suspensiones a que se refiere el inciso precedente
+Prescripcion.lean,154,codigo-civil,14,sí,no,1.0,2421,2421,sí,prescriben en tres años los honorarios de abogados procuradores los de médicos y cirujanos
+Prescripcion.lean,157,codigo-civil,22,sí,no,1.0,2422,2422,sí,prescriben en dos años la acción de los mercaderes proveedores y artesanos por el precio de los artículos que despachan
+Prescripcion.lean,161,codigo-civil,17,sí,no,1.0,2422,2422,sí,la de toda clase de personas por el precio de servicios que se prestan periódica o accidentalmente
+Prescripcion.lean,171,codigo-civil,11,sí,no,1.0,2415 2423,2423,sí,corren contra toda clase de personas y no admiten suspensión alguna
+Prescripcion.lean,172,codigo-civil,14,sí,no,1.0,2415 2423,2423,sí,desde que hay pagaré u obligación escrita o concesión de plazo por el acreedor
+Prescripcion.lean,174,codigo-civil,14,sí,no,1.0,2415 2423,2423,sí,en ambos casos sucede a la prescripción de corto tiempo la del art 2415
+Sucesiones.lean,8,codigo-civil,22,sí,no,1.0,1001 1017 1019 1023 1025 1028 1029 1030 1031 1032 1033 1194 1199 1201 1205 1207 1208 1209 1212,1023,sí,son llamados a la sucesión intestada los hijos del difunto sus ascendientes sus padres sus hermanos el cónyuge sobrevivi
+Sucesiones.lean,25,codigo-civil,14,sí,no,1.0,1017 1019,1017,sí,la indignidad se purga en cinco años de posesión de la herencia o legado
+Sucesiones.lean,26,codigo-civil,19,sí,no,1.0,1017 1019,1019,sí,con el mismo vicio de indignidad de éste por todo el tiempo que falte para completar los cinco años
+Sucesiones.lean,44,codigo-civil,12,sí,no,1.0,1025,1025,sí,los que suceden por representación heredan en todos los casos por estirpes
+Sucesiones.lean,57,codigo-civil,13,sí,no,1.0,1028,1028,sí,los hijos excluyen a los demás herederos sin perjuicio de la porción conyugal
+Sucesiones.lean,64,codigo-civil,15,sí,no,1.0,1033,1033,sí,a falta de todos los herederos abintestato designados en los artículos precedentes sucederá el estado
+Sucesiones.lean,86,codigo-civil,18,sí,no,1.0,1029 1030 1031,1029,sí,si el difunto hubiere dejado más de un hijo la herencia se dividirá entre ellos por partes iguales
+Sucesiones.lean,87,codigo-civil,16,sí,no,1.0,1029 1030 1031,1030,sí,la herencia se dividirá en dos partes una para los ascendientes y otra para el cónyuge
+Sucesiones.lean,88,codigo-civil,11,sí,no,1.0,1029 1030 1031,1030,sí,no habiendo padres o ascendientes toda la herencia corresponderá al cónyuge
+Sucesiones.lean,89,codigo-civil,12,sí,no,1.0,1029 1030 1031,1030,sí,no habiendo cónyuge toda la herencia corresponderá a los padres o ascendientes
+Sucesiones.lean,91,codigo-civil,19,sí,no,1.0,1029 1030 1031,1031,sí,cada uno de los primeros recibirá una cuota igual al doble de la de cada uno de los segundos
+Sucesiones.lean,152,codigo-civil,28,sí,no,1.0,1032,1032,sí,la cuota del estado será la mitad de esa porción si hubiere un solo sobrino un tercio si hubiere dos y un cuarto si hubi
+Sucesiones.lean,160,codigo-civil,19,sí,no,1.0,1032,1032,sí,hecha esta deducción el resto constituirá un nuevo acervo divisible entre los sobrinos de acuerdo con las reglas general
+Sucesiones.lean,187,codigo-civil,22,sí,no,1.0,1194,1194,sí,asignaciones forzosas son 1 la porción conyugal 2 las legítimas y 3 la cuarta de mejoras en las sucesiones de los descen
+Sucesiones.lean,200,codigo-civil,20,sí,no,1.0,1196 1199 1201,1201,sí,la porción conyugal es la cuarta parte de los bienes de la persona difunta en todos los órdenes de sucesión
+Sucesiones.lean,202,codigo-civil,16,sí,no,1.0,1196 1199 1201,1199,sí,tuviere bienes pero no de tanto valor como la porción conyugal sólo tendrá derecho al complemento
+Sucesiones.lean,203,codigo-civil,9,sí,no,1.0,1196 1199 1201,1199,sí,a cualquier otro título en la sucesión del difunto
+Sucesiones.lean,225,codigo-civil,9,sí,no,1.0,1205,1205,sí,son legitimarios 1 los hijos y 2 los padres
+Sucesiones.lean,231,codigo-civil,31,sí,no,1.0,1001 1207,1207,sí,la mitad de los bienes previas las deducciones y agregaciones indicadas en el art 1001 y las que enseguida se expresan s
+Sucesiones.lean,236,codigo-civil,13,sí,no,1.0,1207,1207,sí,lo que cupiere a cada uno en esa división será su legítima rigorosa
+Sucesiones.lean,241,codigo-civil,23,sí,no,1.0,1207,1207,sí,una cuarta para las mejoras con que el difunto haya querido favorecer a uno o más de sus descendientes sean o no legitim
+Sucesiones.lean,247,codigo-civil,25,sí,no,1.0,1207,1207,sí,no habiendo descendientes con derecho de suceder la mitad restante es la porción de bienes de que el difunto ha podido d
+Sucesiones.lean,249,codigo-civil,10,sí,no,1.0,1207,1207,sí,otra cuarta de que ha podido disponer a su arbitrio
+Sucesiones.lean,283,codigo-civil,31,sí,no,1.0,1209,1209,sí,excediere a la cuarta parte de la suma formada por este valor y el del acervo imaginario tendrán derecho los legitimario
+Sucesiones.lean,299,codigo-civil,34,sí,no,1.0,1212,1212,sí,si la suma de lo que se ha dado en razón de legítimas no alcanzare a la mitad del acervo imaginario el déficit se sacará
+UnionDeHecho.lean,9,codigo-civil,42,sí,no,1.0,68 222 223 224 231 233,222,sí,la unión estable y monogámica entre dos personas libres de vínculo matrimonial mayores de edad que formen un hogar de he
+UnionDeHecho.lean,32,codigo-civil,16,sí,no,1.0,222,222,sí,entre dos personas libres de vínculo matrimonial mayores de edad que formen un hogar de hecho
+UnionDeHecho.lean,38,codigo-civil,24,sí,no,1.0,223,223,sí,en caso de controversia o para efectos probatorios se presumirá que la unión es estable y monogámica transcurridos al me
+UnionDeHecho.lean,43,codigo-civil,15,sí,no,1.0,223,223,sí,verificará que no se trate de ninguna de las personas enumeradas en el artículo 95
+UnionDeHecho.lean,77,codigo-civil,23,sí,no,1.0,231,231,sí,en lo que concierne al cónyuge se aplicarán al conviviente que sobreviviere del mismo modo que los preceptos relacionado
+UnionDeHecho.lean,95,codigo-civil,19,sí,no,1.0,233,233,sí,el hijo que nace después de expirados los ciento ochenta días subsiguientes al matrimonio se reputa concebido en él
+UnionDeHecho.lean,96,codigo-civil,21,sí,no,1.0,233,233,sí,esta presunción se extenderá al conviviente en los casos de unión de hecho que reúna los requisitos previstos en este có

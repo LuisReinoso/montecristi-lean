@@ -288,3 +288,30 @@ Notas:
 - En la copia, los encabezados de los Arts. 118 y 133 no llevan guion, y
   ocho artículos innumerados se escriben "Art. (…).-" o "Art. (...)-".
   `scripts/comparar_citas.py` los normaliza para identificar los artículos.
+## Código Civil
+
+Codificación 2005-010, R.O.-S. 46, 24-VI-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Registro Municipal de la Propiedad de Playas | 26-XI-2025 | <https://www.rmpplayas.gob.ec/wp-content/uploads/2026/01/C-CIVIL-05-01-2026.pdf> |
+
+La copia se descargó de Lexis el 5-I-2026. Una copia idéntica en el texto de los artículos está en
+el sitio de la Universidad Estatal Amazónica
+(<https://www.uea.edu.ec/web/v2/wp-content/uploads/2026/01/codigo-civil-2025-11-26.pdf>). No se
+pudo descartar una reforma entre noviembre de 2025 y diciembre de 2026.
+
+Notas sobre el texto:
+
+- **Art. 21.** Lo sustituyó la Disposición Reformatoria Única de la ley del R.O.-S. 517,
+  13-III-2024. Desde entonces el artículo llama "adolescente" a quien antes era "menor adulto", pero
+  el Art. 1463 sigue hablando de "menores adultos". Ver I-1502.
+- **Art. 81.** La Corte Constitucional (Resolución 10, R.O.-S. 96, 8-VII-2019) declaró
+  inconstitucionales la expresión "un hombre y una mujer" y el término "procrear". El texto vigente
+  dice "dos personas". Ver I-254 y la sentencia 11-18-CN/19.
+- **Arts. 67, 121, 257, 260, 1050, 1618 y 1716.** Lexis escribe el encabezado sin guion ("Art.
+  121.Nota:", "Art. 67.1. La presunción"). `scripts/comparar_citas.py` lo corrige solo para esta
+  norma.
+- La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
+  demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
+  evitan.

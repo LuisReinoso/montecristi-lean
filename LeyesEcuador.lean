@@ -120,3 +120,14 @@ import LeyesEcuador.LOSEP.RemuneracionUnificada
 import LeyesEcuador.LOSEP.OrganizacionYHuelga
 import LeyesEcuador.LOSEP.MovilidadYOcasionales
 import LeyesEcuador.LOSEP.AmbitoYProhibiciones
+import LeyesEcuador.CodigoCivil.Plazos
+import LeyesEcuador.CodigoCivil.Personas
+import LeyesEcuador.CodigoCivil.Parentesco
+import LeyesEcuador.CodigoCivil.Matrimonio
+import LeyesEcuador.CodigoCivil.Sucesiones
+import LeyesEcuador.CodigoCivil.Prescripcion
+import LeyesEcuador.CodigoCivil.Mutuo
+import LeyesEcuador.CodigoCivil.UnionDeHecho
+import LeyesEcuador.CodigoCivil.Nulidad
+import LeyesEcuador.CodigoCivil.LesionEnorme
+import LeyesEcuador.CodigoCivil.Guardas
