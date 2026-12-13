@@ -58,10 +58,12 @@ norms = {
         "ley-seguridad-social-lexis-iess-2025.pdf",
     ),
     "coip": ("COIP", "coip-defensoria-2026.pdf"),
+    "cootad": ("COOTAD", "cootad-lexis-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados.
-max_gaps = {"ley-seguridad-social": 20}
+# En el COOTAD, los Arts. 364 a 413 se derogaron sin dejar encabezados.
+max_gaps = {"ley-seguridad-social": 20, "cootad": 51}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 

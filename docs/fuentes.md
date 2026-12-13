@@ -259,3 +259,31 @@ Notas sobre la copia:
 - Varias reformas de 2025 (Ley Orgánica de Solidaridad Nacional y Ley Orgánica de Integridad
   Pública) fueron declaradas inconstitucionales por las sentencias 51-25-IN/25 y 52-25-IN/25
   (R.O. E.C. 96, 3-X-2025). La copia las marca como derogadas.
+## Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD)
+
+R.O.-S. 303, 19-X-2010. El texto base está en `data/raw/registro-oficial/cootad.pdf`.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el GAD parroquial de Pioter | 23-II-2026 (R.O.-6S. 229) | <https://gadpioter.gob.ec/wp-content/uploads/2026/04/COOTAD-2026.pdf> |
+| Ediciones Legales, publicado por la AME | 21-VI-2024 (R.O.-4S. 584) | <https://ame.gob.ec/wp-content/uploads/2025/04/CODIGO-ORGANICO-DE-ORGANIZACION-TERRITORIAL-AUTONOMIA-Y-DESCENTRALIZACION-2.pdf> |
+
+Las citas se comparan con la copia de Lexis (`cootad-lexis-2026.pdf`). La copia que la Presidencia
+publicó en gob.ec (marzo de 2026) no respondió desde este entorno.
+
+Notas sobre el texto:
+
+- **Ley Orgánica Reformatoria del COOTAD (R.O.-3S. 425, 9-XII-2026).** Es posterior a la copia de
+  Lexis y no está en ella. La edición del Registro Oficial viene escaneada; se leyó con OCR para
+  saber qué artículos cambia. Sustituye los Arts. 22, 26, 52, 58, 64, 88, 363, 445, 498 y 569;
+  cambia partes de los Arts. 33, 41, 42, 50, 54, 55, 57, 60, 70, 84, 87, 90, 129, 198.2, 219, 316,
+  317, 327 y 333; y agrega artículos después de los Arts. 29, 39, 52, 55, 62, 64, 71, 92, 111,
+  274, 278, 278.1, 363 y 592. Esos artículos quedan `pendiente` en el ledger y no se formalizan
+  hasta tener un texto consolidado que los incluya. Los artículos nuevos no tienen fila.
+- **Arts. 364 a 413.** Los derogó la Disposición Derogatoria Séptima del Código Orgánico
+  Administrativo (R.O.-S. 31, 7-VII-2017) y Lexis no deja sus encabezados.
+  `scripts/comparar_citas.py` acepta un salto de numeración de hasta 51 artículos en esta ley.
+- **Arts. 477 y 478.** Lexis no les pone guion ("Art. 477.Nota:"); el comparador los cuenta
+  dentro del Art. 476. El ledger les da una fila propia.
+- **Art. 192.** El inciso primero (21 % de ingresos permanentes y 10 % de no permanentes) es el que
+  sustituyó la ley del R.O.-6S. 229 (23-II-2026).
