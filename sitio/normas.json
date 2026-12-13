@@ -107,6 +107,36 @@
     "referencias": []
   },
   {
+    "clave": "losep",
+    "nombre": "Ley Orgánica del Servicio Público",
+    "corto": "LOSEP",
+    "detalle": "Registro Oficial Segundo Suplemento 294, 6 de octubre de 2010, con sus reformas hasta 2026",
+    "carpeta": "LOSEP",
+    "norma_citas": "losep",
+    "prefijos": [
+      "LOSEP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-losep.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "codigo-civil",
+    "nombre": "Código Civil",
+    "corto": "Código Civil",
+    "detalle": "Codificación 2005-010, Registro Oficial Suplemento 46, 24 de junio de 2005, con sus reformas hasta 2025",
+    "carpeta": "CodigoCivil",
+    "norma_citas": "codigo-civil",
+    "prefijos": [
+      "CCIV"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-civil.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

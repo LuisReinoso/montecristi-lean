@@ -287,3 +287,59 @@ Notas sobre el texto:
   dentro del Art. 476. El ledger les da una fila propia.
 - **Art. 192.** El inciso primero (21 % de ingresos permanentes y 10 % de no permanentes) es el que
   sustituyó la ley del R.O.-6S. 229 (23-II-2026).
+## Ley Orgánica del Servicio Público (LOSEP)
+
+R.O.-2S. 294, 6-X-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL | 9-IV-2026 | <https://www.dspace.espol.edu.ec/bitstreams/7f89109f-4f9f-4634-9286-f809fde0c358/download> |
+
+Copia guardada como `data/raw/comparacion/losep-edicioneslegales-2026.pdf`. La
+copia del SERCOP (<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-ORGANICA-DE-SERVICIO-PUBLICO-LOSEP.pdf>)
+no se pudo bajar: el servidor cortó la conexión.
+
+Notas:
+
+- **Ley Orgánica de Integridad Pública** (R.O.-3S. 68, 26-VI-2025). Los 26
+  numerales de su Art. 6 reformaron la LOSEP y su Disposición
+  Derogatoria Quinta derogó el Art. 89. Según la nota de la copia bajo el
+  Art. 81, la sentencia 52-25-IN/25 de la Corte Constitucional (R.O. E.C. 96,
+  3-X-2025) la declaró inconstitucional en su totalidad. La copia marca esos
+  artículos como "Reformado por la Sentencia 52-25-IN/25", vuelve a incluir el
+  Art. 89 y deja como derogados los literales que la ley había agregado
+  (Arts. 5.j, 51.m y 79.c) y el Art. 80.1.
+- **Art. 81.** La reforma de la Ley Orgánica para el Fortalecimiento de las
+  Áreas Protegidas (R.O.-4S. 80, 14-VII-2025) recaía sobre el texto de la Ley
+  de Integridad Pública y no se integra al texto vigente (nota de la copia).
+- **Art. 133.** No existe en el texto publicado en el Registro Oficial.
+- En la copia, los encabezados de los Arts. 118 y 133 no llevan guion, y
+  ocho artículos innumerados se escriben "Art. (…).-" o "Art. (...)-".
+  `scripts/comparar_citas.py` los normaliza para identificar los artículos.
+## Código Civil
+
+Codificación 2005-010, R.O.-S. 46, 24-VI-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Registro Municipal de la Propiedad de Playas | 26-XI-2025 | <https://www.rmpplayas.gob.ec/wp-content/uploads/2026/01/C-CIVIL-05-01-2026.pdf> |
+
+La copia se descargó de Lexis el 5-I-2026. Una copia idéntica en el texto de los artículos está en
+el sitio de la Universidad Estatal Amazónica
+(<https://www.uea.edu.ec/web/v2/wp-content/uploads/2026/01/codigo-civil-2025-11-26.pdf>). No se
+pudo descartar una reforma entre noviembre de 2025 y diciembre de 2026.
+
+Notas sobre el texto:
+
+- **Art. 21.** Lo sustituyó la Disposición Reformatoria Única de la ley del R.O.-S. 517,
+  13-III-2024. Desde entonces el artículo llama "adolescente" a quien antes era "menor adulto", pero
+  el Art. 1463 sigue hablando de "menores adultos". Ver I-1502.
+- **Art. 81.** La Corte Constitucional (Resolución 10, R.O.-S. 96, 8-VII-2019) declaró
+  inconstitucionales la expresión "un hombre y una mujer" y el término "procrear". El texto vigente
+  dice "dos personas". Ver I-254 y la sentencia 11-18-CN/19.
+- **Arts. 67, 121, 257, 260, 1050, 1618 y 1716.** Lexis escribe el encabezado sin guion ("Art.
+  121.Nota:", "Art. 67.1. La presunción"). `scripts/comparar_citas.py` lo corrige solo para esta
+  norma.
+- La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
+  demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
+  evitan.
