@@ -88,7 +88,7 @@ articulo,estado,archivo,nota
 86,pendiente,,
 87,pendiente,,
 88,pendiente,,
-89,pendiente,,
+89,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Segunda vuelta: misma regla que el Art. 143 de la Constitución
 90,pendiente,,
 91,pendiente,,
 92,pendiente,,
@@ -119,8 +119,8 @@ articulo,estado,archivo,nota
 117,sin_regla,,organización de la votación y de las juntas; sin cifras
 118,pendiente,,
 119,sin_regla,,organización de la votación y de las juntas; sin cifras
-120,pendiente,,
-121,pendiente,,
+120,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Listas cerradas y bloqueadas
+121,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Un solo escaño: gana la más alta votación
 122,pendiente,,
 123,pendiente,,
 124,pendiente,,
@@ -153,19 +153,19 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 150,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,"Asamblea: fórmula del Art. 118 de la Constitución, distritos, exterior, subdivisión (I-1001)"
 151,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Parlamentos Andino y Latinoamericano
 152,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Concejos metropolitanos y consejos regionales (I-1002)
-153,pendiente,,
-154,pendiente,,
-155,pendiente,,
+153,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Mayoría simple
+154,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Mayoría simple
+155,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Mayoría simple
 156,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Número de concejales por población (I-1003)
 157,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Concejales urbanos y rurales: redondeo y mínimo de uno (I-1004)
 158,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Vocales de juntas parroquiales
-159,pendiente,,
+159,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Un solo escaño: gana la más alta votación
 160,pendiente,,
-161,pendiente,,
-162,pendiente,,
-163,pendiente,,
-164,pendiente,,
-165,pendiente,,
+161,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,"Binomio presidencial, mayoría absoluta y plazo de 45 días para la segunda vuelta (I-17)"
+162,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Mayoría simple
+163,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Prefectura y alcaldía por mayoría simple
+164,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,"Método de divisores 1, 2, 3, 4 (reforma de 2025); asigna todos los escaños (I-1005)"
+165,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Empate en el último escaño: preferencia de la candidata o sorteo
 166,sin_regla,,escrutinio y proclamación; sin cifras
 167,pendiente,,
 167.1,pendiente,,

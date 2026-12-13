@@ -333,3 +333,9 @@ Las reformas que más cambian lo formalizado son la del R.O.-S. 134, 3-II-2020, 
 24-VII-2025. La de 2025 sustituyó el literal b del Art. 164 (la votación de cada lista se divide para 1, 2, 3,
 4) y reformó el Art. 327 (5 % de votos válidos en una elección para conservar la inscripción). El texto base de 2009 está en
 `data/raw/registro-oficial/codigo-democracia-derogatoria-2009-04-27-s578.pdf`.
+
+Notas sobre artículos formalizados:
+
+- **Art. 164, literal b.** Lo sustituyó la reforma del R.O.-2S. 88, 24-VII-2025 (copia en
+  <https://www.asambleanacional.gob.ec/es/system/files/ro_15.pdf>). Desde la página 3 esa edición
+  no tiene una capa de texto legible; se leyó con OCR en español y la cita está palabra por palabra.
