@@ -87,21 +87,21 @@ innumerado-tras-37.3-2,formalizado,LeyesEcuador/RegimenTributario/RentaSociedade
 39.1,derogado,,
 39.2,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Dividendos: 12 %, 10 %, 14 %, franja exenta de tres salarios y crédito del exterior"
 39.3,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Retención de 15 % por espectáculos, 25 % a paraísos fiscales"
-40,pendiente,,
+40,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Declaración anticipada por terminación de actividades o ausencia
 innumerado-tras-40-1,sin_regla,,Información sobre enajenación de acciones; multa del 5 %
 41,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,Anticipo voluntario: 50 % menos retenciones
 42,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,No declaran quienes no pasan la fracción básica
 42.1,sin_regla,,Liquidación de fideicomisos y fondos de inversión
 43,sin_regla,,"Retención en relación de dependencia con las tarifas del Art. 36, según el reglamento"
-44,pendiente,,
-45,pendiente,,
-46,pendiente,,
+44,sin_regla,,Agentes de retención sobre rendimientos financieros; porcentajes por resolución del SRI
+45,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Retención de hasta 10 %, 1 % interbancario, grandes contribuyentes y autorretención"
+46,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Retenciones como crédito tributario
 innumerado-tras-46-1,derogado,,
-47,pendiente,,
-48,pendiente,,
-innumerado-tras-48-1,pendiente,,
-49,pendiente,,
-50,pendiente,,
+47,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Saldo a favor usable hasta 3 años y recargo de 100 % (I-302)
+48,sin_regla,,Agentes de retención en pagos al exterior
+innumerado-tras-48-1,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Retención de dividendos por incumplir el deber de informar
+49,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Crédito por impuesto pagado en el exterior hasta el atribuible
+50,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Comprobante en cinco días, multa por no retener y 5 % por no entregar comprobante"
 51,sin_regla,,Destino del impuesto
 51.1,pendiente,,
 51.2,sin_regla,,Rentas alcanzadas por el régimen CFC
@@ -186,7 +186,7 @@ innumerado-tras-89-11,sin_regla,,Glosario
 95,derogado,,
 96,sin_regla,,Compañías de economía mixta: remite a esta Ley
 97,sin_regla,,Contratos de obras y servicios específicos: remite a esta Ley
-innumerado-tras-97-1,pendiente,,
+innumerado-tras-97-1,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Retención de hasta 10 % en minerales, salvo grandes contribuyentes"
 innumerado-tras-97-2,derogado,,
 97.1,sin_regla,,Creación del régimen RIMPE
 97.2,derogado,,
@@ -202,22 +202,22 @@ innumerado-tras-97-2,derogado,,
 innumerado-tras-98-1,sin_regla,,Definición de exportador habitual: remite al reglamento
 innumerado-tras-98-2,sin_regla,,Clasificación de mipymes: remite al reglamento
 99,sin_regla,,Intereses: remite al Código Tributario
-100,pendiente,,
-101,pendiente,,
+100,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Multa de 3 % mensual con tope de 100 %, o 0,1 % con tope de 5 %, y recargo de 20 %"
+101,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Correcciones y sustitutivas en un año o seis (I-302)
 102,sin_regla,,Responsabilidad de auditores y asesores
-103,pendiente,,
-innumerado-tras-103-1,pendiente,,
+103,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Bancarización de pagos de más de US$ 500
+innumerado-tras-103-1,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Multa de 1 a 30 remuneraciones básicas
 104,sin_regla,,Comprobantes de retención
-105,pendiente,,
-innumerado-tras-105-1,pendiente,,
-106,pendiente,,
+105,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Multa de 5 % mensual sin tope
+innumerado-tras-105-1,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Multa de 0,5 % de activos no reportados, tope de 2075 salarios, mitad si es tardía"
+106,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Multa de hasta 10 o de 100 a 500 remuneraciones básicas y 10 días hábiles
 107,sin_regla,,"La declaración como título para la coactiva; incluye los Arts. 107 A a 107 D, que el comparador no separa"
 108,sin_regla,,Acción pública de denuncia
 109,derogado,,
 110,sin_regla,,Pago tardío con intereses sin resolución
-111,pendiente,,
+111,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Multa de US$ 23,68 a 473,68, doble en reincidencia"
 112,sin_regla,,Convenios de recaudación con instituciones financieras
-113,pendiente,,
+113,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Intereses por no consignar, a doble tasa si se informó menos"
 114,sin_regla,,Terminación de convenios de recaudación
 115,sin_regla,,Valor de las especies fiscales
 116,sin_regla,,Tasas por sistemas de marcación
