@@ -137,3 +137,4 @@ import LeyesEcuador.CodigoCivil.LesionEnorme
 import LeyesEcuador.CodigoCivil.Guardas
 import LeyesEcuador.COOTAD.AlcabalaYUtilidades
 import LeyesEcuador.COOTAD.ImpuestosMunicipales
+import LeyesEcuador.COOTAD.ContribucionMejoras

@@ -603,29 +603,29 @@ articulo,estado,archivo,nota
 568,sin_regla,,"lista de servicios con tasa, sin cifra"
 569,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 570,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-571,pendiente,,
-572,pendiente,,
-573,pendiente,,
+571,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+572,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+573,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 574,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-575,pendiente,,
-576,pendiente,,
-577,pendiente,,
-578,pendiente,,
-579,pendiente,,
-580,pendiente,,
-581,pendiente,,
-582,pendiente,,
-583,pendiente,,
-584,pendiente,,
-585,pendiente,,
-586,pendiente,,
+575,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+576,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+577,sin_regla,,lista de obras sin cifra
+578,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+579,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+580,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+581,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+582,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+583,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+584,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+585,sin_regla,,remite a la ordenanza
+586,sin_regla,,remite a la ordenanza
 587,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-588,pendiente,,
-589,pendiente,,
-590,pendiente,,
-591,pendiente,,
-592,pendiente,,
-593,pendiente,,
+588,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+589,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+590,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+591,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+592,sin_regla,,remite a la ordenanza
+593,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
 594,pendiente,,
 595,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 596,pendiente,,
