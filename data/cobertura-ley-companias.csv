@@ -20,7 +20,7 @@ articulo,estado,archivo,nota
 17B,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar; encabezado con letra que el comparador no reconoce"
 18,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 19,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
-20,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
+20,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,información anual en el primer cuatrimestre
 innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 21,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 22,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
@@ -206,7 +206,7 @@ innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayorí
 183,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 183.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 183.2,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-183.3,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+183.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,pérdidas sin cubrir impiden repartir utilidades (I-1218)
 184,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 185,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 186,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
@@ -445,7 +445,7 @@ innumerado-tras-317-53,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo
 innumerado-tras-317-54,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-55,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-56,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-57,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-57,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,SAS: disolución de pleno derecho por tres ejercicios sin informar (I-1219)
 innumerado-tras-317-58,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-59,derogado,,derogado; solo queda la nota de Lexis
 innumerado-tras-317-60,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
@@ -557,16 +557,16 @@ innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, c
 356,sin_regla,,"intervención: regla cualitativa o remisión, sin plazo ni cifra"
 357,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
 358,sin_regla,,"intervención: regla cualitativa o remisión, sin plazo ni cifra"
-359,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-360,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+359,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cuatro causas de disolución
+360,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,causales de pleno derecho; seis meses con más de quince socios (I-1216)
 361,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 362,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 363,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 364,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-365,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-366,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+365,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance inicial en treinta días (I-1217)
+366,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sesenta días para calificar acreencias (I-1217)
 367,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-368,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+368,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance final en sesenta días; remanente proporcional
 369,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 370,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 371,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
@@ -575,10 +575,10 @@ innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, c
 374,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 375,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 376,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-377,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+377,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,disolución por dos años sin informar (I-1219)
 378,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 379,derogado,,derogado; solo queda la nota de Lexis
-380,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+380,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sesenta días para los acreedores (I-1217)
 381,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 382,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 382A,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
@@ -586,7 +586,7 @@ innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, c
 382C,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 382D,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 382E,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-383,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+383,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,RUC en cinco días
 384,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 385,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 386,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
@@ -596,8 +596,8 @@ innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, c
 390,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 391,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 392,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-393,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-394,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+393,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance inicial del liquidador en treinta días
+394,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,nuevo balance en sesenta días
 395,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 396,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
@@ -608,18 +608,18 @@ innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa 
 401,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 402,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 403,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-404,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+404,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cuotas no reclamadas en noventa días
 405,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 406,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 407,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 408,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 409,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
-410,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+410,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cancelación tras nueve meses sin terminar
 411,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 412,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
 413,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 414,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.1,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
+414.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,reactivación antes de la cancelación
 414.2,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 414.3,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
 414.4,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra"
@@ -664,8 +664,8 @@ innumerado-tras-395-1,sin_regla,,"disolución y liquidación: regla cualitativa 
 419H,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 419I,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
 419J,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-420,pendiente,,"prescripción: plazo, cifra o mayoría por formalizar"
-421,sin_regla,,"prescripción: regla cualitativa o remisión, sin plazo ni cifra"
+420,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,responsabilidad de socios prescribe en cinco años (I-1220)
+421,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sin esa prescripción en la quiebra
 422,sin_regla,,"prescripción: regla cualitativa o remisión, sin plazo ni cifra"
 423,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
 424,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
