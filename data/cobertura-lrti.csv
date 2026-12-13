@@ -30,7 +30,7 @@ innumerado-tras-10-2,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.le
 innumerado-tras-10-3,pendiente,,
 innumerado-tras-10-4,pendiente,,
 innumerado-tras-10-5,derogado,,Derogado por la Sentencia 51-25-IN/25
-11,pendiente,,
+11,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Compensación de pérdidas: 25 % por período, cinco períodos (I-313)"
 12,pendiente,,
 13,pendiente,,
 14,pendiente,,
@@ -74,19 +74,19 @@ innumerado-tras-26-1,pendiente,,
 35.9,sin_regla,,Deberes formales de los operadores no residentes
 36,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,"Tablas de 2026 (renta y herencias), no residentes, premios, plazos y prescripción (I-305, I-306)"
 innumerado-tras-36-1,pendiente,,
-37,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,Tarifa de 25 % para sociedades
-innumerado-tras-37-1,pendiente,,
-innumerado-tras-37-2,pendiente,,
-37.1,pendiente,,
-37.2,pendiente,,
-37.3,pendiente,,
+37,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Tarifa de 25 %, recargo de tres puntos con umbral de 50 % y préstamos a socios (I-313)"
+innumerado-tras-37-1,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,Estabilidad tributaria: dos puntos más por cinco años
+innumerado-tras-37-2,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,Impuesto único de 10 % a la utilidad en venta de acciones (I-311)
+37.1,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Reducción por reinversión: 10 % u 8 %, dos lecturas (I-310)"
+37.2,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,Reducción de tres puntos hasta 15 años y hasta el monto invertido
+37.3,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,Reducción de hasta cinco puntos por contrato de inversión
 innumerado-tras-37.3-1,derogado,,
-innumerado-tras-37.3-2,pendiente,,
+innumerado-tras-37.3-2,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,Rebaja de tres puntos para micro y pequeñas empresas y exportadores
 38,derogado,,
-39,pendiente,,
+39,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,No residentes: 25 % o 37 % y umbrales de enajenación indirecta (I-312)
 39.1,derogado,,
-39.2,pendiente,,
-39.3,pendiente,,
+39.2,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Dividendos: 12 %, 10 %, 14 %, franja exenta de tres salarios y crédito del exterior"
+39.3,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Retención de 15 % por espectáculos, 25 % a paraísos fiscales"
 40,pendiente,,
 innumerado-tras-40-1,sin_regla,,Información sobre enajenación de acciones; multa del 5 %
 41,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,Anticipo voluntario: 50 % menos retenciones
