@@ -52,6 +52,7 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}

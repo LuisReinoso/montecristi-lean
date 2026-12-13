@@ -47,6 +47,21 @@
     ]
   },
   {
+    "clave": "codigo-democracia",
+    "nombre": "Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador, Código de la Democracia",
+    "corto": "Código de la Democracia",
+    "detalle": "Registro Oficial Suplemento 578, 27 de abril de 2009, con sus reformas hasta el 24 de julio de 2025",
+    "carpeta": "CodigoDemocracia",
+    "norma_citas": "codigo-democracia",
+    "prefijos": [
+      "CD"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-democracia.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

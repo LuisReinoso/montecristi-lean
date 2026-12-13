@@ -181,3 +181,22 @@ febrero de 2024, tabla 4) y la del Distrito Metropolitano de Quito (2.679.722, I
 Generales 2025), R.O.-S. 642, 12-IX-2024. Esa resolución cita el Art. 150 del Código de la
 Democracia: en una provincia con distrito metropolitano, los asambleístas de la provincia "se
 determinará sin contar la población del distrito metropolitano".
+
+## Código de la Democracia
+
+Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador, Código de la
+Democracia, R.O.-S. 578, 27-IV-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Tribunal Contencioso Electoral | 24-VII-2025 | <https://www.tce.gob.ec/wp-content/uploads/2025/08/Codigo-de-la-Democracia-2025.pdf> |
+
+La copia de Lexis que publica el CNE en
+<https://votoenelexterior.cne.gob.ec/wp-content/uploads/2026/01/CODIGO-DE-LA-DEMOCRACIA.pdf> no se
+pudo bajar (el sitio responde con una página de verificación). No se encontró una reforma posterior al
+24-VII-2025.
+
+Las reformas que más cambian lo formalizado son la del R.O.-S. 134, 3-II-2020, y la del R.O.-2S. 88,
+24-VII-2025. La de 2025 sustituyó el literal b del Art. 164 (la votación de cada lista se divide para 1, 2, 3,
+4) y reformó el Art. 327 (5 % de votos válidos en una elección para conservar la inscripción). El texto base de 2009 está en
+`data/raw/registro-oficial/codigo-democracia-derogatoria-2009-04-27-s578.pdf`.
