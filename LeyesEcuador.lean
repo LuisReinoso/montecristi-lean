@@ -133,3 +133,4 @@ import LeyesEcuador.CodigoCivil.LesionEnorme
 import LeyesEcuador.CodigoCivil.Guardas
 import LeyesEcuador.LeyCompanias.CompaniasSociosYCapital
 import LeyesEcuador.LeyCompanias.CompaniasReservasYDividendos
+import LeyesEcuador.LeyCompanias.CompaniasJuntasGenerales

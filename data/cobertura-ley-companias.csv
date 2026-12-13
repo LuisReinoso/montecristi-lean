@@ -27,7 +27,7 @@ innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayorí
 23,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 24,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
 25,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
-26,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
+26,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,ejercicio al 31 de diciembre (I-1214)
 27,pendiente,,"disposiciones generales: plazo, cifra o mayoría por formalizar"
 28,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
 29,sin_regla,,"disposiciones generales: regla cualitativa o remisión, sin plazo ni cifra"
@@ -125,11 +125,11 @@ innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayorí
 113.1,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 114,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 115,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-116,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-117,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+116,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: más de la mitad del capital en primera convocatoria (I-1215)
+117,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: mayoría con blancos y abstenciones (I-1211)
 118,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-119,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-120,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+119,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: convocatoria con cinco días (I-1213)
+120,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: 10 % para pedir junta
 121,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 122,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 123,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
@@ -240,8 +240,8 @@ innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayorí
 209,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 210,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 211,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-212,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-213,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+212,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,quince días para convocar si no se conoció el balance
+213,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: 10 % para pedir junta; quince días
 214,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 215,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 215.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
@@ -271,22 +271,22 @@ innumerado-tras-221-1,pendiente,,"compañía anónima: plazo, cifra o mayoría p
 231,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 232,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 233,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-234,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-235,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-236,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-237,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+234,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,junta ordinaria en los tres meses siguientes al ejercicio (I-1214)
+235,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"5 % para incluir puntos, 72 horas, máximo cinco puntos"
+236,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"anónima: cinco días, o veintiuno si cotiza en bolsa (I-1213)"
+237,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: mitad del capital pagado; segunda convocatoria en 30 días
 238,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 238.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 239,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-240,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-241,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+240,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"reformas: mitad, tercera parte y tercera convocatoria en 60 días"
+241,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: mayoría del capital pagado concurrente (I-1211)
 242,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 243,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 244,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 245,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 246,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 247,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-248,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+248,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,información hasta el tercer día; 50 % impide negarla; diferir tres días
 249,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 249.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 249.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
@@ -419,11 +419,11 @@ innumerado-tras-317-27,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo
 innumerado-tras-317-28,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-29,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-30,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-31,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-31,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: convocatoria con cinco días
 innumerado-tras-317-32,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-33,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-33,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: segunda reunión entre 10 y 30 días hábiles
 innumerado-tras-317-34,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
-innumerado-tras-317-35,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-35,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: quórum de la mitad y mitad más uno de los presentes (I-1212)
 innumerado-tras-317-36,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-37,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-38,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
