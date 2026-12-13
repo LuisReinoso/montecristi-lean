@@ -38,7 +38,7 @@ editions_path = project_root / "data" / "ediciones.csv"
 pdf_dir = project_root / "data" / "raw" / "registro-oficial"
 manifest_path = project_root / "data" / "registro-oficial.csv"
 
-user_agent = "Mozilla/5.0 (leyes-ecuador-lean)"
+user_agent = "Mozilla/5.0 (montecristi-lean)"
 folder_codes = {"registro_oficial": "ro", "suplemento": "s", "constitucional": "ec"}
 
 
