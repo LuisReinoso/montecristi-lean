@@ -107,3 +107,4 @@ import LeyesEcuador.COGEP.Recursos
 import LeyesEcuador.COGEP.Procedimientos
 import LeyesEcuador.COGEP.FormasDeConclusion
 import LeyesEcuador.COGEP.Ejecucion
+import LeyesEcuador.COGEP.Apremios

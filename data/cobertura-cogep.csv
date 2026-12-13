@@ -128,20 +128,20 @@ articulo,estado,archivo,nota
 124,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
 125,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
 126,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
-127,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+127,formalizado,LeyesEcuador/COGEP/Apremios.lean,
 128,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
 129,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
-130,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+130,formalizado,LeyesEcuador/COGEP/Apremios.lean,
 131,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
 132,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
-133,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+133,formalizado,LeyesEcuador/COGEP/Apremios.lean,
 innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni conteo que calcular"
 134,sin_regla,,"apremios: sin plazo, monto ni conteo que calcular"
-135,sin_regla,,"apremios: sin plazo, monto ni conteo que calcular"
+135,formalizado,LeyesEcuador/COGEP/Apremios.lean,
 136,sin_regla,,"apremios: sin plazo, monto ni conteo que calcular"
-137,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-138,sin_regla,,"apremios: sin plazo, monto ni conteo que calcular"
-139,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+137,formalizado,LeyesEcuador/COGEP/Apremios.lean,
+138,formalizado,LeyesEcuador/COGEP/Apremios.lean,
+139,formalizado,LeyesEcuador/COGEP/Apremios.lean,
 140,sin_regla,,"apremios: sin plazo, monto ni conteo que calcular"
 141,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
 142,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
