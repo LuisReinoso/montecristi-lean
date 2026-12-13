@@ -315,3 +315,35 @@ Notas sobre el texto:
 - La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
+
+## Ley de Compañías
+
+Codificación, R.O. 312, 5-XI-1999. El archivo en línea del Registro Oficial empieza en 2001, así
+que el texto base no se pudo bajar.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Empresa Eléctrica Ambato (EEASA) | 3-X-2025 | <https://www.eeasa.com.ec/content/uploads/2025/12/LEY-DE-COMPANIAS.pdf> |
+| Ediciones Legales, publicado por el GAD Municipal de Antonio Ante | 11-II-2026 | <https://www.antonioante.gob.ec/AntonioAnte/wp-content/documentos/BaseLegal20260305/LEY_COMPANIAS.pdf> |
+| Lexis, publicado por la Superintendencia de Compañías | 10-XII-2020 | <https://www.supercias.gob.ec/bd_supercias/descargas/lotaip/a2/2022/Febrero/Ley_de_Companias_Actualizada.pdf> |
+
+Las citas se comparan con la copia de Lexis de 2025. El SERCOP publica copias de Lexis con última
+reforma del 11-II-2026 y del 30-VII-2026
+(<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-DE-COMPANIAS.pdf>),
+pero el servidor cortó la conexión y no se pudieron bajar. La reforma del 11-II-2026 (Ley Orgánica
+del Deporte, R.O.-6S. 223) agrega al Art. 143 la sociedad anónima deportiva, según la copia de
+Ediciones Legales. No se pudo comprobar qué cambió la reforma del 30-VII-2026.
+
+Notas sobre el texto:
+
+- Lexis escribe el encabezado de los artículos derogados sin guion ("Art. 276.Nota:").
+  `scripts/comparar_citas.py` lo corrige solo para esta norma.
+- Los Arts. 423 a 428 (cuentas en participación) los derogó la Disposición Derogatoria Quinta de la
+  ley del R.O.-S. 269, 15-III-2023, y la copia no deja sus encabezados. Por eso el comparador
+  acepta en esta norma saltos de numeración de hasta siete artículos.
+- Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. `scripts/articulos_citas.py`
+  no reconoce esos encabezados y deja su texto dentro del artículo anterior, así que el ledger los
+  lista pero no se pueden marcar como formalizados.
+- Los innumerados tras el Art. 317 son la sección de la sociedad por acciones simplificada, que
+  agregó la Ley Orgánica de Emprendimiento e Innovación (R.O.-S. 151, 28-II-2020). Los innumerados
+  tras el Art. 329 son las sociedades de beneficio e interés colectivo.
