@@ -52,6 +52,7 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
@@ -100,10 +101,25 @@ for norm, file_name in current_files.items():
         current,
     )
     current = re.sub(
-        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+",
+        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+"
+        r"|Piense en el medio ambiente\. Imprima solo de ser necesario\.",
         " ",
         current,
     )
+    # La copia de Ediciones Legales de la LRTI escribe encabezados sin el
+    # guion ("Art. 64.Facturación", "Art 4.1.-", "Art. ... (1).-",
+    # "Art. (...) Residencia"). Se llevan a la forma "Art. N.-".
+    if norm == "lrti":
+        current = re.sub(r"\bArt (?=\d+(?:\.\d+)?\.)", "Art. ", current)
+        current = re.sub(r"\bArt\. (\d+\.\d+)-", r"Art. \1.-", current)
+        current = re.sub(
+            r"\bArt\. (?:\(\s*(?:…|\.\.\.)\s*\)|\.\.\. \(\d+\))", "Art. (...)", current
+        )
+        current = re.sub(r"\bArt\. \(\.\.\.\)\s+\.-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\. \(\.\.\.\)(?!\.\s?-)\.?", "Art. (...).- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+(?:\.\d+)?)\.(?=\s?[A-ZÁÉÍÓÚÑ(])", r"Art. \1.- ", current
+        )
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )

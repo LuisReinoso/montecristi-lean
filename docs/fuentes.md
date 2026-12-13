@@ -181,3 +181,28 @@ febrero de 2024, tabla 4) y la del Distrito Metropolitano de Quito (2.679.722, I
 Generales 2025), R.O.-S. 642, 12-IX-2024. Esa resolución cita el Art. 150 del Código de la
 Democracia: en una provincia con distrito metropolitano, los asambleístas de la provincia "se
 determinará sin contar la población del distrito metropolitano".
+
+## Ley de Régimen Tributario Interno
+
+Codificación 2004-026, R.O.-S. 463, 17-XI-2004 (texto base en `data/raw/registro-oficial/lrti.pdf`).
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL (repositorio DSpace) | 19-X-2026 (R.O.-9S. 392) | <https://www.dspace.espol.edu.ec/bitstreams/e2acd6b3-b636-4820-9f29-c5d4938b2434/download> |
+
+El SRI publica copias consolidadas en su biblioteca
+(<https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/12c884d5-c8d9-4171-becc-1513b990b87a/LEY_DE_REGIMEN_TRIBUTARIO_INTERNO_LRTI.pdf>),
+pero el sitio no respondió desde el entorno de trabajo el 12-XII-2026. Se usó la copia de la ESPOL,
+guardada como `data/raw/comparacion/lrti-ediciones-legales-espol-2026.pdf`.
+
+Notas:
+
+- La copia escribe varios encabezados sin el guion ("Art. 64.Facturación", "Art 4.1.-",
+  "Art. 37.2-", "Art. ... (1).-", "Art. (...) Residencia"). `scripts/comparar_citas.py` los lleva a
+  la forma "Art. N.-" solo para esta norma.
+- Los Arts. 40A y 107 A a 107 D no tienen identificador propio en el comparador: quedan dentro de los
+  Arts. 40 y 107.
+- La Sentencia 010-18-SIN-CC declaró inconstitucional el Art. 153 de la Ley Reformatoria para la
+  Equidad Tributaria, que le daba jerarquía de orgánica (ver I-301).
+- Las tablas de la base imponible de personas naturales (Art. 36) y otras cifras en dólares las
+  actualiza cada año una resolución del SRI. Los módulos reciben esas cifras como parámetro.
