@@ -238,20 +238,20 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 233,sin_regla,,"conciliación y transacción: sin plazo, monto ni conteo que calcular"
 234,sin_regla,,"conciliación y transacción: sin plazo, monto ni conteo que calcular"
 235,sin_regla,,"conciliación y transacción: sin plazo, monto ni conteo que calcular"
-236,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-237,sin_regla,,"desistimiento: sin plazo, monto ni conteo que calcular"
-238,sin_regla,,"desistimiento: sin plazo, monto ni conteo que calcular"
-239,sin_regla,,"desistimiento: sin plazo, monto ni conteo que calcular"
-240,sin_regla,,"desistimiento: sin plazo, monto ni conteo que calcular"
+236,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+237,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+238,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+239,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+240,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
 241,sin_regla,,"allanamiento: sin plazo, monto ni conteo que calcular"
 242,sin_regla,,"allanamiento: sin plazo, monto ni conteo que calcular"
-243,sin_regla,,"allanamiento: sin plazo, monto ni conteo que calcular"
+243,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
 244,sin_regla,,"allanamiento: sin plazo, monto ni conteo que calcular"
-245,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-246,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-247,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-248,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-249,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+245,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+246,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+247,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+248,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
+249,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
 250,sin_regla,,"impugnación, reglas generales: sin plazo, monto ni conteo que calcular"
 251,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 252,formalizado,LeyesEcuador/COGEP/Recursos.lean,
@@ -327,7 +327,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 322,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
 323,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
 324,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-325,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
+325,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
 326,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 327,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 328,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"

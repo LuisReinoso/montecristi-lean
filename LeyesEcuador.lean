@@ -105,3 +105,4 @@ import LeyesEcuador.LeySeguridadSocial.TrabajoHogar
 import LeyesEcuador.COGEP.Terminos
 import LeyesEcuador.COGEP.Recursos
 import LeyesEcuador.COGEP.Procedimientos
+import LeyesEcuador.COGEP.FormasDeConclusion
