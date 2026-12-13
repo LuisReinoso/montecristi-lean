@@ -2,7 +2,7 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
-# Presupuesto de los gobiernos autónomos descentralizados (COOTAD, Arts. 213, 216, 233, 235 a 237, 239, 240, 242 a 248, 251, 256, 257, 259, 260, 263 y 265)
+# Presupuesto de los gobiernos autónomos descentralizados (COOTAD, Arts. 213, 216, 233, 235 a 237, 239, 240, 242 a 249, 251, 256, 257, 259, 260, 263, 265 y 328)
 
 Autor: Daniel Sánchez
 
@@ -240,6 +240,32 @@ theorem minimo_prioritario_monotono {a b : Nat} (x : Nat) (h : a ≤ b)
 
 example : asignacionPrioritariaSuficiente (usd 1000000) (usd 100000) = true := by decide
 example : asignacionPrioritariaSuficiente (usd 1000000) (usd 99999) = false := by decide
+
+/-- Art. 328, literal d): está prohibido a los órganos legislativos "Aprobar el
+presupuesto anual si no contiene asignaciones suficientes para la continuación
+de los programas y proyectos iniciados en ejercicios anteriores". Y "si no se
+asigna como mínimo el diez por ciento del presupuesto para programas de
+desarrollo con grupos de atención prioritaria". El Art. 328 mide el diez por
+ciento sobre el presupuesto y el Art. 249 sobre los ingresos no tributarios
+(I-719). -/
+def puedeAprobarsePorArt328 (presupuesto asignacionPrioritaria : Nat)
+    (continuidadAsegurada : Bool) : Bool :=
+  continuidadAsegurada && decide (presupuesto * 10 ≤ asignacionPrioritaria * 100)
+
+/-- Como los ingresos no tributarios son parte del presupuesto, cumplir el Art.
+328 basta para cumplir el Art. 249. -/
+theorem art328_implica_art249 {presupuesto ingresosNoTributarios a : Nat}
+    (h : ingresosNoTributarios ≤ presupuesto)
+    (h328 : puedeAprobarsePorArt328 presupuesto a true = true) :
+    asignacionPrioritariaSuficiente ingresosNoTributarios a = true := by
+  simp only [puedeAprobarsePorArt328, asignacionPrioritariaSuficiente, Bool.true_and,
+    decide_eq_true_eq] at *
+  omega
+
+/-- Lo contrario no vale: con un presupuesto de 1 000 y 200 de ingresos no
+tributarios, asignar 20 cumple el Art. 249 y no el Art. 328. -/
+example : asignacionPrioritariaSuficiente 200 20 = true := by decide
+example : puedeAprobarsePorArt328 1000 20 true = false := by decide
 
 /-! ## Arts. 213 y 251: compromisos y cupos -/
 

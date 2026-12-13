@@ -324,26 +324,26 @@ articulo,estado,archivo,nota
 315,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 316,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 317,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-318,pendiente,,
-319,pendiente,,
-320,pendiente,,
-321,pendiente,,
-322,pendiente,,
-323,pendiente,,
-324,pendiente,,
-325,pendiente,,
-326,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+318,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"frecuencia de sesiones, 72 horas, orden del día (I-714)"
+319,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"extraordinaria: un tercio de los miembros, 24 horas"
+320,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"quórum: mitad más uno, igual a la mayoría absoluta"
+321,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,votos en blanco y dirimente del ejecutivo (I-715)
+322,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"mayoría, dos debates, ocho días, insistencia con dos tercios (I-716)"
+323,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,simple mayoría; dos sesiones en las juntas (I-716)
+324,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,remisión en noventa días
+325,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,hasta dos representantes por organización
+326,sin_regla,,procedimiento sin cifra ni plazo propio
 327,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-328,pendiente,,
-329,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-330,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-331,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-332,pendiente,,
+328,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,diez por ciento del presupuesto a grupos de atención prioritaria (I-719)
+329,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
+330,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
+331,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
+332,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,remoción con dos tercios
 333,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-334,pendiente,,
-335,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-336,pendiente,,
-337,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+334,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,inasistencia a tres sesiones seguidas
+335,sin_regla,,procedimiento sin cifra ni plazo propio
+336,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"términos, dos tercios con el ejecutivo, consulta al TCE, nueva elección (I-717)"
+337,sin_regla,,procedimiento sin cifra ni plazo propio
 338,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 339,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 340,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -364,7 +364,7 @@ articulo,estado,archivo,nota
 355,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 356,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 357,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-358,pendiente,,
+358,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"topes de remuneración y dietas: 50 %, 40 %, 80 %, 10 % (I-718)"
 359,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 360,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 361,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
