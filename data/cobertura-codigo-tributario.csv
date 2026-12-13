@@ -27,7 +27,7 @@ articulo,estado,archivo,nota
 25,sin_regla,,definición
 26,sin_regla,,responsables y solidaridad; sin plazo ni monto
 27,sin_regla,,responsables y solidaridad; sin plazo ni monto
-28,pendiente,,
+28,formalizado,LeyesEcuador/CodigoTributario/Responsables.lean,"años cubiertos, tope en el valor del negocio y cese al año de comunicar (I-412)"
 29,sin_regla,,responsables y solidaridad; sin plazo ni monto
 30,sin_regla,,responsables y solidaridad; sin plazo ni monto
 30.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
@@ -72,9 +72,9 @@ innumerado-tras-56-1,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean
 56.4,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.5,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.6,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
-56.7,pendiente,,
+56.7,formalizado,LeyesEcuador/CodigoTributario/Responsables.lean,remisión de intereses o tasa no inferior a la pasiva por pago total del capital
 56.8,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
-56.9,pendiente,,
+56.9,formalizado,LeyesEcuador/CodigoTributario/Responsables.lean,solo la primera solicitud de mediación suspende la caducidad
 56.10,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.11,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.12,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
