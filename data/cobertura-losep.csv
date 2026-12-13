@@ -1,0 +1,174 @@
+articulo,estado,archivo,nota
+1,sin_regla,,Principios; sin regla computable
+2,sin_regla,,Objetivo de la ley
+3,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
+4,sin_regla,,Definición de servidor público
+4.1,sin_regla,,Protección del denunciante; la licencia dura lo que estime la autoridad
+innumerado-tras-4.1-1,sin_regla,,Deber de protección judicial y administrativa
+innumerado-tras-4.1-2,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Igual al Art. 326.3 de la Constitución
+5,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,Requisitos; literal h igual al Art. 228 de la Constitución (I-901)
+6,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,Cuarto grado de consanguinidad y segundo de afinidad (I-905)
+7,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
+8,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
+9,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+10,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,Cubre la lista del Art. 233 de la Constitución
+11,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
+12,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,Comparado con el Art. 230.1 de la Constitución (I-904)
+13,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
+14,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,I-902
+15,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+16,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,I-903
+17,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+18,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+19,sin_regla,,Señalamiento de domicilio
+20,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+21,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
+22,sin_regla,,Lista de deberes
+23,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+24,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
+innumerado-tras-24-1,sin_regla,,Definición de violencia y acoso laboral
+24.1,sin_regla,,Remite la sanción a la ley y al reglamento
+25,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Cabe en el Art. 47 del Código del Trabajo
+innumerado-tras-25-1,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Desconexión de doce horas
+26,sin_regla,,Régimen general de licencias y permisos
+27,formalizado,LeyesEcuador/LOSEP/Licencias.lean,"Maternidad, paternidad, adopción e hijos hospitalizados iguales al Art. 152 del Código del Trabajo"
+28,formalizado,LeyesEcuador/LOSEP/Licencias.lean,"Cuidado de hijos: doce meses, dentro de los quince del Art. 152.1 del Código"
+29,formalizado,LeyesEcuador/LOSEP/Licencias.lean,Comparado con el Art. 69 del Código del Trabajo (I-906)
+30,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+31,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+32,formalizado,LeyesEcuador/LOSEP/Licencias.lean,Comparado con el Art. 69 del Código del Trabajo (I-906)
+33,formalizado,LeyesEcuador/LOSEP/Licencias.lean,
+34,formalizado,LeyesEcuador/LOSEP/Licencias.lean,
+35,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+36,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+37,sin_regla,,Procedimiento de traspaso de puestos
+38,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+39,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+40,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+41,sin_regla,,Responsabilidad administrativa en general
+42,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+43,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+innumerado-tras-43-1,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+44,sin_regla,,Procedimiento del sumario administrativo
+45,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+46,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+47,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+48,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,"Insuficiente: una vez en el Art. 80, dos en el Art. 48 (I-910)"
+49,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+innumerado-tras-49-1,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-2,sin_regla,,Independencia de las organizaciones
+innumerado-tras-49-3,sin_regla,,Lista de derechos de organización
+innumerado-tras-49-4,sin_regla,,Prohibición general de discriminación
+innumerado-tras-49-5,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-6,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-7,sin_regla,,Lista de atribuciones del comité
+innumerado-tras-49-8,sin_regla,,Lista de obligaciones de los dirigentes
+innumerado-tras-49-9,sin_regla,,Contenido del acta de constitución
+innumerado-tras-49-10,sin_regla,,Contenido mínimo de los estatutos
+innumerado-tras-49-11,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-12,sin_regla,,Trámite de registro del comité
+innumerado-tras-49-13,sin_regla,,Materias del diálogo social
+innumerado-tras-49-14,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-15,sin_regla,,Controversias: remite a mediación y arbitraje
+innumerado-tras-49-16,sin_regla,,Seguimiento por el Ministerio del Trabajo
+innumerado-tras-49-17,sin_regla,,Reconocimiento general del derecho de huelga
+innumerado-tras-49-18,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-19,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-20,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-21,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-22,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-23,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-24,sin_regla,,Lugar de la huelga y comisión de verificación
+innumerado-tras-49-25,sin_regla,,Lista de causas de terminación de la huelga
+innumerado-tras-49-26,sin_regla,,Retorno al trabajo tras la huelga
+innumerado-tras-49-27,sin_regla,,Procedimientos de resolución de conflictos
+innumerado-tras-49-28,formalizado,LeyesEcuador/LOSEP/OrganizacionYHuelga.lean,
+innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
+50,sin_regla,,Organismos de aplicación
+51,sin_regla,,Competencias del Ministerio del Trabajo
+52,sin_regla,,Atribuciones de las unidades de talento humano
+53,sin_regla,,Definición del sistema de talento humano
+54,sin_regla,,Estructura del sistema
+55,sin_regla,,Definición del subsistema de planificación
+56,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
+57,sin_regla,,Procedimiento de creación de puestos
+58,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+59,sin_regla,,Pasantías sin relación laboral; el reconocimiento lo fija el Ministerio
+60,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
+61,sin_regla,,Definición del subsistema de clasificación
+62,sin_regla,,Obligatoriedad del subsistema de clasificación
+63,sin_regla,,Definición del subsistema de selección
+64,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+65,sin_regla,,Principios del concurso de méritos y oposición
+66,sin_regla,,Concurso para puestos vacantes
+67,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
+68,sin_regla,,Criterios de ascenso sin ponderación
+69,sin_regla,,Definición de formación
+70,sin_regla,,Definición del subsistema de capacitación
+71,sin_regla,,Programas de capacitación
+72,sin_regla,,Planeación de la capacitación
+73,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+74,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+75,sin_regla,,Honorarios de instructores según escala del Ministerio
+76,sin_regla,,Definición del subsistema de evaluación
+77,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+78,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+79,sin_regla,,Objetivos de la evaluación
+80,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,"Insuficiente: una vez en el Art. 80, dos en el Art. 48 (I-910)"
+80.1,derogado,,Agregado por la Ley Orgánica de Integridad Pública y derogado por la sentencia 52-25-IN/25
+81,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
+82,sin_regla,,Definición de la carrera
+83,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
+84,sin_regla,,Remite a las leyes de carrera docente
+85,sin_regla,,Libre remoción; no es sanción
+86,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
+87,sin_regla,,Amparo de la carrera
+88,sin_regla,,Pérdida de la carrera por cesación
+89,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
+90,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+91,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+92,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
+93,sin_regla,,Declaración de prescripción o caducidad por el juez
+94,sin_regla,,Ámbito del título
+95,sin_regla,,Objeto del título
+96,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+97,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Fórmula igual al Art. 111 del Código del Trabajo; fecha anterior
+98,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Fórmula igual al Art. 113 del Código del Trabajo; fecha de la Costa distinta
+99,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Igual al Art. 196 del Código del Trabajo (I-122)
+100,sin_regla,,Escala del nivel jerárquico superior la fija el Ministerio
+101,sin_regla,,Aprobación de escalas
+102,sin_regla,,Determinación de rangos por estudio técnico
+103,sin_regla,,Definición del sistema de remuneraciones
+104,sin_regla,,Principios de la remuneración
+105,sin_regla,,Sin partida presupuestaria no rige la remuneración
+106,sin_regla,,Pago mensual o quincenal
+107,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+108,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+109,sin_regla,,Partida de imputación del pago
+110,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+111,sin_regla,,Remite a las normas presupuestarias
+112,sin_regla,,Remuneración variable según indicadores del Ministerio
+113,sin_regla,,Bonificación geográfica según norma técnica
+114,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Recargos comparados con el Art. 55 del Código del Trabajo (I-907)
+115,sin_regla,,Compensación según resolución del Ministerio
+116,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
+117,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
+118,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Igual al Art. 328 de la Constitución
+119,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,Igual a la indemnización por supresión
+120,sin_regla,,Control de remuneraciones
+121,sin_regla,,Responsabilidad por pago indebido
+122,sin_regla,,Presupuestos
+123,sin_regla,,Viáticos según acuerdo del Ministerio
+124,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+125,sin_regla,,Dietas según regulaciones del Ministerio
+126,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+127,sin_regla,,Encargo en puesto vacante
+128,sin_regla,,Remite a las leyes de seguridad social
+129,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,"Cinco salarios básicos por año, tope de 150 (I-908, I-909)"
+130,sin_regla,,Normas técnicas de certificación de calidad
+131,sin_regla,,Organismos de control de remuneraciones
+132,sin_regla,,Competencias del Ministerio de Finanzas
+133,sin_regla,,Omitido en el texto publicado en el Registro Oficial
+134,sin_regla,,Destitución por comprometer recursos fuera de las resoluciones del Ministerio
+135,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
+136,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,

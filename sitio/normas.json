@@ -47,6 +47,81 @@
     ]
   },
   {
+    "clave": "logjcc",
+    "nombre": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
+    "corto": "LOGJCC",
+    "detalle": "Registro Oficial Segundo Suplemento 52, 22 de octubre de 2009, con sus reformas hasta 2023",
+    "carpeta": "LOGJCC",
+    "norma_citas": "logjcc",
+    "prefijos": [
+      "LOGJCC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-logjcc.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "ley-seguridad-social",
+    "nombre": "Ley de Seguridad Social",
+    "corto": "Ley de Seguridad Social",
+    "detalle": "Ley 2001-55, Registro Oficial Suplemento 465, 30 de noviembre de 2001, con sus reformas hasta 2025",
+    "carpeta": "LeySeguridadSocial",
+    "norma_citas": "ley-seguridad-social",
+    "prefijos": [
+      "LSS"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-ley-seguridad-social.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "coip",
+    "nombre": "Código Orgánico Integral Penal",
+    "corto": "COIP",
+    "detalle": "Registro Oficial Suplemento 180, 10 de febrero de 2014, con sus reformas hasta el 2 de octubre de 2026",
+    "carpeta": "COIP",
+    "norma_citas": "coip",
+    "prefijos": [
+      "COIP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-coip.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "losep",
+    "nombre": "Ley Orgánica del Servicio Público",
+    "corto": "LOSEP",
+    "detalle": "Registro Oficial Segundo Suplemento 294, 6 de octubre de 2010, con sus reformas hasta 2026",
+    "carpeta": "LOSEP",
+    "norma_citas": "losep",
+    "prefijos": [
+      "LOSEP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-losep.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "codigo-civil",
+    "nombre": "Código Civil",
+    "corto": "Código Civil",
+    "detalle": "Codificación 2005-010, Registro Oficial Suplemento 46, 24 de junio de 2005, con sus reformas hasta 2025",
+    "carpeta": "CodigoCivil",
+    "norma_citas": "codigo-civil",
+    "prefijos": [
+      "CCIV"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-civil.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "lrti",
     "nombre": "Ley de Régimen Tributario Interno",
     "corto": "LRTI",
