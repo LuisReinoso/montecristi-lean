@@ -121,7 +121,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 110,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 111,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 112,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-113,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+113,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,cesión a terceros con consentimiento unánime
 113.1,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 114,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 115,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
@@ -173,7 +173,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 157,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 158,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 159,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-160,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+160,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,suscripción hasta el capital autorizado
 161,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 162,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 163,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
@@ -198,7 +198,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 178,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 179,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 180,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-181,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+181,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,"preferencia proporcional, 30 días y 15 días hábiles (I-1225)"
 181.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 181.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 181.3,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
@@ -216,7 +216,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 190,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 190.1,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 191,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-192,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+192,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,readquisición de acciones propias y 5 años (I-1226)
 192.1,derogado,,derogado; solo queda la nota de Lexis
 193,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 194,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
@@ -238,7 +238,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 207,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 208,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,utilidades en proporción al valor pagado
 209,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-210,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+210,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,voto en proporción al valor pagado
 211,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 212,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,quince días para convocar si no se conoció el balance
 213,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: 10 % para pedir junta; quince días

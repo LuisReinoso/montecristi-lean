@@ -136,3 +136,4 @@ import LeyesEcuador.LeyCompanias.CompaniasReservasYDividendos
 import LeyesEcuador.LeyCompanias.CompaniasJuntasGenerales
 import LeyesEcuador.LeyCompanias.CompaniasDisolucionYLiquidacion
 import LeyesEcuador.LeyCompanias.CompaniasAdministracionYControl
+import LeyesEcuador.LeyCompanias.CompaniasParticipacionesYAcciones

@@ -365,3 +365,5 @@ interpretaciones abiertas. Cada una dice ahora su fundamento. Los estados son:
 | I-1222 | LC 14, 457 | La multa diaria del Art. 14 sigue en sucres. El modelo recibe la multa diaria en centavos de dólar y solo aplica el tope del Art. 457; no convierte los sucres. | Abierta |
 | I-1223 | LC 134 | Los tres meses para pedir la remoción del administrador se cuentan como meses completos desde el hecho que la motiva; el modelo recibe los meses ya contados. | Abierta |
 | I-1224 | LC 449 | La tasa de contribución la fija el Superintendente; el modelo la recibe en millonésimas de los activos, la limita al uno por mil y aplica la mitad cuando el capital público llega al 50 %. La contribución se trunca al centavo. | Abierta |
+| I-1225 | LC 181 | El derecho preferente es "en proporción a sus acciones": el modelo da a cada accionista la parte entera de sus acciones por las nuevas sobre las emitidas; las fracciones que sobran quedan sin asignar. | Abierta |
+| I-1226 | LC 192 | "La mayoría de los accionistas concurrentes": el modelo la lee como más de la mitad del capital presente en la junta, no de los votos emitidos ni del número de personas. | Abierta |
