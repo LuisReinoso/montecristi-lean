@@ -43,7 +43,7 @@ innumerado-tras-15-5,derogado,,
 16,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,Base imponible general
 17,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,Base del trabajo en relación de dependencia e ingreso neto
 18,sin_regla,,"Base imponible en la determinación presuntiva, sin deducciones"
-19,pendiente,,
+19,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,"Obligación de contabilidad desde US$ 300.000, igual al tope del RIMPE"
 20,sin_regla,,Principios de contabilidad
 21,sin_regla,,Estados financieros como base de la declaración
 22,sin_regla,,Sistemas de determinación
@@ -51,25 +51,25 @@ innumerado-tras-22-1,sin_regla,,Operaciones con partes relacionadas a precios de
 23,sin_regla,,Determinación directa y presuntiva por la administración
 24,sin_regla,,Criterios de la determinación presuntiva
 25,sin_regla,,Coeficientes de estimación presuntiva fijados por el SRI
-26,pendiente,,
-innumerado-tras-26-1,pendiente,,
-27,pendiente,,
-27.1,pendiente,,
-28,pendiente,,
-29,pendiente,,
-30,pendiente,,
-31,pendiente,,
-32,pendiente,,
-33,pendiente,,
-34,pendiente,,
+26,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Utilidad en la venta de activos depreciables y predios rústicos
+innumerado-tras-26-1,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Utilidad en la venta de acciones: valor real menos costo y gastos
+27,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,"Banano: 1,25 % a 2 % local (1 % para micro), 3 % de exportación sobre el excedente"
+27.1,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Tablas agropecuarias local y de exportación; exportar paga al menos lo local
+28,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Base presunta de 15 % en construcción
+29,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Base presunta de 30 % en urbanización y crédito por plusvalía
+30,sin_regla,,Arrendamiento de inmuebles: determinación por contabilidad o contratos
+31,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Base de 2 % en transporte internacional
+32,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,"Base de un cuarto de la prima en seguros del exterior, total con paraíso fiscal"
+33,sin_regla,,Espectáculos públicos ocasionales: remite a las disposiciones generales
+34,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,El impuesto presuntivo no es menor al retenido
 35,sin_regla,,Información de contratos de agencia y representación
 35.1,sin_regla,,Creación del impuesto a los pronósticos deportivos
 35.2,sin_regla,,Objeto del impuesto a los pronósticos deportivos
 35.3,sin_regla,,Hecho generador de los pronósticos deportivos
 35.4,sin_regla,,Sujetos del impuesto a los pronósticos deportivos
-35.5,pendiente,,
+35.5,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Base de los operadores de pronósticos: ingresos menos premios
 35.6,derogado,,
-35.7,pendiente,,
+35.7,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.lean,Tarifa de 15 % de los operadores de pronósticos
 35.8,sin_regla,,Declaración según el reglamento
 35.9,sin_regla,,Deberes formales de los operadores no residentes
 36,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,"Tablas de 2026 (renta y herencias), no residentes, premios, plazos y prescripción (I-305, I-306)"
