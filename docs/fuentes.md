@@ -398,3 +398,39 @@ Notas:
   Asamblea tramitó proyectos de reforma al COGEP; no se encontró otro publicado.
 - El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
   efecto de la citación sobre la prescripción (Arts. 64 y 358).
+## Código de la Democracia
+
+Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador, Código de la
+Democracia, R.O.-S. 578, 27-IV-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Tribunal Contencioso Electoral | 24-VII-2025 | <https://www.tce.gob.ec/wp-content/uploads/2025/08/Codigo-de-la-Democracia-2025.pdf> |
+
+La copia de Lexis que publica el CNE en
+<https://votoenelexterior.cne.gob.ec/wp-content/uploads/2026/01/CODIGO-DE-LA-DEMOCRACIA.pdf> no se
+pudo bajar (el sitio responde con una página de verificación). No se encontró una reforma posterior al
+24-VII-2025.
+
+Las reformas que más cambian lo formalizado son la del R.O.-S. 134, 3-II-2020, y la del R.O.-2S. 88,
+24-VII-2025. La de 2025 sustituyó el literal b del Art. 164 (la votación de cada lista se divide para 1, 2, 3,
+4) y reformó el Art. 327 (5 % de votos válidos en una elección para conservar la inscripción). El texto base de 2009 está en
+`data/raw/registro-oficial/codigo-democracia-derogatoria-2009-04-27-s578.pdf`.
+
+Notas sobre artículos formalizados:
+
+- **Art. 164, literal b.** Lo sustituyó la reforma del R.O.-2S. 88, 24-VII-2025 (copia en
+  <https://www.asambleanacional.gob.ec/es/system/files/ro_15.pdf>). Desde la página 3 esa edición
+  no tiene una capa de texto legible; se leyó con OCR en español y la cita está palabra por palabra.
+- **Arts. 95 y 99.** Reformados por la misma ley de 2025. Las citas de `Candidaturas.lean` (residencia
+  de dos años, paridad de las listas, encabezamiento por mujeres, jóvenes y binomios) están en el OCR
+  de esa edición.
+- **Arts. 327 y 355.** Reformados por la ley de 2025. Las citas de `OrganizacionesPoliticas.lean`
+  (umbral del 5 % en una elección, reparto entre aliados, plazo de 180 días, causales del liquidador,
+  Fondo Partidario) están en el OCR de esa edición. El Art. 327.1 no se reformó en 2025 y conserva
+  la lista anterior de causales (I-1010).
+- **Arts. 221 y 277 a 283.** Reformados por la ley de 2025. Las citas de `GastoElectoral.lean`
+  (aportes del Art. 221) y de `InfraccionesElectorales.lean` (rangos de multas, suspensiones, exceso
+  de gasto, aportes prohibidos, cuentas no presentadas) están en el OCR de esa edición. Del Art. 282
+  la ley de 2025 solo cambió el primer inciso; la réplica, la segunda vuelta y la veda de encuestas
+  vienen de la reforma de 2020.

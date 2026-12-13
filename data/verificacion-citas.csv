@@ -2544,3 +2544,267 @@ TiposDeProceso.lean,277,cogep,24,sí,sí,1.0,357,357,sí,si la cantidad demandad
 TiposDeProceso.lean,325,cogep,46,sí,sí,1.0,358 359 361,358,sí,si la o el deudor no comparece dentro del término concedido para el efecto o si lo hace sin manifestar oposición el auto
 TiposDeProceso.lean,327,cogep,10,sí,sí,1.0,358 359 361,359,sí,formula excepciones la o el juzgador convocará a audiencia única
 TiposDeProceso.lean,338,cogep,28,sí,no,1.0,360,360,sí,desde que se cite el reclamo la deuda devengará el máximo interés convencional y de mora legalmente permitido salvo que
+Adjudicacion.lean,26,codigo-democracia,52,sí,no,1.0,161 442 444,161,sí,el binomio será elegido por la mayoría absoluta de votos válidos emitidos o si el binomio que consiguió el primer lugar
+Adjudicacion.lean,32,codigo-democracia,15,sí,no,1.0,161 442 444,161,sí,se entenderá por mayoría absoluta la mitad más un voto de los sufragios válidos emitidos
+Adjudicacion.lean,42,codigo-democracia,45,sí,no,1.0,89 143,89,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
+Adjudicacion.lean,50,codigo-democracia,20,sí,no,1.0,161,161,sí,se realizará una segunda vuelta electoral dentro de los siguientes cuarenta y cinco días contados desde la proclamación
+Adjudicacion.lean,55,codigo-democracia,10,sí,no,1.0,161,161,sí,participarán los dos binomios más votados en la primera vuelta
+Adjudicacion.lean,77,codigo-democracia,7,sí,no,1.0,121 153 154 155 159 162 163,153 154 155,sí,hubiere alcanzado el mayor número de votos
+Adjudicacion.lean,78,codigo-democracia,15,sí,no,1.0,121 153 154 155 159 162 163,162,sí,se proclamará ganador al candidato o candidata que hubiese obtenido el mayor número de votos
+Adjudicacion.lean,79,codigo-democracia,12,sí,no,1.0,121 153 154 155 159 162 163,163,sí,se proclamará ganadores a quienes hubiesen obtenido el mayor número de votos
+Adjudicacion.lean,81,codigo-democracia,20,sí,no,1.0,121 153 154 155 159 162 163,121,sí,cuando en una circunscripción deba elegirse una sola concejala o concejal el ganador será quien obtenga la más alta vota
+Adjudicacion.lean,83,codigo-democracia,25,sí,no,1.0,121 153 154 155 159 162 163,159,sí,cuando en una circunscripción debe elegirse una sola consejera o consejero regional concejala o concejal se proclamará g
+Adjudicacion.lean,163,codigo-democracia,66,sí,no,1.0,164,164,sí,b la votación total de cada lista se dividirá para la serie de números 1 2 3 4 y así sucesivamente en la proporción arit
+Adjudicacion.lean,231,codigo-democracia,21,sí,no,1.0,120 164,164,sí,d la asignación de los escaños de la lista corresponderá a los candidatos en estricto orden de posición en la lista
+Adjudicacion.lean,232,codigo-democracia,8,sí,no,1.0,120 164,120,sí,el voto será en lista cerradas y bloqueadas
+Adjudicacion.lean,250,codigo-democracia,38,sí,no,1.0,165,165,sí,en caso de tratarse el empate entre candidatos del mismo sexo se procederá a sorteo y se adjudicará al ganador o ganador
+Candidaturas.lean,23,codigo-democracia,55,sí,no,1.0,95,95,sí,para presidenta o presidente y vicepresidenta o vicepresidente de la república se requiere ser ecuatorianos por nacimien
+Candidaturas.lean,49,codigo-democracia,40,sí,no,1.0,95,95,sí,haber cumplido dieciocho años de edad al momento de inscribir la candidatura estar en goce de los derechos políticos no
+Candidaturas.lean,53,codigo-democracia,40,sí,no,1.0,95,95,sí,deberá haber vivido en ella de forma ininterrumpida los dos últimos años previos a la inscripción de la candidatura en c
+Candidaturas.lean,85,codigo-democracia,17,sí,no,1.0,96,96,sí,salvo que hayan renunciado a sus funciones seis meses antes de la fecha señalada para la elección
+Candidaturas.lean,92,codigo-democracia,13,sí,no,1.0,96,96,sí,hayan renunciado con anterioridad a la fecha de la inscripción de su candidatura
+Candidaturas.lean,107,codigo-democracia,22,sí,no,1.0,65 99,99,sí,las listas se conformarán paritariamente con secuencia de mujer hombre u hombre mujer hasta completar el total de candid
+Candidaturas.lean,118,codigo-democracia,24,sí,no,1.0,99,99,sí,del total de listas que la organización política inscriba a nivel nacional para estas dignidades el cincuenta por ciento
+Candidaturas.lean,130,codigo-democracia,10,sí,no,1.0,99,99,sí,al menos una de estas listas estará encabezada por mujeres
+Candidaturas.lean,141,codigo-democracia,31,sí,no,1.0,99,99,sí,en cada una de las listas para elecciones pluripersonales que inscriba la organización política cualquiera sea la circun
+Candidaturas.lean,147,codigo-democracia,22,sí,no,1.0,3,3,sí,las candidaturas a elecciones pluripersonales incorporarán una cuota de jóvenes no inferior al veinticinco por ciento 25
+Candidaturas.lean,159,codigo-democracia,21,sí,no,1.0,99 163,99,sí,en elecciones de todos los binomios las candidaturas se integran con la participación de una mujer y un hombre o vicever
+Candidaturas.lean,161,codigo-democracia,15,sí,no,1.0,99 163,163,sí,los binomios deberán integrarse con la participación de una mujer y un hombre o viceversa
+Candidaturas.lean,172,codigo-democracia,36,sí,no,1.0,85,85,sí,el consejo nacional electoral hará la convocatoria para las elecciones con al menos ciento veinte días de anticipación a
+Candidaturas.lean,178,codigo-democracia,13,sí,no,1.0,98,98,sí,para su inscripción cuando menos cien días antes del día de las elecciones
+Candidaturas.lean,190,codigo-democracia,26,sí,no,1.0,336,336,sí,a menos que hayan renunciado con noventa días de anticipación a la fecha del cierre de las inscripciones de candidaturas
+Candidaturas.lean,206,codigo-democracia,6,sí,no,1.0,101,101,sí,dentro del plazo de un día
+Candidaturas.lean,206,codigo-democracia,14,sí,no,1.0,101,101,sí,en el plazo de dos días de notificada la nómina de candidaturas a calificarse
+Candidaturas.lean,208,codigo-democracia,6,sí,no,1.0,101,101 102 137,sí,en el plazo de un día
+Candidaturas.lean,208,codigo-democracia,6,sí,no,1.0,101,101 102 104 245.2 270,sí,en el plazo de dos días
+Candidaturas.lean,209,codigo-democracia,6,sí,no,1.0,101,101 102 104 245.2 270,sí,en el plazo de dos días
+Candidaturas.lean,209,codigo-democracia,6,sí,no,1.0,101,101 102 137,sí,en el plazo de un día
+Candidaturas.lean,212,codigo-democracia,11,sí,no,1.0,102,102,sí,en el plazo de dos días ante el consejo nacional electoral
+Candidaturas.lean,213,codigo-democracia,6,sí,no,1.0,102,101 102 104 245.2 270,sí,en el plazo de dos días
+Candidaturas.lean,213,codigo-democracia,6,sí,no,1.0,102,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+Candidaturas.lean,214,codigo-democracia,6,sí,no,1.0,102,101 102 137,sí,en el plazo de un día
+Candidaturas.lean,218,codigo-democracia,13,sí,no,1.0,103,103,sí,en el plazo de tres días de recibida la notificación de dicha resolución
+Candidaturas.lean,219,codigo-democracia,6,sí,no,1.0,103,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+Candidaturas.lean,220,codigo-democracia,8,sí,no,1.0,103,103,sí,un plazo máximo de quince días para resolver
+Candidaturas.lean,234,codigo-democracia,9,sí,no,1.0,104 106,104,sí,deberá ser presentada en el plazo de dos días
+Candidaturas.lean,235,codigo-democracia,12,sí,no,1.0,104 106,104,sí,en el plazo de tres días desde la notificación de la resolución
+Candidaturas.lean,236,codigo-democracia,35,sí,no,1.0,104 106,104,sí,en el plazo máximo de quince días contados a partir del día siguiente de la fecha de admisión a trámite que deberá reali
+Candidaturas.lean,240,codigo-democracia,8,sí,no,1.0,104 106,106,sí,dentro de dos días de producida la negativa
+Candidaturas.lean,247,codigo-democracia,13,sí,no,1.0,105,105,sí,se subsanen en las 48 horas siguientes a la notificación del incumplimiento existente
+Candidaturas.lean,266,codigo-democracia,9,sí,no,1.0,107,107,sí,dentro de las veinticuatro horas posteriores a la calificación
+Candidaturas.lean,272,codigo-democracia,32,sí,no,1.0,108,108,sí,ninguna persona podrá ser candidato o candidata para más de una dignidad de elección popular y si de hecho esto se produ
+Candidaturas.lean,286,codigo-democracia,18,sí,no,1.0,112,112,sí,serán utilizadas las papeletas ya impresas computándose para el nuevo candidato los votos emitidos para el inscrito ante
+ConsultasYRevocatoria.lean,24,codigo-democracia,17,sí,no,1.0,187,187,sí,el respaldo de al menos el ocho por ciento de las personas inscritas en el registro electoral
+ConsultasYRevocatoria.lean,31,codigo-democracia,19,sí,no,1.0,188,188,sí,el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el registro electoral nacional
+ConsultasYRevocatoria.lean,39,codigo-democracia,24,sí,no,1.0,193,193,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
+ConsultasYRevocatoria.lean,47,codigo-democracia,16,sí,no,1.0,195,195,sí,un número no inferior al cinco por ciento 5 de personas inscritas en el registro electoral
+ConsultasYRevocatoria.lean,48,codigo-democracia,13,sí,no,1.0,195,195,sí,un número no inferior al diez por ciento 10 del correspondiente registro electoral
+ConsultasYRevocatoria.lean,50,codigo-democracia,20,sí,no,1.0,195,195,sí,un número no inferior al cinco por ciento de las personas inscritas en el registro electoral de la circunscripción espec
+ConsultasYRevocatoria.lean,63,codigo-democracia,14,sí,no,1.0,197,197,sí,por el doce por ciento de las personas inscritas en el registro electoral nacional
+ConsultasYRevocatoria.lean,73,codigo-democracia,11,sí,no,1.0,195,195,sí,con la decisión de las tres cuartas partes de sus integrantes
+ConsultasYRevocatoria.lean,80,codigo-democracia,8,sí,no,1.0,197,197,sí,las dos terceras partes de la asamblea nacional
+ConsultasYRevocatoria.lean,88,codigo-democracia,22,sí,no,1.0,195,195,sí,no podrán referirse a asuntos relativos a tributos o a la organización político administrativa del país salvo lo dispues
+ConsultasYRevocatoria.lean,96,codigo-democracia,6,sí,no,1.0,183 189,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+ConsultasYRevocatoria.lean,97,codigo-democracia,6,sí,no,1.0,183 189,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+ConsultasYRevocatoria.lean,97,codigo-democracia,11,sí,no,1.0,183 189,189,sí,dispondrá de un término de quince días para emitir su resolución
+ConsultasYRevocatoria.lean,102,codigo-democracia,21,sí,no,1.0,184 197,184,sí,convocará en el plazo de quince días a referéndum o consulta popular que deberá efectuarse en el plazo de sesenta días
+ConsultasYRevocatoria.lean,105,codigo-democracia,12,sí,no,1.0,184 197,197,sí,en el plazo de los quince días después de recibida la solicitud
+ConsultasYRevocatoria.lean,106,codigo-democracia,7,sí,no,1.0,184 197,197,sí,como máximo en los sesenta días siguientes
+ConsultasYRevocatoria.lean,111,codigo-democracia,6,sí,no,1.0,200,200 236,sí,en un término de quince días
+ConsultasYRevocatoria.lean,112,codigo-democracia,6,sí,no,1.0,200,197 200,sí,máximo en los sesenta días siguientes
+ConsultasYRevocatoria.lean,126,codigo-democracia,17,sí,no,1.0,190,190,sí,empezará a correr el plazo de un año para que se trate el proyecto de reforma constitucional
+ConsultasYRevocatoria.lean,131,codigo-democracia,18,sí,no,1.0,192,192,sí,convocará en el plazo de siete días y la consulta se realizará máximo en los sesenta días posteriores
+ConsultasYRevocatoria.lean,143,codigo-democracia,26,sí,no,1.0,194,194,sí,empezará a correr el plazo de ciento ochenta días para tratar la propuesta de iniciativa popular normativa si no lo hici
+ConsultasYRevocatoria.lean,155,codigo-democracia,17,sí,no,1.0,192,192,sí,sin necesidad de presentar el ocho por ciento de respaldo de los inscritos en el registro electoral
+ConsultasYRevocatoria.lean,166,codigo-democracia,13,sí,no,1.0,192,192,sí,mientras se tramite una propuesta ciudadana de reforma constitucional no podrá presentarse otra
+ConsultasYRevocatoria.lean,171,codigo-democracia,6,sí,no,1.0,198,198,sí,dentro de los siete días siguientes
+ConsultasYRevocatoria.lean,185,codigo-democracia,9,sí,no,1.0,185,185,sí,se imputarán al presupuesto del correspondiente nivel de gobierno
+ConsultasYRevocatoria.lean,198,codigo-democracia,24,sí,no,1.0,198,198,sí,para la aprobación de un asunto en referéndum o consulta popular se requerirá al menos la mitad más uno de los votos vál
+ConsultasYRevocatoria.lean,205,codigo-democracia,16,sí,no,1.0,196,196,sí,la mayoría absoluta de los votos válidos emitidos en cada provincia y cantón en su caso
+ConsultasYRevocatoria.lean,216,codigo-democracia,14,sí,no,1.0,196,196,sí,en los siguientes cuarenta y cinco días posteriores a la proclamación de los resultados
+ConsultasYRevocatoria.lean,222,codigo-democracia,22,sí,no,1.0,199,199,sí,podrá presentarse una vez cumplido el primero y antes del último año del período para el que fue electa la autoridad cue
+ConsultasYRevocatoria.lean,230,codigo-democracia,17,sí,no,1.0,199,199,sí,durante el período de gestión de una autoridad podrá realizarse sólo un proceso de revocatoria del mandato
+ConsultasYRevocatoria.lean,235,codigo-democracia,30,sí,no,1.0,201,201,sí,la mayoría absoluta de los votos válidos emitidos salvo la revocatoria de la presidenta o presidente de la república en
+GastoElectoral.lean,13,codigo-democracia,6,sí,no,1.0,202 202.1 209 210 221,209,sí,cero coma cuarenta centavos de dólar
+GastoElectoral.lean,22,codigo-democracia,8,sí,no,1.0,202,202,sí,no podrá exceder de cuarenta y cinco días
+GastoElectoral.lean,41,codigo-democracia,71,sí,no,1.0,202,202,sí,el presupuesto asignado para la promoción electoral no podrá superar el quince por ciento 15 del máximo de gasto elector
+GastoElectoral.lean,47,codigo-democracia,20,sí,no,1.0,202,202,sí,el cual no superará el cuarenta y cinco por ciento 45 del máximo de gasto electoral calculado para esa dignidad
+GastoElectoral.lean,60,codigo-democracia,21,sí,no,1.0,202,202,sí,recibirán un veinte por ciento 20 adicional al monto asignado para promoción electoral por cada organización política pa
+GastoElectoral.lean,83,codigo-democracia,32,sí,no,1.0,209,209,sí,la cantidad que resulte de multiplicar el valor de cero coma cuarenta centavos de dólar de los estados unidos de américa
+GastoElectoral.lean,86,codigo-democracia,26,sí,no,1.0,209,209,sí,en caso de existir segunda vuelta el monto máximo de gasto permitido para cada binomio será el cuarenta por ciento del f
+GastoElectoral.lean,93,codigo-democracia,33,sí,no,1.0,209,209,sí,la cantidad que resulte de multiplicar el valor de cero coma cero diez centavos de dólar de los estados unidos de améric
+GastoElectoral.lean,100,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma treinta centavos de dólar
+GastoElectoral.lean,101,codigo-democracia,19,sí,no,1.0,209,209,sí,en ningún caso el límite del gasto será inferior a treinta mil dólares de los estados unidos de américa
+GastoElectoral.lean,105,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma sesenta centavos de dólar
+GastoElectoral.lean,109,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma cuarenta centavos de dólar
+GastoElectoral.lean,110,codigo-democracia,56,sí,no,1.0,209,209,sí,en los cantones que tengan menos de treinta y cinco mil empadronados el límite de gasto no será inferior a veinte mil dó
+GastoElectoral.lean,121,codigo-democracia,16,sí,no,1.0,209,209,sí,el monto máximo será el sesenta por ciento del valor fijado para el respectivo alcalde municipal
+GastoElectoral.lean,129,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma sesenta centavos de dólar
+GastoElectoral.lean,130,codigo-democracia,19,sí,no,1.0,209,209,sí,en ningún caso el límite del gasto será inferior a cuatro mil dólares de los estados unidos de américa
+GastoElectoral.lean,134,codigo-democracia,15,sí,no,1.0,209,209,sí,el monto máximo de gasto electoral por dignidad se incrementará en un treinta por ciento
+GastoElectoral.lean,171,codigo-democracia,23,sí,no,1.0,209,209,sí,el pago por concepto del impuesto al valor agregado por su naturaleza no será considerado para determinar el monto máxim
+GastoElectoral.lean,178,codigo-democracia,25,sí,no,1.0,210,210,sí,no podrá ser mayor al límite establecido para la elección de la máxima autoridad de la jurisdicción en la cual se realiz
+GastoElectoral.lean,187,codigo-democracia,68,sí,no,1.0,221,221,sí,la aportación de las personas naturales no podrá exceder del cinco por ciento del límite máximo de gasto electoral autor
+GastoElectoral.lean,205,codigo-democracia,12,sí,no,1.0,222 223,222,sí,no podrán superar el 50 del monto máximo de gastos electorales autorizado
+GastoElectoral.lean,206,codigo-democracia,27,sí,no,1.0,222 223,223,sí,en ningún caso el monto total por concepto de créditos podrá exceder del 20 del límite máximo del gasto señalado por est
+GastoElectoral.lean,219,codigo-democracia,43,sí,no,1.0,223.1,223.1,sí,reintegrar el cincuenta por ciento 50 de los valores y montos entregados por el estado luego de la segunda elección cuan
+GastoElectoral.lean,222,codigo-democracia,9,sí,no,1.0,223.1,223.1,sí,el reintegro deberá efectuarse dentro de los noventa días
+GastoElectoral.lean,243,codigo-democracia,13,sí,no,1.0,230 233 234,230,sí,en el plazo de noventa días después de cumplido el acto de sufragio
+GastoElectoral.lean,245,codigo-democracia,13,sí,no,1.0,230 233 234,233,sí,en un plazo máximo de quince días contados desde la fecha de notificación
+GastoElectoral.lean,246,codigo-democracia,6,sí,no,1.0,230 233 234,234 240,sí,dentro del plazo de quince días
+GastoElectoral.lean,256,codigo-democracia,6,sí,no,1.0,236,236,sí,en un término de treinta días
+GastoElectoral.lean,257,codigo-democracia,15,sí,no,1.0,236,236,sí,que las cuentas se subsanen en un término de quince días contados desde la notificación
+GastoElectoral.lean,258,codigo-democracia,9,sí,no,1.0,236,236,sí,deberán estar realizadas en un plazo de treinta días
+GastoElectoral.lean,259,codigo-democracia,12,sí,no,1.0,236,236,sí,en el término de tres días contados a partir de la notificación
+GastoElectoral.lean,267,codigo-democracia,9,sí,no,1.0,229 367 368,229,sí,se conservarán por cinco años después de su juzgamiento
+GastoElectoral.lean,268,codigo-democracia,20,sí,no,1.0,229 367 368,367,sí,concluido un proceso electoral las organizaciones políticas dentro de noventa días presentarán un informe económico fina
+GastoElectoral.lean,270,codigo-democracia,15,sí,no,1.0,229 367 368,368,sí,en el plazo de noventa días contados a partir del cierre de cada ejercicio anual
+GastoElectoral.lean,284,codigo-democracia,11,sí,no,1.0,202.1 358,202.1,sí,la campaña para la revocatoria del mandato no tendrá financiamiento público
+GastoElectoral.lean,285,codigo-democracia,22,sí,no,1.0,202.1 358,358,sí,las alianzas entre dos o más organizaciones políticas acumularán el espacio que les hubiese correspondido a cada partido
+InfraccionesElectorales.lean,35,codigo-democracia,12,sí,no,1.0,277 278 279 281 282 283,277,sí,serán sancionadas con multas de entre uno hasta cinco salarios básicos unificados
+InfraccionesElectorales.lean,37,codigo-democracia,8,sí,no,1.0,277 278 279 281 282 283,278,sí,multas entre seis hasta diez salarios básicos unificados
+InfraccionesElectorales.lean,39,codigo-democracia,11,sí,no,1.0,277 278 279 281 282 283,279,sí,multa desde once salarios básicos unificados hasta cincuenta salarios básicos unificados
+InfraccionesElectorales.lean,41,codigo-democracia,9,sí,no,1.0,277 278 279 281 282 283,281,sí,una multa de veinte a setenta salarios básicos unificados
+InfraccionesElectorales.lean,43,codigo-democracia,9,sí,no,1.0,277 278 279 281 282 283,282,sí,una multa entre diez y cincuenta salarios básicos unificados
+InfraccionesElectorales.lean,45,codigo-democracia,11,sí,no,1.0,277 278 279 281 282 283,283,sí,multa desde veinticinco salarios básicos unificados hasta cien salarios básicos unificados
+InfraccionesElectorales.lean,81,codigo-democracia,8,sí,no,1.0,278 279 281,278,sí,suspensión de derechos de participación hasta seis meses
+InfraccionesElectorales.lean,82,codigo-democracia,8,sí,no,1.0,278 279 281,279,sí,suspensión de derechos de participación hasta 1 año
+InfraccionesElectorales.lean,83,codigo-democracia,11,sí,no,1.0,278 279 281,281,sí,la suspensión de los derechos políticos de 2 a 4 años
+InfraccionesElectorales.lean,93,codigo-democracia,12,sí,no,1.0,282,282,sí,será sancionada con una multa entre 11 y veinte salarios básicos unificados
+InfraccionesElectorales.lean,95,codigo-democracia,13,sí,no,1.0,282,282,sí,impondrá una multa entre veinticinco y doscientos cincuenta y cinco salarios básicos unificados
+InfraccionesElectorales.lean,106,codigo-democracia,10,sí,no,1.0,282,282,sí,en los diez días anteriores al día de los comicios
+InfraccionesElectorales.lean,116,codigo-democracia,13,sí,no,1.0,281,281,sí,una multa equivalente al doble del total de los gastos realizados en exceso
+InfraccionesElectorales.lean,117,codigo-democracia,26,sí,no,1.0,281,281,sí,si el exceso supera el treinta por ciento del total permitido la multa será equivalente al cuádruple del total de los ga
+InfraccionesElectorales.lean,141,codigo-democracia,28,sí,no,1.0,295,295,sí,podrá ordenar la inmovilización de la cuenta bancaria única electoral de los sujetos políticos que se excedieren de los
+InfraccionesElectorales.lean,146,codigo-democracia,10,sí,no,1.0,281,281,sí,se le multará con el doble del aporte ilícito recibido
+InfraccionesElectorales.lean,148,codigo-democracia,7,sí,no,1.0,281,281,sí,una multa equivalente al triple del aporte
+InfraccionesElectorales.lean,148,codigo-democracia,15,sí,no,1.0,281,281,sí,igual sanción se impondrá a las organizaciones políticas y responsables económicos que recepten dichos aportes
+InfraccionesElectorales.lean,169,codigo-democracia,22,sí,no,1.0,281 299,281 299,sí,cuando ellas o sus candidatos estén en mora del pago de multas o hayan sufrido sanciones por recibir aportaciones de ori
+InfraccionesElectorales.lean,176,codigo-democracia,13,sí,no,1.0,300,281 300,sí,no recibirán las franjas publicitarias a que tuvieran derecho en las siguientes elecciones
+InfraccionesElectorales.lean,181,codigo-democracia,12,sí,no,1.0,301,281 301,sí,serán suspendidas del registro nacional de organizaciones políticas por un período electoral
+InfraccionesElectorales.lean,182,codigo-democracia,8,sí,no,1.0,301,281 301,sí,serán eliminadas de forma definitiva de dicho registro
+InfraccionesElectorales.lean,193,codigo-democracia,6,sí,no,1.0,290 291 292,290,sí,de tres remuneraciones mensuales básicas unificadas
+InfraccionesElectorales.lean,194,codigo-democracia,11,sí,no,1.0,290 291 292,291,sí,equivalente al cincuenta por ciento de una remuneración mensual básica unificada
+InfraccionesElectorales.lean,195,codigo-democracia,11,sí,no,1.0,290 291 292,292,sí,el equivalente al diez por ciento de una remuneración mensual unificada
+InfraccionesElectorales.lean,197,codigo-democracia,12,sí,no,1.0,290 291 292,292,sí,el equivalente al quince por ciento de una remuneración mensual básica unificada
+InfraccionesElectorales.lean,226,codigo-democracia,7,sí,no,1.0,292,292,sí,motivo de salud o por impedimento físico
+InfraccionesElectorales.lean,235,codigo-democracia,15,sí,no,1.0,292,292,sí,calamidad doméstica grave ocurrida en el día de las elecciones o hasta ocho días antes
+InfraccionesElectorales.lean,243,codigo-democracia,8,sí,no,1.0,62 292,292,sí,teniendo la obligación de votar no hubieren sufragado
+InfraccionesElectorales.lean,263,codigo-democracia,6,sí,no,1.0,274,274,sí,tienen dos días plazo para pronunciarse
+InfraccionesElectorales.lean,267,codigo-democracia,14,sí,no,1.0,304,304,sí,la acción para denunciar las infracciones previstas en esta ley prescribirá en dos años
+InfraccionesElectorales.lean,268,codigo-democracia,5,sí,no,1.0,304,304,sí,dos años desde la denuncia
+InfraccionesElectorales.lean,269,codigo-democracia,11,sí,no,1.0,304,304,sí,la sanción prescribirá luego de cuatro años de ejecutoriado el fallo
+Integracion.lean,40,codigo-democracia,6,sí,no,1.0,150,150,sí,quince asambleístas elegidos en circunscripción nacional
+Integracion.lean,49,codigo-democracia,33,sí,no,1.0,118 150,150,sí,dos asambleístas elegidos por cada provincia o distrito metropolitano y uno más por cada doscientos mil habitantes o fra
+Integracion.lean,63,codigo-democracia,31,sí,no,1.0,150,150,sí,en el caso en que una provincia cuente con un distrito metropolitano el número de asambleístas a elegir por tal circunsc
+Integracion.lean,85,codigo-democracia,33,sí,no,1.0,150,150,sí,las circunscripciones especiales del exterior elegirán un total de seis asambleístas distribuidos así dos por europa oce
+Integracion.lean,93,codigo-democracia,11,sí,no,1.0,150,150,sí,cada una de las regiones elegirá dos representantes a la asamblea
+Integracion.lean,109,codigo-democracia,46,sí,no,1.0,150,150,sí,en las circunscripciones electorales que elijan entre ocho y doce representantes se subdividirán a su vez en dos circuns
+Integracion.lean,145,codigo-democracia,17,sí,no,1.0,150,150,sí,garantizando que la diferencia entre asambleístas a elegir en cada nueva circunscripción no sea superior a uno
+Integracion.lean,169,codigo-democracia,28,sí,no,1.0,151,151,sí,los representantes al parlamento andino serán electos en número de cinco principales y cinco suplentes y los del parlame
+Integracion.lean,178,codigo-democracia,58,sí,no,1.0,152,152,sí,los consejos regionales y los concejos distritales metropolitanos autónomos se integrarán de la siguiente manera 1 con m
+Integracion.lean,211,codigo-democracia,85,sí,no,1.0,156,156,sí,los concejos municipales estarán integrados por concejales de acuerdo con el número siguiente 1 los municipios con más d
+Integracion.lean,220,codigo-democracia,5,sí,no,1.0,156,156,sí,más de cuatrocientos mil un
+Integracion.lean,253,codigo-democracia,49,sí,no,1.0,157,157,sí,en cada circunscripción se elegirá el número que resulte de multiplicar el total de concejales del cantón por el porcent
+Integracion.lean,278,codigo-democracia,18,sí,no,1.0,157,152 157,sí,las circunscripciones urbanas que elijan entre ocho y doce representantes se subdividirán a su vez en dos circunscripcio
+Integracion.lean,284,codigo-democracia,39,sí,no,1.0,158,158,sí,cada circunscripción que corresponde a una parroquia rural tendrá una junta parroquial conformada por cinco vocales elec
+OrganizacionesPoliticas.lean,29,codigo-democracia,22,sí,no,1.0,314,314,sí,solo podrán presentar candidaturas las organizaciones políticas que hayan sido legalmente registradas hasta noventa días
+OrganizacionesPoliticas.lean,35,codigo-democracia,21,sí,no,1.0,314 328,328,sí,las organizaciones políticas podrán inscribirse hasta noventa días antes de la convocatoria a elecciones para participar
+OrganizacionesPoliticas.lean,50,codigo-democracia,14,sí,no,1.0,328,328,sí,en el plazo de diez días admitirá o negará la solicitud presentada de inscripción
+OrganizacionesPoliticas.lean,52,codigo-democracia,13,sí,no,1.0,328,328,sí,podrá subsanarlos dentro del año siguiente de la notificación del consejo nacional electoral
+OrganizacionesPoliticas.lean,58,codigo-democracia,32,sí,no,1.0,319,319,sí,las actas de constitución de un número de directivas provinciales que corresponda al menos a la mitad de las provincias
+OrganizacionesPoliticas.lean,75,codigo-democracia,21,sí,no,1.0,320,320,sí,correspondientes al menos al uno punto cinco por ciento del registro electoral utilizado en la última elección pluripers
+OrganizacionesPoliticas.lean,84,codigo-democracia,30,sí,no,1.0,320,320,sí,del total de afiliados y afiliadas únicamente el sesenta por ciento deberá provenir de las provincias de mayor población
+OrganizacionesPoliticas.lean,101,codigo-democracia,25,sí,no,1.0,322,322,sí,en un número equivalente a por lo menos el uno punto cinco por ciento el registro electoral utilizado en la última elecc
+OrganizacionesPoliticas.lean,110,codigo-democracia,12,sí,no,1.0,322,322,sí,no será inferior al diez por ciento del total de sus adherentes
+OrganizacionesPoliticas.lean,117,codigo-democracia,23,sí,no,1.0,110 324,324,sí,que obtuvieren el equivalente al cinco por ciento de los votos válidos a nivel nacional en dos elecciones pluripersonale
+OrganizacionesPoliticas.lean,134,codigo-democracia,15,sí,no,1.0,357,357,sí,tendrán un año para completar los requisitos establecidos en esta ley para los partidos políticos
+OrganizacionesPoliticas.lean,155,codigo-democracia,68,sí,no,1.0,327,327,sí,si las organizaciones políticas de ámbito nacional no obtienen el cinco por ciento 5 de los votos válidos en una elecció
+OrganizacionesPoliticas.lean,162,codigo-democracia,33,sí,no,1.0,327,327,sí,se tomará la totalidad de dignidades electas o el porcentaje de votación obtenida por la alianza para ser dividida en pa
+OrganizacionesPoliticas.lean,173,codigo-democracia,16,sí,no,1.0,327,327,sí,que no obtenga al menos el cinco por ciento 5 en una elección en su jurisdicción
+OrganizacionesPoliticas.lean,209,codigo-democracia,17,sí,no,1.0,327,327,sí,a más tardar dentro de los ciento ochenta 180 días posteriores a la conclusión del proceso electoral
+OrganizacionesPoliticas.lean,213,codigo-democracia,26,sí,no,1.0,327,327,sí,por haber disminuido el total de sus afiliados o adherentes permanentes a una cifra inferior al 50 del número exigido po
+OrganizacionesPoliticas.lean,218,codigo-democracia,24,sí,no,1.0,327,327,sí,la cancelación de una organización política podrá ser resuelta por el consejo nacional electoral hasta ciento veinte día
+OrganizacionesPoliticas.lean,235,codigo-democracia,15,sí,no,1.0,327,327,sí,las causales de los numerales 3 4 5 6 7 y 8 de este artículo
+OrganizacionesPoliticas.lean,239,codigo-democracia,14,sí,no,1.0,327.1,327.1,sí,las causales de los numerales 3 4 6 7 y 8 del artículo 327
+OrganizacionesPoliticas.lean,253,codigo-democracia,28,sí,no,1.0,338,338,sí,con el apoyo del diez por ciento del total de los registrados dentro de la organización política tendrán derecho a propo
+OrganizacionesPoliticas.lean,256,codigo-democracia,20,sí,no,1.0,338,338,sí,podrá ser realizada por una sola vez transcurrida por lo menos la mitad del período de desempeño de las funciones
+OrganizacionesPoliticas.lean,262,codigo-democracia,17,sí,no,1.0,106 338,338,sí,para la aprobación de la consulta interna se requerirá la mayoría absoluta de los votos válidos emitidos
+OrganizacionesPoliticas.lean,271,codigo-democracia,15,sí,no,1.0,341,341,sí,ningún ciudadano podrá estar afiliado o ser adherente permanente a más de una organización política
+OrganizacionesPoliticas.lean,275,codigo-democracia,5,sí,no,1.0,349,349,sí,al menos cada cuatro años
+OrganizacionesPoliticas.lean,275,codigo-democracia,8,sí,no,1.0,349,349,sí,podrán ser reelectos consecutivamente por una sola vez
+OrganizacionesPoliticas.lean,296,codigo-democracia,61,sí,no,1.0,355,355,sí,1 al menos el cinco por ciento de los votos válidos en dos elecciones pluripersonales consecutivas a nivel nacional o 2
+OrganizacionesPoliticas.lean,314,codigo-democracia,19,sí,no,1.0,355,355,sí,una partida cuyo monto será equivalente al cero coma tres por mil de los egresos fiscales constantes del mismo
+OrganizacionesPoliticas.lean,322,codigo-democracia,54,sí,no,1.0,355,355,sí,el cincuenta por ciento en partes iguales a cada una de las organizaciones políticas que tengan este derecho el treinta
+OrganizacionesPoliticas.lean,364,codigo-democracia,19,sí,no,1.0,355,355,sí,al menos el cincuenta por ciento de los recursos recibidos será para la formación y capacitación de nuevos líderes
+OrganizacionesPoliticas.lean,365,codigo-democracia,17,sí,no,1.0,355,355,sí,las organizaciones políticas no destinarán más del treinta por ciento de los recursos recibidos para funcionamiento inst
+OrganizacionesPoliticas.lean,372,codigo-democracia,33,sí,no,1.0,355,355,sí,cuando alguno o varios de sus integrantes alcancen por separado uno de estos requisitos la alianza recibirá un porcentaj
+OrganizacionesPoliticas.lean,382,codigo-democracia,7,sí,no,1.0,374,374,sí,desde diez hasta cien remuneraciones mensuales unificadas
+OrganizacionesPoliticas.lean,383,codigo-democracia,6,sí,no,1.0,374,374,sí,de hasta veinte y cuatro meses
+OrganizacionesPoliticas.lean,389,codigo-democracia,28,sí,no,1.0,374,374,sí,cuando un partido político se encuentre en mora por más de dos años con el servicio de rentas internas no podrá recibir
+OrganizacionesPoliticas.lean,394,codigo-democracia,29,sí,no,1.0,375,375,sí,suspenderá hasta por doce meses el registro a la organización política que omita entregar el informe económico financier
+OrganizacionesPoliticas.lean,397,codigo-democracia,7,sí,no,1.0,375,375,sí,el consejo nacional electoral cancelará su registro
+OrganizacionesPoliticas.lean,415,codigo-democracia,11,sí,no,1.0,376,376,sí,una multa equivalente al doble del monto de la contribución ilegal
+OrganizacionesPoliticas.lean,417,codigo-democracia,14,sí,no,1.0,376,376,sí,un monto que va de dos hasta cinco veces del valor del ingreso omitido
+OrganizacionesPoliticas.lean,431,codigo-democracia,13,sí,no,1.0,377 378,377,sí,se suspenderá el derecho a recibir financiamiento público anual hasta por dos años
+OrganizacionesPoliticas.lean,432,codigo-democracia,14,sí,no,1.0,377 378,378,sí,no podrán volver a ser elegidos ni podrán ser candidatos hasta por cinco años
+OrganosElectorales.lean,19,codigo-democracia,35,sí,no,1.0,24,24,sí,se integrará por cinco consejeras o consejeros principales que ejercerán sus funciones por seis años y se renovará parci
+OrganosElectorales.lean,22,codigo-democracia,17,sí,no,1.0,24,24,sí,existirán cinco consejeras o consejeros suplentes que se renovarán de igual forma que las y los principales
+OrganosElectorales.lean,34,codigo-democracia,21,sí,no,1.0,24,24,sí,para ser miembro del consejo nacional electoral se requiere ser ecuatoriana o ecuatoriano y estar en goce de los derecho
+OrganosElectorales.lean,39,codigo-democracia,16,sí,no,1.0,63 74,63,sí,se conformará con cinco miembros principales que ejercerán sus funciones por un período de seis años
+OrganosElectorales.lean,40,codigo-democracia,21,sí,no,1.0,63 74,63,sí,se renovará parcialmente cada tres años dos jueces o juezas en la primera ocasión tres en la segunda y así sucesivamente
+OrganosElectorales.lean,42,codigo-democracia,6,sí,no,1.0,63 74,74,sí,existirán cinco juezas o jueces suplentes
+OrganosElectorales.lean,53,codigo-democracia,7,sí,no,1.0,24 65,24,sí,podrán ser reelectos por una sola vez
+OrganosElectorales.lean,54,codigo-democracia,10,sí,no,1.0,24 65,24 65,sí,ejercerán sus cargos por tres años y podrán ser reelectos
+OrganosElectorales.lean,68,codigo-democracia,21,sí,no,1.0,29,29,sí,tanto para instalar las sesiones como para adoptar resoluciones será necesaria la presencia de un mínimo de tres conseje
+OrganosElectorales.lean,70,codigo-democracia,9,sí,no,1.0,29,29,sí,se adoptarán con el voto conforme de la mayoría
+OrganosElectorales.lean,70,codigo-democracia,25,sí,no,1.0,29,29,sí,en caso de empate se repetirá por una sola vez la votación y de persistir la igualdad decidirá el voto de quien presida
+OrganosElectorales.lean,79,codigo-democracia,12,sí,no,1.0,36,36,sí,el quórum mínimo para sesionar y adoptar resoluciones será de tres vocales
+OrganosElectorales.lean,80,codigo-democracia,21,sí,no,1.0,36,36,sí,en caso de empate se repetirá la votación y de persistir la igualdad decide el voto de quien preside la sesión
+OrganosElectorales.lean,97,codigo-democracia,11,sí,no,1.0,30,30,sí,las reconsideraciones necesitan del voto favorable de tres consejeras y consejeros
+OrganosElectorales.lean,98,codigo-democracia,19,sí,no,1.0,30,30,sí,se prohíbe la reconsideración de lo reconsiderado salvo que sea por unanimidad con la presencia de los cinco consejeros
+OrganosElectorales.lean,107,codigo-democracia,10,sí,no,1.0,33,33,sí,con el apoyo de al menos dos consejeros o consejeras
+OrganosElectorales.lean,112,codigo-democracia,35,sí,no,1.0,66,66,sí,el quórum necesario para las sesiones del pleno es de tres jueces o juezas para la adopción de decisiones o resoluciones
+OrganosElectorales.lean,117,codigo-democracia,7,sí,no,1.0,66,66,sí,será siempre de cinco juezas o jueces
+OrganosElectorales.lean,118,codigo-democracia,18,sí,no,1.0,66,66,sí,con el voto positivo de al menos tres de las cinco juezas o jueces que conforman el pleno
+OrganosElectorales.lean,122,codigo-democracia,6,sí,no,1.0,66,36 66,sí,decide el voto de quien preside
+OrganosElectorales.lean,152,codigo-democracia,23,sí,no,1.0,88,88,sí,si no se realizare la convocatoria dentro del término de cuarenta y ocho horas después del requerimiento la corte consti
+RecursosYQuejas.lean,19,codigo-democracia,25,sí,no,1.0,7 117,7,sí,se prohíbe realizar reformas legales en materia electoral que entren en vigencia durante el año anterior a la celebració
+RecursosYQuejas.lean,34,codigo-democracia,20,sí,no,1.0,7,7,sí,en un plazo no mayor de treinta días de no tratarlo entrará en vigencia por el ministerio de la ley
+RecursosYQuejas.lean,40,codigo-democracia,7,sí,no,1.0,55,55,sí,en el plazo máximo de un día
+RecursosYQuejas.lean,46,codigo-democracia,6,sí,no,1.0,140,140,sí,por más de doce 12 horas
+RecursosYQuejas.lean,50,codigo-democracia,12,sí,no,1.0,239 243,239,sí,dentro del plazo de dos días contados a partir de su notificación
+RecursosYQuejas.lean,52,codigo-democracia,13,sí,no,1.0,239 243,243,sí,se presentarán en un plazo de dos días luego de emitida la resolución
+RecursosYQuejas.lean,53,codigo-democracia,13,sí,no,1.0,239 243,243,sí,el consejo nacional electoral resolverá la impugnación en el plazo de tres días
+RecursosYQuejas.lean,74,codigo-democracia,37,sí,no,1.0,248.2,248.2,sí,se resolverán en el plazo de quince días contados a partir del día siguiente al de la fecha de admisión a trámite que de
+RecursosYQuejas.lean,77,codigo-democracia,20,sí,no,1.0,248.2,248.2,sí,se resolverán en el término de treinta días contados a partir del día siguiente al de la admisión a trámite
+RecursosYQuejas.lean,94,codigo-democracia,14,sí,no,1.0,270,270,sí,dentro de los cinco días contados desde la fecha en que se tuvo conocimiento
+RecursosYQuejas.lean,95,codigo-democracia,12,sí,no,1.0,270,270,sí,en el plazo de dos días desde la notificación de la sentencia
+RecursosYQuejas.lean,96,codigo-democracia,6,sí,no,1.0,270,270,sí,en el término de cinco días
+RecursosYQuejas.lean,104,codigo-democracia,29,sí,no,1.0,270,270,sí,con multa desde uno hasta treinta salarios básicos unificados y o con la suspensión de los derechos de participación has
+RecursosYQuejas.lean,106,codigo-democracia,29,sí,no,1.0,270,270,sí,no podrá sancionarse con suspensión de derechos de participación ni con destitución del cargo a los consejeros del conse
+RecursosYQuejas.lean,139,codigo-democracia,11,sí,no,1.0,272,272,sí,dentro de los cinco años posteriores a la resolución en firme
+RecursosYQuejas.lean,143,codigo-democracia,18,sí,no,1.0,380,380,sí,dentro de los quince días siguientes a la fecha en que fueron presentados ante el consejo nacional electoral
+RecursosYQuejas.lean,147,codigo-democracia,14,sí,no,1.0,381,381,sí,deberán ser notificadas a los sujetos políticos intervinientes dentro de las veinticuatro 24 horas
+RecursosYQuejas.lean,149,codigo-democracia,8,sí,no,1.0,381,381,sí,dentro de las veinticuatro 24 horas de presentado
+RecursosYQuejas.lean,151,codigo-democracia,14,sí,no,1.0,381,381,sí,será apelable dentro de las cuarenta y ocho 48 horas ante el tribunal contencioso
+SufragioYPosesion.lean,42,codigo-democracia,30,sí,no,1.0,11,11,sí,para las extranjeras y extranjeros desde los dieciséis años de edad que hayan residido legalmente en el país al menos ci
+SufragioYPosesion.lean,60,codigo-democracia,27,sí,no,1.0,14 64,14,sí,cuando el tribunal contencioso electoral haya declarado en sentencia ejecutoriada la responsabilidad por el cometimiento
+SufragioYPosesion.lean,74,codigo-democracia,6,sí,no,1.0,114 115 118,114,sí,a las seis horas treinta 06h30
+SufragioYPosesion.lean,75,codigo-democracia,12,sí,no,1.0,114 115 118,114,sí,a las ocho horas treinta 08h30 del día señalado en la convocatoria
+SufragioYPosesion.lean,76,codigo-democracia,18,sí,no,1.0,114 115 118,115,sí,a las siete horas 07h00 en el territorio nacional y a las nueve horas 09h00 en el exterior
+SufragioYPosesion.lean,77,codigo-democracia,21,sí,no,1.0,114 115 118,118,sí,el sufragio terminará a las diecisiete horas 17h00 en el territorio nacional y a las diecinueve horas 19h00 en el exteri
+SufragioYPosesion.lean,86,codigo-democracia,12,sí,no,1.0,118,118,sí,no podrán votar pero se les entregará un certificado provisional de presentación
+SufragioYPosesion.lean,100,codigo-democracia,29,sí,no,1.0,123,123,sí,durante el día de las elecciones treinta y seis 36 horas antes y doce 12 después no se permitirá la venta la distribució
+SufragioYPosesion.lean,113,codigo-democracia,33,sí,no,1.0,15,15,sí,únicamente si el presidente de la república decreta el estado de excepción se podrá convocar a las reservas en los trein
+SufragioYPosesion.lean,122,codigo-democracia,8,sí,no,1.0,137,137,sí,se efectuará en el plazo de un día
+SufragioYPosesion.lean,123,codigo-democracia,17,sí,no,1.0,137,137,sí,de la adjudicación de dignidades en elecciones unipersonales o de binomio no cabe recurso subjetivo contencioso electora
+SufragioYPosesion.lean,125,codigo-democracia,15,sí,no,1.0,137,137,sí,en el plazo de tres días contados a partir de la notificación de los resultados
+SufragioYPosesion.lean,142,codigo-democracia,28,sí,no,1.0,147,147,sí,cuando se hubiera declarado la nulidad de las votaciones en al menos el treinta por ciento de juntas receptoras del voto
+SufragioYPosesion.lean,145,codigo-democracia,12,sí,no,1.0,147,147,sí,en al menos el treinta por ciento de juntas receptoras del voto
+SufragioYPosesion.lean,146,codigo-democracia,15,sí,no,1.0,147,147,sí,cuando los votos nulos superen a los votos de la totalidad de candidatas o candidatos
+SufragioYPosesion.lean,167,codigo-democracia,11,sí,no,1.0,91,91,sí,el veinte y cuatro de mayo del año de su elección
+SufragioYPosesion.lean,168,codigo-democracia,13,sí,no,1.0,91,91,sí,diez días antes que lo haga la presidenta o presidente de la república
+SufragioYPosesion.lean,170,codigo-democracia,15,sí,no,1.0,91,91,sí,se posesionarán y entrarán en funciones el catorce de mayo del año de su elección
+SufragioYPosesion.lean,185,codigo-democracia,16,sí,no,1.0,91,91,sí,no podrá ser posterior a quince días contados desde la fecha de la proclamación de resultados
+SufragioYPosesion.lean,190,codigo-democracia,15,sí,no,1.0,92,92,sí,en el décimo quinto día posterior a la posesión de las alcaldesas y los alcaldes

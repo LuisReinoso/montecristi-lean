@@ -158,3 +158,13 @@ import LeyesEcuador.COGEP.Apremios
 import LeyesEcuador.COGEP.Concursal
 import LeyesEcuador.COGEP.Recusacion
 import LeyesEcuador.COGEP.Demanda
+import LeyesEcuador.CodigoDemocracia.Integracion
+import LeyesEcuador.CodigoDemocracia.Adjudicacion
+import LeyesEcuador.CodigoDemocracia.Candidaturas
+import LeyesEcuador.CodigoDemocracia.OrganizacionesPoliticas
+import LeyesEcuador.CodigoDemocracia.GastoElectoral
+import LeyesEcuador.CodigoDemocracia.ConsultasYRevocatoria
+import LeyesEcuador.CodigoDemocracia.InfraccionesElectorales
+import LeyesEcuador.CodigoDemocracia.OrganosElectorales
+import LeyesEcuador.CodigoDemocracia.SufragioYPosesion
+import LeyesEcuador.CodigoDemocracia.RecursosYQuejas
