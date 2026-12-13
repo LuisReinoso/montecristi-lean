@@ -505,40 +505,40 @@ articulo,estado,archivo,nota
 491,pendiente,,
 492,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 493,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-494,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-495,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-496,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-497,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+494,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+495,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,valor = suelo por superficie más edificaciones
+496,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,actualización cada bienio
+497,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
 498,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-499,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-500,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-501,pendiente,,
-502,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-503,pendiente,,
-504,pendiente,,
-505,pendiente,,
-506,pendiente,,
-507,pendiente,,
-508,pendiente,,
-509,pendiente,,
-510,pendiente,,
-511,pendiente,,
-512,pendiente,,
-513,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-514,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-515,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-516,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-517,pendiente,,
-518,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-519,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-520,pendiente,,
-521,pendiente,,
-522,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-523,pendiente,,
-524,pendiente,,
-525,pendiente,,
-526,pendiente,,
-526.1,pendiente,,
+499,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+500,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+501,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+502,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+503,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"rebaja del 20 al 40 %, tope del 50 %; solicitud hasta el 30 de noviembre"
+504,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"banda urbana de 0,25 a 5 por mil"
+505,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,tarifa sobre el valor acumulado
+506,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+507,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,recargo de dos por mil y excepciones (I-720)
+508,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,uno y dos por mil en zonas de promoción inmediata (I-720)
+509,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,exención urbano-marginal hasta 25 SBU
+510,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,exenciones temporales de cinco y dos años; 48 000 dólares
+511,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+512,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,descuentos por quincena y recargo del 10 % (I-721)
+513,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+514,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+515,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+516,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+517,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"banda rural de 0,25 a 3 por mil"
+518,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,tarifa sobre el valor acumulado
+519,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+520,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,exención rural hasta 15 SBU
+521,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,deducción hasta el 50 %; pérdida de más del 20 %
+522,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,actualización cada bienio
+523,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,dos dividendos y descuento del 10 % (I-722)
+524,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+525,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"multas del 25 al 125 % y del 12,5 al 250 % del SBU"
+526,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,información en los diez primeros días del mes
+526.1,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,avalúo entre el 70 y el 100 %; certificado en cinco días hábiles
 527,pendiente,,
 528,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 529,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
