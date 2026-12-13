@@ -234,3 +234,28 @@ Notas sobre el texto:
   (2015) y el anterior, que la Corte Constitucional mandó aplicar al modular sus efectos en 2018.
 - **Arts. 199 a 203.** Son del régimen solidario del sistema mixto de pensiones. Se formalizan
   tal como están escritos.
+
+## Código Orgánico General de Procesos (COGEP)
+
+R.O.-S. 506, 22-V-2015 (`data/raw/registro-oficial/cogep.pdf`, 72 páginas).
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/cogep26.pdf> |
+
+Se bajó el 12 de diciembre de 2026 (PDF generado el 13-I-2026, 158 páginas). Las citas se
+comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos según
+`split_labor_articles`: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. Los Arts. 14A y
+370A no tienen la forma "Art. N.-" y quedan dentro de los Arts. 14 y 370.
+
+Notas:
+
+- **R.O.-8S. 347, 14-VIII-2026.** La Ley Orgánica Reformatoria de Varios Cuerpos Legales para la
+  Agilización de la Adopción agrega un inciso al final del Art. 95 (un extracto de la sentencia
+  para niñas, niños y adolescentes). La copia de Lexis es anterior y no lo trae. Las páginas de esa
+  edición no tienen texto extraíble; se leyeron con OCR en español. Es la única reforma al COGEP
+  de esa ley. El Art. 95 no se formaliza.
+- No se pudo descartar otra reforma entre octubre de 2025 y diciembre de 2026. En 2026 la
+  Asamblea tramitó proyectos de reforma al COGEP; no se encontró otro publicado.
+- El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
+  efecto de la citación sobre la prescripción (Arts. 64 y 358).

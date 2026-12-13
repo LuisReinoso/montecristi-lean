@@ -77,6 +77,21 @@
     "referencias": []
   },
   {
+    "clave": "cogep",
+    "nombre": "Código Orgánico General de Procesos",
+    "corto": "COGEP",
+    "detalle": "Registro Oficial Suplemento 506, 22 de mayo de 2015, con sus reformas hasta 2025",
+    "carpeta": "COGEP",
+    "norma_citas": "cogep",
+    "prefijos": [
+      "COGEP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-cogep.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
