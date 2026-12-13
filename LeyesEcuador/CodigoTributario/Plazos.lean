@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Plazos y términos (Código Tributario, Arts. 12, 19, 78 a 80, 86 y el innumerado tras el 86)
+# Plazos y términos (Código Tributario, Arts. 12, 19, 78 a 80, 86, el innumerado tras el 86 y 111)
 
 Autor: Daniel Sánchez
 
@@ -230,6 +230,31 @@ después de presentado. -/
 theorem envio_en_seis_dias (feriados : List Fecha) (p : Fecha) :
     limiteParaEnviar feriados p = vencimientoEnDias feriados p 6 :=
   plazos_seguidos feriados p 3 3
+
+/-! ## Art. 111: notificación por la prensa -/
+
+/-- Art. 111: "la notificación de los actos administrativos iniciales se hará
+por la prensa, por tres veces en días distintos, en uno de los periódicos de
+mayor circulación del lugar".
+
+Art. 111: "Las notificaciones por la prensa surtirán efecto desde el día hábil
+siguiente al de la última publicación."
+
+Las publicaciones van en orden de fecha. Si no hay tres en días distintos, la
+notificación no surte efecto. -/
+def efectoDeLaNotificacionPorPrensa (feriados : List Fecha) (publicaciones : List Fecha) :
+    Option Fecha :=
+  if publicaciones.eraseDups.length < 3 then none
+  else (publicaciones.getLast?).map fun ultima => vencimientoEnDias feriados ultima 1
+
+/-- Dos publicaciones no bastan. -/
+example : efectoDeLaNotificacionPorPrensa [] [⟨2026, 12, 1⟩, ⟨2026, 12, 3⟩] = none := by decide
+
+/-- Publicada el martes 1, el jueves 3 y el viernes 4 de diciembre de 2026, la
+notificación surte efecto el lunes 7. -/
+example : efectoDeLaNotificacionPorPrensa [] [⟨2026, 12, 1⟩, ⟨2026, 12, 3⟩, ⟨2026, 12, 4⟩] =
+    some ⟨2026, 12, 7⟩ := by
+  decide
 
 /-! ## Innumerado tras el Art. 86: fuerza mayor -/
 

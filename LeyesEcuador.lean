@@ -92,3 +92,4 @@ import LeyesEcuador.CodigoTributario.Pago
 import LeyesEcuador.CodigoTributario.Reclamos
 import LeyesEcuador.CodigoTributario.Sanciones
 import LeyesEcuador.CodigoTributario.Coactiva
+import LeyesEcuador.CodigoTributario.Contencioso

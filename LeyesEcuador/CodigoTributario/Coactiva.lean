@@ -1,7 +1,7 @@
 import LeyesEcuador.CodigoTributario.Plazos
 
 /-!
-# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 161, 169, 171, 176, 177, 181, 184 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
+# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 161, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
 
 Autor: Daniel Sánchez
 
@@ -125,6 +125,28 @@ def plazoParaElInforme (fijado : Nat) (casoEspecial : Bool) : Nat :=
 theorem informe_hasta_cinco (f : Nat) : plazoParaElInforme f false ≤ 5 := by
   simp only [plazoParaElInforme]
   exact Nat.min_le_right _ _
+
+/-! ## Art. 183: embargo de dinero y valores -/
+
+/-- Art. 183: "Si el embargo recae en dinero de propiedad del deudor, el pago
+se hará con el dinero aprehendido y concluirá el procedimiento coactivo, si el
+valor es suficiente para cancelar la obligación tributaria, sus intereses y
+costas. En caso contrario, continuará por la diferencia."
+
+Lo que queda por cobrar; el procedimiento concluye si es cero. -/
+def saldoTrasEmbargoDeDinero (obligacion intereses costas dinero : Nat) : Nat :=
+  obligacion + intereses + costas - dinero
+
+/-- Con dinero suficiente no queda saldo. -/
+theorem dinero_suficiente_concluye {o i c d : Nat} (h : o + i + c ≤ d) :
+    saldoTrasEmbargoDeDinero o i c d = 0 := by
+  simp only [saldoTrasEmbargoDeDinero]
+  omega
+
+/-- Art. 183: "De no obtenerse dentro de treinta días la venta de estos
+valores, en la Bolsa correspondiente, se efectuará el remate en la forma
+común." -/
+def diasParaVenderEnBolsa : Nat := 30
 
 /-! ## Arts. 184 y 186: anuncio y horario -/
 
