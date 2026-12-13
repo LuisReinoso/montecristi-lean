@@ -1254,6 +1254,122 @@ VistoBueno.lean,28,codigo-trabajo,13,sí,sí,1.0,621,621,sí,dictará su resoluc
 VistoBueno.lean,46,codigo-trabajo,12,sí,sí,1.0,622,622,sí,siempre que consigne el valor de la remuneración equivalente a un mes
 VistoBueno.lean,49,codigo-trabajo,13,sí,sí,1.0,622,622,sí,la misma que será entregada al trabajador si el visto bueno fuere negado
 VistoBueno.lean,60,codigo-trabajo,11,sí,sí,1.0,623,623,sí,dictará su resolución en el término máximo de cuatro días improrrogables
+Caducidad.lean,38,codigo-tributario,31,sí,no,1.0,94,94,sí,caduca la facultad de la administración para determinar la obligación tributaria sin que se requiera de pronunciamiento
+Caducidad.lean,42,codigo-tributario,20,sí,no,1.0,94,94,sí,para el caso del sujeto pasivo que no haya presentado su declaración el plazo de caducidad será de seis años
+Caducidad.lean,45,codigo-tributario,17,sí,no,1.0,94,94,sí,la facultad determinadora caducará en un año contado desde la fecha de la notificación de tales actos
+Caducidad.lean,72,codigo-tributario,47,sí,no,1.0,95,95,sí,se entenderá que la orden de determinación no produce efecto legal alguno cuando los actos de fiscalización no se inicia
+Caducidad.lean,85,codigo-tributario,56,sí,no,1.0,95,95,sí,si al momento de notificarse con la orden de determinación faltare menos de un año para que opere la caducidad según lo
+Caducidad.lean,91,codigo-tributario,46,sí,no,1.0,95,95,sí,si la orden de determinación fuere notificada al sujeto pasivo cuando se encuentra pendiente de discurrir un lapso mayor
+Coactiva.lean,24,codigo-tributario,15,sí,no,1.0,151,151,sí,emitido un título de crédito se notificará al deudor concediéndole ocho días para el pago
+Coactiva.lean,28,codigo-tributario,35,sí,no,1.0,161,161,sí,paguen la deuda o dimitan bienes dentro de veinte días contados desde el siguiente al de la citación de esta providencia
+Coactiva.lean,47,codigo-tributario,23,sí,no,1.0,169,169,sí,será responsable solidariamente del pago de la obligación tributaria del coactivado si dentro de tres días de la notific
+Coactiva.lean,52,codigo-tributario,21,sí,no,1.0,171,171,sí,el alguacil los sellará y los depositará en las oficinas del ejecutor donde será abierto dentro del término de tres días
+Coactiva.lean,56,codigo-tributario,17,sí,no,1.0,176,176,sí,de esta decisión podrá apelarse dentro de tres días para ante el tribunal distrital de lo fiscal
+Coactiva.lean,60,codigo-tributario,17,sí,no,1.0,189,189,sí,dentro de los tres días posteriores al remate el ejecutor examinará la legalidad de las posturas presentadas
+Coactiva.lean,64,codigo-tributario,21,sí,no,1.0,191,191,sí,de esta providencia se concederá recurso para ante el tribunal distrital de lo fiscal si fuere interpuesto dentro de tre
+Coactiva.lean,68,codigo-tributario,11,sí,no,1.0,191,191,sí,el que lo resolverá dentro de diez días sin otra sustanciación
+Coactiva.lean,72,codigo-tributario,20,sí,no,1.0,192,192,sí,el ejecutor dispondrá que el postor declarado preferente consigne dentro de cinco días el saldo del valor ofrecido de co
+Coactiva.lean,76,codigo-tributario,24,sí,no,1.0,192,192,sí,si el primer postor no efectúa esa consignación se declarará la quiebra del remate y se notificará al postor que le siga
+Coactiva.lean,90,codigo-tributario,16,sí,no,1.0,201,201,sí,a fin de que dentro de cinco días manifiesten si les interesa o no la compra
+Coactiva.lean,94,codigo-tributario,16,sí,no,1.0,202,202,sí,el ejecutor dispondrá que el comprador deposite el saldo del precio en veinte y cuatro horas
+Coactiva.lean,98,codigo-tributario,19,sí,no,1.0,209,209,sí,se podrá apelar para ante el tribunal distrital de lo fiscal dentro de tres días contados desde la notificación
+Coactiva.lean,104,codigo-tributario,24,sí,no,1.0,177,177,sí,protestando con juramento hacerlo en un plazo no menor de diez días ni mayor de treinta que el funcionario ejecutor conc
+Coactiva.lean,115,codigo-tributario,17,sí,no,1.0,181,181,sí,con el que se conformará el coactivado o nominará el suyo dentro de dos días de notificado
+Coactiva.lean,119,codigo-tributario,22,sí,no,1.0,181,181,sí,en la misma providencia les concederá un plazo no mayor de cinco días salvo casos especiales para la presentación de sus
+Coactiva.lean,131,codigo-tributario,44,sí,no,1.0,183,183,sí,si el embargo recae en dinero de propiedad del deudor el pago se hará con el dinero aprehendido y concluirá el procedimi
+Coactiva.lean,146,codigo-tributario,24,sí,no,1.0,183,183,sí,de no obtenerse dentro de treinta días la venta de estos valores en la bolsa correspondiente se efectuará el remate en l
+Coactiva.lean,153,codigo-tributario,13,sí,no,1.0,184,184,sí,señalamiento que se publicará por tres veces en días distintos por la prensa
+Coactiva.lean,162,codigo-tributario,15,sí,no,1.0,186,186,sí,las ofertas se presentarán de quince a dieciocho horas ante el secretario de la coactiva
+Coactiva.lean,173,codigo-tributario,26,sí,no,1.0,185,185,sí,la base para las posturas será del 75 del avalúo de los bienes a rematarse en el primer señalamiento y del 50 en el segu
+Coactiva.lean,182,codigo-tributario,33,sí,no,1.0,188,188,sí,no serán admisibles las posturas que no vayan acompañadas de por lo menos el 10 del valor de la oferta en dinero efectiv
+Coactiva.lean,186,codigo-tributario,41,sí,no,1.0,188,188,sí,tampoco las que en el primer señalamiento ofrezcan menos de las dos terceras partes del avalúo de los bienes a rematarse
+Coactiva.lean,212,codigo-tributario,25,sí,no,1.0,197,197,sí,será preciso consignar previamente o en el acto el 20 cuando menos del valor fijado como base inicial para el remate de
+Coactiva.lean,238,codigo-tributario,20,sí,no,1.0,190,190,sí,el ejecutor concederá a los postores concurrentes quince minutos para que puedan mejorar sus ofertas hasta por tres vece
+Coactiva.lean,243,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura se pregonará por tres veces más con intervalos de un minuto
+Coactiva.lean,247,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
+Coactiva.lean,260,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
+Coactiva.lean,274,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
+Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 145 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
+Contencioso.lean,25,codigo-tributario,31,sí,no,1.0,279,279,sí,el funcionario ejecutor remitirá al tribunal distrital de lo fiscal dentro del plazo de cinco días copia del proceso coa
+Contencioso.lean,30,codigo-tributario,23,sí,no,1.0,286,286,sí,el ejecutor suspenderá el procedimiento de ejecución y dentro de las 48 horas siguientes remitirá el proceso al tribunal
+Contencioso.lean,35,codigo-tributario,21,sí,no,1.0,301,301,sí,remitirán a las salas de lo contencioso tributario de corte provincial dentro de las 48 horas de contradicha las actuaci
+Contencioso.lean,46,codigo-tributario,17,sí,no,1.0,287,287,sí,correrá traslado de la demanda al coactivado para que la conteste en el plazo de diez días
+Contencioso.lean,50,codigo-tributario,26,sí,no,1.0,288,288,sí,se concederá a las partes término probatorio por el plazo de diez días vencido el cual y actuadas las diligencias solici
+Contencioso.lean,55,codigo-tributario,25,sí,no,1.0,295,295,sí,la demanda se citará a quienes ejerzan la representación legal de las respectivas administraciones tributarias concedién
+Contencioso.lean,60,codigo-tributario,5,sí,no,1.0,288,288,sí,de haber hechos que justificar
+Contencioso.lean,82,codigo-tributario,34,sí,no,1.0,302,302,sí,la queja se presentará ante el presidente de este organismo quien oirá al funcionario respectivo por el plazo de cinco d
+Contencioso.lean,97,codigo-tributario,27,sí,no,1.0,308,308,sí,el término para el reembolso en ningún caso será mayor de sesenta días contados desde la fecha en que el acto administra
+Intereses.lean,27,codigo-tributario,39,sí,no,1.0,21,21,sí,este interés se calculará de acuerdo con las tasas de interés aplicables a cada período trimestral que dure la mora por
+Intereses.lean,55,codigo-tributario,58,sí,no,1.0,21,21,sí,la obligación tributaria que no fuera satisfecha en el tiempo que la ley establece causará a favor del respectivo sujeto
+Intereses.lean,66,codigo-tributario,41,sí,no,1.0,21,21,sí,en el caso de obligaciones tributarias establecidas luego del ejercicio de las respectivas facultades de la administraci
+Intereses.lean,109,codigo-tributario,40,sí,no,1.0,90,90,sí,la obligación tributaria así determinada causará un recargo del 20 sobre el principal el mismo que se calculará después
+Intereses.lean,140,codigo-tributario,19,sí,no,1.0,49.1,49.1,sí,los sujetos pasivos podrán acceder a una remisión del 75 de intereses y multas sin que se generen recargos
+Intereses.lean,146,codigo-tributario,28,sí,no,1.0,12 49.1,49.1,sí,siempre que realice el pago de la totalidad de la obligación determinada dentro de los siete 7 días siguientes contados
+Pago.lean,33,codigo-tributario,35,sí,no,1.0,47,47,sí,cuando el crédito a favor del sujeto activo del tributo comprenda también intereses y multas los pagos parciales se impu
+Pago.lean,77,codigo-tributario,37,sí,no,1.0,48,48,sí,cuando el contribuyente o responsable deba al sujeto activo varias obligaciones de un mismo tributo el pago se imputará
+Pago.lean,101,codigo-tributario,35,sí,no,1.0,153,153,sí,concederá el plazo de hasta 24 meses para el pago de los dividendos periódicos que señale en todos los casos la primera
+Pago.lean,120,codigo-tributario,16,sí,no,1.0,153,153,sí,podrá conceder una segunda facilidad de pago sobre la misma obligación tributaria por una sola vez
+Pago.lean,137,codigo-tributario,33,sí,no,1.0,155,155,sí,para impugnar la negativa expresa o tácita de facilidades para el pago deberá consignarse el 20 del saldo de la obligaci
+Pago.lean,144,codigo-tributario,40,sí,no,1.0,156,156,sí,por el incumplimiento del pago de cualquiera de los dividendos en mora y no lo hiciere en el plazo de veinte días contad
+Pago.lean,149,codigo-tributario,20,sí,no,1.0,156,156,sí,podrá ser ampliado por la administración tributaria hasta por veinte días adicionales de oficio o a solicitud del sujeto
+PlazosTributarios.lean,72,codigo-tributario,20,sí,no,1.0,12,12,sí,los plazos o términos en años y meses serán continuos y fenecerán el día equivalente al año o mes respectivo
+PlazosTributarios.lean,84,codigo-tributario,23,sí,no,1.0,12,12,sí,en todos los casos en que los plazos o términos vencieren en día inhábil se entenderán prorrogados hasta el primer día h
+PlazosTributarios.lean,110,codigo-tributario,14,sí,no,1.0,12 86,12,sí,los plazos o términos establecidos por días se entenderán siempre referidos a días hábiles
+PlazosTributarios.lean,113,codigo-tributario,30,sí,no,1.0,12 86,86,sí,se contarán a partir del día hábil siguiente al de la notificación legalmente efectuada del correspondiente acto adminis
+PlazosTributarios.lean,178,codigo-tributario,17,sí,no,1.0,19,19,sí,la obligación tributaria es exigible a partir de la fecha que la ley señale para el efecto
+PlazosTributarios.lean,179,codigo-tributario,23,sí,no,1.0,19,19,sí,cuando la liquidación deba efectuarla el contribuyente o el responsable desde el vencimiento del plazo fijado para la pr
+PlazosTributarios.lean,181,codigo-tributario,24,sí,no,1.0,19,19,sí,cuando por mandato legal corresponda a la administración tributaria efectuar la liquidación y determinar la obligación d
+PlazosTributarios.lean,207,codigo-tributario,25,sí,no,1.0,78,78,sí,se considere incompetente para resolverlo así lo declarará dentro de tres días y en un plazo igual lo enviará ante la au
+PlazosTributarios.lean,212,codigo-tributario,15,sí,no,1.0,79,79,sí,la autoridad receptora dentro de tres días avocará conocimiento de los asuntos que le competan
+PlazosTributarios.lean,216,codigo-tributario,14,sí,no,1.0,80,80,sí,lo resolverá el superior jerárquico común en el plazo de ocho días de producido
+PlazosTributarios.lean,236,codigo-tributario,28,sí,no,1.0,111,111,sí,la notificación de los actos administrativos iniciales se hará por la prensa por tres veces en días distintos en uno de
+PlazosTributarios.lean,240,codigo-tributario,17,sí,no,1.0,111,111,sí,las notificaciones por la prensa surtirán efecto desde el día hábil siguiente al de la última publicación
+PlazosTributarios.lean,261,codigo-tributario,39,sí,no,1.0,innumerado-tras-86-1,innumerado-tras-86-1,sí,que se encuentren decurriendo al momento de producirse un hecho de fuerza mayor o caso fortuito que impida su despacho s
+Prelacion.lean,40,codigo-tributario,27,sí,no,1.0,57,57,sí,los créditos tributarios y sus intereses gozan de privilegio general sobre todos los bienes del deudor y tendrán prelaci
+Prelacion.lean,44,codigo-tributario,7,sí,no,1.0,57,57,sí,las pensiones alimenticias debidas por la ley
+Prelacion.lean,46,codigo-tributario,24,sí,no,1.0,57,57,sí,en los casos de prelación de créditos los del seguro general obligatorio por aportes primas fondos de reserva convenios
+Prelacion.lean,50,codigo-tributario,22,sí,no,1.0,57,57,sí,lo que se deba al trabajador por salarios o sueldos participación en las utilidades bonificaciones fondo de reserva inde
+Prelacion.lean,54,codigo-tributario,23,sí,no,1.0,57,57,sí,los créditos caucionados con prenda o hipoteca siempre que se hubieren inscrito legalmente antes de la notificación con
+Prelacion.lean,100,codigo-tributario,28,sí,no,1.0,58,58,sí,cuando distintos sujetos activos sean acreedores de un mismo sujeto pasivo por diferentes tributos el orden de prelación
+PrescripcionTributaria.lean,20,codigo-tributario,6,sí,no,1.0,12 55 56 229 305 340 341,56,sí,lo preceptuado en el artículo 247
+PrescripcionTributaria.lean,43,codigo-tributario,36,sí,no,1.0,55,55,sí,prescribirá en el plazo de cinco años contados desde la fecha en que fueron exigibles o desde aquella en que debió prese
+PrescripcionTributaria.lean,48,codigo-tributario,20,sí,no,1.0,55,55,sí,cuando se conceda facilidades para el pago la prescripción operará respecto de cada cuota o dividendo desde su respectiv
+PrescripcionTributaria.lean,51,codigo-tributario,31,sí,no,1.0,55,55,sí,contados a partir de la fecha en que el acto de determinación se convierta en firme o desde la fecha en que cause ejecut
+PrescripcionTributaria.lean,62,codigo-tributario,26,sí,no,1.0,56,56,sí,no se tomará en cuenta la interrupción por la citación del auto de pago cuando la ejecución hubiere dejado de continuars
+PrescripcionTributaria.lean,64,codigo-tributario,7,sí,no,1.0,56,56,sí,por afianzamiento de las obligaciones tributarias discutidas
+PrescripcionTributaria.lean,70,codigo-tributario,26,sí,no,1.0,56,56,sí,la prescripción se interrumpe por el reconocimiento expreso o tácito de la obligación por parte del deudor o con la cita
+PrescripcionTributaria.lean,92,codigo-tributario,22,sí,no,1.0,55,55,sí,la prescripción debe ser alegada expresamente por quien pretende beneficiarse de ella el juez o autoridad administrativa
+PrescripcionTributaria.lean,138,codigo-tributario,46,sí,no,1.0,innumerado-tras-56-1,innumerado-tras-56-1,sí,se podrá declarar masivamente la extinción de las obligaciones que sean de hasta un 1 salario básico unificado sbu siemp
+PrescripcionTributaria.lean,146,codigo-tributario,20,sí,no,1.0,innumerado-tras-56-1,innumerado-tras-56-1,sí,el monto definido para cada deuda no podrá ser superior en ningún caso a un 1 salario básico unificado sbu
+PrescripcionTributaria.lean,164,codigo-tributario,39,sí,no,1.0,305,305,sí,la acción de pago indebido o del pago en exceso prescribirá en el plazo de tres años contados desde la fecha del pago la
+PrescripcionTributaria.lean,192,codigo-tributario,17,sí,no,1.0,340,340,sí,las acciones por las contravenciones y faltas reglamentarias prescribirán en tres años contados desde que fueron cometid
+PrescripcionTributaria.lean,197,codigo-tributario,41,sí,no,1.0,341,341,sí,las penas pecuniarias prescribirán en cinco años contados desde la fecha en la que se ejecutoríe la resolución o sentenc
+Reclamos.lean,29,codigo-tributario,30,sí,no,1.0,115,115,sí,podrán presentar su reclamo ante la autoridad de la que emane el acto dentro del plazo de veinte días contados desde el
+Reclamos.lean,38,codigo-tributario,26,sí,no,1.0,115,115,sí,el empleado receptor pondrá la fe de presentación en el escrito de reclamo y en cuarenta y ocho horas lo remitirá al ser
+Reclamos.lean,57,codigo-tributario,32,sí,no,1.0,116,116,sí,en cuyo caso se le concederá por un tiempo no inferior a ocho días si el representado estuviere en el ecuador ni menor d
+Reclamos.lean,71,codigo-tributario,35,sí,no,1.0,117,117,sí,de ser tres o más los reclamantes estarán obligados a nombrar procurador común con quien se contará en el trámite del re
+Reclamos.lean,82,codigo-tributario,28,sí,no,1.0,120,120,sí,la autoridad administrativa receptora dispondrá que se la aclare o complete en el plazo de diez días y de no hacerlo se
+Reclamos.lean,98,codigo-tributario,25,sí,no,1.0,126,126,sí,los datos e informes serán enviados en el plazo de cinco días salvo que se solicite por el informante un término mayor p
+Reclamos.lean,106,codigo-tributario,20,sí,no,1.0,129,129,sí,será fijado de acuerdo a la importancia o complejidad de esos hechos pero en ningún caso excederá de treinta días
+Reclamos.lean,112,codigo-tributario,37,sí,no,1.0,130,130,sí,la autoridad administrativa que conozca de un reclamo hasta veinte días antes de vencerse el plazo que tiene para resolv
+Reclamos.lean,128,codigo-tributario,37,sí,no,1.0,104 132,104,sí,la falta de resolución por la autoridad tributaria en el plazo fijado en el artículo 132 se considerará como aceptación
+Reclamos.lean,150,codigo-tributario,19,sí,no,1.0,137,137,sí,se absolverán en la forma establecida en el artículo 81 y dentro del plazo de treinta días de formuladas
+Reclamos.lean,156,codigo-tributario,34,sí,no,1.0,141,141,sí,la que correrá traslado de ella al funcionario contra el que se la formula por el plazo de tres días y con la contestaci
+Reclamos.lean,171,codigo-tributario,24,sí,no,1.0,144,144,sí,el sumario concluirá dentro del término fijado por la administración tributaria el cual no será menor a cinco días ni ma
+Responsables.lean,31,codigo-tributario,29,sí,no,1.0,28,28,sí,los adquirentes de bienes raíces por los tributos que afecten a dichas propiedades correspondientes al año en que se hay
+Responsables.lean,35,codigo-tributario,24,sí,no,1.0,28,28,sí,por el año en que se realice la transferencia y por los dos años anteriores responsabilidad que se limitará al valor de
+Responsables.lean,67,codigo-tributario,34,sí,no,1.0,28,28,sí,la responsabilidad señalada en los numerales 1 y 2 de este artículo cesará en un año contado desde la fecha en que se ha
+Responsables.lean,81,codigo-tributario,50,sí,no,1.0,56.7,56.7,sí,en caso de que el contribuyente ofertare realizar el pago inmediato del cien por ciento del capital podrá acordarse incl
+Responsables.lean,109,codigo-tributario,19,sí,no,1.0,56.9,56.9,sí,la solicitud de mediación presentada por primera vez tendrá por efecto la suspensión de todos los plazos de caducidad
+Responsables.lean,112,codigo-tributario,13,sí,no,1.0,56.9,56.9,sí,sin embargo tales solicitudes de mediación no afectarán los plazos aplicables de caducidad
+SancionesTributarias.lean,27,codigo-tributario,42,sí,no,1.0,103,103,sí,la inobservancia de las leyes reglamentos jurisprudencia obligatoria e instrucciones escritas de la administración será
+SancionesTributarias.lean,43,codigo-tributario,20,sí,no,1.0,103,103,sí,en caso de reincidencia serán sancionados con la destitución del cargo por la máxima autoridad de la respectiva administ
+SancionesTributarias.lean,59,codigo-tributario,31,sí,no,1.0,304,304,sí,quien hubiere propuesto una queja infundada será sancionado con multa de cuarenta a cuatrocientos dólares de los estados
+SancionesTributarias.lean,71,codigo-tributario,18,sí,no,1.0,innumerado-tras-329-1,innumerado-tras-329-1,sí,salvo casos especiales previstos en la ley la clausura de un establecimiento no podrá exceder de tres meses
+SancionesTributarias.lean,87,codigo-tributario,24,sí,no,1.0,innumerado-tras-329-6,innumerado-tras-329-6,sí,la pena de suspensión en el desempeño de cargos públicos no podrá exceder de treinta días de acuerdo a la gravedad de la
+SancionesTributarias.lean,94,codigo-tributario,24,sí,no,1.0,innumerado-tras-329-6,innumerado-tras-329-6,sí,dicha pena se ejecutará desde el primer día del mes siguiente al de la fecha en que se ejecutorió la sentencia que la im
+SancionesTributarias.lean,101,codigo-tributario,18,sí,no,1.0,innumerado-tras-329-6,innumerado-tras-329-6,sí,mientras dure la suspensión el empleado sancionado no tendrá derecho a percibir remuneraciones ni pago por concepto algu
+SancionesTributarias.lean,122,codigo-tributario,32,sí,no,1.0,363,363,sí,mediante un procedimiento sumario con notificación previa al presunto infractor concediéndole el término de cinco días p
 AccionExtraordinaria.lean,28,logjcc,24,sí,no,1.0,58,58,sí,en sentencias autos definitivos resoluciones con fuerza de sentencia en los que se hayan violado por acción u omisión de
 AccionExtraordinaria.lean,35,logjcc,34,sí,no,1.0,59,59,sí,la acción extraordinaria de protección puede ser interpuesta por cualquier persona o grupo de personas que han o hayan d
 AccionExtraordinaria.lean,42,logjcc,50,sí,no,1.0,60,60,sí,el término máximo para la interposición de la acción será de veinte días contados desde la notificación de la decisión j

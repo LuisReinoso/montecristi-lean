@@ -1,0 +1,410 @@
+articulo,estado,archivo,nota
+1,sin_regla,,principio o declaración general; sin regla computable
+2,sin_regla,,principio o declaración general; sin regla computable
+3,sin_regla,,principio o declaración general; sin regla computable
+4,sin_regla,,principio o declaración general; sin regla computable
+5,sin_regla,,principio o declaración general; sin regla computable
+6,sin_regla,,principio o declaración general; sin regla computable
+7,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+8,sin_regla,,principio o declaración general; sin regla computable
+9,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+10,sin_regla,,principio o declaración general; sin regla computable
+11,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+11.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+12,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,"días hábiles, meses y años, prórroga al día hábil siguiente (I-401, I-402)"
+13,sin_regla,,principio o declaración general; sin regla computable
+14,sin_regla,,principio o declaración general; sin regla computable
+15,sin_regla,,definición
+16,sin_regla,,definición
+17,sin_regla,,definición
+18,sin_regla,,definición
+19,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,exigibilidad a falta de fecha legal (I-403)
+20,sin_regla,,las estipulaciones con terceros no modifican la obligación; sin plazo ni monto
+21,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,"interés por mora con la tasa del BCE como dato y 1,3 veces tras determinación (I-404)"
+22,pendiente,,"Lexis trae el texto de la Ley Orgánica de Integridad Pública (2025), declarada inconstitucional por la forma (R.O. Edición Constitucional 96, 3-X-2025); no está claro qué texto rige"
+23,sin_regla,,definición
+24,sin_regla,,definición
+25,sin_regla,,definición
+26,sin_regla,,responsables y solidaridad; sin plazo ni monto
+27,sin_regla,,responsables y solidaridad; sin plazo ni monto
+28,formalizado,LeyesEcuador/CodigoTributario/Responsables.lean,"años cubiertos, tope en el valor del negocio y cese al año de comunicar (I-412)"
+29,sin_regla,,responsables y solidaridad; sin plazo ni monto
+30,sin_regla,,responsables y solidaridad; sin plazo ni monto
+30.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+30.2,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
+30.3,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
+30.4,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
+30.5,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
+30.6,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
+30.7,sin_regla,,responsables y solidaridad; sin plazo ni monto
+31,sin_regla,,definición
+32,sin_regla,,régimen de exenciones; remite a la ley
+33,sin_regla,,régimen de exenciones; remite a la ley
+34,sin_regla,,régimen de exenciones; remite a la ley
+35,sin_regla,,lista de entidades exentas de impuestos
+36,sin_regla,,régimen de exenciones; remite a la ley
+37,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+38,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+39,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+40,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+41,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+42,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+43,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+44,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+45,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+46,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+47,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,"intereses, tributo y multas, en ese orden"
+48,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,primero la obligación más antigua no prescrita
+49,sin_regla,,aceptación parcial y pago de lo no objetado; sin plazo ni monto
+49.1,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,remisión del 75 % de intereses y multas por pago en siete días
+50,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+51,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+52,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+52.1,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+53,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+54,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
+55,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,"cinco años desde la exigibilidad, la cuota o la firmeza; alegación expresa (I-405)"
+56,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,interrupción por reconocimiento o citación; ejecución parada más de dos años
+innumerado-tras-56-1,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,extinción masiva hasta un SBU
+56.1,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.2,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.3,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.4,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.5,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.6,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.7,formalizado,LeyesEcuador/CodigoTributario/Responsables.lean,remisión de intereses o tasa no inferior a la pasiva por pago total del capital
+56.8,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.9,formalizado,LeyesEcuador/CodigoTributario/Responsables.lean,solo la primera solicitud de mediación suspende la caducidad
+56.10,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.11,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.12,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.13,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.14,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.15,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+56.16,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+57,formalizado,LeyesEcuador/CodigoTributario/Prelacion.lean,cuatro excepciones al privilegio del crédito tributario (I-408)
+58,formalizado,LeyesEcuador/CodigoTributario/Prelacion.lean,"fisco, consejos provinciales, municipalidades y organismos autónomos"
+59,sin_regla,,domicilio tributario; sin plazo ni monto
+60,sin_regla,,domicilio tributario; sin plazo ni monto
+61,sin_regla,,domicilio tributario; sin plazo ni monto
+62,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+63,sin_regla,,domicilio tributario; sin plazo ni monto
+64,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+65,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+66,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+67,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+68,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+69,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+70,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+71,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+innumerado-tras-71-1,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
+72,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+73,sin_regla,,principio o declaración general; sin regla computable
+74,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+75,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+76,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+77,sin_regla,,organización y facultades de la administración; sin plazo ni monto
+78,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,tres días para declararse incompetente y tres para enviar
+79,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,tres días para avocar conocimiento
+80,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,ocho días para resolver el conflicto de competencia
+81,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
+82,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
+83,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
+84,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
+85,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
+86,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,desde el día hábil siguiente a la notificación
+innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,suspensión de plazos por fuerza mayor
+87,sin_regla,,definición
+88,sin_regla,,definición
+89,sin_regla,,sistemas de determinación; sin plazo ni monto
+90,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,recargo del 20 % sobre el principal determinado
+91,sin_regla,,sistemas de determinación; sin plazo ni monto
+91.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+92,sin_regla,,sistemas de determinación; sin plazo ni monto
+93,sin_regla,,definición
+94,formalizado,LeyesEcuador/CodigoTributario/Caducidad.lean,"cuatro, seis y un año (I-406)"
+innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener bienes en paraísos fiscales; sin plazo ni monto
+95,formalizado,LeyesEcuador/CodigoTributario/Caducidad.lean,"interrupción por la orden de determinación, 20 días hábiles y 15 días seguidos (I-407)"
+96,sin_regla,,deberes formales y de terceros; sin plazo ni monto
+97,sin_regla,,deberes formales y de terceros; sin plazo ni monto
+98,sin_regla,,deberes formales y de terceros; sin plazo ni monto
+99,sin_regla,,reserva de la información tributaria; sin plazo ni monto
+100,sin_regla,,principio o declaración general; sin regla computable
+101,sin_regla,,deberes formales y de terceros; sin plazo ni monto
+102,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+103,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,multa de 30 a 1.500 dólares y destitución por reincidencia; el R.O.-9S. 392 (19-X-2026) reformó otra parte
+104,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,aceptación tácita con el plazo del Art. 132 como dato
+105,sin_regla,,definición
+106,sin_regla,,formas de notificación; sin plazo ni monto
+107,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+108,sin_regla,,formas de notificación; sin plazo ni monto
+109,sin_regla,,formas de notificación; sin plazo ni monto
+110,sin_regla,,formas de notificación; sin plazo ni monto
+111,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,tres publicaciones; efecto desde el día hábil siguiente a la última
+112,sin_regla,,formas de notificación; sin plazo ni monto
+113,sin_regla,,formas de notificación; sin plazo ni monto
+114,sin_regla,,formas de notificación; sin plazo ni monto
+114.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+115,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,veinte días para reclamar y 48 horas para remitir; el R.O.-9S. 392 (19-X-2026) reformó otra parte
+116,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,mínimo de ocho o treinta días para legitimar la personería
+117,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,procurador común desde tres reclamantes
+118,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+119,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+120,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,diez días para aclarar o completar el reclamo
+121,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+122,sin_regla,,definición
+123,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+124,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+125,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+126,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,cinco días para enviar informes
+127,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+128,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+129,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,prueba de hasta treinta días
+130,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,audiencia hasta veinte días antes del vencimiento
+131,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+132,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+133,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+134,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
+135,sin_regla,,"consultas: legitimación, requisitos y efectos; sin plazo ni monto"
+136,sin_regla,,"consultas: legitimación, requisitos y efectos; sin plazo ni monto"
+137,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,treinta días para absolver consultas
+138,sin_regla,,"consultas: legitimación, requisitos y efectos; sin plazo ni monto"
+139,sin_regla,,forma y efectos de los actos administrativos; sin plazo ni monto
+140,sin_regla,,clases y efectos de los recursos; sin plazo ni monto
+141,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,queja: tres días de traslado y cinco para resolver
+142,sin_regla,,clases y efectos de los recursos; sin plazo ni monto
+143,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+144,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,sumario de cinco a veinte días
+145,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+146,derogado,,"Eliminado por la ley del R.O.-9S. 392, 19-X-2026"
+147,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+148,sin_regla,,clases y efectos de los recursos; sin plazo ni monto
+149,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+150,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+151,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,ocho días para pagar el título de crédito
+152,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+153,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,"hasta 24 meses, primera cuota del 20 %, segunda facilidad una vez (I-409)"
+154,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+155,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,consignación del 20 % del saldo para impugnar (I-409)
+156,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,"terminación si la cuota no se paga en 20 días, ampliables por otros 20"
+157,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+158,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+159,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+160,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+161,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,veinte días para pagar o dimitir bienes
+162,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+163,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+164,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+165,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+166,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+167,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+168,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+169,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres días para objetar el embargo del crédito
+170,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+171,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres días para abrir lo sellado
+172,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+173,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+174,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+175,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+176,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres días para apelar la decisión de preferencia
+177,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,plazo de diez a treinta días para presentar el título
+178,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+179,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+180,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+181,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,dos días para nombrar perito y hasta cinco para el informe
+182,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+183,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,pago con el dinero embargado y treinta días para vender valores
+184,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres avisos en días distintos
+185,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,base del 75 % y del 50 % del avalúo (I-411)
+186,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,ofertas de quince a dieciocho horas
+187,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+188,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,"10 % consignado, dos tercios o mitad del avalúo, plazo de hasta cinco años (I-411)"
+189,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres días para calificar las posturas
+190,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,quince minutos hasta tres veces; empate por sorteo
+191,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres días para apelar y diez para resolver
+192,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,cinco días para consignar; quiebra y paso al siguiente postor
+193,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+194,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+195,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+196,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres pregones de la última postura
+197,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,consignación del 20 % de la base para intervenir (I-411)
+198,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+199,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+200,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+201,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,cinco días para interesarse en la compra
+202,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,veinticuatro horas para depositar el saldo
+203,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,imputación de hasta el 50 % del avalúo
+204,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+205,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+206,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+207,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,seis meses para la acción de nulidad
+208,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+209,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,tres días para apelar la entrega
+210,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+211,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+212,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+213,derogado,,"Derogado por la ley del R.O.-S. 587, 29-XI-2021"
+214,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+215,derogado,,"Derogado por la ley del R.O.-S. 587, 29-XI-2021"
+216,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
+217,sin_regla,,jurisdicción contencioso tributaria: concepto y competencia; sin plazo ni monto
+218,derogado,,"Derogado por la ley del R.O.-S. 544, 9-III-2009"
+219,derogado,,"Derogado por la ley del R.O.-S. 544, 9-III-2009"
+220,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+221,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+222,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+223,derogado,,"Eliminado por la ley del R.O.-9S. 392, 19-X-2026"
+224,derogado,,"Derogado por la ley del R.O.-S. 544, 9-III-2009"
+225,derogado,,"Derogado por la ley del R.O.-S. 544, 9-III-2009"
+226,derogado,,"Derogado por la ley del R.O.-S. 544, 9-III-2009"
+227,sin_regla,,jurisdicción contencioso tributaria: concepto y competencia; sin plazo ni monto
+228,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+229,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+230,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+231,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+232,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+233,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+234,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+235,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+236,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+237,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+238,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+239,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+240,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+241,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+242,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+243,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+244,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+245,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+246,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+247,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+248,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+249,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+250,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+251,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+252,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+253,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+254,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+255,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+256,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+257,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+258,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+259,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+260,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+261,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+262,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+263,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+264,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+265,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+266,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+267,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+268,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+269,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+270,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+271,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+272,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+273,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+274,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+275,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+276,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+277,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+278,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+279,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,cinco días para remitir las excepciones
+280,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+281,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+282,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+283,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+284,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+285,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
+286,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,48 horas para remitir la tercería
+287,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,diez días para contestar la tercería
+288,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,diez días de prueba si hay hechos que justificar
+289,sin_regla,,procedimiento contencioso sin plazo ni monto
+290,sin_regla,,procedimiento contencioso sin plazo ni monto
+291,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+292,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+293,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+294,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+295,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,diez días para contestar la consignación especial
+296,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+297,sin_regla,,procedimiento contencioso sin plazo ni monto
+298,sin_regla,,procedimiento contencioso sin plazo ni monto
+299,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
+300,derogado,,"Lexis lo marca derogado (Fe de Erratas, R.O. 126, 17-X-2005)"
+301,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,48 horas para remitir el conflicto de competencia
+302,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,queja ante el tribunal: cinco y cinco días
+303,sin_regla,,requisitos del escrito de queja
+304,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,multa de 40 a 400 dólares por queja infundada
+305,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,tres años desde el pago; interrupción por el reclamo
+306,sin_regla,,procedimiento contencioso sin plazo ni monto
+307,sin_regla,,procedimiento contencioso sin plazo ni monto
+308,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,reembolso en sesenta días desde la ejecutoria
+309,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+310,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
+311,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
+312,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
+313,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
+314,sin_regla,,definición
+315,sin_regla,,definición
+316,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
+317,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
+318,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+319,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+320,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+321,sin_regla,,responsables y solidaridad; sin plazo ni monto
+322,sin_regla,,responsables y solidaridad; sin plazo ni monto
+323,sin_regla,,lista de penas aplicables
+324,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+325,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+326,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+327,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+328,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+329,sin_regla,,sanción proporcional al tributo evadido; remite a las cuantías de cada infracción
+innumerado-tras-329-1,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,clausura de hasta tres meses (I-410)
+innumerado-tras-329-2,sin_regla,,penas accesorias sin plazo ni monto
+innumerado-tras-329-3,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+innumerado-tras-329-4,sin_regla,,penas accesorias sin plazo ni monto
+innumerado-tras-329-5,sin_regla,,penas accesorias sin plazo ni monto
+innumerado-tras-329-6,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,"suspensión de hasta treinta días, desde el mes siguiente, sin remuneración"
+innumerado-tras-329-7,sin_regla,,penas accesorias sin plazo ni monto
+innumerado-tras-329-8,sin_regla,,penas accesorias sin plazo ni monto
+330,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+innumerado-tras-330-1,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+331,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+332,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+333,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+334,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+335,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+336,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+337,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+338,sin_regla,,modos de extinción de las acciones y penas
+339,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+340,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,tres años desde la infracción
+341,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,cinco años desde la ejecutoria de la pena
+342,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+343,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+344,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+345,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+346,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+347,derogado,,"Lexis lo marca derogado (Fe de Erratas, R.O. 126, 17-X-2005)"
+348,sin_regla,,definición
+349,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+350,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+351,sin_regla,,definición
+innumerado-tras-351-1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+352,sin_regla,,el pago de la multa no exime de cumplir el deber omitido
+353,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+354,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+355,sin_regla,,competencia para imponer sanciones; sin plazo ni monto
+356,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+357,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+358,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+innumerado-tras-358-1,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+359,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
+360,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+361,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+362,sin_regla,,competencia para imponer sanciones; sin plazo ni monto
+363,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,cinco días de defensa
+364,sin_regla,,competencia para imponer sanciones; sin plazo ni monto
+365,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
+366,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"

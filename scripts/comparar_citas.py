@@ -52,6 +52,7 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "codigo-tributario": ("CodigoTributario", "codigo-tributario-lexis-2025.pdf"),
     "logjcc": ("LOGJCC", "logjcc-lexis-2023.pdf"),
     "ley-seguridad-social": (
         "LeySeguridadSocial",
@@ -63,9 +64,10 @@ norms = {
     "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
-# Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados.
+# Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
+# Tributario, el COGEP derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015).
 # En la Ley de Compañías, los Arts. 423 a 428 se derogaron sin dejar encabezados.
-max_gaps = {"ley-seguridad-social": 20, "ley-companias": 7}
+max_gaps = {"ley-seguridad-social": 20, "codigo-tributario": 55, "ley-companias": 7}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 

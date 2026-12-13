@@ -316,6 +316,33 @@ Notas sobre el texto:
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
 
+## Código Tributario
+
+Codificación 2005-009, R.O.-S. 38, 14-VI-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Empresa Eléctrica Ambato (EEASA) | 3-X-2025 | <https://www.eeasa.com.ec/content/uploads/2025/12/CODIGO-TRIBUTARIO.pdf> |
+| Lexis, publicado por el Tribunal Contencioso Electoral | 28-VIII-2025 | <https://www.tce.gob.ec/wp-content/uploads/2025/09/Codigo-Tributario.pdf> |
+
+Se usa la copia de EEASA (generada por Lexis el 8-XII-2025). No se encontró un consolidado que
+recoja la Ley Orgánica Reformatoria al Código Tributario (R.O.-9S. 392, 19-X-2026). Esa ley
+cambia el nombre a "Código Orgánico Tributario", sustituye o reforma los Arts. 7, 11, 11.1, 30.1,
+62, 91.1, 103, 107, 114.1, 115, 123, 131, 132, 143, 145, 147, 163, 214, 309, 349 y el primer
+innumerado tras el 351, agrega innumerados tras los Arts. 86, 114.1, 143, 147 y 305, elimina los
+Arts. 146 y 223 y deroga los Arts. 220 a 222, 228 y 280 a 285. El texto de la ley está en imágenes
+en la edición del Registro Oficial (Corte Constitucional); se leyó con OCR en español. En el
+ledger, los artículos reformados quedan pendientes y los derogados por esa ley, derogados. No se
+pudo descartar otra reforma entre octubre de 2025 y octubre de 2026.
+
+Notas sobre artículos del consolidado:
+
+- **Art. 22.** Lexis trae el texto que puso la Ley Orgánica de Integridad Pública (R.O.-3S. 68,
+  26-VI-2025), con una nota de que la Corte Constitucional declaró esa ley inconstitucional por la
+  forma (R.O. Edición Constitucional 96, 3-X-2025). No se formaliza hasta saber qué texto rige.
+- **Arts. 229 a 278.** El COGEP los derogó (R.O.-S. 506, 22-V-2015) y el consolidado no deja sus
+  encabezados. `scripts/comparar_citas.py` admite ese salto de numeración.
+
 ## Ley de Compañías
 
 Codificación, R.O. 312, 5-XI-1999. El archivo en línea del Registro Oficial empieza en 2001, así

@@ -132,6 +132,17 @@ import LeyesEcuador.CodigoCivil.UnionDeHecho
 import LeyesEcuador.CodigoCivil.Nulidad
 import LeyesEcuador.CodigoCivil.LesionEnorme
 import LeyesEcuador.CodigoCivil.Guardas
+import LeyesEcuador.CodigoTributario.PlazosTributarios
+import LeyesEcuador.CodigoTributario.Intereses
+import LeyesEcuador.CodigoTributario.PrescripcionTributaria
+import LeyesEcuador.CodigoTributario.Caducidad
+import LeyesEcuador.CodigoTributario.Prelacion
+import LeyesEcuador.CodigoTributario.Pago
+import LeyesEcuador.CodigoTributario.Reclamos
+import LeyesEcuador.CodigoTributario.SancionesTributarias
+import LeyesEcuador.CodigoTributario.Coactiva
+import LeyesEcuador.CodigoTributario.Contencioso
+import LeyesEcuador.CodigoTributario.Responsables
 import LeyesEcuador.LeyCompanias.CompaniasSociosYCapital
 import LeyesEcuador.LeyCompanias.CompaniasReservasYDividendos
 import LeyesEcuador.LeyCompanias.CompaniasJuntasGenerales
