@@ -113,10 +113,10 @@ innumerado-tras-48-1,pendiente,,
 53,sin_regla,,Concepto de transferencia
 54,sin_regla,,Lista de transferencias que no son objeto del IVA
 55,pendiente,,
-innumerado-tras-55-1,pendiente,,
+innumerado-tras-55-1,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Tarifa de 5 % para materiales de construcción
 56,pendiente,,
 57,sin_regla,,Crédito tributario por exportación de bienes; devolución según el reglamento
-58,pendiente,,
+58,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,"Base imponible del IVA: precio menos descuentos, devoluciones e intereses"
 59,pendiente,,
 60,sin_regla,,Base imponible en permutas y donaciones: precio de mercado
 61,sin_regla,,Hecho generador del IVA
@@ -125,15 +125,15 @@ innumerado-tras-55-1,pendiente,,
 innumerado-tras-63-1,sin_regla,,Retención de IVA en asociaciones público-privadas
 innumerado-tras-63-2,sin_regla,,Retención de IVA en ventas de derivados de petróleo
 64,sin_regla,,Obligación de facturar
-65,pendiente,,
-innumerado-tras-65-1,pendiente,,
-66,pendiente,,
+65,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Tarifa de 13 % y rango de 13 % a 15 % por decreto
+innumerado-tras-65-1,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Tarifa de 8 % para turismo en feriados por decreto
+66,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Proporción del crédito tributario y plazo de cinco años (I-302)
 innumerado-tras-66-1,pendiente,,
 innumerado-tras-66-2,pendiente,,
-innumerado-tras-66-3,pendiente,,
-67,pendiente,,
-68,pendiente,,
-69,pendiente,,
+innumerado-tras-66-3,sin_regla,,Agregado por una ley declarada inconstitucional por la forma (58-11-IN/22)
+67,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Declaración mensual o semestral y mes de vencimiento
+68,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Liquidación: impuesto menos crédito tributario
+69,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,"Pago, saldo a favor y plazo de devolución de retenciones (I-302)"
 70,sin_regla,,IVA en importaciones: se liquida en la declaración aduanera
 71,derogado,,
 72,pendiente,,
@@ -145,8 +145,8 @@ innumerado-tras-72-5,derogado,,
 innumerado-tras-72-6,sin_regla,,Devolución del IVA en vivienda de interés social; remite al reglamento
 73,sin_regla,,Compensación presupuestaria del IVA a entidades nombradas
 innumerado-tras-73-1,derogado,,
-74,pendiente,,
-innumerado-tras-74-1,pendiente,,
+74,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,"Devolución a personas con discapacidad: tope de dos salarios básicos, multa y 90 días (I-303)"
+innumerado-tras-74-1,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Devolución a personas adultas mayores desde los 65 años (I-304)
 innumerado-tras-74-2,pendiente,,
 innumerado-tras-74-3,sin_regla,,Facultad determinadora sobre el IVA
 75,sin_regla,,Objeto del ICE
