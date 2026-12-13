@@ -117,7 +117,7 @@ innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayorí
 108.2,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 108.3,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
 108.4,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
-109,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+109,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,"limitada: 5 % anual hasta el 20 % del capital (I-1206, I-1207)"
 110,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 111,sin_regla,,"responsabilidad limitada: regla cualitativa o remisión, sin plazo ni cifra"
 112,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
@@ -236,7 +236,7 @@ innumerado-tras-20-1,pendiente,,"disposiciones generales: plazo, cifra o mayorí
 205,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 206,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 207,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-208,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
+208,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,utilidades en proporción al valor pagado
 209,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 210,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 211,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
@@ -367,8 +367,8 @@ innumerado-tras-221-1,pendiente,,"compañía anónima: plazo, cifra o mayoría p
 294,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 295,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 296,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
-297,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-298,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+297,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,"anónima: reserva del 10 % hasta el 50 %, dividendo mínimo del 50 % y reglas de emisores (I-1206 a I-1208)"
+298,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,entrega en 90 días; prescripción en cinco años (I-1210)
 299,sin_regla,,"compañía anónima: regla cualitativa o remisión, sin plazo ni cifra"
 300,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 innumerado-tras-300-1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
@@ -456,8 +456,8 @@ innumerado-tras-317-64,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo
 innumerado-tras-317-65,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-66,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
 innumerado-tras-317-67,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-68,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-69,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-68,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: reserva legal no obligatoria (I-1209)
+innumerado-tras-317-69,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: anticipos con unanimidad y reposición
 innumerado-tras-317-70,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-71,sin_regla,,"SAS: regla cualitativa o remisión, sin plazo ni cifra"
 innumerado-tras-317-72,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"

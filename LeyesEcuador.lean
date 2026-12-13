@@ -132,3 +132,4 @@ import LeyesEcuador.CodigoCivil.Nulidad
 import LeyesEcuador.CodigoCivil.LesionEnorme
 import LeyesEcuador.CodigoCivil.Guardas
 import LeyesEcuador.LeyCompanias.CompaniasSociosYCapital
+import LeyesEcuador.LeyCompanias.CompaniasReservasYDividendos
