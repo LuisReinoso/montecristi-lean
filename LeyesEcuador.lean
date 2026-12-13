@@ -161,3 +161,4 @@ import LeyesEcuador.COGEP.Demanda
 import LeyesEcuador.CodigoMonetario.ComfGobierno
 import LeyesEcuador.CodigoMonetario.ComfBancoCentral
 import LeyesEcuador.CodigoMonetario.ComfSolvencia
+import LeyesEcuador.CodigoMonetario.ComfLimitesCredito

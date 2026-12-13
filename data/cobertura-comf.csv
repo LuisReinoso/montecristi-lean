@@ -255,14 +255,14 @@ innumerado-tras-6-1,pendiente,,
 207.2,pendiente,,
 208,pendiente,,
 209,pendiente,,
-210,pendiente,,
-211,pendiente,,
-212,pendiente,,
-213,pendiente,,
+210,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,10 % o 20 % del patrimonio técnico y 200 % del patrimonio del deudor (I-1412)
+211,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Operaciones exceptuadas de los límites
+212,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Grupo financiero: mismos porcentajes sobre el patrimonio consolidado
+213,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Un solo sujeto desde el 20 % de participación; exposiciones sumadas
 214,pendiente,,
-215,pendiente,,
-216,pendiente,,
-217,pendiente,,
+215,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Créditos a empleados hasta 25 fracciones básicas exentas
+216,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,"Vinculados por propiedad (1 %, 3 %, 12 %) y por parentesco"
+217,sin_regla,,Presunciones de vinculación con criterios cualitativos
 218,pendiente,,
 219,pendiente,,
 220,pendiente,,
@@ -388,7 +388,7 @@ innumerado-tras-6-1,pendiente,,
 338,pendiente,,
 339,pendiente,,
 340,pendiente,,
-341,pendiente,,
+341,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Exposición del Fondo de Liquidez: 30 % de activos y 100 % del patrimonio técnico
 342,pendiente,,
 343,pendiente,,
 344,pendiente,,
@@ -506,7 +506,7 @@ innumerado-tras-360-1,pendiente,,
 447,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,"Umbral del segmento 1: activos sobre US$ 80 millones, actualizable"
 448,pendiente,,
 449,sin_regla,,Remite los índices de solvencia de las cooperativas a la regulación
-450,pendiente,,
+450,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Cupo del segmento 1: 10 % por grupo y 1 % individual (I-1413)
 451,pendiente,,
 452,pendiente,,
 453,pendiente,,
