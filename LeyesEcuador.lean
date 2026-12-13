@@ -85,3 +85,5 @@ import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.RegimenTributario.Iva
 import LeyesEcuador.RegimenTributario.RentaPersonas
+import LeyesEcuador.RegimenTributario.Exenciones
+import LeyesEcuador.RegimenTributario.Deducciones
