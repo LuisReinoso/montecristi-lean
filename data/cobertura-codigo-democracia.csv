@@ -9,11 +9,11 @@ articulo,estado,archivo,nota
 8,sin_regla,,"regla de competencia, interpretación o supletoriedad"
 9,sin_regla,,"regla de competencia, interpretación o supletoriedad"
 10,sin_regla,,declaración de principios o del objeto de la ley
-11,pendiente,,
+11,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,Voto obligatorio y facultativo: Art. 62 más personas analfabetas (I-1020); extranjeros
 12,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
 13,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
-14,pendiente,,
-15,pendiente,,
+14,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,Suspensión de derechos: Art. 64 más sentencia del Tribunal
+15,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Reservas solo con estado de excepción, 30 días antes y 8 después"
 16,pendiente,,
 17,pendiente,,
 18,sin_regla,,declaración de principios o del objeto de la ley
@@ -90,8 +90,8 @@ articulo,estado,archivo,nota
 88,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,La Corte Constitucional convoca tras 48 horas
 89,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Segunda vuelta: misma regla que el Art. 143 de la Constitución
 90,pendiente,,
-91,pendiente,,
-92,pendiente,,
+91,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Posesiones del 14, 19 y 24 de mayo; consejos provinciales el 29"
+92,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Posesiones del 14, 19 y 24 de mayo; consejos provinciales el 29"
 93,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
 94,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
 95,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Requisitos: igual al Art. 142 de la Constitución; residencia de dos años
@@ -113,16 +113,16 @@ articulo,estado,archivo,nota
 111,sin_regla,,organización de la votación y de las juntas; sin cifras
 112,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Votos del candidato reemplazado
 113,sin_regla,,organización de la votación y de las juntas; sin cifras
-114,pendiente,,
-115,pendiente,,
+114,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Instalación, apertura y cierre: diez horas de votación"
+115,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Instalación, apertura y cierre: diez horas de votación"
 116,sin_regla,,organización de la votación y de las juntas; sin cifras
 117,sin_regla,,organización de la votación y de las juntas; sin cifras
-118,pendiente,,
+118,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Instalación, apertura y cierre: diez horas de votación"
 119,sin_regla,,organización de la votación y de las juntas; sin cifras
 120,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Listas cerradas y bloqueadas
 121,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Un solo escaño: gana la más alta votación
 122,pendiente,,
-123,pendiente,,
+123,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,Prohibición de alcohol por 72 horas
 124,pendiente,,
 125,pendiente,,
 126,pendiente,,
@@ -137,7 +137,7 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 134,pendiente,,
 135,sin_regla,,escrutinio y proclamación; sin cifras
 136,sin_regla,,escrutinio y proclamación; sin cifras
-137,pendiente,,
+137,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Notificación en un día; recurso de adjudicación solo en pluripersonales, tres días"
 138,pendiente,,
 139,pendiente,,
 140,pendiente,,
@@ -147,7 +147,7 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 144,pendiente,,
 145,sin_regla,,escrutinio y proclamación; sin cifras
 146,sin_regla,,escrutinio y proclamación; sin cifras
-147,pendiente,,
+147,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,Nulidad de la elección: 30 % de juntas o más nulos que votos (I-1021)
 148,pendiente,,
 149,derogado,,"Derogado por el art. 71 de la ley del R.O.-S. 134, 3-II-2020"
 150,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,"Asamblea: fórmula del Art. 118 de la Constitución, distritos, exterior, subdivisión (I-1001)"
