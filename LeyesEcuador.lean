@@ -137,3 +137,4 @@ import LeyesEcuador.CodigoDemocracia.Candidaturas
 import LeyesEcuador.CodigoDemocracia.OrganizacionesPoliticas
 import LeyesEcuador.CodigoDemocracia.GastoElectoral
 import LeyesEcuador.CodigoDemocracia.ConsultasYRevocatoria
+import LeyesEcuador.CodigoDemocracia.InfraccionesElectorales
