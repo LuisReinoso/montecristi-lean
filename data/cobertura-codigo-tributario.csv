@@ -20,7 +20,7 @@ articulo,estado,archivo,nota
 18,sin_regla,,definición
 19,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,exigibilidad a falta de fecha legal (I-403)
 20,sin_regla,,las estipulaciones con terceros no modifican la obligación; sin plazo ni monto
-21,pendiente,,
+21,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,"interés por mora con la tasa del BCE como dato y 1,3 veces tras determinación (I-404)"
 22,pendiente,,"Lexis trae el texto de la Ley Orgánica de Integridad Pública (2025), declarada inconstitucional por la forma (R.O. Edición Constitucional 96, 3-X-2025); no está claro qué texto rige"
 23,sin_regla,,definición
 24,sin_regla,,definición
@@ -56,7 +56,7 @@ articulo,estado,archivo,nota
 47,pendiente,,
 48,pendiente,,
 49,sin_regla,,aceptación parcial y pago de lo no objetado; sin plazo ni monto
-49.1,pendiente,,
+49.1,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,remisión del 75 % de intereses y multas por pago en siete días
 50,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 51,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 52,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
@@ -117,7 +117,7 @@ innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,suspe
 87,sin_regla,,definición
 88,sin_regla,,definición
 89,sin_regla,,sistemas de determinación; sin plazo ni monto
-90,pendiente,,
+90,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,recargo del 20 % sobre el principal determinado
 91,sin_regla,,sistemas de determinación; sin plazo ni monto
 91.1,pendiente,,"Reformado por la ley del r.o.-9s. 392, 19-x-2026; el consolidado de lexis aún no lo recoge"
 92,sin_regla,,sistemas de determinación; sin plazo ni monto

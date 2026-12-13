@@ -34,6 +34,12 @@ structure Fecha where
   dia : Nat
   deriving DecidableEq, Repr
 
+/-- Número que ordena las fechas: año, mes y día. -/
+def Fecha.clave (f : Fecha) : Nat := f.anio * 10000 + f.mes * 100 + f.dia
+
+/-- `a` no es posterior a `b`. -/
+def Fecha.noDespues (a b : Fecha) : Bool := decide (a.clave ≤ b.clave)
+
 /-- Año bisiesto del calendario gregoriano. -/
 def esBisiesto (a : Nat) : Bool := (a % 4 == 0 && a % 100 != 0) || a % 400 == 0
 
