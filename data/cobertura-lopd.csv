@@ -1,95 +1,95 @@
 articulo,estado,archivo,nota
-1,pendiente,,
-2,pendiente,,
-3,pendiente,,
-4,pendiente,,
-5,pendiente,,
-6,pendiente,,
+1,sin_regla,,objeto de la ley
+2,sin_regla,,ámbito
+3,sin_regla,,fines
+4,sin_regla,,principios rectores
+5,sin_regla,,lista de sujetos amparados
+6,sin_regla,,definición de persona con discapacidad; la calificación la hace el ente de salud
 7,formalizado,LeyesEcuador/Discapacidades/LopdCalificacion.lean,"sustituta directa: vínculos, nivel grave o mayor, prohibiciones (I-1602)"
 8,formalizado,LeyesEcuador/Discapacidades/LopdCalificacion.lean,sustituta por solidaridad humana (I-1603)
 9,formalizado,LeyesEcuador/Discapacidades/LopdCalificacion.lean,"cuidadora: rol, autorización y nivel"
-10,pendiente,,
-11,pendiente,,
-12,pendiente,,
+10,sin_regla,,programas de apoyo a cuidadoras
+11,sin_regla,,programa de certificación de cuidadoras
+12,sin_regla,,reconocimiento general de derechos
 13,formalizado,LeyesEcuador/Discapacidades/LopdCalificacion.lean,acción afirmativa desde el nivel moderado (I-1601); evaluación cada 18 meses
-14,pendiente,,
-15,pendiente,,
-16,pendiente,,
-17,pendiente,,
-18,pendiente,,
-19,pendiente,,
-20,pendiente,,
-21,pendiente,,
-22,pendiente,,
-23,pendiente,,
-24,pendiente,,
-25,pendiente,,
-26,pendiente,,
-27,pendiente,,
-28,pendiente,,
-29,pendiente,,
-30,pendiente,,
-31,pendiente,,
-32,pendiente,,
-33,pendiente,,
-34,pendiente,,
-35,pendiente,,
-36,pendiente,,
-37,pendiente,,
-38,pendiente,,
-39,pendiente,,
-40,pendiente,,
+14,sin_regla,,"participación política e inclusión en candidaturas, sin cifra"
+15,sin_regla,,cooperación nacional e internacional
+16,sin_regla,,igual reconocimiento ante la ley y apoyos
+17,sin_regla,,derecho a la salud
+18,sin_regla,,derechos sexuales y reproductivos
+19,sin_regla,,deberes del ente rector de salud
+20,sin_regla,,certificación de servicios de salud
+21,sin_regla,,"medicamentos y ayudas técnicas gratuitas, sin cifra"
+22,sin_regla,,seguros y medicina prepagada: prohibiciones sin cifra
+23,sin_regla,,sistema de información y etiquetado braille
+24,sin_regla,,salud mental
+25,sin_regla,,genética humana y bioética
+26,sin_regla,,derecho a la educación
+27,sin_regla,,"política de educación inclusiva, actualización anual"
+28,sin_regla,,estrategias educativas
+29,sin_regla,,servicio educativo especializado
+30,sin_regla,,educación bilingüe bicultural
+31,sin_regla,,equipos multidisciplinarios
+32,sin_regla,,capacitación a la comunidad educativa
+33,sin_regla,,accesibilidad en educación
+34,sin_regla,,intérpretes de lengua de señas
+35,sin_regla,,educación coparticipativa
+36,sin_regla,,inclusión étnica y cultural
+37,sin_regla,,formación para el trabajo
+38,sin_regla,,acceso a la educación superior
+39,sin_regla,,"becas no reembolsables, sin cifra"
+40,sin_regla,,cuota de inclusión educativa que fija la normativa
 41,pendiente,,
-42,pendiente,,
-43,pendiente,,
-44,pendiente,,
-45,pendiente,,
-46,pendiente,,
-47,pendiente,,
-48,pendiente,,
-49,pendiente,,
-50,pendiente,,
-51,pendiente,,
-52,pendiente,,
-53,pendiente,,
-54,pendiente,,
-55,pendiente,,
-56,pendiente,,
-57,pendiente,,
-58,pendiente,,
-59,pendiente,,
-60,pendiente,,
-61,pendiente,,
-62,pendiente,,
+42,sin_regla,,"inclusión laboral en educación superior, sin cifra"
+43,sin_regla,,transversalización curricular
+44,sin_regla,,sistema de información educativa
+45,sin_regla,,investigación
+46,sin_regla,,derecho a la cultura
+47,sin_regla,,derecho al deporte
+48,sin_regla,,clubes de deporte adaptado
+49,sin_regla,,turismo accesible
+50,sin_regla,,derecho al trabajo
+51,sin_regla,,políticas laborales
+52,formalizado,LeyesEcuador/Discapacidades/LopdInclusionLaboral.lean,"cupo del 4 % desde 25 trabajadores; igual al CT 42.33 y a la LOSEP 64 con más de 25 (I-1605, I-1606)"
+53,formalizado,LeyesEcuador/Discapacidades/LopdInclusionLaboral.lean,sustitutas hasta la cuarta parte del cupo; ninguna cuenta bajo cien trabajadores (I-1605)
+54,formalizado,LeyesEcuador/Discapacidades/LopdInclusionLaboral.lean,deducción del 150 % por quienes pasan del cupo; centros especiales con 80 % (I-1607)
+55,sin_regla,,mecanismos de selección
+56,formalizado,LeyesEcuador/Discapacidades/LopdInclusionLaboral.lean,"18 meses de la mejor remuneración más el Art. 188 del CT; ocasionales de más de un año; supresión (I-1608, I-1609)"
+57,formalizado,LeyesEcuador/Discapacidades/LopdInclusionLaboral.lean,"maternidad más tres meses; remuneración igual al Art. 330 de la Constitución (I-1610, I-1611)"
+58,formalizado,LeyesEcuador/Discapacidades/LopdInclusionLaboral.lean,dos horas diarias por discapacidad grave o mayor; traslado del permiso médico (I-1611)
+59,sin_regla,,seguimiento y control de la inclusión laboral
+60,sin_regla,,capacitación a servidores públicos
+61,sin_regla,,"crédito preferente, sin tasa fija"
+62,sin_regla,,derecho a la vivienda
 63,pendiente,,
-64,pendiente,,
-65,pendiente,,
+64,sin_regla,,accesibilidad al medio físico
+65,sin_regla,,estacionamientos: porcentaje que fijan ordenanzas y reglamento
 66,pendiente,,
-67,pendiente,,
-68,pendiente,,
+67,sin_regla,,definición de animales de asistencia
+68,sin_regla,,accesibilidad al transporte
 69,pendiente,,
-70,pendiente,,
-71,pendiente,,
-72,pendiente,,
-73,pendiente,,
-74,pendiente,,
-75,pendiente,,
-76,pendiente,,
-77,pendiente,,
-78,pendiente,,
-79,pendiente,,
-80,pendiente,,
+70,sin_regla,,identificativo de vehículos
+71,sin_regla,,capacitación de conductores
+72,sin_regla,,accesibilidad a la comunicación
+73,sin_regla,,comunicación audiovisual
+74,sin_regla,,sitios web accesibles
+75,sin_regla,,bibliotecas accesibles
+76,sin_regla,,excepción al derecho de autor: condiciones sin cifra
+77,sin_regla,,excepción para entidades con ánimo de lucro
+78,sin_regla,,actividades permitidas
+79,sin_regla,,formatos accesibles
+80,sin_regla,,lengua de señas ecuatoriana
 81,pendiente,,
 82,pendiente,,
 83,pendiente,,
-84,pendiente,,
+84,sin_regla,,patente municipal: descuento sin cifra
 85,pendiente,,
 86,pendiente,,
 87,pendiente,,
 88,pendiente,,
 89,pendiente,,
 90,pendiente,,
-91,pendiente,,
+91,sin_regla,,reliquidación por el SRI
 92,pendiente,,
 93,pendiente,,
 94,pendiente,,
@@ -97,49 +97,49 @@ articulo,estado,archivo,nota
 96,pendiente,,
 97,pendiente,,
 98,pendiente,,
-99,pendiente,,
-100,pendiente,,
-101,pendiente,,
+99,sin_regla,,control y fiscalización
+100,sin_regla,,seguridad social como derecho
+101,sin_regla,,afiliación voluntaria sin examen médico
 102,pendiente,,
 103,pendiente,,
-104,pendiente,,
-105,pendiente,,
-106,pendiente,,
-107,pendiente,,
+104,sin_regla,,protección y promoción social
+105,sin_regla,,vida independiente
+106,sin_regla,,políticas de inclusión social
+107,sin_regla,,proceso de calificación: normativa del ente de salud
 108,formalizado,LeyesEcuador/Discapacidades/LopdCalificacion.lean,"niveles, quién pide la calificación, término de 30 + 15 días (I-1604)"
-109,pendiente,,
-110,pendiente,,
-111,pendiente,,
-112,pendiente,,
-113,pendiente,,
-114,pendiente,,
-115,pendiente,,
-116,pendiente,,
-117,pendiente,,
-118,pendiente,,
-119,pendiente,,
-120,pendiente,,
-121,pendiente,,
-122,pendiente,,
-123,pendiente,,
-124,pendiente,,
-125,pendiente,,
+109,sin_regla,,inactivación o rectificación de la calificación
+110,sin_regla,,constancia en la cédula (ver sentencia 4-23-IN/26)
+111,sin_regla,,la cédula como documento habilitante
+112,sin_regla,,registro nacional
+113,sin_regla,,registro de organizaciones
+114,sin_regla,,interconexión de bases de datos
+115,sin_regla,,reporte de nacimientos
+116,sin_regla,,Sistema Nacional de Protección Integral
+117,sin_regla,,tres niveles de organismos
+118,sin_regla,,Consejo Nacional para la Igualdad de Discapacidades
+119,sin_regla,,Defensoría del Pueblo
+120,sin_regla,,Consejo de la Judicatura
+121,sin_regla,,Fiscalía
+122,sin_regla,,Defensoría Pública
+123,sin_regla,,gobiernos autónomos descentralizados
+124,sin_regla,,medidas de protección
+125,sin_regla,,entidades rectoras y ejecutoras
 126,pendiente,,
 127,pendiente,,
 128,pendiente,,
 129,pendiente,,
 130,pendiente,,
-131,pendiente,,
-132,pendiente,,
-133,pendiente,,
+131,sin_regla,,órgano competente del reclamo
+132,sin_regla,,legitimación activa: cualquier persona
+133,sin_regla,,contenido del reclamo
 134,pendiente,,
-135,pendiente,,
+135,sin_regla,,comparecencia de la persona afectada
 136,pendiente,,
 137,pendiente,,
 138,pendiente,,
-139,pendiente,,
+139,sin_regla,,desistimiento
 140,pendiente,,
 141,pendiente,,
-142,pendiente,,
-143,pendiente,,
-144,pendiente,,
+142,sin_regla,,destino de las multas
+143,sin_regla,,reparación integral
+144,sin_regla,,remisión al Consejo Nacional para la Igualdad
