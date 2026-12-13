@@ -91,3 +91,4 @@ import LeyesEcuador.CodigoCivil.Sucesiones
 import LeyesEcuador.CodigoCivil.Prescripcion
 import LeyesEcuador.CodigoCivil.Mutuo
 import LeyesEcuador.CodigoCivil.UnionDeHecho
+import LeyesEcuador.CodigoCivil.Nulidad
