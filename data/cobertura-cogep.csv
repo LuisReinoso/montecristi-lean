@@ -80,7 +80,7 @@ articulo,estado,archivo,nota
 76,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 77,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 78,formalizado,LeyesEcuador/COGEP/Terminos.lean,
-79,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
+79,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 80,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 81,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 82,formalizado,LeyesEcuador/COGEP/Terminos.lean,
@@ -253,37 +253,37 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 248,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
 249,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
 250,sin_regla,,"impugnación, reglas generales: sin plazo, monto ni conteo que calcular"
-251,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-252,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+251,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+252,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 253,sin_regla,,"aclaración, ampliación, revocatoria y reforma: sin plazo, monto ni conteo que calcular"
 254,sin_regla,,"aclaración, ampliación, revocatoria y reforma: sin plazo, monto ni conteo que calcular"
-255,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+255,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 256,sin_regla,,"recurso de apelación: sin plazo, monto ni conteo que calcular"
-257,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-258,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-259,sin_regla,,"recurso de apelación: sin plazo, monto ni conteo que calcular"
-260,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-261,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-262,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+257,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+258,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+259,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+260,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+261,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+262,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 263,sin_regla,,"recurso de apelación: sin plazo, monto ni conteo que calcular"
-264,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+264,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 265,sin_regla,,"recurso de apelación: sin plazo, monto ni conteo que calcular"
-266,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+266,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 267,sin_regla,,"recurso de casación: sin plazo, monto ni conteo que calcular"
 268,sin_regla,,"recurso de casación: sin plazo, monto ni conteo que calcular"
 269,sin_regla,,"recurso de casación: sin plazo, monto ni conteo que calcular"
-270,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-271,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-272,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+270,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+271,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+272,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 273,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-274,sin_regla,,"recurso de casación: sin plazo, monto ni conteo que calcular"
-275,sin_regla,,"recurso de casación: sin plazo, monto ni conteo que calcular"
+274,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+275,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 276,sin_regla,,"recurso de casación: sin plazo, monto ni conteo que calcular"
-277,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+277,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 278,sin_regla,,"recurso de hecho: sin plazo, monto ni conteo que calcular"
-279,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-280,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-281,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+279,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+280,formalizado,LeyesEcuador/COGEP/Recursos.lean,
+281,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 282,sin_regla,,"recurso de hecho: sin plazo, monto ni conteo que calcular"
 283,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
 284,sin_regla,,"costas: sin plazo, monto ni conteo que calcular"
