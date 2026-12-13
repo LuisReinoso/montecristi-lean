@@ -293,13 +293,13 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 288,sin_regla,,"costas: sin plazo, monto ni conteo que calcular"
 289,sin_regla,,"procedimiento ordinario, reglas generales: sin plazo, monto ni conteo que calcular"
 290,sin_regla,,"procedimiento ordinario, reglas generales: sin plazo, monto ni conteo que calcular"
-291,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-292,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-293,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+291,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+292,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+293,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 294,sin_regla,,"audiencia preliminar: sin plazo, monto ni conteo que calcular"
-295,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+295,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 296,sin_regla,,"audiencia preliminar: sin plazo, monto ni conteo que calcular"
-297,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+297,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 298,sin_regla,,"audiencia de juicio: sin plazo, monto ni conteo que calcular"
 299,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
 300,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
@@ -335,10 +335,10 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 330,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 331,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 332,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-333,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+333,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 334,sin_regla,,lista de procedimientos voluntarios; el numeral 5 está derogado
-335,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-336,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+335,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+336,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 337,sin_regla,,"procedimientos voluntarios, reglas generales: sin plazo, monto ni conteo que calcular"
 338,sin_regla,,"pago por consignación: sin plazo, monto ni conteo que calcular"
 339,sin_regla,,"rendición de cuentas: sin plazo, monto ni conteo que calcular"
@@ -353,35 +353,35 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 348,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
 349,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
 350,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
-351,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-352,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+351,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+352,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 353,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-354,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+354,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 355,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
-356,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-357,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-358,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-359,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
-360,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+356,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+357,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+358,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+359,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
+360,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 361,sin_regla,,"procedimiento monitorio: sin plazo, monto ni conteo que calcular"
 362,sin_regla,,"ejecución, reglas generales: sin plazo, monto ni conteo que calcular"
-363,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+363,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 364,sin_regla,,"ejecución, reglas generales: sin plazo, monto ni conteo que calcular"
 365,sin_regla,,"ejecución, reglas generales: sin plazo, monto ni conteo que calcular"
-366,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+366,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 367,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 368,sin_regla,,el término para cumplir lo fija la o el juzgador
 369,sin_regla,,el término para deshacer lo fija la o el juzgador
 370,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular; incluye el Art. 370A, que el ledger no separa"
 371,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-372,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
-373,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+372,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
+373,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 374,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
-375,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+375,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 376,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
-377,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+377,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 378,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
-379,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+379,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 380,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 381,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 382,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
@@ -392,29 +392,29 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 387,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 388,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 389,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
-390,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+390,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 391,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 392,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
-393,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+393,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 394,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 395,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
 396,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
 397,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
 398,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
-399,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
-400,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
-401,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
-402,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+399,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
+400,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
+401,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
+402,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 403,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
-404,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+404,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 405,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
 406,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
-407,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
-408,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
-409,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+407,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
+408,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
+409,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 410,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
 411,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
-412,formalizado,LeyesEcuador/COGEP/Ejecucion.lean,
+412,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 413,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
 414,sin_regla,,"procedimiento concursal, reglas generales: sin plazo, monto ni conteo que calcular"
 415,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
