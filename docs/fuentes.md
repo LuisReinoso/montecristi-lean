@@ -315,3 +315,36 @@ Notas sobre el texto:
 - La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
+
+## Ley Orgánica de Defensa del Consumidor
+
+Ley 21, R.O.-S. 116, 10-VII-2000.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por ARCONEL | 11-II-2022 | <https://arconel.gob.ec/wp-content/uploads/downloads/2024/08/LEY_ORGANICA_DE_DEFENSA_DEL_CONSUMIDOR.pdf> |
+| Lexis, publicado por el Ministerio de Producción | 11-II-2022 | <https://www.produccion.gob.ec/wp-content/uploads/2025/03/LEY-ORGANICA-DE-DEFENSA-DEL-CONSUMIDOR_2022_02_11.pdf> |
+
+Las citas se comparan con la copia de ARCONEL (`lodc-lexis-2022.pdf`). Las dos copias coinciden
+palabra por palabra en el texto de los artículos; solo difieren en las concordancias. No se encontró
+una reforma publicada después del 11-II-2022; en la Asamblea hay proyectos de reforma en trámite.
+
+Reformas que Lexis anota en los artículos:
+
+- **R.O. 356, 14-IX-2006** (Ley 54). Agrega los ocho artículos innumerados sobre tabaco después del
+  Art. 59. La Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011), en su
+  Disposición Derogatoria Primera, deroga la Ley 54. Lexis conserva el texto de los innumerados con
+  esa nota (I-1301).
+- **R.O.-S. 555, 13-X-2011** (Ley Orgánica de Regulación y Control del Poder de Mercado). Deroga
+  el Art. 54.
+- **R.O.-S. 332, 12-IX-2014** (Código Orgánico Monetario y Financiero). Agrega el inciso final del
+  Art. 47.
+- **R.O.-S. 418, 16-I-2015** (Ley Orgánica del Servicio Público de Energía Eléctrica). Reforma el
+  inciso primero del Art. 40.
+- **R.O.-S. 481, 6-V-2019** (Ley Orgánica de la Defensoría del Pueblo). Sustituye el Art. 81 y
+  deroga los Arts. 82, 83, 84 y 94.
+- **R.O.-S. 1, 11-II-2022.** Ley Orgánica para Defender los Derechos de los Clientes del Sistema
+  Financiero Nacional y Evitar Cobros Indebidos y Servicios No Solicitados. Reforma los Arts. 2, 7,
+  47, 49 y 55; sustituye los Arts. 41, 45 y 70; agrega el Art. 6.1.
+
+Ninguna de estas ediciones se bajó del Registro Oficial; las citas se apoyan solo en el consolidado.

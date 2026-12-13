@@ -1,0 +1,105 @@
+articulo,estado,archivo,nota
+1,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorPrincipios.lean,prevalece sobre leyes ordinarias; aplicación pro consumidor (I-1302)
+2,sin_regla,,definiciones
+3,sin_regla,,remisión a otras leyes
+4,sin_regla,,derechos del consumidor sin cifra ni condición computable
+5,sin_regla,,obligaciones del consumidor sin regla computable
+6,sin_regla,,prohibición general de publicidad engañosa o abusiva
+6.1,pendiente,,
+7,pendiente,,
+8,sin_regla,,"carga de justificar la publicidad, sin regla computable"
+9,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,precio final con impuestos y recargos
+10,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,"idioma, moneda y unidades"
+11,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,garantía obligatoria y sus siete datos
+12,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,productos deficientes o usados
+13,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,advertencia de transgénicos
+14,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,rotulado mínimo de alimentos: doce datos
+15,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,rotulado mínimo de medicamentos
+16,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,bienes durables: tres datos
+17,sin_regla,,deber general de información
+18,sin_regla,,"entrega oportuna, sin plazo"
+19,sin_regla,,indicación del precio sin criterio computable adicional al Art. 9
+20,sin_regla,,"opciones del consumidor ante vicios ocultos, sin cifra"
+21,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,comprobante adicional
+22,pendiente,,
+23,sin_regla,,"restitución del valor declarado e indemnización, sin cuantía"
+24,pendiente,,
+25,sin_regla,,repuestos por un período razonable que fija el INEN
+26,pendiente,,
+27,sin_regla,,deber de calidad y ética profesional
+28,sin_regla,,"responsabilidad solidaria, sin cuantía"
+29,sin_regla,,derecho de repetición del Estado
+30,sin_regla,,"resolución por mora, sin plazo"
+31,pendiente,,
+32,sin_regla,,deber de calidad de los servicios públicos domiciliarios
+33,pendiente,,
+34,pendiente,,
+35,sin_regla,,el plazo para atender reclamos lo fija el Reglamento
+36,sin_regla,,deber de informar sobre seguridad de instalaciones
+37,pendiente,,
+38,pendiente,,
+39,pendiente,,
+40,pendiente,,
+41,pendiente,,
+42,pendiente,,
+43,pendiente,,
+44,pendiente,,
+45,pendiente,,
+46,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,"promociones, concursos y sorteos"
+47,pendiente,,
+48,pendiente,,
+49,pendiente,,
+50,pendiente,,
+51,sin_regla,,prohibición de especulación sin criterio computable
+52,sin_regla,,índices que elabora el INEC
+53,sin_regla,,controles de autoridades
+54,derogado,,"Derogado por la ley del R.O.-S. 555, 13-X-2011"
+55,pendiente,,
+56,sin_regla,,supletoriedad
+57,sin_regla,,advertencias sin contenido fijo en la ley
+58,sin_regla,,deber de retirar productos riesgosos; la multa está en el Art. 74
+59,sin_regla,,retiro de productos por la autoridad
+innumerado-tras-59-1,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+innumerado-tras-59-2,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+innumerado-tras-59-3,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+innumerado-tras-59-4,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+innumerado-tras-59-5,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+innumerado-tras-59-6,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+innumerado-tras-59-7,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+innumerado-tras-59-8,derogado,,"Agregado por la Ley 54 (R.O. 356, 14-IX-2006), que la Disposición Derogatoria Primera de la Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011) derogó; Lexis conserva el texto (I-1301)"
+60,sin_regla,,las licencias no eximen de responsabilidad
+61,sin_regla,,definición de asociación de consumidores
+62,pendiente,,
+63,sin_regla,,objetivos de las asociaciones
+64,sin_regla,,competencia del INEN
+65,sin_regla,,"registro sanitario y homologación, remite a otras normas"
+66,sin_regla,,control de calidad por normas técnicas del INEN
+67,sin_regla,,delegación a municipios
+68,sin_regla,,unidades de control de calidad
+69,sin_regla,,capacitación del INEN
+70,pendiente,,
+71,pendiente,,
+72,pendiente,,
+73,sin_regla,,clausura temporal o definitiva sin criterio para elegir
+74,pendiente,,
+75,pendiente,,
+76,pendiente,,
+77,pendiente,,
+78,pendiente,,
+79,pendiente,,
+80,pendiente,,
+81,sin_regla,,"competencia de la Defensoría del Pueblo, sin plazo"
+82,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 481, 6-V-2019"
+83,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 481, 6-V-2019"
+84,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 481, 6-V-2019"
+85,pendiente,,
+86,pendiente,,
+87,sin_regla,,"remite al Código de Procedimiento Penal, derogado"
+88,sin_regla,,acción popular
+89,sin_regla,,planes de estudio
+90,sin_regla,,difusión pública
+91,pendiente,,
+92,sin_regla,,centros de acopio
+93,pendiente,,
+94,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 481, 6-V-2019"
+95,sin_regla,,supletoriedad

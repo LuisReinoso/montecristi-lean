@@ -122,6 +122,21 @@
     "referencias": []
   },
   {
+    "clave": "lodc",
+    "nombre": "Ley Orgánica de Defensa del Consumidor",
+    "corto": "Defensa del Consumidor",
+    "detalle": "Ley 21, Registro Oficial Suplemento 116, 10 de julio de 2000, con sus reformas hasta el 11 de febrero de 2022",
+    "carpeta": "DefensaConsumidor",
+    "norma_citas": "lodc",
+    "prefijos": [
+      "LODC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lodc.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

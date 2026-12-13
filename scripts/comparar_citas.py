@@ -60,6 +60,7 @@ norms = {
     "coip": ("COIP", "coip-defensoria-2026.pdf"),
     "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
     "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
+    "lodc": ("DefensaConsumidor", "lodc-lexis-2022.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados.
