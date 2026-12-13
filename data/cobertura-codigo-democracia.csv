@@ -183,26 +183,26 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 179,sin_regla,,participación ciudadana y observación electoral; sin cifras
 180,sin_regla,,participación ciudadana y observación electoral; sin cifras
 181,sin_regla,,participación ciudadana y observación electoral; sin cifras
-182,pendiente,,
-183,pendiente,,
-184,pendiente,,
-185,pendiente,,
+182,sin_regla,,contenido de los formularios de respaldo
+183,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,"Certificación, remisión y verificación de respaldos: 3, 3 y 15 días"
+184,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Convocatoria en 15 días y votación en 60 (I-1014); constituyente con 12 % o dos tercios
+185,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Quién paga la consulta y la revocatoria
 186,sin_regla,,"regla de competencia, interpretación o supletoriedad"
-187,pendiente,,
-188,pendiente,,
-189,pendiente,,
-190,pendiente,,
+187,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Enmienda con el 8 %: igual al Art. 441 de la Constitución
+188,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Reforma parcial con el 1 %: igual al Art. 442 de la Constitución
+189,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,"Certificación, remisión y verificación de respaldos: 3, 3 y 15 días"
+190,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,"Un año para tratar la reforma; consulta sin firmas, 7 y 60 días"
 191,sin_regla,,democracia directa o propaganda; sin cifras
-192,pendiente,,
-193,pendiente,,
-194,pendiente,,
-195,pendiente,,
-196,pendiente,,
-197,pendiente,,
-198,pendiente,,
-199,pendiente,,
-200,pendiente,,
-201,pendiente,,
+192,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,"Un año para tratar la reforma; consulta sin firmas, 7 y 60 días"
+193,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,"Iniciativa normativa con el 0,25 %: igual al Art. 103 de la Constitución"
+194,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Vigencia por omisión a los 180 días (I-1014)
+195,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,"Consultas: 5 %, 10 %, exterior 5 %, tres cuartos del GAD; temas vedados"
+196,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Estatuto regional: mayoría absoluta en cada provincia; elecciones en 45 días
+197,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Convocatoria en 15 días y votación en 60 (I-1014); constituyente con 12 % o dos tercios
+198,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Mitad más uno de los votos válidos; publicación en 7 días
+199,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,"Revocatoria entre el primer y el último año, una sola vez"
+200,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Verificación en 15 días y votación en 60
+201,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Mayoría absoluta de válidos o de sufragantes: igual al Art. 106
 202,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Campaña de 45 días y topes de promoción electoral; alianzas (I-1012)
 202.1,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Financiamiento público de la revocatoria
 202.2,pendiente,,
