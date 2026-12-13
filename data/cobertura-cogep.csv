@@ -293,13 +293,13 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 288,sin_regla,,"costas: sin plazo, monto ni conteo que calcular"
 289,sin_regla,,"procedimiento ordinario, reglas generales: sin plazo, monto ni conteo que calcular"
 290,sin_regla,,"procedimiento ordinario, reglas generales: sin plazo, monto ni conteo que calcular"
-291,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-292,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-293,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+291,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+292,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+293,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 294,sin_regla,,"audiencia preliminar: sin plazo, monto ni conteo que calcular"
-295,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+295,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 296,sin_regla,,"audiencia preliminar: sin plazo, monto ni conteo que calcular"
-297,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+297,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 298,sin_regla,,"audiencia de juicio: sin plazo, monto ni conteo que calcular"
 299,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
 300,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
@@ -335,10 +335,10 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 330,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 331,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 332,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-333,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+333,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 334,sin_regla,,lista de procedimientos voluntarios; el numeral 5 está derogado
-335,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-336,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+335,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+336,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 337,sin_regla,,"procedimientos voluntarios, reglas generales: sin plazo, monto ni conteo que calcular"
 338,sin_regla,,"pago por consignación: sin plazo, monto ni conteo que calcular"
 339,sin_regla,,"rendición de cuentas: sin plazo, monto ni conteo que calcular"
@@ -353,16 +353,16 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 348,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
 349,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
 350,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
-351,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-352,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+351,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+352,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 353,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-354,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+354,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 355,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
-356,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-357,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-358,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-359,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-360,sin_regla,,"procedimiento monitorio: sin plazo, monto ni conteo que calcular"
+356,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+357,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+358,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+359,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
+360,formalizado,LeyesEcuador/COGEP/Procedimientos.lean,
 361,sin_regla,,"procedimiento monitorio: sin plazo, monto ni conteo que calcular"
 362,sin_regla,,"ejecución, reglas generales: sin plazo, monto ni conteo que calcular"
 363,sin_regla,,"ejecución, reglas generales: sin plazo, monto ni conteo que calcular"
