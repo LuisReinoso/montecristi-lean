@@ -346,3 +346,8 @@ Notas sobre artículos formalizados:
   (umbral del 5 % en una elección, reparto entre aliados, plazo de 180 días, causales del liquidador,
   Fondo Partidario) están en el OCR de esa edición. El Art. 327.1 no se reformó en 2025 y conserva
   la lista anterior de causales (I-1010).
+- **Arts. 221 y 277 a 283.** Reformados por la ley de 2025. Las citas de `GastoElectoral.lean`
+  (aportes del Art. 221) y de `InfraccionesElectorales.lean` (rangos de multas, suspensiones, exceso
+  de gasto, aportes prohibidos, cuentas no presentadas) están en el OCR de esa edición. Del Art. 282
+  la ley de 2025 solo cambió el primer inciso; la réplica, la segunda vuelta y la veda de encuestas
+  vienen de la reforma de 2020.
