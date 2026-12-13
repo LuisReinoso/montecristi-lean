@@ -135,3 +135,5 @@ import LeyesEcuador.CodigoCivil.UnionDeHecho
 import LeyesEcuador.CodigoCivil.Nulidad
 import LeyesEcuador.CodigoCivil.LesionEnorme
 import LeyesEcuador.CodigoCivil.Guardas
+import LeyesEcuador.COOTAD.AlcabalaYUtilidades
+import LeyesEcuador.COOTAD.ImpuestosMunicipales

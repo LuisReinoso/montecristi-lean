@@ -539,68 +539,68 @@ articulo,estado,archivo,nota
 525,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"multas del 25 al 125 % y del 12,5 al 250 % del SBU"
 526,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,información en los diez primeros días del mes
 526.1,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,avalúo entre el 70 y el 100 %; certificado en cinco días hábiles
-527,pendiente,,
+527,sin_regla,,lista de hechos gravados sin cifra
 528,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 529,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-530,pendiente,,
+530,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
 531,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-532,pendiente,,
-533,pendiente,,
-534,pendiente,,
-535,pendiente,,
-536,pendiente,,
-537,pendiente,,
+532,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+533,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+534,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+535,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+536,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+537,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
 538,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-539,pendiente,,
+539,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
 540,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-541,pendiente,,
+541,sin_regla,,lista de exenciones sin cifra
 542,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-543,pendiente,,
-544,pendiente,,
+543,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+544,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
 545,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 545.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 545.2,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 546,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 547,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-548,pendiente,,
-549,pendiente,,
-550,pendiente,,
-551,pendiente,,
+548,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+549,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+550,sin_regla,,lista de exenciones sin cifra
+551,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
 552,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-553,pendiente,,
-554,pendiente,,
-555,pendiente,,
-556,pendiente,,
-557,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+553,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+554,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+555,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+556,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+557,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
 558,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-559,pendiente,,
-560,pendiente,,
+559,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+560,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
 561,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.1,pendiente,,
-561.2,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.3,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.4,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.5,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.6,pendiente,,
-561.7,pendiente,,
-561.8,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.9,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.10,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.11,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.12,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.13,pendiente,,
-561.14,pendiente,,
-561.15,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.16,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-561.17,pendiente,,
-561.18,pendiente,,
-562,pendiente,,
+561.1,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.2,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.3,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.4,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.5,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.6,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.7,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.8,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.9,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.10,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.11,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.12,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.13,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.14,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.15,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.16,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.17,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.18,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+562,sin_regla,,remite a leyes especiales
 563,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 564,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 565,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 566,pendiente,,
 567,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-568,pendiente,,
+568,sin_regla,,"lista de servicios con tasa, sin cifra"
 569,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 570,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 571,pendiente,,
