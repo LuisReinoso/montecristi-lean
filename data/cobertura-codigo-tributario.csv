@@ -53,8 +53,8 @@ articulo,estado,archivo,nota
 44,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 45,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 46,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
-47,pendiente,,
-48,pendiente,,
+47,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,"intereses, tributo y multas, en ese orden"
+48,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,primero la obligación más antigua no prescrita
 49,sin_regla,,aceptación parcial y pago de lo no objetado; sin plazo ni monto
 49.1,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,remisión del 75 % de intereses y multas por pago en siete días
 50,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
@@ -82,8 +82,8 @@ innumerado-tras-56-1,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean
 56.14,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.15,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.16,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
-57,pendiente,,
-58,pendiente,,
+57,formalizado,LeyesEcuador/CodigoTributario/Prelacion.lean,cuatro excepciones al privilegio del crédito tributario (I-408)
+58,formalizado,LeyesEcuador/CodigoTributario/Prelacion.lean,"fisco, consejos provinciales, municipalidades y organismos autónomos"
 59,sin_regla,,domicilio tributario; sin plazo ni monto
 60,sin_regla,,domicilio tributario; sin plazo ni monto
 61,sin_regla,,domicilio tributario; sin plazo ni monto
@@ -183,10 +183,10 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 150,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 151,pendiente,,
 152,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
-153,pendiente,,
+153,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,"hasta 24 meses, primera cuota del 20 %, segunda facilidad una vez (I-409)"
 154,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
-155,pendiente,,
-156,pendiente,,
+155,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,consignación del 20 % del saldo para impugnar (I-409)
+156,formalizado,LeyesEcuador/CodigoTributario/Pago.lean,"terminación si la cuota no se paga en 20 días, ampliables por otros 20"
 157,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 158,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 159,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
