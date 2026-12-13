@@ -91,3 +91,4 @@ import LeyesEcuador.CodigoTributario.Prelacion
 import LeyesEcuador.CodigoTributario.Pago
 import LeyesEcuador.CodigoTributario.Reclamos
 import LeyesEcuador.CodigoTributario.Sanciones
+import LeyesEcuador.CodigoTributario.Coactiva
