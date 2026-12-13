@@ -111,3 +111,4 @@ import LeyesEcuador.COIP.Instruccion
 import LeyesEcuador.COIP.Procedimientos
 import LeyesEcuador.COIP.Ejecucion
 import LeyesEcuador.COOTAD.TransferenciasGAD
+import LeyesEcuador.COOTAD.PresupuestoGAD

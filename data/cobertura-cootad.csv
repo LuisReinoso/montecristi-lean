@@ -218,68 +218,68 @@ articulo,estado,archivo,nota
 210,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 211,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 212,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-213,pendiente,,
+213,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,deuda flotante y último semestre (I-712)
 214,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-215,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-216,pendiente,,
-217,pendiente,,
-218,pendiente,,
+215,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+216,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"ejercicio del 1 de enero al 31 de diciembre, sin prórroga"
+217,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+218,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 219,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-220,pendiente,,
-221,pendiente,,
-222,pendiente,,
-223,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-224,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-225,pendiente,,
-226,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-227,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-228,pendiente,,
-229,pendiente,,
-230,pendiente,,
-231,pendiente,,
-232,pendiente,,
-233,pendiente,,
-234,pendiente,,
-235,pendiente,,
-236,pendiente,,
-237,pendiente,,
-238,pendiente,,
-239,pendiente,,
-240,pendiente,,
-241,pendiente,,
-242,pendiente,,
-243,pendiente,,
-244,pendiente,,
-245,pendiente,,
-246,pendiente,,
-247,pendiente,,
-248,pendiente,,
-249,pendiente,,
-249.1,pendiente,,
-250,pendiente,,
-251,pendiente,,
-252,pendiente,,
-253,pendiente,,
-254,pendiente,,
-255,pendiente,,
-256,pendiente,,
-257,pendiente,,
-258,pendiente,,
-259,pendiente,,
-260,pendiente,,
-261,pendiente,,
-262,pendiente,,
-263,pendiente,,
-264,pendiente,,
-265,pendiente,,
-266,pendiente,,
-267,pendiente,,
-268,pendiente,,
-269,pendiente,,
-270,pendiente,,
-271,pendiente,,
-272,pendiente,,
-273,pendiente,,
+220,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+221,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+222,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+223,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+224,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+225,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+226,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+227,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+228,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+229,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+230,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+231,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+232,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+233,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,plan operativo antes del 10 de septiembre (I-709)
+234,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+235,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,estimación antes del 30 de julio (I-709)
+236,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,base de la estimación de ingresos (I-710)
+237,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,límites del gasto hasta el 15 de agosto
+238,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+239,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,proyectos hasta el 30 de septiembre
+240,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,anteproyecto hasta el 20 de octubre
+241,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+242,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,proyecto definitivo hasta el 31 de octubre
+243,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,gastos no exceden ingresos más financiamiento complementario
+244,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,informe de la comisión hasta el 20 de noviembre
+245,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,aprobación hasta el 10 de diciembre o vigencia del proyecto
+246,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,no aumentar la estimación de ingresos
+247,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"veto hasta el 15 y pronunciamiento hasta el 20 de diciembre, dos tercios (I-711)"
+248,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"sanción en tres días, vigencia el 1 de enero"
+249,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,10 % de ingresos no tributarios a grupos de atención prioritaria
+249.1,derogado,,"agregado por la Ley Orgánica de Solidaridad Nacional (R.O.-6S. 56, 10-VI-2025), declarada inconstitucional por la forma (R.O. E.C. 96, 3-X-2025)"
+250,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+251,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,cupos en los primeros ocho días; compromisos anulados al 31 de diciembre
+252,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+253,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+254,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+255,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+256,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,quién autoriza los traspasos
+257,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,traspasos prohibidos
+258,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+259,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,condiciones de los suplementos de crédito
+260,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,suplementos en el segundo semestre o por emergencia
+261,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+262,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+263,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,ingresos posteriores al cierre
+264,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+265,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,liquidación hasta el 31 de enero; superávit o déficit (I-713)
+266,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+267,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+268,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+269,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+270,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+271,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+272,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+273,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 274,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 275,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 276,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
