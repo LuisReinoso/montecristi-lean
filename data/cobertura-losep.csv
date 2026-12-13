@@ -34,17 +34,17 @@ innumerado-tras-25-1,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Desc
 27,formalizado,LeyesEcuador/LOSEP/Licencias.lean,"Maternidad, paternidad, adopción e hijos hospitalizados iguales al Art. 152 del Código del Trabajo"
 28,formalizado,LeyesEcuador/LOSEP/Licencias.lean,"Cuidado de hijos: doce meses, dentro de los quince del Art. 152.1 del Código"
 29,formalizado,LeyesEcuador/LOSEP/Licencias.lean,Comparado con el Art. 69 del Código del Trabajo (I-906)
-30,pendiente,,
-31,pendiente,,
+30,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+31,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 32,formalizado,LeyesEcuador/LOSEP/Licencias.lean,Comparado con el Art. 69 del Código del Trabajo (I-906)
 33,formalizado,LeyesEcuador/LOSEP/Licencias.lean,
 34,formalizado,LeyesEcuador/LOSEP/Licencias.lean,
-35,pendiente,,
-36,pendiente,,
+35,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+36,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 37,sin_regla,,Procedimiento de traspaso de puestos
-38,pendiente,,
-39,pendiente,,
-40,pendiente,,
+38,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+39,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+40,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 41,sin_regla,,Responsabilidad administrativa en general
 42,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
 43,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
@@ -92,13 +92,13 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 55,sin_regla,,Definición del subsistema de planificación
 56,pendiente,,
 57,sin_regla,,Procedimiento de creación de puestos
-58,pendiente,,
+58,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 59,sin_regla,,Pasantías sin relación laboral; el reconocimiento lo fija el Ministerio
 60,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
 61,sin_regla,,Definición del subsistema de clasificación
 62,sin_regla,,Obligatoriedad del subsistema de clasificación
 63,sin_regla,,Definición del subsistema de selección
-64,pendiente,,
+64,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 65,sin_regla,,Principios del concurso de méritos y oposición
 66,sin_regla,,Concurso para puestos vacantes
 67,pendiente,,
@@ -107,8 +107,8 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 70,sin_regla,,Definición del subsistema de capacitación
 71,sin_regla,,Programas de capacitación
 72,sin_regla,,Planeación de la capacitación
-73,pendiente,,
-74,pendiente,,
+73,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
+74,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 75,sin_regla,,Honorarios de instructores según escala del Ministerio
 76,sin_regla,,Definición del subsistema de evaluación
 77,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,

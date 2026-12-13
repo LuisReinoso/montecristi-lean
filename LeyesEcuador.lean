@@ -91,3 +91,4 @@ import LeyesEcuador.LOSEP.CompensacionYSupresion
 import LeyesEcuador.LOSEP.RegimenDisciplinario
 import LeyesEcuador.LOSEP.RemuneracionUnificada
 import LeyesEcuador.LOSEP.OrganizacionYHuelga
+import LeyesEcuador.LOSEP.MovilidadYOcasionales
