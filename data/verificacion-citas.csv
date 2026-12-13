@@ -1612,3 +1612,119 @@ TrabajoHogar.lean,362,ley-seguridad-social,20,sí,no,1.0,innumerado-tras-219-15,
 TrabajoHogar.lean,364,ley-seguridad-social,10,sí,no,1.0,innumerado-tras-219-15,innumerado-tras-219-15,sí,cuando reciban una pensión contributiva del sistema de seguridad social
 TrabajoHogar.lean,382,ley-seguridad-social,20,sí,no,1.0,innumerado-tras-219-16 innumerado-tras-219-17,innumerado-tras-219-16,sí,siempre que la persona causante hubiere realizado seis 6 aportaciones mensuales durante los doce 12 meses anteriores a s
 TrabajoHogar.lean,385,ley-seguridad-social,15,sí,no,1.0,innumerado-tras-219-16 innumerado-tras-219-17,innumerado-tras-219-17,sí,tendrá derecho por una sola vez al monto equivalente a cuatro 4 salarios básicos unificados
+Ejecucion.lean,22,coip,13,sí,sí,1.0,625,625,sí,toda sentencia se dictará con el voto concordante de al menos dos juzgadores
+Ejecucion.lean,38,coip,20,sí,sí,1.0,624,624,sí,ninguna mujer embarazada podrá ser privada de su libertad ni será notificada con sentencia sino noventa días después del
+Ejecucion.lean,57,coip,21,sí,sí,1.0,624,624,sí,en los casos de personas adultas mayores las penas privativas de libertad se cumplirán en establecimientos especialmente
+Ejecucion.lean,70,coip,11,sí,sí,1.0,667,667,sí,dentro del plazo de cinco días a partir de la notificación
+Ejecucion.lean,75,coip,18,sí,no,1.0,698,698,sí,para acceder a este régimen se requiere el cumplimiento de por menos el 60 de la pena impuesta
+Ejecucion.lean,80,coip,18,sí,no,1.0,699,699,sí,para acceder a este régimen se requiere el cumplimiento de por lo menos el 80 de la pena
+Ejecucion.lean,103,coip,30,sí,sí,1.0,74,74,sí,si la solicitud es negada se podrá presentar nuevamente si ha transcurrido por lo menos un año más de cumplimiento de la
+Instruccion.lean,21,coip,17,sí,sí,1.0,585,585,sí,en los delitos sancionados con pena privativa de libertad de hasta cinco años durará hasta un año
+Instruccion.lean,24,coip,18,sí,sí,1.0,585,585,sí,en los delitos sancionados con pena privativa de libertad de más de cinco años durará hasta dos años
+Instruccion.lean,27,coip,33,sí,sí,1.0,585,585,sí,en los casos de desaparición de personas no se podrá concluir la investigación hasta que la persona aparezca o se cuente
+Instruccion.lean,52,coip,29,sí,sí,1.0,586,586,sí,transcurridos los plazos señalados de no contar con los elementos necesarios para formular cargos la o el fiscal en el p
+Instruccion.lean,57,coip,10,sí,sí,1.0,587,587,sí,para que se pronuncien en el plazo de tres días
+Instruccion.lean,70,coip,9,sí,sí,1.0,592,592,sí,no podrá exceder del plazo máximo de noventa días
+Instruccion.lean,72,coip,16,sí,sí,1.0,592,592,sí,en delitos de tránsito la instrucción concluirá dentro del plazo máximo de cuarenta y cinco días
+Instruccion.lean,75,coip,10,sí,sí,1.0,592,592,sí,en todo delito flagrante la instrucción durará hasta treinta días
+Instruccion.lean,81,coip,34,sí,sí,1.0,592,592,sí,en ningún caso una instrucción fiscal podrá durar más de ciento veinte días en delitos de tránsito no podrá durar más de
+Instruccion.lean,89,coip,16,sí,sí,1.0,593 596,593,sí,realizada la o las vinculaciones el plazo de la instrucción se ampliará en treinta días improrrogables
+Instruccion.lean,92,coip,22,sí,sí,1.0,593 596,596,sí,el plazo de la instrucción se incrementará en treinta días improrrogables sin que la o el fiscal pueda solicitar una nue
+Instruccion.lean,121,coip,12,sí,sí,1.0,592,592,sí,no tendrá valor alguno las diligencias practicadas después de los plazos previstos
+Instruccion.lean,131,coip,12,sí,sí,1.0,593,593,sí,se llevará a cabo en un plazo no mayor a cinco días
+Instruccion.lean,134,coip,32,sí,sí,1.0,594,594,sí,la o el juzgador dentro de veinticuatro horas señalará día y hora para la audiencia que deberá realizarse dentro de los
+Instruccion.lean,140,coip,21,sí,sí,1.0,600 602,600,sí,será convocada en un plazo no mayor a cinco días y se efectuará en un plazo no mayor a quince días
+Instruccion.lean,143,coip,38,sí,sí,1.0,600 602,602,sí,el señalamiento de día y hora para la audiencia se hará dentro de los cinco días siguientes a la petición fiscal la audi
+Instruccion.lean,149,coip,51,sí,sí,1.0,600,600,sí,cuando se trate de un delito sancionado con pena privativa de libertad de más de quince años o a pedido del acusador par
+Instruccion.lean,158,coip,25,sí,sí,1.0,600,600,sí,en el plazo máximo de tres días cuando exista una persona privada de libertad caso contrario lo dictará en el plazo de h
+MedidasCautelares.lean,30,coip,30,sí,sí,1.0,6 529,6,sí,en delitos flagrantes la persona será conducida de inmediato ante la o el juzgador para la correspondiente audiencia que
+MedidasCautelares.lean,34,coip,28,sí,sí,1.0,6 529,529,sí,en los casos de infracción flagrante dentro de las veinticuatro horas desde que tuvo lugar la aprehensión se realizará l
+MedidasCautelares.lean,43,coip,15,sí,sí,1.0,6,6,sí,en el caso de contravenciones flagrantes la audiencia se efectuará inmediatamente después de la aprehensión
+MedidasCautelares.lean,49,coip,24,sí,no,1.0,527,527,sí,no se podrá alegar persecución ininterrumpida si han transcurrido más de cuarenta y ocho horas entre la comisión de la i
+MedidasCautelares.lean,54,coip,11,sí,sí,1.0,532,532,sí,en ningún caso la detención podrá durar más de veinticuatro horas
+MedidasCautelares.lean,57,coip,15,sí,sí,1.0,532,532,sí,hasta por setenta y dos horas con el fin de practicar la inspección técnico mecánica
+MedidasCautelares.lean,78,coip,16,sí,sí,1.0,534,534,sí,elementos de convicción suficientes sobre la existencia de un delito de ejercicio público de la acción
+MedidasCautelares.lean,81,coip,16,sí,sí,1.0,534,534,sí,que se trate de una infracción sancionada con pena privativa de libertad superior a un año
+MedidasCautelares.lean,89,coip,41,sí,sí,1.0,539,539,sí,no se podrá ordenar la prisión preventiva cuando 1 se trate de delitos de ejercicio privado de la acción 2 se trate de c
+MedidasCautelares.lean,111,coip,46,sí,sí,1.0,537,537,sí,cuando la procesada es una mujer embarazada y se encuentre hasta en los noventa días posteriores al parto en los casos d
+MedidasCautelares.lean,122,coip,13,sí,sí,1.0,537,537,sí,cuando la persona procesada es mayor de sesenta y cinco años de edad
+MedidasCautelares.lean,144,coip,36,sí,sí,1.0,541,541,sí,para efectos de este código de conformidad con la constitución se entenderán como delitos de reclusión todos aquellos sa
+MedidasCautelares.lean,162,coip,20,sí,sí,1.0,541,541,sí,no podrá exceder de seis meses en los delitos sancionados con una pena privativa de libertad de hasta cinco años
+MedidasCautelares.lean,165,coip,20,sí,sí,1.0,541,541,sí,no podrá exceder de un año en los delitos sancionados con una pena privativa de libertad mayor a cinco años
+MedidasCautelares.lean,182,coip,7,sí,sí,1.0,541,541,sí,evade retarda evita o impide su juzgamiento
+MedidasCautelares.lean,183,coip,11,sí,sí,1.0,541,541,sí,de pleno derecho el decurso del plazo de la prisión preventiva
+MedidasCautelares.lean,185,coip,29,sí,sí,1.0,541,541,sí,el tiempo que transcurra entre la fecha de interposición de las recusaciones y la fecha de expedición de las sentencias
+MedidasCautelares.lean,189,coip,32,sí,no,1.0,541,541,sí,el tiempo que una persona procesada permanezca detenida en un país extranjero como consecuencia de un proceso de extradi
+MedidasCautelares.lean,195,coip,31,sí,sí,1.0,541,541,sí,el plazo para que opere la caducidad se contará a partir de la fecha en que se hizo efectiva la orden de prisión prevent
+MedidasCautelares.lean,199,coip,16,sí,sí,1.0,541,541,sí,la orden de prisión preventiva caducará y quedará sin efecto si se exceden los plazos señalados
+MedidasCautelares.lean,228,coip,16,sí,sí,1.0,535,535,sí,cuando se produce la caducidad en este caso no se podrá ordenar nuevamente la prisión preventiva
+Multas.lean,55,coip,31,sí,sí,1.0,70,70,sí,en las infracciones sancionadas con pena privativa de libertad de uno a treinta días se aplicará la multa de veinticinco
+Multas.lean,59,coip,30,sí,sí,1.0,70,70,sí,en las infracciones sancionadas con pena privativa de libertad de veintiséis a treinta años se aplicará la multa de mil
+Multas.lean,82,coip,29,sí,sí,1.0,70,70,sí,en las infracciones sancionadas con pena privativa de libertad de diez a trece años se aplicará la multa de cuarenta a s
+Multas.lean,86,coip,29,sí,sí,1.0,70,70,sí,en las infracciones sancionadas con pena privativa de libertad de trece a dieciséis años se aplicará la multa de cien a
+Multas.lean,118,coip,20,sí,sí,1.0,70,70,sí,en las infracciones en las que no existan penas privativas de libertad se aplicará la multa prevista en cada tipo
+Multas.lean,156,coip,11,sí,sí,1.0,55,55,sí,las multas se acumulan hasta el doble de la máxima impuesta
+Multas.lean,175,coip,13,sí,sí,1.0,69,69,sí,multa cuyo valor se determina en salarios básicos unificados del trabajador en general
+Multas.lean,184,coip,19,sí,sí,1.0,69,69,sí,servicio comunitario equivalente únicamente en las infracciones sancionadas con penas privativas de libertad de un día a
+Multas.lean,188,coip,15,sí,sí,1.0,69,69,sí,cuando la persona sentenciada demuestre su incapacidad material para cancelarla en las condiciones antes previstas
+Multas.lean,210,coip,8,sí,sí,1.0,63,63,sí,en ningún caso superará las doscientas cuarenta horas
+Multas.lean,212,coip,38,sí,sí,1.0,63,63,sí,en caso de infracciones sancionadas con penas de hasta seis meses de restricción de libertad el servicio comunitario no
+Multas.lean,225,coip,16,sí,sí,1.0,63,63,sí,que su duración diaria no exceda de tres horas ni sea menor a quince horas semanales
+Penas.lean,34,coip,8,sí,sí,1.0,19,19,sí,las infracciones se clasifican en delitos y contravenciones
+Penas.lean,42,coip,13,sí,sí,1.0,58,58,sí,son privativas no privativas de libertad y restrictivas de los derechos de propiedad
+Penas.lean,50,coip,12,sí,sí,1.0,59,59,sí,las penas privativas de libertad tienen una duración de hasta cuarenta años
+Penas.lean,56,coip,29,sí,sí,1.0,59,59,sí,en caso de condena el tiempo efectivamente cumplido bajo medida cautelar de prisión preventiva o de arresto domiciliario
+Penas.lean,83,coip,35,sí,sí,1.0,20,20,sí,cuando a una persona le son atribuibles varios delitos autónomos e independientes se acumularán las penas hasta un máxim
+Penas.lean,90,coip,14,sí,sí,1.0,55,55,sí,la acumulación de penas privativas de libertad procede hasta un máximo de cuarenta años
+Penas.lean,109,coip,19,sí,sí,1.0,21,21,sí,cuando varios tipos penales son subsumibles a la misma conducta se aplicará la pena de la infracción más grave
+Penas.lean,131,coip,20,sí,sí,1.0,39,39,sí,la pena aplicable será de uno a dos tercios de la que le correspondería si el delito se habría consumado
+Penas.lean,136,coip,8,sí,sí,1.0,39,39,sí,las contravenciones solamente son punibles cuando se consuman
+Penas.lean,141,coip,22,sí,sí,1.0,43,43,sí,el cómplice será sancionado con una pena equivalente de un tercio a la mitad de aquella prevista para la o el autor
+Penas.lean,145,coip,7,sí,sí,1.0,43,43,sí,no cabe complicidad en las infracciones culposas
+Penas.lean,170,coip,35,sí,sí,1.0,44,44,sí,si existen al menos dos circunstancias atenuantes de la pena se impondrá el mínimo previsto en el tipo penal reducido en
+Penas.lean,174,coip,28,sí,sí,1.0,44,44,sí,si existe al menos una circunstancia agravante no constitutivas o modificatorias de la infracción se impondrá la pena má
+Penas.lean,209,coip,23,sí,sí,1.0,46,46,sí,se le impondrá un tercio de la pena que le corresponda siempre que no existan agravantes no constitutivas o modificatori
+Penas.lean,217,coip,19,sí,sí,1.0,57,57,sí,si la persona reincide se le impondrá la pena máxima prevista en el tipo penal incrementada en un tercio
+Penas.lean,228,coip,19,sí,no,1.0,140,140,sí,será sancionada con pena privativa de libertad de veintiséis a treinta años si concurre alguna de las siguientes circuns
+Penas.lean,232,coip,18,sí,sí,1.0,144,144,sí,la persona que mate a otra será sancionada con pena privativa de libertad de diez a trece años
+Prescripcion.lean,44,coip,54,sí,no,1.0,16,16,sí,las infracciones de agresión a un estado genocidio lesa humanidad crímenes de guerra desaparición forzada de personas pe
+Prescripcion.lean,53,coip,47,sí,no,1.0,75,75,sí,no prescriben las penas determinadas en las infracciones de agresión genocidio lesa humanidad crímenes de guerra desapar
+Prescripcion.lean,90,coip,47,sí,sí,1.0,417,417,sí,el ejercicio público de la acción prescribe en el mismo tiempo del máximo de la pena de privación de libertad prevista e
+Prescripcion.lean,95,coip,20,sí,sí,1.0,417,417,sí,el ejercicio privado de la acción prescribirá en el plazo de seis meses contados desde que el delito es cometido
+Prescripcion.lean,98,coip,41,sí,sí,1.0,417,417,sí,de haberse iniciado el proceso penal el ejercicio público de la acción prescribirá en el mismo tiempo del máximo de la p
+Prescripcion.lean,102,coip,25,sí,sí,1.0,417,417,sí,en el ejercicio privado de la acción la prescripción se producirá transcurridos dos años a partir de la fecha de la cita
+Prescripcion.lean,105,coip,44,sí,sí,1.0,417,417,sí,en el caso de contravenciones el ejercicio de la acción prescribirá en tres meses contados desde que la infracción se co
+Prescripcion.lean,170,coip,36,sí,no,1.0,72.1,72.1,sí,se suspenderán los plazos de prescripción de la acción así como los plazos de prescripción de la pena por el tiempo que
+Prescripcion.lean,183,coip,27,sí,sí,1.0,419,419,sí,la prescripción del ejercicio de la acción se interrumpirá cuando previo al vencimiento del plazo a la persona se le ini
+Prescripcion.lean,186,coip,29,sí,sí,1.0,419,419,sí,en el caso de que en la segunda infracción se obtenga sobreseimiento o sentencia ejecutoriada que ratifique la inocencia
+Prescripcion.lean,202,coip,20,sí,sí,1.0,418,418,sí,se extinguirá en cualquier estado del proceso por el pago voluntario del máximo de la multa correspondiente a la infracc
+Prescripcion.lean,209,coip,25,sí,no,1.0,75,75,sí,las penas restrictivas de libertad prescribirán en el tiempo de la pena privativa de libertad impuesta en la sentencia c
+Prescripcion.lean,212,coip,19,sí,sí,1.0,75,75,sí,las penas no privativas de libertad prescribirán en el tiempo máximo de la condena más el cincuenta por ciento
+Prescripcion.lean,215,coip,16,sí,sí,1.0,75,75,sí,en los demás casos las penas restrictivas de los derechos de propiedad prescribirán en cinco años
+Prescripcion.lean,226,coip,25,sí,sí,1.0,75,75,sí,prescribirán en el mismo plazo que las penas restrictivas de libertad o las penas no privativas de libertad cuando se im
+Prescripcion.lean,232,coip,17,sí,sí,1.0,75,75,sí,la prescripción de la pena comenzará a correr desde el día en que la sentencia quede ejecutoriada
+Procedimientos.lean,32,coip,18,sí,sí,1.0,635,635,sí,las infracciones sancionadas con pena máxima privativa de libertad de hasta diez años son susceptibles de procedimiento
+Procedimientos.lean,38,coip,25,sí,no,1.0,635 636,636,sí,para el caso de la pena privativa de libertad la rebaja será de hasta un tercio de la pena mínima prevista para el tipo
+Procedimientos.lean,41,coip,21,sí,sí,1.0,635 636,635,sí,en ningún caso la pena por aplicar podrá ser superior o más grave a la sugerida por la o el fiscal
+Procedimientos.lean,62,coip,42,sí,no,1.0,640,640,sí,procederá únicamente en los delitos calificados como flagrantes sancionados con pena máxima privativa de la libertad de
+Procedimientos.lean,75,coip,7,sí,no,1.0,640,640,sí,en el plazo máximo de veinte días
+Procedimientos.lean,76,coip,14,sí,sí,1.0,640,640,sí,no podrá exceder de quince días a partir de la fecha de su inicio
+Procedimientos.lean,87,coip,12,sí,sí,1.0,663,663,sí,delitos sancionados con pena máxima privativa de libertad de hasta cinco años
+Procedimientos.lean,90,coip,17,sí,sí,1.0,663,640 663,sí,delitos contra la propiedad cuyo monto no exceda de treinta salarios básicos unificados del trabajador en general
+Procedimientos.lean,107,coip,28,sí,no,1.0,630,630,sí,a petición de parte en la misma audiencia de juicio o dentro de un plazo de hasta setenta y dos horas desde que se dio l
+Procedimientos.lean,110,coip,16,sí,no,1.0,630,630,sí,que la pena privativa de libertad prevista para el tipo penal no exceda de cinco años
+Responsabilidad.lean,42,coip,22,sí,sí,1.0,6 38,38,sí,las personas menores de dieciocho años en conflicto con la ley penal estarán sometidas al código orgánico de la niñez y
+Responsabilidad.lean,45,coip,37,sí,sí,1.0,6 38,6,sí,se verificará la edad de la persona procesada y en caso de duda se aplicará la presunción de minoría de edad hasta que e
+Responsabilidad.lean,82,coip,31,sí,sí,1.0,31,31,sí,la persona que se exceda de los límites de las causas de exclusión será sancionada con una pena reducida en un tercio de
+Responsabilidad.lean,93,coip,9,sí,no,1.0,35.1,35.1,sí,si el error es invencible no hay responsabilidad penal
+Responsabilidad.lean,95,coip,18,sí,no,1.0,35.1,35.1,sí,si el error es vencible se aplica la pena mínima prevista para la infracción reducida en un tercio
+Responsabilidad.lean,111,coip,16,sí,sí,1.0,36,36,sí,no será penalmente responsable en estos casos la o el juzgador dictará una medida de seguridad
+Responsabilidad.lean,114,coip,16,sí,sí,1.0,36,36,sí,tendrá responsabilidad penal atenuada en un tercio de la pena mínima prevista para el tipo penal
+Responsabilidad.lean,131,coip,22,sí,sí,1.0,37 44,37,sí,si deriva de caso fortuito y priva del conocimiento al autor en el momento en que comete el acto no hay responsabilidad
+Responsabilidad.lean,134,coip,18,sí,sí,1.0,37 44,37,sí,hay responsabilidad atenuada imponiendo el mínimo de la pena prevista en el tipo penal reducida en un tercio
+Responsabilidad.lean,137,coip,14,sí,sí,1.0,37 44,37,sí,si no deriva de caso fortuito ni excluye ni atenúa ni agrava la responsabilidad
+Responsabilidad.lean,140,coip,18,sí,sí,1.0,37 44,37,sí,si es premeditada con el fin de cometer la infracción o de preparar una disculpa siempre es agravante
+Responsabilidad.lean,168,coip,35,sí,sí,1.0,26,26,sí,responde por delito preterintencional la persona que realiza una acción u omisión de la cual se produce un resultado más
+Responsabilidad.lean,179,coip,34,sí,sí,1.0,5 16,5,sí,favorabilidad en caso de conflicto entre dos normas de la misma materia que contemplen sanciones diferentes para un mism
+Responsabilidad.lean,183,coip,29,sí,sí,1.0,5 16,16,sí,se aplicará la ley penal posterior más benigna sin necesidad de petición de preferencia sobre la ley penal vigente al ti
+Responsabilidad.lean,194,coip,23,sí,sí,1.0,5,5,sí,al resolver la impugnación de una sanción no se podrá empeorar la situación de la persona procesada cuando esta es la ún

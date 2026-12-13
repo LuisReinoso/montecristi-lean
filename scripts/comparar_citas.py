@@ -57,6 +57,7 @@ norms = {
         "LeySeguridadSocial",
         "ley-seguridad-social-lexis-iess-2025.pdf",
     ),
+    "coip": ("COIP", "coip-defensoria-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados.
@@ -110,7 +111,8 @@ for norm, file_name in current_files.items():
     # Pie de la copia de Lexis de la LOGJCC: solo "LEXIS S.A." en su línea.
     current = re.sub(r"\n\s*LEXIS S\.A\.\s*\n", "\n", current)
     current = re.sub(
-        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+",
+        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+"
+        r"|Piense en el medio ambiente\.[^\n]*",
         " ",
         current,
     )
@@ -126,6 +128,15 @@ for norm, file_name in current_files.items():
         current,
         flags=re.DOTALL,
     )
+    # En la copia del COIP algunos encabezados no llevan guion ("Art. 19.Clasificación",
+    # "Art. 270.1. Obstrucción").
+    if norm == "coip":
+        current = re.sub(
+            r"^(\f?)Art\. (\d+(?:\.\d+)?)\.\s?(?=[^\s\d-])",
+            r"\1Art. \2.- ",
+            current,
+            flags=re.MULTILINE,
+        )
     # El texto original del Registro Oficial es opcional para una ley nueva.
     base_path = text_dir / f"{norm}.txt"
     base = base_path.read_text(encoding="utf-8") if base_path.exists() else ""

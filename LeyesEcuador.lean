@@ -102,3 +102,11 @@ import LeyesEcuador.LeySeguridadSocial.Aportes
 import LeyesEcuador.LeySeguridadSocial.Recaudacion
 import LeyesEcuador.LeySeguridadSocial.Organizacion
 import LeyesEcuador.LeySeguridadSocial.TrabajoHogar
+import LeyesEcuador.COIP.Penas
+import LeyesEcuador.COIP.Multas
+import LeyesEcuador.COIP.Prescripcion
+import LeyesEcuador.COIP.Responsabilidad
+import LeyesEcuador.COIP.MedidasCautelares
+import LeyesEcuador.COIP.Instruccion
+import LeyesEcuador.COIP.Procedimientos
+import LeyesEcuador.COIP.Ejecucion

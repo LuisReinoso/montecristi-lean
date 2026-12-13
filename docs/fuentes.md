@@ -234,3 +234,28 @@ Notas sobre el texto:
   (2015) y el anterior, que la Corte Constitucional mandó aplicar al modular sus efectos en 2018.
 - **Arts. 199 a 203.** Son del régimen solidario del sistema mixto de pensiones. Se formalizan
   tal como están escritos.
+## Código Orgánico Integral Penal (COIP)
+
+R.O.-S. 180, 10-II-2014. El texto base está en `data/raw/registro-oficial/coip.pdf`.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Defensoría Pública | 2-X-2026 (R.O.-7S. 382) | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3817/19/C%c3%b3digo%20Org%c3%a1nico%20Integral%20Penal%2c%20COIP......pdf> |
+| Lexis, publicado por la Presidencia de la República | 26-II-2024 | <https://www.presidencia.gob.ec/wp-content/uploads/2024/04/CODIGO_ORGANICO_INTEGRAL_PENAL_COIP.pdf> |
+
+Las citas se comparan con la copia de Ediciones Legales, la más reciente que se encontró en un
+sitio del Estado. La copia de Lexis del SERCOP (2026) no respondió desde este entorno. La de la
+Presidencia no trae las reformas de 2024 a 2026.
+
+Notas sobre la copia:
+
+- Algunos encabezados no llevan guion ("Art. 19.Clasificación", "Art. 270.1. Obstrucción");
+  `scripts/comparar_citas.py` les agrega el guion solo en esta norma.
+- Seis artículos llevan letra en el número (208A, 208B, 208C, 678-A, 678-B y 694-A). El ledger les
+  da una fila propia; el comparador los cuenta dentro del artículo anterior.
+- Los Arts. 731 a 734 (régimen penitenciario especial) se agregaron en 2026. Después del Art. 734
+  la copia reproduce disposiciones y partes del Código de la Niñez y Adolescencia, que no van en el
+  ledger.
+- Varias reformas de 2025 (Ley Orgánica de Solidaridad Nacional y Ley Orgánica de Integridad
+  Pública) fueron declaradas inconstitucionales por las sentencias 51-25-IN/25 y 52-25-IN/25
+  (R.O. E.C. 96, 3-X-2025). La copia las marca como derogadas.
