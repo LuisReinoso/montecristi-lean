@@ -415,29 +415,29 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 410,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
 411,sin_regla,,"remate de los bienes embargados y liquidación del crédito: sin plazo, monto ni conteo que calcular"
 412,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
-413,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+413,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 414,sin_regla,,"procedimiento concursal, reglas generales: sin plazo, monto ni conteo que calcular"
-415,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+415,formalizado,LeyesEcuador/COGEP/Concursal.lean,
 416,sin_regla,,el término para probar la suficiencia lo fija la o el juzgador
 417,sin_regla,,"procedimiento concursal, reglas generales: sin plazo, monto ni conteo que calcular"
 418,sin_regla,,"procedimiento concursal, reglas generales: sin plazo, monto ni conteo que calcular"
-419,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-420,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+419,formalizado,LeyesEcuador/COGEP/Concursal.lean,
+420,formalizado,LeyesEcuador/COGEP/Concursal.lean,
 421,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
 422,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
 423,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
 424,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
-425,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-426,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-427,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
-428,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+425,formalizado,LeyesEcuador/COGEP/Concursal.lean,
+426,formalizado,LeyesEcuador/COGEP/Concursal.lean,
+427,formalizado,LeyesEcuador/COGEP/Concursal.lean,
+428,formalizado,LeyesEcuador/COGEP/Concursal.lean,
 429,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
-430,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+430,formalizado,LeyesEcuador/COGEP/Concursal.lean,
 431,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
-432,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+432,formalizado,LeyesEcuador/COGEP/Concursal.lean,
 433,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
 434,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
-435,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+435,formalizado,LeyesEcuador/COGEP/Concursal.lean,
 436,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
 437,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"
 438,sin_regla,,"procedimiento: sin plazo, monto ni conteo que calcular"

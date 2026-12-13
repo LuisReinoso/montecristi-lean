@@ -137,3 +137,4 @@ import LeyesEcuador.COGEP.TiposDeProceso
 import LeyesEcuador.COGEP.FormasDeConclusion
 import LeyesEcuador.COGEP.EjecucionYRemate
 import LeyesEcuador.COGEP.Apremios
+import LeyesEcuador.COGEP.Concursal

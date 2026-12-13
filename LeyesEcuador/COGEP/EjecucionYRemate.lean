@@ -2,7 +2,7 @@ import LeyesEcuador.COGEP.Terminos
 import LeyesEcuador.CodigoTrabajo.ConflictoColectivo
 
 /-!
-# Ejecución, embargo y remate (COGEP, Arts. 363, 366, 372, 373, 375, 377, 379, 390, 393, 399 a 402, 404, 407 a 409 y 412)
+# Ejecución, embargo y remate (COGEP, Arts. 363, 366, 372, 373, 375, 377, 379, 390, 393, 399 a 402, 404, 407 a 409, 412 y 413)
 
 Autor: Daniel Sánchez
 
@@ -319,5 +319,18 @@ theorem acreedor_no_cobra_de_mas (p a b c d : Centavos) :
 
 example : repartoDelPrecio (usd 85000) (usd 60000) (usd 5000) 0 (usd 1000) =
     (usd 66000, usd 19000) := by decide
+
+/-- Providencias del remate. -/
+inductive ProvidenciaDelRemate where
+  | autoDeCalificacionDePostura
+  | autoDeAdjudicacion
+  | otra
+  deriving Repr, DecidableEq
+
+/-- Art. 413: "Serán apelables exclusivamente el auto de calificación de postura y el auto de
+adjudicación." -/
+def apelableEnElRemate : ProvidenciaDelRemate → Bool
+  | .otra => false
+  | _ => true
 
 end LeyesEcuador.COGEP
