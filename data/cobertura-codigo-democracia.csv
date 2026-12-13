@@ -5,7 +5,7 @@ articulo,estado,archivo,nota
 4,sin_regla,,declaración de principios o del objeto de la ley
 5,sin_regla,,declaración de principios o del objeto de la ley
 6,sin_regla,,declaración de principios o del objeto de la ley
-7,pendiente,,
+7,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Reformas que rigen en el año anterior: fecha de vigencia frente al Art. 117
 8,sin_regla,,"regla de competencia, interpretación o supletoriedad"
 9,sin_regla,,"regla de competencia, interpretación o supletoriedad"
 10,sin_regla,,declaración de principios o del objeto de la ley
@@ -53,7 +53,7 @@ articulo,estado,archivo,nota
 52,sin_regla,,organización de la votación y de las juntas; sin cifras
 53,sin_regla,,organización de la votación y de las juntas; sin cifras
 54,pendiente,,
-55,pendiente,,
+55,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Remisión consular en un día
 56,pendiente,,
 57,pendiente,,
 58,sin_regla,,funciones y organización de los órganos electorales
@@ -140,7 +140,7 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 137,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Notificación en un día; recurso de adjudicación solo en pluripersonales, tres días"
 138,pendiente,,
 139,pendiente,,
-140,pendiente,,
+140,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Suspensión del escrutinio por más de 12 horas
 141,sin_regla,,escrutinio y proclamación; sin cifras
 142,derogado,,"Derogado por el art. 31 de la ley del R.O.-S. 634, 6-II-2012"
 143,pendiente,,
@@ -245,11 +245,11 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 236,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,"Términos para resolver cuentas, subsanar y recurrir"
 237,pendiente,,
 238,pendiente,,
-239,pendiente,,
+239,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Reclamos en dos días; impugnación resuelta en tres
 240,pendiente,,
 241,pendiente,,
 242,pendiente,,
-243,pendiente,,
+243,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Reclamos en dos días; impugnación resuelta en tres
 244,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 244.1,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 245,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
@@ -262,7 +262,7 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 247,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 248,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 248.1,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
-248.2,pendiente,,
+248.2,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Admisión en dos días; 15 o 30 días para resolver
 248.3,pendiente,,
 249,pendiente,,
 250,pendiente,,
@@ -291,9 +291,9 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 269.2,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 269.3,pendiente,,
 269.4,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
-270,pendiente,,
+270,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,"Queja en cinco días, apelación en dos; multa de 1 a 30 salarios"
 271,derogado,,"Derogado por el art. 123 de la ley del R.O.-S. 134, 3-II-2020"
-272,pendiente,,
+272,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Revisión dentro de cinco años
 273,derogado,,"Derogado por el art. 125 de la ley del R.O.-S. 134, 3-II-2020"
 274,formalizado,LeyesEcuador/CodigoDemocracia/InfraccionesElectorales.lean,Dos días para la aclaración o ampliación
 275,sin_regla,,definición o clasificación de infracciones; sin cifras
@@ -408,8 +408,8 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 378,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Sanciones a las organizaciones
 378.1,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 379,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
-380,pendiente,,
-381,pendiente,,
+380,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Impugnación de estatutos en 15 días; plazos internos de 24 y 48 horas
+381,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Impugnación de estatutos en 15 días; plazos internos de 24 y 48 horas
 382,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 383,sin_regla,,"regla de competencia, interpretación o supletoriedad"
 384,sin_regla,,"regla de competencia, interpretación o supletoriedad"

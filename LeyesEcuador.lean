@@ -140,3 +140,4 @@ import LeyesEcuador.CodigoDemocracia.ConsultasYRevocatoria
 import LeyesEcuador.CodigoDemocracia.InfraccionesElectorales
 import LeyesEcuador.CodigoDemocracia.OrganosElectorales
 import LeyesEcuador.CodigoDemocracia.SufragioYPosesion
+import LeyesEcuador.CodigoDemocracia.RecursosYQuejas
