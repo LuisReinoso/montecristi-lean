@@ -181,3 +181,22 @@ febrero de 2024, tabla 4) y la del Distrito Metropolitano de Quito (2.679.722, I
 Generales 2025), R.O.-S. 642, 12-IX-2024. Esa resolución cita el Art. 150 del Código de la
 Democracia: en una provincia con distrito metropolitano, los asambleístas de la provincia "se
 determinará sin contar la población del distrito metropolitano".
+
+## Ley Orgánica de las Personas con Discapacidad
+
+Ley s/n, R.O.-4S. 73, 3-VII-2025, con la fe de erratas del R.O.-4S. 85, 21-VII-2025 (Arts. 82 y
+93). Su disposición derogatoria primera deroga la Ley Orgánica de Discapacidades (R.O.-S. 796,
+25-IX-2012) "y todas sus reformas posteriores". Por eso se formaliza esta ley y no la de 2012. El
+Código del Trabajo todavía remite a la ley de 2012 (Art. 195.3).
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL | 21-VII-2025 | <https://dspace.espol.edu.ec/bitstream/123456789/66482/1/LEY%20ORG%c3%81NICA%20DE%20LAS%20PERSONAS%20CON%20DISCAPACIDAD.pdf> |
+
+El archivo local es `data/raw/comparacion/lopd-edicioneslegales-2025.pdf`. No se encontró una copia
+de Lexis en un sitio del Estado. La de gob.ec
+(<https://www.gob.ec/regulaciones/ley-organica-personas-discapacidad>) no se pudo bajar. Las dos
+ediciones del Registro Oficial se bajaron del sitio del Registro Oficial para confirmar las citas.
+
+La sentencia 4-23-IN/26 de la Corte Constitucional (27-VIII-2026) trata la constancia de la
+discapacidad en la cédula (Art. 110). No se revisó su texto; el Art. 110 no se formaliza.

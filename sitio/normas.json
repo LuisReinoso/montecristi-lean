@@ -47,6 +47,21 @@
     ]
   },
   {
+    "clave": "lopd",
+    "nombre": "Ley Orgánica de las Personas con Discapacidad",
+    "corto": "Personas con Discapacidad",
+    "detalle": "Cuarto Suplemento del Registro Oficial 73, 3 de julio de 2025",
+    "carpeta": "Discapacidades",
+    "norma_citas": "lopd",
+    "prefijos": [
+      "LOPD"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lopd.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
