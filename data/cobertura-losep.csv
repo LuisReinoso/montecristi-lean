@@ -1,7 +1,7 @@
 articulo,estado,archivo,nota
 1,sin_regla,,Principios; sin regla computable
 2,sin_regla,,Objetivo de la ley
-3,pendiente,,
+3,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
 4,sin_regla,,Definición de servidor público
 4.1,sin_regla,,Protección del denunciante; la licencia dura lo que estime la autoridad
 innumerado-tras-4.1-1,sin_regla,,Deber de protección judicial y administrativa
@@ -22,10 +22,10 @@ innumerado-tras-4.1-2,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,
 18,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
 19,sin_regla,,Señalamiento de domicilio
 20,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
-21,pendiente,,
+21,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
 22,sin_regla,,Lista de deberes
 23,formalizado,LeyesEcuador/LOSEP/RegimenDisciplinario.lean,
-24,pendiente,,
+24,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
 innumerado-tras-24-1,sin_regla,,Definición de violencia y acoso laboral
 24.1,sin_regla,,Remite la sanción a la ley y al reglamento
 25,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Cabe en el Art. 47 del Código del Trabajo
@@ -90,7 +90,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 53,sin_regla,,Definición del sistema de talento humano
 54,sin_regla,,Estructura del sistema
 55,sin_regla,,Definición del subsistema de planificación
-56,pendiente,,
+56,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
 57,sin_regla,,Procedimiento de creación de puestos
 58,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 59,sin_regla,,Pasantías sin relación laboral; el reconocimiento lo fija el Ministerio
@@ -101,7 +101,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 64,formalizado,LeyesEcuador/LOSEP/MovilidadYOcasionales.lean,
 65,sin_regla,,Principios del concurso de méritos y oposición
 66,sin_regla,,Concurso para puestos vacantes
-67,pendiente,,
+67,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
 68,sin_regla,,Criterios de ascenso sin ponderación
 69,sin_regla,,Definición de formación
 70,sin_regla,,Definición del subsistema de capacitación
@@ -118,7 +118,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 80.1,derogado,,Agregado por la Ley Orgánica de Integridad Pública y derogado por la sentencia 52-25-IN/25
 81,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,
 82,sin_regla,,Definición de la carrera
-83,pendiente,,
+83,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
 84,sin_regla,,Remite a las leyes de carrera docente
 85,sin_regla,,Libre remoción; no es sanción
 86,formalizado,LeyesEcuador/LOSEP/Ingreso.lean,
@@ -151,7 +151,7 @@ innumerado-tras-49-29,sin_regla,,Remite al Código del Trabajo
 113,sin_regla,,Bonificación geográfica según norma técnica
 114,formalizado,LeyesEcuador/LOSEP/JornadaYHorasExtra.lean,Recargos comparados con el Art. 55 del Código del Trabajo (I-907)
 115,sin_regla,,Compensación según resolución del Ministerio
-116,pendiente,,
+116,formalizado,LeyesEcuador/LOSEP/AmbitoYProhibiciones.lean,
 117,formalizado,LeyesEcuador/LOSEP/Nepotismo.lean,
 118,formalizado,LeyesEcuador/LOSEP/RemuneracionUnificada.lean,Igual al Art. 328 de la Constitución
 119,formalizado,LeyesEcuador/LOSEP/CompensacionYSupresion.lean,Igual a la indemnización por supresión

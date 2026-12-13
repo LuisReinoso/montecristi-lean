@@ -92,3 +92,4 @@ import LeyesEcuador.LOSEP.RegimenDisciplinario
 import LeyesEcuador.LOSEP.RemuneracionUnificada
 import LeyesEcuador.LOSEP.OrganizacionYHuelga
 import LeyesEcuador.LOSEP.MovilidadYOcasionales
+import LeyesEcuador.LOSEP.AmbitoYProhibiciones
