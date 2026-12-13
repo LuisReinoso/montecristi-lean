@@ -198,7 +198,7 @@ guardada como `data/raw/comparacion/lrti-ediciones-legales-espol-2026.pdf`.
 Notas:
 
 - La copia escribe varios encabezados sin el guion ("Art. 64.Facturación", "Art 4.1.-",
-  "Art. 37.2-", "Art. ... (1).-", "Art. (...) Residencia"). `scripts/comparar_citas.py` los lleva a
+  "Art. 37.2-", "Art. ... (1).-", "Art.- (...).-", "Art. (...) Residencia"). `scripts/comparar_citas.py` los lleva a
   la forma "Art. N.-" solo para esta norma.
 - Los Arts. 40A y 107 A a 107 D no tienen identificador propio en el comparador: quedan dentro de los
   Arts. 40 y 107.

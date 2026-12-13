@@ -113,7 +113,9 @@ for norm, file_name in current_files.items():
         current = re.sub(r"\bArt (?=\d+(?:\.\d+)?\.)", "Art. ", current)
         current = re.sub(r"\bArt\. (\d+\.\d+)-", r"Art. \1.-", current)
         current = re.sub(
-            r"\bArt\. (?:\(\s*(?:…|\.\.\.)\s*\)|\.\.\. \(\d+\))", "Art. (...)", current
+            r"\bArt\.-? (?:\(\s*(?:…|\.\.\.)\s*\)|\.\.\. \(\d+\))",
+            "Art. (...)",
+            current,
         )
         current = re.sub(r"\bArt\. \(\.\.\.\)\s+\.-", "Art. (...).-", current)
         current = re.sub(r"\bArt\. \(\.\.\.\)(?!\.\s?-)\.?", "Art. (...).- ", current)
