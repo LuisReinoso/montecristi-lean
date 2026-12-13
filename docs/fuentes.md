@@ -342,3 +342,7 @@ Notas sobre artículos formalizados:
 - **Arts. 95 y 99.** Reformados por la misma ley de 2025. Las citas de `Candidaturas.lean` (residencia
   de dos años, paridad de las listas, encabezamiento por mujeres, jóvenes y binomios) están en el OCR
   de esa edición.
+- **Arts. 327 y 355.** Reformados por la ley de 2025. Las citas de `OrganizacionesPoliticas.lean`
+  (umbral del 5 % en una elección, reparto entre aliados, plazo de 180 días, causales del liquidador,
+  Fondo Partidario) están en el OCR de esa edición. El Art. 327.1 no se reformó en 2025 y conserva
+  la lista anterior de causales (I-1010).

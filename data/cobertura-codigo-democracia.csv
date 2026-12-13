@@ -338,22 +338,22 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 311,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 312,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
 313,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-314,pendiente,,
+314,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Registro 90 días antes de la convocatoria
 315,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 316,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 317,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 318,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-319,pendiente,,
-320,pendiente,,
+319,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Directivas en la mitad de las provincias: igual al Art. 109 de la Constitución
+320,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Afiliados del 1,5 %: igual al Art. 109 de la Constitución; reparto 60/40 (I-1008)"
 321,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-322,pendiente,,
+322,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Adherentes del 1,5 %: igual al Art. 112 de la Constitución; 10 % permanentes"
 323,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-324,pendiente,,
+324,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Movimientos con el 5 % en dos elecciones
 325,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 326,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-327,pendiente,,
-327.1,pendiente,,
-328,pendiente,,
+327,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Cancelación: 5 %, tres asambleístas, 8 % de alcaldías o 10 % de cantones; alianzas (I-1009)"
+327.1,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Liquidador: no coincide con el Art. 327 en el numeral 5 (I-1010)
+328,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Diez días para resolver, un año para subsanar"
 329,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 330,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
 331,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
@@ -363,10 +363,10 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 335,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 336,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Renuncia 90 días antes del cierre de inscripciones
 337,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
-338,pendiente,,
+338,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Consulta interna de revocatoria: 10 %, mitad del período, mayoría absoluta"
 339,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
 340,pendiente,,
-341,pendiente,,
+341,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Una sola afiliación
 342,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 343,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 344,sin_regla,,organización interna de las organizaciones políticas; sin cifras
@@ -374,16 +374,16 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 346,pendiente,,
 347,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 348,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-349,pendiente,,
+349,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Elección cada cuatro años y una reelección
 350,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 351,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 352,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 352.1,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 353,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 354,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
-355,pendiente,,
+355,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Fondo Partidario: requisitos, 0,3 por mil, reparto 50/35/15, usos"
 356,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
-357,pendiente,,
+357,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Un año para completar los requisitos de partido
 358,pendiente,,
 359,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 360,pendiente,,
@@ -401,11 +401,11 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 371,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 372,sin_regla,,"regla de competencia, interpretación o supletoriedad"
 373,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
-374,pendiente,,
-375,pendiente,,
-376,pendiente,,
-377,pendiente,,
-378,pendiente,,
+374,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Sanciones a las organizaciones
+375,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Sanciones a las organizaciones
+376,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Sanciones a las organizaciones
+377,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Sanciones a las organizaciones
+378,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Sanciones a las organizaciones
 378.1,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 379,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 380,pendiente,,
