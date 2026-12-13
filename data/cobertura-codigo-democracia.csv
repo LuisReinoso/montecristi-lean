@@ -203,8 +203,8 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 199,pendiente,,
 200,pendiente,,
 201,pendiente,,
-202,pendiente,,
-202.1,pendiente,,
+202,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Campaña de 45 días y topes de promoción electoral; alianzas (I-1012)
+202.1,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Financiamiento público de la revocatoria
 202.2,pendiente,,
 203,sin_regla,,democracia directa o propaganda; sin cifras
 204,sin_regla,,democracia directa o propaganda; sin cifras
@@ -212,8 +212,8 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 206,sin_regla,,democracia directa o propaganda; sin cifras
 207,sin_regla,,democracia directa o propaganda; sin cifras
 208,sin_regla,,democracia directa o propaganda; sin cifras
-209,pendiente,,
-210,pendiente,,
+209,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Límites del gasto electoral por dignidad (I-1011)
+210,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Gasto de consultas populares nacionales
 211,sin_regla,,control del gasto y registros contables; sin cifras
 211.1,sin_regla,,control del gasto y registros contables; sin cifras
 211.2,sin_regla,,control del gasto y registros contables; sin cifras
@@ -226,23 +226,23 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 218,sin_regla,,control del gasto y registros contables; sin cifras
 219,pendiente,,
 220,sin_regla,,control del gasto y registros contables; sin cifras
-221,pendiente,,
-222,pendiente,,
-223,pendiente,,
-223.1,pendiente,,
+221,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Aportes de personas: 5 % del tope y 30 % de sus ingresos; candidatos 10 %
+222,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Rentas promocionales hasta el 50 % del tope
+223,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Créditos hasta el 20 % del tope
+223.1,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Reintegro del 50 % bajo el 4 % (I-1013)
 224,sin_regla,,control del gasto y registros contables; sin cifras
 225,pendiente,,
 226,sin_regla,,control del gasto y registros contables; sin cifras
 227,sin_regla,,control del gasto y registros contables; sin cifras
 228,sin_regla,,control del gasto y registros contables; sin cifras
-229,pendiente,,
-230,pendiente,,
+229,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Liquidación en 90 días y última oportunidad
+230,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Liquidación en 90 días y última oportunidad
 231,sin_regla,,control del gasto y registros contables; sin cifras
 232,sin_regla,,control del gasto y registros contables; sin cifras
-233,pendiente,,
-234,pendiente,,
+233,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,"Términos para resolver cuentas, subsanar y recurrir"
+234,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,"Términos para resolver cuentas, subsanar y recurrir"
 235,derogado,,"Derogado por el art. 102 de la ley del R.O.-S. 134, 3-II-2020"
-236,pendiente,,
+236,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,"Términos para resolver cuentas, subsanar y recurrir"
 237,pendiente,,
 238,pendiente,,
 239,pendiente,,
@@ -384,7 +384,7 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 355,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Fondo Partidario: requisitos, 0,3 por mil, reparto 50/35/15, usos"
 356,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 357,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Un año para completar los requisitos de partido
-358,pendiente,,
+358,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Espacio de las alianzas
 359,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 360,pendiente,,
 361,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
@@ -394,8 +394,8 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 364,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 365,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 366,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
-367,pendiente,,
-368,pendiente,,
+367,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Informes económicos en 90 días y registros por cinco años
+368,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Informes económicos en 90 días y registros por cinco años
 369,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 370,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 371,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
