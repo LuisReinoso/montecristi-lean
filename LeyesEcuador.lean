@@ -85,3 +85,5 @@ import LeyesEcuador.CodigoTrabajo.TrabajoADomicilio
 import LeyesEcuador.CodigoTrabajo.Artesanos
 import LeyesEcuador.CodigoTributario.Plazos
 import LeyesEcuador.CodigoTributario.Intereses
+import LeyesEcuador.CodigoTributario.Prescripcion
+import LeyesEcuador.CodigoTributario.Caducidad

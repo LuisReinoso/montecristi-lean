@@ -63,9 +63,9 @@ articulo,estado,archivo,nota
 52.1,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 53,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
 54,sin_regla,,"modos, sujetos, lugar y forma del pago o de la extinción; remite a la ley o al reglamento"
-55,pendiente,,
-56,pendiente,,
-innumerado-tras-56-1,pendiente,,
+55,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,"cinco años desde la exigibilidad, la cuota o la firmeza; alegación expresa (I-405)"
+56,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,interrupción por reconocimiento o citación; ejecución parada más de dos años
+innumerado-tras-56-1,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,extinción masiva hasta un SBU
 56.1,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.2,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
 56.3,sin_regla,,"transacción: alcance, requisitos y efectos; sin plazo ni monto"
@@ -122,9 +122,9 @@ innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/Plazos.lean,suspe
 91.1,pendiente,,"Reformado por la ley del r.o.-9s. 392, 19-x-2026; el consolidado de lexis aún no lo recoge"
 92,sin_regla,,sistemas de determinación; sin plazo ni monto
 93,sin_regla,,definición
-94,pendiente,,
+94,formalizado,LeyesEcuador/CodigoTributario/Caducidad.lean,"cuatro, seis y un año (I-406)"
 innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener bienes en paraísos fiscales; sin plazo ni monto
-95,pendiente,,
+95,formalizado,LeyesEcuador/CodigoTributario/Caducidad.lean,"interrupción por la orden de determinación, 20 días hábiles y 15 días seguidos (I-407)"
 96,sin_regla,,deberes formales y de terceros; sin plazo ni monto
 97,sin_regla,,deberes formales y de terceros; sin plazo ni monto
 98,sin_regla,,deberes formales y de terceros; sin plazo ni monto
@@ -335,7 +335,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 302,pendiente,,
 303,sin_regla,,requisitos del escrito de queja
 304,pendiente,,
-305,pendiente,,
+305,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,tres años desde el pago; interrupción por el reclamo
 306,sin_regla,,procedimiento contencioso sin plazo ni monto
 307,sin_regla,,procedimiento contencioso sin plazo ni monto
 308,pendiente,,
@@ -379,8 +379,8 @@ innumerado-tras-330-1,derogado,,"Derogado por la disposición derogatoria décim
 337,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 338,sin_regla,,modos de extinción de las acciones y penas
 339,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
-340,pendiente,,
-341,pendiente,,
+340,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,tres años desde la infracción
+341,formalizado,LeyesEcuador/CodigoTributario/Prescripcion.lean,cinco años desde la ejecutoria de la pena
 342,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 343,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 344,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
