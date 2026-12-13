@@ -26,7 +26,14 @@ class ArticleMapTests(unittest.TestCase):
         (site / "plantilla.html").write_text("{{DATOS}}", encoding="utf-8")
         for name in ("extractos", "hallazgos"):
             (site / f"{name}.json").write_text("[]", encoding="utf-8")
-        laws = json.loads((project / "sitio/normas.json").read_text(encoding="utf-8"))
+        # Solo las dos normas cuyos ledgers crea la prueba, más las que no tienen.
+        laws = [
+            law
+            for law in json.loads(
+                (project / "sitio/normas.json").read_text(encoding="utf-8")
+            )
+            if law["clave"] in ("constitucion", "codigo-trabajo") or not law["ledger"]
+        ]
         for law in laws:
             law["referencias"] = []
         (site / "normas.json").write_text(json.dumps(laws), encoding="utf-8")

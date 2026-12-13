@@ -249,7 +249,7 @@ Competencias.lean,35,otro_articulo,sí,262
 Competencias.lean,41,quitar_palabra,sí,gestionar la cooperación internacional para cumplimiento de sus competencias
 Competencias.lean,41,invertir_palabras,sí,gestionar la cooperación internacional el para cumplimiento de sus competencias
 Competencias.lean,41,negar,sí,gestionar la cooperación internacional para no el cumplimiento de sus competencias
-Competencias.lean,41,otro_articulo,no,263
+Competencias.lean,41,otro_articulo,sí,265
 Competencias.lean,53,quitar_palabra,sí,en tanto no asuman las municipalidades
 Competencias.lean,53,invertir_palabras,sí,en tanto lo no asuman las municipalidades
 Competencias.lean,53,negar,sí,en tanto no no lo asuman las municipalidades
@@ -1264,6 +1264,10 @@ Garantias.lean,390,quitar_palabra,sí,será inconstitucional cualquier acción u
 Garantias.lean,390,invertir_palabras,sí,será inconstitucional cualquier acción u omisión de carácter regresivo disminuya que menoscabe o anule injustificadament
 Garantias.lean,390,negar,sí,será inconstitucional cualquier acción u omisión de carácter regresivo que no disminuya menoscabe o anule injustificadam
 Garantias.lean,390,otro_articulo,sí,12
+Garantias.lean,432,quitar_palabra,sí,si no se atendiera su solicitud ésta acudir a la jueza o juez
+Garantias.lean,432,invertir_palabras,sí,si no se atendiera su solicitud podrá ésta acudir a la jueza o juez
+Garantias.lean,432,negar,sí,si no se atendiera su solicitud ésta no podrá acudir a la jueza o juez
+Garantias.lean,432,otro_articulo,sí,93
 Jerarquia.lean,10,quitar_palabra,sí,mantener conformidad con las disposiciones constitucionales caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,10,invertir_palabras,sí,mantener conformidad con las disposiciones en constitucionales caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,10,negar,sí,mantener conformidad con las disposiciones constitucionales no en caso contrario carecerán de eficacia jurídica
@@ -1731,6 +1735,10 @@ Salud.lean,39,quitar_palabra,sí,podrá apoyar financieramente a las autónomas 
 Salud.lean,39,invertir_palabras,sí,podrá apoyar financieramente a las autónomas y privadas siempre que no tengan fines de lucro que gratuidad garanticen en
 Salud.lean,39,negar,sí,podrá apoyar financieramente a las autónomas y privadas siempre que no tengan fines de lucro que garanticen no gratuidad
 Salud.lean,39,otro_articulo,sí,367
+Salud.lean,75,quitar_palabra,sí,por ningún motivo los establecimientos públicos o privados ni profesionales de la salud negarán la atención de emergenci
+Salud.lean,75,invertir_palabras,sí,por ningún motivo los establecimientos públicos o privados los ni profesionales de la salud negarán la atención de emerg
+Salud.lean,75,negar,sí,por ningún motivo los establecimientos públicos o privados ni no los profesionales de la salud negarán la atención de em
+Salud.lean,75,otro_articulo,sí,366
 SeguridadSocial.lean,37,quitar_palabra,sí,el seguro universal obligatorio cubrirá las contingencias de enfermedad maternidad paternidad riesgos de cesantía desemp
 SeguridadSocial.lean,37,invertir_palabras,sí,el seguro universal obligatorio cubrirá las contingencias de enfermedad maternidad paternidad riesgos trabajo de cesantí
 SeguridadSocial.lean,37,negar,sí,el seguro universal obligatorio cubrirá las contingencias de enfermedad maternidad paternidad riesgos de no trabajo cesa

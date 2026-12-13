@@ -182,6 +182,223 @@ Generales 2025), R.O.-S. 642, 12-IX-2024. Esa resolución cita el Art. 150 del C
 Democracia: en una provincia con distrito metropolitano, los asambleístas de la provincia "se
 determinará sin contar la población del distrito metropolitano".
 
+## Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional (LOGJCC)
+
+R.O.-2S. 52, 22-X-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por SENADI | 7-II-2023 | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/17.-Ley-Org%C3%A1nica-de-Garant%C3%ADas-Jurisdiccionales-y-Control-Constitucional.pdf> |
+| Ediciones Legales, publicado por la Defensoría Pública | 9-V-2024 | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3823/3/Ley%20Org%c3%a1nica%20de%20Garant%c3%adas%20Jurisdiccionales%20y%20Control%20Constitucional.%20%c3%9altima%20reforma.pdf> |
+
+Las citas se comparan con la copia de Lexis (`logjcc-lexis-2023.pdf`), que tiene 202 artículos.
+
+Notas:
+
+- **Referéndum del 21-IV-2024.** Reformó los Arts. 7, 24, 44, 48 y 166 a 169 y agregó dos
+  disposiciones transitorias (R.O.-S. 554, 9-V-2024). Las reformas rigen desde un año después de
+  su publicación. La copia de Lexis es anterior y no las recoge; la de Ediciones Legales las trae
+  como nota. Cambian el juez competente (juezas y jueces constitucionales especializados, Salas
+  Especializadas de lo Constitucional) y no los plazos. Las citas de los Arts. 24 y 44 están
+  palabra por palabra en los dos textos. Los Arts. 7, 48 y 166 a 169 no se formalizan.
+- **Art. 9.** La Resolución 170 de la Corte Constitucional (R.O.-S. 8, 10-VII-2017) declaró
+  inconstitucional la frase ", vulnerada o amenazada en uno o más de sus derechos
+  constitucionales" del literal a).
+- **Art. 19.** La Resolución 4 de la Corte Constitucional (R.O.-S. 22, 25-VI-2013) sustituyó su
+  frase final.
+- **Arts. 40 y 42.** La Resolución 102 de la Corte Constitucional (R.O.-S. 152, 27-XII-2013) fija
+  cuándo se declaran los requisitos y las causales de improcedencia (auto o sentencia). El modelo
+  no decide ese momento.
+- No se pudo descartar una reforma entre 2024 y diciembre de 2026. En 2025 y 2026 la Asamblea
+  tramitó proyectos de reforma; no se encontró ninguno publicado.
+## Ley de Seguridad Social
+
+Ley 2001-55, R.O.-S. 465, 30-XI-2001.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el IESS | 26-VI-2025 | <https://www.iess.gob.ec/documents/10162/34738848/12.+Ley+de+Seguridad+Social> |
+
+Se bajó el 12 de diciembre de 2026 (PDF generado el 5-VIII-2025). Solo se leyó esta copia. No
+se pudo descartar una reforma posterior: la Ley de Fortalecimiento y Sostenibilidad Crediticia
+(octubre de 2025) habría reformado artículos de esta ley.
+
+Notas sobre el texto:
+
+- **Título VIII del Libro Segundo (Arts. 255 a 273).** Lo derogó la Ley 1 (R.O.-S. 587,
+  11-V-2009) y Lexis no deja sus encabezados. `scripts/comparar_citas.py` acepta un salto de
+  numeración de hasta 20 artículos en esta ley para que el Art. 274 abra su propio artículo.
+- **Arts. 176 y 204, inciso segundo.** El Tribunal Constitucional los declaró inconstitucionales
+  de fondo (Res. 52, R.O.-S. 525, 16-II-2005). Lexis conserva el texto. No se formalizan.
+- **Art. 237.** Lexis trae dos textos: el que modificó la Ley Orgánica para la Justicia Laboral
+  (2015) y el anterior, que la Corte Constitucional mandó aplicar al modular sus efectos en 2018.
+- **Arts. 199 a 203.** Son del régimen solidario del sistema mixto de pensiones. Se formalizan
+  tal como están escritos.
+## Código Orgánico Integral Penal (COIP)
+
+R.O.-S. 180, 10-II-2014. El texto base está en `data/raw/registro-oficial/coip.pdf`.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Defensoría Pública | 2-X-2026 (R.O.-7S. 382) | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3817/19/C%c3%b3digo%20Org%c3%a1nico%20Integral%20Penal%2c%20COIP......pdf> |
+| Lexis, publicado por la Presidencia de la República | 26-II-2024 | <https://www.presidencia.gob.ec/wp-content/uploads/2024/04/CODIGO_ORGANICO_INTEGRAL_PENAL_COIP.pdf> |
+
+Las citas se comparan con la copia de Ediciones Legales, la más reciente que se encontró en un
+sitio del Estado. La copia de Lexis del SERCOP (2026) no respondió desde este entorno. La de la
+Presidencia no trae las reformas de 2024 a 2026.
+
+Notas sobre la copia:
+
+- Algunos encabezados no llevan guion ("Art. 19.Clasificación", "Art. 270.1. Obstrucción");
+  `scripts/comparar_citas.py` les agrega el guion solo en esta norma.
+- Seis artículos llevan letra en el número (208A, 208B, 208C, 678-A, 678-B y 694-A). El ledger les
+  da una fila propia; el comparador los cuenta dentro del artículo anterior.
+- Los Arts. 731 a 734 (régimen penitenciario especial) se agregaron en 2026. Después del Art. 734
+  la copia reproduce disposiciones y partes del Código de la Niñez y Adolescencia, que no van en el
+  ledger.
+- Varias reformas de 2025 (Ley Orgánica de Solidaridad Nacional y Ley Orgánica de Integridad
+  Pública) fueron declaradas inconstitucionales por las sentencias 51-25-IN/25 y 52-25-IN/25
+  (R.O. E.C. 96, 3-X-2025). La copia las marca como derogadas.
+## Ley Orgánica del Servicio Público (LOSEP)
+
+R.O.-2S. 294, 6-X-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL | 9-IV-2026 | <https://www.dspace.espol.edu.ec/bitstreams/7f89109f-4f9f-4634-9286-f809fde0c358/download> |
+
+Copia guardada como `data/raw/comparacion/losep-edicioneslegales-2026.pdf`. La
+copia del SERCOP (<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-ORGANICA-DE-SERVICIO-PUBLICO-LOSEP.pdf>)
+no se pudo bajar: el servidor cortó la conexión.
+
+Notas:
+
+- **Ley Orgánica de Integridad Pública** (R.O.-3S. 68, 26-VI-2025). Los 26
+  numerales de su Art. 6 reformaron la LOSEP y su Disposición
+  Derogatoria Quinta derogó el Art. 89. Según la nota de la copia bajo el
+  Art. 81, la sentencia 52-25-IN/25 de la Corte Constitucional (R.O. E.C. 96,
+  3-X-2025) la declaró inconstitucional en su totalidad. La copia marca esos
+  artículos como "Reformado por la Sentencia 52-25-IN/25", vuelve a incluir el
+  Art. 89 y deja como derogados los literales que la ley había agregado
+  (Arts. 5.j, 51.m y 79.c) y el Art. 80.1.
+- **Art. 81.** La reforma de la Ley Orgánica para el Fortalecimiento de las
+  Áreas Protegidas (R.O.-4S. 80, 14-VII-2025) recaía sobre el texto de la Ley
+  de Integridad Pública y no se integra al texto vigente (nota de la copia).
+- **Art. 133.** No existe en el texto publicado en el Registro Oficial.
+- En la copia, los encabezados de los Arts. 118 y 133 no llevan guion, y
+  ocho artículos innumerados se escriben "Art. (…).-" o "Art. (...)-".
+  `scripts/comparar_citas.py` los normaliza para identificar los artículos.
+## Código Civil
+
+Codificación 2005-010, R.O.-S. 46, 24-VI-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Registro Municipal de la Propiedad de Playas | 26-XI-2025 | <https://www.rmpplayas.gob.ec/wp-content/uploads/2026/01/C-CIVIL-05-01-2026.pdf> |
+
+La copia se descargó de Lexis el 5-I-2026. Una copia idéntica en el texto de los artículos está en
+el sitio de la Universidad Estatal Amazónica
+(<https://www.uea.edu.ec/web/v2/wp-content/uploads/2026/01/codigo-civil-2025-11-26.pdf>). No se
+pudo descartar una reforma entre noviembre de 2025 y diciembre de 2026.
+
+Notas sobre el texto:
+
+- **Art. 21.** Lo sustituyó la Disposición Reformatoria Única de la ley del R.O.-S. 517,
+  13-III-2024. Desde entonces el artículo llama "adolescente" a quien antes era "menor adulto", pero
+  el Art. 1463 sigue hablando de "menores adultos". Ver I-1502.
+- **Art. 81.** La Corte Constitucional (Resolución 10, R.O.-S. 96, 8-VII-2019) declaró
+  inconstitucionales la expresión "un hombre y una mujer" y el término "procrear". El texto vigente
+  dice "dos personas". Ver I-254 y la sentencia 11-18-CN/19.
+- **Arts. 67, 121, 257, 260, 1050, 1618 y 1716.** Lexis escribe el encabezado sin guion ("Art.
+  121.Nota:", "Art. 67.1. La presunción"). `scripts/comparar_citas.py` lo corrige solo para esta
+  norma.
+- La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
+  demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
+  evitan.
+
+## Código Tributario
+
+Codificación 2005-009, R.O.-S. 38, 14-VI-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Empresa Eléctrica Ambato (EEASA) | 3-X-2025 | <https://www.eeasa.com.ec/content/uploads/2025/12/CODIGO-TRIBUTARIO.pdf> |
+| Lexis, publicado por el Tribunal Contencioso Electoral | 28-VIII-2025 | <https://www.tce.gob.ec/wp-content/uploads/2025/09/Codigo-Tributario.pdf> |
+
+Se usa la copia de EEASA (generada por Lexis el 8-XII-2025). No se encontró un consolidado que
+recoja la Ley Orgánica Reformatoria al Código Tributario (R.O.-9S. 392, 19-X-2026). Esa ley
+cambia el nombre a "Código Orgánico Tributario", sustituye o reforma los Arts. 7, 11, 11.1, 30.1,
+62, 91.1, 103, 107, 114.1, 115, 123, 131, 132, 143, 145, 147, 163, 214, 309, 349 y el primer
+innumerado tras el 351, agrega innumerados tras los Arts. 86, 114.1, 143, 147 y 305, elimina los
+Arts. 146 y 223 y deroga los Arts. 220 a 222, 228 y 280 a 285. El texto de la ley está en imágenes
+en la edición del Registro Oficial (Corte Constitucional); se leyó con OCR en español. En el
+ledger, los artículos reformados quedan pendientes y los derogados por esa ley, derogados. No se
+pudo descartar otra reforma entre octubre de 2025 y octubre de 2026.
+
+Notas sobre artículos del consolidado:
+
+- **Art. 22.** Lexis trae el texto que puso la Ley Orgánica de Integridad Pública (R.O.-3S. 68,
+  26-VI-2025), con una nota de que la Corte Constitucional declaró esa ley inconstitucional por la
+  forma (R.O. Edición Constitucional 96, 3-X-2025). No se formaliza hasta saber qué texto rige.
+- **Arts. 229 a 278.** El COGEP los derogó (R.O.-S. 506, 22-V-2015) y el consolidado no deja sus
+  encabezados. `scripts/comparar_citas.py` admite ese salto de numeración.
+
+## Ley de Compañías
+
+Codificación, R.O. 312, 5-XI-1999. El archivo en línea del Registro Oficial empieza en 2001, así
+que el texto base no se pudo bajar.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Empresa Eléctrica Ambato (EEASA) | 3-X-2025 | <https://www.eeasa.com.ec/content/uploads/2025/12/LEY-DE-COMPANIAS.pdf> |
+| Ediciones Legales, publicado por el GAD Municipal de Antonio Ante | 11-II-2026 | <https://www.antonioante.gob.ec/AntonioAnte/wp-content/documentos/BaseLegal20260305/LEY_COMPANIAS.pdf> |
+| Lexis, publicado por la Superintendencia de Compañías | 10-XII-2020 | <https://www.supercias.gob.ec/bd_supercias/descargas/lotaip/a2/2022/Febrero/Ley_de_Companias_Actualizada.pdf> |
+
+Las citas se comparan con la copia de Lexis de 2025. El SERCOP publica copias de Lexis con última
+reforma del 11-II-2026 y del 30-VII-2026
+(<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-DE-COMPANIAS.pdf>),
+pero el servidor cortó la conexión y no se pudieron bajar. La reforma del 11-II-2026 (Ley Orgánica
+del Deporte, R.O.-6S. 223) agrega al Art. 143 la sociedad anónima deportiva, según la copia de
+Ediciones Legales. No se pudo comprobar qué cambió la reforma del 30-VII-2026.
+
+Notas sobre el texto:
+
+- Lexis escribe el encabezado de los artículos derogados sin guion ("Art. 276.Nota:").
+  `scripts/comparar_citas.py` lo corrige solo para esta norma.
+- Los Arts. 423 a 428 (cuentas en participación) los derogó la Disposición Derogatoria Quinta de la
+  ley del R.O.-S. 269, 15-III-2023, y la copia no deja sus encabezados. Por eso el comparador
+  acepta en esta norma saltos de numeración de hasta siete artículos.
+- Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. `scripts/articulos_citas.py`
+  no reconoce esos encabezados y deja su texto dentro del artículo anterior, así que el ledger los
+  lista pero no se pueden marcar como formalizados.
+- Los innumerados tras el Art. 317 son la sección de la sociedad por acciones simplificada, que
+  agregó la Ley Orgánica de Emprendimiento e Innovación (R.O.-S. 151, 28-II-2020). Los innumerados
+  tras el Art. 329 son las sociedades de beneficio e interés colectivo.
+## Código Orgánico General de Procesos (COGEP)
+
+R.O.-S. 506, 22-V-2015 (`data/raw/registro-oficial/cogep.pdf`, 72 páginas).
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/cogep26.pdf> |
+
+Se bajó el 12 de diciembre de 2026 (PDF generado el 13-I-2026, 158 páginas). Las citas se
+comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos según
+`split_labor_articles`: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. Los Arts. 14A y
+370A no tienen la forma "Art. N.-" y quedan dentro de los Arts. 14 y 370.
+
+Notas:
+
+- **R.O.-8S. 347, 14-VIII-2026.** La Ley Orgánica Reformatoria de Varios Cuerpos Legales para la
+  Agilización de la Adopción agrega un inciso al final del Art. 95 (un extracto de la sentencia
+  para niñas, niños y adolescentes). La copia de Lexis es anterior y no lo trae. Las páginas de esa
+  edición no tienen texto extraíble; se leyeron con OCR en español. Es la única reforma al COGEP
+  de esa ley. El Art. 95 no se formaliza.
+- No se pudo descartar otra reforma entre octubre de 2025 y diciembre de 2026. En 2026 la
+  Asamblea tramitó proyectos de reforma al COGEP; no se encontró otro publicado.
+- El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
+  efecto de la citación sobre la prescripción (Arts. 64 y 358).
+
 ## Ley Orgánica de las Personas con Discapacidad
 
 Ley s/n, R.O.-4S. 73, 3-VII-2025, con la fe de erratas del R.O.-4S. 85, 21-VII-2025 (Arts. 82 y
