@@ -137,6 +137,21 @@
     "referencias": []
   },
   {
+    "clave": "ley-companias",
+    "nombre": "Ley de Compañías",
+    "corto": "Ley de Compañías",
+    "detalle": "Codificación, Registro Oficial 312, 5 de noviembre de 1999, con sus reformas hasta 2025",
+    "carpeta": "LeyCompanias",
+    "norma_citas": "ley-companias",
+    "prefijos": [
+      "LC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-ley-companias.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

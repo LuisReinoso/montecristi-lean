@@ -142,3 +142,9 @@ import LeyesEcuador.CodigoTributario.SancionesTributarias
 import LeyesEcuador.CodigoTributario.Coactiva
 import LeyesEcuador.CodigoTributario.Contencioso
 import LeyesEcuador.CodigoTributario.Responsables
+import LeyesEcuador.LeyCompanias.CompaniasSociosYCapital
+import LeyesEcuador.LeyCompanias.CompaniasReservasYDividendos
+import LeyesEcuador.LeyCompanias.CompaniasJuntasGenerales
+import LeyesEcuador.LeyCompanias.CompaniasDisolucionYLiquidacion
+import LeyesEcuador.LeyCompanias.CompaniasAdministracionYControl
+import LeyesEcuador.LeyCompanias.CompaniasParticipacionesYAcciones
