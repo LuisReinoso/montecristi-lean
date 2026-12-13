@@ -137,3 +137,4 @@ import LeyesEcuador.RegimenTributario.Exenciones
 import LeyesEcuador.RegimenTributario.Deducciones
 import LeyesEcuador.RegimenTributario.Ice
 import LeyesEcuador.RegimenTributario.RentaSociedades
+import LeyesEcuador.RegimenTributario.Rimpe

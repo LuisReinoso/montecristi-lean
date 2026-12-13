@@ -190,14 +190,14 @@ innumerado-tras-97-1,pendiente,,
 innumerado-tras-97-2,derogado,,
 97.1,sin_regla,,Creación del régimen RIMPE
 97.2,derogado,,
-97.3,pendiente,,
-97.4,sin_regla,,Lista de actividades excluidas del RIMPE
-97.5,pendiente,,
-97.6,pendiente,,
+97.3,formalizado,LeyesEcuador/RegimenTributario/Rimpe.lean,"Tope de US$ 300.000, negocios populares hasta US$ 20.000 e ingresos brutos (I-314)"
+97.4,formalizado,LeyesEcuador/RegimenTributario/Rimpe.lean,"Exclusiones: actividades en el RUC, artesanos, inversión extranjera y APP"
+97.5,formalizado,LeyesEcuador/RegimenTributario/Rimpe.lean,Tres años desde la primera declaración y sin reingreso (I-314)
+97.6,formalizado,LeyesEcuador/RegimenTributario/Rimpe.lean,Tabla progresiva; salto de dos centavos en US$ 200.000
 97.7,sin_regla,,Deberes formales del RIMPE
-97.8,pendiente,,
-97.9,sin_regla,,IVA de los emprendedores
-97.10,pendiente,,
+97.8,formalizado,LeyesEcuador/RegimenTributario/Rimpe.lean,Pago hasta junio
+97.9,formalizado,LeyesEcuador/RegimenTributario/Rimpe.lean,IVA 0 % y sin declaración para negocios populares
+97.10,formalizado,LeyesEcuador/RegimenTributario/Rimpe.lean,Sin retención a negocios populares; retención como crédito tributario
 98,sin_regla,,Definición de sociedad
 innumerado-tras-98-1,sin_regla,,Definición de exportador habitual: remite al reglamento
 innumerado-tras-98-2,sin_regla,,Clasificación de mipymes: remite al reglamento
