@@ -52,19 +52,33 @@ output_path = project_root / "data" / "verificacion-citas.csv"
 norms = {
     "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
     "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "codigo-tributario": ("CodigoTributario", "codigo-tributario-lexis-2025.pdf"),
     "logjcc": ("LOGJCC", "logjcc-lexis-2023.pdf"),
     "ley-seguridad-social": (
         "LeySeguridadSocial",
         "ley-seguridad-social-lexis-iess-2025.pdf",
     ),
     "coip": ("COIP", "coip-defensoria-2026.pdf"),
+    "cootad": ("COOTAD", "cootad-lexis-2026.pdf"),
     "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
     "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
     "lodc": ("DefensaConsumidor", "lodc-lexis-2022.pdf"),
+    "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
+    "cogep": ("COGEP", "cogep-lexis-bomberos-2025.pdf"),
+    "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
+    "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
-# Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados.
-max_gaps = {"ley-seguridad-social": 20}
+# Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
+# Tributario, el COGEP derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015).
+# En la Ley de Compañías, los Arts. 423 a 428 se derogaron sin dejar encabezados.
+# En el COOTAD, los Arts. 364 a 413 se derogaron sin dejar encabezados.
+max_gaps = {
+    "ley-seguridad-social": 20,
+    "codigo-tributario": 55,
+    "ley-companias": 7,
+    "cootad": 51,
+}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
@@ -125,6 +139,22 @@ for norm, file_name in current_files.items():
     if norm == "losep":
         current = re.sub(r"\bArt\. (118|133)\.(?=[A-Z])", r"Art. \1.- ", current)
         current = re.sub(r"\bArt\. \((?:…|\.\.\.)\)\.?\s?-", "Art. (...).-", current)
+    # La copia de Ediciones Legales de la LRTI escribe encabezados sin el
+    # guion ("Art. 64.Facturación", "Art 4.1.-", "Art. ... (1).-",
+    # "Art. (...) Residencia"). Se llevan a la forma "Art. N.-".
+    if norm == "lrti":
+        current = re.sub(r"\bArt (?=\d+(?:\.\d+)?\.)", "Art. ", current)
+        current = re.sub(r"\bArt\. (\d+\.\d+)-", r"Art. \1.-", current)
+        current = re.sub(
+            r"\bArt\.-? (?:\(\s*(?:…|\.\.\.)\s*\)|\.\.\. \(\d+\))",
+            "Art. (...)",
+            current,
+        )
+        current = re.sub(r"\bArt\. \(\.\.\.\)\s+\.-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\. \(\.\.\.\)(?!\.\s?-)\.?", "Art. (...).- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+(?:\.\d+)?)\.(?=\s?[A-ZÁÉÍÓÚÑ(])", r"Art. \1.- ", current
+        )
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
@@ -132,6 +162,9 @@ for norm, file_name in current_files.items():
     # 67.1. La presunción" con el numeral 1 pegado al encabezado.
     if norm == "codigo-civil":
         current = re.sub(r"\bArt\. (\d+)\.(?=Nota:|1\. [A-Z])", r"Art. \1.- ", current)
+    # La Ley de Compañías también escribe "Art. 276.Nota:" en los derogados.
+    if norm == "ley-companias":
+        current = re.sub(r"\bArt\. (\d+)\.(?=Nota:)", r"Art. \1.- ", current)
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.

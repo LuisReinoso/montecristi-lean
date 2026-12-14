@@ -47,6 +47,36 @@
     ]
   },
   {
+    "clave": "cootad",
+    "nombre": "Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD)",
+    "corto": "COOTAD",
+    "detalle": "Registro Oficial Suplemento 303, 19 de octubre de 2010, con sus reformas hasta el 23 de febrero de 2026",
+    "carpeta": "COOTAD",
+    "norma_citas": "cootad",
+    "prefijos": [
+      "COOTAD"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-cootad.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "codigo-tributario",
+    "nombre": "Código Tributario",
+    "corto": "Código Tributario",
+    "detalle": "Codificación 2005-009, Registro Oficial Suplemento 38, 14 de junio de 2005, con sus reformas",
+    "carpeta": "CodigoTributario",
+    "norma_citas": "codigo-tributario",
+    "prefijos": [
+      "CTRIB"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-tributario.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "logjcc",
     "nombre": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
     "corto": "LOGJCC",
@@ -118,6 +148,66 @@
     ],
     "total_articulos": null,
     "ledger": "data/cobertura-codigo-civil.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "ley-companias",
+    "nombre": "Ley de Compañías",
+    "corto": "Ley de Compañías",
+    "detalle": "Codificación, Registro Oficial 312, 5 de noviembre de 1999, con sus reformas hasta 2025",
+    "carpeta": "LeyCompanias",
+    "norma_citas": "ley-companias",
+    "prefijos": [
+      "LC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-ley-companias.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "cogep",
+    "nombre": "Código Orgánico General de Procesos",
+    "corto": "COGEP",
+    "detalle": "Registro Oficial Suplemento 506, 22 de mayo de 2015, con sus reformas hasta 2025",
+    "carpeta": "COGEP",
+    "norma_citas": "cogep",
+    "prefijos": [
+      "COGEP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-cogep.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "codigo-democracia",
+    "nombre": "Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador, Código de la Democracia",
+    "corto": "Código de la Democracia",
+    "detalle": "Registro Oficial Suplemento 578, 27 de abril de 2009, con sus reformas hasta el 24 de julio de 2025",
+    "carpeta": "CodigoDemocracia",
+    "norma_citas": "codigo-democracia",
+    "prefijos": [
+      "CD"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-democracia.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "lrti",
+    "nombre": "Ley de Régimen Tributario Interno",
+    "corto": "LRTI",
+    "detalle": "Codificación 2004-026, Registro Oficial Suplemento 463, 17 de noviembre de 2004, con sus reformas hasta el 19 de octubre de 2026",
+    "carpeta": "RegimenTributario",
+    "norma_citas": "lrti",
+    "prefijos": [
+      "LRTI"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lrti.csv",
     "tipo": "norma",
     "referencias": []
   },
