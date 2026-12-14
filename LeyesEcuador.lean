@@ -176,3 +176,13 @@ import LeyesEcuador.CodigoDemocracia.InfraccionesElectorales
 import LeyesEcuador.CodigoDemocracia.OrganosElectorales
 import LeyesEcuador.CodigoDemocracia.SufragioYPosesion
 import LeyesEcuador.CodigoDemocracia.RecursosYQuejas
+import LeyesEcuador.RegimenTributario.Iva
+import LeyesEcuador.RegimenTributario.RentaPersonas
+import LeyesEcuador.RegimenTributario.Exenciones
+import LeyesEcuador.RegimenTributario.Deducciones
+import LeyesEcuador.RegimenTributario.Ice
+import LeyesEcuador.RegimenTributario.RentaSociedades
+import LeyesEcuador.RegimenTributario.Rimpe
+import LeyesEcuador.RegimenTributario.RetencionesYMultas
+import LeyesEcuador.RegimenTributario.RentaSectorial
+import LeyesEcuador.RegimenTributario.ResidenciaYBeneficios

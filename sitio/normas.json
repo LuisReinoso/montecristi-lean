@@ -197,6 +197,21 @@
     "referencias": []
   },
   {
+    "clave": "lrti",
+    "nombre": "Ley de Régimen Tributario Interno",
+    "corto": "LRTI",
+    "detalle": "Codificación 2004-026, Registro Oficial Suplemento 463, 17 de noviembre de 2004, con sus reformas hasta el 19 de octubre de 2026",
+    "carpeta": "RegimenTributario",
+    "norma_citas": "lrti",
+    "prefijos": [
+      "LRTI"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lrti.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
