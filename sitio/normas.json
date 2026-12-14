@@ -47,6 +47,216 @@
     ]
   },
   {
+    "clave": "cootad",
+    "nombre": "Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD)",
+    "corto": "COOTAD",
+    "detalle": "Registro Oficial Suplemento 303, 19 de octubre de 2010, con sus reformas hasta el 23 de febrero de 2026",
+    "carpeta": "COOTAD",
+    "norma_citas": "cootad",
+    "prefijos": [
+      "COOTAD"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-cootad.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "codigo-tributario",
+    "nombre": "Código Tributario",
+    "corto": "Código Tributario",
+    "detalle": "Codificación 2005-009, Registro Oficial Suplemento 38, 14 de junio de 2005, con sus reformas",
+    "carpeta": "CodigoTributario",
+    "norma_citas": "codigo-tributario",
+    "prefijos": [
+      "CTRIB"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-tributario.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "logjcc",
+    "nombre": "Ley Orgánica de Garantías Jurisdiccionales y Control Constitucional",
+    "corto": "LOGJCC",
+    "detalle": "Registro Oficial Segundo Suplemento 52, 22 de octubre de 2009, con sus reformas hasta 2023",
+    "carpeta": "LOGJCC",
+    "norma_citas": "logjcc",
+    "prefijos": [
+      "LOGJCC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-logjcc.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "ley-seguridad-social",
+    "nombre": "Ley de Seguridad Social",
+    "corto": "Ley de Seguridad Social",
+    "detalle": "Ley 2001-55, Registro Oficial Suplemento 465, 30 de noviembre de 2001, con sus reformas hasta 2025",
+    "carpeta": "LeySeguridadSocial",
+    "norma_citas": "ley-seguridad-social",
+    "prefijos": [
+      "LSS"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-ley-seguridad-social.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "coip",
+    "nombre": "Código Orgánico Integral Penal",
+    "corto": "COIP",
+    "detalle": "Registro Oficial Suplemento 180, 10 de febrero de 2014, con sus reformas hasta el 2 de octubre de 2026",
+    "carpeta": "COIP",
+    "norma_citas": "coip",
+    "prefijos": [
+      "COIP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-coip.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "losep",
+    "nombre": "Ley Orgánica del Servicio Público",
+    "corto": "LOSEP",
+    "detalle": "Registro Oficial Segundo Suplemento 294, 6 de octubre de 2010, con sus reformas hasta 2026",
+    "carpeta": "LOSEP",
+    "norma_citas": "losep",
+    "prefijos": [
+      "LOSEP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-losep.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "codigo-civil",
+    "nombre": "Código Civil",
+    "corto": "Código Civil",
+    "detalle": "Codificación 2005-010, Registro Oficial Suplemento 46, 24 de junio de 2005, con sus reformas hasta 2025",
+    "carpeta": "CodigoCivil",
+    "norma_citas": "codigo-civil",
+    "prefijos": [
+      "CCIV"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-civil.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "ley-companias",
+    "nombre": "Ley de Compañías",
+    "corto": "Ley de Compañías",
+    "detalle": "Codificación, Registro Oficial 312, 5 de noviembre de 1999, con sus reformas hasta 2025",
+    "carpeta": "LeyCompanias",
+    "norma_citas": "ley-companias",
+    "prefijos": [
+      "LC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-ley-companias.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "cogep",
+    "nombre": "Código Orgánico General de Procesos",
+    "corto": "COGEP",
+    "detalle": "Registro Oficial Suplemento 506, 22 de mayo de 2015, con sus reformas hasta 2025",
+    "carpeta": "COGEP",
+    "norma_citas": "cogep",
+    "prefijos": [
+      "COGEP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-cogep.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "codigo-democracia",
+    "nombre": "Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador, Código de la Democracia",
+    "corto": "Código de la Democracia",
+    "detalle": "Registro Oficial Suplemento 578, 27 de abril de 2009, con sus reformas hasta el 24 de julio de 2025",
+    "carpeta": "CodigoDemocracia",
+    "norma_citas": "codigo-democracia",
+    "prefijos": [
+      "CD"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-codigo-democracia.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "lrti",
+    "nombre": "Ley de Régimen Tributario Interno",
+    "corto": "LRTI",
+    "detalle": "Codificación 2004-026, Registro Oficial Suplemento 463, 17 de noviembre de 2004, con sus reformas hasta el 19 de octubre de 2026",
+    "carpeta": "RegimenTributario",
+    "norma_citas": "lrti",
+    "prefijos": [
+      "LRTI"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lrti.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "lodc",
+    "nombre": "Ley Orgánica de Defensa del Consumidor",
+    "corto": "Defensa del Consumidor",
+    "detalle": "Ley 21, Registro Oficial Suplemento 116, 10 de julio de 2000, con sus reformas hasta el 11 de febrero de 2022",
+    "carpeta": "DefensaConsumidor",
+    "norma_citas": "lodc",
+    "prefijos": [
+      "LODC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lodc.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "comf",
+    "nombre": "Código Orgánico Monetario y Financiero, Libro I",
+    "corto": "Código Monetario",
+    "detalle": "Segundo Suplemento del Registro Oficial 332, 12 de septiembre de 2014, con sus reformas hasta el 13 de octubre de 2025",
+    "carpeta": "CodigoMonetario",
+    "norma_citas": "comf",
+    "prefijos": [
+      "COMF"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-comf.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "lopd",
+    "nombre": "Ley Orgánica de las Personas con Discapacidad",
+    "corto": "Personas con Discapacidad",
+    "detalle": "Cuarto Suplemento del Registro Oficial 73, 3 de julio de 2025",
+    "carpeta": "Discapacidades",
+    "norma_citas": "lopd",
+    "prefijos": [
+      "LOPD"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lopd.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

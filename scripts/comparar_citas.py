@@ -15,7 +15,7 @@
 #          La comparación es por palabras: se ignoran mayúsculas, puntuación,
 #          saltos de línea, guiones de corte de palabra, pies de página y las
 #          notas de reforma entre paréntesis.
-# Inputs:  LeyesEcuador/{Constitucion,CodigoTrabajo}/*.lean
+# Inputs:  LeyesEcuador/<carpeta>/*.lean de cada norma en `norms`
 #          data/raw/comparacion/*.pdf (pdftotext), data/texto/*.txt
 # Outputs: data/verificacion-citas.csv
 # ============================================================
@@ -45,11 +45,44 @@ text_dir = project_root / "data" / "texto"
 current_dir = project_root / "data" / "raw" / "comparacion"
 output_path = project_root / "data" / "verificacion-citas.csv"
 
-lean_dirs = {"Constitucion": "constitucion-2008", "CodigoTrabajo": "codigo-trabajo"}
-current_files = {
-    "constitucion-2008": "constitucion-lexis-2024.pdf",
-    "codigo-trabajo": "codigo-trabajo-lexis-2026.pdf",
+# Una entrada por norma: carpeta de sus módulos Lean y PDF del texto vigente
+# en data/raw/comparacion/. Para sumar una ley basta agregar su línea. Fuera
+# de la Constitución, los artículos se identifican como en el Código del
+# Trabajo ("47.1", "innumerado-tras-16-1").
+norms = {
+    "constitucion-2008": ("Constitucion", "constitucion-lexis-2024.pdf"),
+    "codigo-trabajo": ("CodigoTrabajo", "codigo-trabajo-lexis-2026.pdf"),
+    "codigo-tributario": ("CodigoTributario", "codigo-tributario-lexis-2025.pdf"),
+    "logjcc": ("LOGJCC", "logjcc-lexis-2023.pdf"),
+    "ley-seguridad-social": (
+        "LeySeguridadSocial",
+        "ley-seguridad-social-lexis-iess-2025.pdf",
+    ),
+    "coip": ("COIP", "coip-defensoria-2026.pdf"),
+    "cootad": ("COOTAD", "cootad-lexis-2026.pdf"),
+    "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
+    "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
+    "lodc": ("DefensaConsumidor", "lodc-lexis-2022.pdf"),
+    "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
+    "cogep": ("COGEP", "cogep-lexis-bomberos-2025.pdf"),
+    "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
+    "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
+    "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
+    "lopd": ("Discapacidades", "lopd-edicioneslegales-2025.pdf"),
 }
+# Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
+# Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
+# Tributario, el COGEP derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015).
+# En la Ley de Compañías, los Arts. 423 a 428 se derogaron sin dejar encabezados.
+# En el COOTAD, los Arts. 364 a 413 se derogaron sin dejar encabezados.
+max_gaps = {
+    "ley-seguridad-social": 20,
+    "codigo-tributario": 55,
+    "ley-companias": 7,
+    "cootad": 51,
+}
+lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
+current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
 
 def split_articles(text: str, strict: bool = False) -> dict[int, str]:
@@ -88,20 +121,52 @@ for norm, file_name in current_files.items():
         capture_output=True,
         check=True,
     ).stdout.decode("utf-8")
+    # Pie de Lexis: el nombre de la norma en mayúsculas y "Página N de M".
     current = re.sub(
-        r"(?:C[ÓO]DIGO DEL TRABAJO|CONSTITUCI[ÓO]N DE LA REP[ÚU]BLICA DEL ECUADOR)"
-        r"\s+P[áa]gina \d+ de \d+",
+        r"[A-ZÁÉÍÓÚÑ][A-ZÁÉÍÓÚÑ ,.-]{3,}\s+P[áa]gina \d+ de \d+",
         " ",
         current,
     )
+    # Pie de la copia de Lexis de la LOGJCC: solo "LEXIS S.A." en su línea.
+    current = re.sub(r"\n\s*LEXIS S\.A\.\s*\n", "\n", current)
     current = re.sub(
-        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+",
+        r"https://edicioneslegales\S*|Todos los derechos[^\n]*|P[áa]g\. \d+ de \d+"
+        r"|Piense en el medio ambiente\.[^\n]*",
         " ",
         current,
     )
+    # La LOSEP de Ediciones Legales escribe algunos encabezados sin guion
+    # ("Art. 118.Intransferibilidad"), sin punto ("Art. (...)- Directiva") o
+    # con el carácter "…" ("Art. (…).- Derecho de organización").
+    if norm == "losep":
+        current = re.sub(r"\bArt\. (118|133)\.(?=[A-Z])", r"Art. \1.- ", current)
+        current = re.sub(r"\bArt\. \((?:…|\.\.\.)\)\.?\s?-", "Art. (...).-", current)
+    # La copia de Ediciones Legales de la LRTI escribe encabezados sin el
+    # guion ("Art. 64.Facturación", "Art 4.1.-", "Art. ... (1).-",
+    # "Art. (...) Residencia"). Se llevan a la forma "Art. N.-".
+    if norm == "lrti":
+        current = re.sub(r"\bArt (?=\d+(?:\.\d+)?\.)", "Art. ", current)
+        current = re.sub(r"\bArt\. (\d+\.\d+)-", r"Art. \1.-", current)
+        current = re.sub(
+            r"\bArt\.-? (?:\(\s*(?:…|\.\.\.)\s*\)|\.\.\. \(\d+\))",
+            "Art. (...)",
+            current,
+        )
+        current = re.sub(r"\bArt\. \(\.\.\.\)\s+\.-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\. \(\.\.\.\)(?!\.\s?-)\.?", "Art. (...).- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+(?:\.\d+)?)\.(?=\s?[A-ZÁÉÍÓÚÑ(])", r"Art. \1.- ", current
+        )
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
+    # El Código Civil escribe "Art. 121.Nota:" en los derogados y "Art.
+    # 67.1. La presunción" con el numeral 1 pegado al encabezado.
+    if norm == "codigo-civil":
+        current = re.sub(r"\bArt\. (\d+)\.(?=Nota:|1\. [A-Z])", r"Art. \1.- ", current)
+    # La Ley de Compañías también escribe "Art. 276.Nota:" en los derogados.
+    if norm == "ley-companias":
+        current = re.sub(r"\bArt\. (\d+)\.(?=Nota:)", r"Art. \1.- ", current)
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.
@@ -111,14 +176,28 @@ for norm, file_name in current_files.items():
         current,
         flags=re.DOTALL,
     )
-    base = (text_dir / f"{norm}.txt").read_text(encoding="utf-8")
+    # En la copia del COIP algunos encabezados no llevan guion ("Art. 19.Clasificación",
+    # "Art. 270.1. Obstrucción").
+    if norm == "coip":
+        current = re.sub(
+            r"^(\f?)Art\. (\d+(?:\.\d+)?)\.\s?(?=[^\s\d-])",
+            r"\1Art. \2.- ",
+            current,
+            flags=re.MULTILINE,
+        )
+    # El texto original del Registro Oficial es opcional para una ley nueva.
+    base_path = text_dir / f"{norm}.txt"
+    base = base_path.read_text(encoding="utf-8") if base_path.exists() else ""
     sources[norm] = {
         "vigente": to_words(current),
         "original": to_words(base),
         "articulos": split_articles(current, strict=True)
         if norm == "constitucion-2008"
         else {
-            key: to_words(body) for key, body in split_labor_articles(current).items()
+            key: to_words(body)
+            for key, body in split_labor_articles(
+                current, max_gaps.get(norm, 5)
+            ).items()
         },
     }
 
@@ -145,7 +224,7 @@ for file_name, folder_norm, line, words, comment, header_text in quotes:
         folder_norm,
     )
 
-    labor = norm == "codigo-trabajo"
+    labor = norm != "constitucion-2008"
     claimed = (
         labor_claims(comment, header_text)
         if labor

@@ -4,9 +4,13 @@ Guía para agentes que trabajan en este repositorio (Lean 4, sin Mathlib).
 
 ## Alcance
 
-- Montecristi.lean empieza por la Constitución y sigue con el resto de leyes. Hoy se trabaja en dos
-  normas: la Constitución de 2008 (`LeyesEcuador/Constitucion/`) y el Código del Trabajo
-  (`LeyesEcuador/CodigoTrabajo/`). No ampliar COIP, COGEP ni COOTAD sin que el titular lo pida.
+- Montecristi.lean empieza por la Constitución y sigue con el resto de leyes. Las dos primeras
+  normas son la Constitución de 2008 (`LeyesEcuador/Constitucion/`) y el Código del Trabajo
+  (`LeyesEcuador/CodigoTrabajo/`). El 12 de diciembre de 2026 el titular pidió ampliar el trabajo a
+  otras leyes. Cada ley nueva tiene su carpeta en `LeyesEcuador/`, su ledger
+  `data/cobertura-<norma>.csv` con el formato del Código del Trabajo, una línea en `norms` de
+  `scripts/comparar_citas.py` y una entrada en `sitio/normas.json`. Su cobertura se comprueba con
+  `python scripts/cobertura_norma.py <norma>`.
 - Cada artículo tiene una fila en su ledger, que es la fuente de verdad del avance:
   - Constitución: `data/cobertura-constitucion.csv`, artículos 1 a 444, estado `formalizado`,
     `sin_regla` o `pendiente`.

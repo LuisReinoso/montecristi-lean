@@ -14,8 +14,9 @@ heading_pattern = re.compile(
 unnumbered_id = re.compile(r"\binnumerado-tras-\d+(?:\.\d+)?-\d+\b")
 
 
-def split_labor_articles(text: str) -> dict[str, str]:
-    """Conserva los identificadores del ledger y la tolerancia de cinco artículos."""
+def split_labor_articles(text: str, max_gap: int = 5) -> dict[str, str]:
+    """Conserva los identificadores del ledger y la tolerancia de cinco artículos
+    (o `max_gap`, si la norma tiene un título derogado sin encabezados)."""
     articles = {}
     current = "0"
     base = 0
@@ -26,7 +27,7 @@ def split_labor_articles(text: str) -> dict[str, str]:
         heading = match[1]
         if heading:
             number = int(heading.partition(".")[0])
-            if not base <= number <= base + 5:
+            if not base <= number <= base + max_gap:
                 # Una referencia de una nota no abre otro artículo.
                 continue
             current = heading
@@ -116,7 +117,7 @@ def verified_articles(modules: Path, report: Path, norm: str) -> set[tuple[str, 
         ):
             claimed = (
                 labor_claims(comment, header)
-                if norm == "codigo-trabajo"
+                if norm != "constitucion-2008"
                 else cited_articles(comment) or cited_articles(header)
             )
             for article in map(str, claimed):
