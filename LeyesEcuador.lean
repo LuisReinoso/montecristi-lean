@@ -136,3 +136,5 @@ import LeyesEcuador.DefensaConsumidor.ConsumidorInformacion
 import LeyesEcuador.DefensaConsumidor.ConsumidorGarantias
 import LeyesEcuador.DefensaConsumidor.ConsumidorContratos
 import LeyesEcuador.DefensaConsumidor.ConsumidorServiciosPublicos
+import LeyesEcuador.DefensaConsumidor.ConsumidorCredito
+import LeyesEcuador.DefensaConsumidor.ConsumidorLlamadas

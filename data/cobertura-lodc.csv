@@ -5,8 +5,8 @@ articulo,estado,archivo,nota
 4,sin_regla,,derechos del consumidor sin cifra ni condición computable
 5,sin_regla,,obligaciones del consumidor sin regla computable
 6,sin_regla,,prohibición general de publicidad engañosa o abusiva
-6.1,pendiente,,
-7,pendiente,,
+6.1,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorLlamadas.lean,oposición a recibir llamadas comerciales
+7,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorLlamadas.lean,numeral 5: comunicación comercial rechazada; los numerales 1 a 4 no tienen regla computable
 8,sin_regla,,"carga de justificar la publicidad, sin regla computable"
 9,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,precio final con impuestos y recargos
 10,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,"idioma, moneda y unidades"
@@ -46,15 +46,15 @@ articulo,estado,archivo,nota
 44,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorContratos.lean,"terminación anticipada con 15 días de aviso, sin multas"
 45,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorGarantias.lean,"devolución o cambio en 15 días de término, restitución en dinero (I-1305, I-1307)"
 46,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorInformacion.lean,"promociones, concursos y sorteos"
-47,pendiente,,
-48,pendiente,,
-49,pendiente,,
-50,pendiente,,
+47,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorCredito.lean,"información del crédito, interés sobre saldo, cobranza (I-1311)"
+48,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorCredito.lean,pago anticipado (I-1311)
+49,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorLlamadas.lean,"cobranza: una vez al día, 7h00 a 20h00, sin fines de semana (I-1312)"
+50,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorCredito.lean,precio con tarjeta igual al de contado
 51,sin_regla,,prohibición de especulación sin criterio computable
 52,sin_regla,,índices que elabora el INEC
 53,sin_regla,,controles de autoridades
 54,derogado,,"Derogado por la ley del R.O.-S. 555, 13-X-2011"
-55,pendiente,,
+55,formalizado,LeyesEcuador/DefensaConsumidor/ConsumidorCredito.lean LeyesEcuador/DefensaConsumidor/ConsumidorLlamadas.lean,numerales 8 y 9: redondeo de tiempos y llamadas comerciales (I-1312)
 56,sin_regla,,supletoriedad
 57,sin_regla,,advertencias sin contenido fijo en la ley
 58,sin_regla,,deber de retirar productos riesgosos; la multa está en el Art. 74
