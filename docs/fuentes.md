@@ -519,3 +519,34 @@ Notas:
   Equidad Tributaria, que le daba jerarquía de orgánica (ver I-301).
 - Las tablas de la base imponible de personas naturales (Art. 36) y otras cifras en dólares las
   actualiza cada año una resolución del SRI. Los módulos reciben esas cifras como parámetro.
+
+## Código Orgánico Monetario y Financiero, Libro I
+
+Segundo Suplemento del R.O. 332, 12-IX-2014.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Banco Central del Ecuador | 13-X-2025 | <https://www.bce.fin.ec/storage/BCE/normativa/Codigo-Organico-Monetario-Financiero-Libro-1.pdf> |
+
+El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo generó el
+28-X-2025.
+
+- El ledger cubre solo el Libro I (Arts. 1 a 520), el cuerpo principal del código. Los
+  Libros II (Ley de Mercado de Valores) y III (Ley General de Seguros) quedan fuera.
+- Reformas mayores incluidas: la Ley Orgánica Reformatoria al Código Orgánico Monetario y
+  Financiero para la Defensa de la Dolarización
+  (R.O.-S. 443, 3-V-2021), que reorganizó el Banco Central y la Junta, y la Ley Orgánica
+  Reformatoria del R.O.-6S. 142, 13-X-2025, que creó la Junta de Política y Regulación
+  Financiera y Monetaria de cinco miembros designados por la Asamblea.
+- La Ley Orgánica de Integridad Pública (R.O.-3S. 68, 26-VI-2025) derogó los Arts. 47.1 a 47.8 y
+  52, pero la Corte Constitucional la declaró inconstitucional por la forma (R.O. Edición
+  Constitucional 96, 3-X-2025). La ley del R.O.-6S. 142 los volvió a derogar.
+- Los Arts. 99.1 y 99.2 (activos virtuales) los agregó el Decreto Ley 477 (R.O.-5S. 700,
+  10-XII-2024), declarado inconstitucional con efecto retroactivo (R.O. Edición Constitucional 8,
+  27-III-2025). Lexis los deja sin texto; el ledger los marca derogados.
+- En diciembre de 2026 la Asamblea tramitaba otro proyecto de reforma del código (informe para
+  primer debate de junio de 2026). No se encontró una reforma publicada después del 13-X-2025.
+- En el texto vigente quedan nombres anteriores de la Junta ("Junta de Política y Regulación
+  Monetaria", "Junta de Política y Regulación Financiera"). La nota general de Lexis, con base en
+  el artículo 1, numeral 49 de la ley del R.O.-6S. 142, manda entenderlos como la Junta de
+  Política y Regulación Financiera y Monetaria.

@@ -2431,6 +2431,88 @@ UnionDeHecho.lean,43,codigo-civil,15,sí,no,1.0,223,223,sí,verificará que no s
 UnionDeHecho.lean,77,codigo-civil,23,sí,no,1.0,231,231,sí,en lo que concierne al cónyuge se aplicarán al conviviente que sobreviviere del mismo modo que los preceptos relacionado
 UnionDeHecho.lean,95,codigo-civil,19,sí,no,1.0,233,233,sí,el hijo que nace después de expirados los ciento ochenta días subsiguientes al matrimonio se reputa concebido en él
 UnionDeHecho.lean,96,codigo-civil,21,sí,no,1.0,233,233,sí,esta presunción se extenderá al conviviente en los casos de unión de hecho que reúna los requisitos previstos en este có
+ConsumidorContratos.lean,23,lodc,20,sí,no,1.0,41,41,sí,el contrato de adhesión deberá estar redactado con caracteres legibles no menores a un tamaño de fuente de diez puntos
+ConsumidorContratos.lean,27,lodc,46,sí,no,1.0,41,41,sí,los proveedores o prestadores del bien o servicio en el término de tres 3 días deberán remitir al usuario o cliente por
+ConsumidorContratos.lean,34,lodc,14,sí,no,1.0,41,41,sí,caso contrario se podrá dar por terminado unilateralmente por parte del consumidor o usuario
+ConsumidorContratos.lean,40,lodc,36,sí,no,1.0,41,41,sí,la obligación de entregar mediante correo electrónico a quienes lo tengan o personalmente al consumidor o usuario el con
+ConsumidorContratos.lean,48,lodc,23,sí,no,1.0,41,41,sí,cuando un contrato tenga renovación automática será notificada con quince 15 días de anticipación a los medios de contac
+ConsumidorContratos.lean,78,lodc,37,sí,no,1.0,41,41,sí,no se podrá obligar al consumidor a dar por terminado un contrato de manera presencial o por un canal proveedor o interm
+ConsumidorContratos.lean,102,lodc,19,sí,no,1.0,42,42,sí,deberán estar escritos en idioma castellano salvo aquellas palabras de otro idioma que el uso haya incorporado al léxico
+ConsumidorContratos.lean,104,lodc,15,sí,no,1.0,42,42,sí,las cláusulas que no cumplan con dichos requisitos no producirán efecto alguno respecto del consumidor
+ConsumidorContratos.lean,115,lodc,25,sí,no,1.0,42,42,sí,en los contratos impresos o formularios prevalecerán las cláusulas que se agreguen por sobre las del formulario siempre
+ConsumidorContratos.lean,148,lodc,16,sí,no,1.0,43,43,sí,son nulas de pleno derecho y no producirán efecto alguno las cláusulas o estipulaciones contractuales que
+ConsumidorContratos.lean,149,lodc,19,sí,no,1.0,43,43,sí,impongan la utilización obligatoria de un arbitraje o mediación salvo que el consumidor manifieste de manera expresa su
+ConsumidorContratos.lean,151,lodc,34,sí,no,1.0,43,43,sí,autoricen exclusivamente al proveedor a resolver unilateralmente el contrato suspender su ejecución o revocar cualquier
+ConsumidorContratos.lean,165,lodc,14,sí,no,1.0,41 42 43 44,43,sí,permitan al proveedor la variación unilateral del precio o de cualquier condición del contrato
+ConsumidorContratos.lean,182,lodc,30,sí,no,1.0,44,44,sí,el consumidor podrá dar por terminado unilateralmente el contrato en cualquier tiempo previa notificación por escrito co
+ConsumidorContratos.lean,189,lodc,44,sí,no,1.0,44,44,sí,el consumidor mantendrá la obligación de cancelar los saldos pendientes únicamente por servicios efectivamente prestados
+ConsumidorContratos.lean,193,lodc,27,sí,no,1.0,44,44,sí,no se podrá incluir cláusulas ni disposición alguna que impongan al consumidor multas sanciones o recargos de ninguna na
+ConsumidorCredito.lean,40,lodc,64,sí,no,1.0,47,47,sí,1 el precio al contado del bien o servicio materia de la transacción 2 el monto total correspondiente a intereses la tas
+ConsumidorCredito.lean,37,lodc,10,sí,no,1.0,47,47,sí,estará obligado a informarle en forma previa clara y precisa
+ConsumidorCredito.lean,59,lodc,29,sí,no,1.0,47,47,sí,se prohíbe el establecimiento y cobro de intereses sobre intereses el cálculo de los intereses en las compras a crédito
+ConsumidorCredito.lean,107,lodc,37,sí,no,1.0,48,48,sí,el consumidor siempre tendrá derecho a pagar anticipadamente la totalidad de lo adeudado o a realizar pre pagos parciale
+ConsumidorCredito.lean,135,lodc,36,sí,no,1.0,47,47,sí,los cargos por el servicio financiero de cobranza extrajudicial se aplicarán a los créditos que se encuentren vencidos q
+ConsumidorCredito.lean,138,lodc,12,sí,no,1.0,47,47,sí,se aplicarán exclusivamente cuando se hayan realizado gestiones de cobro debidamente documentadas
+ConsumidorCredito.lean,145,lodc,23,sí,no,1.0,47,47,sí,en el caso de la gestión preventiva de recuperación de cartera realizada antes de la fecha de vencimiento no se cobrará
+ConsumidorCredito.lean,151,lodc,27,sí,no,1.0,47,47,sí,los gastos de cobranzas se aplicarán únicamente sobre la cuota vencida más antigua en caso de existir más de cuota venci
+ConsumidorCredito.lean,160,lodc,21,sí,no,1.0,47,47,sí,los cargos por gestión de cobranza extrajudicial no se sumarán a la deuda pendiente ni se aplicarán costos financieros s
+ConsumidorCredito.lean,168,lodc,37,sí,no,1.0,47,47,sí,las tarifas por la cobranza judicial o extrajudicial no podrán superar anualmente el porcentaje determinado por la junta
+ConsumidorCredito.lean,179,lodc,16,sí,no,1.0,50,50,sí,el precio para el pago con tarjeta de crédito será el mismo precio que al contado
+ConsumidorCredito.lean,180,lodc,53,sí,no,1.0,50,50,sí,toda oferta promoción rebaja o descuento exigible respecto a la modalidad de pago al contado será también exigible por e
+ConsumidorCredito.lean,204,lodc,15,sí,no,1.0,55,55,sí,constituyen prácticas abusivas de mercado y están absolutamente prohibidas al proveedor entre otras las siguientes
+ConsumidorCredito.lean,206,lodc,24,sí,no,1.0,55,55,sí,el redondeo de tiempos para efectivizar el cobro de intereses multas u otras sanciones económicas en tarjetas de crédito
+ConsumidorGarantias.lean,24,lodc,45,sí,no,1.0,22,22,sí,el consumidor tendrá derecho dentro de los noventa días contados a partir de la recepción del bien a que se le repare si
+ConsumidorGarantias.lean,27,lodc,14,sí,no,1.0,22,22,sí,si se hubiere otorgado garantía por un plazo mayor se estará a este último
+ConsumidorGarantias.lean,63,lodc,38,sí,no,1.0,24,24,sí,se entenderá implícita la obligación de cargo del prestador del servicio de emplear en tal reparación componentes o repu
+ConsumidorGarantias.lean,70,lodc,14,sí,no,1.0,24,24,sí,a sustituir sin cargo adicional alguno los componentes o repuestos de que se trate
+ConsumidorGarantias.lean,78,lodc,32,sí,no,1.0,26,26,sí,tratándose de su reposición esta se podrá efectuar respecto de una unidad parte pieza o módulo siempre que sea por otra
+ConsumidorGarantias.lean,86,lodc,33,sí,no,1.0,31,31,sí,las acciones civiles que contempla esta ley prescribirán en el plazo de doce meses contados a partir de la fecha en que
+ConsumidorGarantias.lean,88,lodc,17,sí,no,1.0,31,31,sí,si se hubiese otorgado garantía por un plazo mayor se estará a éste para efectos de prescripción
+ConsumidorGarantias.lean,115,lodc,49,sí,no,1.0,45,45,sí,gozará del derecho de devolución o cambio el mismo que deberá ser ejercido dentro del término de quince 15 días posterio
+ConsumidorGarantias.lean,132,lodc,14,sí,no,1.0,45,45,sí,no se entregará notas de crédito bienes o servicios compensatorios por el valor pagado
+ConsumidorGarantias.lean,158,lodc,34,sí,no,1.0,71,71,sí,a la reparación gratuita del bien y cuando no sea posible a su reposición o a la devolución de la cantidad pagada en un
+ConsumidorGarantias.lean,172,lodc,32,sí,no,1.0,71,71,sí,cuando considerados los límites de tolerancia permitidos el contenido neto de un producto resulte inferior al que debier
+ConsumidorInformacion.lean,16,lodc,6,sí,no,1.0,9 17,17,sí,veraz suficiente clara completa y oportuna
+ConsumidorInformacion.lean,50,lodc,36,sí,no,1.0,9,9,sí,toda información relacionada al valor de los bienes y servicios deberá incluir además del precio total los montos adicio
+ConsumidorInformacion.lean,76,lodc,42,sí,no,1.0,10,10,sí,se expresarán en idioma castellano en moneda de curso legal y en las unidades de medida de aplicación general en el país
+ConsumidorInformacion.lean,95,lodc,30,sí,no,1.0,11,11,sí,los productos de naturaleza durable tales como vehículos artefactos eléctricos mecánicos electrodomésticos y electrónico
+ConsumidorInformacion.lean,119,lodc,26,sí,no,1.0,11,11,sí,sólo podrán emplearse cuando indiquen claramente en que consiste tal garantía así como las condiciones forma plazo y lug
+ConsumidorInformacion.lean,121,lodc,22,sí,no,1.0,11,11,sí,toda garantía deberá individualizar a la persona natural o jurídica que la otorga así como los establecimientos y condic
+ConsumidorInformacion.lean,138,lodc,16,sí,no,1.0,12,12,sí,tales circunstancias deberán indicarse de manera visible clara y precisa en los anuncios facturas o comprobantes
+ConsumidorInformacion.lean,149,lodc,14,sí,no,1.0,13,13,sí,se advertirá de tal hecho en la etiqueta del producto en letras debidamente resaltadas
+ConsumidorInformacion.lean,180,lodc,68,sí,no,1.0,14,14,sí,a nombre del producto b marca comercial c identificación del lote d razón social de la empresa e contenido neto f número
+ConsumidorInformacion.lean,201,lodc,78,sí,no,1.0,15,15,sí,a nombre del producto genérico o de marca b marca comercial c identificación del lote d razón social de la empresa e con
+ConsumidorInformacion.lean,256,lodc,23,sí,no,1.0,16,16,sí,cuando se trate de bienes de naturaleza durable se deberá informar sobre la seguridad de uso instrucciones sobre un adec
+ConsumidorInformacion.lean,276,lodc,31,sí,no,1.0,21,21,sí,deberá extenderse un comprobante adicional firmado por las partes en el que constará el lugar y la fecha en la que se lo
+ConsumidorInformacion.lean,278,lodc,53,sí,no,1.0,21,21,sí,el comprobante adicional deberá detallar además los componentes y materiales que se empleen con motivo de la prestación
+ConsumidorInformacion.lean,310,lodc,40,sí,no,1.0,46,46,sí,toda promoción u oferta especial deberá señalar además del tiempo de duración de la misma el precio anterior del bien o
+ConsumidorInformacion.lean,334,lodc,24,sí,no,1.0,46,46,sí,el anunciante deberá informar al público sobre el monto o número de premios de aquellos el plazo y el lugar donde se pod
+ConsumidorLlamadas.lean,31,lodc,22,sí,no,1.0,6.1 7,6.1,sí,el proveedor en llamadas telefónicas comerciales permitirá al consumidor dejar constancia de su oposición a seguir recib
+ConsumidorLlamadas.lean,34,lodc,21,sí,no,1.0,6.1 7,7,sí,proporcionar información o comunicación comercial vía telefónica mediante mensajes o correo electrónico luego de haber s
+ConsumidorLlamadas.lean,68,lodc,41,sí,no,1.0,49,49,sí,no podrán hacerlo más de una vez al día mediante el mismo mecanismo ni en un horario previo a las 7h00 o posterior a las
+ConsumidorLlamadas.lean,71,lodc,14,sí,no,1.0,49,49,sí,la comunicación con objeto de cobro a personas distintas al deudor codeudor o garantes
+ConsumidorLlamadas.lean,120,lodc,66,sí,no,1.0,55,55,sí,realizar llamadas telefónicas visitas en persona al domicilio del consumidor proposiciones u ofertas no solicitadas vía
+ConsumidorLlamadas.lean,126,lodc,27,sí,no,1.0,55,55,sí,toda llamada telefónica deberá proceder de un número identificable requiriéndose en todos los casos la autorización expr
+ConsumidorLlamadas.lean,129,lodc,31,sí,no,1.0,55,55,sí,cuando se trate de temas relacionados a la prevención de fraude o validación de datos en servicios solicitados o contrat
+ConsumidorPrincipios.lean,31,lodc,18,sí,no,1.0,1 425,1,sí,sus normas por tratarse de una ley de carácter orgánico prevalecerán sobre las disposiciones contenidas en leyes ordinar
+ConsumidorPrincipios.lean,54,lodc,20,sí,no,1.0,1 326.3,1,sí,en caso de duda en la interpretación de esta ley se la aplicará en el sentido más favorable al consumidor
+ConsumidorServiciosPublicos.lean,26,lodc,19,sí,no,1.0,33 369,33,sí,en caso de seguros de vida su monto nunca podrá ser menor al establecido en el código del trabajo
+ConsumidorServiciosPublicos.lean,59,lodc,23,sí,no,1.0,34,34,sí,en lo referente a reintegros y devoluciones los mismos criterios que se utilicen para los recargos por mora en el pago d
+ConsumidorServiciosPublicos.lean,77,lodc,18,sí,no,1.0,37,37,sí,las facturas deberán ser entregadas al usuario con no menos de diez días de anticipación a su vencimiento
+ConsumidorServiciosPublicos.lean,83,lodc,26,sí,no,1.0,38,38,sí,éste deberá reintegrar los valores cobrados por servicios no prestados dentro del plazo de 30 días contados desde la fec
+ConsumidorServiciosPublicos.lean,88,lodc,36,sí,no,1.0,78,78,sí,no podrá efectuar cobro alguno por el mismo durante el tiempo en que se encuentre interrumpido y en todo caso estará obl
+ConsumidorServiciosPublicos.lean,122,lodc,17,sí,no,1.0,39,39,sí,podrá cancelar únicamente un valor equivalente al promedio del consumo mensual de los 6 meses inmediatamente anteriores
+ConsumidorServiciosPublicos.lean,132,lodc,28,sí,no,1.0,39,39,sí,debe presentar hasta dentro de los 10 días posteriores al vencimiento de la factura o planilla las correspondientes al p
+ConsumidorServiciosPublicos.lean,135,lodc,15,sí,no,1.0,39,39,sí,el plazo anotado comenzará a correr desde la fecha en que se entreguen las copias
+ConsumidorServiciosPublicos.lean,147,lodc,44,sí,no,1.0,39,39,sí,la empresa proveedora del servicio dispondrá de un plazo de treinta días a partir del reclamo del usuario para acreditar
+ConsumidorServiciosPublicos.lean,156,lodc,30,sí,no,1.0,39,39,sí,excede del valor real de consumo la empresa otorgará un crédito idéntico a dicho exceso a favor del consumidor el mismo
+ConsumidorServiciosPublicos.lean,181,lodc,20,sí,no,1.0,40,40,sí,deberá constar exclusivamente el valor del consumo respectivo más los recargos legales pertinentes y cobros adicionales
+ConsumidorServiciosPublicos.lean,184,lodc,13,sí,no,1.0,40,40,sí,quedando prohibido el traslado de dichas pérdidas a las planillas de los consumidores
+ConsumidorServiciosPublicos.lean,190,lodc,11,sí,no,1.0,40,40,sí,queda prohibido incluir en dichas planillas rubros adicionales a los señalados
+ConsumidorServiciosPublicos.lean,208,lodc,31,sí,no,1.0,40,40,sí,queda prohibido el planillaje en base de sistemas diferentes a la medición directa tales como valores presuntivos o esti
+ConsumidorServiciosPublicos.lean,216,lodc,16,sí,no,1.0,39 40,40,sí,podrá ser emitida por un valor equivalente al promedio mensual de los 6 períodos inmediatamente anteriores
+ConsumidorServiciosPublicos.lean,231,lodc,27,sí,no,1.0,91,91,sí,bajo ningún concepto podrán aplicar mecanismos de redondeo de tarifas la facturación se hará por el tiempo real de uso e
+ConsumidorServiciosPublicos.lean,256,lodc,31,sí,no,1.0,93,93,sí,cuando fuere procedente el cobro de intereses por mora en el pago atrasado de facturas y planillas de servicios el consu
 CompaniasAdministracionYControl.lean,21,ley-companias,22,sí,no,1.0,13,13,sí,inscribirá su nombramiento con la razón de su aceptación en el registro mercantil dentro de los treinta días posteriores
 CompaniasAdministracionYControl.lean,27,ley-companias,33,sí,no,1.0,13,13,sí,con excepción de lo que se refiere a las compañías en nombre colectivo y en comandita simple no podrá exceder de cinco a
 CompaniasAdministracionYControl.lean,38,ley-companias,28,sí,no,1.0,14 457,14,sí,con multa de diez a doscientos sucres por cada día de retardo sin que la multa pueda exceder del monto fijado en el art
@@ -3252,3 +3334,129 @@ Rimpe.lean,145,lrti,22,sí,no,1.0,97.9,97.9,sí,efectuadas por negocios populare
 Rimpe.lean,161,lrti,22,sí,no,1.0,97.10,97.10,sí,no estarán sujetos a retención en la fuente del impuesto a la renta los pagos efectuados a contribuyentes categorizados
 Rimpe.lean,163,lrti,12,sí,no,1.0,97.10,63 97.10,sí,en los porcentajes que mediante resolución establezca el servicio de rentas internas
 Rimpe.lean,170,lrti,13,sí,no,1.0,97.10,97.10,sí,el valor de dichas retenciones constituirá crédito tributario para el pago del impuesto
+ComfBancoCentral.lean,21,comf,24,sí,no,1.0,29,29,sí,el capital autorizado y pagado del banco central del ecuador no será inferior a cien millones de dólares de los estados
+ComfBancoCentral.lean,28,comf,6,sí,no,1.0,29,29,sí,se prohibe reducir el capital autorizado
+ComfBancoCentral.lean,39,comf,15,sí,no,1.0,29,29,sí,en el plazo de treinta días posteriores a la recepción del informe emitirá su pronunciamiento
+ComfBancoCentral.lean,45,comf,20,sí,no,1.0,29,29,sí,dentro de un plazo no mayor a sesenta días el monto necesario en efectivo o en instrumentos negociables de deuda
+ComfBancoCentral.lean,49,comf,16,sí,no,1.0,29,29,sí,subsanar el déficit con el objeto de mantener el capital autorizado previsto en el presente artículo
+ComfBancoCentral.lean,70,comf,7,sí,no,1.0,30.1,30.1,sí,no será menor al treinta por ciento
+ComfBancoCentral.lean,74,comf,19,sí,no,1.0,30.1,30.1,sí,hasta que esta sea igual al quinientos por ciento del capital autorizado y pagado del banco central del ecuador
+ComfBancoCentral.lean,88,comf,12,sí,no,1.0,30.1,30.1,sí,el banco central del ecuador destinará las utilidades conforme el siguiente orden
+ComfBancoCentral.lean,99,comf,19,sí,no,1.0,30.1,30.1,sí,no podrá hacerse ninguna otra distribución de utilidades del banco central del ecuador a los referidos en este artículo
+ComfBancoCentral.lean,143,comf,34,sí,no,1.0,31,31,sí,dentro de los tres meses posteriores al cierre de su ejercicio fiscal el banco central del ecuador presentará al ente re
+ComfBancoCentral.lean,149,comf,29,sí,no,1.0,31,31,sí,dentro del plazo de treinta 30 días desde la certificación de los estados financieros anuales por la auditoría externa e
+ComfBancoCentral.lean,155,comf,27,sí,no,1.0,31,31,sí,el banco central del ecuador deberá publicar los estados financieros mensuales dentro del término de quince 15 días post
+ComfBancoCentral.lean,163,comf,22,sí,no,1.0,34,34,sí,hasta noviembre de cada año la junta de política y regulación financiera y monetaria aprobará el presupuesto anual del s
+ComfBancoCentral.lean,168,comf,14,sí,no,1.0,34,34,sí,hasta quince 15 días antes de la fecha límite para la aprobación del presupuesto
+ComfBancoCentral.lean,189,comf,12,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con las reservas internacionales
+ComfBancoCentral.lean,194,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con el monto remanente de las reservas internacionales una vez cubiertos los p
+ComfBancoCentral.lean,200,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con los activos de la reserva internacional una vez que se haya cubierto plena
+ComfBancoCentral.lean,206,comf,17,sí,no,1.0,33,33,sí,una vez cubierto el tercer sistema su remanente se adicionará a los activos que cubren este sistema
+ComfBancoCentral.lean,229,comf,30,sí,no,1.0,128,128,sí,las operaciones de redescuento se podrán realizar cuando se haya cumplido la regla de respaldo y únicamente con la liqui
+ComfBancoCentral.lean,278,comf,14,sí,no,1.0,56,56,sí,el banco central del ecuador no proporcionará financiamiento directo ni indirecto al gobierno central
+ComfBancoCentral.lean,279,comf,19,sí,no,1.0,56,56,sí,se exceptúa de éstas prohibiciones a las operaciones contingentes necesarias para la actividad de comercio exterior del
+ComfBancoCentral.lean,281,comf,32,sí,no,1.0,56,56,sí,el banco central del ecuador no comprará valores emitidos por el estado por ninguna entidad estatal del sector público s
+ComfGobierno.lean,27,comf,21,sí,no,1.0,13,13,sí,la junta de política y regulación financiera y monetaria estará conformada por cinco miembros que ejercerán sus funcione
+ComfGobierno.lean,31,comf,9,sí,no,1.0,13,13,sí,durarán en su cargo un período de cuatro años
+ComfGobierno.lean,35,comf,9,sí,no,1.0,13,13,sí,los miembros podrán ser reelegidos por una sola vez
+ComfGobierno.lean,39,comf,42,sí,no,1.0,13,13,sí,la asamblea nacional en un término no mayor a quince días a partir de la recepción del listado de candidatos deberá pron
+ComfGobierno.lean,60,comf,25,sí,no,1.0,13,13,sí,en caso de renuncia deberán permanecer en el cargo por el plazo de un mes o hasta que sean legalmente reemplazados lo qu
+ComfGobierno.lean,72,comf,20,sí,no,1.0,13,13,sí,los nuevos miembros durarán en sus funciones el tiempo que resta para completar el período del miembro a quien reemplaza
+ComfGobierno.lean,85,comf,9,sí,no,1.0,13,13,sí,para un periodo de dos años pudiendo ser reelegidos
+ComfGobierno.lean,95,comf,22,sí,no,1.0,14,14,sí,tener experiencia profesional de por lo menos diez años en funciones de dirección o administración en el ámbito monetari
+ComfGobierno.lean,97,comf,24,sí,no,1.0,14,14,sí,hasta cuatro años de los diez exigidos de la experiencia profesional solicitada pueden acreditarse con el ejercicio de l
+ComfGobierno.lean,115,comf,14,sí,no,1.0,14,14,sí,no estar afiliado a movimiento o partido político alguno en los últimos doce meses
+ComfGobierno.lean,122,comf,23,sí,no,1.0,14,14,sí,en un porcentaje igual o mayor al 6 o un monto nominal equivalente a 25 salarios básicos unificados del capital suscrito
+ComfGobierno.lean,137,comf,11,sí,no,1.0,14,14,sí,en los veinticuatro meses anteriores a la designación miembro del directorio
+ComfGobierno.lean,144,comf,9,sí,no,1.0,14,14,sí,declaración de no adeudar más de dos pensiones alimenticias
+ComfGobierno.lean,187,comf,31,sí,no,1.0,15,15,sí,la asamblea nacional a petición del presidente de la república o a solicitud de una tercera parte de sus miembros podrá
+ComfGobierno.lean,202,comf,18,sí,no,1.0,15,15,sí,no asistir sin justificación alguna a tres sesiones consecutivas o a cinco sesiones dentro del mismo ejercicio económico
+ComfGobierno.lean,219,comf,16,sí,no,1.0,22,22,sí,el quórum requerido para la instalación de la junta es de tres de los cinco miembros
+ComfGobierno.lean,223,comf,25,sí,no,1.0,22,22,sí,las resoluciones de la junta de política y regulación financiera y monetaria se tomarán con el voto afirmativo de al men
+ComfGobierno.lean,228,comf,28,sí,no,1.0,22,22,sí,los votos de los miembros de la junta de política y regulación financiera y monetaria se expresarán en forma afirmativa
+ComfGobierno.lean,263,comf,17,sí,no,1.0,22,22,sí,cuando lo convoque su presidente de oficio o a pedido de al menos tres de sus miembros
+ComfGobierno.lean,268,comf,20,sí,no,1.0,25.1,25.1,sí,por iniciativa propia o a solicitud de tres o más de sus miembros o del gerente general del banco central
+ComfGobierno.lean,282,comf,28,sí,no,1.0,50,50,sí,el gerente general será designado por la junta de política y regulación monetaria a propuesta de su presidente para un p
+ComfGobierno.lean,292,comf,16,sí,no,1.0,50,50,sí,deberá cumplir los mismos requisitos que para miembros de la junta de política y regulación monetaria
+ComfGobierno.lean,299,comf,11,sí,no,1.0,68,68,sí,experiencia profesional de por lo menos diez años en áreas relacionadas
+ComfGobierno.lean,306,comf,8,sí,no,1.0,83,83,sí,tendrá un directorio integrado por tres miembros plenos
+ComfGobierno.lean,309,comf,14,sí,no,1.0,86,86,sí,el quórum requerido para la instalación del directorio es con la totalidad sus miembros
+ComfGobierno.lean,315,comf,9,sí,no,1.0,86,86,sí,las decisiones del directorio se tomarán por mayoría simple
+ComfGobierno.lean,334,comf,11,sí,no,1.0,88,88 374 377,sí,experiencia profesional en áreas relacionadas de por lo menos cinco años
+ComfGobierno.lean,349,comf,29,sí,no,1.0,409,409,sí,cada una de las entidades financieras privadas tendrá un directorio conformado por un número impar de miembros con un mí
+ComfGobierno.lean,359,comf,18,sí,no,1.0,409,409,sí,elegidos por un período de hasta dos años por la junta general de accionistas pudiendo ser reelegidos indefinidamente
+ComfGobierno.lean,364,comf,29,sí,no,1.0,409,409,sí,la entidad financiera privada notificará al organismo de control la designación de directores representantes legales y a
+ComfLimitesCredito.lean,40,comf,16,sí,no,1.0,211,211,sí,se exceptúan de los límites determinados en el artículo precedente de este código las siguientes operaciones
+ComfLimitesCredito.lean,50,comf,45,sí,no,1.0,210,210,sí,por una suma que exceda en conjunto el 10 del patrimonio técnico de la entidad este límite se elevará al 20 si lo que ex
+ComfLimitesCredito.lean,54,comf,16,sí,no,1.0,210,210,sí,en ningún caso la garantía adecuada podrá tener un valor inferior al valor total del exceso
+ComfLimitesCredito.lean,85,comf,31,sí,no,1.0,210,210,sí,del doscientos por ciento 200 del patrimonio del sujeto de crédito salvo que existiesen garantías adecuadas que cubran e
+ComfLimitesCredito.lean,88,comf,13,sí,no,1.0,210,210,sí,con títulos emitidos por el estado ecuatoriano y el banco central del ecuador
+ComfLimitesCredito.lean,125,comf,24,sí,no,1.0,212,212,sí,cuando se trate de un grupo financiero los porcentajes previstos en el artículo 210 se computarán sobre el patrimonio té
+ComfLimitesCredito.lean,137,comf,17,sí,no,1.0,213,213,sí,sean accionistas directa o indirectamente en el 20 o más del capital de una misma persona jurídica
+ComfLimitesCredito.lean,162,comf,19,sí,no,1.0,215,215,sí,que no podrán superar el equivalente a veinticinco fracciones básicas exentas del impuesto a la renta por cada persona
+ComfLimitesCredito.lean,177,comf,22,sí,no,1.0,216,216,sí,los cónyuges los convivientes o los parientes dentro del segundo grado de consanguinidad y los parientes hasta el primer
+ComfLimitesCredito.lean,185,comf,17,sí,no,1.0,216,216,sí,los parientes en tercer y cuarto grado de consanguinidad y los parientes del segundo grado de afinidad
+ComfLimitesCredito.lean,210,comf,21,sí,no,1.0,216,216,sí,las personas naturales o jurídicas que posean directa o indirectamente el 1 del capital suscrito y pagado de la entidad
+ComfLimitesCredito.lean,216,comf,8,sí,no,1.0,216,216,sí,más del 3 del capital de dichas sociedades
+ComfLimitesCredito.lean,218,comf,12,sí,no,1.0,216,216,sí,posean acciones por un 3 o más del capital de dichas sociedades
+ComfLimitesCredito.lean,222,comf,21,sí,no,1.0,216,216,sí,para las entidades del sector financiero popular y solidario solo existirá vinculación en los numerales 3 y 7 del presen
+ComfLimitesCredito.lean,252,comf,53,sí,no,1.0,450,450,sí,el cupo de crédito para las cooperativas de ahorro y crédito del segmento 1 en el caso de grupos no podrá ser superior a
+ComfLimitesCredito.lean,269,comf,20,sí,no,1.0,341,341,sí,no podrá exceder del 30 de sus activos ni del equivalente al 100 del patrimonio técnico de esa entidad financiera
+ComfSanciones.lean,25,comf,10,sí,no,1.0,260,260,sí,las infracciones se califican como muy graves graves y leves
+ComfSanciones.lean,40,comf,6,sí,no,1.0,261 262,261 262 innumerado-tras-520-7,sí,en el plazo de un año
+ComfSanciones.lean,41,comf,14,sí,no,1.0,261 262,261,sí,la comisión reiterada de la misma infracción grave en el plazo de un año
+ComfSanciones.lean,42,comf,14,sí,no,1.0,261 262,262,sí,el cometimiento reiterado de la misma infracción leve en el plazo de un año
+ComfSanciones.lean,68,comf,17,sí,no,1.0,264,264,sí,por infracciones muy graves una multa de hasta 0 01 de los activos de la entidad infractora
+ComfSanciones.lean,69,comf,15,sí,no,1.0,264,264,sí,por infracciones graves multas de hasta 0 005 de los activos de la entidad infractora
+ComfSanciones.lean,70,comf,15,sí,no,1.0,264,264,sí,por infracciones leves multas de hasta 0 001 de los activos de la entidad infractora
+ComfSanciones.lean,79,comf,29,sí,no,1.0,264,264,sí,en ningún caso una sanción pecuniaria para una entidad financiera infractora pública privada o popular y solidaria perte
+ComfSanciones.lean,82,comf,26,sí,no,1.0,264,264,sí,respecto de los otros segmentos de las entidades del sector financiero popular y solidario la sanción pecuniaria no podr
+ComfSanciones.lean,117,comf,10,sí,no,1.0,264,264,sí,la suspensión de los administradores hasta por noventa 90 días
+ComfSanciones.lean,123,comf,39,sí,no,1.0,265,114 265,sí,si un mismo hecho fuere constitutivo de dos o más infracciones administrativas se tomará en consideración la más grave s
+ComfSanciones.lean,144,comf,11,sí,no,1.0,263.1,263.1,sí,en el término de hasta diez 10 días desde su identificación
+ComfSanciones.lean,145,comf,6,sí,no,1.0,263.1,158.1 263.1,sí,el término de diez 10 días
+ComfSanciones.lean,145,comf,8,sí,no,1.0,263.1,263.1,sí,por el término de cinco 5 días adicionales
+ComfSanciones.lean,146,comf,7,sí,no,1.0,263.1,263.1,sí,dentro del término de veinte 20 días
+ComfSanciones.lean,147,comf,7,sí,no,1.0,263.1,263.1,sí,por el término quince 15 días adicionales
+ComfSanciones.lean,148,comf,7,sí,no,1.0,263.1,158.1 263.1,sí,en el término de diez 10 días
+ComfSanciones.lean,148,comf,13,sí,no,1.0,263.1,263.1,sí,en el término de tres 3 días desde la fecha de su expedición
+ComfSanciones.lean,162,comf,30,sí,no,1.0,111,111,sí,las infracciones contenidas en los numerales 1 2 y 3 serán consideradas graves las infracciones de los numerales 4 5 6 7
+ComfSanciones.lean,170,comf,8,sí,no,1.0,112,112,sí,una multa de hasta trescientos salarios básicos unificados
+ComfSanciones.lean,171,comf,16,sí,no,1.0,112,112,sí,una multa no menor de trescientos salarios básicos unificados ni más de mil salarios básicos unificados
+ComfSanciones.lean,185,comf,25,sí,no,1.0,113,113,sí,con una multa de hasta usd 800 000 00 ochocientos mil dólares de los estados unidos de américa monto que será actualizad
+ComfSanciones.lean,192,comf,17,sí,no,1.0,130,130,sí,establecerá el sistema de tasas de interés para las operaciones activas y pasivas del sistema financiero nacional
+ComfSanciones.lean,208,comf,29,sí,no,1.0,123,123,sí,el banco central del ecuador aplicará una multa equivalente a la tasa máxima legal de interés vigente a la fecha del inc
+ComfSanciones.lean,225,comf,30,sí,no,1.0,123,123,sí,la reincidencia en el incumplimiento de las disposiciones señaladas en los incisos precedentes en un año calendario se c
+ComfSanciones.lean,233,comf,18,sí,no,1.0,240,240,sí,la falta de cumplimiento de la entidad financiera en cubrir oportunamente el encaje solicitado constituye infracción muy
+ComfSanciones.lean,237,comf,11,sí,no,1.0,240 261,261,sí,falta de cumplimiento al nivel de encaje sobre depósitos o captaciones
+ComfSanciones.lean,254,comf,12,sí,no,1.0,272,272,sí,serán sancionadas con una multa de treinta y cinco salarios básicos unificados
+ComfSanciones.lean,261,comf,12,sí,no,1.0,275,275,sí,con una multa entre quinientos y dos mil quinientos salarios básicos unificados
+ComfSolvencia.lean,24,comf,15,sí,no,1.0,165,165,sí,el capital suscrito y pagado será al menos el 50 del monto del capital autorizado
+ComfSolvencia.lean,33,comf,18,sí,no,1.0,168,168,sí,constituir un fondo de reserva legal que ascenderá al menos al 50 de su capital suscrito y pagado
+ComfSolvencia.lean,37,comf,18,sí,no,1.0,168,168,sí,para formar esta reserva legal las entidades financieras destinarán por lo menos el 10 de sus utilidades anuales
+ComfSolvencia.lean,45,comf,17,sí,no,1.0,404,404,sí,las entidades financieras privadas deberán mantener el fondo de reserva legal en los términos del artículo 168
+ComfSolvencia.lean,78,comf,29,sí,no,1.0,190,190,sí,a mantener en todo tiempo una relación entre su patrimonio técnico y la suma ponderada por riesgo de sus activos y conti
+ComfSolvencia.lean,84,comf,44,sí,no,1.0,190,190,sí,la relación entre el patrimonio técnico y los activos totales y contingentes de las entidades de los sectores financiero
+ComfSolvencia.lean,91,comf,14,sí,no,1.0,190,190,sí,un incremento entre 0 5 y 2 5 puntos porcentuales por efecto contra cíclico
+ComfSolvencia.lean,97,comf,28,sí,no,1.0,190,190,sí,un incremento entre el 1 0 a 3 5 puntos porcentuales si la institución financiera o el grupo financiero es calificado en
+ComfSolvencia.lean,117,comf,22,sí,no,1.0,190.1,190.1,sí,el total del patrimonio técnico secundario estará limitado en su monto a un máximo del 100 del total del patrimonio técn
+ComfSolvencia.lean,133,comf,17,sí,no,1.0,190.1,190.1,sí,las deficiencias de patrimonio técnico requerido tendrán que ser cubiertas en un plazo máximo de tres meses
+ComfSolvencia.lean,139,comf,24,sí,no,1.0,190.1,190.1,sí,equivalente a por lo menos el 140 de la deficiencia detectada por un plazo de seis meses a favor de la superintendencia
+ComfSolvencia.lean,150,comf,13,sí,no,1.0,193,193,sí,participación accionarial de una entidad financiera ecuatoriana por más del 20 del capital
+ComfSolvencia.lean,152,comf,15,sí,no,1.0,193,193,sí,al 9 de la relación entre el patrimonio técnico y los activos ponderados por riesgo
+ComfSolvencia.lean,154,comf,5,sí,no,1.0,193,193,sí,el mayor de los dos
+ComfSolvencia.lean,174,comf,26,sí,no,1.0,303,303,sí,por pérdidas del 50 o más del capital social o el capital suscrito y pagado que no pudieran ser cubiertas con las reserv
+ComfSolvencia.lean,180,comf,18,sí,no,1.0,303,303,sí,cuando cualquiera de los indicadores de solvencia sea inferior al cincuenta por ciento 50 del nivel mínimo requerido
+ComfSolvencia.lean,194,comf,22,sí,no,1.0,303,303,sí,por acumular dos meses de incumplimiento en el pago de aportes y contribuciones al seguro de depósitos y o fondo de liqu
+ComfSolvencia.lean,199,comf,19,sí,no,1.0,303,303,sí,se configura si dentro de setenta y dos horas de requerido el pago de obligaciones estas no fueran satisfechas
+ComfSolvencia.lean,205,comf,24,sí,no,1.0,303,303,sí,cuando los administradores de la entidad abandonen sus cargos y no sea posible designar sus reemplazos en un plazo no ma
+ComfSolvencia.lean,210,comf,20,sí,no,1.0,303,303,sí,en el término de veinte 20 días elaborará un plan que permita una ejecución progresiva de los procesos de liquidación
+ComfSolvencia.lean,218,comf,14,sí,no,1.0,392,392,sí,usd 11000 000 00 once millones de dólares de los estados unidos de américa
+ComfSolvencia.lean,223,comf,12,sí,no,1.0,392,392,sí,los aportes de capital de los bancos deberán pagarse totalmente en dinero
+ComfSolvencia.lean,231,comf,14,sí,no,1.0,399,399,sí,las entidades financieras privadas deberán contar en todo tiempo al menos con dos accionistas
+ComfSolvencia.lean,235,comf,15,sí,no,1.0,399,399,sí,cuando su participación en el capital de la entidad financiera sea del 6 o más
+ComfSolvencia.lean,242,comf,7,sí,no,1.0,405,405,sí,siempre que se cumplan las siguientes condiciones
+ComfSolvencia.lean,243,comf,9,sí,no,1.0,405,405,sí,estén constituidas todas las provisiones ajustes y reservas exigidas
+ComfSolvencia.lean,244,comf,22,sí,no,1.0,405,405,sí,el cumplimiento de los límites establecidos en las disposiciones relativas a solvencia liquidez patrimonio técnico vincu
+ComfSolvencia.lean,257,comf,19,sí,no,1.0,423,423,sí,se deducirá del patrimonio técnico total de la cabeza de grupo el capital invertido en sus subsidiarias y afiliadas
+ComfSolvencia.lean,269,comf,15,sí,no,1.0,447,447,sí,incluirá a las entidades con un nivel de activos superior a usd 80000 000 00

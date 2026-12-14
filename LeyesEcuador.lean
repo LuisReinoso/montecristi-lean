@@ -193,3 +193,8 @@ import LeyesEcuador.RegimenTributario.Rimpe
 import LeyesEcuador.RegimenTributario.RetencionesYMultas
 import LeyesEcuador.RegimenTributario.RentaSectorial
 import LeyesEcuador.RegimenTributario.ResidenciaYBeneficios
+import LeyesEcuador.CodigoMonetario.ComfGobierno
+import LeyesEcuador.CodigoMonetario.ComfBancoCentral
+import LeyesEcuador.CodigoMonetario.ComfSolvencia
+import LeyesEcuador.CodigoMonetario.ComfLimitesCredito
+import LeyesEcuador.CodigoMonetario.ComfSanciones

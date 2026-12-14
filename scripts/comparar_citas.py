@@ -67,6 +67,7 @@ norms = {
     "cogep": ("COGEP", "cogep-lexis-bomberos-2025.pdf"),
     "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
     "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
+    "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
