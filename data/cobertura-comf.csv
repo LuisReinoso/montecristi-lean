@@ -138,9 +138,9 @@ innumerado-tras-6-1,pendiente,,
 109,pendiente,,
 109.1,pendiente,,
 110,pendiente,,
-111,pendiente,,
-112,pendiente,,
-113,pendiente,,
+111,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Infracciones de los sistemas de pago: numerales 1 a 3 graves, 4 a 9 muy graves"
+112,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multas de hasta 300 y de 300 a 1000 salarios básicos
+113,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de hasta US$ 800.000 por operar sin autorización
 114,pendiente,,
 115,pendiente,,
 116,pendiente,,
@@ -151,14 +151,14 @@ innumerado-tras-6-1,pendiente,,
 120,pendiente,,
 121,pendiente,,
 122,pendiente,,
-123,pendiente,,
+123,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa igual a la tasa máxima sobre la deficiencia; reincidencia grave (I-1415)
 124,derogado,,"Derogado por el artículo 75 de la ley del R.O.-S. 443, 3-V-2021"
 125,derogado,,"Derogado por el artículo 75 de la ley del R.O.-S. 443, 3-V-2021"
 126,pendiente,,
 127,pendiente,,
 128,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Redescuento solo con la regla de respaldo cumplida (I-1409)
 129,derogado,,"Derogado por el artículo 79 de la ley del R.O.-S. 443, 3-V-2021"
-130,pendiente,,
+130,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Tasa máxima como parámetro; anatocismo probado igual al Art. 308 de la Constitución
 131,pendiente,,
 132,derogado,,"Derogado por el artículo 81 de la ley del R.O.-S. 443, 3-V-2021"
 133,derogado,,"Derogado por el artículo 81 de la ley del R.O.-S. 443, 3-V-2021"
@@ -285,7 +285,7 @@ innumerado-tras-6-1,pendiente,,
 237,pendiente,,
 238,pendiente,,
 239,sin_regla,,Remite los indicadores a la normativa de la Junta
-240,pendiente,,
+240,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Encaje sobre depósitos; su falta es infracción muy grave, como en el Art. 261"
 241,pendiente,,
 242,pendiente,,
 243,pendiente,,
@@ -306,23 +306,23 @@ innumerado-tras-6-1,pendiente,,
 257,pendiente,,
 258,pendiente,,
 259,pendiente,,
-260,pendiente,,
-261,pendiente,,
-262,pendiente,,
-263,pendiente,,
-263.1,pendiente,,
-264,pendiente,,
-265,pendiente,,
-266,pendiente,,
-267,pendiente,,
-268,pendiente,,
+260,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Tres grados de infracción
+261,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Muy graves: reiteración de graves en un año y falta de encaje
+262,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Graves: reiteración de leves en un año
+263,sin_regla,,Lista de infracciones leves sin número
+263.1,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Términos del procedimiento: 53 días hábiles, 73 con prórrogas"
+264,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Multas de 0,01 %, 0,005 % y 0,001 % de los activos, pisos de 30 y 1 salario, 90 días (I-1414)"
+265,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Concurso: la infracción más grave y, a igual gravedad, la multa mayor"
+266,sin_regla,,Independencia de sanciones y prohibición de doble sanción
+267,sin_regla,,Forma de cobro de las multas
+268,sin_regla,,Sujetos responsables
 269,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
-270,pendiente,,
-271,pendiente,,
-272,pendiente,,
+270,sin_regla,,Causas de extinción de las sanciones
+271,sin_regla,,Remite la sanción a la LOSEP y al Código del Trabajo
+272,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de 35 salarios básicos por divulgar información reservada
 273,pendiente,,
 274,pendiente,,
-275,pendiente,,
+275,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de 500 a 2500 salarios básicos por actividad no autorizada
 276,pendiente,,
 277,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
 278,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
