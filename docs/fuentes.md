@@ -417,3 +417,7 @@ ediciones del Registro Oficial se bajaron del sitio del Registro Oficial para co
 
 La sentencia 4-23-IN/26 de la Corte Constitucional (27-VIII-2026) trata la constancia de la
 discapacidad en la cédula (Art. 110). No se revisó su texto; el Art. 110 no se formaliza.
+
+En el R.O.-4S. 73, el Art. 82 remite a los bienes "del 1 al 8 del artículo 99" y el Art. 93 al
+"artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 corrige el Art. 93 a
+95; su corrección del Art. 82 está en una página sin capa de texto y no se confirmó.

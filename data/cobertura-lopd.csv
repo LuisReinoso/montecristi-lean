@@ -39,7 +39,7 @@ articulo,estado,archivo,nota
 38,sin_regla,,acceso a la educación superior
 39,sin_regla,,"becas no reembolsables, sin cifra"
 40,sin_regla,,cuota de inclusión educativa que fija la normativa
-41,pendiente,,
+41,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,descuento del 25 % en formación continua
 42,sin_regla,,"inclusión laboral en educación superior, sin cifra"
 43,sin_regla,,transversalización curricular
 44,sin_regla,,sistema de información educativa
@@ -61,13 +61,13 @@ articulo,estado,archivo,nota
 60,sin_regla,,capacitación a servidores públicos
 61,sin_regla,,"crédito preferente, sin tasa fija"
 62,sin_regla,,derecho a la vivienda
-63,pendiente,,
+63,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,crédito hipotecario del BIESS con la mitad de aportaciones (I-1615)
 64,sin_regla,,accesibilidad al medio físico
 65,sin_regla,,estacionamientos: porcentaje que fijan ordenanzas y reglamento
 66,pendiente,,
 67,sin_regla,,definición de animales de asistencia
 68,sin_regla,,accesibilidad al transporte
-69,pendiente,,
+69,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,4 % de unidades accesibles por cooperativa (I-1616)
 70,sin_regla,,identificativo de vehículos
 71,sin_regla,,capacitación de conductores
 72,sin_regla,,accesibilidad a la comunicación
@@ -79,13 +79,13 @@ articulo,estado,archivo,nota
 78,sin_regla,,actividades permitidas
 79,sin_regla,,formatos accesibles
 80,sin_regla,,lengua de señas ecuatoriana
-81,pendiente,,
-82,pendiente,,
-83,pendiente,,
+81,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,exoneración hasta el doble de la fracción básica; sustituta solo si la persona no la usa
+82,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,devolución del IVA con tope de dos salarios básicos; bienes del Art. 96 sin tope; multa del 100 %
+83,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,predial: 50 % con tope de 500 salarios básicos (I-1612)
 84,sin_regla,,patente municipal: descuento sin cifra
-85,pendiente,,
-86,pendiente,,
-87,pendiente,,
+85,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"exención de tasas notariales, consulares y de registro civil"
+86,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,50 % en espectáculos (I-1613)
+87,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"50 % en transporte nacional; piso literal en rutas internacionales (I-1613, I-1614)"
 88,pendiente,,
 89,pendiente,,
 90,pendiente,,
@@ -94,9 +94,9 @@ articulo,estado,archivo,nota
 93,pendiente,,
 94,pendiente,,
 95,pendiente,,
-96,pendiente,,
-97,pendiente,,
-98,pendiente,,
+96,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"bienes importados exentos, números 1 a 10"
+97,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"rebaja del 50 % en servicios básicos, una cuenta en el domicilio"
+98,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"50 % para personas jurídicas en agua, luz y telefonía fija"
 99,sin_regla,,control y fiscalización
 100,sin_regla,,seguridad social como derecho
 101,sin_regla,,afiliación voluntaria sin examen médico

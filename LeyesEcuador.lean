@@ -160,3 +160,4 @@ import LeyesEcuador.COGEP.Recusacion
 import LeyesEcuador.COGEP.Demanda
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
+import LeyesEcuador.Discapacidades.LopdBeneficios
