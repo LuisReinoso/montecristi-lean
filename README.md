@@ -110,6 +110,20 @@ LeyesEcuador/
 │   ├── FinanzasPublicas.lean       Arts. 120, 140, 280, 286 a 301, 303, 305, 307 a 309, 311, 312, 339
 │   ├── FuncionJudicial.lean        Arts. 77, 171, 172, 174, 176, 179 a 187, 189, 190, 192, 193, 195, 196, 200, 202, 203, 215, 216
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 327, 328, 332
+├── COGEP/                          COGEP: 9 módulos
+├── COIP/                           COIP: 8 módulos
+├── COOTAD/                         COOTAD: 8 módulos
+├── CodigoCivil/                    Código Civil: 11 módulos
+├── CodigoDemocracia/               Código de la Democracia: 10 módulos
+├── CodigoMonetario/                Código Monetario: 5 módulos
+├── CodigoTributario/               Código Tributario: 11 módulos
+├── DefensaConsumidor/              Defensa del Consumidor: 7 módulos
+├── Discapacidades/                 Personas con Discapacidad: 3 módulos
+├── LOGJCC/                         LOGJCC: 10 módulos
+├── LOSEP/                          LOSEP: 10 módulos
+├── LeyCompanias/                   Ley de Compañías: 6 módulos
+├── LeySeguridadSocial/             Ley de Seguridad Social: 9 módulos
+├── RegimenTributario/              LRTI: 10 módulos
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026
 └── CodigoTrabajo/
@@ -148,6 +162,7 @@ scripts/
 ├── remisiones_constitucion.py      remisiones y leyes que nombra la Constitución
 ├── cobertura_constitucion.py       cuenta el ledger de cobertura de la Constitución
 ├── cobertura_codigo_trabajo.py     cuenta el ledger de cobertura del Código del Trabajo
+├── cobertura_norma.py              cuenta el ledger de las demás leyes (python scripts/cobertura_norma.py <norma>)
 ├── verificar_remisiones.py         chequeos 1 y 2; escribe Remisiones.lean
 ├── mutar_citas.py                  prueba de mutación del comparador de citas
 ├── plazos_constitucion.py          plazos y umbrales, y si tienen consecuencia
@@ -193,6 +208,33 @@ El Código del Trabajo tiene su ledger en `data/cobertura-codigo-trabajo.csv`
 (677 filas): 347 formalizados, 269 sin regla, 61 derogados y 0 pendientes. Para
 contarlo y comprobar que cada artículo formalizado cita su texto:
 `python scripts/cobertura_codigo_trabajo.py`.
+
+### Otras leyes
+
+Desde el 12 de diciembre de 2026 el proyecto suma otras leyes. Cada una tiene su
+carpeta en `LeyesEcuador/`, su ledger `data/cobertura-<norma>.csv` y su entrada en
+`sitio/normas.json`. `pendiente` quiere decir que el artículo no se ha leído o que tiene
+una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertura_norma.py <norma>`.
+
+| Norma | Artículos | Formalizado | Sin regla | Derogado | Pendiente | Citas |
+|-------|----------:|------------:|----------:|---------:|----------:|------:|
+| Código Civil | 2.425 | 81 | 204 | 41 | 2.099 | 157 |
+| COGEP | 443 | 110 | 311 | 0 | 22 | 198 |
+| COIP | 821 | 58 | 310 | 10 | 443 | 116 |
+| Código Monetario | 578 | 52 | 13 | 30 | 483 | 126 |
+| COOTAD | 632 | 112 | 311 | 93 | 116 | 209 |
+| Código Tributario | 409 | 76 | 199 | 114 | 20 | 116 |
+| Código de la Democracia | 424 | 131 | 203 | 25 | 65 | 264 |
+| Defensa del Consumidor | 104 | 36 | 43 | 13 | 12 | 82 |
+| LOGJCC | 202 | 95 | 107 | 0 | 0 | 194 |
+| Personas con Discapacidad | 144 | 23 | 100 | 0 | 21 | 49 |
+| LOSEP | 173 | 89 | 83 | 1 | 0 | 220 |
+| Ley de Compañías | 723 | 74 | 15 | 23 | 611 | 124 |
+| LRTI | 229 | 85 | 105 | 27 | 12 | 235 |
+| Ley de Seguridad Social | 352 | 83 | 174 | 33 | 62 | 165 |
+
+Suman 7.659 artículos: 1.105 formalizados, 2.178 sin regla, 410 derogados y 3.966
+pendientes, con 2.255 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 
