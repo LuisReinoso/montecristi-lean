@@ -15,7 +15,7 @@ import urllib.parse
 import urllib.request
 
 listing_url = "https://www.registroficial.gob.ec/wp-admin/admin-ajax.php"
-user_agent = "Mozilla/5.0 (leyes-ecuador-lean)"
+user_agent = "Mozilla/5.0 (montecristi-lean)"
 
 # Ids internos del sitio. El año 2001 es 1956 y suben de uno en uno hasta
 # 2023 (1978); 2024, 2025 y 2026 saltan a 1998, 2000 y 2002. Los meses son
