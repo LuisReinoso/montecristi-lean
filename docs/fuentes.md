@@ -259,6 +259,34 @@ Notas sobre la copia:
 - Varias reformas de 2025 (Ley Orgánica de Solidaridad Nacional y Ley Orgánica de Integridad
   Pública) fueron declaradas inconstitucionales por las sentencias 51-25-IN/25 y 52-25-IN/25
   (R.O. E.C. 96, 3-X-2025). La copia las marca como derogadas.
+## Código Orgánico de Organización Territorial, Autonomía y Descentralización (COOTAD)
+
+R.O.-S. 303, 19-X-2010. El texto base está en `data/raw/registro-oficial/cootad.pdf`.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el GAD parroquial de Pioter | 23-II-2026 (R.O.-6S. 229) | <https://gadpioter.gob.ec/wp-content/uploads/2026/04/COOTAD-2026.pdf> |
+| Ediciones Legales, publicado por la AME | 21-VI-2024 (R.O.-4S. 584) | <https://ame.gob.ec/wp-content/uploads/2025/04/CODIGO-ORGANICO-DE-ORGANIZACION-TERRITORIAL-AUTONOMIA-Y-DESCENTRALIZACION-2.pdf> |
+
+Las citas se comparan con la copia de Lexis (`cootad-lexis-2026.pdf`). La copia que la Presidencia
+publicó en gob.ec (marzo de 2026) no respondió desde este entorno.
+
+Notas sobre el texto:
+
+- **Ley Orgánica Reformatoria del COOTAD (R.O.-3S. 425, 9-XII-2026).** Es posterior a la copia de
+  Lexis y no está en ella. La edición del Registro Oficial viene escaneada; se leyó con OCR para
+  saber qué artículos cambia. Sustituye los Arts. 22, 26, 52, 58, 64, 88, 363, 445, 498 y 569;
+  cambia partes de los Arts. 33, 41, 42, 50, 54, 55, 57, 60, 70, 84, 87, 90, 129, 198.2, 219, 316,
+  317, 327 y 333; y agrega artículos después de los Arts. 29, 39, 52, 55, 62, 64, 71, 92, 111,
+  274, 278, 278.1, 363 y 592. Esos artículos quedan `pendiente` en el ledger y no se formalizan
+  hasta tener un texto consolidado que los incluya. Los artículos nuevos no tienen fila.
+- **Arts. 364 a 413.** Los derogó la Disposición Derogatoria Séptima del Código Orgánico
+  Administrativo (R.O.-S. 31, 7-VII-2017) y Lexis no deja sus encabezados.
+  `scripts/comparar_citas.py` acepta un salto de numeración de hasta 51 artículos en esta ley.
+- **Arts. 477 y 478.** Lexis no les pone guion ("Art. 477.Nota:"); el comparador los cuenta
+  dentro del Art. 476. El ledger les da una fila propia.
+- **Art. 192.** El inciso primero (21 % de ingresos permanentes y 10 % de no permanentes) es el que
+  sustituyó la ley del R.O.-6S. 229 (23-II-2026).
 ## Ley Orgánica del Servicio Público (LOSEP)
 
 R.O.-2S. 294, 6-X-2010.
@@ -398,6 +426,67 @@ Notas:
   Asamblea tramitó proyectos de reforma al COGEP; no se encontró otro publicado.
 - El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
   efecto de la citación sobre la prescripción (Arts. 64 y 358).
+## Código de la Democracia
+
+Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador, Código de la
+Democracia, R.O.-S. 578, 27-IV-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Tribunal Contencioso Electoral | 24-VII-2025 | <https://www.tce.gob.ec/wp-content/uploads/2025/08/Codigo-de-la-Democracia-2025.pdf> |
+
+La copia de Lexis que publica el CNE en
+<https://votoenelexterior.cne.gob.ec/wp-content/uploads/2026/01/CODIGO-DE-LA-DEMOCRACIA.pdf> no se
+pudo bajar (el sitio responde con una página de verificación). No se encontró una reforma posterior al
+24-VII-2025.
+
+Las reformas que más cambian lo formalizado son la del R.O.-S. 134, 3-II-2020, y la del R.O.-2S. 88,
+24-VII-2025. La de 2025 sustituyó el literal b del Art. 164 (la votación de cada lista se divide para 1, 2, 3,
+4) y reformó el Art. 327 (5 % de votos válidos en una elección para conservar la inscripción). El texto base de 2009 está en
+`data/raw/registro-oficial/codigo-democracia-derogatoria-2009-04-27-s578.pdf`.
+
+Notas sobre artículos formalizados:
+
+- **Art. 164, literal b.** Lo sustituyó la reforma del R.O.-2S. 88, 24-VII-2025 (copia en
+  <https://www.asambleanacional.gob.ec/es/system/files/ro_15.pdf>). Desde la página 3 esa edición
+  no tiene una capa de texto legible; se leyó con OCR en español y la cita está palabra por palabra.
+- **Arts. 95 y 99.** Reformados por la misma ley de 2025. Las citas de `Candidaturas.lean` (residencia
+  de dos años, paridad de las listas, encabezamiento por mujeres, jóvenes y binomios) están en el OCR
+  de esa edición.
+- **Arts. 327 y 355.** Reformados por la ley de 2025. Las citas de `OrganizacionesPoliticas.lean`
+  (umbral del 5 % en una elección, reparto entre aliados, plazo de 180 días, causales del liquidador,
+  Fondo Partidario) están en el OCR de esa edición. El Art. 327.1 no se reformó en 2025 y conserva
+  la lista anterior de causales (I-1010).
+- **Arts. 221 y 277 a 283.** Reformados por la ley de 2025. Las citas de `GastoElectoral.lean`
+  (aportes del Art. 221) y de `InfraccionesElectorales.lean` (rangos de multas, suspensiones, exceso
+  de gasto, aportes prohibidos, cuentas no presentadas) están en el OCR de esa edición. Del Art. 282
+  la ley de 2025 solo cambió el primer inciso; la réplica, la segunda vuelta y la veda de encuestas
+  vienen de la reforma de 2020.
+
+## Ley de Régimen Tributario Interno
+
+Codificación 2004-026, R.O.-S. 463, 17-XI-2004 (texto base en `data/raw/registro-oficial/lrti.pdf`).
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL (repositorio DSpace) | 19-X-2026 (R.O.-9S. 392) | <https://www.dspace.espol.edu.ec/bitstreams/e2acd6b3-b636-4820-9f29-c5d4938b2434/download> |
+
+El SRI publica copias consolidadas en su biblioteca
+(<https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/12c884d5-c8d9-4171-becc-1513b990b87a/LEY_DE_REGIMEN_TRIBUTARIO_INTERNO_LRTI.pdf>),
+pero el sitio no respondió desde el entorno de trabajo el 12-XII-2026. Se usó la copia de la ESPOL,
+guardada como `data/raw/comparacion/lrti-ediciones-legales-espol-2026.pdf`.
+
+Notas:
+
+- La copia escribe varios encabezados sin el guion ("Art. 64.Facturación", "Art 4.1.-",
+  "Art. 37.2-", "Art. ... (1).-", "Art.- (...).-", "Art. (...) Residencia"). `scripts/comparar_citas.py` los lleva a
+  la forma "Art. N.-" solo para esta norma.
+- Los Arts. 39.2.1, 40A y 107 A a 107 D no tienen identificador propio en el comparador: quedan
+  dentro de los Arts. 39.2, 40 y 107.
+- La Sentencia 010-18-SIN-CC declaró inconstitucional el Art. 153 de la Ley Reformatoria para la
+  Equidad Tributaria, que le daba jerarquía de orgánica (ver I-301).
+- Las tablas de la base imponible de personas naturales (Art. 36) y otras cifras en dólares las
+  actualiza cada año una resolución del SRI. Los módulos reciben esas cifras como parámetro.
 
 ## Código Orgánico Monetario y Financiero, Libro I
 

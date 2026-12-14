@@ -59,17 +59,26 @@ norms = {
         "ley-seguridad-social-lexis-iess-2025.pdf",
     ),
     "coip": ("COIP", "coip-defensoria-2026.pdf"),
+    "cootad": ("COOTAD", "cootad-lexis-2026.pdf"),
     "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
     "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
     "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
     "cogep": ("COGEP", "cogep-lexis-bomberos-2025.pdf"),
+    "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
+    "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
     "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
 # Tributario, el COGEP derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015).
 # En la Ley de Compañías, los Arts. 423 a 428 se derogaron sin dejar encabezados.
-max_gaps = {"ley-seguridad-social": 20, "codigo-tributario": 55, "ley-companias": 7}
+# En el COOTAD, los Arts. 364 a 413 se derogaron sin dejar encabezados.
+max_gaps = {
+    "ley-seguridad-social": 20,
+    "codigo-tributario": 55,
+    "ley-companias": 7,
+    "cootad": 51,
+}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
@@ -130,6 +139,22 @@ for norm, file_name in current_files.items():
     if norm == "losep":
         current = re.sub(r"\bArt\. (118|133)\.(?=[A-Z])", r"Art. \1.- ", current)
         current = re.sub(r"\bArt\. \((?:…|\.\.\.)\)\.?\s?-", "Art. (...).-", current)
+    # La copia de Ediciones Legales de la LRTI escribe encabezados sin el
+    # guion ("Art. 64.Facturación", "Art 4.1.-", "Art. ... (1).-",
+    # "Art. (...) Residencia"). Se llevan a la forma "Art. N.-".
+    if norm == "lrti":
+        current = re.sub(r"\bArt (?=\d+(?:\.\d+)?\.)", "Art. ", current)
+        current = re.sub(r"\bArt\. (\d+\.\d+)-", r"Art. \1.-", current)
+        current = re.sub(
+            r"\bArt\.-? (?:\(\s*(?:…|\.\.\.)\s*\)|\.\.\. \(\d+\))",
+            "Art. (...)",
+            current,
+        )
+        current = re.sub(r"\bArt\. \(\.\.\.\)\s+\.-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\. \(\.\.\.\)(?!\.\s?-)\.?", "Art. (...).- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+(?:\.\d+)?)\.(?=\s?[A-ZÁÉÍÓÚÑ(])", r"Art. \1.- ", current
+        )
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
