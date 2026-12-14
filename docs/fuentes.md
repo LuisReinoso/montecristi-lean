@@ -315,6 +315,126 @@ Notas sobre el texto:
 - La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
+
+## Código Tributario
+
+Codificación 2005-009, R.O.-S. 38, 14-VI-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Empresa Eléctrica Ambato (EEASA) | 3-X-2025 | <https://www.eeasa.com.ec/content/uploads/2025/12/CODIGO-TRIBUTARIO.pdf> |
+| Lexis, publicado por el Tribunal Contencioso Electoral | 28-VIII-2025 | <https://www.tce.gob.ec/wp-content/uploads/2025/09/Codigo-Tributario.pdf> |
+
+Se usa la copia de EEASA (generada por Lexis el 8-XII-2025). No se encontró un consolidado que
+recoja la Ley Orgánica Reformatoria al Código Tributario (R.O.-9S. 392, 19-X-2026). Esa ley
+cambia el nombre a "Código Orgánico Tributario", sustituye o reforma los Arts. 7, 11, 11.1, 30.1,
+62, 91.1, 103, 107, 114.1, 115, 123, 131, 132, 143, 145, 147, 163, 214, 309, 349 y el primer
+innumerado tras el 351, agrega innumerados tras los Arts. 86, 114.1, 143, 147 y 305, elimina los
+Arts. 146 y 223 y deroga los Arts. 220 a 222, 228 y 280 a 285. El texto de la ley está en imágenes
+en la edición del Registro Oficial (Corte Constitucional); se leyó con OCR en español. En el
+ledger, los artículos reformados quedan pendientes y los derogados por esa ley, derogados. No se
+pudo descartar otra reforma entre octubre de 2025 y octubre de 2026.
+
+Notas sobre artículos del consolidado:
+
+- **Art. 22.** Lexis trae el texto que puso la Ley Orgánica de Integridad Pública (R.O.-3S. 68,
+  26-VI-2025), con una nota de que la Corte Constitucional declaró esa ley inconstitucional por la
+  forma (R.O. Edición Constitucional 96, 3-X-2025). No se formaliza hasta saber qué texto rige.
+- **Arts. 229 a 278.** El COGEP los derogó (R.O.-S. 506, 22-V-2015) y el consolidado no deja sus
+  encabezados. `scripts/comparar_citas.py` admite ese salto de numeración.
+
+## Ley de Compañías
+
+Codificación, R.O. 312, 5-XI-1999. El archivo en línea del Registro Oficial empieza en 2001, así
+que el texto base no se pudo bajar.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Empresa Eléctrica Ambato (EEASA) | 3-X-2025 | <https://www.eeasa.com.ec/content/uploads/2025/12/LEY-DE-COMPANIAS.pdf> |
+| Ediciones Legales, publicado por el GAD Municipal de Antonio Ante | 11-II-2026 | <https://www.antonioante.gob.ec/AntonioAnte/wp-content/documentos/BaseLegal20260305/LEY_COMPANIAS.pdf> |
+| Lexis, publicado por la Superintendencia de Compañías | 10-XII-2020 | <https://www.supercias.gob.ec/bd_supercias/descargas/lotaip/a2/2022/Febrero/Ley_de_Companias_Actualizada.pdf> |
+
+Las citas se comparan con la copia de Lexis de 2025. El SERCOP publica copias de Lexis con última
+reforma del 11-II-2026 y del 30-VII-2026
+(<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-DE-COMPANIAS.pdf>),
+pero el servidor cortó la conexión y no se pudieron bajar. La reforma del 11-II-2026 (Ley Orgánica
+del Deporte, R.O.-6S. 223) agrega al Art. 143 la sociedad anónima deportiva, según la copia de
+Ediciones Legales. No se pudo comprobar qué cambió la reforma del 30-VII-2026.
+
+Notas sobre el texto:
+
+- Lexis escribe el encabezado de los artículos derogados sin guion ("Art. 276.Nota:").
+  `scripts/comparar_citas.py` lo corrige solo para esta norma.
+- Los Arts. 423 a 428 (cuentas en participación) los derogó la Disposición Derogatoria Quinta de la
+  ley del R.O.-S. 269, 15-III-2023, y la copia no deja sus encabezados. Por eso el comparador
+  acepta en esta norma saltos de numeración de hasta siete artículos.
+- Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. `scripts/articulos_citas.py`
+  no reconoce esos encabezados y deja su texto dentro del artículo anterior, así que el ledger los
+  lista pero no se pueden marcar como formalizados.
+- Los innumerados tras el Art. 317 son la sección de la sociedad por acciones simplificada, que
+  agregó la Ley Orgánica de Emprendimiento e Innovación (R.O.-S. 151, 28-II-2020). Los innumerados
+  tras el Art. 329 son las sociedades de beneficio e interés colectivo.
+## Código Orgánico General de Procesos (COGEP)
+
+R.O.-S. 506, 22-V-2015 (`data/raw/registro-oficial/cogep.pdf`, 72 páginas).
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/cogep26.pdf> |
+
+Se bajó el 12 de diciembre de 2026 (PDF generado el 13-I-2026, 158 páginas). Las citas se
+comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos según
+`split_labor_articles`: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. Los Arts. 14A y
+370A no tienen la forma "Art. N.-" y quedan dentro de los Arts. 14 y 370.
+
+Notas:
+
+- **R.O.-8S. 347, 14-VIII-2026.** La Ley Orgánica Reformatoria de Varios Cuerpos Legales para la
+  Agilización de la Adopción agrega un inciso al final del Art. 95 (un extracto de la sentencia
+  para niñas, niños y adolescentes). La copia de Lexis es anterior y no lo trae. Las páginas de esa
+  edición no tienen texto extraíble; se leyeron con OCR en español. Es la única reforma al COGEP
+  de esa ley. El Art. 95 no se formaliza.
+- No se pudo descartar otra reforma entre octubre de 2025 y diciembre de 2026. En 2026 la
+  Asamblea tramitó proyectos de reforma al COGEP; no se encontró otro publicado.
+- El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
+  efecto de la citación sobre la prescripción (Arts. 64 y 358).
+## Código de la Democracia
+
+Ley Orgánica Electoral y de Organizaciones Políticas de la República del Ecuador, Código de la
+Democracia, R.O.-S. 578, 27-IV-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Tribunal Contencioso Electoral | 24-VII-2025 | <https://www.tce.gob.ec/wp-content/uploads/2025/08/Codigo-de-la-Democracia-2025.pdf> |
+
+La copia de Lexis que publica el CNE en
+<https://votoenelexterior.cne.gob.ec/wp-content/uploads/2026/01/CODIGO-DE-LA-DEMOCRACIA.pdf> no se
+pudo bajar (el sitio responde con una página de verificación). No se encontró una reforma posterior al
+24-VII-2025.
+
+Las reformas que más cambian lo formalizado son la del R.O.-S. 134, 3-II-2020, y la del R.O.-2S. 88,
+24-VII-2025. La de 2025 sustituyó el literal b del Art. 164 (la votación de cada lista se divide para 1, 2, 3,
+4) y reformó el Art. 327 (5 % de votos válidos en una elección para conservar la inscripción). El texto base de 2009 está en
+`data/raw/registro-oficial/codigo-democracia-derogatoria-2009-04-27-s578.pdf`.
+
+Notas sobre artículos formalizados:
+
+- **Art. 164, literal b.** Lo sustituyó la reforma del R.O.-2S. 88, 24-VII-2025 (copia en
+  <https://www.asambleanacional.gob.ec/es/system/files/ro_15.pdf>). Desde la página 3 esa edición
+  no tiene una capa de texto legible; se leyó con OCR en español y la cita está palabra por palabra.
+- **Arts. 95 y 99.** Reformados por la misma ley de 2025. Las citas de `Candidaturas.lean` (residencia
+  de dos años, paridad de las listas, encabezamiento por mujeres, jóvenes y binomios) están en el OCR
+  de esa edición.
+- **Arts. 327 y 355.** Reformados por la ley de 2025. Las citas de `OrganizacionesPoliticas.lean`
+  (umbral del 5 % en una elección, reparto entre aliados, plazo de 180 días, causales del liquidador,
+  Fondo Partidario) están en el OCR de esa edición. El Art. 327.1 no se reformó en 2025 y conserva
+  la lista anterior de causales (I-1010).
+- **Arts. 221 y 277 a 283.** Reformados por la ley de 2025. Las citas de `GastoElectoral.lean`
+  (aportes del Art. 221) y de `InfraccionesElectorales.lean` (rangos de multas, suspensiones, exceso
+  de gasto, aportes prohibidos, cuentas no presentadas) están en el OCR de esa edición. Del Art. 282
+  la ley de 2025 solo cambió el primer inciso; la réplica, la segunda vuelta y la veda de encuestas
+  vienen de la reforma de 2020.
+
 ## Ley de Régimen Tributario Interno
 
 Codificación 2004-026, R.O.-S. 463, 17-XI-2004 (texto base en `data/raw/registro-oficial/lrti.pdf`).
