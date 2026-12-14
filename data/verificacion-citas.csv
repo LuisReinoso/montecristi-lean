@@ -3460,3 +3460,54 @@ ComfSolvencia.lean,243,comf,9,sí,no,1.0,405,405,sí,estén constituidas todas l
 ComfSolvencia.lean,244,comf,22,sí,no,1.0,405,405,sí,el cumplimiento de los límites establecidos en las disposiciones relativas a solvencia liquidez patrimonio técnico vincu
 ComfSolvencia.lean,257,comf,19,sí,no,1.0,423,423,sí,se deducirá del patrimonio técnico total de la cabeza de grupo el capital invertido en sus subsidiarias y afiliadas
 ComfSolvencia.lean,269,comf,15,sí,no,1.0,447,447,sí,incluirá a las entidades con un nivel de activos superior a usd 80000 000 00
+LopdBeneficios.lean,39,lopd,29,sí,no,1.0,81,81,sí,los ingresos de las personas con discapacidad están exonerados hasta por un monto equivalente al doble de la fracción bá
+LopdBeneficios.lean,56,lopd,33,sí,no,1.0,81,81,sí,la persona en calidad de sustituta acreditada como tal podrá beneficiarse hasta por el mismo monto señalado en el párraf
+LopdBeneficios.lean,73,lopd,38,sí,no,1.0,82,82,sí,la base imponible máxima de consumo mensual a la que se aplicará el valor a devolver será de hasta dos salarios básicos
+LopdBeneficios.lean,79,lopd,43,sí,no,1.0,82 96,82,sí,el impuesto al valor agregado pagado en adquisiciones locales para uso personal y exclusivo de cualquiera de los bienes
+LopdBeneficios.lean,104,lopd,12,sí,no,1.0,82,82,sí,en un tiempo no mayor a noventa días de presentada su solicitud
+LopdBeneficios.lean,108,lopd,49,sí,no,1.0,82,82,sí,en el caso en que esta devolución indebida se haya generado por consumos de bienes o servicios distintos a los de primer
+LopdBeneficios.lean,123,lopd,29,sí,no,1.0,96,96,sí,las personas con discapacidad y las personas jurídicas encargadas de su atención podrán realizar importaciones de bienes
+LopdBeneficios.lean,126,lopd,9,sí,no,1.0,96,96,sí,los demás que disponga el reglamento de esta ley
+LopdBeneficios.lean,130,lopd,14,sí,no,1.0,82,82,sí,listados en los números del 1 al 8 del artículo 96 de esta ley
+LopdBeneficios.lean,146,lopd,15,sí,no,1.0,83,83,sí,tendrán la exención del cincuenta por ciento del pago neto del título de predios urbanos
+LopdBeneficios.lean,147,lopd,33,sí,no,1.0,83,83,sí,esta exención se aplicará sobre un solo inmueble con un avalúo máximo de quinientos salarios básicos unificados del trab
+LopdBeneficios.lean,188,lopd,33,sí,no,1.0,85,85,sí,las personas con discapacidad se encuentran exentas del pago de las tasas o tarifas por servicios notariales consulares
+LopdBeneficios.lean,194,lopd,30,sí,no,1.0,86,86,sí,las personas con discapacidad tendrán una exoneración del cincuenta por ciento en las tarifas de los espectáculos cultur
+LopdBeneficios.lean,201,lopd,42,sí,no,1.0,87,87,sí,las personas con discapacidad pagarán una tarifa preferencial del cincuenta por ciento de la tarifa regular en los servi
+LopdBeneficios.lean,221,lopd,38,sí,no,1.0,87,87,sí,en el caso del transporte aéreo en rutas internacionales la tarifa aplicable será la prevista en la ley los acuerdos y l
+LopdBeneficios.lean,255,lopd,19,sí,no,1.0,97,97,sí,el servicio de telefonía fija estará considerado dentro de las tarifas populares y de conformidad con la regulación vige
+LopdBeneficios.lean,262,lopd,24,sí,no,1.0,97,97,sí,los descuentos se aplicarán únicamente para el inmueble donde fije su domicilio permanente la persona con discapacidad y
+LopdBeneficios.lean,281,lopd,23,sí,no,1.0,98,98,sí,tendrán una exoneración del cincuenta por ciento del valor del consumo mensual de energía eléctrica agua potable y alcan
+LopdBeneficios.lean,300,lopd,26,sí,no,1.0,41,41,sí,la persona con discapacidad tendrá un descuento del veinticinco por ciento del valor total del curso de formación contin
+LopdBeneficios.lean,309,lopd,43,sí,no,1.0,63,63,sí,el banco del instituto ecuatoriano de seguridad social otorgará créditos hipotecarios con la reducción del cincuenta por
+LopdBeneficios.lean,323,lopd,55,sí,no,1.0,69,69,sí,que al menos el cuatro por ciento de unidades por cooperativa de transporte público urbano intracantonal intercantonal i
+LopdCalificacion.lean,30,lopd,27,sí,no,1.0,108,108,sí,la calificación determinará la condición de discapacidad su tipo y únicamente con fines de medidas afirmativas se expres
+LopdCalificacion.lean,52,lopd,5,sí,no,1.0,7 8 9,7 8 9 58,sí,grave muy grave o completa
+LopdCalificacion.lean,60,lopd,19,sí,no,1.0,13,13,sí,las medidas de acción afirmativa previstas en esta ley se aplicarán en cuanto la persona presente una discapacidad moder
+LopdCalificacion.lean,77,lopd,18,sí,no,1.0,13,13,sí,el consejo nacional para la igualdad de discapacidades evaluará cada dieciocho meses la eficacia de las acciones afirmat
+LopdCalificacion.lean,109,lopd,52,sí,no,1.0,7,7,sí,se considera persona en calidad de sustituta directa a los parientes hasta el cuarto grado de consanguinidad y segundo d
+LopdCalificacion.lean,137,lopd,31,sí,no,1.0,7,7,sí,los padres y madres o representantes legales de niñas niños o adolescentes con discapacidad independientemente del tipo
+LopdCalificacion.lean,140,lopd,20,sí,no,1.0,7,7,sí,no podrá beneficiarse con la condición de sustituta directa quien adeude pensiones alimenticias en favor de la persona c
+LopdCalificacion.lean,142,lopd,19,sí,no,1.0,7,7,sí,no podrá certificarse como sustituta de una persona con discapacidad quien reciba una prestación económica por parte del
+LopdCalificacion.lean,144,lopd,14,sí,no,1.0,7,7 53 58,sí,este beneficio no podrá trasladarse a más de una persona por persona con discapacidad
+LopdCalificacion.lean,189,lopd,47,sí,no,1.0,7 8,8,sí,se considera persona en calidad de sustituta por solidaridad humana a toda aquella que tenga bajo su encargo el cuidado
+LopdCalificacion.lean,215,lopd,32,sí,no,1.0,9,9,sí,se considera persona en calidad de cuidadora a la madre al padre representante legal o curadora que se encuentra autoriz
+LopdCalificacion.lean,232,lopd,52,sí,no,1.0,108,108,sí,la petición de calificación o recalificación tipo o nivel se efectuará a petición de la persona interesada por parientes
+LopdCalificacion.lean,256,lopd,51,sí,no,1.0,108,108,sí,el ente rector del sistema nacional de salud tendrá un término máximo de treinta días para la calificación desde el mome
+LopdCalificacion.lean,263,lopd,19,sí,no,1.0,108,108,sí,el incumplimiento de estos términos será sancionado como falta grave de conformidad con la ley orgánica de servicio públ
+LopdInclusionLaboral.lean,27,losep,5,sí,no,1.0,42 52 53 54 56 57 58 64 108 195.3,64,sí,más de veinte y cinco
+LopdInclusionLaboral.lean,37,lopd,5,sí,no,1.0,42 52 53 54 56 57 58 64 108 195.3,7 8 9 58,sí,grave muy grave o completa
+LopdInclusionLaboral.lean,53,lopd,30,sí,no,1.0,52,52,sí,la o el empleador público o privado que cuente con un número mínimo de veinticinco trabajadores está obligado a contrata
+LopdInclusionLaboral.lean,76,lopd,36,sí,no,1.0,53,53,sí,las personas en calidad de sustitutas podrán formar parte del porcentaje de cumplimiento de la cuota de inclusión labora
+LopdInclusionLaboral.lean,84,lopd,27,sí,no,1.0,52,52,sí,para efectos del cálculo del porcentaje de inclusión laboral se excluirán todos aquellos contratos que la ley de la mate
+LopdInclusionLaboral.lean,126,codigo-trabajo,5,sí,no,1.0,42 52,42,sí,al menos a una persona
+LopdInclusionLaboral.lean,171,lopd,50,sí,no,1.0,54,54,sí,las o los empleadores podrán deducir el ciento cincuenta por ciento adicional para el cálculo de la base imponible del i
+LopdInclusionLaboral.lean,175,lopd,22,sí,no,1.0,54,54,sí,siempre que no hayan sido contratados para cumplir con la exigencia del personal mínimo con discapacidad fijado en el cu
+LopdInclusionLaboral.lean,198,lopd,27,sí,no,1.0,54,54,sí,se podrán constituir centros especiales de empleo públicos o particulares con sujeción a la ley integrados al menos por
+LopdInclusionLaboral.lean,215,lopd,45,sí,no,1.0,56 188,56,sí,en el caso de despido injustificado de una persona con discapacidad o de quien tenga a su cargo la manutención de la per
+LopdInclusionLaboral.lean,253,lopd,26,sí,no,1.0,56,56,sí,la estabilidad laboral se extiende a los contratos ocasionales celebrados entre una persona con discapacidad y una entid
+LopdInclusionLaboral.lean,261,lopd,46,sí,no,1.0,56,56,sí,para la cesación de funciones por supresión de puestos o por compra de renuncias con indemnización no se considerarán lo
+LopdInclusionLaboral.lean,282,lopd,24,sí,no,1.0,57 152,57,sí,el permiso por maternidad se ampliará por tres meses adicionales en el caso del nacimiento de niñas o niños con discapac
+LopdInclusionLaboral.lean,293,lopd,19,sí,no,1.0,57 330,57,sí,se prohíbe disminuir la remuneración de la o del trabajador con discapacidad por cualquier circunstancia relativa a su c
+LopdInclusionLaboral.lean,305,lopd,45,sí,no,1.0,57 58,58,sí,las y los servidores públicos y las y los empleados privados contratados en jornada de trabajo de ocho horas diarias que
+LopdInclusionLaboral.lean,323,lopd,51,sí,no,1.0,58,58,sí,el permiso médico otorgado a la niña niño o adolescente con discapacidad se trasladará a la persona en calidad de sustit
