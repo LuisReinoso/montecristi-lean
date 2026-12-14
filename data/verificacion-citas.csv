@@ -763,16 +763,16 @@ Descansos.lean,304,codigo-trabajo,32,sí,sí,1.0,65 67,67,sí,estará obligado a
 Descansos.lean,312,codigo-trabajo,55,sí,sí,1.0,68,68,sí,en los días de descanso obligatorio queda prohibido el trabajo que se haga por cuenta propia y públicamente en fábricas
 Descansos.lean,323,codigo-trabajo,22,sí,sí,1.0,93,93,sí,en los días de descanso obligatorio señalados en el artículo 65 de este código los trabajadores tendrán derecho a su rem
 Descansos.lean,329,codigo-trabajo,35,sí,sí,1.0,93,93,sí,cuando el pago de la remuneración se haga por unidades de obra se promediará la correspondiente a los cinco días anterio
-DespidoIneficaz.lean,15,codigo-trabajo,11,sí,no,1.0,187 195.1 195.3 332,195.3,sí,de conformidad a lo estipulado en la ley orgánica de discapacidades
-DespidoIneficaz.lean,40,codigo-trabajo,31,sí,no,1.0,152.1 153 187 195.1,195.1,sí,se considerará ineficaz el despido intempestivo de personas trabajadoras en estado de embarazo o asociado a su condición
-DespidoIneficaz.lean,44,codigo-trabajo,21,sí,no,1.0,152.1 153 187 195.1,187,sí,el despido intempestivo de la trabajadora o el trabajador miembro de la directiva de la organización de trabajadores ser
-DespidoIneficaz.lean,48,codigo-trabajo,23,sí,no,1.0,152.1 153 187 195.1,153,sí,la o el juzgador dispondrá el reintegro inmediato al trabajo de la mujer despedida en estado de embarazo o en periodo de
-DespidoIneficaz.lean,51,codigo-trabajo,28,sí,no,1.0,152.1 153 187 195.1,152.1,sí,si luego del uso de la licencia sin remuneración a la que se acoja el padre o la madre fuesen despedidos por este hecho
-DespidoIneficaz.lean,82,codigo-trabajo,72,sí,sí,1.0,187,187,sí,esta garantía se extenderá durante el tiempo en que el dirigente ejerza sus funciones y un año más y protegerá por igual
-DespidoIneficaz.lean,108,codigo-trabajo,38,sí,no,1.0,195.2,195.2,sí,una vez producido el despido la persona trabajadora afectada deberá deducir su acción ante la jueza o el juez del trabaj
-DespidoIneficaz.lean,122,codigo-trabajo,37,sí,no,1.0,195.3,195.3,sí,declarada la ineficacia se entenderá que la relación laboral no se ha interrumpido por el hecho que la ha motivado y se
-DespidoIneficaz.lean,128,codigo-trabajo,45,sí,no,1.0,188 195.3,195.3,sí,cuando la persona trabajadora despedida decida a pesar de la declaratoria de ineficacia del despido no continuar la rela
-DespidoIneficaz.lean,164,codigo-trabajo,57,sí,no,1.0,195.3,195.3,sí,en cualquier caso de despido por discriminación sea por afectar al trabajador debido a su condición de adulto mayor u or
+DespidoIneficaz.lean,15,codigo-trabajo,11,sí,no,1.0,56 187 195.1 195.3 332,195.3,sí,de conformidad a lo estipulado en la ley orgánica de discapacidades
+DespidoIneficaz.lean,41,codigo-trabajo,31,sí,no,1.0,152.1 153 187 195.1,195.1,sí,se considerará ineficaz el despido intempestivo de personas trabajadoras en estado de embarazo o asociado a su condición
+DespidoIneficaz.lean,45,codigo-trabajo,21,sí,no,1.0,152.1 153 187 195.1,187,sí,el despido intempestivo de la trabajadora o el trabajador miembro de la directiva de la organización de trabajadores ser
+DespidoIneficaz.lean,49,codigo-trabajo,23,sí,no,1.0,152.1 153 187 195.1,153,sí,la o el juzgador dispondrá el reintegro inmediato al trabajo de la mujer despedida en estado de embarazo o en periodo de
+DespidoIneficaz.lean,52,codigo-trabajo,28,sí,no,1.0,152.1 153 187 195.1,152.1,sí,si luego del uso de la licencia sin remuneración a la que se acoja el padre o la madre fuesen despedidos por este hecho
+DespidoIneficaz.lean,83,codigo-trabajo,72,sí,sí,1.0,187,187,sí,esta garantía se extenderá durante el tiempo en que el dirigente ejerza sus funciones y un año más y protegerá por igual
+DespidoIneficaz.lean,109,codigo-trabajo,38,sí,no,1.0,195.2,195.2,sí,una vez producido el despido la persona trabajadora afectada deberá deducir su acción ante la jueza o el juez del trabaj
+DespidoIneficaz.lean,123,codigo-trabajo,37,sí,no,1.0,195.3,195.3,sí,declarada la ineficacia se entenderá que la relación laboral no se ha interrumpido por el hecho que la ha motivado y se
+DespidoIneficaz.lean,129,codigo-trabajo,45,sí,no,1.0,188 195.3,195.3,sí,cuando la persona trabajadora despedida decida a pesar de la declaratoria de ineficacia del despido no continuar la rela
+DespidoIneficaz.lean,165,codigo-trabajo,57,sí,no,1.0,195.3,195.3,sí,en cualquier caso de despido por discriminación sea por afectar al trabajador debido a su condición de adulto mayor u or
 FondoReserva.lean,12,codigo-trabajo,9,sí,sí,1.0,196 201,196,sí,de acuerdo con lo dispuesto en el artículo 95
 FondoReserva.lean,26,codigo-trabajo,38,sí,sí,1.0,196,196,sí,todo trabajador que preste servicios por más de un año tiene derecho a que el empleador le abone una suma equivalente a
 FondoReserva.lean,59,codigo-trabajo,50,sí,sí,1.0,197 198,197,sí,si el trabajador se separa o es separado antes de completar el primer año de servicio no tendrá derecho a este fondo de
@@ -3505,9 +3505,9 @@ LopdInclusionLaboral.lean,171,lopd,50,sí,no,1.0,54,54,sí,las o los empleadores
 LopdInclusionLaboral.lean,175,lopd,22,sí,no,1.0,54,54,sí,siempre que no hayan sido contratados para cumplir con la exigencia del personal mínimo con discapacidad fijado en el cu
 LopdInclusionLaboral.lean,198,lopd,27,sí,no,1.0,54,54,sí,se podrán constituir centros especiales de empleo públicos o particulares con sujeción a la ley integrados al menos por
 LopdInclusionLaboral.lean,215,lopd,45,sí,no,1.0,56 188,56,sí,en el caso de despido injustificado de una persona con discapacidad o de quien tenga a su cargo la manutención de la per
-LopdInclusionLaboral.lean,253,lopd,26,sí,no,1.0,56,56,sí,la estabilidad laboral se extiende a los contratos ocasionales celebrados entre una persona con discapacidad y una entid
-LopdInclusionLaboral.lean,261,lopd,46,sí,no,1.0,56,56,sí,para la cesación de funciones por supresión de puestos o por compra de renuncias con indemnización no se considerarán lo
-LopdInclusionLaboral.lean,282,lopd,24,sí,no,1.0,57 152,57,sí,el permiso por maternidad se ampliará por tres meses adicionales en el caso del nacimiento de niñas o niños con discapac
-LopdInclusionLaboral.lean,293,lopd,19,sí,no,1.0,57 330,57,sí,se prohíbe disminuir la remuneración de la o del trabajador con discapacidad por cualquier circunstancia relativa a su c
-LopdInclusionLaboral.lean,305,lopd,45,sí,no,1.0,57 58,58,sí,las y los servidores públicos y las y los empleados privados contratados en jornada de trabajo de ocho horas diarias que
-LopdInclusionLaboral.lean,323,lopd,51,sí,no,1.0,58,58,sí,el permiso médico otorgado a la niña niño o adolescente con discapacidad se trasladará a la persona en calidad de sustit
+LopdInclusionLaboral.lean,268,lopd,26,sí,no,1.0,56,56,sí,la estabilidad laboral se extiende a los contratos ocasionales celebrados entre una persona con discapacidad y una entid
+LopdInclusionLaboral.lean,276,lopd,46,sí,no,1.0,56,56,sí,para la cesación de funciones por supresión de puestos o por compra de renuncias con indemnización no se considerarán lo
+LopdInclusionLaboral.lean,297,lopd,24,sí,no,1.0,57 152,57,sí,el permiso por maternidad se ampliará por tres meses adicionales en el caso del nacimiento de niñas o niños con discapac
+LopdInclusionLaboral.lean,308,lopd,19,sí,no,1.0,57 330,57,sí,se prohíbe disminuir la remuneración de la o del trabajador con discapacidad por cualquier circunstancia relativa a su c
+LopdInclusionLaboral.lean,320,lopd,45,sí,no,1.0,57 58,58,sí,las y los servidores públicos y las y los empleados privados contratados en jornada de trabajo de ocho horas diarias que
+LopdInclusionLaboral.lean,338,lopd,51,sí,no,1.0,58,58,sí,el permiso médico otorgado a la niña niño o adolescente con discapacidad se trasladará a la persona en calidad de sustit

@@ -9,7 +9,8 @@ Estas decisiones son del proyecto. No son criterios de la Corte
 Constitucional, de la Corte Nacional ni del Ministerio del Trabajo.
 
 El 10 de diciembre de 2026 el titular pidió a Claude decidir las
-interpretaciones abiertas. Cada una dice ahora su fundamento. Los estados son:
+interpretaciones abiertas, y el 14 de diciembre de 2026 todas las que
+seguían abiertas, de la I-61 en adelante. Cada una dice su fundamento. Los estados son:
 
 - **Convención:** una regla de cálculo que la ley no fija.
 - **Decidida:** el proyecto adoptó una lectura y dice por qué.
@@ -507,3 +508,4 @@ interpretaciones abiertas. Cada una dice ahora su fundamento. Los estados son:
 | I-1614 | LOPD 87 | En rutas aéreas internacionales, "la misma que no será menor al veinticinco por ciento de la tarifa regular" se aplica al pie de la letra como piso de la tarifa. Así leída no garantiza descuento alguno; la lectura de un descuento mínimo del 25 % no está en el texto. | Abierta |
 | I-1615 | LOPD 63 | Con un número impar de aportaciones exigidas, la reducción del 50 % deja la mitad redondeada hacia abajo. Fundamento: el Art. 4, numeral 2, manda aplicar la norma en el sentido más favorable. | Abierta |
 | I-1616 | LOPD 69 | El 4 % de unidades accesibles por cooperativa se exige sin redondear, como el cupo laboral (I-1605). | Abierta |
+| I-1617 | CT 195.3, LOPD 56 | El Art. 195.3 del Código del Trabajo remite a la Ley Orgánica de Discapacidades de 2012 para indemnizar el despido injustificado de una persona con discapacidad. Esa remisión se lee hacia el Art. 56 de la Ley Orgánica de las Personas con Discapacidad: dieciocho meses de la mejor remuneración más la indemnización del Art. 188. Fundamento: La disposición derogatoria primera de la LOPD deroga la ley de 2012 "y todas sus reformas posteriores", y su Art. 56 regula la misma indemnización; leer la remisión como vacía dejaría sin regla un despido que las dos leyes quisieron indemnizar. El titular pidió decidirla el 14 de diciembre de 2026. | Decidida |

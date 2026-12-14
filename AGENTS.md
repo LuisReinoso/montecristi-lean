@@ -65,7 +65,8 @@ existentes (`Asamblea.lean`, `FuncionJudicial.lean`). Copiar su patrón.
 
 - Cualquier lectura que el texto no fija va en `docs/interpretaciones.md` como el siguiente `I-xx`,
   con estado `Abierta`. No marcar ninguna como decidida sin que el titular lo pida. El 10 de
-  diciembre de 2026 pidió decidir las I-03 a I-60: cada decisión lleva su fundamento.
+  diciembre de 2026 pidió decidir las I-03 a I-60, y el 14 de diciembre de 2026 todas las que seguían
+  abiertas: cada decisión lleva su fundamento.
 - Mantener las filas ordenadas por número.
 
 ## Scripts de Python
