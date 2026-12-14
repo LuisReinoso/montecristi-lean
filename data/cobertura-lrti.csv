@@ -3,20 +3,20 @@ articulo,estado,archivo,nota
 2,sin_regla,,Concepto de renta
 3,sin_regla,,"Sujeto activo: el Estado, por medio del SRI"
 4,sin_regla,,Sujetos pasivos del impuesto a la renta
-innumerado-tras-4-1,pendiente,,
-4.1,pendiente,,
-innumerado-tras-4.1-1,pendiente,,
+innumerado-tras-4-1,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Paraíso fiscal: dos de tres condiciones, tasa menor al 60 %"
+4.1,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Residencia fiscal: 183 días, núcleo de intereses, cuatro períodos y literal d"
+innumerado-tras-4.1-1,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Residencia fiscal temporal: US$ 150.000 o US$ 2.510 mensuales, 120 días, 5 años"
 4.2,sin_regla,,Residencia fiscal de sociedades: constituidas en Ecuador
 4.3,sin_regla,,Residencia fiscal como domicilio o residencia
-innumerado-tras-4.3-1,pendiente,,
-5,pendiente,,
+innumerado-tras-4.3-1,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,Partes relacionadas por parentesco (numeral 8)
+5,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Ingresos conyugales por mitades, trabajo al que lo percibe"
 6,sin_regla,,La sucesión indivisa como unidad económica
 7,sin_regla,,Ejercicio impositivo del 1 de enero al 31 de diciembre
 8,sin_regla,,Lista de ingresos de fuente ecuatoriana
 9,formalizado,LeyesEcuador/RegimenTributario/Exenciones.lean,"Fondos inmobiliarios, décimos, indemnizaciones (con el Código del Trabajo), mayores de 65 y discapacidad, inmuebles y plazo fijo (I-307)"
-innumerado-tras-9-1,pendiente,,
-innumerado-tras-9-2,pendiente,,
-innumerado-tras-9-3,pendiente,,
+innumerado-tras-9-1,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Zonas francas: 0 % cinco años, luego 15 %"
+innumerado-tras-9-2,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,Exoneración por 10 años hasta el monto invertido
+innumerado-tras-9-3,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Turismo: 7 años, US$ 100.000 y 10 % rural"
 9.1,derogado,,
 9.2,derogado,,
 9.3,derogado,,
@@ -27,11 +27,11 @@ innumerado-tras-9-3,pendiente,,
 10,formalizado,LeyesEcuador/RegimenTributario/Deducciones.lean,"Tope de intereses, participación laboral (CT 97), discapacidad, plazas para mujeres e incobrables (I-308, I-309)"
 innumerado-tras-10-1,sin_regla,,Impuestos diferidos: remite al reglamento
 innumerado-tras-10-2,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,Rebaja por gastos personales: 18 % con tope en canastas
-innumerado-tras-10-3,pendiente,,
-innumerado-tras-10-4,pendiente,,
+innumerado-tras-10-3,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Rebaja por donación a la fuerza pública, tope de 30 %"
+innumerado-tras-10-4,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,"Rebaja por donación de vivienda social, tope de 30 %; sin tope conjunto"
 innumerado-tras-10-5,derogado,,Derogado por la Sentencia 51-25-IN/25
 11,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Compensación de pérdidas: 25 % por período, cinco períodos (I-313)"
-12,pendiente,,
+12,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,Amortización de intangibles en el plazo del contrato o 20 años
 13,pendiente,,
 14,pendiente,,
 15,sin_regla,,Rentas vitalicias: deducción según cálculo matemático
@@ -73,7 +73,7 @@ innumerado-tras-26-1,formalizado,LeyesEcuador/RegimenTributario/RentaSectorial.l
 35.8,sin_regla,,Declaración según el reglamento
 35.9,sin_regla,,Deberes formales de los operadores no residentes
 36,formalizado,LeyesEcuador/RegimenTributario/RentaPersonas.lean,"Tablas de 2026 (renta y herencias), no residentes, premios, plazos y prescripción (I-305, I-306)"
-innumerado-tras-36-1,pendiente,,
+innumerado-tras-36-1,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,Deducciones de la herencia
 37,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,"Tarifa de 25 %, recargo de tres puntos con umbral de 50 % y préstamos a socios (I-313)"
 innumerado-tras-37-1,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,Estabilidad tributaria: dos puntos más por cinco años
 innumerado-tras-37-2,formalizado,LeyesEcuador/RegimenTributario/RentaSociedades.lean,Impuesto único de 10 % a la utilidad en venta de acciones (I-311)
@@ -103,7 +103,7 @@ innumerado-tras-48-1,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMult
 49,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,Crédito por impuesto pagado en el exterior hasta el atribuible
 50,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMultas.lean,"Comprobante en cinco días, multa por no retener y 5 % por no entregar comprobante"
 51,sin_regla,,Destino del impuesto
-51.1,pendiente,,
+51.1,formalizado,LeyesEcuador/RegimenTributario/ResidenciaYBeneficios.lean,Compañía foránea controlada: 25 % y tasa menor al 60 %
 51.2,sin_regla,,Rentas alcanzadas por el régimen CFC
 51.3,sin_regla,,Atribución al beneficiario final
 51.4,sin_regla,,Ejercicio en que se gravan las rentas CFC

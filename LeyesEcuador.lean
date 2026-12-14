@@ -140,3 +140,4 @@ import LeyesEcuador.RegimenTributario.RentaSociedades
 import LeyesEcuador.RegimenTributario.Rimpe
 import LeyesEcuador.RegimenTributario.RetencionesYMultas
 import LeyesEcuador.RegimenTributario.RentaSectorial
+import LeyesEcuador.RegimenTributario.ResidenciaYBeneficios
