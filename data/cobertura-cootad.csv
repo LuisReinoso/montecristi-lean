@@ -1,0 +1,633 @@
+articulo,estado,archivo,nota
+1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+2,pendiente,,
+3,pendiente,,
+4,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+5,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+6,pendiente,,
+7,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+8,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+9,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+10,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+11,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+12,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+13,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+14,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+15,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+16,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+17,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+18,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+19,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+20,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+21,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+22,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+23,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+24,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+25,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+26,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+27,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+28,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+29,pendiente,,
+30,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+31,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+32,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+33,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+34,pendiente,,
+35,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+36,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+37,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+38,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+39,pendiente,,
+40,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+41,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+42,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+43,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+44,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+45,pendiente,,
+46,pendiente,,
+47,pendiente,,
+48,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+49,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+50,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+51,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+52,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+53,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+54,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+55,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+56,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+57,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+58,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+59,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+60,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+61,pendiente,,
+62,pendiente,,
+63,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+64,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+65,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+66,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+67,pendiente,,
+68,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+69,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+70,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+71,pendiente,,
+72,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+73,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+74,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+75,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+76,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+77,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+78,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+79,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+80,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+81,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+82,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+83,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+84,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+85,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+86,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+87,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+88,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+89,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+90,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+91,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+92,pendiente,,
+93,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+94,pendiente,,
+95,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+96,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
+97,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+98,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+99,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+100,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+101,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+102,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+103,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+104,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+105,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+106,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+107,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+108,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+109,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+110,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+111,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+112,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+113,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+114,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+115,pendiente,,
+116,pendiente,,
+117,pendiente,,
+118,pendiente,,
+119,pendiente,,
+120,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+121,pendiente,,
+122,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+123,pendiente,,
+124,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+125,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+126,pendiente,,
+127,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+128,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+129,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+130,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+131,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+132,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+133,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+134,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+135,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+136,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+137,pendiente,,
+138,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+139,pendiente,,
+140,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+140.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+141,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+142,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+143,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+144,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+145,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+146,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+147,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+148,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+149,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+150,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+151,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+152,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+153,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+154,pendiente,,
+155,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+156,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+157,pendiente,,
+158,pendiente,,
+159,pendiente,,
+160,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+161,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+162,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+163,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+164,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+165,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+166,pendiente,,
+167,pendiente,,
+168,pendiente,,
+169,pendiente,,
+170,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+171,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+172,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+173,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+174,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+175,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+176,pendiente,,
+177,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+178,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+179,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+180,pendiente,,
+181,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+182,pendiente,,
+183,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+184,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+185,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+186,pendiente,,
+187,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+188,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+189,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+190,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+191,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+192,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,"21 % y 10 %, reparto 27/67/6 y sanción del Art. 198.6 (I-701 a I-703)"
+193,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,dos tramos (I-704)
+194,sin_regla,,"la fórmula está en el R.O.-S. 303, p. 49; Lexis no la reproduce"
+195,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,literal f): mitad en partes iguales
+196,sin_regla,,el incremento depende de un índice de precios que la ley no define
+197,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,revisión cada cuatro años (I-705)
+198,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,"30 % y 70 %; topes de las juntas parroquiales (I-706, I-707)"
+198.1,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,regla del 70 % de egresos no financieros
+198.2,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+198.3,sin_regla,,verificación de la regla en el anexo presupuestario; sin cifra propia
+198.4,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,publicación hasta el día 15 (I-708)
+198.5,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,seguimiento en 60 días (I-708)
+198.6,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,porcentajes del Art. 271 si no se cumple la regla (I-701)
+199,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,promedio de los últimos tres años
+200,sin_regla,,transferencias mensuales que crecen con los ingresos; sin monto propio
+201,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,piso del monto de 2008
+202,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+203,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+204,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,piso: promedio de cuatro años
+205,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+206,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+207,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+208,sin_regla,,remite a leyes sectoriales
+209,sin_regla,,destino de las transferencias sin cifra
+210,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+211,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+212,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+213,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,deuda flotante y último semestre (I-712)
+214,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+215,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+216,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"ejercicio del 1 de enero al 31 de diciembre, sin prórroga"
+217,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+218,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+219,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+220,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+221,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+222,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+223,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+224,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+225,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+226,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+227,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+228,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+229,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+230,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+231,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+232,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+233,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,plan operativo antes del 10 de septiembre (I-709)
+234,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+235,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,estimación antes del 30 de julio (I-709)
+236,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,base de la estimación de ingresos (I-710)
+237,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,límites del gasto hasta el 15 de agosto
+238,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+239,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,proyectos hasta el 30 de septiembre
+240,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,anteproyecto hasta el 20 de octubre
+241,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+242,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,proyecto definitivo hasta el 31 de octubre
+243,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,gastos no exceden ingresos más financiamiento complementario
+244,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,informe de la comisión hasta el 20 de noviembre
+245,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,aprobación hasta el 10 de diciembre o vigencia del proyecto
+246,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,no aumentar la estimación de ingresos
+247,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"veto hasta el 15 y pronunciamiento hasta el 20 de diciembre, dos tercios (I-711)"
+248,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"sanción en tres días, vigencia el 1 de enero"
+249,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,10 % de ingresos no tributarios a grupos de atención prioritaria
+249.1,derogado,,"agregado por la Ley Orgánica de Solidaridad Nacional (R.O.-6S. 56, 10-VI-2025), declarada inconstitucional por la forma (R.O. E.C. 96, 3-X-2025)"
+250,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+251,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,cupos en los primeros ocho días; compromisos anulados al 31 de diciembre
+252,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+253,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+254,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+255,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+256,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,quién autoriza los traspasos
+257,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,traspasos prohibidos
+258,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+259,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,condiciones de los suplementos de crédito
+260,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,suplementos en el segundo semestre o por emergencia
+261,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+262,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+263,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,ingresos posteriores al cierre
+264,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+265,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,liquidación hasta el 31 de enero; superávit o déficit (I-713)
+266,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+267,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+268,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+269,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+270,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+271,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+272,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+273,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
+274,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+275,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+276,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+277,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+278,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+279,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+280,pendiente,,
+281,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+282,pendiente,,
+283,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+284,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+285,pendiente,,
+286,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+287,pendiente,,
+288,pendiente,,
+289,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+290,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+291,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+292,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+293,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+294,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+295,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+296,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+297,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+298,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+299,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+300,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+301,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+302,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+303,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+304,pendiente,,
+305,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+306,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+307,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+308,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+309,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+310,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+311,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+312,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+313,pendiente,,
+314,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+315,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+316,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+317,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+318,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"frecuencia de sesiones, 72 horas, orden del día (I-714)"
+319,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"extraordinaria: un tercio de los miembros, 24 horas"
+320,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"quórum: mitad más uno, igual a la mayoría absoluta"
+321,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,votos en blanco y dirimente del ejecutivo (I-715)
+322,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"mayoría, dos debates, ocho días, insistencia con dos tercios (I-716)"
+323,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,simple mayoría; dos sesiones en las juntas (I-716)
+324,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,remisión en noventa días
+325,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,hasta dos representantes por organización
+326,sin_regla,,procedimiento sin cifra ni plazo propio
+327,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+328,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,diez por ciento del presupuesto a grupos de atención prioritaria (I-719)
+329,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
+330,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
+331,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
+332,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,remoción con dos tercios
+333,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+334,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,inasistencia a tres sesiones seguidas
+335,sin_regla,,procedimiento sin cifra ni plazo propio
+336,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"términos, dos tercios con el ejecutivo, consulta al TCE, nueva elección (I-717)"
+337,sin_regla,,procedimiento sin cifra ni plazo propio
+338,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+339,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+340,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+341,pendiente,,
+342,pendiente,,
+343,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+344,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+345,pendiente,,
+346,pendiente,,
+347,pendiente,,
+348,pendiente,,
+349,pendiente,,
+350,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+351,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+352,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+353,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+354,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+355,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+356,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+357,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+358,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"topes de remuneración y dietas: 50 %, 40 %, 80 %, 10 % (I-718)"
+359,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+360,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+361,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+361.1,pendiente,,
+362,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+363,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+364,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+365,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+366,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+367,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+368,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+369,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+370,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+371,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+372,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+373,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+374,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+375,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+376,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+377,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+378,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+379,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+380,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+381,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+382,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+383,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+384,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+385,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+386,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+387,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+388,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+389,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+390,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+391,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+392,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+393,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+394,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+395,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+396,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+397,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+398,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+399,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+400,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+401,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+402,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+403,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+404,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+405,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+406,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+407,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+408,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+409,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+410,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+411,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+412,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+413,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
+414,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+415,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+416,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+417,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+418,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+419,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+420,pendiente,,
+421,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+422,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+423,pendiente,,
+424,pendiente,,
+425,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+426,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+427,pendiente,,
+428,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+429,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+430,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+431,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+432,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+433,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+434,pendiente,,
+434.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+435,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+436,pendiente,,
+437,pendiente,,
+438,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+439,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+440,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+441,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+442,pendiente,,
+443,pendiente,,
+444,pendiente,,
+445,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+446,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+447,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+448,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+449,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+450,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+451,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+452,pendiente,,
+453,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+454,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+455,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+456,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+457,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+458,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+459,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+460,pendiente,,
+461,pendiente,,
+462,pendiente,,
+463,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+464,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+465,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+466,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+466.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+467,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+468,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+469,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
+470,pendiente,,
+471,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+472,pendiente,,
+473,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+474,pendiente,,
+475,pendiente,,
+476,pendiente,,
+477,derogado,,"derogado por la Disposición Derogatoria Décimo Primera de la ley del R.O.-S. 166, 21-I-2014"
+478,derogado,,"derogado por la Disposición Derogatoria Décimo Primera de la ley del R.O.-S. 166, 21-I-2014"
+479,pendiente,,
+480,pendiente,,
+481,pendiente,,
+481.1,pendiente,,
+482,pendiente,,
+482.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+483,pendiente,,
+484,pendiente,,
+485,pendiente,,
+486,pendiente,,
+487,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
+488,pendiente,,
+489,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+490,pendiente,,
+491,pendiente,,
+492,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+493,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+494,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+495,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,valor = suelo por superficie más edificaciones
+496,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,actualización cada bienio
+497,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+498,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+499,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+500,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+501,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+502,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+503,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"rebaja del 20 al 40 %, tope del 50 %; solicitud hasta el 30 de noviembre"
+504,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"banda urbana de 0,25 a 5 por mil"
+505,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,tarifa sobre el valor acumulado
+506,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+507,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,recargo de dos por mil y excepciones (I-720)
+508,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,uno y dos por mil en zonas de promoción inmediata (I-720)
+509,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,exención urbano-marginal hasta 25 SBU
+510,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,exenciones temporales de cinco y dos años; 48 000 dólares
+511,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+512,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,descuentos por quincena y recargo del 10 % (I-721)
+513,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+514,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+515,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+516,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+517,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"banda rural de 0,25 a 3 por mil"
+518,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,tarifa sobre el valor acumulado
+519,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+520,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,exención rural hasta 15 SBU
+521,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,deducción hasta el 50 %; pérdida de más del 20 %
+522,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,actualización cada bienio
+523,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,dos dividendos y descuento del 10 % (I-722)
+524,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
+525,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,"multas del 25 al 125 % y del 12,5 al 250 % del SBU"
+526,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,información en los diez primeros días del mes
+526.1,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,avalúo entre el 70 y el 100 %; certificado en cinco días hábiles
+527,sin_regla,,lista de hechos gravados sin cifra
+528,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+529,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+530,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+531,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+532,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+533,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+534,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+535,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+536,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+537,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+538,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+539,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+540,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+541,sin_regla,,lista de exenciones sin cifra
+542,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+543,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+544,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+545,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+545.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+545.2,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+546,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+547,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+548,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+549,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+550,sin_regla,,lista de exenciones sin cifra
+551,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+552,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+553,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+554,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+555,formalizado,LeyesEcuador/COOTAD/ImpuestosMunicipales.lean,
+556,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+557,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+558,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+559,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+560,formalizado,LeyesEcuador/COOTAD/AlcabalaYUtilidades.lean,
+561,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+561.1,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.2,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.3,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.4,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.5,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.6,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.7,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.8,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.9,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.10,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.11,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.12,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.13,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.14,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.15,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.16,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.17,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+561.18,derogado,,"Ley de Plusvalía derogada (R.O.-S. 206, 22-III-2018)"
+562,sin_regla,,remite a leyes especiales
+563,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+564,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+565,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+566,pendiente,,
+567,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+568,sin_regla,,"lista de servicios con tasa, sin cifra"
+569,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+570,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+571,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+572,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+573,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+574,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+575,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+576,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+577,sin_regla,,lista de obras sin cifra
+578,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+579,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+580,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+581,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+582,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+583,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+584,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+585,sin_regla,,remite a la ordenanza
+586,sin_regla,,remite a la ordenanza
+587,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+588,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+589,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+590,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+591,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+592,sin_regla,,remite a la ordenanza
+593,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
+594,pendiente,,
+595,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+596,pendiente,,
+597,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+598,pendiente,,

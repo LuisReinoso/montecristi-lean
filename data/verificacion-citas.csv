@@ -1845,6 +1845,215 @@ Responsabilidad.lean,168,coip,35,sí,sí,1.0,26,26,sí,responde por delito prete
 Responsabilidad.lean,179,coip,34,sí,sí,1.0,5 16,5,sí,favorabilidad en caso de conflicto entre dos normas de la misma materia que contemplen sanciones diferentes para un mism
 Responsabilidad.lean,183,coip,29,sí,sí,1.0,5 16,16,sí,se aplicará la ley penal posterior más benigna sin necesidad de petición de preferencia sobre la ley penal vigente al ti
 Responsabilidad.lean,194,coip,23,sí,sí,1.0,5,5,sí,al resolver la impugnación de una sanción no se podrá empeorar la situación de la persona procesada cuando esta es la ún
+AlcabalaYUtilidades.lean,21,cootad,25,sí,no,1.0,532,532,sí,la base del impuesto será el valor contractual si éste fuere inferior al avalúo de la propiedad que conste en el catastr
+AlcabalaYUtilidades.lean,27,cootad,11,sí,no,1.0,535,535,sí,sobre la base imponible se aplicará el uno por ciento 1
+AlcabalaYUtilidades.lean,39,cootad,40,sí,no,1.0,532,532,sí,si el contribuyente formulare el reclamo se aceptará provisionalmente el pago de los impuestos teniendo como base el val
+AlcabalaYUtilidades.lean,53,cootad,38,sí,no,1.0,532,532,sí,podrá pagarse provisionalmente el impuesto con base en el avalúo existente o del valor fijado en el contrato más un vein
+AlcabalaYUtilidades.lean,60,cootad,35,sí,no,1.0,532,532,sí,en las permutas cada uno de los contratantes pagará el impuesto sobre el valor de la propiedad que transfiera pero habrá
+AlcabalaYUtilidades.lean,66,cootad,24,sí,no,1.0,533,533,sí,en los casos de permuta se causará únicamente el setenta y cinco por ciento del impuesto total a cargo de uno de los con
+AlcabalaYUtilidades.lean,82,cootad,61,sí,no,1.0,533,533,sí,que se repitiese dentro de los tres años contados desde la fecha en que se efectuó el acto o contrato anteriormente suje
+AlcabalaYUtilidades.lean,117,cootad,48,sí,no,1.0,534,534,sí,que se efectuaren a las sociedades cooperativas cuando su capital no exceda de diez remuneraciones mensuales mínimas uni
+AlcabalaYUtilidades.lean,131,cootad,22,sí,no,1.0,536,536,sí,el monto del impuesto adicional no podrá exceder del cincuenta por ciento 50 de la tarifa básica que establece el artícu
+AlcabalaYUtilidades.lean,135,cootad,36,sí,no,1.0,536,536,sí,ni la suma de los adicionales excederá del ciento por ciento de esa tarifa básica en caso de que excediere se cobrará ún
+AlcabalaYUtilidades.lean,156,cootad,43,sí,no,1.0,530,530,sí,cuando un inmueble estuviere ubicado en la jurisdicción de dos o más municipios éstos cobrarán el impuesto en proporción
+AlcabalaYUtilidades.lean,168,cootad,19,sí,no,1.0,530,530,sí,el tesorero remitirá el impuesto total o su parte proporcional según el caso dentro de cuarenta y ocho horas
+AlcabalaYUtilidades.lean,172,cootad,19,sí,no,1.0,530,530,sí,en caso de no hacerlo incurrirá en la multa del tres por ciento mensual del impuesto que deba remitir
+AlcabalaYUtilidades.lean,181,cootad,20,sí,no,1.0,537 560,537,sí,serán sancionados con una multa igual al ciento por ciento del monto del tributo que se hubiere dejado de cobrar
+AlcabalaYUtilidades.lean,184,cootad,17,sí,no,1.0,537 560,560,sí,una multa igual al cien por ciento del monto del tributo que se hubiere dejado de cobrar
+AlcabalaYUtilidades.lean,188,cootad,36,sí,no,1.0,537 560,537,sí,aún cuando se efectúe la cabal recaudación del impuesto serán sancionados con una multa que fluctuará entre el 25 y el 1
+AlcabalaYUtilidades.lean,191,cootad,22,sí,no,1.0,537 560,560,sí,multa que fluctúe entre el veinticinco por ciento 25 y el ciento veinticinco por ciento 125 de la remuneración mensual m
+AlcabalaYUtilidades.lean,206,cootad,21,sí,no,1.0,557 559,557,sí,las municipalidades deducirán de las utilidades los valores pagados por concepto de contribuciones especiales de mejoras
+AlcabalaYUtilidades.lean,208,cootad,14,sí,no,1.0,557 559,559,sí,además de las deducciones que hayan de efectuarse por mejoras y costo de adquisición
+AlcabalaYUtilidades.lean,215,cootad,50,sí,no,1.0,559,559,sí,el cinco por ciento 5 de las utilidades líquidas por cada año que haya transcurrido a partir del momento de la adquisici
+AlcabalaYUtilidades.lean,219,cootad,12,sí,no,1.0,559,559,sí,la desvalorización de la moneda según informe al respecto del banco central
+AlcabalaYUtilidades.lean,225,cootad,29,sí,no,1.0,556,556,sí,se establece el impuesto del diez por ciento 10 sobre las utilidades y plusvalía que provengan de la transferencia de in
+ContribucionMejoras.lean,33,cootad,29,sí,no,1.0,578,578,sí,la base de este tributo será el costo de la obra respectiva prorrateado entre las propiedades beneficiadas en la forma y
+ContribucionMejoras.lean,40,cootad,26,sí,no,1.0,576,576,sí,los propietarios solamente responderán hasta por el valor de la propiedad de acuerdo con el avalúo municipal actualizado
+ContribucionMejoras.lean,48,cootad,58,sí,no,1.0,579 580,579,sí,a el cuarenta por ciento 40 será prorrateado entre todas las propiedades sin excepción en proporción a las medidas de su
+ContribucionMejoras.lean,53,cootad,25,sí,no,1.0,579 580,579 580,sí,a el cuarenta por ciento 40 será prorrateado entre todas las propiedades sin excepción en proporción a las medidas de su
+ContribucionMejoras.lean,87,cootad,40,sí,no,1.0,579,579,sí,el costo de los pavimentos rurales se distribuirá entre todos los predios rurales aplicando un procedimiento de solidari
+ContribucionMejoras.lean,95,cootad,28,sí,no,1.0,581 582,581,sí,la totalidad del costo de las aceras construidas por las municipalidades será reembolsado mediante esta contribución por
+ContribucionMejoras.lean,98,cootad,26,sí,no,1.0,581 582,582,sí,deberá ser cobrado en su totalidad a los dueños de las respectivas propiedades con frente a la vía con el recargo señala
+ContribucionMejoras.lean,103,cootad,41,sí,no,1.0,583,583,sí,cuando se trate de construcción de nuevas redes de alcantarillado en sectores urbanizados o de la reconstrucción y ampli
+ContribucionMejoras.lean,110,cootad,34,sí,no,1.0,584,584,sí,será cobrada por la municipalidad o distrito metropolitano en la parte que se requiera una vez deducidas las tasas por s
+ContribucionMejoras.lean,126,cootad,28,sí,no,1.0,588,588,sí,costos de los estudios y administración del proyecto programación fiscalización y dirección técnica estos gastos no podr
+ContribucionMejoras.lean,132,cootad,12,sí,no,1.0,588,588,sí,los costos de las obras cuyo reembolso se permite son los siguientes
+ContribucionMejoras.lean,146,cootad,26,sí,no,1.0,590,590,sí,en el caso de división de propiedades con débitos pendientes por contribución de mejoras los propietarios tendrán derech
+ContribucionMejoras.lean,153,cootad,38,sí,no,1.0,593,593,sí,el monto total de este tributo no podrá exceder del cincuenta por ciento 50 del mayor valor experimentado por el inmuebl
+CreacionCircunscripciones.lean,25,cootad,45,sí,no,1.0,15,15,sí,dos o más provincias con continuidad territorial superficie regional mayor a veinte mil kilómetros cuadrados y un número
+CreacionCircunscripciones.lean,28,cootad,19,sí,no,1.0,15,15,sí,que el territorio de la región a conformarse no supere el veinte por ciento del total del territorio nacional
+CreacionCircunscripciones.lean,51,cootad,26,sí,no,1.0,16,16,sí,se iniciará con las resoluciones adoptadas por los consejos provinciales respectivos con el voto favorable de las dos te
+CreacionCircunscripciones.lean,58,cootad,54,sí,no,1.0,16 245,16,sí,la asamblea nacional aprobará el proyecto de ley en un plazo máximo de ciento veinte días contados desde su recepción en
+CreacionCircunscripciones.lean,73,cootad,39,sí,no,1.0,16,16,sí,verificará su conformidad con la constitución en un plazo máximo de cuarenta y cinco días contados a partir de la fecha
+CreacionCircunscripciones.lean,76,cootad,16,sí,no,1.0,16,16 78,sí,con las modificaciones la corte constitucional emitirá su dictamen en un plazo máximo de diez días
+CreacionCircunscripciones.lean,87,cootad,14,sí,no,1.0,16,16,sí,dentro de los quince días siguientes la convocatoria a consulta popular en dichas provincias
+CreacionCircunscripciones.lean,88,cootad,26,sí,no,1.0,16,16 79,sí,el consejo nacional electoral realizará la convocatoria a consulta popular dentro de los cuarenta y cinco días siguiente
+CreacionCircunscripciones.lean,94,cootad,25,sí,no,1.0,16,16,sí,si la consulta fuera aprobada por la mayoría absoluta de los votos válidamente emitidos en cada provincia la ley y el es
+CreacionCircunscripciones.lean,107,cootad,34,sí,no,1.0,19,19,sí,a una población residente en el territorio de la futura provincia de al menos el tres por ciento de la población total n
+CreacionCircunscripciones.lean,109,cootad,17,sí,no,1.0,19,19,sí,d los cantones que promuevan el proceso de provincialización deberán tener al menos diez años de creación
+CreacionCircunscripciones.lean,130,cootad,38,sí,no,1.0,23 27,23,sí,dos o más cantones contiguos podrán fusionarse por iniciativa propia para constituirse en un nuevo cantón para lo que se
+CreacionCircunscripciones.lean,133,cootad,43,sí,no,1.0,23 27,27,sí,dos o más parroquias rurales contiguas de un cantón podrán fusionarse por iniciativa propia para constituirse en una nue
+CreacionCircunscripciones.lean,141,cootad,16,sí,no,1.0,23 27,23,sí,ordenará que se convoque a elecciones de autoridades dentro de los subsiguientes cuarenta y cinco días
+CreacionCircunscripciones.lean,142,cootad,8,sí,no,1.0,23 27,27,sí,dentro de los próximos cuarenta y cinco días
+CreacionCircunscripciones.lean,159,cootad,32,sí,no,1.0,74,74,sí,el cantón o conjunto de cantones contiguos en los que existan conurbaciones con un número de habitantes mayor al siete p
+CreacionCircunscripciones.lean,170,cootad,26,sí,no,1.0,75,75,sí,se iniciará con la resolución o resoluciones adoptadas por el o los concejos municipales respectivos con el voto favorab
+CreacionCircunscripciones.lean,187,cootad,13,sí,no,1.0,76,76,sí,lo remitirá en un plazo máximo de diez días a la asamblea nacional
+CreacionCircunscripciones.lean,188,cootad,55,sí,no,1.0,76,76,sí,la asamblea nacional aprobará el proyecto de ley en un plazo máximo de ciento veinte días contados desde su recepción y
+CreacionCircunscripciones.lean,199,cootad,39,sí,no,1.0,16 78,78,sí,verificará su conformidad con la constitución en un plazo máximo de cuarenta y cinco días contados a partir de la fecha
+CreacionCircunscripciones.lean,202,cootad,16,sí,no,1.0,16 78,16 78,sí,con las modificaciones la corte constitucional emitirá su dictamen en un plazo máximo de diez días
+CreacionCircunscripciones.lean,212,cootad,16,sí,no,1.0,79,16 79,sí,solicitarán al consejo nacional electoral dentro de los quince días siguientes la convocatoria a consulta popular
+CreacionCircunscripciones.lean,213,cootad,26,sí,no,1.0,79,16 79,sí,el consejo nacional electoral realizará la convocatoria a consulta popular dentro de los cuarenta y cinco días siguiente
+CreacionCircunscripciones.lean,219,cootad,33,sí,no,1.0,80,80,sí,si la consulta fuera aprobada por la mayoría absoluta de los votos válidamente emitidos en el cantón o de ser el caso en
+CreacionCircunscripciones.lean,225,cootad,46,sí,no,1.0,80,80,sí,sólo en caso de conformarse el distrito metropolitano con más de un cantón el consejo nacional electoral convocará a ele
+CreacionCircunscripciones.lean,231,cootad,27,sí,no,1.0,81,81,sí,podrá volver a convocarse después de un año contado desde que se llevó a efecto la consulta anterior únicamente en el ca
+CreacionCircunscripciones.lean,238,cootad,33,sí,no,1.0,95,95,sí,con el respaldo del 10 de los habitantes de la respectiva circunscripción o de la mayoría absoluta de las autoridades de
+CreacionCircunscripciones.lean,245,cootad,34,sí,no,1.0,95,95,sí,en caso de que sea el gobierno autónomo descentralizado a través de su órgano legislativo el que tenga la iniciativa deb
+CreacionCircunscripciones.lean,250,cootad,25,sí,no,1.0,95,95,sí,el consejo nacional electoral deberá realizar la convocatoria para la consulta dentro de los cuarenta y cinco días sigui
+CreacionCircunscripciones.lean,256,cootad,29,sí,no,1.0,95 257,95,sí,en caso de que el resultado de la consulta sea negativo en relación a la propuesta la iniciativa podrá ser retomada desp
+CreacionCircunscripciones.lean,270,cootad,14,sí,no,1.0,96,96,sí,adoptarán la decisión con el voto favorable de la mayoría absoluta de sus integrantes
+CreacionCircunscripciones.lean,274,cootad,10,sí,no,1.0,96,96,sí,sin modificaciones y en un plazo máximo de treinta días
+CreacionCircunscripciones.lean,275,cootad,22,sí,no,1.0,96,96,sí,si el proyecto no es tratado en el plazo máximo de ciento ochenta días entrará en vigencia por el ministerio de ley
+CreacionCircunscripciones.lean,277,cootad,17,sí,no,1.0,96,96,sí,tendrá ciento ochenta días para tratarlo caso contrario entrará en vigencia por el ministerio de la ley
+ImpuestosMunicipales.lean,20,cootad,21,sí,no,1.0,539,539,sí,la base imponible de este impuesto es el avalúo de los vehículos que consten registrados en el servicio de rentas intern
+ImpuestosMunicipales.lean,21,cootad,17,sí,no,1.0,539,539,sí,para la determinación del impuesto se aplicará la siguiente tabla que podrá ser modificada por ordenanza municipal
+ImpuestosMunicipales.lean,23,cootad,34,sí,no,1.0,539,539,sí,0 1 000 0 1 001 4 000 5 4 001 8 000 10 8 001 12 000 15 12 001 16 000 20 16 001 20 000 25 20 001 30 000 30
+ImpuestosMunicipales.lean,25,cootad,6,sí,no,1.0,539,539,sí,30 00 1 40 000 50
+ImpuestosMunicipales.lean,26,cootad,5,sí,no,1.0,539,539,sí,40 001 en adelante 70
+ImpuestosMunicipales.lean,58,cootad,43,sí,no,1.0,543,543,sí,se establece el impuesto único del diez por ciento sobre el valor del precio de las entradas vendidas de los espectáculo
+ImpuestosMunicipales.lean,65,cootad,28,sí,no,1.0,544,544,sí,los municipios y distritos metropolitanos reconocerán exoneraciones a los espectáculos artísticos donde se presenten úni
+ImpuestosMunicipales.lean,68,cootad,15,sí,no,1.0,544,544,sí,no se reconocerán otro tipo de exoneraciones aunque consten en cualquier ley general o especial
+ImpuestosMunicipales.lean,80,cootad,41,sí,no,1.0,548,548,sí,dicha patente se la deberá obtener dentro de los treinta días siguientes al día final del mes en el que se inician esas
+ImpuestosMunicipales.lean,86,cootad,20,sí,no,1.0,548,548,sí,la tarifa mínima será de diez dólares y la máxima de veinticinco mil dólares de los estados unidos de américa
+ImpuestosMunicipales.lean,90,cootad,18,sí,no,1.0,549,549,sí,cuando un negocio demuestre haber sufrido pérdidas conforme a la declaración aceptada en el servicio de rentas internas
+ImpuestosMunicipales.lean,91,cootad,7,sí,no,1.0,549,549,sí,el impuesto se reducirá a la mitad
+ImpuestosMunicipales.lean,95,cootad,34,sí,no,1.0,549,549,sí,la reducción será hasta de la tercera parte si se demostrare un descenso en la utilidad de más del cincuenta por ciento
+ImpuestosMunicipales.lean,115,cootad,42,sí,no,1.0,551,551,sí,el valor al que se hace referencia en el primer inciso será el uno por ciento 1 sobre el capital social o patrimonio de
+ImpuestosMunicipales.lean,121,cootad,41,sí,no,1.0,551,551,sí,si se produjere un pago en exceso este constituirá un crédito para la sociedad que podrá utilizarse en el año o años sig
+ImpuestosMunicipales.lean,134,cootad,24,sí,no,1.0,551,551,sí,transferirá los valores correspondientes a cada gobierno autónomo descentralizado municipal dentro de los primeros ocho
+ImpuestosMunicipales.lean,147,cootad,27,sí,no,1.0,553,553,sí,para efectos del cálculo de la base imponible de este impuesto los sujetos pasivos podrán deducirse las obligaciones de
+ImpuestosMunicipales.lean,153,cootad,14,sí,no,1.0,553,553,sí,son sujetos pasivos del impuesto del 1 5 por mil sobre los activos totales
+ImpuestosMunicipales.lean,157,cootad,57,sí,no,1.0,553,553,sí,los sujetos pasivos que realicen actividades en más de un cantón presentarán la declaración del impuesto en el cantón en
+ImpuestosMunicipales.lean,170,cootad,44,sí,no,1.0,554,554,sí,las empresas multinacionales y las de economía mixta en la parte que corresponda a los aportes del sector público de los
+ImpuestosMunicipales.lean,178,cootad,21,sí,no,1.0,555,555,sí,este impuesto se pagará hasta 30 días después de la fecha límite establecida para la declaración del impuesto a la renta
+PredialMunicipal.lean,22,cootad,28,sí,no,1.0,495,495,sí,el valor de la propiedad se establecerá mediante la suma del valor del suelo y de haberlas el de las construcciones que
+PredialMunicipal.lean,24,cootad,5,sí,no,1.0,495,495,sí,el precio unitario de suelo
+PredialMunicipal.lean,24,cootad,6,sí,no,1.0,495,495,sí,multiplicado por la superficie del inmueble
+PredialMunicipal.lean,31,cootad,20,sí,no,1.0,496 522,496,sí,realizarán en forma obligatoria actualizaciones generales de catastros y de la valoración de la propiedad urbana y rural
+PredialMunicipal.lean,33,cootad,13,sí,no,1.0,496 522,522,sí,actualizaciones generales de catastros y de valoración de la propiedad rural cada bienio
+PredialMunicipal.lean,40,cootad,42,sí,no,1.0,504,504,sí,al valor de la propiedad urbana se aplicará un porcentaje que oscilará entre un mínimo de cero punto veinticinco por mil
+PredialMunicipal.lean,46,cootad,44,sí,no,1.0,517,517,sí,al valor de la propiedad rural se aplicará un porcentaje que no será inferior a cero punto veinticinco por mil 0 25 x 10
+PredialMunicipal.lean,78,cootad,42,sí,no,1.0,505 518,505,sí,se sumarán los valores imponibles de los distintos predios incluidos los derechos que posea en condominio luego de efect
+PredialMunicipal.lean,81,cootad,23,sí,no,1.0,505 518,518,sí,se sumarán los valores de los predios que posea un propietario en un mismo cantón y la tarifa se aplicará al valor acumu
+PredialMunicipal.lean,102,cootad,35,sí,no,1.0,503,503,sí,la rebaja por deudas hipotecarias será del veinte al cuarenta por ciento del saldo del valor del capital de la deuda sin
+PredialMunicipal.lean,114,cootad,39,sí,no,1.0,503,503,sí,las solicitudes deberán presentarse en la dirección financiera hasta el 30 de noviembre de cada año las solicitudes que
+PredialMunicipal.lean,122,cootad,29,sí,no,1.0,507,507,sí,se establece un recargo anual del dos por mil 2 que se cobrará sobre el valor que gravará a los inmuebles no edificados
+PredialMunicipal.lean,124,cootad,29,sí,no,1.0,507,507,sí,no estarán sujetos al recargo los solares cuyo valor de la propiedad sea inferior al equivalente a veinte y cinco remune
+PredialMunicipal.lean,135,cootad,9,sí,no,1.0,507,507,sí,en los cinco años inmediatos siguientes al del siniestro
+PredialMunicipal.lean,136,cootad,19,sí,no,1.0,507,507,sí,no habrá lugar a éste en el año en que se efectúe el traspaso ni en el año siguiente
+PredialMunicipal.lean,137,cootad,5,sí,no,1.0,507,507,sí,se extenderá a cinco años
+PredialMunicipal.lean,139,cootad,5,sí,no,1.0,507,507,sí,se extenderá a diez años
+PredialMunicipal.lean,166,cootad,18,sí,no,1.0,508,508,sí,el uno por mil 1 adicional que se cobrará sobre el avalúo imponible de los solares no edificados
+PredialMunicipal.lean,167,cootad,18,sí,no,1.0,508,508,sí,el dos por mil 2 adicional que se cobrará sobre el avalúo imponible de las propiedades consideradas obsoletas
+PredialMunicipal.lean,180,cootad,17,sí,no,1.0,509,509,sí,los predios unifamiliares urbano marginales con avalúos de hasta veinticinco remuneraciones básicas unificadas del traba
+PredialMunicipal.lean,185,cootad,16,sí,no,1.0,520,520,sí,las propiedades cuyo valor no exceda de quince remuneraciones básicas unificadas del trabajador privado en general
+PredialMunicipal.lean,194,cootad,18,sí,no,1.0,510,510,sí,gozarán de una exención por los cinco años posteriores al de su terminación o al de la adjudicación
+PredialMunicipal.lean,196,cootad,12,sí,no,1.0,510,510,sí,siempre que no rebasen un avalúo de cuarenta y ocho mil dólares
+PredialMunicipal.lean,196,cootad,27,sí,no,1.0,510,510,sí,gozarán de una exoneración hasta por dos años siguientes al de su construcción las casas destinadas a vivienda no contem
+PredialMunicipal.lean,218,cootad,58,sí,no,1.0,512,512,sí,los pagos que se hagan en la primera quincena de los meses de enero a junio inclusive tendrán los siguientes descuentos
+PredialMunicipal.lean,234,cootad,25,sí,no,1.0,512,512,sí,los pagos que se realicen a partir del primero de julio tendrán un recargo del diez por ciento del valor del impuesto a
+PredialMunicipal.lean,259,cootad,21,sí,no,1.0,521,521,sí,el total de la deducción por todos estos conceptos no podrá exceder del cincuenta por ciento del valor de la propiedad
+PredialMunicipal.lean,266,cootad,17,sí,no,1.0,521,521,sí,la pérdida de más del veinte por ciento del valor de un predio o de sus cosechas
+PredialMunicipal.lean,273,cootad,45,sí,no,1.0,523,523,sí,el pago del impuesto podrá efectuarse en dos dividendos el primero hasta el primero de marzo y el segundo hasta el prime
+PredialMunicipal.lean,287,cootad,18,sí,no,1.0,525,525,sí,que fluctúe entre el 25 y el 125 de la remuneración mínima unificada del trabajador privado en general
+PredialMunicipal.lean,289,cootad,20,sí,no,1.0,525,525,sí,multa equivalente al 12 5 y hasta el 250 de la remuneración mensual mínima unificada del trabajador privado en general
+PredialMunicipal.lean,300,cootad,9,sí,no,1.0,526,526,sí,dentro de los diez primeros días de cada mes
+PredialMunicipal.lean,304,cootad,26,sí,no,1.0,526.1,526.1,sí,a un valor comprendido entre el setenta por ciento 70 y el cien por ciento 100 del valor del avalúo comercial solicitado
+PredialMunicipal.lean,306,cootad,13,sí,no,1.0,526.1,526.1,sí,siempre y cuando dicho valor sea mayor al avalúo registrado en su catastro
+PredialMunicipal.lean,314,cootad,33,sí,no,1.0,526.1,526.1,sí,el plazo para la notificación y entrega del certificado de actualización del avalúo catastral no podrá ser mayor a cinco
+PresupuestoGAD.lean,36,cootad,25,sí,no,1.0,216,216,sí,el ejercicio financiero de los gobiernos autónomos descentralizados se iniciará el primero de enero y terminará el trein
+PresupuestoGAD.lean,38,cootad,12,sí,no,1.0,216,216,sí,no podrá mantenerse ni prorrogarse la vigencia del presupuesto del año anterior
+PresupuestoGAD.lean,50,cootad,17,sí,no,1.0,235,235,sí,efectuar antes del 30 de julio una estimación provisional de los ingresos para el próximo ejercicio financiero
+PresupuestoGAD.lean,53,cootad,15,sí,no,1.0,237,237,sí,señalará a cada dependencia o servicio hasta el 15 de agosto los límites del gasto
+PresupuestoGAD.lean,56,cootad,22,sí,no,1.0,233,233,sí,deberán preparar antes del 10 de septiembre de cada año su plan operativo anual y el correspondiente presupuesto para el
+PresupuestoGAD.lean,59,cootad,18,sí,no,1.0,239,239,sí,deberán ser presentados a la unidad financiera o a quien haga sus veces hasta el 30 de septiembre
+PresupuestoGAD.lean,62,cootad,18,sí,no,1.0,240,240,sí,preparará el anteproyecto de presupuesto y lo presentará a consideración del ejecutivo local hasta el 20 de octubre
+PresupuestoGAD.lean,65,cootad,15,sí,no,1.0,242,242,sí,presentará al órgano legislativo local el proyecto definitivo del presupuesto hasta el 31 de octubre
+PresupuestoGAD.lean,68,cootad,11,sí,no,1.0,244,244,sí,emitirá su informe hasta el 20 de noviembre de cada año
+PresupuestoGAD.lean,71,cootad,13,sí,no,1.0,245,245,sí,lo aprobará en dos sesiones hasta el 10 de diciembre de cada año
+PresupuestoGAD.lean,74,cootad,9,sí,no,1.0,247,247,sí,podrá oponer su veto hasta el 15 de diciembre
+PresupuestoGAD.lean,76,cootad,16,sí,no,1.0,247,247,sí,deberá pronunciarse sobre el veto del ejecutivo al proyecto de presupuesto hasta el 20 de diciembre
+PresupuestoGAD.lean,113,cootad,24,sí,no,1.0,248,248,sí,la máxima autoridad del ejecutivo lo sancionará dentro del plazo de tres días y entrará en vigencia indefectiblemente a
+PresupuestoGAD.lean,126,cootad,17,sí,no,1.0,243,243,sí,el total de los gastos del proyecto de presupuesto no podrá exceder del total de sus ingresos
+PresupuestoGAD.lean,138,cootad,33,sí,no,1.0,246,246,sí,el órgano legislativo del gobierno autónomo descentralizado no podrá aumentar la estimación de los ingresos de la profor
+PresupuestoGAD.lean,151,cootad,32,sí,no,1.0,236,236,sí,la base para la estimación de los ingresos será la suma resultante del promedio de los incrementos de recaudación de los
+PresupuestoGAD.lean,180,cootad,15,sí,no,1.0,245,245,sí,si a la expiración de este plazo no lo hubiere aprobado éste entrará en vigencia
+PresupuestoGAD.lean,202,cootad,18,sí,no,1.0,247,247,sí,para rechazar el veto se requerirá la decisión de los dos tercios de los miembros del órgano legislativo
+PresupuestoGAD.lean,203,cootad,33,sí,no,1.0,247,247,sí,si a la expiración del plazo indicado en el inciso anterior el legislativo del gobierno autónomo descentralizado no se h
+PresupuestoGAD.lean,226,cootad,48,sí,no,1.0,249,249,sí,no se aprobará el presupuesto del gobierno autónomo descentralizado si en el mismo no se asigna por lo menos el diez por
+PresupuestoGAD.lean,244,cootad,21,sí,no,1.0,249 328,328,sí,aprobar el presupuesto anual si no contiene asignaciones suficientes para la continuación de los programas y proyectos i
+PresupuestoGAD.lean,246,cootad,21,sí,no,1.0,249 328,328,sí,si no se asigna como mínimo el diez por ciento del presupuesto para programas de desarrollo con grupos de atención prior
+PresupuestoGAD.lean,272,cootad,22,sí,no,1.0,213,213,sí,no podrán registrar como deuda flotante los gastos cuyos compromisos de pago en el ejercicio excedan la caja disponible
+PresupuestoGAD.lean,278,cootad,31,sí,no,1.0,213,213,sí,en el último semestre del período para el cual fueron elegidas las autoridades de los gobiernos autónomos descentralizad
+PresupuestoGAD.lean,289,cootad,14,sí,no,1.0,251,251,sí,fijar los primeros ocho días de cada mes los cupos de gasto por partidas
+PresupuestoGAD.lean,293,cootad,23,sí,no,1.0,251,251,sí,los compromisos que no fueren satisfechos hasta el 31 de diciembre para los fines de la liquidación definitiva del presu
+PresupuestoGAD.lean,300,cootad,17,sí,no,1.0,256,256,sí,los traspasos de un área a otra deberán ser autorizados por el legislativo del gobierno autónomo descentralizado
+PresupuestoGAD.lean,305,cootad,12,sí,no,1.0,257,257,sí,no podrán efectuarse traspasos en los casos que se indican a continuación
+PresupuestoGAD.lean,333,cootad,18,sí,no,1.0,259,259,sí,los suplementos de créditos no podrán significar en ningún caso disminución de las partidas constantes en el presupuesto
+PresupuestoGAD.lean,343,cootad,26,sí,no,1.0,260,260,sí,los suplementos de crédito serán solicitados al legislativo del gobierno autónomo descentralizado por el ejecutivo en el
+PresupuestoGAD.lean,356,cootad,32,sí,no,1.0,263,263,sí,los ingresos que se recauden con posterioridad a esa fecha se acreditarán en el presupuesto vigente a la fecha en que se
+PresupuestoGAD.lean,363,cootad,14,sí,no,1.0,265,265,sí,procederá a la liquidación del presupuesto del ejercicio anterior hasta el 31 de enero
+PresupuestoGAD.lean,367,cootad,19,sí,no,1.0,265,265,sí,si las rentas efectivas fueren mayores que los gastos devengados se considerará superávit en el caso inverso habrá défic
+SesionesGAD.lean,39,cootad,47,sí,no,1.0,318,318,sí,los consejos regionales y los concejos metropolitanos y municipales sesionarán ordinariamente cada ocho días los consejo
+SesionesGAD.lean,59,cootad,24,sí,no,1.0,318 319,318,sí,la convocatoria del ejecutivo del respectivo gobierno autónomo descentralizado se realizará con al menos setenta y dos h
+SesionesGAD.lean,61,cootad,14,sí,no,1.0,318 319,319,sí,la sesión extraordinaria será convocada con al menos veinte y cuatro horas de anticipación
+SesionesGAD.lean,69,cootad,15,sí,no,1.0,318,318,sí,por uno de los miembros con voto conforme de la mayoría absoluta de los integrantes
+SesionesGAD.lean,76,cootad,21,sí,no,1.0,319,319,sí,por convocatoria del ejecutivo del respectivo gobierno autónomo descentralizado o a petición de al menos una tercera par
+SesionesGAD.lean,86,cootad,27,sí,no,1.0,320,320,sí,adoptar decisiones válidamente en cualquier clase de sesión con la presencia de la mayoría absoluta conformada por la mi
+SesionesGAD.lean,104,cootad,9,sí,no,1.0,321,321,sí,todo voto en blanco se acumulará a la mayoría
+SesionesGAD.lean,104,cootad,25,sí,no,1.0,321,321,sí,los ejecutivos de los gobiernos autónomos descentralizados tendrán voto en las decisiones de los respectivos órganos leg
+SesionesGAD.lean,132,cootad,18,sí,no,1.0,322,322,sí,aprobarán ordenanzas regionales provinciales metropolitanas y municipales respectivamente con el voto conforme de la may
+SesionesGAD.lean,134,cootad,16,sí,no,1.0,322,322,sí,el proyecto de ordenanza será sometido a dos debates para su aprobación realizados en días distintos
+SesionesGAD.lean,143,cootad,5,sí,no,1.0,322,322,sí,el plazo de ocho días
+SesionesGAD.lean,144,cootad,47,sí,no,1.0,322,322,sí,en el caso de insistencia se requerirá el voto favorable de las dos terceras partes de sus integrantes para su aprobació
+SesionesGAD.lean,176,cootad,16,sí,no,1.0,323,323,sí,serán aprobados por el órgano legislativo del gobierno autónomo por simple mayoría en un solo debate
+SesionesGAD.lean,177,cootad,13,sí,no,1.0,323,323,sí,en las juntas parroquiales rurales se requerirá de dos sesiones en días distintos
+SesionesGAD.lean,191,cootad,12,sí,no,1.0,325,325,sí,sus representantes que no serán más de dos por cada organización inscrita
+SesionesGAD.lean,195,cootad,13,sí,no,1.0,324,324,sí,la información será remitida dentro de los noventa días posteriores a su expedición
+SesionesGAD.lean,201,cootad,9,sí,no,1.0,334,334,sí,por inasistencia injustificada a tres sesiones consecutivas válidamente convocadas
+SesionesGAD.lean,206,cootad,25,sí,no,1.0,332 336,332,sí,en una sesión y con el voto conforme de las dos terceras partes de los integrantes del órgano legislativo podrán ser rem
+SesionesGAD.lean,208,cootad,50,sí,no,1.0,332 336,336,sí,la remoción se resolverá con el voto conforme de las dos terceras partes de sus integrantes para el cálculo de manera ob
+SesionesGAD.lean,227,cootad,6,sí,no,1.0,336,336,sí,dentro del término de dos días
+SesionesGAD.lean,228,cootad,8,sí,no,1.0,336,336,sí,la calificará en el término de cinco días
+SesionesGAD.lean,229,cootad,7,sí,no,1.0,336,336,sí,un término de prueba de diez días
+SesionesGAD.lean,229,cootad,6,sí,no,1.0,336,336,sí,dentro del término de cinco días
+SesionesGAD.lean,230,cootad,6,sí,no,1.0,336,336,sí,en el término de dos días
+SesionesGAD.lean,237,cootad,17,sí,no,1.0,336,336,sí,en el término de tres días de haber sido notificada con la resolución de remoción podrá solicitar
+SesionesGAD.lean,239,cootad,15,sí,no,1.0,336,336,sí,que emitirá su pronunciamiento en mérito de los autos en el término de diez días
+SesionesGAD.lean,246,cootad,13,sí,no,1.0,336,336,sí,de concurrir que falte más de un año para la terminación del período
+SesionesGAD.lean,248,cootad,7,sí,no,1.0,336,336,sí,dentro del plazo máximo de treinta días
+SesionesGAD.lean,258,cootad,23,sí,no,1.0,358,358,sí,en ningún caso la remuneración mensual será superior al cincuenta por ciento 50 de la remuneración del ejecutivo del res
+SesionesGAD.lean,260,cootad,22,sí,no,1.0,358,358,sí,en el caso de los vocales de los gobiernos parroquiales rurales este porcentaje no podrá ser superior al cuarenta por ci
+SesionesGAD.lean,272,cootad,20,sí,no,1.0,358,358,sí,en ningún caso la suma total mensual de estas dietas podrá exceder del cincuenta por ciento de su remuneración mensual
+SesionesGAD.lean,278,cootad,57,sí,no,1.0,358,358,sí,los y las viceprefectas no percibirán dietas sino una remuneración equivalente al ochenta por ciento 80 de la fijada par
+SesionesGAD.lean,292,cootad,24,sí,no,1.0,358,358,sí,el monto total de las dietas percibidas durante un mes no excederá del diez por ciento de la remuneración del prefecto o
+TransferenciasGAD.lean,28,cootad,28,sí,no,1.0,192,192,sí,los gobiernos autónomos descentralizados participarán del veintiuno por ciento 21 de ingresos permanentes y del diez por
+TransferenciasGAD.lean,43,cootad,27,sí,no,1.0,192 198.6 271,192,sí,caso contrario el cálculo para las transferencias a cada uno de ellos no excederá los porcentajes establecidos en el art
+TransferenciasGAD.lean,45,cootad,21,sí,no,1.0,192 198.6 271,198.6,sí,el ente rector de las finanzas públicas aplicará los porcentajes establecidos en el artículo 271 de la constitución de l
+TransferenciasGAD.lean,119,cootad,45,sí,no,1.0,192,192,sí,el monto total a transferir se distribuirá entre los gobiernos autónomos descentralizados en la siguiente proporción vei
+TransferenciasGAD.lean,185,cootad,33,sí,no,1.0,193,193,sí,la distribución de las transferencias a los gobiernos autónomos descentralizados tomará el 2010 como año base y repartir
+TransferenciasGAD.lean,188,cootad,20,sí,no,1.0,193,193,sí,el monto excedente del total del veintiuno por ciento 21 de ingresos permanentes y diez por ciento 10 de ingresos
+TransferenciasGAD.lean,213,cootad,24,sí,no,1.0,195,195,sí,la distribución de recursos por este criterio se realizará asignando el cincuenta por ciento 50 en partes iguales a todo
+TransferenciasGAD.lean,229,cootad,18,sí,no,1.0,197,197,sí,cada cuatro años después de la primera modificación efectuada a los dos años de vigencia de este código
+TransferenciasGAD.lean,247,cootad,12,sí,no,1.0,199,199,sí,se considerarán los promedios de los últimos tres años de información disponible
+TransferenciasGAD.lean,257,cootad,23,sí,no,1.0,198,198,sí,podrán financiar hasta el treinta por ciento 30 de gastos permanentes y un mínimo del setenta por ciento 70 de gastos no
+TransferenciasGAD.lean,265,cootad,37,sí,no,1.0,198,198,sí,cuya transferencia por ingresos permanentes y no permanentes sea inferior a quinientos setenta salarios básicos unificad
+TransferenciasGAD.lean,268,cootad,26,sí,no,1.0,198,198,sí,inferior a doscientos salarios básicos unificados del trabajador 200 sbu deberán destinar al menos el diez por ciento 10
+TransferenciasGAD.lean,302,cootad,20,sí,no,1.0,198.1,198.1,sí,para egresos no financieros se considerarán a todos los grupos de egresos del clasificador presupuestario a excepción de
+TransferenciasGAD.lean,312,cootad,29,sí,no,1.0,198.1,198.1,sí,deberán destinar al menos el setenta por ciento 70 del presupuesto institucional anual codificado de egresos no financie
+TransferenciasGAD.lean,333,cootad,18,sí,no,1.0,198.4,198.4,sí,deberá ser publicada en los portales institucionales hasta el día quince 15 del mes siguiente a cada trimestre
+TransferenciasGAD.lean,343,cootad,19,sí,no,1.0,198.5,198.5,sí,realizará el informe de seguimiento trimestral dentro de los sesenta 60 días siguientes a la terminación de cada trimest
+TransferenciasGAD.lean,353,cootad,31,sí,no,1.0,201,201,sí,el monto de las transferencias del gobierno central a los gobiernos autónomos descentralizados no será en ningún caso in
+TransferenciasGAD.lean,362,cootad,34,sí,no,1.0,204,204,sí,estas transferencias serán financiadas por lo menos con los mismos recursos que el gobierno central ha destinado históri
 AmbitoYProhibiciones.lean,21,losep,35,sí,no,1.0,3,3,sí,no excederán los techos y pisos para cada puesto o grupo ocupacional establecidos por el ministerio del trabajo en ningú
 AmbitoYProhibiciones.lean,31,losep,22,sí,no,1.0,3,3,sí,cuya participación en el capital o patrimonio esté compuesto por más del cincuenta por ciento por aporte de las instituc
 AmbitoYProhibiciones.lean,48,losep,32,sí,no,1.0,21,21,sí,desempeñen funciones de recepción inversión control administración y custodia de recursos públicos tienen obligación de
@@ -2222,6 +2431,88 @@ UnionDeHecho.lean,43,codigo-civil,15,sí,no,1.0,223,223,sí,verificará que no s
 UnionDeHecho.lean,77,codigo-civil,23,sí,no,1.0,231,231,sí,en lo que concierne al cónyuge se aplicarán al conviviente que sobreviviere del mismo modo que los preceptos relacionado
 UnionDeHecho.lean,95,codigo-civil,19,sí,no,1.0,233,233,sí,el hijo que nace después de expirados los ciento ochenta días subsiguientes al matrimonio se reputa concebido en él
 UnionDeHecho.lean,96,codigo-civil,21,sí,no,1.0,233,233,sí,esta presunción se extenderá al conviviente en los casos de unión de hecho que reúna los requisitos previstos en este có
+ConsumidorContratos.lean,23,lodc,20,sí,no,1.0,41,41,sí,el contrato de adhesión deberá estar redactado con caracteres legibles no menores a un tamaño de fuente de diez puntos
+ConsumidorContratos.lean,27,lodc,46,sí,no,1.0,41,41,sí,los proveedores o prestadores del bien o servicio en el término de tres 3 días deberán remitir al usuario o cliente por
+ConsumidorContratos.lean,34,lodc,14,sí,no,1.0,41,41,sí,caso contrario se podrá dar por terminado unilateralmente por parte del consumidor o usuario
+ConsumidorContratos.lean,40,lodc,36,sí,no,1.0,41,41,sí,la obligación de entregar mediante correo electrónico a quienes lo tengan o personalmente al consumidor o usuario el con
+ConsumidorContratos.lean,48,lodc,23,sí,no,1.0,41,41,sí,cuando un contrato tenga renovación automática será notificada con quince 15 días de anticipación a los medios de contac
+ConsumidorContratos.lean,78,lodc,37,sí,no,1.0,41,41,sí,no se podrá obligar al consumidor a dar por terminado un contrato de manera presencial o por un canal proveedor o interm
+ConsumidorContratos.lean,102,lodc,19,sí,no,1.0,42,42,sí,deberán estar escritos en idioma castellano salvo aquellas palabras de otro idioma que el uso haya incorporado al léxico
+ConsumidorContratos.lean,104,lodc,15,sí,no,1.0,42,42,sí,las cláusulas que no cumplan con dichos requisitos no producirán efecto alguno respecto del consumidor
+ConsumidorContratos.lean,115,lodc,25,sí,no,1.0,42,42,sí,en los contratos impresos o formularios prevalecerán las cláusulas que se agreguen por sobre las del formulario siempre
+ConsumidorContratos.lean,148,lodc,16,sí,no,1.0,43,43,sí,son nulas de pleno derecho y no producirán efecto alguno las cláusulas o estipulaciones contractuales que
+ConsumidorContratos.lean,149,lodc,19,sí,no,1.0,43,43,sí,impongan la utilización obligatoria de un arbitraje o mediación salvo que el consumidor manifieste de manera expresa su
+ConsumidorContratos.lean,151,lodc,34,sí,no,1.0,43,43,sí,autoricen exclusivamente al proveedor a resolver unilateralmente el contrato suspender su ejecución o revocar cualquier
+ConsumidorContratos.lean,165,lodc,14,sí,no,1.0,41 42 43 44,43,sí,permitan al proveedor la variación unilateral del precio o de cualquier condición del contrato
+ConsumidorContratos.lean,182,lodc,30,sí,no,1.0,44,44,sí,el consumidor podrá dar por terminado unilateralmente el contrato en cualquier tiempo previa notificación por escrito co
+ConsumidorContratos.lean,189,lodc,44,sí,no,1.0,44,44,sí,el consumidor mantendrá la obligación de cancelar los saldos pendientes únicamente por servicios efectivamente prestados
+ConsumidorContratos.lean,193,lodc,27,sí,no,1.0,44,44,sí,no se podrá incluir cláusulas ni disposición alguna que impongan al consumidor multas sanciones o recargos de ninguna na
+ConsumidorCredito.lean,40,lodc,64,sí,no,1.0,47,47,sí,1 el precio al contado del bien o servicio materia de la transacción 2 el monto total correspondiente a intereses la tas
+ConsumidorCredito.lean,37,lodc,10,sí,no,1.0,47,47,sí,estará obligado a informarle en forma previa clara y precisa
+ConsumidorCredito.lean,59,lodc,29,sí,no,1.0,47,47,sí,se prohíbe el establecimiento y cobro de intereses sobre intereses el cálculo de los intereses en las compras a crédito
+ConsumidorCredito.lean,107,lodc,37,sí,no,1.0,48,48,sí,el consumidor siempre tendrá derecho a pagar anticipadamente la totalidad de lo adeudado o a realizar pre pagos parciale
+ConsumidorCredito.lean,135,lodc,36,sí,no,1.0,47,47,sí,los cargos por el servicio financiero de cobranza extrajudicial se aplicarán a los créditos que se encuentren vencidos q
+ConsumidorCredito.lean,138,lodc,12,sí,no,1.0,47,47,sí,se aplicarán exclusivamente cuando se hayan realizado gestiones de cobro debidamente documentadas
+ConsumidorCredito.lean,145,lodc,23,sí,no,1.0,47,47,sí,en el caso de la gestión preventiva de recuperación de cartera realizada antes de la fecha de vencimiento no se cobrará
+ConsumidorCredito.lean,151,lodc,27,sí,no,1.0,47,47,sí,los gastos de cobranzas se aplicarán únicamente sobre la cuota vencida más antigua en caso de existir más de cuota venci
+ConsumidorCredito.lean,160,lodc,21,sí,no,1.0,47,47,sí,los cargos por gestión de cobranza extrajudicial no se sumarán a la deuda pendiente ni se aplicarán costos financieros s
+ConsumidorCredito.lean,168,lodc,37,sí,no,1.0,47,47,sí,las tarifas por la cobranza judicial o extrajudicial no podrán superar anualmente el porcentaje determinado por la junta
+ConsumidorCredito.lean,179,lodc,16,sí,no,1.0,50,50,sí,el precio para el pago con tarjeta de crédito será el mismo precio que al contado
+ConsumidorCredito.lean,180,lodc,53,sí,no,1.0,50,50,sí,toda oferta promoción rebaja o descuento exigible respecto a la modalidad de pago al contado será también exigible por e
+ConsumidorCredito.lean,204,lodc,15,sí,no,1.0,55,55,sí,constituyen prácticas abusivas de mercado y están absolutamente prohibidas al proveedor entre otras las siguientes
+ConsumidorCredito.lean,206,lodc,24,sí,no,1.0,55,55,sí,el redondeo de tiempos para efectivizar el cobro de intereses multas u otras sanciones económicas en tarjetas de crédito
+ConsumidorGarantias.lean,24,lodc,45,sí,no,1.0,22,22,sí,el consumidor tendrá derecho dentro de los noventa días contados a partir de la recepción del bien a que se le repare si
+ConsumidorGarantias.lean,27,lodc,14,sí,no,1.0,22,22,sí,si se hubiere otorgado garantía por un plazo mayor se estará a este último
+ConsumidorGarantias.lean,63,lodc,38,sí,no,1.0,24,24,sí,se entenderá implícita la obligación de cargo del prestador del servicio de emplear en tal reparación componentes o repu
+ConsumidorGarantias.lean,70,lodc,14,sí,no,1.0,24,24,sí,a sustituir sin cargo adicional alguno los componentes o repuestos de que se trate
+ConsumidorGarantias.lean,78,lodc,32,sí,no,1.0,26,26,sí,tratándose de su reposición esta se podrá efectuar respecto de una unidad parte pieza o módulo siempre que sea por otra
+ConsumidorGarantias.lean,86,lodc,33,sí,no,1.0,31,31,sí,las acciones civiles que contempla esta ley prescribirán en el plazo de doce meses contados a partir de la fecha en que
+ConsumidorGarantias.lean,88,lodc,17,sí,no,1.0,31,31,sí,si se hubiese otorgado garantía por un plazo mayor se estará a éste para efectos de prescripción
+ConsumidorGarantias.lean,115,lodc,49,sí,no,1.0,45,45,sí,gozará del derecho de devolución o cambio el mismo que deberá ser ejercido dentro del término de quince 15 días posterio
+ConsumidorGarantias.lean,132,lodc,14,sí,no,1.0,45,45,sí,no se entregará notas de crédito bienes o servicios compensatorios por el valor pagado
+ConsumidorGarantias.lean,158,lodc,34,sí,no,1.0,71,71,sí,a la reparación gratuita del bien y cuando no sea posible a su reposición o a la devolución de la cantidad pagada en un
+ConsumidorGarantias.lean,172,lodc,32,sí,no,1.0,71,71,sí,cuando considerados los límites de tolerancia permitidos el contenido neto de un producto resulte inferior al que debier
+ConsumidorInformacion.lean,16,lodc,6,sí,no,1.0,9 17,17,sí,veraz suficiente clara completa y oportuna
+ConsumidorInformacion.lean,50,lodc,36,sí,no,1.0,9,9,sí,toda información relacionada al valor de los bienes y servicios deberá incluir además del precio total los montos adicio
+ConsumidorInformacion.lean,76,lodc,42,sí,no,1.0,10,10,sí,se expresarán en idioma castellano en moneda de curso legal y en las unidades de medida de aplicación general en el país
+ConsumidorInformacion.lean,95,lodc,30,sí,no,1.0,11,11,sí,los productos de naturaleza durable tales como vehículos artefactos eléctricos mecánicos electrodomésticos y electrónico
+ConsumidorInformacion.lean,119,lodc,26,sí,no,1.0,11,11,sí,sólo podrán emplearse cuando indiquen claramente en que consiste tal garantía así como las condiciones forma plazo y lug
+ConsumidorInformacion.lean,121,lodc,22,sí,no,1.0,11,11,sí,toda garantía deberá individualizar a la persona natural o jurídica que la otorga así como los establecimientos y condic
+ConsumidorInformacion.lean,138,lodc,16,sí,no,1.0,12,12,sí,tales circunstancias deberán indicarse de manera visible clara y precisa en los anuncios facturas o comprobantes
+ConsumidorInformacion.lean,149,lodc,14,sí,no,1.0,13,13,sí,se advertirá de tal hecho en la etiqueta del producto en letras debidamente resaltadas
+ConsumidorInformacion.lean,180,lodc,68,sí,no,1.0,14,14,sí,a nombre del producto b marca comercial c identificación del lote d razón social de la empresa e contenido neto f número
+ConsumidorInformacion.lean,201,lodc,78,sí,no,1.0,15,15,sí,a nombre del producto genérico o de marca b marca comercial c identificación del lote d razón social de la empresa e con
+ConsumidorInformacion.lean,256,lodc,23,sí,no,1.0,16,16,sí,cuando se trate de bienes de naturaleza durable se deberá informar sobre la seguridad de uso instrucciones sobre un adec
+ConsumidorInformacion.lean,276,lodc,31,sí,no,1.0,21,21,sí,deberá extenderse un comprobante adicional firmado por las partes en el que constará el lugar y la fecha en la que se lo
+ConsumidorInformacion.lean,278,lodc,53,sí,no,1.0,21,21,sí,el comprobante adicional deberá detallar además los componentes y materiales que se empleen con motivo de la prestación
+ConsumidorInformacion.lean,310,lodc,40,sí,no,1.0,46,46,sí,toda promoción u oferta especial deberá señalar además del tiempo de duración de la misma el precio anterior del bien o
+ConsumidorInformacion.lean,334,lodc,24,sí,no,1.0,46,46,sí,el anunciante deberá informar al público sobre el monto o número de premios de aquellos el plazo y el lugar donde se pod
+ConsumidorLlamadas.lean,31,lodc,22,sí,no,1.0,6.1 7,6.1,sí,el proveedor en llamadas telefónicas comerciales permitirá al consumidor dejar constancia de su oposición a seguir recib
+ConsumidorLlamadas.lean,34,lodc,21,sí,no,1.0,6.1 7,7,sí,proporcionar información o comunicación comercial vía telefónica mediante mensajes o correo electrónico luego de haber s
+ConsumidorLlamadas.lean,68,lodc,41,sí,no,1.0,49,49,sí,no podrán hacerlo más de una vez al día mediante el mismo mecanismo ni en un horario previo a las 7h00 o posterior a las
+ConsumidorLlamadas.lean,71,lodc,14,sí,no,1.0,49,49,sí,la comunicación con objeto de cobro a personas distintas al deudor codeudor o garantes
+ConsumidorLlamadas.lean,120,lodc,66,sí,no,1.0,55,55,sí,realizar llamadas telefónicas visitas en persona al domicilio del consumidor proposiciones u ofertas no solicitadas vía
+ConsumidorLlamadas.lean,126,lodc,27,sí,no,1.0,55,55,sí,toda llamada telefónica deberá proceder de un número identificable requiriéndose en todos los casos la autorización expr
+ConsumidorLlamadas.lean,129,lodc,31,sí,no,1.0,55,55,sí,cuando se trate de temas relacionados a la prevención de fraude o validación de datos en servicios solicitados o contrat
+ConsumidorPrincipios.lean,31,lodc,18,sí,no,1.0,1 425,1,sí,sus normas por tratarse de una ley de carácter orgánico prevalecerán sobre las disposiciones contenidas en leyes ordinar
+ConsumidorPrincipios.lean,54,lodc,20,sí,no,1.0,1 326.3,1,sí,en caso de duda en la interpretación de esta ley se la aplicará en el sentido más favorable al consumidor
+ConsumidorServiciosPublicos.lean,26,lodc,19,sí,no,1.0,33 369,33,sí,en caso de seguros de vida su monto nunca podrá ser menor al establecido en el código del trabajo
+ConsumidorServiciosPublicos.lean,59,lodc,23,sí,no,1.0,34,34,sí,en lo referente a reintegros y devoluciones los mismos criterios que se utilicen para los recargos por mora en el pago d
+ConsumidorServiciosPublicos.lean,77,lodc,18,sí,no,1.0,37,37,sí,las facturas deberán ser entregadas al usuario con no menos de diez días de anticipación a su vencimiento
+ConsumidorServiciosPublicos.lean,83,lodc,26,sí,no,1.0,38,38,sí,éste deberá reintegrar los valores cobrados por servicios no prestados dentro del plazo de 30 días contados desde la fec
+ConsumidorServiciosPublicos.lean,88,lodc,36,sí,no,1.0,78,78,sí,no podrá efectuar cobro alguno por el mismo durante el tiempo en que se encuentre interrumpido y en todo caso estará obl
+ConsumidorServiciosPublicos.lean,122,lodc,17,sí,no,1.0,39,39,sí,podrá cancelar únicamente un valor equivalente al promedio del consumo mensual de los 6 meses inmediatamente anteriores
+ConsumidorServiciosPublicos.lean,132,lodc,28,sí,no,1.0,39,39,sí,debe presentar hasta dentro de los 10 días posteriores al vencimiento de la factura o planilla las correspondientes al p
+ConsumidorServiciosPublicos.lean,135,lodc,15,sí,no,1.0,39,39,sí,el plazo anotado comenzará a correr desde la fecha en que se entreguen las copias
+ConsumidorServiciosPublicos.lean,147,lodc,44,sí,no,1.0,39,39,sí,la empresa proveedora del servicio dispondrá de un plazo de treinta días a partir del reclamo del usuario para acreditar
+ConsumidorServiciosPublicos.lean,156,lodc,30,sí,no,1.0,39,39,sí,excede del valor real de consumo la empresa otorgará un crédito idéntico a dicho exceso a favor del consumidor el mismo
+ConsumidorServiciosPublicos.lean,181,lodc,20,sí,no,1.0,40,40,sí,deberá constar exclusivamente el valor del consumo respectivo más los recargos legales pertinentes y cobros adicionales
+ConsumidorServiciosPublicos.lean,184,lodc,13,sí,no,1.0,40,40,sí,quedando prohibido el traslado de dichas pérdidas a las planillas de los consumidores
+ConsumidorServiciosPublicos.lean,190,lodc,11,sí,no,1.0,40,40,sí,queda prohibido incluir en dichas planillas rubros adicionales a los señalados
+ConsumidorServiciosPublicos.lean,208,lodc,31,sí,no,1.0,40,40,sí,queda prohibido el planillaje en base de sistemas diferentes a la medición directa tales como valores presuntivos o esti
+ConsumidorServiciosPublicos.lean,216,lodc,16,sí,no,1.0,39 40,40,sí,podrá ser emitida por un valor equivalente al promedio mensual de los 6 períodos inmediatamente anteriores
+ConsumidorServiciosPublicos.lean,231,lodc,27,sí,no,1.0,91,91,sí,bajo ningún concepto podrán aplicar mecanismos de redondeo de tarifas la facturación se hará por el tiempo real de uso e
+ConsumidorServiciosPublicos.lean,256,lodc,31,sí,no,1.0,93,93,sí,cuando fuere procedente el cobro de intereses por mora en el pago atrasado de facturas y planillas de servicios el consu
 CompaniasAdministracionYControl.lean,21,ley-companias,22,sí,no,1.0,13,13,sí,inscribirá su nombramiento con la razón de su aceptación en el registro mercantil dentro de los treinta días posteriores
 CompaniasAdministracionYControl.lean,27,ley-companias,33,sí,no,1.0,13,13,sí,con excepción de lo que se refiere a las compañías en nombre colectivo y en comandita simple no podrá exceder de cinco a
 CompaniasAdministracionYControl.lean,38,ley-companias,28,sí,no,1.0,14 457,14,sí,con multa de diez a doscientos sucres por cada día de retardo sin que la multa pueda exceder del monto fijado en el art
@@ -2544,3 +2835,628 @@ TiposDeProceso.lean,277,cogep,24,sí,sí,1.0,357,357,sí,si la cantidad demandad
 TiposDeProceso.lean,325,cogep,46,sí,sí,1.0,358 359 361,358,sí,si la o el deudor no comparece dentro del término concedido para el efecto o si lo hace sin manifestar oposición el auto
 TiposDeProceso.lean,327,cogep,10,sí,sí,1.0,358 359 361,359,sí,formula excepciones la o el juzgador convocará a audiencia única
 TiposDeProceso.lean,338,cogep,28,sí,no,1.0,360,360,sí,desde que se cite el reclamo la deuda devengará el máximo interés convencional y de mora legalmente permitido salvo que
+Adjudicacion.lean,26,codigo-democracia,52,sí,no,1.0,161 442 444,161,sí,el binomio será elegido por la mayoría absoluta de votos válidos emitidos o si el binomio que consiguió el primer lugar
+Adjudicacion.lean,32,codigo-democracia,15,sí,no,1.0,161 442 444,161,sí,se entenderá por mayoría absoluta la mitad más un voto de los sufragios válidos emitidos
+Adjudicacion.lean,42,codigo-democracia,45,sí,no,1.0,89 143,89,sí,no será necesaria la segunda votación si el binomio que consiguió el primer lugar obtiene al menos el cuarenta por cient
+Adjudicacion.lean,50,codigo-democracia,20,sí,no,1.0,161,161,sí,se realizará una segunda vuelta electoral dentro de los siguientes cuarenta y cinco días contados desde la proclamación
+Adjudicacion.lean,55,codigo-democracia,10,sí,no,1.0,161,161,sí,participarán los dos binomios más votados en la primera vuelta
+Adjudicacion.lean,77,codigo-democracia,7,sí,no,1.0,121 153 154 155 159 162 163,153 154 155,sí,hubiere alcanzado el mayor número de votos
+Adjudicacion.lean,78,codigo-democracia,15,sí,no,1.0,121 153 154 155 159 162 163,162,sí,se proclamará ganador al candidato o candidata que hubiese obtenido el mayor número de votos
+Adjudicacion.lean,79,codigo-democracia,12,sí,no,1.0,121 153 154 155 159 162 163,163,sí,se proclamará ganadores a quienes hubiesen obtenido el mayor número de votos
+Adjudicacion.lean,81,codigo-democracia,20,sí,no,1.0,121 153 154 155 159 162 163,121,sí,cuando en una circunscripción deba elegirse una sola concejala o concejal el ganador será quien obtenga la más alta vota
+Adjudicacion.lean,83,codigo-democracia,25,sí,no,1.0,121 153 154 155 159 162 163,159,sí,cuando en una circunscripción debe elegirse una sola consejera o consejero regional concejala o concejal se proclamará g
+Adjudicacion.lean,163,codigo-democracia,66,sí,no,1.0,164,164,sí,b la votación total de cada lista se dividirá para la serie de números 1 2 3 4 y así sucesivamente en la proporción arit
+Adjudicacion.lean,231,codigo-democracia,21,sí,no,1.0,120 164,164,sí,d la asignación de los escaños de la lista corresponderá a los candidatos en estricto orden de posición en la lista
+Adjudicacion.lean,232,codigo-democracia,8,sí,no,1.0,120 164,120,sí,el voto será en lista cerradas y bloqueadas
+Adjudicacion.lean,250,codigo-democracia,38,sí,no,1.0,165,165,sí,en caso de tratarse el empate entre candidatos del mismo sexo se procederá a sorteo y se adjudicará al ganador o ganador
+Candidaturas.lean,23,codigo-democracia,55,sí,no,1.0,95,95,sí,para presidenta o presidente y vicepresidenta o vicepresidente de la república se requiere ser ecuatorianos por nacimien
+Candidaturas.lean,49,codigo-democracia,40,sí,no,1.0,95,95,sí,haber cumplido dieciocho años de edad al momento de inscribir la candidatura estar en goce de los derechos políticos no
+Candidaturas.lean,53,codigo-democracia,40,sí,no,1.0,95,95,sí,deberá haber vivido en ella de forma ininterrumpida los dos últimos años previos a la inscripción de la candidatura en c
+Candidaturas.lean,85,codigo-democracia,17,sí,no,1.0,96,96,sí,salvo que hayan renunciado a sus funciones seis meses antes de la fecha señalada para la elección
+Candidaturas.lean,92,codigo-democracia,13,sí,no,1.0,96,96,sí,hayan renunciado con anterioridad a la fecha de la inscripción de su candidatura
+Candidaturas.lean,107,codigo-democracia,22,sí,no,1.0,65 99,99,sí,las listas se conformarán paritariamente con secuencia de mujer hombre u hombre mujer hasta completar el total de candid
+Candidaturas.lean,118,codigo-democracia,24,sí,no,1.0,99,99,sí,del total de listas que la organización política inscriba a nivel nacional para estas dignidades el cincuenta por ciento
+Candidaturas.lean,130,codigo-democracia,10,sí,no,1.0,99,99,sí,al menos una de estas listas estará encabezada por mujeres
+Candidaturas.lean,141,codigo-democracia,31,sí,no,1.0,99,99,sí,en cada una de las listas para elecciones pluripersonales que inscriba la organización política cualquiera sea la circun
+Candidaturas.lean,147,codigo-democracia,22,sí,no,1.0,3,3,sí,las candidaturas a elecciones pluripersonales incorporarán una cuota de jóvenes no inferior al veinticinco por ciento 25
+Candidaturas.lean,159,codigo-democracia,21,sí,no,1.0,99 163,99,sí,en elecciones de todos los binomios las candidaturas se integran con la participación de una mujer y un hombre o vicever
+Candidaturas.lean,161,codigo-democracia,15,sí,no,1.0,99 163,163,sí,los binomios deberán integrarse con la participación de una mujer y un hombre o viceversa
+Candidaturas.lean,172,codigo-democracia,36,sí,no,1.0,85,85,sí,el consejo nacional electoral hará la convocatoria para las elecciones con al menos ciento veinte días de anticipación a
+Candidaturas.lean,178,codigo-democracia,13,sí,no,1.0,98,98,sí,para su inscripción cuando menos cien días antes del día de las elecciones
+Candidaturas.lean,190,codigo-democracia,26,sí,no,1.0,336,336,sí,a menos que hayan renunciado con noventa días de anticipación a la fecha del cierre de las inscripciones de candidaturas
+Candidaturas.lean,206,codigo-democracia,6,sí,no,1.0,101,101,sí,dentro del plazo de un día
+Candidaturas.lean,206,codigo-democracia,14,sí,no,1.0,101,101,sí,en el plazo de dos días de notificada la nómina de candidaturas a calificarse
+Candidaturas.lean,208,codigo-democracia,6,sí,no,1.0,101,101 102 137,sí,en el plazo de un día
+Candidaturas.lean,208,codigo-democracia,6,sí,no,1.0,101,101 102 104 245.2 270,sí,en el plazo de dos días
+Candidaturas.lean,209,codigo-democracia,6,sí,no,1.0,101,101 102 104 245.2 270,sí,en el plazo de dos días
+Candidaturas.lean,209,codigo-democracia,6,sí,no,1.0,101,101 102 137,sí,en el plazo de un día
+Candidaturas.lean,212,codigo-democracia,11,sí,no,1.0,102,102,sí,en el plazo de dos días ante el consejo nacional electoral
+Candidaturas.lean,213,codigo-democracia,6,sí,no,1.0,102,101 102 104 245.2 270,sí,en el plazo de dos días
+Candidaturas.lean,213,codigo-democracia,6,sí,no,1.0,102,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+Candidaturas.lean,214,codigo-democracia,6,sí,no,1.0,102,101 102 137,sí,en el plazo de un día
+Candidaturas.lean,218,codigo-democracia,13,sí,no,1.0,103,103,sí,en el plazo de tres días de recibida la notificación de dicha resolución
+Candidaturas.lean,219,codigo-democracia,6,sí,no,1.0,103,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+Candidaturas.lean,220,codigo-democracia,8,sí,no,1.0,103,103,sí,un plazo máximo de quince días para resolver
+Candidaturas.lean,234,codigo-democracia,9,sí,no,1.0,104 106,104,sí,deberá ser presentada en el plazo de dos días
+Candidaturas.lean,235,codigo-democracia,12,sí,no,1.0,104 106,104,sí,en el plazo de tres días desde la notificación de la resolución
+Candidaturas.lean,236,codigo-democracia,35,sí,no,1.0,104 106,104,sí,en el plazo máximo de quince días contados a partir del día siguiente de la fecha de admisión a trámite que deberá reali
+Candidaturas.lean,240,codigo-democracia,8,sí,no,1.0,104 106,106,sí,dentro de dos días de producida la negativa
+Candidaturas.lean,247,codigo-democracia,13,sí,no,1.0,105,105,sí,se subsanen en las 48 horas siguientes a la notificación del incumplimiento existente
+Candidaturas.lean,266,codigo-democracia,9,sí,no,1.0,107,107,sí,dentro de las veinticuatro horas posteriores a la calificación
+Candidaturas.lean,272,codigo-democracia,32,sí,no,1.0,108,108,sí,ninguna persona podrá ser candidato o candidata para más de una dignidad de elección popular y si de hecho esto se produ
+Candidaturas.lean,286,codigo-democracia,18,sí,no,1.0,112,112,sí,serán utilizadas las papeletas ya impresas computándose para el nuevo candidato los votos emitidos para el inscrito ante
+ConsultasYRevocatoria.lean,24,codigo-democracia,17,sí,no,1.0,187,187,sí,el respaldo de al menos el ocho por ciento de las personas inscritas en el registro electoral
+ConsultasYRevocatoria.lean,31,codigo-democracia,19,sí,no,1.0,188,188,sí,el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el registro electoral nacional
+ConsultasYRevocatoria.lean,39,codigo-democracia,24,sí,no,1.0,193,193,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
+ConsultasYRevocatoria.lean,47,codigo-democracia,16,sí,no,1.0,195,195,sí,un número no inferior al cinco por ciento 5 de personas inscritas en el registro electoral
+ConsultasYRevocatoria.lean,48,codigo-democracia,13,sí,no,1.0,195,195,sí,un número no inferior al diez por ciento 10 del correspondiente registro electoral
+ConsultasYRevocatoria.lean,50,codigo-democracia,20,sí,no,1.0,195,195,sí,un número no inferior al cinco por ciento de las personas inscritas en el registro electoral de la circunscripción espec
+ConsultasYRevocatoria.lean,63,codigo-democracia,14,sí,no,1.0,197,197,sí,por el doce por ciento de las personas inscritas en el registro electoral nacional
+ConsultasYRevocatoria.lean,73,codigo-democracia,11,sí,no,1.0,195,195,sí,con la decisión de las tres cuartas partes de sus integrantes
+ConsultasYRevocatoria.lean,80,codigo-democracia,8,sí,no,1.0,197,197,sí,las dos terceras partes de la asamblea nacional
+ConsultasYRevocatoria.lean,88,codigo-democracia,22,sí,no,1.0,195,195,sí,no podrán referirse a asuntos relativos a tributos o a la organización político administrativa del país salvo lo dispues
+ConsultasYRevocatoria.lean,96,codigo-democracia,6,sí,no,1.0,183 189,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+ConsultasYRevocatoria.lean,97,codigo-democracia,6,sí,no,1.0,183 189,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+ConsultasYRevocatoria.lean,97,codigo-democracia,11,sí,no,1.0,183 189,189,sí,dispondrá de un término de quince días para emitir su resolución
+ConsultasYRevocatoria.lean,102,codigo-democracia,21,sí,no,1.0,184 197,184,sí,convocará en el plazo de quince días a referéndum o consulta popular que deberá efectuarse en el plazo de sesenta días
+ConsultasYRevocatoria.lean,105,codigo-democracia,12,sí,no,1.0,184 197,197,sí,en el plazo de los quince días después de recibida la solicitud
+ConsultasYRevocatoria.lean,106,codigo-democracia,7,sí,no,1.0,184 197,197,sí,como máximo en los sesenta días siguientes
+ConsultasYRevocatoria.lean,111,codigo-democracia,6,sí,no,1.0,200,200 236,sí,en un término de quince días
+ConsultasYRevocatoria.lean,112,codigo-democracia,6,sí,no,1.0,200,197 200,sí,máximo en los sesenta días siguientes
+ConsultasYRevocatoria.lean,126,codigo-democracia,17,sí,no,1.0,190,190,sí,empezará a correr el plazo de un año para que se trate el proyecto de reforma constitucional
+ConsultasYRevocatoria.lean,131,codigo-democracia,18,sí,no,1.0,192,192,sí,convocará en el plazo de siete días y la consulta se realizará máximo en los sesenta días posteriores
+ConsultasYRevocatoria.lean,143,codigo-democracia,26,sí,no,1.0,194,194,sí,empezará a correr el plazo de ciento ochenta días para tratar la propuesta de iniciativa popular normativa si no lo hici
+ConsultasYRevocatoria.lean,155,codigo-democracia,17,sí,no,1.0,192,192,sí,sin necesidad de presentar el ocho por ciento de respaldo de los inscritos en el registro electoral
+ConsultasYRevocatoria.lean,166,codigo-democracia,13,sí,no,1.0,192,192,sí,mientras se tramite una propuesta ciudadana de reforma constitucional no podrá presentarse otra
+ConsultasYRevocatoria.lean,171,codigo-democracia,6,sí,no,1.0,198,198,sí,dentro de los siete días siguientes
+ConsultasYRevocatoria.lean,185,codigo-democracia,9,sí,no,1.0,185,185,sí,se imputarán al presupuesto del correspondiente nivel de gobierno
+ConsultasYRevocatoria.lean,198,codigo-democracia,24,sí,no,1.0,198,198,sí,para la aprobación de un asunto en referéndum o consulta popular se requerirá al menos la mitad más uno de los votos vál
+ConsultasYRevocatoria.lean,205,codigo-democracia,16,sí,no,1.0,196,196,sí,la mayoría absoluta de los votos válidos emitidos en cada provincia y cantón en su caso
+ConsultasYRevocatoria.lean,216,codigo-democracia,14,sí,no,1.0,196,196,sí,en los siguientes cuarenta y cinco días posteriores a la proclamación de los resultados
+ConsultasYRevocatoria.lean,222,codigo-democracia,22,sí,no,1.0,199,199,sí,podrá presentarse una vez cumplido el primero y antes del último año del período para el que fue electa la autoridad cue
+ConsultasYRevocatoria.lean,230,codigo-democracia,17,sí,no,1.0,199,199,sí,durante el período de gestión de una autoridad podrá realizarse sólo un proceso de revocatoria del mandato
+ConsultasYRevocatoria.lean,235,codigo-democracia,30,sí,no,1.0,201,201,sí,la mayoría absoluta de los votos válidos emitidos salvo la revocatoria de la presidenta o presidente de la república en
+GastoElectoral.lean,13,codigo-democracia,6,sí,no,1.0,202 202.1 209 210 221,209,sí,cero coma cuarenta centavos de dólar
+GastoElectoral.lean,22,codigo-democracia,8,sí,no,1.0,202,202,sí,no podrá exceder de cuarenta y cinco días
+GastoElectoral.lean,41,codigo-democracia,71,sí,no,1.0,202,202,sí,el presupuesto asignado para la promoción electoral no podrá superar el quince por ciento 15 del máximo de gasto elector
+GastoElectoral.lean,47,codigo-democracia,20,sí,no,1.0,202,202,sí,el cual no superará el cuarenta y cinco por ciento 45 del máximo de gasto electoral calculado para esa dignidad
+GastoElectoral.lean,60,codigo-democracia,21,sí,no,1.0,202,202,sí,recibirán un veinte por ciento 20 adicional al monto asignado para promoción electoral por cada organización política pa
+GastoElectoral.lean,83,codigo-democracia,32,sí,no,1.0,209,209,sí,la cantidad que resulte de multiplicar el valor de cero coma cuarenta centavos de dólar de los estados unidos de américa
+GastoElectoral.lean,86,codigo-democracia,26,sí,no,1.0,209,209,sí,en caso de existir segunda vuelta el monto máximo de gasto permitido para cada binomio será el cuarenta por ciento del f
+GastoElectoral.lean,93,codigo-democracia,33,sí,no,1.0,209,209,sí,la cantidad que resulte de multiplicar el valor de cero coma cero diez centavos de dólar de los estados unidos de améric
+GastoElectoral.lean,100,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma treinta centavos de dólar
+GastoElectoral.lean,101,codigo-democracia,19,sí,no,1.0,209,209,sí,en ningún caso el límite del gasto será inferior a treinta mil dólares de los estados unidos de américa
+GastoElectoral.lean,105,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma sesenta centavos de dólar
+GastoElectoral.lean,109,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma cuarenta centavos de dólar
+GastoElectoral.lean,110,codigo-democracia,56,sí,no,1.0,209,209,sí,en los cantones que tengan menos de treinta y cinco mil empadronados el límite de gasto no será inferior a veinte mil dó
+GastoElectoral.lean,121,codigo-democracia,16,sí,no,1.0,209,209,sí,el monto máximo será el sesenta por ciento del valor fijado para el respectivo alcalde municipal
+GastoElectoral.lean,129,codigo-democracia,6,sí,no,1.0,209,209,sí,cero coma sesenta centavos de dólar
+GastoElectoral.lean,130,codigo-democracia,19,sí,no,1.0,209,209,sí,en ningún caso el límite del gasto será inferior a cuatro mil dólares de los estados unidos de américa
+GastoElectoral.lean,134,codigo-democracia,15,sí,no,1.0,209,209,sí,el monto máximo de gasto electoral por dignidad se incrementará en un treinta por ciento
+GastoElectoral.lean,171,codigo-democracia,23,sí,no,1.0,209,209,sí,el pago por concepto del impuesto al valor agregado por su naturaleza no será considerado para determinar el monto máxim
+GastoElectoral.lean,178,codigo-democracia,25,sí,no,1.0,210,210,sí,no podrá ser mayor al límite establecido para la elección de la máxima autoridad de la jurisdicción en la cual se realiz
+GastoElectoral.lean,187,codigo-democracia,68,sí,no,1.0,221,221,sí,la aportación de las personas naturales no podrá exceder del cinco por ciento del límite máximo de gasto electoral autor
+GastoElectoral.lean,205,codigo-democracia,12,sí,no,1.0,222 223,222,sí,no podrán superar el 50 del monto máximo de gastos electorales autorizado
+GastoElectoral.lean,206,codigo-democracia,27,sí,no,1.0,222 223,223,sí,en ningún caso el monto total por concepto de créditos podrá exceder del 20 del límite máximo del gasto señalado por est
+GastoElectoral.lean,219,codigo-democracia,43,sí,no,1.0,223.1,223.1,sí,reintegrar el cincuenta por ciento 50 de los valores y montos entregados por el estado luego de la segunda elección cuan
+GastoElectoral.lean,222,codigo-democracia,9,sí,no,1.0,223.1,223.1,sí,el reintegro deberá efectuarse dentro de los noventa días
+GastoElectoral.lean,243,codigo-democracia,13,sí,no,1.0,230 233 234,230,sí,en el plazo de noventa días después de cumplido el acto de sufragio
+GastoElectoral.lean,245,codigo-democracia,13,sí,no,1.0,230 233 234,233,sí,en un plazo máximo de quince días contados desde la fecha de notificación
+GastoElectoral.lean,246,codigo-democracia,6,sí,no,1.0,230 233 234,234 240,sí,dentro del plazo de quince días
+GastoElectoral.lean,256,codigo-democracia,6,sí,no,1.0,236,236,sí,en un término de treinta días
+GastoElectoral.lean,257,codigo-democracia,15,sí,no,1.0,236,236,sí,que las cuentas se subsanen en un término de quince días contados desde la notificación
+GastoElectoral.lean,258,codigo-democracia,9,sí,no,1.0,236,236,sí,deberán estar realizadas en un plazo de treinta días
+GastoElectoral.lean,259,codigo-democracia,12,sí,no,1.0,236,236,sí,en el término de tres días contados a partir de la notificación
+GastoElectoral.lean,267,codigo-democracia,9,sí,no,1.0,229 367 368,229,sí,se conservarán por cinco años después de su juzgamiento
+GastoElectoral.lean,268,codigo-democracia,20,sí,no,1.0,229 367 368,367,sí,concluido un proceso electoral las organizaciones políticas dentro de noventa días presentarán un informe económico fina
+GastoElectoral.lean,270,codigo-democracia,15,sí,no,1.0,229 367 368,368,sí,en el plazo de noventa días contados a partir del cierre de cada ejercicio anual
+GastoElectoral.lean,284,codigo-democracia,11,sí,no,1.0,202.1 358,202.1,sí,la campaña para la revocatoria del mandato no tendrá financiamiento público
+GastoElectoral.lean,285,codigo-democracia,22,sí,no,1.0,202.1 358,358,sí,las alianzas entre dos o más organizaciones políticas acumularán el espacio que les hubiese correspondido a cada partido
+InfraccionesElectorales.lean,35,codigo-democracia,12,sí,no,1.0,277 278 279 281 282 283,277,sí,serán sancionadas con multas de entre uno hasta cinco salarios básicos unificados
+InfraccionesElectorales.lean,37,codigo-democracia,8,sí,no,1.0,277 278 279 281 282 283,278,sí,multas entre seis hasta diez salarios básicos unificados
+InfraccionesElectorales.lean,39,codigo-democracia,11,sí,no,1.0,277 278 279 281 282 283,279,sí,multa desde once salarios básicos unificados hasta cincuenta salarios básicos unificados
+InfraccionesElectorales.lean,41,codigo-democracia,9,sí,no,1.0,277 278 279 281 282 283,281,sí,una multa de veinte a setenta salarios básicos unificados
+InfraccionesElectorales.lean,43,codigo-democracia,9,sí,no,1.0,277 278 279 281 282 283,282,sí,una multa entre diez y cincuenta salarios básicos unificados
+InfraccionesElectorales.lean,45,codigo-democracia,11,sí,no,1.0,277 278 279 281 282 283,283,sí,multa desde veinticinco salarios básicos unificados hasta cien salarios básicos unificados
+InfraccionesElectorales.lean,81,codigo-democracia,8,sí,no,1.0,278 279 281,278,sí,suspensión de derechos de participación hasta seis meses
+InfraccionesElectorales.lean,82,codigo-democracia,8,sí,no,1.0,278 279 281,279,sí,suspensión de derechos de participación hasta 1 año
+InfraccionesElectorales.lean,83,codigo-democracia,11,sí,no,1.0,278 279 281,281,sí,la suspensión de los derechos políticos de 2 a 4 años
+InfraccionesElectorales.lean,93,codigo-democracia,12,sí,no,1.0,282,282,sí,será sancionada con una multa entre 11 y veinte salarios básicos unificados
+InfraccionesElectorales.lean,95,codigo-democracia,13,sí,no,1.0,282,282,sí,impondrá una multa entre veinticinco y doscientos cincuenta y cinco salarios básicos unificados
+InfraccionesElectorales.lean,106,codigo-democracia,10,sí,no,1.0,282,282,sí,en los diez días anteriores al día de los comicios
+InfraccionesElectorales.lean,116,codigo-democracia,13,sí,no,1.0,281,281,sí,una multa equivalente al doble del total de los gastos realizados en exceso
+InfraccionesElectorales.lean,117,codigo-democracia,26,sí,no,1.0,281,281,sí,si el exceso supera el treinta por ciento del total permitido la multa será equivalente al cuádruple del total de los ga
+InfraccionesElectorales.lean,141,codigo-democracia,28,sí,no,1.0,295,295,sí,podrá ordenar la inmovilización de la cuenta bancaria única electoral de los sujetos políticos que se excedieren de los
+InfraccionesElectorales.lean,146,codigo-democracia,10,sí,no,1.0,281,281,sí,se le multará con el doble del aporte ilícito recibido
+InfraccionesElectorales.lean,148,codigo-democracia,7,sí,no,1.0,281,281,sí,una multa equivalente al triple del aporte
+InfraccionesElectorales.lean,148,codigo-democracia,15,sí,no,1.0,281,281,sí,igual sanción se impondrá a las organizaciones políticas y responsables económicos que recepten dichos aportes
+InfraccionesElectorales.lean,169,codigo-democracia,22,sí,no,1.0,281 299,281 299,sí,cuando ellas o sus candidatos estén en mora del pago de multas o hayan sufrido sanciones por recibir aportaciones de ori
+InfraccionesElectorales.lean,176,codigo-democracia,13,sí,no,1.0,300,281 300,sí,no recibirán las franjas publicitarias a que tuvieran derecho en las siguientes elecciones
+InfraccionesElectorales.lean,181,codigo-democracia,12,sí,no,1.0,301,281 301,sí,serán suspendidas del registro nacional de organizaciones políticas por un período electoral
+InfraccionesElectorales.lean,182,codigo-democracia,8,sí,no,1.0,301,281 301,sí,serán eliminadas de forma definitiva de dicho registro
+InfraccionesElectorales.lean,193,codigo-democracia,6,sí,no,1.0,290 291 292,290,sí,de tres remuneraciones mensuales básicas unificadas
+InfraccionesElectorales.lean,194,codigo-democracia,11,sí,no,1.0,290 291 292,291,sí,equivalente al cincuenta por ciento de una remuneración mensual básica unificada
+InfraccionesElectorales.lean,195,codigo-democracia,11,sí,no,1.0,290 291 292,292,sí,el equivalente al diez por ciento de una remuneración mensual unificada
+InfraccionesElectorales.lean,197,codigo-democracia,12,sí,no,1.0,290 291 292,292,sí,el equivalente al quince por ciento de una remuneración mensual básica unificada
+InfraccionesElectorales.lean,226,codigo-democracia,7,sí,no,1.0,292,292,sí,motivo de salud o por impedimento físico
+InfraccionesElectorales.lean,235,codigo-democracia,15,sí,no,1.0,292,292,sí,calamidad doméstica grave ocurrida en el día de las elecciones o hasta ocho días antes
+InfraccionesElectorales.lean,243,codigo-democracia,8,sí,no,1.0,62 292,292,sí,teniendo la obligación de votar no hubieren sufragado
+InfraccionesElectorales.lean,263,codigo-democracia,6,sí,no,1.0,274,274,sí,tienen dos días plazo para pronunciarse
+InfraccionesElectorales.lean,267,codigo-democracia,14,sí,no,1.0,304,304,sí,la acción para denunciar las infracciones previstas en esta ley prescribirá en dos años
+InfraccionesElectorales.lean,268,codigo-democracia,5,sí,no,1.0,304,304,sí,dos años desde la denuncia
+InfraccionesElectorales.lean,269,codigo-democracia,11,sí,no,1.0,304,304,sí,la sanción prescribirá luego de cuatro años de ejecutoriado el fallo
+Integracion.lean,40,codigo-democracia,6,sí,no,1.0,150,150,sí,quince asambleístas elegidos en circunscripción nacional
+Integracion.lean,49,codigo-democracia,33,sí,no,1.0,118 150,150,sí,dos asambleístas elegidos por cada provincia o distrito metropolitano y uno más por cada doscientos mil habitantes o fra
+Integracion.lean,63,codigo-democracia,31,sí,no,1.0,150,150,sí,en el caso en que una provincia cuente con un distrito metropolitano el número de asambleístas a elegir por tal circunsc
+Integracion.lean,85,codigo-democracia,33,sí,no,1.0,150,150,sí,las circunscripciones especiales del exterior elegirán un total de seis asambleístas distribuidos así dos por europa oce
+Integracion.lean,93,codigo-democracia,11,sí,no,1.0,150,150,sí,cada una de las regiones elegirá dos representantes a la asamblea
+Integracion.lean,109,codigo-democracia,46,sí,no,1.0,150,150,sí,en las circunscripciones electorales que elijan entre ocho y doce representantes se subdividirán a su vez en dos circuns
+Integracion.lean,145,codigo-democracia,17,sí,no,1.0,150,150,sí,garantizando que la diferencia entre asambleístas a elegir en cada nueva circunscripción no sea superior a uno
+Integracion.lean,169,codigo-democracia,28,sí,no,1.0,151,151,sí,los representantes al parlamento andino serán electos en número de cinco principales y cinco suplentes y los del parlame
+Integracion.lean,178,codigo-democracia,58,sí,no,1.0,152,152,sí,los consejos regionales y los concejos distritales metropolitanos autónomos se integrarán de la siguiente manera 1 con m
+Integracion.lean,211,codigo-democracia,85,sí,no,1.0,156,156,sí,los concejos municipales estarán integrados por concejales de acuerdo con el número siguiente 1 los municipios con más d
+Integracion.lean,220,codigo-democracia,5,sí,no,1.0,156,156,sí,más de cuatrocientos mil un
+Integracion.lean,253,codigo-democracia,49,sí,no,1.0,157,157,sí,en cada circunscripción se elegirá el número que resulte de multiplicar el total de concejales del cantón por el porcent
+Integracion.lean,278,codigo-democracia,18,sí,no,1.0,157,152 157,sí,las circunscripciones urbanas que elijan entre ocho y doce representantes se subdividirán a su vez en dos circunscripcio
+Integracion.lean,284,codigo-democracia,39,sí,no,1.0,158,158,sí,cada circunscripción que corresponde a una parroquia rural tendrá una junta parroquial conformada por cinco vocales elec
+OrganizacionesPoliticas.lean,29,codigo-democracia,22,sí,no,1.0,314,314,sí,solo podrán presentar candidaturas las organizaciones políticas que hayan sido legalmente registradas hasta noventa días
+OrganizacionesPoliticas.lean,35,codigo-democracia,21,sí,no,1.0,314 328,328,sí,las organizaciones políticas podrán inscribirse hasta noventa días antes de la convocatoria a elecciones para participar
+OrganizacionesPoliticas.lean,50,codigo-democracia,14,sí,no,1.0,328,328,sí,en el plazo de diez días admitirá o negará la solicitud presentada de inscripción
+OrganizacionesPoliticas.lean,52,codigo-democracia,13,sí,no,1.0,328,328,sí,podrá subsanarlos dentro del año siguiente de la notificación del consejo nacional electoral
+OrganizacionesPoliticas.lean,58,codigo-democracia,32,sí,no,1.0,319,319,sí,las actas de constitución de un número de directivas provinciales que corresponda al menos a la mitad de las provincias
+OrganizacionesPoliticas.lean,75,codigo-democracia,21,sí,no,1.0,320,320,sí,correspondientes al menos al uno punto cinco por ciento del registro electoral utilizado en la última elección pluripers
+OrganizacionesPoliticas.lean,84,codigo-democracia,30,sí,no,1.0,320,320,sí,del total de afiliados y afiliadas únicamente el sesenta por ciento deberá provenir de las provincias de mayor población
+OrganizacionesPoliticas.lean,101,codigo-democracia,25,sí,no,1.0,322,322,sí,en un número equivalente a por lo menos el uno punto cinco por ciento el registro electoral utilizado en la última elecc
+OrganizacionesPoliticas.lean,110,codigo-democracia,12,sí,no,1.0,322,322,sí,no será inferior al diez por ciento del total de sus adherentes
+OrganizacionesPoliticas.lean,117,codigo-democracia,23,sí,no,1.0,110 324,324,sí,que obtuvieren el equivalente al cinco por ciento de los votos válidos a nivel nacional en dos elecciones pluripersonale
+OrganizacionesPoliticas.lean,134,codigo-democracia,15,sí,no,1.0,357,357,sí,tendrán un año para completar los requisitos establecidos en esta ley para los partidos políticos
+OrganizacionesPoliticas.lean,155,codigo-democracia,68,sí,no,1.0,327,327,sí,si las organizaciones políticas de ámbito nacional no obtienen el cinco por ciento 5 de los votos válidos en una elecció
+OrganizacionesPoliticas.lean,162,codigo-democracia,33,sí,no,1.0,327,327,sí,se tomará la totalidad de dignidades electas o el porcentaje de votación obtenida por la alianza para ser dividida en pa
+OrganizacionesPoliticas.lean,173,codigo-democracia,16,sí,no,1.0,327,327,sí,que no obtenga al menos el cinco por ciento 5 en una elección en su jurisdicción
+OrganizacionesPoliticas.lean,209,codigo-democracia,17,sí,no,1.0,327,327,sí,a más tardar dentro de los ciento ochenta 180 días posteriores a la conclusión del proceso electoral
+OrganizacionesPoliticas.lean,213,codigo-democracia,26,sí,no,1.0,327,327,sí,por haber disminuido el total de sus afiliados o adherentes permanentes a una cifra inferior al 50 del número exigido po
+OrganizacionesPoliticas.lean,218,codigo-democracia,24,sí,no,1.0,327,327,sí,la cancelación de una organización política podrá ser resuelta por el consejo nacional electoral hasta ciento veinte día
+OrganizacionesPoliticas.lean,235,codigo-democracia,15,sí,no,1.0,327,327,sí,las causales de los numerales 3 4 5 6 7 y 8 de este artículo
+OrganizacionesPoliticas.lean,239,codigo-democracia,14,sí,no,1.0,327.1,327.1,sí,las causales de los numerales 3 4 6 7 y 8 del artículo 327
+OrganizacionesPoliticas.lean,253,codigo-democracia,28,sí,no,1.0,338,338,sí,con el apoyo del diez por ciento del total de los registrados dentro de la organización política tendrán derecho a propo
+OrganizacionesPoliticas.lean,256,codigo-democracia,20,sí,no,1.0,338,338,sí,podrá ser realizada por una sola vez transcurrida por lo menos la mitad del período de desempeño de las funciones
+OrganizacionesPoliticas.lean,262,codigo-democracia,17,sí,no,1.0,106 338,338,sí,para la aprobación de la consulta interna se requerirá la mayoría absoluta de los votos válidos emitidos
+OrganizacionesPoliticas.lean,271,codigo-democracia,15,sí,no,1.0,341,341,sí,ningún ciudadano podrá estar afiliado o ser adherente permanente a más de una organización política
+OrganizacionesPoliticas.lean,275,codigo-democracia,5,sí,no,1.0,349,349,sí,al menos cada cuatro años
+OrganizacionesPoliticas.lean,275,codigo-democracia,8,sí,no,1.0,349,349,sí,podrán ser reelectos consecutivamente por una sola vez
+OrganizacionesPoliticas.lean,296,codigo-democracia,61,sí,no,1.0,355,355,sí,1 al menos el cinco por ciento de los votos válidos en dos elecciones pluripersonales consecutivas a nivel nacional o 2
+OrganizacionesPoliticas.lean,314,codigo-democracia,19,sí,no,1.0,355,355,sí,una partida cuyo monto será equivalente al cero coma tres por mil de los egresos fiscales constantes del mismo
+OrganizacionesPoliticas.lean,322,codigo-democracia,54,sí,no,1.0,355,355,sí,el cincuenta por ciento en partes iguales a cada una de las organizaciones políticas que tengan este derecho el treinta
+OrganizacionesPoliticas.lean,364,codigo-democracia,19,sí,no,1.0,355,355,sí,al menos el cincuenta por ciento de los recursos recibidos será para la formación y capacitación de nuevos líderes
+OrganizacionesPoliticas.lean,365,codigo-democracia,17,sí,no,1.0,355,355,sí,las organizaciones políticas no destinarán más del treinta por ciento de los recursos recibidos para funcionamiento inst
+OrganizacionesPoliticas.lean,372,codigo-democracia,33,sí,no,1.0,355,355,sí,cuando alguno o varios de sus integrantes alcancen por separado uno de estos requisitos la alianza recibirá un porcentaj
+OrganizacionesPoliticas.lean,382,codigo-democracia,7,sí,no,1.0,374,374,sí,desde diez hasta cien remuneraciones mensuales unificadas
+OrganizacionesPoliticas.lean,383,codigo-democracia,6,sí,no,1.0,374,374,sí,de hasta veinte y cuatro meses
+OrganizacionesPoliticas.lean,389,codigo-democracia,28,sí,no,1.0,374,374,sí,cuando un partido político se encuentre en mora por más de dos años con el servicio de rentas internas no podrá recibir
+OrganizacionesPoliticas.lean,394,codigo-democracia,29,sí,no,1.0,375,375,sí,suspenderá hasta por doce meses el registro a la organización política que omita entregar el informe económico financier
+OrganizacionesPoliticas.lean,397,codigo-democracia,7,sí,no,1.0,375,375,sí,el consejo nacional electoral cancelará su registro
+OrganizacionesPoliticas.lean,415,codigo-democracia,11,sí,no,1.0,376,376,sí,una multa equivalente al doble del monto de la contribución ilegal
+OrganizacionesPoliticas.lean,417,codigo-democracia,14,sí,no,1.0,376,376,sí,un monto que va de dos hasta cinco veces del valor del ingreso omitido
+OrganizacionesPoliticas.lean,431,codigo-democracia,13,sí,no,1.0,377 378,377,sí,se suspenderá el derecho a recibir financiamiento público anual hasta por dos años
+OrganizacionesPoliticas.lean,432,codigo-democracia,14,sí,no,1.0,377 378,378,sí,no podrán volver a ser elegidos ni podrán ser candidatos hasta por cinco años
+OrganosElectorales.lean,19,codigo-democracia,35,sí,no,1.0,24,24,sí,se integrará por cinco consejeras o consejeros principales que ejercerán sus funciones por seis años y se renovará parci
+OrganosElectorales.lean,22,codigo-democracia,17,sí,no,1.0,24,24,sí,existirán cinco consejeras o consejeros suplentes que se renovarán de igual forma que las y los principales
+OrganosElectorales.lean,34,codigo-democracia,21,sí,no,1.0,24,24,sí,para ser miembro del consejo nacional electoral se requiere ser ecuatoriana o ecuatoriano y estar en goce de los derecho
+OrganosElectorales.lean,39,codigo-democracia,16,sí,no,1.0,63 74,63,sí,se conformará con cinco miembros principales que ejercerán sus funciones por un período de seis años
+OrganosElectorales.lean,40,codigo-democracia,21,sí,no,1.0,63 74,63,sí,se renovará parcialmente cada tres años dos jueces o juezas en la primera ocasión tres en la segunda y así sucesivamente
+OrganosElectorales.lean,42,codigo-democracia,6,sí,no,1.0,63 74,74,sí,existirán cinco juezas o jueces suplentes
+OrganosElectorales.lean,53,codigo-democracia,7,sí,no,1.0,24 65,24,sí,podrán ser reelectos por una sola vez
+OrganosElectorales.lean,54,codigo-democracia,10,sí,no,1.0,24 65,24 65,sí,ejercerán sus cargos por tres años y podrán ser reelectos
+OrganosElectorales.lean,68,codigo-democracia,21,sí,no,1.0,29,29,sí,tanto para instalar las sesiones como para adoptar resoluciones será necesaria la presencia de un mínimo de tres conseje
+OrganosElectorales.lean,70,codigo-democracia,9,sí,no,1.0,29,29,sí,se adoptarán con el voto conforme de la mayoría
+OrganosElectorales.lean,70,codigo-democracia,25,sí,no,1.0,29,29,sí,en caso de empate se repetirá por una sola vez la votación y de persistir la igualdad decidirá el voto de quien presida
+OrganosElectorales.lean,79,codigo-democracia,12,sí,no,1.0,36,36,sí,el quórum mínimo para sesionar y adoptar resoluciones será de tres vocales
+OrganosElectorales.lean,80,codigo-democracia,21,sí,no,1.0,36,36,sí,en caso de empate se repetirá la votación y de persistir la igualdad decide el voto de quien preside la sesión
+OrganosElectorales.lean,97,codigo-democracia,11,sí,no,1.0,30,30,sí,las reconsideraciones necesitan del voto favorable de tres consejeras y consejeros
+OrganosElectorales.lean,98,codigo-democracia,19,sí,no,1.0,30,30,sí,se prohíbe la reconsideración de lo reconsiderado salvo que sea por unanimidad con la presencia de los cinco consejeros
+OrganosElectorales.lean,107,codigo-democracia,10,sí,no,1.0,33,33,sí,con el apoyo de al menos dos consejeros o consejeras
+OrganosElectorales.lean,112,codigo-democracia,35,sí,no,1.0,66,66,sí,el quórum necesario para las sesiones del pleno es de tres jueces o juezas para la adopción de decisiones o resoluciones
+OrganosElectorales.lean,117,codigo-democracia,7,sí,no,1.0,66,66,sí,será siempre de cinco juezas o jueces
+OrganosElectorales.lean,118,codigo-democracia,18,sí,no,1.0,66,66,sí,con el voto positivo de al menos tres de las cinco juezas o jueces que conforman el pleno
+OrganosElectorales.lean,122,codigo-democracia,6,sí,no,1.0,66,36 66,sí,decide el voto de quien preside
+OrganosElectorales.lean,152,codigo-democracia,23,sí,no,1.0,88,88,sí,si no se realizare la convocatoria dentro del término de cuarenta y ocho horas después del requerimiento la corte consti
+RecursosYQuejas.lean,19,codigo-democracia,25,sí,no,1.0,7 117,7,sí,se prohíbe realizar reformas legales en materia electoral que entren en vigencia durante el año anterior a la celebració
+RecursosYQuejas.lean,34,codigo-democracia,20,sí,no,1.0,7,7,sí,en un plazo no mayor de treinta días de no tratarlo entrará en vigencia por el ministerio de la ley
+RecursosYQuejas.lean,40,codigo-democracia,7,sí,no,1.0,55,55,sí,en el plazo máximo de un día
+RecursosYQuejas.lean,46,codigo-democracia,6,sí,no,1.0,140,140,sí,por más de doce 12 horas
+RecursosYQuejas.lean,50,codigo-democracia,12,sí,no,1.0,239 243,239,sí,dentro del plazo de dos días contados a partir de su notificación
+RecursosYQuejas.lean,52,codigo-democracia,13,sí,no,1.0,239 243,243,sí,se presentarán en un plazo de dos días luego de emitida la resolución
+RecursosYQuejas.lean,53,codigo-democracia,13,sí,no,1.0,239 243,243,sí,el consejo nacional electoral resolverá la impugnación en el plazo de tres días
+RecursosYQuejas.lean,74,codigo-democracia,37,sí,no,1.0,248.2,248.2,sí,se resolverán en el plazo de quince días contados a partir del día siguiente al de la fecha de admisión a trámite que de
+RecursosYQuejas.lean,77,codigo-democracia,20,sí,no,1.0,248.2,248.2,sí,se resolverán en el término de treinta días contados a partir del día siguiente al de la admisión a trámite
+RecursosYQuejas.lean,94,codigo-democracia,14,sí,no,1.0,270,270,sí,dentro de los cinco días contados desde la fecha en que se tuvo conocimiento
+RecursosYQuejas.lean,95,codigo-democracia,12,sí,no,1.0,270,270,sí,en el plazo de dos días desde la notificación de la sentencia
+RecursosYQuejas.lean,96,codigo-democracia,6,sí,no,1.0,270,270,sí,en el término de cinco días
+RecursosYQuejas.lean,104,codigo-democracia,29,sí,no,1.0,270,270,sí,con multa desde uno hasta treinta salarios básicos unificados y o con la suspensión de los derechos de participación has
+RecursosYQuejas.lean,106,codigo-democracia,29,sí,no,1.0,270,270,sí,no podrá sancionarse con suspensión de derechos de participación ni con destitución del cargo a los consejeros del conse
+RecursosYQuejas.lean,139,codigo-democracia,11,sí,no,1.0,272,272,sí,dentro de los cinco años posteriores a la resolución en firme
+RecursosYQuejas.lean,143,codigo-democracia,18,sí,no,1.0,380,380,sí,dentro de los quince días siguientes a la fecha en que fueron presentados ante el consejo nacional electoral
+RecursosYQuejas.lean,147,codigo-democracia,14,sí,no,1.0,381,381,sí,deberán ser notificadas a los sujetos políticos intervinientes dentro de las veinticuatro 24 horas
+RecursosYQuejas.lean,149,codigo-democracia,8,sí,no,1.0,381,381,sí,dentro de las veinticuatro 24 horas de presentado
+RecursosYQuejas.lean,151,codigo-democracia,14,sí,no,1.0,381,381,sí,será apelable dentro de las cuarenta y ocho 48 horas ante el tribunal contencioso
+SufragioYPosesion.lean,42,codigo-democracia,30,sí,no,1.0,11,11,sí,para las extranjeras y extranjeros desde los dieciséis años de edad que hayan residido legalmente en el país al menos ci
+SufragioYPosesion.lean,60,codigo-democracia,27,sí,no,1.0,14 64,14,sí,cuando el tribunal contencioso electoral haya declarado en sentencia ejecutoriada la responsabilidad por el cometimiento
+SufragioYPosesion.lean,74,codigo-democracia,6,sí,no,1.0,114 115 118,114,sí,a las seis horas treinta 06h30
+SufragioYPosesion.lean,75,codigo-democracia,12,sí,no,1.0,114 115 118,114,sí,a las ocho horas treinta 08h30 del día señalado en la convocatoria
+SufragioYPosesion.lean,76,codigo-democracia,18,sí,no,1.0,114 115 118,115,sí,a las siete horas 07h00 en el territorio nacional y a las nueve horas 09h00 en el exterior
+SufragioYPosesion.lean,77,codigo-democracia,21,sí,no,1.0,114 115 118,118,sí,el sufragio terminará a las diecisiete horas 17h00 en el territorio nacional y a las diecinueve horas 19h00 en el exteri
+SufragioYPosesion.lean,86,codigo-democracia,12,sí,no,1.0,118,118,sí,no podrán votar pero se les entregará un certificado provisional de presentación
+SufragioYPosesion.lean,100,codigo-democracia,29,sí,no,1.0,123,123,sí,durante el día de las elecciones treinta y seis 36 horas antes y doce 12 después no se permitirá la venta la distribució
+SufragioYPosesion.lean,113,codigo-democracia,33,sí,no,1.0,15,15,sí,únicamente si el presidente de la república decreta el estado de excepción se podrá convocar a las reservas en los trein
+SufragioYPosesion.lean,122,codigo-democracia,8,sí,no,1.0,137,137,sí,se efectuará en el plazo de un día
+SufragioYPosesion.lean,123,codigo-democracia,17,sí,no,1.0,137,137,sí,de la adjudicación de dignidades en elecciones unipersonales o de binomio no cabe recurso subjetivo contencioso electora
+SufragioYPosesion.lean,125,codigo-democracia,15,sí,no,1.0,137,137,sí,en el plazo de tres días contados a partir de la notificación de los resultados
+SufragioYPosesion.lean,142,codigo-democracia,28,sí,no,1.0,147,147,sí,cuando se hubiera declarado la nulidad de las votaciones en al menos el treinta por ciento de juntas receptoras del voto
+SufragioYPosesion.lean,145,codigo-democracia,12,sí,no,1.0,147,147,sí,en al menos el treinta por ciento de juntas receptoras del voto
+SufragioYPosesion.lean,146,codigo-democracia,15,sí,no,1.0,147,147,sí,cuando los votos nulos superen a los votos de la totalidad de candidatas o candidatos
+SufragioYPosesion.lean,167,codigo-democracia,11,sí,no,1.0,91,91,sí,el veinte y cuatro de mayo del año de su elección
+SufragioYPosesion.lean,168,codigo-democracia,13,sí,no,1.0,91,91,sí,diez días antes que lo haga la presidenta o presidente de la república
+SufragioYPosesion.lean,170,codigo-democracia,15,sí,no,1.0,91,91,sí,se posesionarán y entrarán en funciones el catorce de mayo del año de su elección
+SufragioYPosesion.lean,185,codigo-democracia,16,sí,no,1.0,91,91,sí,no podrá ser posterior a quince días contados desde la fecha de la proclamación de resultados
+SufragioYPosesion.lean,190,codigo-democracia,15,sí,no,1.0,92,92,sí,en el décimo quinto día posterior a la posesión de las alcaldesas y los alcaldes
+Deducciones.lean,23,lrti,38,sí,no,1.0,10,10,sí,el monto total del interés neto en operaciones efectuadas con partes relacionadas no deberá ser mayor al veinte por cien
+Deducciones.lean,26,lrti,15,sí,no,1.0,10,10,sí,los intereses pagados o devengados respecto del exceso de las relaciones indicadas no serán deducibles
+Deducciones.lean,46,lrti,18,sí,no,1.0,10 97,10,sí,los sueldos salarios y remuneraciones en general los beneficios sociales la participación de los trabajadores en las uti
+Deducciones.lean,81,lrti,22,sí,no,1.0,10,10,sí,por pagos a discapacitados o a trabajadores que tengan cónyuge o hijos con discapacidad dependientes suyos se deducirán
+Deducciones.lean,91,lrti,36,sí,no,1.0,10,10,sí,6 meses consecutivos durante el respectivo ejercicio 100 adicional 7 meses consecutivos durante el respectivo ejercicio
+Deducciones.lean,103,lrti,10,sí,no,1.0,10,10,sí,será deducible hasta un ciento cuarenta por ciento 140 adicional
+Deducciones.lean,117,lrti,6,sí,no,1.0,10,10,sí,entre el 10 y el 25
+Deducciones.lean,117,lrti,7,sí,no,1.0,10,10,sí,entre el 25 01 y el 50
+Deducciones.lean,117,lrti,7,sí,no,1.0,10,10,sí,superan el 50 de la nómina total
+Deducciones.lean,138,lrti,37,sí,no,1.0,10,10,sí,a razón del 1 anual sobre los créditos comerciales concedidos en dicho ejercicio y que se encuentren pendientes de recau
+Exenciones.lean,36,lrti,33,sí,no,1.0,9,9,sí,tengan como mínimo cincuenta 50 beneficiarios de derechos representativos de capital de los cuales ninguno sea titular d
+Exenciones.lean,51,lrti,7,sí,no,1.0,9,9,sí,las décima tercera y décima cuarta remuneraciones
+Exenciones.lean,56,lrti,22,sí,no,1.0,9,9,sí,bonificación de desahucio e indemnización por despido intempestivo en la parte que no exceda a lo determinado por el cód
+Exenciones.lean,58,lrti,27,sí,no,1.0,9,9,sí,toda bonificación e indemnización que sobrepase los valores determinados en el código del trabajo aunque esté prevista e
+Exenciones.lean,97,lrti,32,sí,no,1.0,9 36,9,sí,están exentos los ingresos percibidos por personas mayores de sesenta y cinco años de edad en un monto equivalente a una
+Exenciones.lean,99,lrti,23,sí,no,1.0,9 36,9,sí,los obtenidos por personas con discapacidad debidamente calificadas por el organismo competente hasta por un monto equiv
+Exenciones.lean,100,lrti,23,sí,no,1.0,9 36,9,sí,las exoneraciones previstas en este numeral no podrán aplicarse simultáneamente en esos casos se podrá aplicar la exenci
+Exenciones.lean,128,lrti,11,sí,no,1.0,9,9,sí,esta disposición será aplicable hasta por dos 2 enajenaciones por año
+Exenciones.lean,137,lrti,41,sí,no,1.0,9,9,sí,los depósitos a plazo fijo e inversiones en renta fija deberán emitirse a un plazo de 180 días calendario o más y perman
+Ice.lean,22,lrti,35,sí,no,1.0,82,82,sí,vehículos motorizados cuyo precio de venta al público sea de hasta usd 20 000 5 camionetas furgonetas camiones y vehícul
+Ice.lean,24,lrti,15,sí,no,1.0,82,82,sí,vehículos motorizados cuyo precio de venta al público sea superior a usd 70 000 35
+Ice.lean,52,lrti,36,sí,no,1.0,82,82,sí,que cuenten con al menos tres de los siguientes elementos de seguridad y con estándares de emisiones superiores a euro 3
+Ice.lean,91,lrti,6,sí,no,1.0,82,82,sí,usd 0 18 por 100 gramos
+Ice.lean,92,lrti,18,sí,no,1.0,82,82,sí,el impuesto se calculará sobre una base de ciento cincuenta 150 gramos de azúcar por litro de bebida
+Ice.lean,107,lrti,5,sí,no,1.0,82,82,sí,usd 0 08 por fundas
+Ice.lean,107,lrti,19,sí,no,1.0,82,82,sí,tendrán una rebaja del cincuenta por ciento 50 de la tarifa del ice las fundas plásticas biodegradables y compostables
+Ice.lean,119,lrti,21,sí,no,1.0,innumerado-tras-82-1,innumerado-tras-82-1,sí,el presidente de la república mediante decreto ejecutivo podrá en cualquier momento reducir las tarifas del impuesto a l
+Ice.lean,136,lrti,34,sí,no,1.0,83 85,83,sí,declararán el impuesto de las operaciones que realicen mensualmente dentro del mes siguiente de realizadas en el caso de
+Ice.lean,142,lrti,17,sí,no,1.0,85,85,sí,el impuesto liquidado deberá ser pagado en los mismos plazos previstos para la presentación de la declaración
+Ice.lean,148,lrti,5,sí,no,1.0,67 83,83,sí,mayor a un 1 mes
+Ice.lean,161,lrti,29,sí,no,1.0,innumerado-tras-89-4,innumerado-tras-89-4,sí,por cada botella plástica gravada con este impuesto se aplicará la tarifa de hasta dos centavos de dólar de los estados
+Ice.lean,166,lrti,21,sí,no,1.0,innumerado-tras-89-7,innumerado-tras-89-7,sí,se encuentra exento del pago de este impuesto el embotellamiento de productos lácteos y medicamentos en botellas de plás
+Ice.lean,174,lrti,14,sí,no,1.0,innumerado-tras-89-7 innumerado-tras-89-8,innumerado-tras-89-8,sí,el contribuyente multiplicará el número de unidades embotelladas o importadas por la correspondiente tarifa
+Ice.lean,193,lrti,8,sí,no,1.0,innumerado-tras-89-8,innumerado-tras-89-8,sí,dentro del mes subsiguiente al que las efectuó
+Iva.lean,23,lrti,10,sí,no,1.0,65,65,sí,la tarifa del impuesto al valor agregado es del 13
+Iva.lean,26,lrti,21,sí,no,1.0,65,65,sí,en ningún caso la tarifa podrá ser inferior al 13 ni mayor al 15 salvo las excepciones previstas en esta ley
+Iva.lean,50,lrti,18,sí,no,1.0,innumerado-tras-55-1,innumerado-tras-55-1,sí,la tarifa del impuesto al valor agregado será del 5 en las transferencias locales de materiales de construcción
+Iva.lean,54,lrti,22,sí,no,1.0,innumerado-tras-65-1,innumerado-tras-65-1,sí,podrá reducir al 8 la tarifa general del impuesto al valor agregado para la prestación de los servicios definidos como a
+Iva.lean,67,lrti,5,sí,no,1.0,58 65,65,sí,excepciones previstas en esta ley
+Iva.lean,111,lrti,11,sí,no,1.0,58,58,sí,del precio así establecido sólo podrán deducirse los valores correspondientes a
+Iva.lean,147,lrti,40,sí,no,1.0,66,66,sí,la proporción del iva pagado en compras de bienes o servicios susceptibles de ser utilizado mensualmente como crédito tr
+Iva.lean,183,lrti,18,sí,no,1.0,66,66,sí,que podrá ser usado hasta en cinco 5 años contados desde la fecha de exigibilidad de la declaración
+Iva.lean,198,lrti,46,sí,no,1.0,67,67,sí,los sujetos pasivos que exclusivamente transfieran bienes o presten servicios gravados con tarifa cero o no gravados así
+Iva.lean,211,lrti,45,sí,no,1.0,67,67,sí,declararán el impuesto de las operaciones que realicen mensualmente dentro del mes siguiente de realizadas salvo de aque
+Iva.lean,232,lrti,19,sí,no,1.0,68 69,68,sí,del impuesto liquidado se deducirá el valor del crédito tributario de que trata el artículo 66 de esta ley
+Iva.lean,233,lrti,26,sí,no,1.0,68 69,69,sí,si la declaración arrojare saldo a favor del sujeto pasivo dicho saldo será considerado crédito tributario que se hará e
+Iva.lean,235,lrti,19,sí,no,1.0,68 69,69,sí,se afectarán con las retenciones practicadas al sujeto pasivo y el crédito tributario del mes anterior si lo hubiere
+Iva.lean,258,lrti,11,sí,no,1.0,69,69,sí,hasta dentro de cinco años contados desde la fecha de pago
+Iva.lean,265,lrti,39,sí,no,1.0,innumerado-tras-74-1,74 innumerado-tras-74-1,sí,la base imponible máxima de consumo mensual a la que se aplicará el valor a devolver podrá ser de hasta dos salarios bás
+Iva.lean,297,lrti,27,sí,no,1.0,innumerado-tras-74-1,innumerado-tras-74-1,sí,las personas adultas mayores tendrán derecho a la devolución del iva pagado en la adquisición de bienes y servicios de p
+Iva.lean,305,lrti,10,sí,no,1.0,innumerado-tras-74-1,74 innumerado-tras-74-1,sí,se cobrará una multa del 100 adicional sobre dichos valores
+Iva.lean,316,lrti,13,sí,no,1.0,74,74,sí,en un tiempo no mayor a noventa 90 días de presentada su solicitud
+Iva.lean,317,lrti,6,sí,no,1.0,74,74,sí,se reconocerán los respectivos intereses legales
+RentaPersonas.lean,22,lrti,30,sí,no,1.0,16,16,sí,la base imponible está constituida por la totalidad de los ingresos ordinarios y extraordinarios gravados con el impuest
+RentaPersonas.lean,29,lrti,26,sí,no,1.0,17,17,sí,menos el valor de los aportes personales al iess excepto cuando éstos sean pagados por el empleador sin que pueda dismin
+RentaPersonas.lean,31,lrti,24,sí,no,1.0,17,17,sí,a la base imponible prevista en el inciso anterior se sumará por una sola vez el impuesto a la renta asumido por el empl
+RentaPersonas.lean,80,lrti,15,sí,no,1.0,36,36,sí,se aplicarán a la base imponible las tarifas contenidas en la siguiente tabla de ingresos
+RentaPersonas.lean,82,lrti,28,sí,no,1.0,36,36,sí,0 12 208 0 12 208 15 549 5 15 549 20 188 167 10 20 188 26 700 631 12 26 700 35 136 1 412 15
+RentaPersonas.lean,83,lrti,10,sí,no,1.0,36,36,sí,35 136 46 575 62 005 82 679 109 956
+RentaPersonas.lean,84,lrti,10,sí,no,1.0,36,36,sí,2 678 4 965 8 823 15 025 24 572
+RentaPersonas.lean,85,lrti,5,sí,no,1.0,36,36,sí,20 25 30 35 37
+RentaPersonas.lean,154,lrti,9,sí,no,1.0,37,37,sí,aplicarán la tarifa del 25 sobre su base imponible
+RentaPersonas.lean,157,lrti,13,sí,no,1.0,36,36,sí,satisfarán la tarifa única prevista para sociedades sobre la totalidad del ingreso percibido
+RentaPersonas.lean,163,lrti,25,sí,no,1.0,36,36,sí,pagarán el impuesto único del 15 sobre el valor de cada premio recibido en dinero o en especie que sobrepase una fracció
+RentaPersonas.lean,169,lrti,15,sí,no,1.0,36,36,sí,los beneficiarios pagarán el impuesto único del 15 sobre el valor de cada premio recibido
+RentaPersonas.lean,184,lrti,11,sí,no,1.0,36,36,sí,impuesto a la renta sobre rentas provenientes de herencias legados donaciones
+RentaPersonas.lean,185,lrti,15,sí,no,1.0,36,36,sí,0 78 527 157 053 314 108 471 193 628 268 785 321 942 353
+RentaPersonas.lean,186,lrti,20,sí,no,1.0,36,36,sí,0 5 3 926 10 19 632 15 43 195 20 74 609 25 113 873 30 160 982 35
+RentaPersonas.lean,203,lrti,51,sí,no,1.0,36,36,sí,se exonera del pago del impuesto a la herencia a los beneficiarios dentro del primer grado de consanguinidad con el caus
+RentaPersonas.lean,233,lrti,14,sí,no,1.0,36,36,sí,dentro del plazo de seis meses a contarse desde la aceptación expresa o tácita
+RentaPersonas.lean,238,lrti,26,sí,no,1.0,36,36,sí,prescribirá en diez años contados a partir de la fecha que fueron exigibles y en quince años si resulta incompleta o si
+RentaPersonas.lean,264,lrti,11,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el valor de la canasta familiar básica multiplicado por siete 7
+RentaPersonas.lean,265,lrti,12,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,1 9 2 11 3 14 4 17 5 o más 20
+RentaPersonas.lean,266,lrti,11,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el valor de la canasta familiar básica multiplicado por cien 100
+RentaPersonas.lean,277,lrti,33,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el monto de la rebaja por gastos personales será equivalente al 18 del menor valor entre los gastos personales declarado
+RentaPersonas.lean,284,lrti,24,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,si el valor de la rebaja aplicada supera al del impuesto a la renta causado no se configurará pago en exceso por la dife
+RentaPersonas.lean,326,lrti,28,sí,no,1.0,41,41,sí,será equivalente al cincuenta por ciento 50 del impuesto a la renta causado del ejercicio fiscal anterior menos las rete
+RentaPersonas.lean,341,lrti,25,sí,no,1.0,42,42,sí,las personas naturales cuyos ingresos brutos durante el ejercicio fiscal no excedieren de la fracción básica no gravada
+RentaPersonas.lean,343,lrti,24,sí,no,1.0,42,42,sí,los contribuyentes domiciliados en el exterior que no tengan representante en el país y que exclusivamente tengan ingres
+RentaPersonas.lean,350,lrti,21,sí,no,1.0,42,42,sí,todas las demás personas están obligadas a presentar declaración aún cuando la totalidad de sus rentas estén constituida
+RentaSectorial.lean,21,lrti,8,sí,no,1.0,19,19,sí,todas las sociedades están obligadas a llevar contabilidad
+RentaSectorial.lean,21,lrti,22,sí,no,1.0,19,19,sí,también lo estarán las personas naturales y sucesiones indivisas cuyos ingresos brutos del ejercicio fiscal inmediato an
+RentaSectorial.lean,36,lrti,35,sí,no,1.0,26,26,sí,la utilidad o pérdida en la transferencia de activos sujetos a depreciación se establecerá restando del precio de venta
+RentaSectorial.lean,38,lrti,6,sí,no,1.0,26,26,sí,el costo del mismo incluyendo mejoras
+RentaSectorial.lean,49,lrti,29,sí,no,1.0,innumerado-tras-26-1,innumerado-tras-26-1,sí,el ingreso gravable corresponderá al valor real de la enajenación el costo deducible será el valor nominal el valor de a
+RentaSectorial.lean,51,lrti,10,sí,no,1.0,innumerado-tras-26-1,innumerado-tras-26-1,sí,también serán deducibles los gastos directamente relacionados con la enajenación
+RentaSectorial.lean,64,lrti,16,sí,no,1.0,27,27,sí,será de hasta el dos por ciento 2 del valor de facturación de las ventas brutas
+RentaSectorial.lean,65,lrti,22,sí,no,1.0,27,27,sí,dentro de un rango de entre el uno coma veinte y cinco por ciento 1 25 y el dos por ciento 2
+RentaSectorial.lean,66,lrti,45,sí,no,1.0,27,27,sí,esta tarifa podrá ser reducida hasta el uno por ciento 1 para el segmento de microproductores y actores de la economía p
+RentaSectorial.lean,83,lrti,25,sí,no,1.0,27,27,sí,la tarifa aplicada será del tres por ciento tres por ciento 3 del valor de facturación de exportación fob restando el pr
+RentaSectorial.lean,85,lrti,15,sí,no,1.0,27,27,sí,o el precio de compra pagado por el exportador al productor si este fuese mayor
+RentaSectorial.lean,86,lrti,15,sí,no,1.0,27,27,sí,en exportaciones con precios cif se restará también el costo del flete y del seguro
+RentaSectorial.lean,101,lrti,32,sí,no,1.0,27.1,27.1,sí,los ingresos provenientes de actividades agropecuarias en la etapa de producción y o comercialización local o que se exp
+RentaSectorial.lean,139,lrti,25,sí,no,1.0,27.1,27.1,sí,el impuesto resultante de la aplicación de las tablas precedentes para establecer el impuesto único a pagar no será infe
+RentaSectorial.lean,147,lrti,14,sí,no,1.0,28,28,sí,se presumirá que la base imponible es igual al 15 del total del contrato
+RentaSectorial.lean,151,lrti,17,sí,no,1.0,29,29,sí,se presumirá que la base imponible es el 30 del monto de ventas efectuadas en el ejercicio
+RentaSectorial.lean,155,lrti,12,sí,no,1.0,29,29,sí,no será mayor bajo ningún concepto al impuesto establecido por esta ley
+RentaSectorial.lean,160,lrti,10,sí,no,1.0,31,31,sí,se considerará como base imponible el 2 de estos ingresos
+RentaSectorial.lean,164,lrti,15,sí,no,1.0,32,32,sí,sobre una base imponible equivalente a la cuarta parte del importe de la prima pagada
+RentaSectorial.lean,166,lrti,16,sí,no,1.0,32,32,sí,la retención en la fuente se efectuará sobre el total del importe de la prima pagada
+RentaSectorial.lean,182,lrti,18,sí,no,1.0,34,34,sí,el impuesto resultante de la aplicación de la determinación presuntiva no será inferior al retenido en la fuente
+RentaSectorial.lean,188,lrti,38,sí,no,1.0,35.5 35.7,35.5,sí,la base imponible estará constituida por el total de los ingresos generados incluyendo comisiones menos el total de los
+RentaSectorial.lean,190,lrti,17,sí,no,1.0,35.5 35.7,35.7,sí,la tarifa del impuesto a la renta único a los operadores de pronósticos deportivos será del 15
+RentaSociedades.lean,17,lrti,8,sí,no,1.0,11 37,37,sí,obtener el descuento de los 10 puntos porcentuales
+RentaSociedades.lean,25,lrti,9,sí,no,1.0,37,37,sí,la correspondiente a sociedades más tres 3 puntos porcentuales
+RentaSociedades.lean,30,lrti,21,sí,no,1.0,37,37,sí,la adición de tres 3 puntos porcentuales aplicará a toda la base imponible de la sociedad cuando el porcentaje de partic
+RentaSociedades.lean,31,lrti,9,sí,no,1.0,37,37,sí,sea igual o superior al 50 del capital social
+RentaSociedades.lean,32,lrti,31,sí,no,1.0,37,37,sí,cuando la mencionada participación sea inferior al 50 la tarifa correspondiente a sociedades más tres 3 puntos porcentua
+RentaSociedades.lean,54,lrti,33,sí,no,1.0,37,37,sí,cuando una sociedad otorgue a sus socios accionistas participes o beneficiarios préstamos de dinero o a alguna de sus pa
+RentaSociedades.lean,56,lrti,19,sí,no,1.0,37,37,sí,la sociedad deberá efectuar la retención correspondiente a la tarifa prevista para sociedades sobre el monto de la opera
+RentaSociedades.lean,60,lrti,11,sí,no,1.0,37,37 39.2,sí,tal retención será declarada y pagada al mes siguiente de efectuada
+RentaSociedades.lean,68,lrti,10,sí,no,1.0,innumerado-tras-37-1,innumerado-tras-37-1,sí,todos los contribuyentes podrán acogerse al sistema de estabilidad tributaria
+RentaSociedades.lean,69,lrti,33,sí,no,1.0,innumerado-tras-37-1,innumerado-tras-37-1,sí,respecto al régimen general de impuesto a la renta por 5 años a cambio del incremento de la tarifa que le corresponda en
+RentaSociedades.lean,76,lrti,20,sí,no,1.0,innumerado-tras-37-1,innumerado-tras-37-1,sí,no tendrán derecho a la devolución de lo pagado hasta por el ejercicio fiscal en el que ejerzan dicha renuncia
+RentaSociedades.lean,86,lrti,15,sí,no,1.0,innumerado-tras-37-2,8 9 innumerado-tras-37-2,sí,provenientes de la enajenación directa o indirecta de acciones participaciones otros derechos representativos de capital
+RentaSociedades.lean,87,lrti,18,sí,no,1.0,innumerado-tras-37-2,innumerado-tras-37-2,sí,estarán sujetas al momento de la enajenación a un impuesto a la renta único con tarifa del 10
+RentaSociedades.lean,88,lrti,9,sí,no,1.0,innumerado-tras-37-2,innumerado-tras-37-2,sí,no se entenderá producida enajenación directa o indirecta alguna
+RentaSociedades.lean,90,lrti,27,sí,no,1.0,innumerado-tras-37-2,innumerado-tras-37-2,sí,siempre que los beneficiarios efectivos de las acciones participaciones o derechos representativos de capital sean los m
+RentaSociedades.lean,101,lrti,16,sí,no,1.0,37.1,37.1,sí,tendrán una reducción porcentual del diez por ciento 10 en programas o proyectos calificados como prioritarios
+RentaSociedades.lean,102,lrti,13,sí,no,1.0,37.1,37.1,sí,y del ocho por ciento 8 en el resto de programas y proyectos
+RentaSociedades.lean,122,lrti,23,sí,no,1.0,37.2,37.2,sí,gozarán de una reducción de tres puntos porcentuales 3 sobre la tarifa del impuesto a la renta aplicable hasta por quinc
+RentaSociedades.lean,123,lrti,22,sí,no,1.0,37.2,37.2 37.3,sí,el plazo de la reducción se contará desde el primer ejercicio fiscal en que se generaren utilidades atribuibles a la nue
+RentaSociedades.lean,125,lrti,29,sí,no,1.0,37.2,37.2,sí,la reducción acumulada durante el periodo de la inversión no excederá en ningún caso el monto de la inversión o el plazo
+RentaSociedades.lean,145,lrti,18,sí,no,1.0,37.3,37.3,sí,una reducción especial de hasta cinco puntos porcentuales 5 sobre la tarifa de impuesto a la renta aplicable
+RentaSociedades.lean,146,lrti,21,sí,no,1.0,37.3,37.3,sí,no excederá en ningún caso el monto de la inversión o el plazo del beneficio estipulado en el contrato de inversión
+RentaSociedades.lean,167,lrti,36,sí,no,1.0,innumerado-tras-37.3-2,innumerado-tras-37.3-2,sí,las sociedades que tengan la condición de micro y pequeñas empresas así como aquellas que tengan condiciones de exportad
+RentaSociedades.lean,169,lrti,20,sí,no,1.0,innumerado-tras-37.3-2,innumerado-tras-37.3-2,sí,para exportadores habituales esta tarifa se aplicará siempre que en el correspondiente ejercicio fiscal se mantenga o in
+RentaSociedades.lean,185,lrti,11,sí,no,1.0,39,39,sí,pagarán la tarifa general prevista para sociedades sobre dicho ingreso gravable
+RentaSociedades.lean,187,lrti,17,sí,no,1.0,39,39,sí,se les aplicará una retención en la fuente equivalente a la máxima tarifa prevista para personas naturales
+RentaSociedades.lean,196,lrti,7,sí,no,1.0,39,39,sí,el 20 o más del valor real
+RentaSociedades.lean,197,lrti,9,sí,no,1.0,39,39,sí,un monto acumulado superior a trescientas fracciones básicas desgravadas
+RentaSociedades.lean,198,lrti,9,sí,no,1.0,39,39,sí,este monto se ampliará a mil fracciones básicas desgravadas
+RentaSociedades.lean,198,lrti,12,sí,no,1.0,39,39,sí,cuando dicha transacción no supere el 10 del total del capital accionario
+RentaSociedades.lean,199,lrti,13,sí,no,1.0,39,39,sí,no aplicará si existe un beneficiario efectivo que sea residente fiscal del ecuador
+RentaSociedades.lean,227,lrti,14,sí,no,1.0,39.2,39.2,sí,al impuesto a la renta único del 12 sobre el importe del monto distribuido
+RentaSociedades.lean,228,lrti,12,sí,no,1.0,39.2,39.2,sí,la distribución que se haga a una sociedad residente en el ecuador
+RentaSociedades.lean,229,lrti,43,sí,no,1.0,39.2,39.2,sí,en caso de que la distribución de dividendos sea realizada a no residentes se aplicará una tarifa del 10 sin embargo si
+RentaSociedades.lean,232,lrti,6,sí,no,1.0,39.2,39.2,sí,se aplicará una tarifa del 14
+RentaSociedades.lean,233,lrti,13,sí,no,1.0,39.2,39.2,sí,sobre los dividendos que correspondan a dicho incumplimiento con la tarifa del 14
+RentaSociedades.lean,258,lrti,41,sí,no,1.0,39.2,39.2,sí,cuando el perceptor sea una persona natural residente en el ecuador este tendrá derecho a una franja exenta de tres sala
+RentaSociedades.lean,263,lrti,5,sí,no,1.0,39.2,39.2,sí,el 100 del impuesto causado
+RentaSociedades.lean,284,lrti,28,sí,no,1.0,39.2,39.2,sí,se compensará como crédito tributario el valor pagado en el exterior relativo a dichos dividendos hasta el límite equiva
+RentaSociedades.lean,295,lrti,23,sí,no,1.0,39.3,39.3,sí,estarán sujetos a una retención en la fuente del impuesto a la renta del 15 si el perceptor es residente en paraísos fis
+RentaSociedades.lean,297,lrti,14,sí,no,1.0,39.3,39.3,sí,se aplicará la retención en la fuente con la tarifa general prevista para sociedades
+RentaSociedades.lean,307,lrti,26,sí,no,1.0,11,11,sí,con las utilidades gravables que obtuvieren dentro de los cinco períodos impositivos siguientes sin que se exceda en cad
+RentaSociedades.lean,335,lrti,31,sí,no,1.0,11,11,sí,en caso de liquidación de la sociedad o terminación de sus actividades en el país el saldo de la pérdida acumulada duran
+RentaSociedades.lean,341,lrti,9,sí,no,1.0,11,11,sí,no se aceptará la deducción de pérdidas por enajenación
+RentaSociedades.lean,342,lrti,8,sí,no,1.0,11,11,sí,cuando la transacción tenga lugar entre partes relacionadas
+RentaSociedades.lean,342,lrti,12,sí,no,1.0,11,11,sí,sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad
+ResidenciaYBeneficios.lean,22,lrti,17,sí,no,1.0,4.1,4.1,sí,ciento ochenta y tres 183 días calendario o más consecutivos o no en el mismo período fiscal
+ResidenciaYBeneficios.lean,24,lrti,25,sí,no,1.0,4.1,4.1,sí,no haya permanecido en ningún otro país o jurisdicción más de ciento ochenta y tres 183 días calendario consecutivos o n
+ResidenciaYBeneficios.lean,35,lrti,11,sí,no,1.0,4.1,4.1,sí,el mayor valor de ingresos con respecto a cualquier otro país
+ResidenciaYBeneficios.lean,36,lrti,10,sí,no,1.0,4.1,4.1,sí,el mayor valor de sus activos esté en el ecuador
+ResidenciaYBeneficios.lean,37,lrti,9,sí,no,1.0,4.1,4.1,sí,por un valor mayor a un millón de dólares
+ResidenciaYBeneficios.lean,44,lrti,24,sí,no,1.0,4.1,4.1,sí,mantendrá la calidad de residente fiscal en ecuador hasta los cuatro períodos fiscales siguientes a la fecha en que dejó
+ResidenciaYBeneficios.lean,50,lrti,32,sí,no,1.0,4.1,4.1,sí,sea inferior a la tarifa que le hubiere correspondido pagar en ecuador de conformidad con la tabla que consta en la pres
+ResidenciaYBeneficios.lean,58,lrti,6,sí,no,1.0,innumerado-tras-4.1-1,innumerado-tras-4.1-1,sí,tendrá una duración de 5 años
+ResidenciaYBeneficios.lean,59,lrti,42,sí,no,1.0,innumerado-tras-4.1-1,innumerado-tras-4.1-1,sí,la condición para acceder a este régimen es realizar una inversión en inmuebles o en actividades productivas en el ecuad
+ResidenciaYBeneficios.lean,61,lrti,16,sí,no,1.0,innumerado-tras-4.1-1,innumerado-tras-4.1-1,sí,las condiciones deberán cumplirse en un plazo comprendido entre el primer día y el día 120
+ResidenciaYBeneficios.lean,70,lrti,13,sí,no,1.0,innumerado-tras-4.1-1,innumerado-tras-4.1-1,sí,pagarán el impuesto a la renta únicamente sobre los ingresos de fuente ecuatoriana
+ResidenciaYBeneficios.lean,79,lrti,21,sí,no,1.0,innumerado-tras-4-1,innumerado-tras-4-1,sí,se considerarán como paraísos fiscales aquellos regímenes o jurisdicciones en los que se cumplan al menos dos de las sig
+ResidenciaYBeneficios.lean,81,lrti,36,sí,no,1.0,innumerado-tras-4-1,innumerado-tras-4-1,sí,tener una tasa efectiva de impuesto sobre la renta o impuestos de naturaleza idéntica o análoga inferior a un sesenta po
+ResidenciaYBeneficios.lean,105,lrti,10,sí,no,1.0,51.1,51.1,sí,una participación efectiva igual o mayor al 25 del capital
+ResidenciaYBeneficios.lean,106,lrti,37,sí,no,1.0,51.1,51.1,sí,una tasa efectiva de impuesto sobre la renta o impuestos de naturaleza idéntica o análoga que sea inferior a un sesenta
+ResidenciaYBeneficios.lean,126,lrti,26,sí,no,1.0,innumerado-tras-4.3-1,innumerado-tras-4.3-1,sí,una sociedad respecto de los cónyuges parientes hasta el cuarto grado de consanguinidad o segundo de afinidad de los dir
+ResidenciaYBeneficios.lean,128,lrti,23,sí,no,1.0,innumerado-tras-4.3-1,innumerado-tras-4.3-1,sí,a sujetos pasivos que realicen transacciones con sociedades domiciliadas constituidas o ubicadas en una jurisdicción fis
+ResidenciaYBeneficios.lean,141,lrti,44,sí,no,1.0,5,5,sí,los ingresos de la sociedad conyugal serán imputados a cada uno de los cónyuges en partes iguales excepto los provenient
+ResidenciaYBeneficios.lean,155,lrti,19,sí,no,1.0,12,12,sí,se efectuará dentro de los plazos previstos en el respectivo contrato o en un plazo de veinte 20 años
+ResidenciaYBeneficios.lean,164,lrti,6,sí,no,1.0,innumerado-tras-36-1,innumerado-tras-36-1,sí,se aplicarán únicamente las siguientes deducciones
+ResidenciaYBeneficios.lean,165,lrti,6,sí,no,1.0,innumerado-tras-36-1,innumerado-tras-36-1,sí,las deudas hereditarias inclusive los impuestos
+ResidenciaYBeneficios.lean,166,lrti,13,sí,no,1.0,innumerado-tras-36-1,innumerado-tras-36-1,sí,los derechos de albacea que hubieren entrado en funciones con tenencia de bienes
+ResidenciaYBeneficios.lean,179,lrti,48,sí,no,1.0,innumerado-tras-9-1,innumerado-tras-9-1,sí,gozarán de una tarifa del cero por ciento 0 de impuesto a la renta por los cinco 5 primeros años de declaratoria desde e
+ResidenciaYBeneficios.lean,186,lrti,13,sí,no,1.0,innumerado-tras-9-2 innumerado-tras-9-3,innumerado-tras-9-2,sí,tendrán derecho a la exoneración del impuesto a la renta por 10 años
+ResidenciaYBeneficios.lean,187,lrti,7,sí,no,1.0,innumerado-tras-9-2 innumerado-tras-9-3,innumerado-tras-9-3,sí,de al menos usd 100 000 00
+ResidenciaYBeneficios.lean,187,lrti,12,sí,no,1.0,innumerado-tras-9-2 innumerado-tras-9-3,innumerado-tras-9-3,sí,al menos el 10 de los mismos deberán destinarse al turismo rural
+ResidenciaYBeneficios.lean,188,lrti,19,sí,no,1.0,innumerado-tras-9-2 innumerado-tras-9-3,innumerado-tras-9-2 innumerado-tras-9-3,sí,la exoneración de impuesto a la renta acumulada no excederá en ningún caso el monto total de la inversión
+ResidenciaYBeneficios.lean,207,lrti,29,sí,no,1.0,innumerado-tras-10-3 innumerado-tras-10-4,innumerado-tras-10-3,sí,una rebaja del impuesto a la renta causado del periodo fiscal equivalente al valor de la donación con un límite del 30 d
+ResidenciaYBeneficios.lean,210,lrti,28,sí,no,1.0,innumerado-tras-10-3 innumerado-tras-10-4,innumerado-tras-10-4,sí,una rebaja equivalente al cien por ciento 100 del valor de lo donado con un límite máximo del treinta por ciento 30 del
+RetencionesYMultas.lean,22,lrti,27,sí,no,1.0,40,40,sí,en el caso de la terminación de las actividades antes de la finalización del ejercicio impositivo el contribuyente prese
+RetencionesYMultas.lean,24,lrti,25,sí,no,1.0,40,40,sí,esta norma podrá aplicarse también para la persona natural que deba ausentarse del país por un período que exceda a la f
+RetencionesYMultas.lean,35,lrti,23,sí,no,1.0,45,45,sí,el servicio de rentas internas señalará periódicamente los porcentajes de retención que no podrán ser superiores al 10 d
+RetencionesYMultas.lean,39,lrti,31,sí,no,1.0,45,45,sí,los intereses y comisiones que se causen en las operaciones de crédito entre las instituciones del sistema financiero es
+RetencionesYMultas.lean,44,lrti,28,sí,no,1.0,45,45,sí,las sociedades consideradas como grandes contribuyentes por la administración tributaria no serán sujetas de retención e
+RetencionesYMultas.lean,51,lrti,36,sí,no,1.0,45,45,sí,las sociedades grandes contribuyentes deberán efectuar una autorretención del impuesto a la renta de forma mensual sobre
+RetencionesYMultas.lean,54,lrti,6,sí,no,1.0,45,45,sí,la totalidad del ingreso percibido mensualmente
+RetencionesYMultas.lean,59,lrti,23,sí,no,1.0,innumerado-tras-97-1,innumerado-tras-97-1,sí,a una retención en la fuente de impuesto a la renta de hasta un máximo de 10 del monto bruto de cada transacción
+RetencionesYMultas.lean,61,lrti,17,sí,no,1.0,innumerado-tras-97-1,innumerado-tras-97-1,sí,la retención prevista en este artículo no le será aplicable a las sociedades consideradas como grandes contribuyentes
+RetencionesYMultas.lean,77,lrti,12,sí,no,1.0,46,46,sí,los valores retenidos de acuerdo con los artículos anteriores constituirán crédito tributario
+RetencionesYMultas.lean,78,lrti,11,sí,no,1.0,46,46,sí,podrá disminuirlo del total del impuesto causado en su declaración anual
+RetencionesYMultas.lean,82,lrti,25,sí,no,1.0,47,47,sí,en el caso de que las retenciones en la fuente del impuesto a la renta sean mayores al impuesto causado o no exista impu
+RetencionesYMultas.lean,92,lrti,31,sí,no,1.0,47,47,sí,como crédito tributario sin intereses en el impuesto a la renta que cause en los ejercicios impositivos posteriores y ha
+RetencionesYMultas.lean,97,lrti,19,sí,no,1.0,47,47,sí,con los intereses correspondientes más un recargo del 100 del impuesto con el que se pretendió perjudicar al estado
+RetencionesYMultas.lean,103,lrti,14,sí,no,1.0,49,49,sí,hasta la cuota que corresponda al impuesto atribuible a dichos ingresos en el ecuador
+RetencionesYMultas.lean,115,lrti,14,sí,no,1.0,50,50,sí,dentro del término no mayor de cinco días de recibido el comprobante de venta
+RetencionesYMultas.lean,120,lrti,42,sí,no,1.0,50,50,sí,de no efectuarse la retención o de hacerla en forma parcial el agente de retención será sancionado con multa equivalente
+RetencionesYMultas.lean,126,lrti,26,sí,no,1.0,50,50,sí,la falta de entrega del comprobante de retención al contribuyente será sancionada con una multa equivalente al cinco por
+RetencionesYMultas.lean,135,lrti,45,sí,no,1.0,innumerado-tras-48-1,innumerado-tras-48-1,sí,cuando el beneficiario efectivo sea residente fiscal en el ecuador y la sociedad que distribuye los dividendos o utilida
+RetencionesYMultas.lean,145,lrti,41,sí,no,1.0,100,100,sí,una multa equivalente al 3 por cada mes o fracción de mes de retraso en la presentación de la declaración la cual se cal
+RetencionesYMultas.lean,148,lrti,12,sí,no,1.0,100,100,sí,el valor a pagar después de deducir el valor del crédito tributario
+RetencionesYMultas.lean,149,lrti,45,sí,no,1.0,100,100,sí,cuando en la declaración no se determine impuesto al valor agregado o impuesto a la renta a cargo del sujeto pasivo la s
+RetencionesYMultas.lean,151,lrti,9,sí,no,1.0,100,100,sí,sin exceder el 5 de dichas ventas o ingresos
+RetencionesYMultas.lean,157,lrti,29,sí,no,1.0,100,100,sí,si el sujeto pasivo no cumpliere con su obligación de determinar liquidar y pagar las multas en referencia el servicio d
+RetencionesYMultas.lean,179,lrti,21,sí,no,1.0,105,105,sí,equivalente al 5 mensual que se calculará sobre el monto de los impuestos causados correspondientes al o a los períodos
+RetencionesYMultas.lean,195,lrti,22,sí,no,1.0,innumerado-tras-105-1,innumerado-tras-105-1,sí,con una multa equivalente al cero punto cinco por ciento 0 5 del valor total de los activos del exterior no reportados
+RetencionesYMultas.lean,197,lrti,18,sí,no,1.0,innumerado-tras-105-1,innumerado-tras-105-1,sí,la multa así establecida no podrá superar el valor de dos mil setenta y cinco salarios básicos unificados
+RetencionesYMultas.lean,198,lrti,9,sí,no,1.0,innumerado-tras-105-1,innumerado-tras-105-1,sí,y hasta antes de que la infracción sea notificada
+RetencionesYMultas.lean,199,lrti,12,sí,no,1.0,innumerado-tras-105-1,innumerado-tras-105-1,sí,la sanción prevista en el párrafo anterior se reducirá a la mitad
+RetencionesYMultas.lean,212,lrti,59,sí,no,1.0,103,103,sí,para que el costo o gasto por cada caso entendido superior a los quinientos dólares de los estados unidos de américa usd
+RetencionesYMultas.lean,223,lrti,16,sí,no,1.0,innumerado-tras-103-1,innumerado-tras-103-1,sí,serán sancionadas con una multa de 1 a 30 remuneraciones básicas unificadas del trabajador en general
+RetencionesYMultas.lean,228,lrti,13,sí,no,1.0,106,106,sí,con una multa de hasta 10 remuneraciones básicas unificadas del trabajador en general
+RetencionesYMultas.lean,230,lrti,17,sí,no,1.0,106,106,sí,con una multa de 100 hasta 500 remuneraciones básicas unificadas del trabajador en general por cada requerimiento
+RetencionesYMultas.lean,238,lrti,16,sí,no,1.0,106,106,sí,la administración tributaria concederá al menos 10 días hábiles para la entrega de la información solicitada
+RetencionesYMultas.lean,242,lrti,20,sí,no,1.0,111,111,sí,con multa de 23 68 usd a 473 68 usd y al doble de estas sanciones en caso de reincidencia
+RetencionesYMultas.lean,250,lrti,44,sí,no,1.0,101,101,sí,se admitirán correcciones a las declaraciones tributarias luego de presentadas sólo en el caso de que tales correcciones
+RetencionesYMultas.lean,254,lrti,10,sí,no,1.0,101,101,sí,dentro del año siguiente a la presentación de la declaración
+RetencionesYMultas.lean,255,lrti,7,sí,no,1.0,101,101,sí,hasta dentro de los seis años siguientes
+RetencionesYMultas.lean,268,lrti,13,sí,no,1.0,113,113,sí,intereses liquidados diariamente a la tasa de mora que rija para efectos tributarios
+RetencionesYMultas.lean,270,lrti,11,sí,no,1.0,113,113,sí,se liquidarán al doble de la tasa prevista en este artículo
+Rimpe.lean,20,lrti,26,sí,no,1.0,97.3,97.3,sí,se sujetan a este régimen los sujetos pasivos personas naturales y sociedades con ingresos brutos anuales hasta trescien
+Rimpe.lean,24,lrti,23,sí,no,1.0,97.3,97.3,sí,constituyen negocios populares aquellos sujetos pasivos personas naturales con ingresos brutos existentes de hasta veint
+Rimpe.lean,25,lrti,9,sí,no,1.0,97.3,97.3,sí,todos los demás sujetos a este régimen constituyen emprendedores
+Rimpe.lean,44,lrti,47,sí,no,1.0,97.3,97.3,sí,por ingresos brutos se entenderán a los ingresos gravados percibidos por el sujeto pasivo menos descuentos devoluciones
+Rimpe.lean,55,lrti,28,sí,no,1.0,97.4,97.4,sí,no podrán acogerse al rimpe los sujetos pasivos calificados como artesanos ni quienes sean receptores de inversión extra
+Rimpe.lean,57,lrti,15,sí,no,1.0,97.4,97.4,sí,estará excluido del presente régimen rimpe aun cuando registre o ejerza otras actividades no excluidas
+Rimpe.lean,59,lrti,15,sí,no,1.0,97.4,97.4,sí,la percepción de este tipo de ingresos no es causal de exclusión al régimen rimpe
+Rimpe.lean,74,lrti,37,sí,no,1.0,97.5,97.5,sí,el presente régimen será de aplicación obligatoria por el plazo perentorio de tres 3 años contados desde la primera decl
+Rimpe.lean,76,lrti,20,sí,no,1.0,97.5,97.5,sí,los sujetos pasivos que mantengan su condición de negocios populares se mantendrán dentro del régimen rimpe mientras con
+Rimpe.lean,78,lrti,16,sí,no,1.0,97.5,97.5,sí,una vez que el sujeto pasivo hubiere sido excluido del régimen rimpe no podrá ingresar nuevamente
+Rimpe.lean,94,lrti,19,sí,no,1.0,97.6,97.6,sí,los sujetos pasivos dentro del régimen rimpe pagarán el impuesto a la renta conforme a las siguientes tablas progresivas
+Rimpe.lean,97,lrti,16,sí,no,1.0,97.6,97.6,sí,deberá declarar y pagar el impuesto a la renta conforme lo dispuesto en el régimen general
+Rimpe.lean,139,lrti,22,sí,no,1.0,97.8,97.8,sí,el impuesto a la renta sujeto al presente régimen se liquidará y pagará hasta el mes de junio de cada año fiscal
+Rimpe.lean,145,lrti,22,sí,no,1.0,97.9,97.9,sí,efectuadas por negocios populares estarán gravadas con tarifa 0 del impuesto al valor agregado los negocios populares no
+Rimpe.lean,161,lrti,22,sí,no,1.0,97.10,97.10,sí,no estarán sujetos a retención en la fuente del impuesto a la renta los pagos efectuados a contribuyentes categorizados
+Rimpe.lean,163,lrti,12,sí,no,1.0,97.10,63 97.10,sí,en los porcentajes que mediante resolución establezca el servicio de rentas internas
+Rimpe.lean,170,lrti,13,sí,no,1.0,97.10,97.10,sí,el valor de dichas retenciones constituirá crédito tributario para el pago del impuesto
+ComfBancoCentral.lean,21,comf,24,sí,no,1.0,29,29,sí,el capital autorizado y pagado del banco central del ecuador no será inferior a cien millones de dólares de los estados
+ComfBancoCentral.lean,28,comf,6,sí,no,1.0,29,29,sí,se prohibe reducir el capital autorizado
+ComfBancoCentral.lean,39,comf,15,sí,no,1.0,29,29,sí,en el plazo de treinta días posteriores a la recepción del informe emitirá su pronunciamiento
+ComfBancoCentral.lean,45,comf,20,sí,no,1.0,29,29,sí,dentro de un plazo no mayor a sesenta días el monto necesario en efectivo o en instrumentos negociables de deuda
+ComfBancoCentral.lean,49,comf,16,sí,no,1.0,29,29,sí,subsanar el déficit con el objeto de mantener el capital autorizado previsto en el presente artículo
+ComfBancoCentral.lean,70,comf,7,sí,no,1.0,30.1,30.1,sí,no será menor al treinta por ciento
+ComfBancoCentral.lean,74,comf,19,sí,no,1.0,30.1,30.1,sí,hasta que esta sea igual al quinientos por ciento del capital autorizado y pagado del banco central del ecuador
+ComfBancoCentral.lean,88,comf,12,sí,no,1.0,30.1,30.1,sí,el banco central del ecuador destinará las utilidades conforme el siguiente orden
+ComfBancoCentral.lean,99,comf,19,sí,no,1.0,30.1,30.1,sí,no podrá hacerse ninguna otra distribución de utilidades del banco central del ecuador a los referidos en este artículo
+ComfBancoCentral.lean,143,comf,34,sí,no,1.0,31,31,sí,dentro de los tres meses posteriores al cierre de su ejercicio fiscal el banco central del ecuador presentará al ente re
+ComfBancoCentral.lean,149,comf,29,sí,no,1.0,31,31,sí,dentro del plazo de treinta 30 días desde la certificación de los estados financieros anuales por la auditoría externa e
+ComfBancoCentral.lean,155,comf,27,sí,no,1.0,31,31,sí,el banco central del ecuador deberá publicar los estados financieros mensuales dentro del término de quince 15 días post
+ComfBancoCentral.lean,163,comf,22,sí,no,1.0,34,34,sí,hasta noviembre de cada año la junta de política y regulación financiera y monetaria aprobará el presupuesto anual del s
+ComfBancoCentral.lean,168,comf,14,sí,no,1.0,34,34,sí,hasta quince 15 días antes de la fecha límite para la aprobación del presupuesto
+ComfBancoCentral.lean,189,comf,12,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con las reservas internacionales
+ComfBancoCentral.lean,194,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con el monto remanente de las reservas internacionales una vez cubiertos los p
+ComfBancoCentral.lean,200,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con los activos de la reserva internacional una vez que se haya cubierto plena
+ComfBancoCentral.lean,206,comf,17,sí,no,1.0,33,33,sí,una vez cubierto el tercer sistema su remanente se adicionará a los activos que cubren este sistema
+ComfBancoCentral.lean,229,comf,30,sí,no,1.0,128,128,sí,las operaciones de redescuento se podrán realizar cuando se haya cumplido la regla de respaldo y únicamente con la liqui
+ComfBancoCentral.lean,278,comf,14,sí,no,1.0,56,56,sí,el banco central del ecuador no proporcionará financiamiento directo ni indirecto al gobierno central
+ComfBancoCentral.lean,279,comf,19,sí,no,1.0,56,56,sí,se exceptúa de éstas prohibiciones a las operaciones contingentes necesarias para la actividad de comercio exterior del
+ComfBancoCentral.lean,281,comf,32,sí,no,1.0,56,56,sí,el banco central del ecuador no comprará valores emitidos por el estado por ninguna entidad estatal del sector público s
+ComfGobierno.lean,27,comf,21,sí,no,1.0,13,13,sí,la junta de política y regulación financiera y monetaria estará conformada por cinco miembros que ejercerán sus funcione
+ComfGobierno.lean,31,comf,9,sí,no,1.0,13,13,sí,durarán en su cargo un período de cuatro años
+ComfGobierno.lean,35,comf,9,sí,no,1.0,13,13,sí,los miembros podrán ser reelegidos por una sola vez
+ComfGobierno.lean,39,comf,42,sí,no,1.0,13,13,sí,la asamblea nacional en un término no mayor a quince días a partir de la recepción del listado de candidatos deberá pron
+ComfGobierno.lean,60,comf,25,sí,no,1.0,13,13,sí,en caso de renuncia deberán permanecer en el cargo por el plazo de un mes o hasta que sean legalmente reemplazados lo qu
+ComfGobierno.lean,72,comf,20,sí,no,1.0,13,13,sí,los nuevos miembros durarán en sus funciones el tiempo que resta para completar el período del miembro a quien reemplaza
+ComfGobierno.lean,85,comf,9,sí,no,1.0,13,13,sí,para un periodo de dos años pudiendo ser reelegidos
+ComfGobierno.lean,95,comf,22,sí,no,1.0,14,14,sí,tener experiencia profesional de por lo menos diez años en funciones de dirección o administración en el ámbito monetari
+ComfGobierno.lean,97,comf,24,sí,no,1.0,14,14,sí,hasta cuatro años de los diez exigidos de la experiencia profesional solicitada pueden acreditarse con el ejercicio de l
+ComfGobierno.lean,115,comf,14,sí,no,1.0,14,14,sí,no estar afiliado a movimiento o partido político alguno en los últimos doce meses
+ComfGobierno.lean,122,comf,23,sí,no,1.0,14,14,sí,en un porcentaje igual o mayor al 6 o un monto nominal equivalente a 25 salarios básicos unificados del capital suscrito
+ComfGobierno.lean,137,comf,11,sí,no,1.0,14,14,sí,en los veinticuatro meses anteriores a la designación miembro del directorio
+ComfGobierno.lean,144,comf,9,sí,no,1.0,14,14,sí,declaración de no adeudar más de dos pensiones alimenticias
+ComfGobierno.lean,187,comf,31,sí,no,1.0,15,15,sí,la asamblea nacional a petición del presidente de la república o a solicitud de una tercera parte de sus miembros podrá
+ComfGobierno.lean,202,comf,18,sí,no,1.0,15,15,sí,no asistir sin justificación alguna a tres sesiones consecutivas o a cinco sesiones dentro del mismo ejercicio económico
+ComfGobierno.lean,219,comf,16,sí,no,1.0,22,22,sí,el quórum requerido para la instalación de la junta es de tres de los cinco miembros
+ComfGobierno.lean,223,comf,25,sí,no,1.0,22,22,sí,las resoluciones de la junta de política y regulación financiera y monetaria se tomarán con el voto afirmativo de al men
+ComfGobierno.lean,228,comf,28,sí,no,1.0,22,22,sí,los votos de los miembros de la junta de política y regulación financiera y monetaria se expresarán en forma afirmativa
+ComfGobierno.lean,263,comf,17,sí,no,1.0,22,22,sí,cuando lo convoque su presidente de oficio o a pedido de al menos tres de sus miembros
+ComfGobierno.lean,268,comf,20,sí,no,1.0,25.1,25.1,sí,por iniciativa propia o a solicitud de tres o más de sus miembros o del gerente general del banco central
+ComfGobierno.lean,282,comf,28,sí,no,1.0,50,50,sí,el gerente general será designado por la junta de política y regulación monetaria a propuesta de su presidente para un p
+ComfGobierno.lean,292,comf,16,sí,no,1.0,50,50,sí,deberá cumplir los mismos requisitos que para miembros de la junta de política y regulación monetaria
+ComfGobierno.lean,299,comf,11,sí,no,1.0,68,68,sí,experiencia profesional de por lo menos diez años en áreas relacionadas
+ComfGobierno.lean,306,comf,8,sí,no,1.0,83,83,sí,tendrá un directorio integrado por tres miembros plenos
+ComfGobierno.lean,309,comf,14,sí,no,1.0,86,86,sí,el quórum requerido para la instalación del directorio es con la totalidad sus miembros
+ComfGobierno.lean,315,comf,9,sí,no,1.0,86,86,sí,las decisiones del directorio se tomarán por mayoría simple
+ComfGobierno.lean,334,comf,11,sí,no,1.0,88,88 374 377,sí,experiencia profesional en áreas relacionadas de por lo menos cinco años
+ComfGobierno.lean,349,comf,29,sí,no,1.0,409,409,sí,cada una de las entidades financieras privadas tendrá un directorio conformado por un número impar de miembros con un mí
+ComfGobierno.lean,359,comf,18,sí,no,1.0,409,409,sí,elegidos por un período de hasta dos años por la junta general de accionistas pudiendo ser reelegidos indefinidamente
+ComfGobierno.lean,364,comf,29,sí,no,1.0,409,409,sí,la entidad financiera privada notificará al organismo de control la designación de directores representantes legales y a
+ComfLimitesCredito.lean,40,comf,16,sí,no,1.0,211,211,sí,se exceptúan de los límites determinados en el artículo precedente de este código las siguientes operaciones
+ComfLimitesCredito.lean,50,comf,45,sí,no,1.0,210,210,sí,por una suma que exceda en conjunto el 10 del patrimonio técnico de la entidad este límite se elevará al 20 si lo que ex
+ComfLimitesCredito.lean,54,comf,16,sí,no,1.0,210,210,sí,en ningún caso la garantía adecuada podrá tener un valor inferior al valor total del exceso
+ComfLimitesCredito.lean,85,comf,31,sí,no,1.0,210,210,sí,del doscientos por ciento 200 del patrimonio del sujeto de crédito salvo que existiesen garantías adecuadas que cubran e
+ComfLimitesCredito.lean,88,comf,13,sí,no,1.0,210,210,sí,con títulos emitidos por el estado ecuatoriano y el banco central del ecuador
+ComfLimitesCredito.lean,125,comf,24,sí,no,1.0,212,212,sí,cuando se trate de un grupo financiero los porcentajes previstos en el artículo 210 se computarán sobre el patrimonio té
+ComfLimitesCredito.lean,137,comf,17,sí,no,1.0,213,213,sí,sean accionistas directa o indirectamente en el 20 o más del capital de una misma persona jurídica
+ComfLimitesCredito.lean,162,comf,19,sí,no,1.0,215,215,sí,que no podrán superar el equivalente a veinticinco fracciones básicas exentas del impuesto a la renta por cada persona
+ComfLimitesCredito.lean,177,comf,22,sí,no,1.0,216,216,sí,los cónyuges los convivientes o los parientes dentro del segundo grado de consanguinidad y los parientes hasta el primer
+ComfLimitesCredito.lean,185,comf,17,sí,no,1.0,216,216,sí,los parientes en tercer y cuarto grado de consanguinidad y los parientes del segundo grado de afinidad
+ComfLimitesCredito.lean,210,comf,21,sí,no,1.0,216,216,sí,las personas naturales o jurídicas que posean directa o indirectamente el 1 del capital suscrito y pagado de la entidad
+ComfLimitesCredito.lean,216,comf,8,sí,no,1.0,216,216,sí,más del 3 del capital de dichas sociedades
+ComfLimitesCredito.lean,218,comf,12,sí,no,1.0,216,216,sí,posean acciones por un 3 o más del capital de dichas sociedades
+ComfLimitesCredito.lean,222,comf,21,sí,no,1.0,216,216,sí,para las entidades del sector financiero popular y solidario solo existirá vinculación en los numerales 3 y 7 del presen
+ComfLimitesCredito.lean,252,comf,53,sí,no,1.0,450,450,sí,el cupo de crédito para las cooperativas de ahorro y crédito del segmento 1 en el caso de grupos no podrá ser superior a
+ComfLimitesCredito.lean,269,comf,20,sí,no,1.0,341,341,sí,no podrá exceder del 30 de sus activos ni del equivalente al 100 del patrimonio técnico de esa entidad financiera
+ComfSanciones.lean,25,comf,10,sí,no,1.0,260,260,sí,las infracciones se califican como muy graves graves y leves
+ComfSanciones.lean,40,comf,6,sí,no,1.0,261 262,261 262 innumerado-tras-520-7,sí,en el plazo de un año
+ComfSanciones.lean,41,comf,14,sí,no,1.0,261 262,261,sí,la comisión reiterada de la misma infracción grave en el plazo de un año
+ComfSanciones.lean,42,comf,14,sí,no,1.0,261 262,262,sí,el cometimiento reiterado de la misma infracción leve en el plazo de un año
+ComfSanciones.lean,68,comf,17,sí,no,1.0,264,264,sí,por infracciones muy graves una multa de hasta 0 01 de los activos de la entidad infractora
+ComfSanciones.lean,69,comf,15,sí,no,1.0,264,264,sí,por infracciones graves multas de hasta 0 005 de los activos de la entidad infractora
+ComfSanciones.lean,70,comf,15,sí,no,1.0,264,264,sí,por infracciones leves multas de hasta 0 001 de los activos de la entidad infractora
+ComfSanciones.lean,79,comf,29,sí,no,1.0,264,264,sí,en ningún caso una sanción pecuniaria para una entidad financiera infractora pública privada o popular y solidaria perte
+ComfSanciones.lean,82,comf,26,sí,no,1.0,264,264,sí,respecto de los otros segmentos de las entidades del sector financiero popular y solidario la sanción pecuniaria no podr
+ComfSanciones.lean,117,comf,10,sí,no,1.0,264,264,sí,la suspensión de los administradores hasta por noventa 90 días
+ComfSanciones.lean,123,comf,39,sí,no,1.0,265,114 265,sí,si un mismo hecho fuere constitutivo de dos o más infracciones administrativas se tomará en consideración la más grave s
+ComfSanciones.lean,144,comf,11,sí,no,1.0,263.1,263.1,sí,en el término de hasta diez 10 días desde su identificación
+ComfSanciones.lean,145,comf,6,sí,no,1.0,263.1,158.1 263.1,sí,el término de diez 10 días
+ComfSanciones.lean,145,comf,8,sí,no,1.0,263.1,263.1,sí,por el término de cinco 5 días adicionales
+ComfSanciones.lean,146,comf,7,sí,no,1.0,263.1,263.1,sí,dentro del término de veinte 20 días
+ComfSanciones.lean,147,comf,7,sí,no,1.0,263.1,263.1,sí,por el término quince 15 días adicionales
+ComfSanciones.lean,148,comf,7,sí,no,1.0,263.1,158.1 263.1,sí,en el término de diez 10 días
+ComfSanciones.lean,148,comf,13,sí,no,1.0,263.1,263.1,sí,en el término de tres 3 días desde la fecha de su expedición
+ComfSanciones.lean,162,comf,30,sí,no,1.0,111,111,sí,las infracciones contenidas en los numerales 1 2 y 3 serán consideradas graves las infracciones de los numerales 4 5 6 7
+ComfSanciones.lean,170,comf,8,sí,no,1.0,112,112,sí,una multa de hasta trescientos salarios básicos unificados
+ComfSanciones.lean,171,comf,16,sí,no,1.0,112,112,sí,una multa no menor de trescientos salarios básicos unificados ni más de mil salarios básicos unificados
+ComfSanciones.lean,185,comf,25,sí,no,1.0,113,113,sí,con una multa de hasta usd 800 000 00 ochocientos mil dólares de los estados unidos de américa monto que será actualizad
+ComfSanciones.lean,192,comf,17,sí,no,1.0,130,130,sí,establecerá el sistema de tasas de interés para las operaciones activas y pasivas del sistema financiero nacional
+ComfSanciones.lean,208,comf,29,sí,no,1.0,123,123,sí,el banco central del ecuador aplicará una multa equivalente a la tasa máxima legal de interés vigente a la fecha del inc
+ComfSanciones.lean,225,comf,30,sí,no,1.0,123,123,sí,la reincidencia en el incumplimiento de las disposiciones señaladas en los incisos precedentes en un año calendario se c
+ComfSanciones.lean,233,comf,18,sí,no,1.0,240,240,sí,la falta de cumplimiento de la entidad financiera en cubrir oportunamente el encaje solicitado constituye infracción muy
+ComfSanciones.lean,237,comf,11,sí,no,1.0,240 261,261,sí,falta de cumplimiento al nivel de encaje sobre depósitos o captaciones
+ComfSanciones.lean,254,comf,12,sí,no,1.0,272,272,sí,serán sancionadas con una multa de treinta y cinco salarios básicos unificados
+ComfSanciones.lean,261,comf,12,sí,no,1.0,275,275,sí,con una multa entre quinientos y dos mil quinientos salarios básicos unificados
+ComfSolvencia.lean,24,comf,15,sí,no,1.0,165,165,sí,el capital suscrito y pagado será al menos el 50 del monto del capital autorizado
+ComfSolvencia.lean,33,comf,18,sí,no,1.0,168,168,sí,constituir un fondo de reserva legal que ascenderá al menos al 50 de su capital suscrito y pagado
+ComfSolvencia.lean,37,comf,18,sí,no,1.0,168,168,sí,para formar esta reserva legal las entidades financieras destinarán por lo menos el 10 de sus utilidades anuales
+ComfSolvencia.lean,45,comf,17,sí,no,1.0,404,404,sí,las entidades financieras privadas deberán mantener el fondo de reserva legal en los términos del artículo 168
+ComfSolvencia.lean,78,comf,29,sí,no,1.0,190,190,sí,a mantener en todo tiempo una relación entre su patrimonio técnico y la suma ponderada por riesgo de sus activos y conti
+ComfSolvencia.lean,84,comf,44,sí,no,1.0,190,190,sí,la relación entre el patrimonio técnico y los activos totales y contingentes de las entidades de los sectores financiero
+ComfSolvencia.lean,91,comf,14,sí,no,1.0,190,190,sí,un incremento entre 0 5 y 2 5 puntos porcentuales por efecto contra cíclico
+ComfSolvencia.lean,97,comf,28,sí,no,1.0,190,190,sí,un incremento entre el 1 0 a 3 5 puntos porcentuales si la institución financiera o el grupo financiero es calificado en
+ComfSolvencia.lean,117,comf,22,sí,no,1.0,190.1,190.1,sí,el total del patrimonio técnico secundario estará limitado en su monto a un máximo del 100 del total del patrimonio técn
+ComfSolvencia.lean,133,comf,17,sí,no,1.0,190.1,190.1,sí,las deficiencias de patrimonio técnico requerido tendrán que ser cubiertas en un plazo máximo de tres meses
+ComfSolvencia.lean,139,comf,24,sí,no,1.0,190.1,190.1,sí,equivalente a por lo menos el 140 de la deficiencia detectada por un plazo de seis meses a favor de la superintendencia
+ComfSolvencia.lean,150,comf,13,sí,no,1.0,193,193,sí,participación accionarial de una entidad financiera ecuatoriana por más del 20 del capital
+ComfSolvencia.lean,152,comf,15,sí,no,1.0,193,193,sí,al 9 de la relación entre el patrimonio técnico y los activos ponderados por riesgo
+ComfSolvencia.lean,154,comf,5,sí,no,1.0,193,193,sí,el mayor de los dos
+ComfSolvencia.lean,174,comf,26,sí,no,1.0,303,303,sí,por pérdidas del 50 o más del capital social o el capital suscrito y pagado que no pudieran ser cubiertas con las reserv
+ComfSolvencia.lean,180,comf,18,sí,no,1.0,303,303,sí,cuando cualquiera de los indicadores de solvencia sea inferior al cincuenta por ciento 50 del nivel mínimo requerido
+ComfSolvencia.lean,194,comf,22,sí,no,1.0,303,303,sí,por acumular dos meses de incumplimiento en el pago de aportes y contribuciones al seguro de depósitos y o fondo de liqu
+ComfSolvencia.lean,199,comf,19,sí,no,1.0,303,303,sí,se configura si dentro de setenta y dos horas de requerido el pago de obligaciones estas no fueran satisfechas
+ComfSolvencia.lean,205,comf,24,sí,no,1.0,303,303,sí,cuando los administradores de la entidad abandonen sus cargos y no sea posible designar sus reemplazos en un plazo no ma
+ComfSolvencia.lean,210,comf,20,sí,no,1.0,303,303,sí,en el término de veinte 20 días elaborará un plan que permita una ejecución progresiva de los procesos de liquidación
+ComfSolvencia.lean,218,comf,14,sí,no,1.0,392,392,sí,usd 11000 000 00 once millones de dólares de los estados unidos de américa
+ComfSolvencia.lean,223,comf,12,sí,no,1.0,392,392,sí,los aportes de capital de los bancos deberán pagarse totalmente en dinero
+ComfSolvencia.lean,231,comf,14,sí,no,1.0,399,399,sí,las entidades financieras privadas deberán contar en todo tiempo al menos con dos accionistas
+ComfSolvencia.lean,235,comf,15,sí,no,1.0,399,399,sí,cuando su participación en el capital de la entidad financiera sea del 6 o más
+ComfSolvencia.lean,242,comf,7,sí,no,1.0,405,405,sí,siempre que se cumplan las siguientes condiciones
+ComfSolvencia.lean,243,comf,9,sí,no,1.0,405,405,sí,estén constituidas todas las provisiones ajustes y reservas exigidas
+ComfSolvencia.lean,244,comf,22,sí,no,1.0,405,405,sí,el cumplimiento de los límites establecidos en las disposiciones relativas a solvencia liquidez patrimonio técnico vincu
+ComfSolvencia.lean,257,comf,19,sí,no,1.0,423,423,sí,se deducirá del patrimonio técnico total de la cabeza de grupo el capital invertido en sus subsidiarias y afiliadas
+ComfSolvencia.lean,269,comf,15,sí,no,1.0,447,447,sí,incluirá a las entidades con un nivel de activos superior a usd 80000 000 00
