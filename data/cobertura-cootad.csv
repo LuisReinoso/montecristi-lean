@@ -113,18 +113,18 @@ articulo,estado,archivo,nota
 112,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 113,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 114,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-115,pendiente,,
-116,pendiente,,
-117,pendiente,,
-118,pendiente,,
-119,pendiente,,
+115,sin_regla,,define las competencias concurrentes y remite su ejercicio al modelo de gestión de cada sector
+116,sin_regla,,"define las facultades de rectoría, planificación, regulación, control y gestión"
+117,sin_regla,,crea el Consejo Nacional de Competencias como persona jurídica; su reglamento interno lo organiza
+118,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
+119,sin_regla,,enumera las funciones del Consejo Nacional de Competencias
 120,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-121,pendiente,,
+121,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 122,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-123,pendiente,,
+123,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 124,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 125,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-126,pendiente,,
+126,sin_regla,,"permite la gestión concurrente de competencias exclusivas mediante convenio, sin cifra ni plazo"
 127,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 128,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 129,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -135,9 +135,9 @@ articulo,estado,archivo,nota
 134,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 135,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 136,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-137,pendiente,,
+137,sin_regla,,asigna a los municipios el agua potable y el saneamiento; las tarifas diferenciadas no tienen fórmula en el Código
 138,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-139,pendiente,,
+139,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 140,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 140.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 141,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -153,39 +153,39 @@ articulo,estado,archivo,nota
 151,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 152,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 153,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-154,pendiente,,
+154,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 155,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 156,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-157,pendiente,,
-158,pendiente,,
-159,pendiente,,
+157,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
+158,sin_regla,,procedimiento de intervención sin plazos propios; el cronograma lo fija la resolución del Consejo
+159,sin_regla,,"describe la intervención como temporal y excepcional, sin regla computable"
 160,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 161,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 162,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 163,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 164,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 165,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-166,pendiente,,
-167,pendiente,,
-168,pendiente,,
-169,pendiente,,
+166,sin_regla,,"exige que toda norma que cree una obligación indique su fuente de financiamiento, sin cifra"
+167,sin_regla,,manda manejar los depósitos en subcuentas del Banco Central y prohíbe invertir en el exterior sin ley
+168,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
+169,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 170,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 171,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 172,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 173,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 174,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 175,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-176,pendiente,,
+176,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 177,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 178,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 179,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-180,pendiente,,
+180,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 181,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-182,pendiente,,
+182,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 183,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 184,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 185,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-186,pendiente,,
+186,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 187,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 188,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 189,sin_regla,,"sin cifra, plazo ni mayoría que calcular"

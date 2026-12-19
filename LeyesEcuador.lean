@@ -202,3 +202,4 @@ import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios
 import LeyesEcuador.COOTAD.CootadAutoridades
+import LeyesEcuador.COOTAD.CootadCompetenciasFinanzas
