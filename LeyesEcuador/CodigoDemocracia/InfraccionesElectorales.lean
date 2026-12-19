@@ -164,6 +164,17 @@ ilegal. -/
 theorem candidato_como_art376 (a : Nat) :
     multaCandidatoAporteIlicito a = multaPorAporteIlegal a := rfl
 
+/-- A la organización que recibe un aporte prohibido se le aplica la multa
+menos rigurosa, el doble del Art. 376, como manda el Art. 76, numeral 5, de la
+Constitución cuando dos normas sancionan distinto un mismo hecho (I-1016). -/
+def multaAplicableOrganizacion (aporte : Centavos) : Centavos :=
+  min (multaPorAporteIlegal aporte) (multaAporteProhibido aporte)
+
+theorem multa_aplicable_es_el_doble (a : Nat) :
+    multaAplicableOrganizacion a = multaPorAporteIlegal a := by
+  show min (2 * a) (3 * a) = 2 * a
+  omega
+
 /-! ## Multas impagas y cuentas no presentadas -/
 
 /-- Art. 299: no se acredita valor alguno del fondo estatal "cuando ellas o sus

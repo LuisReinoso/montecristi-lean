@@ -203,3 +203,5 @@ import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios
 import LeyesEcuador.LeySeguridadSocial.LssMoraYCertificados
 import LeyesEcuador.LeySeguridadSocial.LssPrestacionesYTransicion
+import LeyesEcuador.CodigoDemocracia.CdJuntasYEscrutinio
+import LeyesEcuador.CodigoDemocracia.CdFinanciamientoYContencioso
