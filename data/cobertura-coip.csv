@@ -119,51 +119,51 @@ articulo,estado,archivo,nota
 110,sin_regla,,"disposiciones comunes de trata y explotación: penas no privativas facultativas, suspensión de la patria potestad, sin atenuante del Art. 45.2"
 111,sin_regla,,lista de personas protegidas por el derecho internacional humanitario
 112,sin_regla,,lista de bienes protegidos por el derecho internacional humanitario
-113,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-114,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-115,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-116,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-117,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-118,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-119,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-120,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-121,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-122,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-123,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-124,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-125,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-126,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-127,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-128,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-129,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-130,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-131,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-132,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-133,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-134,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-135,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-136,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-137,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-138,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-139,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+113,sin_regla,,define las armas prohibidas por remisión a los Convenios de Ginebra
+114,sin_regla,,desde cuándo y hasta cuándo rigen las normas de conflicto armado; sin plazo fijo
+115,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,homicidio de persona protegida: 22 a 26 años
+116,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,delito sexual contra persona protegida: pena del tipo aumentada en un tercio
+117,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,lesiones a persona protegida: máximo de las lesiones aumentado en un medio
+118,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,mutilaciones o experimentos: 13 a 16 años
+119,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,tortura a persona protegida: 13 a 16 años
+120,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,castigos colectivos: 13 a 16 años
+121,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,métodos prohibidos: 13 a 16 años
+122,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,armas prohibidas: 13 a 16 años
+123,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,ataque a bienes protegidos: 13 a 16 años
+124,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,obstaculización de tareas humanitarias: 10 a 13 años
+125,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,privación de libertad de persona protegida: 10 a 13 años
+126,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,ataque con fines terroristas: 10 a 13 años
+127,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,"reclutamiento de niñas, niños y adolescentes: 22 a 26 años"
+128,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,toma de rehenes: 10 a 13 años
+129,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,infracciones contra prisioneros de guerra: 10 a 13 años
+130,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,traslado arbitrario: 7 a 10 años
+131,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,abolición de derechos de persona protegida: 7 a 10 años
+132,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,modificación ambiental con fines militares: 7 a 10 años
+133,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,denegación de garantías judiciales: 5 a 7 años
+134,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,omisión de socorro humanitario: 5 a 7 años
+135,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,omisión de medidas de protección: 5 a 7 años
+136,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,contribuciones arbitrarias: 5 a 7 años
+137,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,prolongación de hostilidades: 5 a 7 años
+138,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,destrucción de bienes de la parte adversa: 3 a 5 años
+139,formalizado,LeyesEcuador/COIP/COIPDerechoHumanitario.lean,abuso de emblemas: 1 a 3 años
 140,formalizado,LeyesEcuador/COIP/Penas.lean,"solo el rango de pena, para ilustrar el techo de cuarenta años"
-141,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-142,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-143,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+141,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,femicidio: 22 a 26 años
+142,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,agravantes del femicidio: el máximo de 26 años
+143,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,"sicariato: 26 a 30 años, como el asesinato; publicidad: 7 a 10 años"
 144,formalizado,LeyesEcuador/COIP/Penas.lean,"solo el rango de pena, para ilustrar atenuantes y tentativa"
-145,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-146,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-147,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-148,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-149,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-150,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-151,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-152,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-153,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-154,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-154.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-154.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-154.3,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+145,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,homicidio culposo: 3 a 5 años
+146,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,mala práctica profesional: 1 a 3 o 3 a 5 años
+147,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,aborto con muerte: 7 a 10 o 13 a 16 años según el consentimiento
+148,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,"aborto no consentido: 5 a 7 años; sin efecto, tentativa"
+149,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,"aborto consentido: 1 a 3 años; la mujer, 6 meses a 2 años"
+150,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,"aborto no punible: profesional de la salud, consentimiento y una de dos causales (sentencia 34-19-IN/21)"
+151,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,tortura: 7 a 10 o 10 a 13 años; omisión del servidor: 5 a 7 años; víctimas menores de 18 o mayores de 65
+152,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,"lesiones por días de incapacidad (4-8, 9-30, 31-90, más de 90, permanente); tumulto: máximo más un tercio; culposas: un cuarto del mínimo"
+153,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,abandono de persona: 1 a 3 años; lesiones más un tercio; muerte: 16 a 19 años
+154,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,intimidación: 1 a 3 o 3 a 5 años
+154.1,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,instigación al suicidio: 1 a 3 años
+154.2,formalizado,LeyesEcuador/COIP/COIPVidaIntegridad.lean,"hostigamiento: 6 meses a 1 año o 1 a 3 años; con autolesión, el máximo"
+154.3,sin_regla,,"acoso escolar y académico: contravención con medidas no privativas del Art. 60, sin cifra propia"
 155,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 156,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 157,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
