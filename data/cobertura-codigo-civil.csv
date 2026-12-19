@@ -1836,126 +1836,126 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1834,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1835,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1836,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
-1837,pendiente,,
-1838,pendiente,,
-1839,pendiente,,
-1840,pendiente,,
-1841,pendiente,,
-1842,pendiente,,
-1843,pendiente,,
-1844,pendiente,,
-1845,pendiente,,
-1846,pendiente,,
-1847,pendiente,,
-1848,pendiente,,
-1849,pendiente,,
-1850,pendiente,,
-1851,pendiente,,
-1852,pendiente,,
-1853,pendiente,,
-1854,pendiente,,
-1855,pendiente,,
-1856,pendiente,,
-1857,pendiente,,
-1858,pendiente,,
-1859,pendiente,,
-1860,pendiente,,
-1861,pendiente,,
-1862,pendiente,,
-1863,pendiente,,
-1864,pendiente,,
-1865,pendiente,,
-1866,pendiente,,
-1867,pendiente,,
-1868,pendiente,,
-1869,pendiente,,
-1870,pendiente,,
-1871,pendiente,,
-1872,pendiente,,
-1873,pendiente,,
-1874,pendiente,,
-1875,pendiente,,
-1876,pendiente,,
-1877,pendiente,,
-1878,pendiente,,
-1879,pendiente,,
-1880,pendiente,,
-1881,pendiente,,
-1882,pendiente,,
-1883,pendiente,,
-1884,pendiente,,
-1885,pendiente,,
-1886,pendiente,,
-1887,pendiente,,
-1888,pendiente,,
-1889,pendiente,,
-1890,pendiente,,
-1891,pendiente,,
-1892,pendiente,,
-1893,pendiente,,
-1894,pendiente,,
-1895,pendiente,,
-1896,pendiente,,
-1897,pendiente,,
-1898,pendiente,,
-1899,pendiente,,
-1900,pendiente,,
-1901,pendiente,,
-1902,pendiente,,
-1903,pendiente,,
-1904,pendiente,,
-1905,pendiente,,
-1906,pendiente,,
-1907,pendiente,,
-1908,pendiente,,
-1909,pendiente,,
-1910,pendiente,,
-1911,pendiente,,
-1912,pendiente,,
-1913,pendiente,,
-1914,pendiente,,
-1915,pendiente,,
-1916,pendiente,,
-1917,pendiente,,
-1918,pendiente,,
-1919,pendiente,,
-1920,pendiente,,
-1921,pendiente,,
-1922,pendiente,,
-1923,pendiente,,
-1924,pendiente,,
-1925,pendiente,,
-1926,pendiente,,
-1927,pendiente,,
-1928,pendiente,,
-1929,pendiente,,
-1930,pendiente,,
-1931,pendiente,,
-1932,pendiente,,
-1933,pendiente,,
-1934,pendiente,,
-1935,pendiente,,
-1936,pendiente,,
-1937,pendiente,,
-1938,pendiente,,
-1939,pendiente,,
-1940,pendiente,,
-1941,pendiente,,
-1942,pendiente,,
-1943,pendiente,,
-1944,pendiente,,
-1945,pendiente,,
-1946,pendiente,,
-1947,pendiente,,
-1948,pendiente,,
-1949,pendiente,,
-1950,pendiente,,
-1951,pendiente,,
-1952,pendiente,,
-1953,pendiente,,
-1954,pendiente,,
-1955,pendiente,,
-1956,pendiente,,
+1837,sin_regla,,define la permuta
+1838,sin_regla,,perfección de la permuta; escritura pública para raíces o derechos hereditarios
+1839,sin_regla,,cosas y personas inhábiles para la permuta remiten a la venta
+1840,sin_regla,,se aplican a la permuta las reglas de la compraventa
+1841,sin_regla,,la cesión surte efecto entre las partes con la entrega del título
+1842,sin_regla,,la cesión vale contra el deudor desde la notificación o aceptación
+1843,sin_regla,,forma de la notificación con exhibición del título
+1844,sin_regla,,"nota de traspaso, anotación marginal y cesión en titularizaciones; trámite notarial"
+1845,sin_regla,,aceptación tácita de la cesión por hechos
+1846,sin_regla,,sin notificación el crédito sigue en manos del cedente frente a terceros
+1847,sin_regla,,"la cesión comprende fianzas, privilegios e hipotecas"
+1848,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1849,sin_regla,,excluye los títulos regidos por el Código de Comercio
+1850,sin_regla,,el cedente de una herencia responde solo de su calidad de heredero
+1851,sin_regla,,reembolsos entre cedente y cesionario de una herencia
+1852,sin_regla,,define el derecho litigioso
+1853,sin_regla,,es indiferente el título de la cesión litigiosa
+1854,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1855,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1856,sin_regla,,define el arrendamiento
+1857,sin_regla,,cosas susceptibles de arrendamiento; arriendo de cosa ajena
+1858,sin_regla,,el precio en dinero o frutos; renta
+1859,sin_regla,,el precio se determina como en la venta
+1860,sin_regla,,define arrendador y arrendatario
+1861,sin_regla,,formas de entrega de la cosa arrendada
+1862,sin_regla,,retracto antes de la escritura pactada o de la entrega
+1863,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1864,sin_regla,,arrendamientos públicos remiten a la contratación pública
+1865,sin_regla,,obligaciones del arrendador
+1866,sin_regla,,desistimiento e indemnización si el arrendador no puede entregar
+1867,sin_regla,,indemnización y desistimiento por mora de entregar
+1868,sin_regla,,reparaciones necesarias a cargo del arrendador; locativas del arrendatario
+1869,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1870,sin_regla,,indemnización por turbación del arrendador
+1871,sin_regla,,turbación por terceros; disminución proporcionada que fija el juez
+1872,sin_regla,,las acciones de terceros se dirigen contra el arrendador
+1873,sin_regla,,terminación por mal estado de la cosa; rebaja que decide el juez
+1874,sin_regla,,indemnización por vicios de la cosa
+1875,sin_regla,,casos sin indemnización por vicios conocidos
+1876,sin_regla,,reembolso de reparaciones indispensables no locativas
+1877,sin_regla,,mejoras útiles y separación de materiales
+1878,sin_regla,,no se expele al arrendatario sin pagarle la indemnización
+1879,sin_regla,,uso de la cosa según el contrato
+1880,sin_regla,,cuidado de buen padre de familia
+1881,sin_regla,,define las reparaciones locativas a cargo del arrendatario
+1882,sin_regla,,el arrendatario responde de la culpa de su familia y dependientes
+1883,sin_regla,,obligación de pagar la renta y derecho de retención
+1884,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1885,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1886,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1887,sin_regla,,prohibición de ceder o subarrendar sin facultad expresa
+1888,sin_regla,,restitución de la cosa en el estado en que se recibió
+1889,sin_regla,,forma de restituir la cosa raíz
+1890,sin_regla,,mora de restituir requiere requerimiento
+1891,sin_regla,,modos de expirar el arrendamiento de cosas
+1892,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1893,sin_regla,,el desahucio no se revoca sin consentimiento
+1894,sin_regla,,tiempo forzoso para una parte y voluntario para la otra
+1895,sin_regla,,con tiempo fijado no se necesita desahucio
+1896,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1897,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1898,sin_regla,,las garantías de terceros no se extienden a la renovación
+1899,sin_regla,,expira el arriendo al extinguirse el derecho del arrendador
+1900,sin_regla,,sin indemnización si el arrendador tenía un derecho resoluble conocido
+1901,sin_regla,,arrendamiento ante expropiación; tiempo para coger frutos
+1902,sin_regla,,indemnización si el derecho del arrendador se extingue por su hecho
+1903,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1904,sin_regla,,perjuicios del subarrendatario y reembolso de pensiones anticipadas
+1905,sin_regla,,pacto de no enajenar la cosa arrendada
+1906,sin_regla,,embargo de la cosa arrendada; los acreedores sustituyen al arrendador
+1907,sin_regla,,cese por reparaciones que impiden el goce; remite al Art. 1866
+1908,sin_regla,,el arrendador no hace cesar el arriendo por necesitar la cosa
+1909,sin_regla,,la insolvencia del arrendatario no termina el arriendo por sí sola
+1910,sin_regla,,duración de los arriendos de guardadores y padres; remite al Art. 432
+1911,sin_regla,,reparaciones locativas del inquilino de casa
+1912,sin_regla,,"obligaciones especiales del inquilino sobre paredes, cristales y cerraduras"
+1913,sin_regla,,aseo del edificio; cese por negligencia grave
+1914,sin_regla,,expulsión del inquilino por uso ilícito o mala conducta
+1915,sin_regla,,los muebles se arriendan por el mismo tiempo que el edificio
+1916,sin_regla,,responsabilidad del arrendador de almacén por mercaderías y estado del edificio
+1917,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1918,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1919,sin_regla,,remite a la Ley de Inquilinato para locales urbanos
+1920,sin_regla,,diferencia de cabida remite a la compraventa
+1921,sin_regla,,goce del fundo como buen padre de familia
+1922,sin_regla,,conservación de árboles y bosques
+1923,sin_regla,,no se derriban árboles para sembrar salvo pacto
+1924,sin_regla,,el colono avisa las usurpaciones
+1925,sin_regla,,sin rebaja por casos fortuitos extraordinarios en la cosecha
+1926,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1927,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1928,sin_regla,,el pago se rige por la costumbre del lugar
+1929,sin_regla,,ámbito de aplicación según las leyes agrarias
+1930,sin_regla,,distingue venta y arrendamiento de obra según quién da la materia
+1931,sin_regla,,"a falta de precio, el ordinario o el de peritos"
+1932,sin_regla,,muerte del tercero que debía fijar el precio
+1933,sin_regla,,el que encargó la obra puede hacerla cesar pagando costos y ganancia
+1934,sin_regla,,la pérdida de la materia recae sobre el dueño; casos en que se paga el precio
+1935,sin_regla,,reconocimiento parcial de la obra
+1936,sin_regla,,peritos y opciones si la obra no se ejecutó debidamente
+1937,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1938,sin_regla,,extiende las reglas 3 a 5 del Art. 1937 a los arquitectos
+1939,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1940,sin_regla,,ámbito frente al Código del Trabajo y leyes especiales
+1941,sin_regla,,obras inmateriales remiten a los Arts. 1931 a 1936
+1942,sin_regla,,cada obra parcial se rige por el artículo anterior
+1943,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1944,sin_regla,,gastos de viaje del que presta el servicio
+1945,sin_regla,,sin desahucio ni gastos si se retira intempestivamente
+1946,sin_regla,,remite a los servicios del Art. 2022
+1947,sin_regla,,servicios de larga serie remiten al Código del Trabajo
+1948,sin_regla,,define el arrendamiento de transporte
+1949,sin_regla,,el empresario responde como acarreador
+1950,sin_regla,,responsabilidad del acarreador por daños a personas y carga
+1951,sin_regla,,entrega en el paraje y tiempo estipulados
+1952,sin_regla,,el precio no aumenta por el parto durante el viaje
+1953,sin_regla,,obligaciones del que contrata el transporte
+1954,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1955,sin_regla,,la muerte del acarreador o del pasajero no termina el contrato
+1956,sin_regla,,remite a ordenanzas y al Código de Comercio
 1957,pendiente,,
 1958,pendiente,,
 1959,pendiente,,

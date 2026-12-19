@@ -203,3 +203,4 @@ import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
+import LeyesEcuador.CodigoCivil.CivilArrendamiento
