@@ -183,37 +183,37 @@ articulo,estado,archivo,nota
 170,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,"abuso sexual: 3 a 5, 7 a 10 (menor de 14) o 10 a 13 años (menor de 6); grabado, el máximo"
 171,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,"violación: 19 a 22 años; agravada, 22; con muerte, 22 a 26; menores de 14 y de 10 años"
 171.1,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,"violación incestuosa: el máximo de la violación; con muerte, 22 a 26 años"
-172,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-172.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-173,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-174,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-175,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-176,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-177,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-178,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-179,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-180,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-181,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-182,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-183,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-184,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-185,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-186,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-187,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-188,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-189,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-190,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-191,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-192,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-193,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-194,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-195,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-196,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-197,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-198,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-199,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-200,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-201,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+172,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,exhibición pública con fines sexuales: 7 a 10 años
+172.1,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,extorsión sexual: 3 a 5 años
+173,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,contacto sexual con menores por medios electrónicos: 1 a 3 o 3 a 5 años
+174,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,oferta de servicios sexuales con menores: 7 a 10 años
+175,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,disposiciones comunes de los delitos sexuales: consentimiento desde los 14 años; sin la atenuante del Art. 45.2
+176,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,discriminación: 1 a 3 o 3 a 5 años
+177,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,"actos de odio: 1 a 3 años; heridas, lesiones más un tercio; muerte, 22 a 26 años"
+178,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,violación a la intimidad: 1 a 3 años
+179,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,"revelación de secreto: 6 meses a 1 año; contenido íntimo sexual, 1 a 3 años"
+180,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,difusión de información restringida: 1 a 3 años
+181,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,"violación de propiedad privada: 6 meses a 1 año, 1 a 3 o 3 a 5 años"
+182,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,calumnia: 6 meses a 2 años; prueba de la verdad y retractación
+183,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,restricción a la libertad de expresión: 6 meses a 2 años
+184,formalizado,LeyesEcuador/COIP/COIPIgualdadIntimidad.lean,restricción a la libertad de culto: 6 meses a 2 años
+185,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,"extorsión: 3 a 5, 5 a 7 o 7 a 10 años con multa propia de 20 a 80 salarios básicos"
+186,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,estafa: 5 a 7 años; máximo; 7 a 10 años con más de dos víctimas o 50 salarios básicos; boletos sobre el aforo: 30 a 90 días; persona jurídica: 100 a 200 salarios básicos
+187,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,abuso de confianza: 1 a 3 años
+188,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,"aprovechamiento de servicios públicos: 6 meses a 2 años, máximo al servidor; comercialización sin título: 1 a 3 años"
+189,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,"robo: 3 a 5, 5 a 7, 7 a 10, 10 a 13 o 22 a 26 años, con multa propia de 10 a 120 salarios básicos"
+190,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,apropiación fraudulenta por medios electrónicos: 1 a 3 años
+191,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,reprogramación de terminales móviles: 1 a 3 años
+192,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,comercio de información de terminales móviles: 1 a 3 años
+193,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,reemplazo de identificación de terminales móviles: 1 a 3 años
+194,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,comercialización ilícita de terminales móviles: 1 a 3 años
+195,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,infraestructura ilícita: 1 a 3 años
+196,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,"hurto: 6 meses a 2 años; bienes públicos, máximo más un tercio"
+197,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,hurto de bienes de uso policial o militar: 3 a 5 o 1 a 3 años
+198,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,"hurto de lo requisado: el máximo del hurto, 2 años (I-517)"
+199,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,"abigeato: 1 a 3, 3 a 5, 5 a 7 o 22 a 26 años"
+200,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,usurpación: 6 meses a 2 años o 1 a 3 años
+201,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,tráfico de tierras: 5 a 7 años o el máximo; persona jurídica: 100 a 200 salarios básicos
 202,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 203,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 204,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
