@@ -1256,6 +1256,12 @@ VistoBueno.lean,28,codigo-trabajo,13,sí,sí,1.0,621,621,sí,dictará su resoluc
 VistoBueno.lean,46,codigo-trabajo,12,sí,sí,1.0,622,622,sí,siempre que consigne el valor de la remuneración equivalente a un mes
 VistoBueno.lean,49,codigo-trabajo,13,sí,sí,1.0,622,622,sí,la misma que será entregada al trabajador si el visto bueno fuere negado
 VistoBueno.lean,60,codigo-trabajo,11,sí,sí,1.0,623,623,sí,dictará su resolución en el término máximo de cuatro días improrrogables
+CTribReforma2026.lean,35,codigo-tributario,16,sí,no,1.0,11,11,sí,las normas que se refieran a tributos cuya determinación o liquidación deban realizarse por períodos anuales
+CTribReforma2026.lean,36,codigo-tributario,24,sí,no,1.0,11,11,sí,se aplicarán desde el primer día del siguiente año calendario y desde el primer día del mes siguiente cuando se trate de
+CTribReforma2026.lean,63,codigo-tributario,15,sí,no,1.0,104 132,132,sí,120 días hábiles contados desde el día hábil siguiente al de la presentación del reclamo
+CTribReforma2026.lean,67,codigo-tributario,11,sí,no,1.0,132,132,sí,las reclamaciones aduaneras en las que la resolución se expedirá en
+CTribReforma2026.lean,68,codigo-tributario,9,sí,no,1.0,132,132,sí,días hábiles por el gerente distrital de aduana respectivo
+CTribReforma2026.lean,101,codigo-tributario,15,sí,no,1.0,214,214,sí,días contados desde el día hábil siguiente al de la notificación del auto de pago
 Caducidad.lean,38,codigo-tributario,31,sí,no,1.0,94,94,sí,caduca la facultad de la administración para determinar la obligación tributaria sin que se requiera de pronunciamiento
 Caducidad.lean,42,codigo-tributario,20,sí,no,1.0,94,94,sí,para el caso del sujeto pasivo que no haya presentado su declaración el plazo de caducidad será de seis años
 Caducidad.lean,45,codigo-tributario,17,sí,no,1.0,94,94,sí,la facultad determinadora caducará en un año contado desde la fecha de la notificación de tales actos
@@ -2642,18 +2648,71 @@ CompaniasSociosYCapital.lean,282,ley-companias,12,sí,no,1.0,innumerado-tras-317
 Apremios.lean,21,cogep,20,sí,sí,1.0,127,127,sí,la o el juzgador en el término de cuarenta y ocho horas convocará audiencia en la que resolverá dicha solicitud
 Apremios.lean,25,cogep,8,sí,sí,1.0,130,130,sí,podrá impugnarse en el término de tres días
 Apremios.lean,28,cogep,42,sí,sí,1.0,133,133,sí,las providencias preventivas si no se propone la demanda en lo principal caducarán en el término de quince días de orden
-Apremios.lean,49,cogep,18,sí,sí,1.0,135 137,135,sí,la o el juzgador puede ordenar la aplicación de un apremio personal cuando la ley expresamente lo autorice
-Apremios.lean,62,cogep,61,sí,no,1.0,137,137,sí,en caso de que el alimentante incumpla el pago de dos o más pensiones alimenticias sean o no sucesivas la o el juzgador
-Apremios.lean,75,cogep,38,sí,no,1.0,137,137,sí,no cabe apremio personal en contra de las o los obligados subsidiarios ni garantes o en contra de personas discapacitada
-Apremios.lean,82,cogep,12,sí,no,1.0,137,137,sí,la o el juzgador dispondrá el apremio total hasta por treinta días
-Apremios.lean,82,cogep,22,sí,no,1.0,137,137,sí,en caso de reincidencia el apremio personal total se extenderá por sesenta días más y hasta un máximo de ciento ochenta
-Apremios.lean,102,cogep,58,sí,no,1.0,137,137,sí,el apremio personal parcial consistirá en la privación de la libertad entre las veintidós horas de cada día hasta las se
-Apremios.lean,140,cogep,19,sí,no,1.0,137,137,sí,si el alimentante no compareciere a la audiencia la o el juzgador aplicará el régimen de apremio personal total
-Apremios.lean,141,cogep,14,sí,no,1.0,137,137,sí,en caso de incumplimiento del compromiso de pago el juzgador dispondrá el apremio parcial
-Apremios.lean,142,cogep,24,sí,no,1.0,137,137,sí,en los casos de reincidencia en el incumplimiento del pago o incumplimiento del apremio personal parcial la o el juzgado
-Apremios.lean,156,cogep,33,sí,sí,1.0,139,139,sí,transcurra el término de treinta días desde la fecha en que se emitió la providencia y no se haya hecho efectiva dejando
-Apremios.lean,164,cogep,19,sí,sí,1.0,138,138,sí,podrán cesar si la o el obligado rinde garantía real o personal estimada suficiente por la o el juzgador
-Apremios.lean,165,cogep,17,sí,sí,1.0,138,138,sí,los demás apremios e inhabilidades sólo cesarán con la totalidad del pago adeudado y sus respectivos intereses
+Apremios.lean,39,cogep,10,sí,sí,1.0,133,133,sí,de ordenadas o de que se hizo exigible la obligación
+Apremios.lean,67,cogep,18,sí,sí,1.0,135 137,135,sí,la o el juzgador puede ordenar la aplicación de un apremio personal cuando la ley expresamente lo autorice
+Apremios.lean,80,cogep,61,sí,no,1.0,137,137,sí,en caso de que el alimentante incumpla el pago de dos o más pensiones alimenticias sean o no sucesivas la o el juzgador
+Apremios.lean,93,cogep,38,sí,no,1.0,137,137,sí,no cabe apremio personal en contra de las o los obligados subsidiarios ni garantes o en contra de personas discapacitada
+Apremios.lean,100,cogep,12,sí,no,1.0,137,137,sí,la o el juzgador dispondrá el apremio total hasta por treinta días
+Apremios.lean,100,cogep,22,sí,no,1.0,137,137,sí,en caso de reincidencia el apremio personal total se extenderá por sesenta días más y hasta un máximo de ciento ochenta
+Apremios.lean,120,cogep,58,sí,no,1.0,137,137,sí,el apremio personal parcial consistirá en la privación de la libertad entre las veintidós horas de cada día hasta las se
+Apremios.lean,158,cogep,19,sí,no,1.0,137,137,sí,si el alimentante no compareciere a la audiencia la o el juzgador aplicará el régimen de apremio personal total
+Apremios.lean,159,cogep,14,sí,no,1.0,137,137,sí,en caso de incumplimiento del compromiso de pago el juzgador dispondrá el apremio parcial
+Apremios.lean,160,cogep,24,sí,no,1.0,137,137,sí,en los casos de reincidencia en el incumplimiento del pago o incumplimiento del apremio personal parcial la o el juzgado
+Apremios.lean,174,cogep,33,sí,sí,1.0,139,139,sí,transcurra el término de treinta días desde la fecha en que se emitió la providencia y no se haya hecho efectiva dejando
+Apremios.lean,182,cogep,19,sí,sí,1.0,138,138,sí,podrán cesar si la o el obligado rinde garantía real o personal estimada suficiente por la o el juzgador
+Apremios.lean,183,cogep,17,sí,sí,1.0,138,138,sí,los demás apremios e inhabilidades sólo cesarán con la totalidad del pago adeudado y sus respectivos intereses
+COGEPCitacionPruebaYEjecucion.lean,23,cogep,24,sí,sí,1.0,14,14,sí,la o el juzgador requerido contestará cediendo o contradiciendo en forma motivada en el término de tres días contados de
+COGEPCitacionPruebaYEjecucion.lean,27,cogep,16,sí,sí,1.0,14,14,sí,la resolución del conflicto de competencia en ningún caso deberá superar el término de diez días
+COGEPCitacionPruebaYEjecucion.lean,31,cogep,15,sí,no,1.0,14,14,sí,para que en el término de hasta tres días la entidad notificada presente sus argumentos
+COGEPCitacionPruebaYEjecucion.lean,32,cogep,18,sí,no,1.0,14,14,sí,resolverá en mérito de los autos en hasta diez días de recibidos los argumentos de la entidad notificada
+COGEPCitacionPruebaYEjecucion.lean,52,cogep,16,sí,no,1.0,55,55,sí,se le citará por medio de tres boletas que se entregarán en días distintos y seguidos
+COGEPCitacionPruebaYEjecucion.lean,53,cogep,21,sí,no,1.0,55,55,sí,la citación telemática se realizará con el envío de tres boletas de citación al demandado en tres días distintos y segui
+COGEPCitacionPruebaYEjecucion.lean,68,cogep,29,sí,sí,1.0,56,56,sí,mensajes que se transmitirán en tres fechas distintas por lo menos tres veces al día en una radiodifusora de la localida
+COGEPCitacionPruebaYEjecucion.lean,81,cogep,8,sí,sí,1.0,56,56,sí,publicaciones que se realizarán en tres fechas distintas
+COGEPCitacionPruebaYEjecucion.lean,85,cogep,19,sí,sí,1.0,56,56,sí,transcurridos veinte días desde la última publicación o transmisión del mensaje radial comenzará el término para contest
+COGEPCitacionPruebaYEjecucion.lean,99,cogep,12,sí,sí,1.0,59,59,sí,a tres miembros de la comunidad que sean reconocidos como sus dirigentes
+COGEPCitacionPruebaYEjecucion.lean,100,cogep,9,sí,sí,1.0,59,59,sí,se entregará copias en el idioma de la comunidad
+COGEPCitacionPruebaYEjecucion.lean,110,cogep,26,sí,sí,1.0,96,96,sí,la orden de expropiación total en el caso de que quede para el dueño una parte inferior al 15 de la propiedad por extens
+COGEPCitacionPruebaYEjecucion.lean,120,cogep,38,sí,sí,1.0,96,96,sí,si se trata de la expropiación total del predio y el precio es inferior al monto de lo adeudado se ordenará pagar todo e
+COGEPCitacionPruebaYEjecucion.lean,135,cogep,15,sí,sí,1.0,105,105,sí,tendrá el término de cinco días para presentar y probar su oposición a la homologación
+COGEPCitacionPruebaYEjecucion.lean,139,cogep,19,sí,sí,1.0,105,105,sí,la o el juzgador resolverá en el término de treinta días contados desde la fecha en que se citó
+COGEPCitacionPruebaYEjecucion.lean,143,cogep,19,sí,sí,1.0,105,105,sí,la audiencia deberá ser convocada dentro del término máximo de veinte días contados desde que se presentó la oposición
+COGEPCitacionPruebaYEjecucion.lean,155,cogep,16,sí,sí,1.0,191,191,sí,la o el testigo será notificado mediante boleta con tres días de anticipación a la diligencia
+COGEPCitacionPruebaYEjecucion.lean,168,cogep,16,sí,sí,1.0,196,196,sí,advirtiendo que en caso de no hacerlo en el término de treinta días estos serán destruidos
+COGEPCitacionPruebaYEjecucion.lean,173,cogep,36,sí,no,1.0,204,204,sí,quince días antes de la audiencia de juicio en los procedimientos ordinarios y diez días antes de la audiencia única en
+COGEPCitacionPruebaYEjecucion.lean,184,cogep,33,sí,sí,1.0,225,225,sí,el informe pericial será notificado a las partes con el término de por lo menos diez días antes de la audiencia término
+COGEPCitacionPruebaYEjecucion.lean,195,cogep,11,sí,sí,1.0,273,273,sí,dispondrá remitir el proceso dentro del término máximo de treinta días
+COGEPCitacionPruebaYEjecucion.lean,199,cogep,27,sí,no,1.0,283,283,sí,si se admite el recurso de hecho deberá tramitarse la apelación y se dará traslado a la otra parte en el término previst
+COGEPCitacionPruebaYEjecucion.lean,232,cogep,26,sí,sí,1.0,306 320,306,sí,el término para proponer la demanda será de noventa días contados a partir del día siguiente a la fecha en que se notifi
+COGEPCitacionPruebaYEjecucion.lean,233,cogep,23,sí,sí,1.0,306 320,306,sí,el plazo para proponer la demanda será de tres años a partir del día siguiente a la fecha de expedición del acto impugna
+COGEPCitacionPruebaYEjecucion.lean,235,cogep,11,sí,sí,1.0,306 320,306,sí,se podrá proponer la demanda dentro del plazo de cinco años
+COGEPCitacionPruebaYEjecucion.lean,236,cogep,12,sí,sí,1.0,306 320,306,sí,la acción de lesividad podrá interponerse en el término de noventa días
+COGEPCitacionPruebaYEjecucion.lean,236,cogep,22,sí,no,1.0,306 320,306,sí,el término para demandar será de sesenta días a partir del día siguiente al que se notificó con el acto administrativo t
+COGEPCitacionPruebaYEjecucion.lean,238,cogep,18,sí,sí,1.0,306 320,306,sí,se propondrán en el plazo de tres años desde que se produjo el pago o desde la determinación
+COGEPCitacionPruebaYEjecucion.lean,273,cogep,32,sí,no,1.0,317,317,sí,para que el trámite de las excepciones suspenda la ejecución coactiva será necesaria la consignación del diez por ciento
+COGEPCitacionPruebaYEjecucion.lean,282,cogep,21,sí,sí,1.0,317,317,sí,se suspendieren por treinta días o el actor no presenta ningún escrito o petición durante ese término antes de la senten
+COGEPCitacionPruebaYEjecucion.lean,283,cogep,6,sí,sí,1.0,317,317,sí,a favor de la institución acreedora
+COGEPCitacionPruebaYEjecucion.lean,287,cogep,19,sí,sí,1.0,324,324,sí,para que se haga efectiva la suspensión el tribunal ordenará al actor rendir caución del 10 de la obligación
+COGEPCitacionPruebaYEjecucion.lean,292,cogep,12,sí,sí,1.0,324,324,sí,dispondrá que se rinda la caución en el término de veinticinco días
+COGEPCitacionPruebaYEjecucion.lean,308,cogep,33,sí,sí,1.0,332,332,sí,la o el juzgador en todos los casos deberá señalar la pensión provisional de alimentos a favor de las hijas e hijos meno
+COGEPCitacionPruebaYEjecucion.lean,320,cogep,29,sí,sí,1.0,371,371,sí,previamente la o el actor tendrá el término de cinco días para presentar los comprobantes de respaldo de gastos conforme
+COGEPCitacionPruebaYEjecucion.lean,324,cogep,27,sí,sí,1.0,383,383,sí,las cuentas podrán ser impugnadas por las o los interesados dentro del término de diez días desde la fecha en que hayan
+COGEPCitacionPruebaYEjecucion.lean,334,cogep,23,sí,no,1.0,55.1,55.1,sí,la citación se realizará conforme las reglas de la citación telemática previstas a continuación del numeral 3 del tercer
+COGEPCitacionPruebaYEjecucion.lean,339,cogep,46,sí,no,1.0,68.1,68.1,sí,a los herederos conocidos se les notificará en persona o por una sola boleta a los herederos desconocidos o de quienes n
+COGEPCitacionPruebaYEjecucion.lean,350,cogep,20,sí,sí,1.0,117,117,sí,deberán ser presentados físicamente en la unidad judicial a más tardar el día siguiente del envío de la petición electró
+COGEPCitacionPruebaYEjecucion.lean,370,cogep,19,sí,sí,1.0,175,175,sí,pueda acarrearle responsabilidad penal personal a su cónyuge o conviviente en unión de hecho o a sus familiares comprend
+COGEPCitacionPruebaYEjecucion.lean,372,cogep,10,sí,sí,1.0,175,22 175,sí,dentro del cuarto grado de consanguinidad o segundo de afinidad
+COGEPCitacionPruebaYEjecucion.lean,389,cogep,21,sí,sí,1.0,343,343,sí,con asistencia de las personas que los representen de la o del secretario del juzgado de dos testigos y del perito
+COGEPCitacionPruebaYEjecucion.lean,395,cogep,23,sí,sí,1.0,344,344,sí,exigirá un apunte privado con las firmas del representante legal y de tres de los parientes más cercanos que sean mayore
+COGEPCitacionPruebaYEjecucion.lean,406,cogep,19,sí,no,1.0,380,380,sí,si el copartícipe rehusa del depósito dentro del tercer día de notificado se notificará a otro de los copartícipes
+COGEPCitacionPruebaYEjecucion.lean,410,cogep,18,sí,sí,1.0,380,380,sí,el otro cónyuge si es mayor de edad se considerará depositario de dicha cuota y tendrá su administración
+COGEPCitacionPruebaYEjecucion.lean,425,cogep,43,sí,sí,1.0,385,385,sí,si un bien raíz es embargado por una o un acreedor no hipotecario y luego ocurre que una o un acreedor hipotecario obtie
+COGEPCitacionPruebaYEjecucion.lean,427,cogep,26,sí,sí,1.0,385,385,sí,lo mismo ocurrirá si el primer embargo se ha obtenido por una o un acreedor hipotecario y el segundo se pide por otro co
+COGEPCitacionPruebaYEjecucion.lean,452,cogep,23,sí,sí,1.0,386,386,sí,excepto el de alimentos legales se cancelará el embargo anterior y se efectuará el ordenado en el acta o en el fallo lab
+COGEPCitacionPruebaYEjecucion.lean,460,cogep,24,sí,sí,1.0,392,392,sí,en todo caso la o el acreedor que ha vencido no podrá oponerse si el precio ofrecido es mayor al monto de la obligación
+COGEPCitacionPruebaYEjecucion.lean,468,cogep,15,sí,sí,1.0,406,406,sí,si se verifica en día distinto del que sea señalado por la o el juzgador
+COGEPCitacionPruebaYEjecucion.lean,469,cogep,16,sí,sí,1.0,406,406,sí,si no se ha publicitado el remate en la forma ordenada por la o el juzgador
+COGEPCitacionPruebaYEjecucion.lean,476,cogep,12,sí,sí,1.0,434,434,sí,una vez notificado su nombramiento tendrá veinticuatro horas para aceptarlo o excusarse
 Concursal.lean,21,cogep,12,sí,sí,1.0,415 419,415,sí,solventar sus acreencias en un plazo razonable no mayor a tres años
 Concursal.lean,22,cogep,13,sí,sí,1.0,415 419,419,sí,el tiempo de espera que solicita que no podrá exceder de tres años
 Concursal.lean,31,cogep,14,sí,sí,1.0,420,420,sí,dentro del término máximo de diez días desde la fecha de nombramiento y posesión
