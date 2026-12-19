@@ -593,40 +593,42 @@ ClasesContrato.lean,24,codigo-trabajo,8,sí,sí,1.0,11 14 19,11,sí,por tiempo i
 ClasesContrato.lean,25,codigo-trabajo,19,sí,no,1.0,11 14 19,11,sí,por obra cierta por obra o servicio determinado dentro del giro del negocio por tarea y a destajo y
 ClasesContrato.lean,49,codigo-trabajo,20,sí,sí,1.0,12,12,sí,el contrato es expreso cuando el empleador y el trabajador acuerden las condiciones sea de palabra o reduciéndolas a esc
 ClasesContrato.lean,50,codigo-trabajo,16,sí,sí,1.0,12,12,sí,a falta de estipulación expresa se considera tácito toda relación de trabajo entre empleador y trabajador
-ClasesContrato.lean,70,codigo-trabajo,34,sí,no,1.0,14,14,sí,el contrato individual de trabajo a tiempo indefinido es la modalidad típica de la contratación laboral estable o perman
-ClasesContrato.lean,73,codigo-trabajo,17,sí,sí,1.0,14,14,sí,los contratos por obra cierta que no sean habituales en la actividad de la empresa o empleador
-ClasesContrato.lean,74,codigo-trabajo,7,sí,sí,1.0,14,14,sí,los contratos eventuales ocasionales y de temporada
-ClasesContrato.lean,94,codigo-trabajo,52,sí,no,1.0,16.1,16.1,sí,para la ejecución de nuevas obras o servicios el empleador tendrá la obligación de contratar nuevamente a los trabajador
-ClasesContrato.lean,107,codigo-trabajo,51,sí,no,1.0,16.1,16.1,sí,si conforme lo establecido en el inciso anterior el trabajador no es llamado para prestar sus servicios a pesar de que o
-ClasesContrato.lean,111,codigo-trabajo,27,sí,no,1.0,16.1,16.1,sí,en los casos que el trabajador no acuda al llamado efectuado por el empleador la obligación de contratarlo para la ejecu
-ClasesContrato.lean,125,codigo-trabajo,16,sí,no,1.0,16.1 185,16.1,sí,siendo procedente el pago de la bonificación por desahucio conforme lo establecido en el artículo 185
-ClasesContrato.lean,133,codigo-trabajo,23,sí,no,1.0,17,17,sí,no podrá tener una duración mayor de ciento ochenta días continuos o discontinuos dentro de un lapso de trescientos sese
-ClasesContrato.lean,138,codigo-trabajo,26,sí,sí,1.0,17,17,sí,si la circunstancia o requerimiento de los servicios del trabajador se repite por más de dos períodos anuales el contrat
-ClasesContrato.lean,143,codigo-trabajo,10,sí,sí,1.0,17,17,sí,cuya duración no excederá de treinta días en un año
-ClasesContrato.lean,147,codigo-trabajo,29,sí,no,1.0,17,17,sí,el sueldo o salario que se pague en los contratos eventuales tendrá un incremento del 35 del valor hora del salario bási
-ClasesContrato.lean,164,codigo-trabajo,22,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,17,sí,las exigencias circunstanciales que motivan la contratación el nombre o nombres de los reemplazados y el plazo de duraci
-ClasesContrato.lean,187,codigo-trabajo,13,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,que requieran conocimientos técnicos o de un arte o de una profesión determinada
-ClasesContrato.lean,194,codigo-trabajo,6,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los por grupo o por equipo
-ClasesContrato.lean,198,codigo-trabajo,8,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los demás que se determine en la ley
-ClasesContrato.lean,206,codigo-trabajo,7,sí,sí,1.0,19,19,sí,se celebrarán por escrito los siguientes contratos
-ClasesContrato.lean,207,codigo-trabajo,9,sí,no,1.0,19,19,sí,de cinco salarios básicos unificados de trabajador en general
-ClasesContrato.lean,208,codigo-trabajo,8,sí,sí,1.0,19,19,sí,que tengan más de un año de duración
-ClasesContrato.lean,258,codigo-trabajo,23,sí,no,1.0,20,20,sí,en caso de no haberse celebrado contrato escrito el adolescente podrá probar la relación laboral por cualquier medio inc
-ClasesContrato.lean,264,codigo-trabajo,24,sí,no,1.0,20,20,sí,siempre que una persona se beneficie del trabajo de un adolescente se presume para todos los efectos legales la existenc
-ClasesContrato.lean,276,codigo-trabajo,10,sí,sí,1.0,21,21,sí,en el contrato escrito deberán consignarse necesariamente cláusulas referentes a
-ClasesContrato.lean,279,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la clase o clases de trabajo objeto del contrato
-ClasesContrato.lean,281,codigo-trabajo,18,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la manera como ha de ejecutarse si por unidades de tiempo por unidades de obra por tarea etc
-ClasesContrato.lean,284,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la cuantía y forma de pago de la remuneración
-ClasesContrato.lean,286,codigo-trabajo,5,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21 234,sí,tiempo de duración del contrato
-ClasesContrato.lean,288,codigo-trabajo,11,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,lugar en que debe ejecutarse la obra o el trabajo y
-ClasesContrato.lean,290,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la declaración de si se establecen o no sanciones
-ClasesContrato.lean,305,codigo-trabajo,26,sí,sí,1.0,40,40,sí,el empleador no podrá hacer efectivas las obligaciones contraídas por el trabajador en los contratos que debiendo haber
-ClasesContrato.lean,311,codigo-trabajo,13,sí,sí,1.0,40,40,sí,pero el trabajador sí podrá hacer valer los derechos emanados de tales contratos
-ClasesContrato.lean,315,codigo-trabajo,18,sí,sí,1.0,40,40,sí,todo motivo de nulidad que afecte a un contrato de trabajo sólo podrá ser alegado por el trabajador
-ClasesContrato.lean,335,codigo-trabajo,9,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el teletrabajo puede revestir una de las siguientes formas
-ClasesContrato.lean,344,codigo-trabajo,29,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,no se considerará teletrabajo si el trabajador presta servicios en lugares designados y habilitados por el empleador aun
-ClasesContrato.lean,357,codigo-trabajo,18,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el tiempo de desconexión deberá ser de al menos doce horas continuas en un periodo de veinticuatro horas
-ClasesContrato.lean,363,codigo-trabajo,25,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,en ningún caso el empleador podrá establecer comunicaciones ni formular órdenes u otros requerimientos en días de descan
+ClasesContrato.lean,70,codigo-trabajo,34,sí,no,1.0,14 16.1,14,sí,el contrato individual de trabajo a tiempo indefinido es la modalidad típica de la contratación laboral estable o perman
+ClasesContrato.lean,73,codigo-trabajo,17,sí,sí,1.0,14 16.1,14,sí,los contratos por obra cierta que no sean habituales en la actividad de la empresa o empleador
+ClasesContrato.lean,74,codigo-trabajo,7,sí,sí,1.0,14 16.1,14,sí,los contratos eventuales ocasionales y de temporada
+ClasesContrato.lean,75,codigo-trabajo,6,sí,sí,1.0,14 16.1,14,sí,los demás que determine la ley
+ClasesContrato.lean,79,codigo-trabajo,19,sí,no,1.0,14 16.1,16.1,sí,una vez concluida la labor o actividad para la cual fue contratado el trabajador terminará la relación de trabajo
+ClasesContrato.lean,107,codigo-trabajo,52,sí,no,1.0,16.1,16.1,sí,para la ejecución de nuevas obras o servicios el empleador tendrá la obligación de contratar nuevamente a los trabajador
+ClasesContrato.lean,120,codigo-trabajo,51,sí,no,1.0,16.1,16.1,sí,si conforme lo establecido en el inciso anterior el trabajador no es llamado para prestar sus servicios a pesar de que o
+ClasesContrato.lean,124,codigo-trabajo,27,sí,no,1.0,16.1,16.1,sí,en los casos que el trabajador no acuda al llamado efectuado por el empleador la obligación de contratarlo para la ejecu
+ClasesContrato.lean,138,codigo-trabajo,16,sí,no,1.0,16.1 185,16.1,sí,siendo procedente el pago de la bonificación por desahucio conforme lo establecido en el artículo 185
+ClasesContrato.lean,146,codigo-trabajo,23,sí,no,1.0,17,17,sí,no podrá tener una duración mayor de ciento ochenta días continuos o discontinuos dentro de un lapso de trescientos sese
+ClasesContrato.lean,151,codigo-trabajo,26,sí,sí,1.0,17,17,sí,si la circunstancia o requerimiento de los servicios del trabajador se repite por más de dos períodos anuales el contrat
+ClasesContrato.lean,156,codigo-trabajo,10,sí,sí,1.0,17,17,sí,cuya duración no excederá de treinta días en un año
+ClasesContrato.lean,160,codigo-trabajo,29,sí,no,1.0,17,17,sí,el sueldo o salario que se pague en los contratos eventuales tendrá un incremento del 35 del valor hora del salario bási
+ClasesContrato.lean,177,codigo-trabajo,22,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,17,sí,las exigencias circunstanciales que motivan la contratación el nombre o nombres de los reemplazados y el plazo de duraci
+ClasesContrato.lean,200,codigo-trabajo,13,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,que requieran conocimientos técnicos o de un arte o de una profesión determinada
+ClasesContrato.lean,207,codigo-trabajo,6,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los por grupo o por equipo
+ClasesContrato.lean,211,codigo-trabajo,8,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los demás que se determine en la ley
+ClasesContrato.lean,219,codigo-trabajo,7,sí,sí,1.0,19,19,sí,se celebrarán por escrito los siguientes contratos
+ClasesContrato.lean,220,codigo-trabajo,9,sí,no,1.0,19,19,sí,de cinco salarios básicos unificados de trabajador en general
+ClasesContrato.lean,221,codigo-trabajo,8,sí,sí,1.0,19,19,sí,que tengan más de un año de duración
+ClasesContrato.lean,271,codigo-trabajo,23,sí,no,1.0,20,20,sí,en caso de no haberse celebrado contrato escrito el adolescente podrá probar la relación laboral por cualquier medio inc
+ClasesContrato.lean,277,codigo-trabajo,24,sí,no,1.0,20,20,sí,siempre que una persona se beneficie del trabajo de un adolescente se presume para todos los efectos legales la existenc
+ClasesContrato.lean,289,codigo-trabajo,10,sí,sí,1.0,21,21,sí,en el contrato escrito deberán consignarse necesariamente cláusulas referentes a
+ClasesContrato.lean,292,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la clase o clases de trabajo objeto del contrato
+ClasesContrato.lean,294,codigo-trabajo,18,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la manera como ha de ejecutarse si por unidades de tiempo por unidades de obra por tarea etc
+ClasesContrato.lean,297,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la cuantía y forma de pago de la remuneración
+ClasesContrato.lean,299,codigo-trabajo,5,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21 234,sí,tiempo de duración del contrato
+ClasesContrato.lean,301,codigo-trabajo,11,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,lugar en que debe ejecutarse la obra o el trabajo y
+ClasesContrato.lean,303,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la declaración de si se establecen o no sanciones
+ClasesContrato.lean,318,codigo-trabajo,26,sí,sí,1.0,40,40,sí,el empleador no podrá hacer efectivas las obligaciones contraídas por el trabajador en los contratos que debiendo haber
+ClasesContrato.lean,324,codigo-trabajo,13,sí,sí,1.0,40,40,sí,pero el trabajador sí podrá hacer valer los derechos emanados de tales contratos
+ClasesContrato.lean,328,codigo-trabajo,18,sí,sí,1.0,40,40,sí,todo motivo de nulidad que afecte a un contrato de trabajo sólo podrá ser alegado por el trabajador
+ClasesContrato.lean,348,codigo-trabajo,9,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el teletrabajo puede revestir una de las siguientes formas
+ClasesContrato.lean,357,codigo-trabajo,29,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,no se considerará teletrabajo si el trabajador presta servicios en lugares designados y habilitados por el empleador aun
+ClasesContrato.lean,370,codigo-trabajo,18,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el tiempo de desconexión deberá ser de al menos doce horas continuas en un periodo de veinticuatro horas
+ClasesContrato.lean,376,codigo-trabajo,25,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,en ningún caso el empleador podrá establecer comunicaciones ni formular órdenes u otros requerimientos en días de descan
 ConflictoColectivo.lean,33,codigo-trabajo,5,sí,sí,1.0,468,227 468,sí,concediéndole tres días para contestar
 ConflictoColectivo.lean,48,codigo-trabajo,6,sí,sí,1.0,497,497,sí,no contestare en el término legal
 ConflictoColectivo.lean,52,codigo-trabajo,27,sí,sí,1.0,469,469,sí,si la contestación fuere favorable a las peticiones de los trabajadores se extenderá un acta firmada por las partes ante
@@ -821,44 +823,44 @@ Huelga.lean,128,codigo-trabajo,22,sí,sí,1.0,514,514,sí,el plazo de veinte dí
 Huelga.lean,140,codigo-trabajo,58,sí,sí,1.0,515,515,sí,dentro de las cuarenta y ocho horas de recibida por el empleador la notificación a que alude el artículo anterior las pa
 IndemnizacionAccidente.lean,29,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
 IndemnizacionAccidente.lean,30,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
-IndemnizacionAccidente.lean,42,codigo-trabajo,5,sí,no,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,padres menores de quince años
-IndemnizacionAccidente.lean,43,codigo-trabajo,8,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,la atribución señalada en el artículo que precede
-IndemnizacionAccidente.lean,58,codigo-trabajo,43,sí,sí,1.0,369,369,sí,si el accidente causa la muerte del trabajador y ésta se produce dentro de los ciento ochenta días siguientes al acciden
-IndemnizacionAccidente.lean,76,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si la muerte debida al accidente sobreviene después de los ciento ochenta días contados desde la fecha del accidente el
-IndemnizacionAccidente.lean,79,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si por consecuencia del accidente el trabajador falleciere después de los trescientos sesenta y cinco días pero antes de
-IndemnizacionAccidente.lean,83,codigo-trabajo,19,sí,sí,1.0,369,369,sí,si la víctima falleciere después de dos años del accidente no habrá derecho a reclamar la indemnización por muerte
-IndemnizacionAccidente.lean,92,codigo-trabajo,37,sí,sí,1.0,369,369,sí,en los casos contemplados en los dos incisos anteriores el empleador podrá eximirse del pago de la indemnización proband
-IndemnizacionAccidente.lean,128,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
-IndemnizacionAccidente.lean,129,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
-IndemnizacionAccidente.lean,153,codigo-trabajo,15,sí,sí,1.0,370,370,sí,la indemnización consistirá en una cantidad igual al sueldo o salario total de cuatro años
-IndemnizacionAccidente.lean,158,codigo-trabajo,24,sí,sí,1.0,370,370,sí,o en una renta vitalicia equivalente a un sesenta y seis por ciento de la última renta o remuneración mensual percibida
-IndemnizacionAccidente.lean,177,codigo-trabajo,31,sí,sí,1.0,371,371,sí,si el trabajador accidentado tuviere a su cargo y cuidado tres o más hijos menores o tres o más hijas solteras se pagará
-IndemnizacionAccidente.lean,179,codigo-trabajo,18,sí,sí,1.0,371,371,sí,se tomará el tanto por ciento que corresponda entre el máximo y el mínimo fijados en el cuadro
-IndemnizacionAccidente.lean,187,codigo-trabajo,19,sí,sí,1.0,371,371,sí,los porcentajes fijados en el antedicho cuadro se computarán sobre el importe del sueldo o salario de cuatro años
-IndemnizacionAccidente.lean,210,codigo-trabajo,23,sí,sí,1.0,373,373,sí,la indemnización por incapacidad temporal será del setenta y cinco por ciento de la remuneración que tuvo el trabajador
-IndemnizacionAccidente.lean,216,codigo-trabajo,7,sí,sí,1.0,373,373,sí,no excederá del plazo de un año
-IndemnizacionAccidente.lean,231,codigo-trabajo,16,sí,sí,1.0,373,373,sí,debiendo ser entregada por semanas o mensualidades vencidas según se trate de obrero o de empleado
-IndemnizacionAccidente.lean,235,codigo-trabajo,47,sí,sí,1.0,373,373,sí,si a los seis meses de iniciada una incapacidad no estuviere el trabajador en aptitud de volver a sus labores él o su em
-IndemnizacionAccidente.lean,243,codigo-trabajo,7,sí,sí,1.0,373,373,sí,estos exámenes pueden repetirse cada tres meses
-IndemnizacionAccidente.lean,251,codigo-trabajo,50,sí,sí,1.0,374,374,sí,si el accidente se produjere en la persona de un trabajador llamado a ejecutar un trabajo ocasional que por su índole de
-IndemnizacionAccidente.lean,259,codigo-trabajo,25,sí,sí,1.0,385,385,sí,la disminución no podrá ser en caso alguno mayor del treinta por ciento sin perjuicio de lo dispuesto en el artículo 374
-IndemnizacionAccidente.lean,261,codigo-trabajo,19,sí,sí,1.0,385,385,sí,siendo concurrentes las aludidas circunstancias la rebaja no excederá del cincuenta por ciento del monto de la indemniza
-IndemnizacionAccidente.lean,296,codigo-trabajo,33,sí,sí,1.0,375,375,sí,declarada una disminución permanente parcial para el trabajo si ésta aumentare puede ser revisada dentro del plazo de un
-IndemnizacionAccidente.lean,307,codigo-trabajo,60,sí,sí,1.0,376,376,sí,la enfermedad debe ser de las catalogadas en el artículo 363 de este código para la clase de trabajo realizado por la ví
-IndemnizacionAccidente.lean,316,codigo-trabajo,35,sí,sí,1.0,376,376,sí,los empleadores que ocuparon a la víctima en el trabajo o trabajos a que se debió la enfermedad estarán obligados a paga
-IndemnizacionAccidente.lean,357,codigo-trabajo,35,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,el varón mayor de dieciocho años a no ser que por incapacidad total y permanente para el trabajo y que por carecer de bi
-IndemnizacionAccidente.lean,359,codigo-trabajo,19,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,toda persona que pasa de sesenta años se entenderá incapacitada para el trabajo en los términos del numeral anterior
-IndemnizacionAccidente.lean,367,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las descendientes casadas a la fecha del fallecimiento de la víctima
-IndemnizacionAccidente.lean,372,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la viuda que por su culpa hubiere estado separada de su marido durante los tres últimos años por lo menos a la fecha de
-IndemnizacionAccidente.lean,377,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la madre que hubiere abandonado a su hijo en la infancia
-IndemnizacionAccidente.lean,381,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las hermanas casadas así como las solteras que no hubieren vivido a cargo del trabajador cuando menos el año anterior a
-IndemnizacionAccidente.lean,388,codigo-trabajo,9,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,los nietos que subsistieren a expensas de su padre
-IndemnizacionAccidente.lean,392,codigo-trabajo,6,sí,sí,1.0,378,378,sí,no tendrán derecho a la indemnización
-IndemnizacionAccidente.lean,417,codigo-trabajo,37,sí,sí,1.0,382,382,sí,el empleador podrá otorgar pensiones vitalicias en vez de las indemnizaciones establecidas en el inciso primero del artí
-IndemnizacionAccidente.lean,424,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales pensiones serán equivalentes al cuarenta por ciento de la última remuneración percibida por el trabajador
-IndemnizacionAccidente.lean,429,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
-IndemnizacionAccidente.lean,446,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
-IndemnizacionAccidente.lean,456,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
+IndemnizacionAccidente.lean,43,codigo-trabajo,5,sí,no,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,padres menores de quince años
+IndemnizacionAccidente.lean,44,codigo-trabajo,8,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,la atribución señalada en el artículo que precede
+IndemnizacionAccidente.lean,59,codigo-trabajo,43,sí,sí,1.0,369,369,sí,si el accidente causa la muerte del trabajador y ésta se produce dentro de los ciento ochenta días siguientes al acciden
+IndemnizacionAccidente.lean,77,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si la muerte debida al accidente sobreviene después de los ciento ochenta días contados desde la fecha del accidente el
+IndemnizacionAccidente.lean,80,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si por consecuencia del accidente el trabajador falleciere después de los trescientos sesenta y cinco días pero antes de
+IndemnizacionAccidente.lean,84,codigo-trabajo,19,sí,sí,1.0,369,369,sí,si la víctima falleciere después de dos años del accidente no habrá derecho a reclamar la indemnización por muerte
+IndemnizacionAccidente.lean,94,codigo-trabajo,37,sí,sí,1.0,369,369,sí,en los casos contemplados en los dos incisos anteriores el empleador podrá eximirse del pago de la indemnización proband
+IndemnizacionAccidente.lean,131,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
+IndemnizacionAccidente.lean,132,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
+IndemnizacionAccidente.lean,157,codigo-trabajo,15,sí,sí,1.0,370,370,sí,la indemnización consistirá en una cantidad igual al sueldo o salario total de cuatro años
+IndemnizacionAccidente.lean,162,codigo-trabajo,24,sí,sí,1.0,370,370,sí,o en una renta vitalicia equivalente a un sesenta y seis por ciento de la última renta o remuneración mensual percibida
+IndemnizacionAccidente.lean,181,codigo-trabajo,31,sí,sí,1.0,371,371,sí,si el trabajador accidentado tuviere a su cargo y cuidado tres o más hijos menores o tres o más hijas solteras se pagará
+IndemnizacionAccidente.lean,183,codigo-trabajo,18,sí,sí,1.0,371,371,sí,se tomará el tanto por ciento que corresponda entre el máximo y el mínimo fijados en el cuadro
+IndemnizacionAccidente.lean,191,codigo-trabajo,19,sí,sí,1.0,371,371,sí,los porcentajes fijados en el antedicho cuadro se computarán sobre el importe del sueldo o salario de cuatro años
+IndemnizacionAccidente.lean,214,codigo-trabajo,23,sí,sí,1.0,373,373,sí,la indemnización por incapacidad temporal será del setenta y cinco por ciento de la remuneración que tuvo el trabajador
+IndemnizacionAccidente.lean,220,codigo-trabajo,7,sí,sí,1.0,373,373,sí,no excederá del plazo de un año
+IndemnizacionAccidente.lean,235,codigo-trabajo,16,sí,sí,1.0,373,373,sí,debiendo ser entregada por semanas o mensualidades vencidas según se trate de obrero o de empleado
+IndemnizacionAccidente.lean,239,codigo-trabajo,47,sí,sí,1.0,373,373,sí,si a los seis meses de iniciada una incapacidad no estuviere el trabajador en aptitud de volver a sus labores él o su em
+IndemnizacionAccidente.lean,247,codigo-trabajo,7,sí,sí,1.0,373,373,sí,estos exámenes pueden repetirse cada tres meses
+IndemnizacionAccidente.lean,255,codigo-trabajo,50,sí,sí,1.0,374,374,sí,si el accidente se produjere en la persona de un trabajador llamado a ejecutar un trabajo ocasional que por su índole de
+IndemnizacionAccidente.lean,263,codigo-trabajo,25,sí,sí,1.0,385,385,sí,la disminución no podrá ser en caso alguno mayor del treinta por ciento sin perjuicio de lo dispuesto en el artículo 374
+IndemnizacionAccidente.lean,265,codigo-trabajo,19,sí,sí,1.0,385,385,sí,siendo concurrentes las aludidas circunstancias la rebaja no excederá del cincuenta por ciento del monto de la indemniza
+IndemnizacionAccidente.lean,300,codigo-trabajo,33,sí,sí,1.0,375,375,sí,declarada una disminución permanente parcial para el trabajo si ésta aumentare puede ser revisada dentro del plazo de un
+IndemnizacionAccidente.lean,311,codigo-trabajo,60,sí,sí,1.0,376,376,sí,la enfermedad debe ser de las catalogadas en el artículo 363 de este código para la clase de trabajo realizado por la ví
+IndemnizacionAccidente.lean,320,codigo-trabajo,35,sí,sí,1.0,376,376,sí,los empleadores que ocuparon a la víctima en el trabajo o trabajos a que se debió la enfermedad estarán obligados a paga
+IndemnizacionAccidente.lean,361,codigo-trabajo,35,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,el varón mayor de dieciocho años a no ser que por incapacidad total y permanente para el trabajo y que por carecer de bi
+IndemnizacionAccidente.lean,363,codigo-trabajo,19,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,toda persona que pasa de sesenta años se entenderá incapacitada para el trabajo en los términos del numeral anterior
+IndemnizacionAccidente.lean,373,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las descendientes casadas a la fecha del fallecimiento de la víctima
+IndemnizacionAccidente.lean,378,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la viuda que por su culpa hubiere estado separada de su marido durante los tres últimos años por lo menos a la fecha de
+IndemnizacionAccidente.lean,383,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la madre que hubiere abandonado a su hijo en la infancia
+IndemnizacionAccidente.lean,387,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las hermanas casadas así como las solteras que no hubieren vivido a cargo del trabajador cuando menos el año anterior a
+IndemnizacionAccidente.lean,394,codigo-trabajo,9,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,los nietos que subsistieren a expensas de su padre
+IndemnizacionAccidente.lean,398,codigo-trabajo,6,sí,sí,1.0,378,378,sí,no tendrán derecho a la indemnización
+IndemnizacionAccidente.lean,433,codigo-trabajo,37,sí,sí,1.0,382,382,sí,el empleador podrá otorgar pensiones vitalicias en vez de las indemnizaciones establecidas en el inciso primero del artí
+IndemnizacionAccidente.lean,440,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales pensiones serán equivalentes al cuarenta por ciento de la última remuneración percibida por el trabajador
+IndemnizacionAccidente.lean,445,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
+IndemnizacionAccidente.lean,462,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
+IndemnizacionAccidente.lean,472,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
 IndemnizacionRiesgos.lean,34,codigo-trabajo,22,sí,sí,1.0,401,401,sí,lo que se deba por concepto de indemnizaciones según este título se tendrá como crédito privilegiado con preferencia aun
 IndemnizacionRiesgos.lean,57,codigo-trabajo,20,sí,sí,1.0,402,402,sí,dentro del plazo que se le conceda el que no podrá exceder de sesenta días ni ser menor de treinta
 IndemnizacionRiesgos.lean,67,codigo-trabajo,9,sí,sí,1.0,402,402,sí,se recargarán las indemnizaciones en un cincuenta por ciento
