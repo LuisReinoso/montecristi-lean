@@ -201,3 +201,14 @@ import LeyesEcuador.CodigoMonetario.ComfSanciones
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios
+import LeyesEcuador.LeySeguridadSocial.LssMoraYCertificados
+import LeyesEcuador.LeySeguridadSocial.LssPrestacionesYTransicion
+import LeyesEcuador.CodigoDemocracia.CdJuntasYEscrutinio
+import LeyesEcuador.CodigoDemocracia.CdFinanciamientoYContencioso
+import LeyesEcuador.CodigoTributario.CTribReforma2026
+import LeyesEcuador.COGEP.COGEPCitacionPruebaYEjecucion
+import LeyesEcuador.COOTAD.CootadAutoridades
+import LeyesEcuador.COOTAD.CootadCompetenciasFinanzas
+import LeyesEcuador.COOTAD.CootadGestionTesoreria
+import LeyesEcuador.COOTAD.CootadBienes
+import LeyesEcuador.COOTAD.CootadSuelo

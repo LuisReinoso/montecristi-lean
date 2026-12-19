@@ -11,8 +11,8 @@ caducidad y prescripción. Los términos se cuentan en días hábiles y el
 modelo los recibe ya contados (I-903).
 
 El Art. 48, literal m, pide dos calificaciones de insuficiente seguidas para
-destituir; el Art. 80 destituye con una. El modelo calcula las dos reglas y
-prueba que no coinciden (I-910).
+destituir; el Art. 80 destituye con una. El modelo calcula las dos reglas,
+prueba que no coinciden y aplica la menos rigurosa (I-910).
 -/
 
 namespace LeyesEcuador.LOSEP
@@ -276,6 +276,25 @@ theorem insuficiente_art80_vs_art48 (b : Bool) :
 theorem dos_insuficientes_coinciden (b : Bool) :
     efectoDeLaEvaluacion .insuficiente b = .destituir ∧
       causalDeDestitucion ⟨0, 0, 2, false⟩ = true := ⟨rfl, rfl⟩
+
+/-- La regla que se aplica es la menos rigurosa, la del Art. 48, literal m: la
+calificación de insuficiente destituye solo por segunda vez consecutiva. Lo manda
+el Art. 76, numeral 5, de la Constitución cuando dos normas sancionan distinto un
+mismo hecho (I-910). -/
+def destitucionPorInsuficiente (insuficientesSeguidos : Nat) : Bool :=
+  causalDeDestitucion ⟨0, 0, insuficientesSeguidos, false⟩
+
+/-- Una sola calificación de insuficiente no destituye; dos seguidas sí. -/
+theorem insuficiente_una_vez_no_destituye :
+    destitucionPorInsuficiente 1 = false ∧ destitucionPorInsuficiente 2 = true :=
+  ⟨rfl, rfl⟩
+
+/-- La regla aplicada nunca destituye cuando el Art. 80 no lo haría: con
+alguna calificación de insuficiente, el Art. 80 ya destituye. -/
+theorem aplicada_no_mas_rigurosa (n : Nat) (h : destitucionPorInsuficiente n = true) :
+    1 ≤ n := by
+  match n, h with
+  | n + 1, _ => omega
 
 /-! ## Arts. 90 a 92: plazos para reclamar y sancionar -/
 

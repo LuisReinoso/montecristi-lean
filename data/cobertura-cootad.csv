@@ -1,10 +1,10 @@
 articulo,estado,archivo,nota
 1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-2,pendiente,,
-3,pendiente,,
+2,sin_regla,,"enumera los objetivos del Código, sin cifra ni plazo"
+3,sin_regla,,"define los principios de unidad, solidaridad, subsidiariedad y los demás, sin regla computable"
 4,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 5,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-6,pendiente,,
+6,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 7,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 8,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 9,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -27,25 +27,25 @@ articulo,estado,archivo,nota
 26,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 27,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 28,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-29,pendiente,,
+29,sin_regla,,nombra las tres funciones de cada GAD
 30,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 31,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 32,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 33,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-34,pendiente,,
+34,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 35,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 36,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 37,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 38,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-39,pendiente,,
+39,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 40,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 41,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 42,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 43,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 44,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-45,pendiente,,
-46,pendiente,,
-47,pendiente,,
+45,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+46,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+47,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 48,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 49,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 50,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -59,17 +59,17 @@ articulo,estado,archivo,nota
 58,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 59,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 60,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-61,pendiente,,
-62,pendiente,,
+61,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+62,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 63,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 64,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 65,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 66,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-67,pendiente,,
+67,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 68,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 69,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 70,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-71,pendiente,,
+71,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 72,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 73,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 74,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
@@ -90,9 +90,9 @@ articulo,estado,archivo,nota
 89,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 90,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 91,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-92,pendiente,,
+92,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 93,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-94,pendiente,,
+94,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 95,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 96,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 97,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -113,18 +113,18 @@ articulo,estado,archivo,nota
 112,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 113,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 114,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-115,pendiente,,
-116,pendiente,,
-117,pendiente,,
-118,pendiente,,
-119,pendiente,,
+115,sin_regla,,define las competencias concurrentes y remite su ejercicio al modelo de gestión de cada sector
+116,sin_regla,,"define las facultades de rectoría, planificación, regulación, control y gestión"
+117,sin_regla,,crea el Consejo Nacional de Competencias como persona jurídica; su reglamento interno lo organiza
+118,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
+119,sin_regla,,enumera las funciones del Consejo Nacional de Competencias
 120,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-121,pendiente,,
+121,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 122,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-123,pendiente,,
+123,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 124,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 125,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-126,pendiente,,
+126,sin_regla,,"permite la gestión concurrente de competencias exclusivas mediante convenio, sin cifra ni plazo"
 127,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 128,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 129,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -135,9 +135,9 @@ articulo,estado,archivo,nota
 134,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 135,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 136,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-137,pendiente,,
+137,sin_regla,,asigna a los municipios el agua potable y el saneamiento; las tarifas diferenciadas no tienen fórmula en el Código
 138,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-139,pendiente,,
+139,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 140,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 140.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 141,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -153,39 +153,39 @@ articulo,estado,archivo,nota
 151,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 152,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 153,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-154,pendiente,,
+154,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 155,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 156,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-157,pendiente,,
-158,pendiente,,
-159,pendiente,,
+157,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
+158,sin_regla,,procedimiento de intervención sin plazos propios; el cronograma lo fija la resolución del Consejo
+159,sin_regla,,"describe la intervención como temporal y excepcional, sin regla computable"
 160,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 161,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 162,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 163,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 164,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 165,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-166,pendiente,,
-167,pendiente,,
-168,pendiente,,
-169,pendiente,,
+166,sin_regla,,"exige que toda norma que cree una obligación indique su fuente de financiamiento, sin cifra"
+167,sin_regla,,manda manejar los depósitos en subcuentas del Banco Central y prohíbe invertir en el exterior sin ley
+168,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
+169,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 170,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 171,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 172,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 173,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 174,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 175,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-176,pendiente,,
+176,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 177,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 178,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 179,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-180,pendiente,,
+180,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 181,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-182,pendiente,,
+182,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 183,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 184,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 185,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-186,pendiente,,
+186,formalizado,LeyesEcuador/COOTAD/CootadCompetenciasFinanzas.lean,
 187,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 188,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 189,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -286,15 +286,15 @@ articulo,estado,archivo,nota
 277,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 278,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 279,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-280,pendiente,,
+280,sin_regla,,"permite convenios de cogestión de obras y lista su contenido, sin cifra ni plazo"
 281,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-282,pendiente,,
+282,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 283,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 284,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-285,pendiente,,
+285,sin_regla,,define mancomunidades y consorcios; el financiamiento estatal depende de la aprobación del gobierno central
 286,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-287,pendiente,,
-288,pendiente,,
+287,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+288,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 289,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 290,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 291,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -310,7 +310,7 @@ articulo,estado,archivo,nota
 301,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 302,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 303,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-304,pendiente,,
+304,sin_regla,,manda conformar un sistema de participación ciudadana y enumera sus fines
 305,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 306,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 307,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -319,7 +319,7 @@ articulo,estado,archivo,nota
 310,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 311,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 312,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-313,pendiente,,
+313,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 314,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 315,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 316,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -347,15 +347,15 @@ articulo,estado,archivo,nota
 338,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 339,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 340,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-341,pendiente,,
-342,pendiente,,
+341,sin_regla,,enumera las atribuciones de control interno de la máxima autoridad financiera
+342,sin_regla,,asigna la recaudación a la unidad financiera y separa caja y contabilidad
 343,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 344,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-345,pendiente,,
-346,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
+345,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+346,sin_regla,,obliga al tesorero a recibir pagos totales o parciales; el registro lo fija un reglamento
+347,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+348,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+349,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 350,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
 351,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
 352,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
@@ -368,7 +368,7 @@ articulo,estado,archivo,nota
 359,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 360,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 361,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-361.1,pendiente,,
+361.1,sin_regla,,define el gobierno para resultados; la certificación la dan los entes asociativos con su propia metodología
 362,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 363,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 364,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
@@ -427,32 +427,32 @@ articulo,estado,archivo,nota
 417,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 418,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 419,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-420,pendiente,,
+420,sin_regla,,las obras comunes son bienes mancomunados; su disolución la rige el convenio
 421,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 422,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-423,pendiente,,
-424,pendiente,,
+423,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+424,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
 425,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 426,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-427,pendiente,,
+427,sin_regla,,remite las sanciones por daño a los bienes a la normativa de cada GAD
 428,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 429,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 430,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 431,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 432,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 433,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-434,pendiente,,
+434,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
 434.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 435,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-436,pendiente,,
-437,pendiente,,
+436,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+437,sin_regla,,"los casos de venta dependen de una valoración del provecho del bien, sin cifra"
 438,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 439,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 440,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 441,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-442,pendiente,,
-443,pendiente,,
-444,pendiente,,
+442,sin_regla,,"la venta de muebles exige un certificado de la unidad responsable, sin cifra ni plazo"
+443,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+444,sin_regla,,excluye de la subasta los artículos hechos para la venta; el precio se fija con criterios técnicos
 445,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 446,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 447,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -460,7 +460,7 @@ articulo,estado,archivo,nota
 449,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 450,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 451,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
-452,pendiente,,
+452,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
 453,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 454,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 455,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
@@ -468,9 +468,9 @@ articulo,estado,archivo,nota
 457,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 458,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 459,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
-460,pendiente,,
-461,pendiente,,
-462,pendiente,,
+460,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+461,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+462,sin_regla,,"prohíbe a autoridades y servidores contratar sobre bienes del GAD, con nulidad absoluta"
 463,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 464,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 465,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -479,30 +479,30 @@ articulo,estado,archivo,nota
 467,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
 468,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
 469,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
-470,pendiente,,
+470,sin_regla,,exige infraestructura y vías en los fraccionamientos; las sanciones las fija cada ordenanza
 471,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-472,pendiente,,
+472,sin_regla,,la superficie mínima de los predios la fija el plan de ordenamiento territorial
 473,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-474,pendiente,,
-475,pendiente,,
-476,pendiente,,
+474,sin_regla,,la compensación de lotes en una reestructuración no tiene fórmula; la cesión es por valor comercial
+475,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
+476,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 477,derogado,,"derogado por la Disposición Derogatoria Décimo Primera de la ley del R.O.-S. 166, 21-I-2014"
 478,derogado,,"derogado por la Disposición Derogatoria Décimo Primera de la ley del R.O.-S. 166, 21-I-2014"
-479,pendiente,,
-480,pendiente,,
-481,pendiente,,
-481.1,pendiente,,
-482,pendiente,,
+479,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
+480,sin_regla,,"prohíbe revocar autorizaciones con obras en curso, salvo emergencia, sin cifra ni plazo"
+481,sin_regla,,"define lotes, fajas y excedentes municipales; el error técnico aceptable lo fija la ordenanza"
+481.1,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
+482,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 482.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-483,pendiente,,
-484,pendiente,,
-485,pendiente,,
-486,pendiente,,
+483,sin_regla,,define la integración de lotes por resolución del órgano legislativo
+484,sin_regla,,hace obligatoria la integración de oficio para todos los titulares
+485,sin_regla,,somete el lote integrado de varios titulares a propiedad horizontal según ordenanza
+486,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 487,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
-488,pendiente,,
+488,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 489,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-490,pendiente,,
-491,pendiente,,
+490,sin_regla,,clasifica los impuestos municipales en exclusivos o de coparticipación y generales o particulares
+491,sin_regla,,enumera los impuestos municipales; sus tarifas están en otros artículos
 492,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 493,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 494,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
@@ -598,7 +598,7 @@ articulo,estado,archivo,nota
 563,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 564,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 565,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-566,pendiente,,
+566,sin_regla,,"la tasa debe guardar relación con el costo de producción, sin un tope numérico; el monto lo fija la ordenanza"
 567,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 568,sin_regla,,"lista de servicios con tasa, sin cifra"
 569,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -626,8 +626,8 @@ articulo,estado,archivo,nota
 591,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 592,sin_regla,,remite a la ordenanza
 593,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
-594,pendiente,,
+594,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 595,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-596,pendiente,,
+596,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 597,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-598,pendiente,,
+598,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,

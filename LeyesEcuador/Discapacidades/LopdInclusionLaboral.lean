@@ -245,6 +245,21 @@ theorem supera_la_del_codigo (m r : Nat) (dias : Nat) (h : r ≤ m) :
     18 * m + CodigoTrabajo.indemnizacionDespido r dias
   omega
 
+/-- El Art. 195.3 del Código del Trabajo remite, para el despido injustificado
+de una persona con discapacidad, a la Ley Orgánica de Discapacidades de 2012,
+que la disposición derogatoria primera de esta ley dejó sin efecto. El proyecto
+lee esa remisión hacia el Art. 56 de esta ley (I-1617). -/
+def indemnizacionRemisionArt195_3 (mejorRemuneracion remuneracion : Centavos)
+    (diasDeServicio : Nat) : Centavos :=
+  indemnizacionPorDespidoInjustificado mejorRemuneracion remuneracion diasDeServicio
+
+/-- Con esa lectura, la persona con discapacidad despedida sin causa recibe al
+menos seis meses más que por el despido discriminatorio del Art. 195.3. -/
+theorem remision_195_3_supera_discriminacion (m r : Nat) (dias : Nat) (h : r ≤ m) :
+    CodigoTrabajo.indemnizacionPorDiscriminacion r dias + 6 * r ≤
+      indemnizacionRemisionArt195_3 m r dias :=
+  supera_la_del_codigo m r dias h
+
 /-- Con US$ 482 de remuneración, que también fue la mejor, y cuatro años de
 servicio: dieciocho meses más cuatro, US$ 10.604. -/
 example : indemnizacionPorDespidoInjustificado (usd 482) (usd 482) (4 * 365) = usd 10604 := by

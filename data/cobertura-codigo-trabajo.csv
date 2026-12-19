@@ -225,7 +225,7 @@ innumerado-tras-156-5,sin_regla,,derecho a conocer los resultados y a su confide
 195,formalizado,LeyesEcuador/CodigoTrabajo/Indemnizaciones.lean,"rebaja del uno por ciento por día de retardo, sin tope; I-121"
 195.1,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,"despido ineficaz de embarazadas, lactantes y dirigentes; conforme al Art. 332 de la Constitución"
 195.2,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,acción dentro de 30 días
-195.3,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,recargo del 10 % y un año de remuneración más la indemnización general
+195.3,formalizado,LeyesEcuador/CodigoTrabajo/DespidoIneficaz.lean,recargo del 10 % y un año de remuneración más la indemnización general; la remisión a la ley de discapacidades derogada se lee hacia el Art. 56 de la LOPD (I-1617)
 196,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,un mes por cada año completo posterior al primero; I-122
 197,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,tiempo de servicio al separarse y volver
 198,formalizado,LeyesEcuador/CodigoTrabajo/FondoReserva.lean,el cambio de empleador no interrumpe el tiempo

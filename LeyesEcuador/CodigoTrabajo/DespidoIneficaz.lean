@@ -14,7 +14,8 @@ Art. 332 de la Constitución.
 Un año tiene 365 días (I-02) y el recargo del 10 % se redondea hacia abajo
 (I-01). El Art. 195.3 manda además indemnizar "de conformidad a lo estipulado
 en la Ley Orgánica de Discapacidades" el despido injustificado de una persona
-con discapacidad: esa ley no se formaliza, y su cálculo queda fuera.
+con discapacidad. Esa ley se derogó en 2025: la remisión se lee hacia el Art. 56
+de la Ley Orgánica de las Personas con Discapacidad, en `LopdInclusionLaboral.lean` (I-1617).
 -/
 
 namespace LeyesEcuador.CodigoTrabajo

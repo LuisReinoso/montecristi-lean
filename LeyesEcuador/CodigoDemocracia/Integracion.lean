@@ -114,19 +114,19 @@ circunscripciones".
 
 Número de circunscripciones en que se parte una que elige `n`. Con trece no
 aplica ningún tramo: el primero acaba en doce y el segundo empieza después de
-trece. El modelo devuelve `none` en ese caso (I-1001). -/
+trece. El modelo le aplica el tramo inferior, dos circunscripciones, como al
+valor límite de los Arts. 152 y 156 (I-1001). -/
 def subdivisiones (n : Nat) : Option Nat :=
   if n < 8 then some 1
-  else if n ≤ 12 then some 2
-  else if n = 13 then none
+  else if n ≤ 13 then some 2
   else if n ≤ 18 then some 3
   else some 4
 
-/-- Trece representantes no caen en ningún tramo. -/
-theorem trece_sin_tramo : subdivisiones 13 = none := rfl
+/-- Trece representantes, que no caen en ningún tramo, se parten en dos. -/
+theorem trece_en_dos : subdivisiones 13 = some 2 := rfl
 
-/-- Fuera del trece, siempre hay una respuesta, y nunca más de cuatro partes. -/
-theorem subdivisiones_definidas (n : Nat) (h : n ≠ 13) :
+/-- Siempre hay una respuesta, y nunca más de cuatro partes. -/
+theorem subdivisiones_definidas (n : Nat) :
     ∃ k, subdivisiones n = some k ∧ 1 ≤ k ∧ k ≤ 4 := by
   unfold subdivisiones
   repeat' split
@@ -183,10 +183,9 @@ habitantes, veintiún representantes; y, 4. Con más de tres millones de
 habitantes, veinte y cinco representantes."
 
 Con un millón exacto no aplica ningún numeral ("menos de" y "más de"); el
-modelo devuelve `none` (I-1002). -/
+modelo le aplica el numeral inferior, quince representantes (I-1002). -/
 def representantesMetropolitanos (habitantes : Nat) : Option Nat :=
-  if habitantes < 1000000 then some 15
-  else if habitantes = 1000000 then none
+  if habitantes ≤ 1000000 then some 15
   else if habitantes ≤ 2000000 then some 19
   else if habitantes ≤ 3000000 then some 21
   else some 25
@@ -195,11 +194,10 @@ def representantesMetropolitanos (habitantes : Nat) : Option Nat :=
 veintiún representantes. -/
 example : representantesMetropolitanos quito2022 = some 21 := by decide
 
-theorem un_millon_sin_numeral : representantesMetropolitanos 1000000 = none := rfl
+theorem un_millon_quince : representantesMetropolitanos 1000000 = some 15 := rfl
 
-/-- Fuera del millón exacto, más habitantes nunca dan menos representantes. -/
-theorem metropolitanos_monotono {a b : Nat} (hab : a ≤ b) (ha : a ≠ 1000000)
-    (hb : b ≠ 1000000) :
+/-- Más habitantes nunca dan menos representantes. -/
+theorem metropolitanos_monotono {a b : Nat} (hab : a ≤ b) :
     ((representantesMetropolitanos a).getD 0) ≤ (representantesMetropolitanos b).getD 0 := by
   unfold representantesMetropolitanos
   repeat' split

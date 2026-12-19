@@ -5,12 +5,12 @@ articulo,estado,archivo,nota
 4,sin_regla,,principio o declaración general; sin regla computable
 5,sin_regla,,principio o declaración general; sin regla computable
 6,sin_regla,,principio o declaración general; sin regla computable
-7,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+7,sin_regla,,"facultad reglamentaria del Presidente y resoluciones y circulares de las administraciones; las fichas e instructivos no crean obligaciones (texto del R.O.-9S. 392, 19-X-2026)"
 8,sin_regla,,principio o declaración general; sin regla computable
 9,sin_regla,,organización y facultades de la administración; sin plazo ni monto
 10,sin_regla,,principio o declaración general; sin regla computable
-11,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
-11.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+11,formalizado,LeyesEcuador/CodigoTributario/CTribReforma2026.lean,vigencia: tributos anuales desde el 1 de enero siguiente y de períodos menores desde el mes siguiente (texto del R.O.-9S. 392)
+11.1,sin_regla,,los actos normativos y administrativos no alteran el sentido ni el alcance de la ley (texto del R.O.-9S. 392)
 12,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,"días hábiles, meses y años, prórroga al día hábil siguiente (I-401, I-402)"
 13,sin_regla,,principio o declaración general; sin regla computable
 14,sin_regla,,principio o declaración general; sin regla computable
@@ -21,7 +21,7 @@ articulo,estado,archivo,nota
 19,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,exigibilidad a falta de fecha legal (I-403)
 20,sin_regla,,las estipulaciones con terceros no modifican la obligación; sin plazo ni monto
 21,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,"interés por mora con la tasa del BCE como dato y 1,3 veces tras determinación (I-404)"
-22,pendiente,,"Lexis trae el texto de la Ley Orgánica de Integridad Pública (2025), declarada inconstitucional por la forma (R.O. Edición Constitucional 96, 3-X-2025); no está claro qué texto rige"
+22,pendiente,,"interés del 50 % de la tasa activa puesto por la Ley Orgánica de Integridad Pública, declarada inconstitucional por la forma (R.O. Edición Constitucional 96, 3-X-2025); falta saber si rige el texto anterior"
 23,sin_regla,,definición
 24,sin_regla,,definición
 25,sin_regla,,definición
@@ -30,7 +30,7 @@ articulo,estado,archivo,nota
 28,formalizado,LeyesEcuador/CodigoTributario/Responsables.lean,"años cubiertos, tope en el valor del negocio y cese al año de comunicar (I-412)"
 29,sin_regla,,responsables y solidaridad; sin plazo ni monto
 30,sin_regla,,responsables y solidaridad; sin plazo ni monto
-30.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+30.1,sin_regla,,derechos del contribuyente; el numeral 16 (R.O.-9S. 392) exige legalidad y prohíbe aplicar con retroactividad criterios más gravosos
 30.2,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
 30.3,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
 30.4,sin_regla,,criterios de aplicación para la administración; sin plazo ni monto
@@ -87,7 +87,7 @@ innumerado-tras-56-1,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTribu
 59,sin_regla,,domicilio tributario; sin plazo ni monto
 60,sin_regla,,domicilio tributario; sin plazo ni monto
 61,sin_regla,,domicilio tributario; sin plazo ni monto
-62,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+62,sin_regla,,domicilio especial; el último inciso (R.O.-9S. 392) permite señalar un canal específico de notificaciones
 63,sin_regla,,domicilio tributario; sin plazo ni monto
 64,sin_regla,,organización y facultades de la administración; sin plazo ni monto
 65,sin_regla,,organización y facultades de la administración; sin plazo ni monto
@@ -119,7 +119,7 @@ innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios
 89,sin_regla,,sistemas de determinación; sin plazo ni monto
 90,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,recargo del 20 % sobre el principal determinado
 91,sin_regla,,sistemas de determinación; sin plazo ni monto
-91.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+91.1,sin_regla,,"determinación posterior en registros o catastros dentro de la caducidad, por una sola vez por rubro (R.O.-9S. 392); sin cifra"
 92,sin_regla,,sistemas de determinación; sin plazo ni monto
 93,sin_regla,,definición
 94,formalizado,LeyesEcuador/CodigoTributario/Caducidad.lean,"cuatro, seis y un año (I-406)"
@@ -136,7 +136,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 104,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,aceptación tácita con el plazo del Art. 132 como dato
 105,sin_regla,,definición
 106,sin_regla,,formas de notificación; sin plazo ni monto
-107,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+107,sin_regla,,formas de notificación; el párrafo final (R.O.-9S. 392) obliga a usar primero el medio señalado por el contribuyente
 108,sin_regla,,formas de notificación; sin plazo ni monto
 109,sin_regla,,formas de notificación; sin plazo ni monto
 110,sin_regla,,formas de notificación; sin plazo ni monto
@@ -144,7 +144,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 112,sin_regla,,formas de notificación; sin plazo ni monto
 113,sin_regla,,formas de notificación; sin plazo ni monto
 114,sin_regla,,formas de notificación; sin plazo ni monto
-114.1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+114.1,sin_regla,,notificación electrónica por buzón y correo señalado; el innumerado agregado (R.O.-9S. 392) le da los efectos de las demás
 115,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,veinte días para reclamar y 48 horas para remitir; el R.O.-9S. 392 (19-X-2026) reformó otra parte
 116,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,mínimo de ocho o treinta días para legitimar la personería
 117,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,procurador común desde tres reclamantes
@@ -153,7 +153,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 120,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,diez días para aclarar o completar el reclamo
 121,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
 122,sin_regla,,definición
-123,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+123,pendiente,,pago en exceso: 120 días para devolver y 20 días hábiles para reclamar (R.O.-9S. 392); el consolidado de Lexis aún dice seis meses y no hay copia con capa de texto para citar las cifras
 124,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
 125,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
 126,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,cinco días para enviar informes
@@ -161,8 +161,8 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 128,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
 129,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,prueba de hasta treinta días
 130,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,audiencia hasta veinte días antes del vencimiento
-131,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
-132,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+131,sin_regla,,determinación complementaria que suspende el trámite y el plazo del reclamo (R.O.-9S. 392); sin plazo propio
+132,formalizado,LeyesEcuador/CodigoTributario/CTribReforma2026.lean,"120 días hábiles para resolver reclamos, suspensión por pedido hasta 90 días y 30 días en aduanas (texto del R.O.-9S. 392)"
 133,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
 134,sin_regla,,requisitos y trámite del reclamo; sin plazo ni monto
 135,sin_regla,,"consultas: legitimación, requisitos y efectos; sin plazo ni monto"
@@ -173,11 +173,11 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 140,sin_regla,,clases y efectos de los recursos; sin plazo ni monto
 141,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,queja: tres días de traslado y cinco para resolver
 142,sin_regla,,clases y efectos de los recursos; sin plazo ni monto
-143,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+143,sin_regla,,"causales del recurso de revisión (R.O.-9S. 392); los 10 días para completar están en el innumerado agregado, que el ledger no tiene"
 144,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,sumario de cinco a veinte días
-145,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+145,pendiente,,"improcedencia de la revisión: un año, treinta días y cinco años (R.O.-9S. 392); el consolidado de Lexis aún dice tres años y no hay copia con capa de texto para citar las cifras"
 146,derogado,,"Eliminado por la ley del R.O.-9S. 392, 19-X-2026"
-147,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+147,pendiente,,180 días para resolver la revisión (R.O.-9S. 392); el consolidado de Lexis trae otro texto y no hay copia con capa de texto para citar la cifra
 148,sin_regla,,clases y efectos de los recursos; sin plazo ni monto
 149,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 150,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
@@ -193,7 +193,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 160,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 161,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,veinte días para pagar o dimitir bienes
 162,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
-163,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+163,sin_regla,,citación del auto de pago por las formas de notificación del Código (R.O.-9S. 392); sin plazo
 164,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 165,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 166,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
@@ -244,7 +244,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 211,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 212,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 213,derogado,,"Derogado por la ley del R.O.-S. 587, 29-XI-2021"
-214,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+214,formalizado,LeyesEcuador/CodigoTributario/CTribReforma2026.lean,veinte días hábiles para excepcionar ante el juzgador o el ejecutor (texto del R.O.-9S. 392)
 215,derogado,,"Derogado por la ley del R.O.-S. 587, 29-XI-2021"
 216,sin_regla,,"títulos de crédito y coactiva: emisión, requisitos y trámite sin plazo ni monto"
 217,sin_regla,,jurisdicción contencioso tributaria: concepto y competencia; sin plazo ni monto
@@ -339,7 +339,7 @@ innumerado-tras-94-1,sin_regla,,prohibición a autoridades y familiares de tener
 306,sin_regla,,procedimiento contencioso sin plazo ni monto
 307,sin_regla,,procedimiento contencioso sin plazo ni monto
 308,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,reembolso en sesenta días desde la ejecutoria
-309,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+309,sin_regla,,remite la casación al COGEP en vez de la Ley de Casación (R.O.-9S. 392)
 310,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
 311,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
 312,sin_regla,,"infracciones: ámbito, irretroactividad, conocimiento de la ley y juzgamiento; sin plazo ni monto"
@@ -388,10 +388,10 @@ innumerado-tras-330-1,derogado,,"Derogado por la disposición derogatoria décim
 346,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 347,derogado,,"Lexis lo marca derogado (Fe de Erratas, R.O. 126, 17-X-2005)"
 348,sin_regla,,definición
-349,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+349,pendiente,,multa por contravención del 6 % de una remuneración básica a tres remuneraciones (R.O.-9S. 392); el consolidado de Lexis aún trae los montos en dólares y no hay copia con capa de texto para citar las cifras
 350,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 351,sin_regla,,definición
-innumerado-tras-351-1,pendiente,,"Reformado por la ley del R.O.-9S. 392, 19-X-2026; el consolidado de Lexis aún no lo recoge"
+innumerado-tras-351-1,pendiente,,multa por falta reglamentaria del 6 % de una remuneración básica a dos remuneraciones (R.O.-9S. 392); el consolidado de Lexis aún trae los montos en dólares y no hay copia con capa de texto para citar las cifras
 352,sin_regla,,el pago de la multa no exime de cumplir el deber omitido
 353,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 354,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
