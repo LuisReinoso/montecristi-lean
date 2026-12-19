@@ -204,3 +204,4 @@ import LeyesEcuador.Discapacidades.LopdBeneficios
 import LeyesEcuador.COOTAD.CootadAutoridades
 import LeyesEcuador.COOTAD.CootadCompetenciasFinanzas
 import LeyesEcuador.COOTAD.CootadGestionTesoreria
+import LeyesEcuador.COOTAD.CootadBienes

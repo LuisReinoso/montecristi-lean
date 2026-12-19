@@ -427,32 +427,32 @@ articulo,estado,archivo,nota
 417,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 418,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 419,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-420,pendiente,,
+420,sin_regla,,las obras comunes son bienes mancomunados; su disolución la rige el convenio
 421,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 422,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-423,pendiente,,
-424,pendiente,,
+423,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+424,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
 425,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 426,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-427,pendiente,,
+427,sin_regla,,remite las sanciones por daño a los bienes a la normativa de cada GAD
 428,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 429,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 430,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 431,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 432,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 433,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-434,pendiente,,
+434,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
 434.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 435,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-436,pendiente,,
-437,pendiente,,
+436,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+437,sin_regla,,"los casos de venta dependen de una valoración del provecho del bien, sin cifra"
 438,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 439,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 440,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 441,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-442,pendiente,,
-443,pendiente,,
-444,pendiente,,
+442,sin_regla,,"la venta de muebles exige un certificado de la unidad responsable, sin cifra ni plazo"
+443,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+444,sin_regla,,excluye de la subasta los artículos hechos para la venta; el precio se fija con criterios técnicos
 445,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 446,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 447,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -460,7 +460,7 @@ articulo,estado,archivo,nota
 449,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 450,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 451,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
-452,pendiente,,
+452,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
 453,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 454,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
 455,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
@@ -468,9 +468,9 @@ articulo,estado,archivo,nota
 457,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 458,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 459,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
-460,pendiente,,
-461,pendiente,,
-462,pendiente,,
+460,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+461,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
+462,sin_regla,,"prohíbe a autoridades y servidores contratar sobre bienes del GAD, con nulidad absoluta"
 463,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 464,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 465,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -479,7 +479,7 @@ articulo,estado,archivo,nota
 467,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
 468,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
 469,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
-470,pendiente,,
+470,sin_regla,,exige infraestructura y vías en los fraccionamientos; las sanciones las fija cada ordenanza
 471,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 472,pendiente,,
 473,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
