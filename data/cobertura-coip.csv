@@ -85,40 +85,40 @@ articulo,estado,archivo,nota
 77.1,sin_regla,,definición o principio de la parte general sin cifra
 78,sin_regla,,definición o principio de la parte general sin cifra
 78.1,sin_regla,,definición o principio de la parte general sin cifra
-79,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-80,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-81,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-82,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-83,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-84,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-85,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-86,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-87,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-88,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-89,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-90,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-91,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-92,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-93,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-94,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-95,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-96,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-97,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-98,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-99,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-100,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-101,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-102,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-103,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-104,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-105,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-106,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-107,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-108,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-109,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-110,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-111,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-112,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+79,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,genocidio: 26 a 30 años
+80,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,etnocidio: 16 a 19 años
+81,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,exterminio: 26 a 30 años
+82,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,esclavitud: 22 a 26 años
+83,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,deportación o traslado forzoso: 22 a 26 años
+84,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,desaparición forzada: 22 a 26 años
+85,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,ejecución extrajudicial: 22 a 26 años
+86,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,persecución: 26 a 30 años
+87,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,apartheid: 26 a 30 años
+88,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,agresión: 26 a 30 años
+89,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,lesa humanidad: 26 a 30 años
+90,sin_regla,,la persona jurídica responsable de la Sección Primera se extingue; sanción sin cifra
+91,sin_regla,,define la trata y las formas de explotación; la pena está en el Art. 92
+92,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,trata: 16 a 30 años en cuatro escalones
+93,sin_regla,,no punibilidad de la víctima de trata; regla de exclusión sin cifra
+94,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,persona jurídica por trata: multa de 100 a 1000 salarios básicos y extinción
+95,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,extracción de órganos: 7 a 26 años según el caso; inhabilitación del profesional de la salud
+96,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,tráfico de órganos: 13 a 16 años
+97,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,publicidad de tráfico de órganos: 7 a 10 años
+98,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,trasplante sin autorización: 3 a 5 o 5 a 7 años
+99,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,turismo para tráfico de órganos: 7 a 10 años
+100,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,explotación sexual: 13 a 16 o 16 a 19 años
+101,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,prostitución forzada: 13 a 16 años
+102,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,turismo sexual: 7 a 10 o 10 a 13 años
+103,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,pornografía infantil: 13 a 26 años en tres escalones
+104,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,comercialización de pornografía infantil: 10 a 13 años
+105,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,trabajos forzados: 10 a 13 años; menores de 15 años o de 18 en trabajo peligroso
+106,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,matrimonio servil: 10 a 13 años
+107,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,adopción ilegal: 10 a 13 años
+108,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,mendicidad: 10 a 13 años
+109,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,persona jurídica por explotación: multa de 10 a 1000 salarios básicos y extinción
+110,sin_regla,,"disposiciones comunes de trata y explotación: penas no privativas facultativas, suspensión de la patria potestad, sin atenuante del Art. 45.2"
+111,sin_regla,,lista de personas protegidas por el derecho internacional humanitario
+112,sin_regla,,lista de bienes protegidos por el derecho internacional humanitario
 113,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 114,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 115,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
