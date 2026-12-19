@@ -360,7 +360,7 @@ una reforma publicada después del 11-II-2022; en la Asamblea hay proyectos de r
 Reformas que Lexis anota en los artículos:
 
 - **R.O. 356, 14-IX-2006** (Ley 54). Agrega los ocho artículos innumerados sobre tabaco después del
-  Art. 59. La Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011), en su
+  Art. 59. La Ley Orgánica para la Regulación y Control del Tabaco (R.O. 497, 22-VII-2011), en su
   Disposición Derogatoria Primera, deroga la Ley 54. Lexis conserva el texto de los innumerados con
   esa nota (I-1301).
 - **R.O.-S. 555, 13-X-2011** (Ley Orgánica de Regulación y Control del Poder de Mercado). Deroga
@@ -375,7 +375,22 @@ Reformas que Lexis anota en los artículos:
   Financiero Nacional y Evitar Cobros Indebidos y Servicios No Solicitados. Reforma los Arts. 2, 7,
   47, 49 y 55; sustituye los Arts. 41, 45 y 70; agrega el Art. 6.1.
 
-Ninguna de estas ediciones se bajó del Registro Oficial; las citas se apoyan solo en el consolidado.
+El 19-XII-2026 se bajaron del sitio del Registro Oficial dos de estas ediciones
+(`data/ediciones.csv`):
+
+- **R.O. 497, 22-VII-2011** (`lodc-derogatoria-2011-07-22-ro497.pdf`). El sitio la lista como
+  edición ordinaria, no como suplemento. Su Disposición Derogatoria Primera dice: "Derógase la Ley
+  Orgánica Reformatoria de la Ley Orgánica de Defensa del Consumidor (Ley No. 54), publicada en el
+  Registro Oficial No. 356 de 14 de septiembre de 2006". Confirma la derogación de los innumerados
+  tras el Art. 59.
+- **R.O.-S. 1, 11-II-2022** (`lodc-reforma-2022-02-11-s1.pdf`). El texto de la ley está en imagen
+  (páginas 4 a 22) y se leyó con OCR. Su Disposición Reformatoria Primera tiene nueve numerales:
+  reforma el Art. 2 (derecho de devolución, cambio o suspensión), agrega el numeral 5 del Art. 7 y
+  el Art. 6.1, sustituye los Arts. 41 y 45, agrega incisos a los Arts. 47 y 49, agrega los
+  numerales 9 a 13 del Art. 55 y sustituye el texto del Art. 70. Coincide con lo que anota Lexis.
+  El texto del Art. 70 coincide con el consolidado.
+
+Las demás ediciones no se bajaron; esas citas se apoyan solo en el consolidado.
 ## Código Tributario
 
 Codificación 2005-009, R.O.-S. 38, 14-VI-2005.
@@ -505,8 +520,15 @@ Codificación 2004-026, R.O.-S. 463, 17-XI-2004 (texto base en `data/raw/registr
 
 El SRI publica copias consolidadas en su biblioteca
 (<https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/12c884d5-c8d9-4171-becc-1513b990b87a/LEY_DE_REGIMEN_TRIBUTARIO_INTERNO_LRTI.pdf>),
-pero el sitio no respondió desde el entorno de trabajo el 12-XII-2026. Se usó la copia de la ESPOL,
-guardada como `data/raw/comparacion/lrti-ediciones-legales-espol-2026.pdf`.
+pero el sitio no respondió desde el entorno de trabajo el 12-XII-2026 ni el 19-XII-2026 (sin
+respuesta en 60 segundos, también la portada). Se usó la copia de la ESPOL, guardada como
+`data/raw/comparacion/lrti-ediciones-legales-espol-2026.pdf`.
+
+El 19-XII-2026 se buscó una copia de Lexis o de otro sitio del Estado con la reforma del 19-X-2026
+(Ley Orgánica Reformatoria al Código Tributario, R.O.-9S. 392). Lexis solo publica la noticia de la
+reforma; gob.ec tiene la ficha de la ley sin el archivo, y las otras copias de la ESPOL son
+anteriores (la más reciente con otra fecha llega al R.O. 236, 4-III-2026). No se encontró una copia
+igual de vigente y oficial, y la fuente no cambió.
 
 Notas:
 
@@ -572,5 +594,15 @@ La sentencia 4-23-IN/26 de la Corte Constitucional (27-VIII-2026) trata la const
 discapacidad en la cédula (Art. 110). No se revisó su texto; el Art. 110 no se formaliza.
 
 En el R.O.-4S. 73, el Art. 82 remite a los bienes "del 1 al 8 del artículo 99" y el Art. 93 al
-"artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 corrige el Art. 93 a
-95; su corrección del Art. 82 está en una página sin capa de texto y no se confirmó.
+"artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 (16-VII-2025,
+Secretaría General de la Asamblea) está en imagen, en la página 16 del PDF; se leyó con OCR el
+19-XII-2026. Dice que el penúltimo inciso del Art. 82 "debe decir" "del 1 al 8 del artículo 96" y
+que el numeral 1 del Art. 93 debe decir "artículo 95". Las dos correcciones coinciden con el
+consolidado. Las dos ediciones están en `data/ediciones.csv` (`lopd.pdf` y
+`lopd-fe-de-erratas-2025-07-21-s85.pdf`).
+
+El 19-XII-2026 se buscó otra vez una copia de Lexis en un sitio del Estado (Consejo Nacional para
+la Igualdad de Discapacidades, gob.ec, Ministerio del Trabajo). Lexis solo publica la noticia de la
+ley, gob.ec tiene la ficha sin el archivo y el Ministerio del Trabajo todavía publica la ley de
+2012. No se encontró; la fuente sigue siendo la copia de la ESPOL, que coincide con el Registro
+Oficial más su fe de erratas en los dos artículos corregidos.
