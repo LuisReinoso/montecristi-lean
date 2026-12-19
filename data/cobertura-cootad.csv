@@ -286,15 +286,15 @@ articulo,estado,archivo,nota
 277,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 278,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 279,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-280,pendiente,,
+280,sin_regla,,"permite convenios de cogestión de obras y lista su contenido, sin cifra ni plazo"
 281,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-282,pendiente,,
+282,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 283,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 284,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-285,pendiente,,
+285,sin_regla,,define mancomunidades y consorcios; el financiamiento estatal depende de la aprobación del gobierno central
 286,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-287,pendiente,,
-288,pendiente,,
+287,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+288,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 289,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 290,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 291,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -310,7 +310,7 @@ articulo,estado,archivo,nota
 301,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 302,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 303,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-304,pendiente,,
+304,sin_regla,,manda conformar un sistema de participación ciudadana y enumera sus fines
 305,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 306,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 307,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -319,7 +319,7 @@ articulo,estado,archivo,nota
 310,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 311,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 312,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-313,pendiente,,
+313,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 314,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 315,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 316,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -347,15 +347,15 @@ articulo,estado,archivo,nota
 338,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 339,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 340,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-341,pendiente,,
-342,pendiente,,
+341,sin_regla,,enumera las atribuciones de control interno de la máxima autoridad financiera
+342,sin_regla,,asigna la recaudación a la unidad financiera y separa caja y contabilidad
 343,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 344,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-345,pendiente,,
-346,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
+345,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+346,sin_regla,,obliga al tesorero a recibir pagos totales o parciales; el registro lo fija un reglamento
+347,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+348,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
+349,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 350,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
 351,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
 352,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
@@ -368,7 +368,7 @@ articulo,estado,archivo,nota
 359,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 360,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 361,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-361.1,pendiente,,
+361.1,sin_regla,,define el gobierno para resultados; la certificación la dan los entes asociativos con su propia metodología
 362,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 363,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 364,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
