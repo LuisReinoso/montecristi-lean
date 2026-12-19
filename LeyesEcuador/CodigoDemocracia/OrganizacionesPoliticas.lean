@@ -248,6 +248,12 @@ theorem liquidador_numeral_5_en_conflicto :
       liquidadorPorElConsejoArt3271.contains 5 = false ∧
       liquidadorPorElConsejoArt327.erase 5 = liquidadorPorElConsejoArt3271 := by decide
 
+/-- La lista que se aplica es la del Art. 327, sustituido en 2025 (R.O.-S. 88,
+24-VII-2025), posterior al Art. 327.1 de 2020 (I-1010). -/
+def liquidadorPorElConsejo : List Nat := liquidadorPorElConsejoArt327
+
+theorem alianza_liquidada_por_el_consejo : liquidadorPorElConsejo.contains 5 = true := by decide
+
 /-! ## Arts. 338, 341 y 349: vida interna -/
 
 /-- Art. 338: los afiliados o adherentes "con el apoyo del diez por ciento del

@@ -10,8 +10,8 @@ se exigen a sus miembros, a los directores y a los comisionados.
 
 Las edades mínimas de los Arts. 29 ("mayor de cuarenta") y 37 ("mayor de
 treinta") fueron declaradas inconstitucionales por la Corte Constitucional
-(Res. 11, R.O.-S. 504, 20-V-2015) y no se formalizan. La lectura del quórum es
-I-820 en `docs/interpretaciones.md`.
+(Res. 11, R.O.-S. 504, 20-V-2015) y no se formalizan. El modelo aplica el quórum del Art. 28
+(I-820 en `docs/interpretaciones.md`).
 -/
 
 namespace LeyesEcuador.LeySeguridadSocial
@@ -48,6 +48,12 @@ theorem art_28_3_mas_estricto {p : Nat} (h : instalaSegunArt28_3 p = true) :
     instalaSegunArt28 p = true := by
   simp only [instalaSegunArt28_3, instalaSegunArt28, decide_eq_true_eq] at *
   omega
+
+/-- La regla que se aplica es la del Art. 28: dos de los tres vocales. Leído
+solo, el Art. 28.3 dejaría al Consejo sin sesión con una ausencia (I-820). -/
+def instalaSesionDelConsejo (presentes : Nat) : Bool := instalaSegunArt28 presentes
+
+theorem sesion_con_una_ausencia : instalaSesionDelConsejo 2 = true := rfl
 
 /-! ## Períodos y reelección -/
 

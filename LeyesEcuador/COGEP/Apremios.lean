@@ -27,12 +27,30 @@ def terminoImpugnacionRetencion : Nat := 3
 
 /-- Art. 133: "Las providencias preventivas, si no se propone la demanda en lo principal,
 caducarán en el término de quince días de ordenadas o de que se hizo exigible la obligación. En
-este caso, la o el solicitante pagará los daños y perjuicios ocasionados." -/
+este caso, la o el solicitante pagará los daños y perjuicios ocasionados." `diaDeLaOrden` es el
+día en que empieza a correr el término: el de la orden o, si la obligación se hizo exigible
+después, el de la exigibilidad (`inicioDeLaCaducidad`, I-613). -/
 def providenciaCaduca (cal : Calendario) (diaDeLaOrden : Nat) (demandaPropuesta : Option Nat)
     (hoy : Nat) : Bool :=
   match demandaPropuesta with
   | some d => !enTermino cal 15 diaDeLaOrden d && !enTermino cal 15 diaDeLaOrden hoy
   | none => !enTermino cal 15 diaDeLaOrden hoy
+
+/-- Art. 133: el término corre "de ordenadas o de que se hizo exigible la obligación". Si la
+obligación se hace exigible después de la orden, corre desde la exigibilidad (I-613). -/
+def inicioDeLaCaducidad (orden exigible : Nat) : Nat := max orden exigible
+
+/-- El término nunca empieza antes de la orden ni antes de la exigibilidad. -/
+theorem inicio_no_antes (o e : Nat) :
+    o ≤ inicioDeLaCaducidad o e ∧ e ≤ inicioDeLaCaducidad o e := by
+  simp only [inicioDeLaCaducidad]
+  omega
+
+/-- Medida ordenada el lunes 0 por una deuda que vence el lunes 7: sin demanda, el término de
+quince días corre desde el día 7, y el día 22, que caduca contado desde la orden, sigue
+vigente. -/
+example : providenciaCaduca (semanaHabil []) (inicioDeLaCaducidad 0 7) none 22 = false := by
+  decide
 
 /-- Si la demanda se propone dentro de los quince días, la providencia no caduca. -/
 theorem demanda_a_tiempo_no_caduca (cal : Calendario) {o d h : Nat}

@@ -400,9 +400,32 @@ cambia el nombre a "Código Orgánico Tributario", sustituye o reforma los Arts.
 62, 91.1, 103, 107, 114.1, 115, 123, 131, 132, 143, 145, 147, 163, 214, 309, 349 y el primer
 innumerado tras el 351, agrega innumerados tras los Arts. 86, 114.1, 143, 147 y 305, elimina los
 Arts. 146 y 223 y deroga los Arts. 220 a 222, 228 y 280 a 285. El texto de la ley está en imágenes
-en la edición del Registro Oficial (Corte Constitucional); se leyó con OCR en español. En el
-ledger, los artículos reformados quedan pendientes y los derogados por esa ley, derogados. No se
+en la edición del Registro Oficial (Corte Constitucional); se leyó con OCR en español. No se
 pudo descartar otra reforma entre octubre de 2025 y octubre de 2026.
+
+Confirmación de la reforma de 2026 (14 a 19-XII-2026):
+
+- No se encontró una copia con capa de texto del articulado. La copia de la edición que publica
+  Lexis
+  (<https://strapi.lexis.com.ec/uploads/Registro_Oficial_Ano_ll_Noveno_Suplemento_No_392_del_19_de_octubre_de_2026_LEXIS_ECUADOR_478f68cb82.pdf>,
+  21 páginas) solo tiene texto en la portada y los oficios; la ley también está en imágenes. Se
+  leyó otra vez con OCR en español (Tesseract, 200 ppp). La lista de artículos de arriba coincide
+  con esta segunda lectura.
+- El consolidado de la LRTI de Ediciones Legales (`lrti-ediciones-legales-espol-2026.pdf`) sí tiene
+  capa de texto y recoge la Disposición Reformatoria Segunda de esta ley (Art. 55, numeral 11, y el
+  innumerado tras el Art. 105 de la LRTI). El texto de ese innumerado en el consolidado coincide
+  palabra por palabra con el OCR, salvo "deforma" por "de forma", que es un error del consolidado.
+  Esto respalda la calidad del OCR, pero no confirma el articulado del Código Tributario, que el
+  consolidado de la LRTI no trae.
+- Ninguna cita de los módulos Lean viene del OCR: todas están en el consolidado de Lexis de 2025.
+  No hubo errores de OCR que corregir.
+- Los Arts. 11, 132 y 214 se formalizan en `CTribReforma2026.lean` con los fragmentos que quedaron
+  iguales en el texto nuevo y en Lexis; lo nuevo se describe sin comillas. Los Arts. 123, 145, 147,
+  349 y el primer innumerado tras el 351 cambiaron cifras que el consolidado de Lexis no tiene y
+  quedan pendientes hasta contar con una copia citable. Los demás artículos reformados no tienen
+  regla computable y quedan `sin_regla` con su nota.
+- La misma ley reforma el COGEP (Disposición Reformatoria Primera: Arts. 306, numeral 5, 319, 320,
+  321 y 322); ver la sección del COGEP.
 
 Notas sobre artículos del consolidado:
 
@@ -463,8 +486,13 @@ Notas:
   para niñas, niños y adolescentes). La copia de Lexis es anterior y no lo trae. Las páginas de esa
   edición no tienen texto extraíble; se leyeron con OCR en español. Es la única reforma al COGEP
   de esa ley. El Art. 95 no se formaliza.
-- No se pudo descartar otra reforma entre octubre de 2025 y diciembre de 2026. En 2026 la
-  Asamblea tramitó proyectos de reforma al COGEP; no se encontró otro publicado.
+- **R.O.-9S. 392, 19-X-2026.** La Ley Orgánica Reformatoria al Código Tributario (Disposición
+  Reformatoria Primera) agrega al numeral 5 del Art. 306 un inciso: la acción del Art. 320,
+  numeral 2 se demanda en tres años desde la expedición o publicación del acto. También cambia
+  "acciones directas" por "otras acciones" en los Arts. 319 y 321, elimina el numeral 8 del Art. 320
+  y quita una salvedad del numeral 1 del Art. 322. La copia de Lexis del COGEP es anterior y no la
+  trae; la edición está en imágenes y se leyó con OCR (ver la sección del Código Tributario).
+- No se pudo descartar otra reforma entre octubre de 2025 y diciembre de 2026.
 - El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
   efecto de la citación sobre la prescripción (Arts. 64 y 358).
 ## Código de la Democracia

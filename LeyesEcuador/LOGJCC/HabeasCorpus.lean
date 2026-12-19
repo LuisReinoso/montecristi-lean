@@ -44,6 +44,17 @@ theorem ley_no_excarcela_despues (c : Constitucion.ClaseDelito) (d demora : Nat)
   simp only [excarcelacionPorCaducidad, Constitucion.prisionCaducada, decide_eq_true_eq] at *
   omega
 
+/-- La regla que se aplica es la del Art. 77, numeral 9, de la Constitución reformado en 2011,
+que prevalece sobre la ley (Arts. 424 y 425): el plazo se suspende por las demoras del procesado
+(I-1106). -/
+def excarcelacionAplicable (c : Constitucion.ClaseDelito) (diasPreso demora : Nat) : Bool :=
+  Constitucion.prisionCaducada c diasPreso demora
+
+/-- Sin demoras, la regla aplicable es la del Art. 43, numeral 8. -/
+theorem aplicable_sin_demoras (c : Constitucion.ClaseDelito) (d : Nat) :
+    excarcelacionAplicable c d 0 = excarcelacionPorCaducidad c d :=
+  (caducidad_igual_a_la_constitucion c d).symm
+
 /-- Art. 43, numeral 10: el derecho "A ser puesta a disposición del juez o tribunal competente
 inmediatamente y no más tarde de las veinticuatro horas siguientes a su detención." -/
 def puestaADisposicionATiempo (horasDesdeLaDetencion : Nat) : Bool :=
