@@ -247,6 +247,15 @@ Las citas se comparan con la copia de Ediciones Legales, la más reciente que se
 sitio del Estado. La copia de Lexis del SERCOP (2026) no respondió desde este entorno. La de la
 Presidencia no trae las reformas de 2024 a 2026.
 
+El 14-XII-2026 se buscó otra vez una copia de Lexis con las reformas de 2025 y 2026 en sitios de
+la Asamblea, la Función Judicial, la Corte Nacional, la Fiscalía, la Corte Constitucional y los
+ministerios. Solo el SERCOP publica copias de Lexis recientes (subidas en noviembre de 2025 y
+agosto de 2026, en `portal.compraspublicas.gob.ec/sercop/wp-content/uploads/`), y su portal cortó
+la conexión desde este entorno. Las demás copias en sitios del Estado (Ministerio de Defensa 2016,
+GAD de Pastaza) son anteriores a 2024. La copia de Ediciones Legales se queda: llega a la reforma del
+2-X-2026, más reciente que la copia de agosto de 2026 del SERCOP, y ya trae marcadas las
+disposiciones que anularon las sentencias 51-25-IN/25 y 52-25-IN/25.
+
 Notas sobre la copia:
 
 - Algunos encabezados no llevan guion ("Art. 19.Clasificación", "Art. 270.1. Obstrucción");
