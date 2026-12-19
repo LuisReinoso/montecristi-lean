@@ -12,7 +12,7 @@ articulo,estado,archivo,nota
 11,sin_regla,,"competencia, normas comunes: sin plazo, monto ni conteo que calcular"
 12,sin_regla,,"competencia, normas comunes: sin plazo, monto ni conteo que calcular"
 13,sin_regla,,el tiempo que no se computa para la caducidad no tiene cifra
-14,pendiente,,"tiene plazos, montos o conteos; sin formalizar; incluye el Art. 14A, que el ledger no separa"
+14,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,"tres días para contestar la inhibición y diez para resolver el conflicto; Art. 14A, tres y diez días entre órganos administrativos"
 15,sin_regla,,"competencia, normas comunes: sin plazo, monto ni conteo que calcular"
 16,sin_regla,,"acumulación: sin plazo, monto ni conteo que calcular"
 17,sin_regla,,"acumulación: sin plazo, monto ni conteo que calcular"
@@ -54,12 +54,12 @@ articulo,estado,archivo,nota
 53,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
 53.1,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
 54,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
-55,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+55,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,"tres boletas en días distintos y seguidos, también por correo electrónico"
 55.1,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
-56,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+56,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,tres publicaciones; tres mensajes radiales al día de seis a veintidós horas en tres fechas; veinte días antes del término para contestar
 57,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
 58,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
-59,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+59,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,"citación a tres dirigentes de la comunidad, con copias en su idioma"
 60,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
 61,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
 62,sin_regla,,"citación: sin plazo, monto ni conteo que calcular"
@@ -88,7 +88,7 @@ articulo,estado,archivo,nota
 84,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 85,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
 86,sin_regla,,"audiencia: sin plazo, monto ni conteo que calcular"
-87,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+87,sin_regla,,"inasistencia a la audiencia: abandono del actor y pérdida de la oportunidad del demandado; reconvocatoria por una sola vez, sin término"
 88,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 89,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 90,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
@@ -97,7 +97,7 @@ articulo,estado,archivo,nota
 93,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 94,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 95,sin_regla,,contenido de la sentencia; el R.O.-8S. 347 (14-VIII-2026) agregó un inciso que este texto vigente no trae
-96,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+96,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,expropiación total si el resto baja del 15 % por extensión o precio; el precio va al acreedor hasta su crédito
 97,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 98,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
 99,sin_regla,,"providencias judiciales: sin plazo, monto ni conteo que calcular"
@@ -106,7 +106,7 @@ articulo,estado,archivo,nota
 102,sin_regla,,"sentencias, laudos arbitrales y actas de mediación: sin plazo, monto ni conteo que calcular"
 103,sin_regla,,"sentencias, laudos arbitrales y actas de mediación: sin plazo, monto ni conteo que calcular"
 104,sin_regla,,"sentencias, laudos arbitrales y actas de mediación: sin plazo, monto ni conteo que calcular"
-105,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+105,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,"homologación: cinco días para oponerse, treinta para resolver y veinte para convocar audiencia"
 106,sin_regla,,"sentencias, laudos arbitrales y actas de mediación: sin plazo, monto ni conteo que calcular"
 107,sin_regla,,"nulidades: sin plazo, monto ni conteo que calcular"
 108,sin_regla,,"nulidades: sin plazo, monto ni conteo que calcular"
@@ -150,7 +150,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 145,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
 146,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 147,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
-148,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+148,sin_regla,,"la demanda se reforma hasta la contestación o, por hecho nuevo, hasta la audiencia preliminar; límite por actos, sin término en días"
 149,sin_regla,,"demanda: sin plazo, monto ni conteo que calcular"
 150,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 151,formalizado,LeyesEcuador/COGEP/Demanda.lean,
@@ -168,7 +168,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 163,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
 164,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
 165,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
-166,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+166,sin_regla,,"prueba nueva hasta antes de la convocatoria a la audiencia de juicio, si no se conocía o no se podía disponer de ella; sin término en días"
 167,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
 168,formalizado,LeyesEcuador/COGEP/Demanda.lean,
 169,sin_regla,,"prueba, reglas generales: sin plazo, monto ni conteo que calcular"
@@ -193,12 +193,12 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 188,sin_regla,,"declaración de parte y declaración de testigos: sin plazo, monto ni conteo que calcular"
 189,sin_regla,,"declaración de parte y declaración de testigos: sin plazo, monto ni conteo que calcular"
 190,sin_regla,,"declaración de parte y declaración de testigos: sin plazo, monto ni conteo que calcular"
-191,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+191,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,el testigo se notifica con tres días de anticipación
 192,sin_regla,,"declaración de parte y declaración de testigos: sin plazo, monto ni conteo que calcular"
 193,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
 194,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
 195,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
-196,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+196,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,treinta días para retirar los documentos antes de su destrucción
 197,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
 198,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
 199,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
@@ -206,7 +206,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 201,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
 202,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
 203,sin_regla,,"prueba documental, reglas generales: sin plazo, monto ni conteo que calcular"
-204,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+204,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,"prueba de gran volumen disponible quince, diez o cinco días antes de la audiencia"
 205,sin_regla,,"documentos públicos: sin plazo, monto ni conteo que calcular"
 206,sin_regla,,"documentos públicos: sin plazo, monto ni conteo que calcular"
 207,sin_regla,,"documentos públicos: sin plazo, monto ni conteo que calcular"
@@ -227,7 +227,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 222,sin_regla,,el término para reanudar la audiencia lo fija la o el juzgador
 223,sin_regla,,"perito: sin plazo, monto ni conteo que calcular"
 224,sin_regla,,"informe pericial: sin plazo, monto ni conteo que calcular"
-225,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+225,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,informe pericial notificado al menos diez días antes de la audiencia
 226,sin_regla,,"informe pericial: sin plazo, monto ni conteo que calcular"
 227,sin_regla,,"informe pericial: sin plazo, monto ni conteo que calcular"
 228,sin_regla,,"inspección judicial: sin plazo, monto ni conteo que calcular"
@@ -275,7 +275,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 270,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 271,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 272,formalizado,LeyesEcuador/COGEP/Recursos.lean,
-273,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+273,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,treinta días para remitir el proceso tras casar por norma procesal
 274,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 275,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 276,sin_regla,,"recurso de casación: sin plazo, monto ni conteo que calcular"
@@ -285,7 +285,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 280,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 281,formalizado,LeyesEcuador/COGEP/Recursos.lean,
 282,sin_regla,,"recurso de hecho: sin plazo, monto ni conteo que calcular"
-283,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+283,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,"admitido el recurso de hecho, traslado en el término del Art. 258"
 284,sin_regla,,"costas: sin plazo, monto ni conteo que calcular"
 285,sin_regla,,el monto de las costas lo fija el Consejo de la Judicatura
 286,sin_regla,,"costas: sin plazo, monto ni conteo que calcular"
@@ -308,7 +308,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 303,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
 304,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
 305,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
-306,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+306,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,"noventa días, sesenta días y plazos de tres y cinco años para demandar; inciso del numeral 5 agregado por el R.O.-9S. 392 (19-X-2026)"
 307,sin_regla,,remite al término que fija cada ley especial
 308,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
 309,sin_regla,,remite al término de contestación de este Código (Art. 291)
@@ -319,14 +319,14 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 314,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
 315,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
 316,sin_regla,,"contencioso tributario y administrativo, disposiciones comunes: sin plazo, monto ni conteo que calcular"
-317,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+317,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,consignación del 10 % para suspender la coactiva; treinta días de inactividad terminan las excepciones
 318,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
 319,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
 320,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
 321,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
 322,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
 323,sin_regla,,"procedimiento contencioso tributario: sin plazo, monto ni conteo que calcular"
-324,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+324,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,caución del 10 % rendida en veinticinco días para suspender el acto tributario
 325,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,
 326,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 327,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
@@ -334,7 +334,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 329,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 330,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
 331,sin_regla,,"procedimiento contencioso administrativo: sin plazo, monto ni conteo que calcular"
-332,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+332,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,pensión provisional obligatoria en el divorcio para hijos menores de veintiún años o con discapacidad
 333,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 334,sin_regla,,lista de procedimientos voluntarios; el numeral 5 está derogado
 335,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
@@ -355,7 +355,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 350,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
 351,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 352,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
-353,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+353,sin_regla,,lista cerrada de cinco excepciones en el procedimiento ejecutivo; sin cifra
 354,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
 355,sin_regla,,"procedimiento ejecutivo: sin plazo, monto ni conteo que calcular"
 356,formalizado,LeyesEcuador/COGEP/TiposDeProceso.lean,
@@ -373,7 +373,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 368,sin_regla,,el término para cumplir lo fija la o el juzgador
 369,sin_regla,,el término para deshacer lo fija la o el juzgador
 370,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular; incluye el Art. 370A, que el ledger no separa"
-371,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+371,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,cinco días para presentar los comprobantes de gastos antes de la liquidación
 372,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 373,formalizado,LeyesEcuador/COGEP/EjecucionYRemate.lean,
 374,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
@@ -385,7 +385,7 @@ innumerado-tras-133-1,sin_regla,,"providencias preventivas: sin plazo, monto ni 
 380,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 381,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 382,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
-383,pendiente,,"tiene plazos, montos o conteos; sin formalizar"
+383,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,diez días para impugnar las cuentas del depositario de la unidad productiva
 384,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 385,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
 386,sin_regla,,"ejecución de obligaciones de dar, hacer o no hacer: sin plazo, monto ni conteo que calcular"
