@@ -1,10 +1,10 @@
 articulo,estado,archivo,nota
 1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-2,pendiente,,
-3,pendiente,,
+2,sin_regla,,"enumera los objetivos del Código, sin cifra ni plazo"
+3,sin_regla,,"define los principios de unidad, solidaridad, subsidiariedad y los demás, sin regla computable"
 4,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 5,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-6,pendiente,,
+6,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 7,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 8,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 9,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -27,25 +27,25 @@ articulo,estado,archivo,nota
 26,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 27,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 28,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-29,pendiente,,
+29,sin_regla,,nombra las tres funciones de cada GAD
 30,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 31,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 32,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 33,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-34,pendiente,,
+34,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 35,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 36,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 37,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 38,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-39,pendiente,,
+39,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 40,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 41,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 42,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 43,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 44,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-45,pendiente,,
-46,pendiente,,
-47,pendiente,,
+45,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+46,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+47,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 48,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 49,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 50,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -59,17 +59,17 @@ articulo,estado,archivo,nota
 58,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 59,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 60,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-61,pendiente,,
-62,pendiente,,
+61,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+62,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 63,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 64,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 65,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 66,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-67,pendiente,,
+67,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 68,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 69,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 70,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-71,pendiente,,
+71,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 72,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 73,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 74,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
@@ -90,9 +90,9 @@ articulo,estado,archivo,nota
 89,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 90,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
 91,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-92,pendiente,,
+92,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 93,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-94,pendiente,,
+94,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 95,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 96,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 97,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
