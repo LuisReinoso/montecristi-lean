@@ -481,28 +481,28 @@ articulo,estado,archivo,nota
 469,derogado,,"derogado por la Disposición Derogatoria Primera de la LOOTUGS (R.O.-S. 790, 5-VII-2016)"
 470,sin_regla,,exige infraestructura y vías en los fraccionamientos; las sanciones las fija cada ordenanza
 471,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-472,pendiente,,
+472,sin_regla,,la superficie mínima de los predios la fija el plan de ordenamiento territorial
 473,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-474,pendiente,,
-475,pendiente,,
-476,pendiente,,
+474,sin_regla,,la compensación de lotes en una reestructuración no tiene fórmula; la cesión es por valor comercial
+475,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
+476,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 477,derogado,,"derogado por la Disposición Derogatoria Décimo Primera de la ley del R.O.-S. 166, 21-I-2014"
 478,derogado,,"derogado por la Disposición Derogatoria Décimo Primera de la ley del R.O.-S. 166, 21-I-2014"
-479,pendiente,,
-480,pendiente,,
-481,pendiente,,
-481.1,pendiente,,
-482,pendiente,,
+479,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
+480,sin_regla,,"prohíbe revocar autorizaciones con obras en curso, salvo emergencia, sin cifra ni plazo"
+481,sin_regla,,"define lotes, fajas y excedentes municipales; el error técnico aceptable lo fija la ordenanza"
+481.1,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
+482,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 482.1,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-483,pendiente,,
-484,pendiente,,
-485,pendiente,,
-486,pendiente,,
+483,sin_regla,,define la integración de lotes por resolución del órgano legislativo
+484,sin_regla,,hace obligatoria la integración de oficio para todos los titulares
+485,sin_regla,,somete el lote integrado de varios titulares a propiedad horizontal según ordenanza
+486,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 487,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
-488,pendiente,,
+488,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 489,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-490,pendiente,,
-491,pendiente,,
+490,sin_regla,,clasifica los impuestos municipales en exclusivos o de coparticipación y generales o particulares
+491,sin_regla,,enumera los impuestos municipales; sus tarifas están en otros artículos
 492,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 493,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 494,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
@@ -598,7 +598,7 @@ articulo,estado,archivo,nota
 563,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 564,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 565,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-566,pendiente,,
+566,sin_regla,,"la tasa debe guardar relación con el costo de producción, sin un tope numérico; el monto lo fija la ordenanza"
 567,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 568,sin_regla,,"lista de servicios con tasa, sin cifra"
 569,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
@@ -626,8 +626,8 @@ articulo,estado,archivo,nota
 591,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 592,sin_regla,,remite a la ordenanza
 593,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
-594,pendiente,,
+594,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 595,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-596,pendiente,,
+596,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 597,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-598,pendiente,,
+598,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,

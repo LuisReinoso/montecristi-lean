@@ -205,3 +205,4 @@ import LeyesEcuador.COOTAD.CootadAutoridades
 import LeyesEcuador.COOTAD.CootadCompetenciasFinanzas
 import LeyesEcuador.COOTAD.CootadGestionTesoreria
 import LeyesEcuador.COOTAD.CootadBienes
+import LeyesEcuador.COOTAD.CootadSuelo
