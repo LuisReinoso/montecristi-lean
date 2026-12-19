@@ -359,10 +359,12 @@ incapacidad total y permanente para el trabajo y que por carecer de bienes se
 halle en condiciones de no poder subsistir por sí mismo." Y: "Toda persona que
 pasa de sesenta años se entenderá incapacitada para el trabajo en los términos
 del numeral anterior." La incapacidad y la carencia de bienes son las de la
-fecha de la muerte (I-171). -/
+fecha de la muerte. Con la edad en años cumplidos, quien cumplió dieciocho ya
+es mayor de dieciocho y quien cumplió sesenta ya pasa de sesenta (I-171, que
+sigue a I-04). -/
 def numeral1 (a : Aspirante) : Bool :=
-  a.esVaron && decide (18 < a.edad)
-    && !((a.incapacitadoTotalYPermanente || decide (60 < a.edad)) && a.sinBienes)
+  a.esVaron && decide (18 ≤ a.edad)
+    && !((a.incapacitadoTotalYPermanente || decide (60 ≤ a.edad)) && a.sinBienes)
 
 /-- Numeral 2: "Las descendientes casadas a la fecha del fallecimiento de la
 víctima". -/
@@ -411,6 +413,16 @@ theorem hijo_y_hija_en_igualdad_de_condiciones :
 /-- Un varón mayor de sesenta años y sin bienes sí conserva el derecho. -/
 example : sinDerechoALaIndemnizacion
     { descendienteDeVeinte true with edad := 61, sinBienes := true } = false := by decide
+
+/-- Con dieciocho años cumplidos el varón sano ya queda sin derecho; con
+diecisiete lo conserva (I-171). -/
+example : sinDerechoALaIndemnizacion { descendienteDeVeinte true with edad := 18 } = true ∧
+    sinDerechoALaIndemnizacion { descendienteDeVeinte true with edad := 17 } = false := by
+  decide
+
+/-- Con sesenta años cumplidos y sin bienes se entiende incapacitado (I-171). -/
+example : sinDerechoALaIndemnizacion
+    { descendienteDeVeinte true with edad := 60, sinBienes := true } = false := by decide
 
 /-! ## Art. 382: pensiones vitalicias -/
 
