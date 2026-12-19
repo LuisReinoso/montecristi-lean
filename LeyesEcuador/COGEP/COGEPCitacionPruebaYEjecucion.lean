@@ -1,7 +1,8 @@
 import LeyesEcuador.COGEP.Recursos
+import LeyesEcuador.CodigoCivil.Personas
 
 /-!
-# Competencia, citación, homologación, prueba, contencioso y ejecución (COGEP, Arts. 14, 55, 56, 59, 96, 105, 191, 196, 204, 225, 273, 283, 306, 317, 324, 332, 371 y 383)
+# Competencia, citación, homologación, prueba, contencioso y ejecución (COGEP, Arts. 14, 55, 55.1, 56, 59, 68.1, 96, 105, 117, 175, 191, 196, 204, 225, 273, 283, 306, 317, 324, 332, 343, 344, 371, 380, 383, 385, 386, 392, 406 y 434)
 
 Autor: Daniel Sánchez
 
@@ -327,5 +328,153 @@ def terminoImpugnarCuentasDelDepositario : Nat := 10
 /-- Impugnación de las cuentas notificadas el día `notificacion`. -/
 def impugnacionDeCuentasOportuna (cal : Calendario) (notificacion acto : Nat) : Bool :=
   enTermino cal terminoImpugnarCuentasDelDepositario notificacion acto
+
+/-! ## Arts. 55.1, 68.1 y 117: domicilio electrónico, herederos y documentos físicos -/
+
+/-- Art. 55.1: a quien pactó un domicilio electrónico se lo cita por correo, y "La citación se
+realizará conforme las reglas de la citación telemática previstas a continuación del numeral 3 del
+tercer párrafo del artículo 55." -/
+def citacionEnDomicilioElectronicoValida (dias : List Nat) : Bool := citacionPorBoletasValida dias
+
+/-- Art. 68.1: "A los herederos conocidos se les notificará en persona o por una sola boleta. A los
+herederos desconocidos o de quienes no se puede determinar su residencia, mediante una sola
+publicación en la forma y con los efectos señalados en el artículo 56 de este Código." Boletas o
+publicaciones que hacen falta, sean los herederos conocidos o no. -/
+def avisosAHerederos : Nat := 1
+
+/-- Para los herederos basta una publicación; para citar a un demandado desconocido hacen falta
+tres (Art. 56). -/
+theorem herederos_una_publicacion :
+    publicacionesValidas (List.replicate avisosAHerederos 0) = false := by decide
+
+/-- Art. 117: los documentos que no se pueden digitalizar "deberán ser presentados físicamente en
+la unidad judicial a más tardar el día siguiente del envío de la petición electrónica." El día
+siguiente es el siguiente día hábil (I-623); vale también entregarlos el mismo día. -/
+def documentosFisicosATiempo (cal : Calendario) (envio entrega : Nat) : Bool :=
+  decide (entrega = envio) || enTermino cal 1 envio entrega
+
+/-- Petición enviada un viernes (día 4): los documentos pueden llegar el lunes (día 7), pero no el
+martes (día 8). -/
+example : documentosFisicosATiempo (semanaHabil []) 4 7 = true ∧
+    documentosFisicosATiempo (semanaHabil []) 4 8 = false := by decide
+
+/-! ## Art. 175: negativa a declarar -/
+
+/-- Parentesco con el declarante: grado de consanguinidad o de afinidad. -/
+inductive Parentesco where
+  | consanguinidad (grado : Nat)
+  | afinidad (grado : Nat)
+  | conyugeOConviviente
+  deriving Repr, DecidableEq
+
+/-- Art. 175, numeral 1: el declarante puede negarse a responder la pregunta que "Pueda acarrearle
+responsabilidad penal personal, a su cónyuge o conviviente en unión de hecho o a sus familiares
+comprendidos" "dentro del cuarto grado de consanguinidad o segundo de afinidad". `none` es la
+responsabilidad propia. -/
+def puedeNegarseAResponder : Option Parentesco → Bool
+  | none => true
+  | some .conyugeOConviviente => true
+  | some (.consanguinidad g) => decide (1 ≤ g) && decide (g ≤ 4)
+  | some (.afinidad g) => decide (1 ≤ g) && decide (g ≤ 2)
+
+/-- Un primo hermano (cuarto grado de consanguinidad) está protegido; un cuñado (segundo de
+afinidad) también; el concuñado o el hijo de un primo, no. -/
+example : puedeNegarseAResponder (some (.consanguinidad 4)) = true ∧
+    puedeNegarseAResponder (some (.afinidad 2)) = true ∧
+    puedeNegarseAResponder (some (.afinidad 3)) = false ∧
+    puedeNegarseAResponder (some (.consanguinidad 5)) = false := by decide
+
+/-! ## Arts. 343 y 344: inventario solemne -/
+
+/-- Art. 343: si un heredero está bajo tutela o curaduría, el inventario se forma "con asistencia
+de las personas que los representen, de la o del secretario del juzgado, de dos testigos y del
+perito." -/
+def testigosDelInventarioSolemne : Nat := 2
+
+/-- Art. 344: para eximir del inventario solemne los bienes exiguos de un menor, el juzgador
+"exigirá un apunte privado con las firmas del representante legal y de tres de los parientes más
+cercanos que sean mayores de edad." Edades de los parientes que firman. -/
+def apunteExoneraInventario (firmaElRepresentante : Bool) (edadesDeLosParientes : List Nat) : Bool :=
+  firmaElRepresentante &&
+    decide (3 ≤ (edadesDeLosParientes.filter CodigoCivil.esMayorDeEdad).length)
+
+example : apunteExoneraInventario true [40, 35, 18] = true ∧
+    apunteExoneraInventario true [40, 35, 17] = false := by decide
+
+/-! ## Arts. 380, 385 y 386: embargo -/
+
+/-- Art. 380: "Si el copartícipe rehusa del depósito dentro del tercer día de notificado, se
+notificará a otro de los copartícipes." Días hábiles (I-623). -/
+def terminoParaRehusarElDeposito : Nat := 3
+
+/-- Art. 380: en la cuota de un cónyuge en la sociedad conyugal, "el otro cónyuge, si es mayor de
+edad, se considerará depositario de dicha cuota y tendrá su administración." Si rehúsa o es menor,
+se hace cargo el depositario judicial. `true` si el cónyuge queda como depositario. -/
+def conyugeEsDepositario (edadDelConyuge : Nat) (rehusa : Bool) : Bool :=
+  CodigoCivil.esMayorDeEdad edadDelConyuge && !rehusa
+
+example : conyugeEsDepositario 30 false = true ∧ conyugeEsDepositario 17 false = false ∧
+    conyugeEsDepositario 30 true = false := by decide
+
+/-- Un embargo sobre un inmueble: si el acreedor es hipotecario y, si lo es, la fecha de
+inscripción de su hipoteca. -/
+structure EmbargoInmueble where
+  hipoteca : Option Nat
+  deriving Repr, DecidableEq
+
+/-- Art. 385: "si un bien raíz es embargado por una o un acreedor no hipotecario, y luego ocurre que
+una o un acreedor hipotecario obtiene, en otro proceso, la orden de embargo de tal inmueble, se
+cancelará el primer embargo y se efectuará el segundo." Y: "Lo mismo ocurrirá si el primer embargo
+se ha obtenido por una o un acreedor hipotecario y el segundo se pide por otro con hipoteca
+anterior." `true` si el segundo embargo desplaza al primero. -/
+def segundoEmbargoDesplaza (primero segundo : EmbargoInmueble) : Bool :=
+  match primero.hipoteca, segundo.hipoteca with
+  | none, some _ => true
+  | some h₁, some h₂ => decide (h₂ < h₁)
+  | _, none => false
+
+/-- Un acreedor sin hipoteca nunca desplaza un embargo anterior. -/
+theorem sin_hipoteca_no_desplaza (p : EmbargoInmueble) :
+    segundoEmbargoDesplaza p ⟨none⟩ = false := by
+  cases h : p.hipoteca <;> simp [segundoEmbargoDesplaza, h]
+
+example : segundoEmbargoDesplaza ⟨none⟩ ⟨some 2010⟩ = true ∧
+    segundoEmbargoDesplaza ⟨some 2015⟩ ⟨some 2010⟩ = true ∧
+    segundoEmbargoDesplaza ⟨some 2010⟩ ⟨some 2015⟩ = false := by decide
+
+/-- Origen de un embargo anterior sobre los mismos bienes. -/
+inductive EmbargoAnterior where
+  | alimentos
+  | otroNoLaboral
+  deriving Repr, DecidableEq
+
+/-- Art. 386: para ejecutar el acta o el fallo de un conflicto colectivo, si los bienes ya están
+embargados en un proceso no laboral, "excepto el de alimentos legales, se cancelará el embargo
+anterior y se efectuará el ordenado en el acta o en el fallo laboral". -/
+def embargoLaboralDesplaza : EmbargoAnterior → Bool
+  | .alimentos => false
+  | .otroNoLaboral => true
+
+/-! ## Arts. 392, 406 y 434: audiencia de ejecución, remate y síndico -/
+
+/-- Art. 392: frente a un tercero que ofrece comprar los bienes, "En todo caso la o el acreedor que
+ha vencido no podrá oponerse si el precio ofrecido es mayor al monto de la obligación." -/
+def acreedorPuedeOponerseALaVenta (precioOfrecido obligacion : Nat) : Bool :=
+  decide (precioOfrecido ≤ obligacion)
+
+example : acreedorPuedeOponerseALaVenta 10001 10000 = false ∧
+    acreedorPuedeOponerseALaVenta 10000 10000 = true := by decide
+
+/-- Art. 406: el remate es nulo "Si se verifica en día distinto del que sea señalado por la o el
+juzgador." o "Si no se ha publicitado el remate en la forma ordenada por la o el juzgador." -/
+def remateNulo (diaSenalado diaDelRemate : Nat) (publicitadoComoSeOrdeno : Bool) : Bool :=
+  decide (diaDelRemate ≠ diaSenalado) || !publicitadoComoSeOrdeno
+
+example : remateNulo 10 10 true = false ∧ remateNulo 10 11 true = true ∧
+    remateNulo 10 10 false = true := by decide
+
+/-- Art. 434: "Una vez notificado su nombramiento tendrá veinticuatro horas para aceptarlo o
+excusarse." -/
+def horasParaAceptarLaSindicatura : Nat := 24
 
 end LeyesEcuador.COGEP
