@@ -1,6 +1,6 @@
 articulo,estado,archivo,nota
 1,sin_regla,,principios rectores; definiciones sin regla computable
-1.1,pendiente,,
+1.1,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,publicación en los primeros 30 días; acceso a la contabilidad
 2,sin_regla,,lista de sujetos obligados a afiliarse
 3,formalizado,LeyesEcuador/LeySeguridadSocial/Cobertura.lean,
 4,sin_regla,,lista de recursos del seguro
@@ -10,12 +10,12 @@ articulo,estado,archivo,nota
 8,sin_regla,,declaración general o remisión; sin regla computable
 9,sin_regla,,declaración general o remisión; sin regla computable
 10,formalizado,LeyesEcuador/LeySeguridadSocial/Cobertura.lean,
-11,pendiente,,
+11,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,sueldo de aportación no menor al básico que corresponda; salario digno no gravado
 12,sin_regla,,declaración general o remisión; sin regla computable
-13,pendiente,,
-14,pendiente,,
+13,sin_regla,,la base presuntiva la fija el IESS cada año para cada categoría; dato
+14,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,exenciones de los numerales 1 a 5 hasta el 20 % de la retribución gravada
 15,formalizado,LeyesEcuador/LeySeguridadSocial/SeguroCampesino.lean,solo el inciso cuarto (aporte campesino del 2 al 3 %)
-15.1,pendiente,,
+15.1,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,suma de períodos y fórmula más favorable
 16,sin_regla,,organización y competencias del IESS; sin regla computable
 17,sin_regla,,organización y competencias del IESS; sin regla computable
 18,sin_regla,,organización y competencias del IESS; sin regla computable
@@ -65,9 +65,9 @@ articulo,estado,archivo,nota
 59,sin_regla,,proceso presupuestario o financiero del IESS; sin regla computable
 60,sin_regla,,proceso presupuestario o financiero del IESS; sin regla computable
 61,sin_regla,,proceso presupuestario o financiero del IESS; sin regla computable
-62,pendiente,,
-innumerado-tras-62-1,pendiente,,
-innumerado-tras-62-2,pendiente,,
+62,sin_regla,,definición de las inversiones privativas del IESS
+innumerado-tras-62-1,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,plazos de 25 y 15 años; vence con tres cuotas impagas; un solo crédito
+innumerado-tras-62-2,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,exención de impuestos salvo los seccionales
 63,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 64,sin_regla,,inversiones y bienes del IESS; sin regla computable
 65,sin_regla,,inversiones y bienes del IESS; sin regla computable
@@ -85,27 +85,27 @@ innumerado-tras-62-2,pendiente,,
 77,sin_regla,,obligaciones de recaudación y responsabilidad; sin cifra
 78,derogado,,"Derogado por la disposición derogatoria décima de la ley del R.O.-S. 180, 10-II-2014"
 79,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
-80,pendiente,,
+80,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,"multa: aportes personales, patronales y fondos de reserva"
 81,sin_regla,,órgano que declara la afiliación fraudulenta
-82,pendiente,,
-83,pendiente,,
-84,pendiente,,
-85,pendiente,,
-86,pendiente,,
-87,pendiente,,
-88,pendiente,,
+82,sin_regla,,retención de créditos del IESS y del BIESS en la nómina; sin plazo ni cifra
+83,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,descuento en el pago siguiente o subsiguiente
+84,sin_regla,,facultad de la Dirección Provincial de recibir planillas parciales; sin cifra
+85,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,48 horas; recargo de la tasa interbancaria más cinco puntos
+86,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,sin pago ni devolución de garantía al contratista sin certificado
+87,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,certificado previo al pago de planillas
+88,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,"certificado en 15 días, válido 30"
 89,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
-90,pendiente,,
-91,pendiente,,
-92,pendiente,,
-93,pendiente,,
+90,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,el bloqueo cesa solo con convenio garantizado
+91,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,coactiva con dos o más dividendos impagos
+92,sin_regla,,órganos que autorizan convenios según una cuantía que fija el reglamento
+93,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,garantía financiera igual a la obligación con intereses y recargos
 94,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 95,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 96,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
-97,pendiente,,
-98,pendiente,,
-99,pendiente,,
-100,pendiente,,
+97,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,certificado del antecesor en 30 días
+98,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,suspensión de la matrícula con más de 90 días de mora
+99,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,análisis trimestral; el castigo bloquea prestaciones hasta pagar
+100,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,"la liquidación incluye intereses, multas y recargos"
 101,sin_regla,,responsabilidad de los funcionarios del IESS
 102,formalizado,LeyesEcuador/LeySeguridadSocial/Salud.lean,
 103,sin_regla,,lista de prestaciones de salud
@@ -142,28 +142,28 @@ innumerado-tras-62-2,pendiente,,
 134,formalizado,LeyesEcuador/LeySeguridadSocial/SeguroCampesino.lean,
 135,derogado,,"Derogado por el artículo 66, numeral 10, de la ley del R.O.-S. 483, 20-IV-2015"
 136,sin_regla,,administración del Seguro Social Campesino; sin regla computable
-137,pendiente,,
+137,sin_regla,,remite a las normas generales de materia gravada y al Art. 15
 138,sin_regla,,administración del Seguro Social Campesino; sin regla computable
 139,sin_regla,,administración del Seguro Social Campesino; sin regla computable
 140,sin_regla,,administración del Seguro Social Campesino; sin regla computable
 141,sin_regla,,administración del Seguro Social Campesino; sin regla computable
 142,sin_regla,,administración del Seguro Social Campesino; sin regla computable
-143,pendiente,,
+143,sin_regla,,afiliación obligatoria de los trabajadores de la construcción en toda modalidad
 144,sin_regla,,definiciones del régimen de la construcción
 145,sin_regla,,definiciones del régimen de la construcción
 146,sin_regla,,obligaciones de inscripción e información; sin plazo ni cifra
 147,sin_regla,,obligaciones de inscripción e información; sin plazo ni cifra
-148,pendiente,,
+148,sin_regla,,exime de los avisos de entrada y salida en la construcción
 149,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
-150,pendiente,,
+150,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,aporte proporcional de la semana de cinco jornadas
 151,sin_regla,,obligaciones de inscripción e información; sin plazo ni cifra
 152,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 153,formalizado,LeyesEcuador/LeySeguridadSocial/Recaudacion.lean,
 154,sin_regla,,remite a las prestaciones de los afiliados obligados
 155,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
-156,pendiente,,
+156,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,cobertura con ocasión del trabajo y en el trayecto; exclusiones
 157,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
-158,pendiente,,
+158,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,el patrono paga el 100 % del primer mes
 159,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 160,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
 161,sin_regla,,administración del Seguro General de Riesgos del Trabajo; sin regla computable
@@ -175,9 +175,9 @@ innumerado-tras-62-2,pendiente,,
 167,sin_regla,,definiciones y administración del régimen de pensiones
 168,sin_regla,,definiciones y administración del régimen de pensiones
 169,sin_regla,,definiciones y administración del régimen de pensiones
-170,pendiente,,
+170,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,cesantía por póliza o por los Arts. 283 y 284 según la edad
 171,sin_regla,,definiciones y administración del régimen de pensiones
-172,pendiente,,
+172,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,régimen mixto para menores de 40 y nuevos afiliados
 173,sin_regla,,definiciones y administración del régimen de pensiones
 174,sin_regla,,definiciones y administración del régimen de pensiones
 175,sin_regla,,definiciones y administración del régimen de pensiones
@@ -185,7 +185,7 @@ innumerado-tras-62-2,pendiente,,
 177,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 178,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,literal a y tramo de US$ 165 a US$ 248
 179,sin_regla,,remite al reglamento del IESS
-180,pendiente,,
+180,sin_regla,,actualización anual con el Índice Medio de Salarios en la forma del Reglamento (I-818)
 181,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 182,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 183,sin_regla,,definiciones y administración del régimen de pensiones
@@ -193,39 +193,39 @@ innumerado-tras-62-2,pendiente,,
 185,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
 185.1,derogado,,"Jubilación de docentes; derogado por la ley del R.O.-S. 115, 28-VII-2022"
 186,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
-187,pendiente,,
+187,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,los meses con subsidio cuentan como aportados
 188,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
-189,pendiente,,
-190,pendiente,,
-191,pendiente,,
-192,pendiente,,
+189,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,"60 imposiciones, 6 inmediatas; hasta un año"
+190,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,exclusiones de la incapacidad total
+191,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,suspensión sin exámenes; cese con la incapacidad
+192,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,invalidez total desde los 60 años
 193,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
-194,pendiente,,
-195,pendiente,,
-196,pendiente,,
+194,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,viudez: más de dos años de convivencia o hijos; un año de matrimonio en edad avanzada
+195,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,orfandad hasta los 18 o incapacitado a cargo
+196,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,padres a falta de otros derechohabientes
 197,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
-198,pendiente,,
+198,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,funerales: derechohabientes o quien pagó
 199,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
-200,pendiente,,
+200,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,mejora del 50 % hasta el máximo imponible
 201,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
 201.1,derogado,,"Pensión de docentes; derogado por la ley del R.O.-S. 115, 28-VII-2022"
 202,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
 203,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
 204,sin_regla,,"el IESS fija mínimos y ajustes; el inciso segundo fue declarado inconstitucional (TC, Res. 52, 2005)"
-205,pendiente,,
+205,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,70 años o incapacidad; diferencia hasta el 50 % del salario mínimo de aportación
 206,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 207,formalizado,LeyesEcuador/LeySeguridadSocial/Aportes.lean,
 208,sin_regla,,régimen de ahorro individual: remisiones y administración
 209,sin_regla,,régimen de ahorro individual: remisiones y administración
 210,sin_regla,,régimen de ahorro individual: remisiones y administración
-211,pendiente,,
+211,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,reintegro por incapacidad o a los 70 años sin causal
 212,sin_regla,,régimen de ahorro individual: remisiones y administración
 213,sin_regla,,régimen de ahorro individual: remisiones y administración
-214,pendiente,,
+214,sin_regla,,la cuantía sale de las tablas actuariales del IESS
 215,sin_regla,,régimen de ahorro individual: remisiones y administración
 216,sin_regla,,régimen de ahorro individual: remisiones y administración
 217,sin_regla,,régimen de ahorro individual: remisiones y administración
-218,pendiente,,
+218,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,45 % del promedio de los cinco mejores años
 219,sin_regla,,régimen de ahorro individual: remisiones y administración
 innumerado-tras-219-1,formalizado,LeyesEcuador/LeySeguridadSocial/TrabajoHogar.lean,
 innumerado-tras-219-2,formalizado,LeyesEcuador/LeySeguridadSocial/TrabajoHogar.lean,
@@ -248,23 +248,23 @@ innumerado-tras-219-17,formalizado,LeyesEcuador/LeySeguridadSocial/TrabajoHogar.
 220.1,sin_regla,,fondos complementarios de ahorro voluntario; sin regla computable
 221,sin_regla,,fondos complementarios de ahorro voluntario; sin regla computable
 222,sin_regla,,fondos complementarios de ahorro voluntario; sin regla computable
-223,pendiente,,
+223,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,excedente sobre US$ 500 de la suma de ingresos; 30 días para decidir
 224,sin_regla,,fondos complementarios de ahorro voluntario; sin regla computable
 225,sin_regla,,garantía de derechos adquiridos; sin cifra
-226,pendiente,,
-227,pendiente,,
-228,pendiente,,
+226,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,transición para quien tenía los requisitos
+227,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,transición para los de 50 años o más
+228,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,40 a 49 años: Capítulo Tres salvo opción en 180 días
 229,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
-230,pendiente,,
+230,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,la base más beneficiosa
 231,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
 232,sin_regla,,revisión y aumentos de pensiones que fija el IESS
 233,sin_regla,,revisión y aumentos de pensiones que fija el IESS
 234,formalizado,LeyesEcuador/LeySeguridadSocial/Jubilacion.lean,
 235,sin_regla,,revisión y aumentos de pensiones que fija el IESS
-236,pendiente,,
-237,pendiente,,
+236,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,decimotercera en diciembre; decimocuarta en abril o septiembre
+237,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,IESS 60 % y Estado 40 %
 238,sin_regla,,régimen de transición: remite a otros artículos o al reglamento
-239,pendiente,,
+239,formalizado,LeyesEcuador/LeySeguridadSocial/LssPrestacionesYTransicion.lean,sin límite del máximo imponible (último inciso)
 240,sin_regla,,régimen de transición: remite a otros artículos o al reglamento
 241,sin_regla,,régimen de transición: remite a otros artículos o al reglamento
 242,sin_regla,,régimen de transición: remite a otros artículos o al reglamento
@@ -272,9 +272,9 @@ innumerado-tras-219-17,formalizado,LeyesEcuador/LeySeguridadSocial/TrabajoHogar.
 244,sin_regla,,Registro de Historia Laboral; sin regla computable
 245,sin_regla,,Registro de Historia Laboral; sin regla computable
 246,sin_regla,,Registro de Historia Laboral; sin regla computable
-247,pendiente,,
-247.1,pendiente,,
-248,pendiente,,
+247,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,envío de la historia laboral al menos cada año
+247.1,sin_regla,,acceso del afiliado a su historia laboral y saldos; sin cifra
+248,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,60 días para observar; luego se presume conformidad
 249,sin_regla,,Registro de Historia Laboral; sin regla computable
 250,sin_regla,,Registro de Historia Laboral; sin regla computable
 251,sin_regla,,Registro de Historia Laboral; sin regla computable
@@ -329,7 +329,7 @@ innumerado-tras-283-4,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCe
 284,sin_regla,,la cuantía de la cesantía la regula el Consejo Directivo
 285,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCesantia.lean,
 286,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
-287,pendiente,,
+287,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,excepciones solo tras la consignación
 288,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 289,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 290,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
@@ -337,7 +337,7 @@ innumerado-tras-283-4,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCe
 292,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 293,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 294,sin_regla,,prelación de créditos del IESS; rango sin cifra
-295,pendiente,,
+295,sin_regla,,mérito ejecutivo de las obligaciones a favor del IESS
 296,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 297,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 298,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
@@ -345,9 +345,9 @@ innumerado-tras-283-4,formalizado,LeyesEcuador/LeySeguridadSocial/FondoReservaCe
 300,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 301,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
 302,sin_regla,,procedimiento y coactiva del IESS; sin regla computable
-303,pendiente,,
+303,sin_regla,,capacidad de los menores asegurados frente al IESS
 304,sin_regla,,Sistema Nacional de Seguridad Social: integración y control
 305,sin_regla,,Sistema Nacional de Seguridad Social: integración y control
 306,sin_regla,,Sistema Nacional de Seguridad Social: integración y control
-307,pendiente,,
+307,formalizado,LeyesEcuador/LeySeguridadSocial/LssMoraYCertificados.lean,"0,5 % de primas y cuotas; exentos los del IESS, ISSFA e ISSPOL"
 308,sin_regla,,Sistema Nacional de Seguridad Social: integración y control
