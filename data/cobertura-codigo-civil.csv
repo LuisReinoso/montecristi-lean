@@ -139,88 +139,88 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 137,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 138,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 139,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-140,pendiente,,
-141,pendiente,,
-142,pendiente,,
-143,pendiente,,
-144,pendiente,,
-145,pendiente,,
-146,pendiente,,
-147,pendiente,,
-148,pendiente,,
+140,sin_regla,,administración ordinaria por acuerdo y autorización al otro cónyuge; sin cifra
+141,sin_regla,,cada cónyuge dispone de lo suyo sin autorización del otro
+142,sin_regla,,la autorización puede ser general o especial
+143,sin_regla,,el administrador revoca la autorización sin efecto retroactivo
+144,sin_regla,,ratificación expresa o tácita de los actos no autorizados
+145,sin_regla,,el juez suple la autorización negada sin justo motivo o impedida
+146,sin_regla,,el juez suple el consentimiento del cónyuge en interdicción
+147,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+148,sin_regla,,solo los cónyuges o sus herederos alegan la nulidad por falta de autorización
 149,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-150,pendiente,,
-151,pendiente,,
-152,pendiente,,
-153,pendiente,,
+150,sin_regla,,define las capitulaciones matrimoniales
+151,sin_regla,,forma e inscripción de las capitulaciones
+152,sin_regla,,contenido posible de las capitulaciones
+153,sin_regla,,"a falta de pacto, el matrimonio contrae sociedad conyugal"
 154,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-155,pendiente,,
-156,pendiente,,
-157,pendiente,,
-158,pendiente,,
-159,pendiente,,
-160,pendiente,,
-161,pendiente,,
-162,pendiente,,
-163,pendiente,,
-164,pendiente,,
-165,pendiente,,
-166,pendiente,,
-167,pendiente,,
-168,pendiente,,
-169,pendiente,,
-170,pendiente,,
-171,pendiente,,
-172,pendiente,,
-173,pendiente,,
-174,pendiente,,
-175,pendiente,,
-176,pendiente,,
-177,pendiente,,
-178,pendiente,,
-179,pendiente,,
-180,pendiente,,
-181,pendiente,,
-182,pendiente,,
-183,pendiente,,
-184,pendiente,,
-185,pendiente,,
-186,pendiente,,
-187,pendiente,,
-188,pendiente,,
-189,pendiente,,
-190,pendiente,,
-191,pendiente,,
-192,pendiente,,
-193,pendiente,,
-194,pendiente,,
-195,pendiente,,
-196,pendiente,,
-197,pendiente,,
-198,pendiente,,
-199,pendiente,,
-200,pendiente,,
-201,pendiente,,
-202,pendiente,,
-203,pendiente,,
-204,pendiente,,
-205,pendiente,,
-206,pendiente,,
-207,pendiente,,
-208,pendiente,,
-209,pendiente,,
-210,pendiente,,
-211,pendiente,,
-212,pendiente,,
-213,pendiente,,
-214,pendiente,,
-215,pendiente,,
-216,pendiente,,
-217,pendiente,,
-218,pendiente,,
-219,pendiente,,
-220,pendiente,,
-221,pendiente,,
+155,sin_regla,,las capitulaciones pueden modificarse de común acuerdo
+156,sin_regla,,las alteraciones de las capitulaciones no valen contra terceros sin anotación
+157,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+158,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+159,sin_regla,,"bienes que no entran al haber social: subrogados, comprados con valores propios y aumentos"
+160,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+161,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+162,sin_regla,,el usufructo de las minas denunciadas entra al haber social
+163,sin_regla,,reparto del tesoro entre el cónyuge que lo halla y el dueño del terreno; remite a otra regla
+164,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+165,sin_regla,,requisitos de la subrogación de inmuebles y valores
+166,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+167,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+168,sin_regla,,bienes que debieron adquirirse durante la sociedad se reputan sociales
+169,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+170,sin_regla,,presunción de que los bienes existentes al disolverse son sociales; prueba
+171,sin_regla,,cargas que paga la sociedad; moderación judicial de los alimentos
+172,sin_regla,,la sociedad debe el precio de la cosa propia vendida salvo inversión personal
+173,sin_regla,,el cónyuge debe a la sociedad las donaciones de bienes sociales salvo las de poca monta
+174,sin_regla,,legado de una especie social y su persecución en la sucesión
+175,sin_regla,,imputación de las expensas de educación de los descendientes comunes
+176,sin_regla,,presunción de que la sociedad pagó las expensas de adquisición; recompensas
+177,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+178,sin_regla,,recompensa por erogaciones gratuitas y cuantiosas a terceros
+179,sin_regla,,recompensa por perjuicios dolosos y por multas pagadas por la sociedad
+180,sin_regla,,administra el cónyuge que consta en el acta o las capitulaciones
+181,sin_regla,,"autorización expresa del otro cónyuge para disponer de inmuebles, vehículos y acciones"
+182,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+183,sin_regla,,la renuncia a gananciales no da los frutos de los bienes propios
+184,sin_regla,,acciones del cónyuge contra enajenaciones sin requisitos
+185,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+186,sin_regla,,el administrador extraordinario actúa solo
+187,sin_regla,,los actos del administrador extraordinario obligan a la sociedad y subsidiariamente al beneficiado
+188,sin_regla,,terminada la causa se restablece la administración ordinaria
+189,sin_regla,,causas de disolución de la sociedad conyugal
+190,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+191,sin_regla,,inventario y tasación al disolverse; remite a la sucesión por causa de muerte
+192,sin_regla,,valor del inventario no solemne; inventario solemne con incapaces
+193,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+194,sin_regla,,acumulación imaginaria de las recompensas al haber social
+195,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+196,sin_regla,,pérdidas y aumentos de las especies que se restituyen
+197,sin_regla,,a quién pertenecen los frutos posteriores a la disolución
+198,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+199,sin_regla,,las asignaciones testamentarias al cónyuge no se imputan a sus gananciales salvo orden
+200,sin_regla,,la división se rige por la partición de bienes hereditarios
+201,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+202,sin_regla,,los herederos de cada cónyuge tienen sus mismos derechos
+203,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+204,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+205,sin_regla,,efecto de la renuncia: se confunden los derechos de la sociedad y del otro cónyuge
+206,sin_regla,,el que renuncia conserva las recompensas
+207,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+208,sin_regla,,define las donaciones por causa de matrimonio
+209,sin_regla,,promesas por causa de matrimonio; escritura pública o confesión
+210,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+211,sin_regla,,las donaciones por causa de matrimonio admiten modalidades y llevan la condición de celebrarse
+212,sin_regla,,revocación de donaciones al cónyuge de mala fe en la nulidad
+213,sin_regla,,no se presume la condición resolutoria de faltar sin sucesión
+214,sin_regla,,revocación de donaciones si el matrimonio se disuelve antes de consumarse
+215,sin_regla,,bienes donados o heredados con exclusión de la administración del otro cónyuge
+216,sin_regla,,separación parcial pactada en capitulaciones
+217,sin_regla,,cualquier cónyuge puede pedir en todo tiempo la disolución de la sociedad
+218,sin_regla,,contratos permitidos entre cónyuges
+219,sin_regla,,acuerdos sobre haberes de la mujer frente a terceros; remite a la prelación de créditos
+220,sin_regla,,contribución a las necesidades de la familia en proporción de las facultades; el juez la regla
+221,sin_regla,,efectos y terminación de la separación conyugal judicial
 222,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
 223,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
 224,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
