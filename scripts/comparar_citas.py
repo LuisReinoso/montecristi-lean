@@ -69,6 +69,7 @@ norms = {
     "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
     "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
     "lopd": ("Discapacidades", "lopd-edicioneslegales-2025.pdf"),
+    "lopdp": ("LOPDP", "lopdp-lexis-cpccs-2021.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código

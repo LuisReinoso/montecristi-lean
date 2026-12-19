@@ -120,6 +120,7 @@ LeyesEcuador/
 ├── DefensaConsumidor/              Defensa del Consumidor: 7 módulos
 ├── Discapacidades/                 Personas con Discapacidad: 3 módulos
 ├── LOGJCC/                         LOGJCC: 10 módulos
+├── LOPDP/                          Protección de Datos: 4 módulos
 ├── LOSEP/                          LOSEP: 10 módulos
 ├── LeyCompanias/                   Ley de Compañías: 6 módulos
 ├── LeySeguridadSocial/             Ley de Seguridad Social: 9 módulos
@@ -228,13 +229,14 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Defensa del Consumidor | 104 | 36 | 43 | 13 | 12 | 82 |
 | LOGJCC | 202 | 95 | 107 | 0 | 0 | 194 |
 | Personas con Discapacidad | 144 | 23 | 100 | 0 | 21 | 49 |
+| Protección de Datos | 77 | 13 | 11 | 0 | 53 | 42 |
 | LOSEP | 173 | 89 | 83 | 1 | 0 | 220 |
 | Ley de Compañías | 723 | 74 | 15 | 23 | 611 | 124 |
 | LRTI | 229 | 85 | 105 | 27 | 12 | 235 |
 | Ley de Seguridad Social | 352 | 83 | 174 | 33 | 62 | 165 |
 
-Suman 7.659 artículos: 1.105 formalizados, 2.178 sin regla, 410 derogados y 3.966
-pendientes, con 2.255 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 7.736 artículos: 1.118 formalizados, 2.189 sin regla, 410 derogados y 4.019
+pendientes, con 2.297 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 

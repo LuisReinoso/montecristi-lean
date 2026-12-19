@@ -201,6 +201,10 @@ import LeyesEcuador.CodigoMonetario.ComfSanciones
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios
+import LeyesEcuador.LOPDP.LopdpAmbito
+import LeyesEcuador.LOPDP.LopdpSensibles
+import LeyesEcuador.LOPDP.LopdpPlazos
+import LeyesEcuador.LOPDP.LopdpSanciones
 import LeyesEcuador.LeySeguridadSocial.LssMoraYCertificados
 import LeyesEcuador.LeySeguridadSocial.LssPrestacionesYTransicion
 import LeyesEcuador.CodigoDemocracia.CdJuntasYEscrutinio

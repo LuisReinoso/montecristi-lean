@@ -1,0 +1,78 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto y finalidad
+2,formalizado,LeyesEcuador/LOPDP/LopdpAmbito.lean,exclusiones y datos accesibles al público (I-1702)
+3,pendiente,,ámbito de aplicación territorial
+4,formalizado,LeyesEcuador/LOPDP/LopdpAmbito.lean,"datos sensibles y biométricos (I-1701, I-1703)"
+5,sin_regla,,integrantes del sistema de protección de datos personales
+6,pendiente,,normas aplicables al ejercicio de derechos
+7,pendiente,,bases de legitimidad
+8,pendiente,,requisitos del consentimiento
+9,pendiente,,interés legítimo
+10,sin_regla,,principios
+11,sin_regla,,normativa especializada
+12,formalizado,LeyesEcuador/LOPDP/LopdpPlazos.lean,informar en 30 días o en la primera comunicación (I-1707)
+13,formalizado,LeyesEcuador/LOPDP/LopdpPlazos.lean,acceso: plazo de quince días (I-1706)
+14,formalizado,LeyesEcuador/LOPDP/LopdpPlazos.lean,rectificación: plazo de quince días (I-1706)
+15,formalizado,LeyesEcuador/LOPDP/LopdpPlazos.lean,eliminación: plazo de quince días (I-1706)
+16,formalizado,LeyesEcuador/LOPDP/LopdpPlazos.lean,oposición: plazo de quince días (I-1706)
+17,pendiente,,derecho a la portabilidad
+18,pendiente,,excepciones a los derechos
+19,pendiente,,derecho a la suspensión del tratamiento
+20,pendiente,,decisiones automatizadas
+21,pendiente,,decisiones automatizadas sobre menores
+22,pendiente,,derecho de consulta
+23,sin_regla,,derecho a la educación digital
+24,pendiente,,ejercicio de derechos
+25,formalizado,LeyesEcuador/LOPDP/LopdpAmbito.lean,categorías especiales
+26,formalizado,LeyesEcuador/LOPDP/LopdpSensibles.lean,"prohibición de datos sensibles y sus excepciones (I-1704, I-1705)"
+27,pendiente,,datos de personas fallecidas
+28,pendiente,,datos crediticios
+29,pendiente,,derechos de titulares de datos crediticios
+30,pendiente,,datos relativos a la salud
+31,pendiente,,tratamiento de datos relativos a la salud
+32,pendiente,,tratamiento de datos de salud por entes privados y públicos con fines de investigación
+33,pendiente,,transferencia o comunicación
+34,pendiente,,acceso a datos personales por parte del encargado
+35,pendiente,,acceso a datos personales por parte de terceros
+36,pendiente,,excepciones de consentimiento para transferir
+37,pendiente,,seguridad de datos personales
+38,pendiente,,medidas de seguridad en el ámbito del sector público
+39,pendiente,,protección de datos personales desde el diseño y por defecto
+40,pendiente,,"análisis de riesgo, amenazas y vulnerabilidades"
+41,pendiente,,determinación de medidas de seguridad aplicables
+42,pendiente,,cuándo es obligatoria la evaluación de impacto
+43,formalizado,LeyesEcuador/LOPDP/LopdpPlazos.lean,términos de cinco y dos días para avisar una vulneración (I-1706)
+44,pendiente,,acceso a datos personales para atención a emergencias e incidentes informáticos
+45,pendiente,,garantía del secreto de las comunicaciones y seguridad de datos personales
+46,formalizado,LeyesEcuador/LOPDP/LopdpPlazos.lean,término de tres días para avisar al titular (I-1706)
+47,pendiente,,obligaciones del responsable y encargado del tratamiento de datos personales
+48,pendiente,,cuándo es obligatorio el delegado
+49,pendiente,,funciones del delegado de protección de datos personales
+50,pendiente,,consideraciones especiales para el delegado de protección de datos personales
+51,pendiente,,registro Nacional de protección de datos personales
+52,sin_regla,,autorregulación
+53,sin_regla,,códigos de conducta
+54,sin_regla,,entidades de Certificación
+55,pendiente,,transferencia o comunicación internacional de datos personales
+56,pendiente,,transferencia a países con nivel adecuado
+57,pendiente,,transferencia o comunicación mediante garantías adecuadas
+58,pendiente,,normas corporativas vinculantes
+59,pendiente,,autorización para transferencia internacional
+60,pendiente,,transferencias internacionales excepcionales
+61,pendiente,,control continuo
+62,pendiente,,requerimiento directo del titular del dato de carácter personal al responsable del tratami
+63,pendiente,,actuaciones previas
+64,pendiente,,procedimiento administrativo
+65,pendiente,,medidas correctivas
+66,pendiente,,aplicación de medidas correctivas
+67,pendiente,,infracciones leves del responsable
+68,pendiente,,infracciones graves del responsable
+69,pendiente,,infracciones leves del encargado
+70,pendiente,,infracciones graves del encargado
+71,formalizado,LeyesEcuador/LOPDP/LopdpSanciones.lean,multas leves
+72,formalizado,LeyesEcuador/LOPDP/LopdpSanciones.lean,multas graves
+73,pendiente,,volumen de negocio
+74,pendiente,,medidas provisionales o cautelares
+75,sin_regla,,autoridad de protección de datos personales
+76,sin_regla,,funciones atribuciones y facultades
+77,sin_regla,,del titular de la Autoridad de Protección de Datos

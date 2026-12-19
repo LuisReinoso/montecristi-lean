@@ -3815,3 +3815,45 @@ LopdInclusionLaboral.lean,297,lopd,24,sí,no,1.0,57 152,57,sí,el permiso por ma
 LopdInclusionLaboral.lean,308,lopd,19,sí,no,1.0,57 330,57,sí,se prohíbe disminuir la remuneración de la o del trabajador con discapacidad por cualquier circunstancia relativa a su c
 LopdInclusionLaboral.lean,320,lopd,45,sí,no,1.0,57 58,58,sí,las y los servidores públicos y las y los empleados privados contratados en jornada de trabajo de ocho horas diarias que
 LopdInclusionLaboral.lean,338,lopd,51,sí,no,1.0,58,58,sí,el permiso médico otorgado a la niña niño o adolescente con discapacidad se trasladará a la persona en calidad de sustit
+LopdpAmbito.lean,19,lopdp,9,sí,no,1.0,1 2 3 4 25,4,sí,aquellos cuyo tratamiento indebido pueda dar origen a discriminación
+LopdpAmbito.lean,29,lopdp,6,sí,no,1.0,2,2,sí,la ley no será aplicable a
+LopdpAmbito.lean,31,lopdp,14,sí,no,1.0,1 2 3 4 25,2,sí,personas naturales que utilicen estos datos en la realización de actividades familiares o domésticas
+LopdpAmbito.lean,34,lopdp,15,sí,no,1.0,1 2 3 4 25,2,sí,personas fallecidas sin perjuicio de lo establecido en el artículo 28 de la presente ley
+LopdpAmbito.lean,37,lopdp,11,sí,no,1.0,1 2 3 4 25,2,sí,datos anonimizados en tanto no sea posible identificar a su titular
+LopdpAmbito.lean,39,lopdp,6,sí,no,1.0,1 2 3 4 25,2,sí,actividades periodísticas y otros contenidos editoriales
+LopdpAmbito.lean,45,lopdp,9,sí,no,1.0,1 2 3 4 25,2,sí,datos que identifican o hacen identificable a personas jurídicas
+LopdpAmbito.lean,49,lopdp,19,sí,no,1.0,2,2,sí,la presente ley se aplicará al tratamiento de datos personales contenidos en cualquier tipo de soporte automatizados o n
+LopdpAmbito.lean,55,lopdp,24,sí,no,1.0,1 2 3 4 25,2,sí,tan pronto los datos dejen de estar disociados o de ser anónimos su tratamiento estará sujeto al cumplimiento de las obl
+LopdpAmbito.lean,96,lopdp,26,sí,no,1.0,4,4,sí,datos sensibles datos relativos a etnia identidad de género identidad cultural religión ideología filiación política pas
+LopdpAmbito.lean,106,lopdp,28,sí,no,1.0,4,4,sí,dato biométrico dato personal único relativo a las características físicas o fisiológicas o conductas de una persona nat
+LopdpAmbito.lean,112,lopdp,38,sí,no,1.0,25,25,sí,se considerarán categorías especiales de datos personales los siguientes a datos sensibles b datos de niñas niños y adol
+LopdpAmbito.lean,133,lopdp,9,sí,no,1.0,1 2 3 4 25,2,sí,comerciantes representantes y socios y accionistas de personas jurídicas
+LopdpAmbito.lean,140,lopdp,16,sí,no,1.0,2,2,sí,nombres y apellidos funciones o puestos desempeñados dirección postal o electrónica y número de teléfono profesional
+LopdpAmbito.lean,147,lopdp,51,sí,no,1.0,2,2,sí,son accesibles al público y susceptibles de tratamiento los datos personales referentes al contacto de profesionales y l
+LopdpAmbito.lean,151,lopdp,30,sí,no,1.0,2,2,sí,en el caso de los servidores públicos además serán de acceso público y susceptibles de tratamiento de datos el histórico
+LopdpPlazos.lean,36,lopdp,10,sí,no,1.0,13 14 15 16,13,sí,deberá ser atendido dentro del plazo de quince 15 días
+LopdpPlazos.lean,37,lopdp,15,sí,no,1.0,13 14 15 16,14,sí,el responsable de tratamiento deberá atender el requerimiento en un plazo de quince 15 días
+LopdpPlazos.lean,38,lopdp,20,sí,no,1.0,13 14 15 16,15,sí,esta obligación la deberá cumplir en el plazo de quince 15 días de recibida la solicitud por parte del titular
+LopdpPlazos.lean,39,lopdp,12,sí,no,1.0,13 14 15 16,16,sí,esta solicitud deberá ser atendida dentro del plazo de quince 15 días
+LopdpPlazos.lean,62,lopdp,51,sí,no,1.0,12,12,sí,cuando los datos personales no se obtuvieren de forma directa del titular o fueren obtenidos de una fuente accesible al
+LopdpPlazos.lean,96,lopdp,18,sí,no,1.0,43 46,43,sí,a más tardar en el término de cinco 5 días después de que haya tenido constancia de ella
+LopdpPlazos.lean,97,lopdp,20,sí,no,1.0,43 46,43,sí,dentro del término de dos 2 días contados a partir de la fecha en la que tenga conocimiento de ella
+LopdpPlazos.lean,98,lopdp,19,sí,no,1.0,43 46,46,sí,dentro del término de tres días contados a partir de la fecha en la que tuvo conocimiento del riesgo
+LopdpPlazos.lean,122,lopdp,21,sí,no,1.0,43 46,43,sí,sea improbable que dicha violación de la seguridad constituya un riesgo para los derechos y las libertades de las person
+LopdpPlazos.lean,124,lopdp,11,sí,no,1.0,43 46,46,sí,cuando conlleve un riesgo a sus derechos fundamentales y libertades individuales
+LopdpSanciones.lean,30,lopdp,6,sí,no,1.0,71 72 73,71 72,sí,servidores o funcionarios del sector público
+LopdpSanciones.lean,32,lopdp,5,sí,no,1.0,71 72 73,71 72,sí,una entidad de derecho privado
+LopdpSanciones.lean,52,lopdp,18,sí,no,1.0,71 72,71,sí,serán sancionados con una multa de uno 1 a diez 10 salarios básicos unificados del trabajador en general
+LopdpSanciones.lean,53,lopdp,17,sí,no,1.0,71 72,72,sí,serán sancionados con una multa de entre 10 a 20 salarios básicos unificados del trabajador en general
+LopdpSanciones.lean,61,lopdp,32,sí,no,1.0,71 72,71,sí,se aplicará una multa de entre el 0 1 y el 0 7 calculada sobre su volumen de negocio correspondiente al ejercicio económ
+LopdpSanciones.lean,63,lopdp,18,sí,no,1.0,71 72,72,sí,se aplicará una multa de entre el 0 7 y el 1 calculada sobre su volumen de negocios
+LopdpSensibles.lean,22,lopdp,18,sí,no,1.0,7 26,26,sí,el titular haya dado su consentimiento explícito para el tratamiento de sus datos personales especificándose claramente
+LopdpSensibles.lean,25,lopdp,13,sí,no,1.0,7 26,26,sí,en el ámbito del derecho laboral y de la seguridad y protección social
+LopdpSensibles.lean,28,lopdp,10,sí,no,1.0,7 26,26,sí,proteger intereses vitales del titular o de otra persona natural
+LopdpSensibles.lean,31,lopdp,14,sí,no,1.0,7 26,26,sí,el tratamiento se refiere a datos personales que el titular ha hecho manifiestamente públicos
+LopdpSensibles.lean,34,lopdp,10,sí,no,1.0,7 26,26,sí,el tratamiento se lo realiza por orden de autoridad judicial
+LopdpSensibles.lean,36,lopdp,15,sí,no,1.0,7 26,26,sí,fines de archivo en interés público fines de investigación científica o histórica o fines estadísticos
+LopdpSensibles.lean,39,lopdp,7,sí,no,1.0,7 26,26,sí,que debe ser proporcional al objetivo perseguido
+LopdpSensibles.lean,41,lopdp,14,sí,no,1.0,7 26,26 30,sí,establecer medidas adecuadas y específicas para proteger los intereses y derechos fundamentales del titular
+LopdpSensibles.lean,44,lopdp,18,sí,no,1.0,7 26,26,sí,cuando el tratamiento de los datos de salud se sujete a las disposiciones contenidas en la presente ley
+LopdpSensibles.lean,61,lopdp,16,sí,no,1.0,26,26,sí,queda prohibido el tratamiento de datos personales sensibles salvo que concurra alguna de las siguientes circunstancias

@@ -611,3 +611,16 @@ discapacidad en la cédula (Art. 110). No se revisó su texto; el Art. 110 no se
 En el R.O.-4S. 73, el Art. 82 remite a los bienes "del 1 al 8 del artículo 99" y el Art. 93 al
 "artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 corrige el Art. 93 a
 95; su corrección del Art. 82 está en una página sin capa de texto y no se confirmó.
+
+## Ley Orgánica de Protección de Datos Personales
+
+Ley s/n, R.O.-5S. 459, 26-V-2021. La compilación de Lexis dice "Fecha de última reforma: No
+aplica".
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el CPCCS | sin reformas | <https://www.cpccs.gob.ec/wp-content/uploads/2025/07/LEY-ORGANICA-DE-PROTECCION-DE-DATOS.pdf> |
+
+El archivo local es `data/raw/comparacion/lopdp-lexis-cpccs-2021.pdf` (descargado el 19-XII-2026;
+SHA-256 empieza por `0f4d0c0bcd80f178`). La edición del Registro Oficial no se bajó: las citas se
+comprobaron solo contra este consolidado.
