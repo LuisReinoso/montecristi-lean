@@ -205,3 +205,5 @@ import LeyesEcuador.LeySeguridadSocial.LssMoraYCertificados
 import LeyesEcuador.LeySeguridadSocial.LssPrestacionesYTransicion
 import LeyesEcuador.CodigoDemocracia.CdJuntasYEscrutinio
 import LeyesEcuador.CodigoDemocracia.CdFinanciamientoYContencioso
+import LeyesEcuador.CodigoTributario.CTribReforma2026
+import LeyesEcuador.COGEP.COGEPCitacionPruebaYEjecucion
