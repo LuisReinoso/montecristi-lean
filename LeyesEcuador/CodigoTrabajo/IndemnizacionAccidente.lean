@@ -33,7 +33,8 @@ Defectos del texto vigente:
   muerte si la víctima fallece "después de dos años": una muerte al día 800
   también cae en el segundo inciso (`traslape_incisos_2_y_5`). Y el día 730 no
   es "antes de dos años" ni "después de dos años" (`vacio_en_el_dia_730`). El
-  modelo da prioridad al tramo más específico (I-165).
+  modelo da prioridad al tramo más específico y pone el día 730 en el tramo de
+  la mitad (I-165).
 * Art. 371: el cuadro valorativo al que remite no consta en el Código.
 * Art. 378: numerales 1, 2, 3 y 5 distinguen por sexo. Un hijo de veinte años,
   sano y soltero, no tiene derecho; una hija de la misma edad y condición sí
@@ -67,9 +68,9 @@ inductive TramoDeMuerte where
   | completa
   /-- Del día 181 al 365: dos terceras partes. -/
   | dosTercios
-  /-- Del día 366 al 729: la mitad. -/
+  /-- Del día 366 al 730: la mitad. -/
   | mitad
-  /-- Desde el día 730: no hay indemnización por muerte. -/
+  /-- Desde el día 731: no hay indemnización por muerte. -/
   | ninguno
   deriving DecidableEq, Repr
 
@@ -82,11 +83,12 @@ sesenta y cinco días, pero antes de dos años de acaecido el accidente, el
 empleador deberá pagar la mitad de la suma indicada en el inciso primero."
 Inciso quinto: "Si la víctima falleciere después de dos años del accidente no
 habrá derecho a reclamar la indemnización por muerte". Se aplica el tramo más
-específico (I-165). -/
+específico. Los dos años se cumplen el día 730: una muerte ese día no es
+"después de dos años" y entra en el tramo de la mitad (I-165). -/
 def tramoDeMuerte (dias : Nat) : TramoDeMuerte :=
   if dias ≤ 180 then .completa
   else if dias ≤ 365 then .dosTercios
-  else if dias < 730 then .mitad
+  else if dias ≤ 730 then .mitad
   else .ninguno
 
 /-- Art. 369, inciso cuarto: "En los casos contemplados en los dos incisos
@@ -107,22 +109,23 @@ theorem muerte_pronta_paga_todo (r : Centavos) (d : Nat) (h : d ≤ 180) (p : Bo
     indemnizacionPorMuerte r d p = 4 * r := by
   simp [indemnizacionPorMuerte, tramoDeMuerte, h, sueldoDeCuatroAnios]
 
-/-- Desde el día 730 no se paga indemnización por muerte. -/
-theorem muerte_tardia_no_paga (r : Centavos) (d : Nat) (h : 730 ≤ d) (p : Bool) :
+/-- Desde el día 731 no se paga indemnización por muerte. -/
+theorem muerte_tardia_no_paga (r : Centavos) (d : Nat) (h : 731 ≤ d) (p : Bool) :
     indemnizacionPorMuerte r d p = 0 := by
   have h1 : ¬ d ≤ 180 := by omega
   have h2 : ¬ d ≤ 365 := by omega
-  have h3 : ¬ d < 730 := by omega
+  have h3 : ¬ d ≤ 730 := by omega
   simp [indemnizacionPorMuerte, tramoDeMuerte, h1, h2, h3]
 
 /-- Con US$ 12 000 anuales: US$ 48 000 hasta el día 180, US$ 32 000 hasta el
-365, US$ 24 000 hasta el 729 y nada después. -/
+365, US$ 24 000 hasta el 730 y nada después. -/
 example : indemnizacionPorMuerte (usd 12000) 180 false = usd 48000 := by decide
 example : indemnizacionPorMuerte (usd 12000) 181 false = usd 32000 := by decide
 example : indemnizacionPorMuerte (usd 12000) 365 false = usd 32000 := by decide
 example : indemnizacionPorMuerte (usd 12000) 366 false = usd 24000 := by decide
 example : indemnizacionPorMuerte (usd 12000) 729 false = usd 24000 := by decide
-example : indemnizacionPorMuerte (usd 12000) 730 false = 0 := by decide
+example : indemnizacionPorMuerte (usd 12000) 730 false = usd 24000 := by decide
+example : indemnizacionPorMuerte (usd 12000) 731 false = 0 := by decide
 example : indemnizacionPorMuerte (usd 12000) 300 true = 0 := by decide
 
 /-- Los incisos tal como están escritos: el segundo ("después de los ciento
@@ -145,8 +148,9 @@ theorem traslape_incisos_2_y_5 : inciso2 800 = true ∧ inciso5 800 = true := by
 /-- Defecto: el día 730 no es "antes de dos años" ni "después de dos años". -/
 theorem vacio_en_el_dia_730 : inciso3 730 = false ∧ inciso5 730 = false := by decide
 
-/-- El modelo resuelve el día 730 sin indemnización por muerte. -/
-example : tramoDeMuerte 730 = .ninguno := by decide
+/-- El modelo resuelve el día 730 con la mitad: el quinto inciso solo niega la
+indemnización "después de dos años" (I-165). -/
+example : tramoDeMuerte 730 = .mitad := by decide
 
 /-! ## Art. 370: incapacidad permanente y absoluta -/
 
@@ -359,10 +363,12 @@ incapacidad total y permanente para el trabajo y que por carecer de bienes se
 halle en condiciones de no poder subsistir por sí mismo." Y: "Toda persona que
 pasa de sesenta años se entenderá incapacitada para el trabajo en los términos
 del numeral anterior." La incapacidad y la carencia de bienes son las de la
-fecha de la muerte (I-171). -/
+fecha de la muerte. Con la edad en años cumplidos, quien cumplió dieciocho ya
+es mayor de dieciocho y quien cumplió sesenta ya pasa de sesenta (I-171, que
+sigue a I-04). -/
 def numeral1 (a : Aspirante) : Bool :=
-  a.esVaron && decide (18 < a.edad)
-    && !((a.incapacitadoTotalYPermanente || decide (60 < a.edad)) && a.sinBienes)
+  a.esVaron && decide (18 ≤ a.edad)
+    && !((a.incapacitadoTotalYPermanente || decide (60 ≤ a.edad)) && a.sinBienes)
 
 /-- Numeral 2: "Las descendientes casadas a la fecha del fallecimiento de la
 víctima". -/
@@ -411,6 +417,16 @@ theorem hijo_y_hija_en_igualdad_de_condiciones :
 /-- Un varón mayor de sesenta años y sin bienes sí conserva el derecho. -/
 example : sinDerechoALaIndemnizacion
     { descendienteDeVeinte true with edad := 61, sinBienes := true } = false := by decide
+
+/-- Con dieciocho años cumplidos el varón sano ya queda sin derecho; con
+diecisiete lo conserva (I-171). -/
+example : sinDerechoALaIndemnizacion { descendienteDeVeinte true with edad := 18 } = true ∧
+    sinDerechoALaIndemnizacion { descendienteDeVeinte true with edad := 17 } = false := by
+  decide
+
+/-- Con sesenta años cumplidos y sin bienes se entiende incapacitado (I-171). -/
+example : sinDerechoALaIndemnizacion
+    { descendienteDeVeinte true with edad := 60, sinBienes := true } = false := by decide
 
 /-! ## Art. 382: pensiones vitalicias -/
 
