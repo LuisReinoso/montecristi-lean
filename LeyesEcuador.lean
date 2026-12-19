@@ -201,3 +201,4 @@ import LeyesEcuador.CodigoMonetario.ComfSanciones
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios
+import LeyesEcuador.CodigoCivil.CivilTestamentos

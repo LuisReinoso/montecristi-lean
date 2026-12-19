@@ -1041,158 +1041,158 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1039,sin_regla,,definición o declaración general; sin regla computable
 1040,sin_regla,,definición o declaración general; sin regla computable
 1041,sin_regla,,definición o declaración general; sin regla computable
-1042,pendiente,,
-1043,pendiente,,
-1044,pendiente,,
-1045,pendiente,,
-1046,pendiente,,
-1047,pendiente,,
-1048,pendiente,,
-1049,pendiente,,
+1042,sin_regla,,la facultad de testar es indelegable; prohibición sin cifra
+1043,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1044,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1045,sin_regla,,nulidad total del testamento con fuerza; la fuerza la califica el juez
+1046,sin_regla,,"define testamento solemne, menos solemne, abierto y cerrado"
+1047,sin_regla,,competencia del juez del último domicilio para abrir el testamento
+1048,sin_regla,,el juez verifica la muerte antes de abrir; trámite sin plazo
+1049,sin_regla,,el testamento solemne es escrito; requisito de forma sin cifra
 1050,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
-1051,pendiente,,
-1052,pendiente,,
-1053,pendiente,,
-1054,pendiente,,
-1055,pendiente,,
-1056,pendiente,,
-1057,pendiente,,
-1058,pendiente,,
-1059,pendiente,,
-1060,pendiente,,
-1061,pendiente,,
-1062,pendiente,,
-1063,pendiente,,
-1064,pendiente,,
-1065,pendiente,,
-1066,pendiente,,
-1067,pendiente,,
-1068,pendiente,,
-1069,pendiente,,
-1070,pendiente,,
-1071,pendiente,,
-1072,pendiente,,
-1073,pendiente,,
-1074,pendiente,,
-1075,pendiente,,
-1076,pendiente,,
-1077,pendiente,,
-1078,pendiente,,
-1079,pendiente,,
-1080,pendiente,,
-1081,pendiente,,
-1082,pendiente,,
-1083,pendiente,,
-1084,pendiente,,
-1085,pendiente,,
-1086,pendiente,,
-1087,pendiente,,
-1088,pendiente,,
-1089,pendiente,,
-1090,pendiente,,
-1091,pendiente,,
-1092,pendiente,,
-1093,pendiente,,
-1094,pendiente,,
-1095,pendiente,,
-1096,pendiente,,
-1097,pendiente,,
-1098,pendiente,,
-1099,pendiente,,
-1100,pendiente,,
-1101,pendiente,,
-1102,pendiente,,
-1103,pendiente,,
-1104,pendiente,,
-1105,pendiente,,
-1106,pendiente,,
-1107,pendiente,,
-1108,pendiente,,
-1109,pendiente,,
-1110,pendiente,,
-1111,pendiente,,
-1112,pendiente,,
-1113,pendiente,,
-1114,pendiente,,
-1115,pendiente,,
-1116,pendiente,,
-1117,pendiente,,
-1118,pendiente,,
-1119,pendiente,,
-1120,pendiente,,
-1121,pendiente,,
-1122,pendiente,,
-1123,pendiente,,
-1124,pendiente,,
-1125,pendiente,,
-1126,pendiente,,
-1127,pendiente,,
-1128,pendiente,,
-1129,pendiente,,
-1130,pendiente,,
-1131,pendiente,,
-1132,pendiente,,
-1133,pendiente,,
-1134,pendiente,,
-1135,pendiente,,
-1136,pendiente,,
-1137,pendiente,,
-1138,pendiente,,
-1139,pendiente,,
-1140,pendiente,,
-1141,pendiente,,
-1142,pendiente,,
-1143,pendiente,,
-1144,pendiente,,
-1145,pendiente,,
-1146,pendiente,,
-1147,pendiente,,
-1148,pendiente,,
-1149,pendiente,,
-1150,pendiente,,
-1151,pendiente,,
-1152,pendiente,,
-1153,pendiente,,
-1154,pendiente,,
-1155,pendiente,,
-1156,pendiente,,
-1157,pendiente,,
-1158,pendiente,,
-1159,pendiente,,
-1160,pendiente,,
-1161,pendiente,,
-1162,pendiente,,
-1163,pendiente,,
-1164,pendiente,,
-1165,pendiente,,
-1166,pendiente,,
-1167,pendiente,,
-1168,pendiente,,
-1169,pendiente,,
-1170,pendiente,,
-1171,pendiente,,
-1172,pendiente,,
-1173,pendiente,,
-1174,pendiente,,
-1175,pendiente,,
-1176,pendiente,,
-1177,pendiente,,
-1178,pendiente,,
-1179,pendiente,,
-1180,pendiente,,
-1181,pendiente,,
-1182,pendiente,,
-1183,pendiente,,
-1184,pendiente,,
-1185,pendiente,,
-1186,pendiente,,
-1187,pendiente,,
-1188,pendiente,,
-1189,pendiente,,
-1190,pendiente,,
-1191,pendiente,,
-1192,pendiente,,
-1193,pendiente,,
+1051,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1052,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1053,sin_regla,,unidad de acto del testamento abierto; solemnidad sin cifra
+1054,sin_regla,,menciones que debe contener el testamento abierto
+1055,sin_regla,,lectura en alta voz del testamento abierto; solemnidad sin cifra
+1056,sin_regla,,"firmas del testador, testigos y notario; firma a ruego"
+1057,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1058,sin_regla,,publicación del testamento otorgado ante cinco testigos; trámite judicial
+1059,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1060,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1061,sin_regla,,solemnidades del otorgamiento del testamento cerrado
+1062,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1063,sin_regla,,apertura judicial del testamento cerrado y reconocimiento de firmas
+1064,sin_regla,,nulidad por omitir formalidades y salvedad por designaciones; calificación judicial
+1065,sin_regla,,validez del testamento extranjero según la ley del lugar; prueba de autenticidad
+1066,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1067,sin_regla,,visto bueno del jefe de legación y remisión al Ministerio; trámite
+1068,sin_regla,,enumera los testamentos privilegiados
+1069,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1070,sin_regla,,solemnidades comunes de los privilegiados: intención expresa y acto continuo
+1071,sin_regla,,ante qué oficiales se otorga el testamento militar
+1072,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1073,sin_regla,,circunstancias de guerra que habilitan para testar militarmente
+1074,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1075,sin_regla,,visto bueno y remisión del testamento militar al Ministerio de Defensa
+1076,sin_regla,,testamento militar cerrado; remite al Art. 1061
+1077,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1078,sin_regla,,custodia del testamento marítimo y anotación en el diario
+1079,sin_regla,,entrega del ejemplar al agente consular o capitán del puerto
+1080,sin_regla,,quiénes pueden testar a bordo de un buque de guerra
+1081,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1082,sin_regla,,testamento marítimo cerrado; remite al Art. 1061
+1083,sin_regla,,testamento en buques mercantes; remite al Art. 1077
+1084,sin_regla,,el asignatario debe ser persona cierta; destino de asignaciones de beneficencia
+1085,sin_regla,,el error en el nombre del asignatario no vicia si no hay duda
+1086,sin_regla,,asignación motivada por error de hecho se tiene por no escrita
+1087,sin_regla,,nulidad de las disposiciones captatorias
+1088,sin_regla,,no vale la disposición expresada solo por sí o no
+1089,sin_regla,,"incapacidad del notario, testigos y sus parientes para recibir"
+1090,sin_regla,,el acreedor que consta solo por el testamento se trata como legatario
+1091,sin_regla,,la elección del asignatario no depende del arbitrio ajeno
+1092,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1093,sin_regla,,asignación ambigua entre varias personas no vale
+1094,sin_regla,,la asignación debe ser universal o de especies o géneros determinables
+1095,sin_regla,,ejecución de la asignación dejada al arbitrio de un heredero interesado
+1096,sin_regla,,la asignación transferida lleva sus cargas; repudio por gravamen
+1097,sin_regla,,prevalece la voluntad del testador claramente manifestada
+1098,sin_regla,,define asignación condicional y remite a las obligaciones condicionales
+1099,sin_regla,,condición de hecho presente o pasado
+1100,sin_regla,,condición ya cumplida en vida del testador; presunciones sin cifra
+1101,sin_regla,,la condición de no impugnar no alcanza a la nulidad por forma
+1102,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1103,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1104,sin_regla,,pensión o usufructo mientras el asignatario siga soltero o viudo
+1105,sin_regla,,validez de la condición de casarse con persona determinada o de abrazar un estado
+1106,sin_regla,,efectos de la condición suspensiva pendiente y cumplida
+1107,sin_regla,,remite al Título de la propiedad fiduciaria
+1108,sin_regla,,remite al Título de las obligaciones a plazo
+1109,sin_regla,,"clasifica los días ciertos, inciertos, determinados e indeterminados"
+1110,sin_regla,,asignación desde un día anterior a la muerte se debe desde la apertura
+1111,sin_regla,,el día incierto e indeterminado es condición
+1112,sin_regla,,efectos de la asignación desde día cierto y determinado
+1113,sin_regla,,asignación desde día cierto e indeterminado es condicional
+1114,sin_regla,,asignación desde día incierto es condicional
+1115,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1116,sin_regla,,asignación hasta día incierto constituye usufructo
+1117,sin_regla,,define el modo y que no suspende la adquisición
+1118,sin_regla,,define la cláusula resolutoria en las asignaciones modales
+1119,sin_regla,,no se exige caución para adquirir la cosa asignada modalmente
+1120,sin_regla,,el modo en beneficio exclusivo del asignatario no obliga
+1121,sin_regla,,"modo imposible, ilícito o ininteligible; cumplimiento análogo aprobado por el juez"
+1122,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1123,sin_regla,,transmisibilidad del modo a los herederos del asignatario
+1124,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1125,sin_regla,,los asignatarios a título universal son herederos
+1126,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1127,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1128,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1129,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1130,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1131,sin_regla,,salva la acción de reforma de los legitimarios y el cónyuge
+1132,sin_regla,,los asignatarios a título singular son legatarios
+1133,sin_regla,,legados de cosas no apropiables o de uso público
+1134,sin_regla,,legado de especie ajena; se debe el justo precio que fija el juez
+1135,sin_regla,,nulidad del legado de cosa ajena y sus excepciones
+1136,sin_regla,,se debe el legado si la cosa ajena pasó al testador
+1137,sin_regla,,cosa ajena adquirida después de la muerte del testador
+1138,sin_regla,,presunción de legar solo la cuota que tenía el testador
+1139,sin_regla,,especie no hallada en el lugar designado; mediana calidad
+1140,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1141,sin_regla,,vale el legado de cosa futura si llega a existir
+1142,sin_regla,,legado de una especie entre muchas; mediana calidad
+1143,sin_regla,,legado de género; cosa de mediana calidad
+1144,sin_regla,,cosa entre varias que el testador creyó tener
+1145,sin_regla,,"elección de la cosa legada por el deudor, el legatario o un tercero"
+1146,sin_regla,,la especie se debe en el estado en que existía a la muerte
+1147,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1148,sin_regla,,el legado de parte de un predio incluye las servidumbres necesarias
+1149,sin_regla,,qué comprende el legado de una casa con sus muebles o de una finca
+1150,sin_regla,,legado de un rebaño
+1151,sin_regla,,legado de cuotas de una cosa; remite a las reglas de división
+1152,sin_regla,,la especie pasa con sus servidumbres y cargas reales
+1153,sin_regla,,cláusula de no enajenar sin derecho de tercero se tiene por no escrita
+1154,sin_regla,,legado de créditos y de sus intereses devengados
+1155,sin_regla,,legado de la prenda al deudor extingue solo la prenda
+1156,sin_regla,,condonación testamentaria y posterior cobro
+1157,sin_regla,,la condonación indeterminada comprende las deudas a la fecha del testamento
+1158,sin_regla,,legado a un acreedor no se imputa a su crédito salvo expresión
+1159,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1160,sin_regla,,deudas confesadas sin principio de prueba se tienen por legados
+1161,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1162,sin_regla,,"destrucción, enajenación o alteración de la especie legada"
+1163,sin_regla,,define donación revocable e irrevocable
+1164,sin_regla,,solemnidades de la donación revocable y confirmación testamentaria
+1165,sin_regla,,nulidad de donaciones revocables de incapaces; las de cónyuges son revocables
+1166,sin_regla,,remite al Art. 1038 para el otorgamiento
+1167,sin_regla,,el donatario revocable tiene derechos de usufructuario
+1168,sin_regla,,donaciones revocables singulares son legados anticipados; preferencia
+1169,sin_regla,,donación revocable de todos los bienes se mira como institución de heredero
+1170,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1171,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1172,sin_regla,,revocación expresa o tácita de las donaciones
+1173,sin_regla,,remite al Título de las asignaciones forzosas
+1174,sin_regla,,define el derecho de acrecer
+1175,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1176,sin_regla,,acrecimiento entre cláusulas de un mismo instrumento; revocación presunta
+1177,sin_regla,,los coasignatarios conjuntos se reputan una sola persona
+1178,sin_regla,,se puede repudiar la porción que acrece pero no solo la propia
+1179,sin_regla,,la porción que acrece lleva sus gravámenes
+1180,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1181,sin_regla,,"acrecimiento entre coasignatarios de usufructo, uso o pensión"
+1182,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1183,sin_regla,,define la sustitución vulgar y fideicomisaria
+1184,sin_regla,,sustitución hecha para un caso vale para los demás
+1185,sin_regla,,la sustitución puede ser de varios grados
+1186,sin_regla,,se puede sustituir uno a muchos y muchos a uno
+1187,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1188,sin_regla,,el sustituto del sustituto se llama en los mismos casos
+1189,sin_regla,,los descendientes del asignatario no se presumen sustitutos
+1190,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1191,sin_regla,,define la sustitución fideicomisaria y remite a la propiedad fiduciaria
+1192,sin_regla,,sustitutos del fideicomisario son vulgares; no transmiten la expectativa
+1193,sin_regla,,la sustitución no se presume fideicomisaria
 1194,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1195,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1196,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
