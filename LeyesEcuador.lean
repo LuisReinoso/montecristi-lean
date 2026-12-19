@@ -205,3 +205,4 @@ import LeyesEcuador.COIP.COIPRangos
 import LeyesEcuador.COIP.COIPGravesViolaciones
 import LeyesEcuador.COIP.COIPDerechoHumanitario
 import LeyesEcuador.COIP.COIPVidaIntegridad
+import LeyesEcuador.COIP.COIPLibertadSexual
