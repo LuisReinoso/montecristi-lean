@@ -2669,6 +2669,29 @@ ConsumidorLlamadas.lean,126,lodc,27,sí,no,1.0,55,55,sí,toda llamada telefónic
 ConsumidorLlamadas.lean,129,lodc,31,sí,no,1.0,55,55,sí,cuando se trate de temas relacionados a la prevención de fraude o validación de datos en servicios solicitados o contrat
 ConsumidorPrincipios.lean,31,lodc,18,sí,no,1.0,1 425,1,sí,sus normas por tratarse de una ley de carácter orgánico prevalecerán sobre las disposiciones contenidas en leyes ordinar
 ConsumidorPrincipios.lean,54,lodc,20,sí,no,1.0,1 326.3,1,sí,en caso de duda en la interpretación de esta ley se la aplicará en el sentido más favorable al consumidor
+ConsumidorSanciones.lean,41,lodc,15,sí,no,1.0,62,62,sí,válida y legítimamente en la promoción y defensa de los derechos que esta ley consagra
+ConsumidorSanciones.lean,43,lodc,9,sí,no,1.0,62,62,sí,conformarse con un número no menor a cincuenta miembros
+ConsumidorSanciones.lean,43,lodc,5,sí,no,1.0,62,62,sí,no perseguir fines de lucro
+ConsumidorSanciones.lean,76,lodc,16,sí,no,1.0,70,70,sí,serán sancionadas con una multa de cien a mil dólares de los estados unidos de américa
+ConsumidorSanciones.lean,80,lodc,33,sí,no,1.0,70,70,sí,en el caso de ser una persona obligada a llevar contabilidad la sanción será de uno 1 hasta diez 10 salarios básicos uni
+ConsumidorSanciones.lean,86,lodc,21,sí,no,1.0,70,70,sí,estas sanciones no serán aplicables a infracciones tipificadas en el código orgánico monetario y financiero ni la ley or
+ConsumidorSanciones.lean,122,lodc,8,sí,no,1.0,71,22 71,sí,en un plazo no superior a treinta días
+ConsumidorSanciones.lean,126,lodc,28,sí,no,1.0,71,71,sí,será sancionado con una multa equivalente al valor del bien o servicio que en ningún caso será inferior a ciento veinte
+ConsumidorSanciones.lean,142,lodc,17,sí,no,1.0,72,72,sí,será sancionado con una multa de mil a cuatro mil dólares de los estados unidos de américa
+ConsumidorSanciones.lean,147,lodc,19,sí,no,1.0,72,72,sí,la difusión de la rectificación no será menor al treinta por ciento 30 de la difusión del mensaje sancionado
+ConsumidorSanciones.lean,165,lodc,16,sí,no,1.0,58 74,74,sí,será sancionado con multa de mil a cinco mil dólares de los estados unidos de américa
+ConsumidorSanciones.lean,169,lodc,16,sí,no,1.0,75,75,sí,será sancionado con una multa de cincuenta a quinientos dólares de los estados unidos de américa
+ConsumidorSanciones.lean,173,lodc,8,sí,no,1.0,75,75,sí,a que le sea restituido el valor cancelado
+ConsumidorSanciones.lean,177,lodc,17,sí,no,1.0,77,77,sí,será sancionado con una multa de mil a cinco mil dólares de los estados unidos de américa
+ConsumidorSanciones.lean,182,lodc,16,sí,no,1.0,79,79,sí,será sancionado con multa de quinientos a cinco mil dólares de los estados unidos de américa
+ConsumidorSanciones.lean,196,lodc,15,sí,no,1.0,76,76,sí,pongan en venta una cantidad de localidades que supere la capacidad de los respectivos recintos
+ConsumidorSanciones.lean,200,lodc,15,sí,no,1.0,76,76,sí,serán sancionados con multa equivalente al diez por ciento 10 del valor recaudado en taquilla
+ConsumidorSanciones.lean,201,lodc,25,sí,no,1.0,76,76,sí,en caso de reincidencia a lo dispuesto en el presente artículo la multa será equivalente al veinte por ciento 20 del val
+ConsumidorSanciones.lean,221,lodc,24,sí,no,1.0,80,80,sí,se considerará reincidente al proveedor que sea sancionado por una misma infracción a esta ley dos veces o más dentro de
+ConsumidorSanciones.lean,227,lodc,20,sí,no,1.0,80,80,sí,en caso de reincidencia en las infracciones que establece la presente ley la multa señalada podrá ser elevada al doble
+ConsumidorSanciones.lean,258,lodc,8,sí,no,1.0,85,85,sí,se concederá el plazo de hasta quince días
+ConsumidorSanciones.lean,259,lodc,10,sí,no,1.0,85,85,sí,el plazo antes señalado podrá extenderse hasta por treinta días
+ConsumidorSanciones.lean,271,lodc,22,sí,no,1.0,86,86,sí,se podrá interponer el recurso de apelación dentro del término de tres días contados a partir de la notificación con el
 ConsumidorServiciosPublicos.lean,26,lodc,19,sí,no,1.0,33 369,33,sí,en caso de seguros de vida su monto nunca podrá ser menor al establecido en el código del trabajo
 ConsumidorServiciosPublicos.lean,59,lodc,23,sí,no,1.0,34,34,sí,en lo referente a reintegros y devoluciones los mismos criterios que se utilicen para los recargos por mora en el pago d
 ConsumidorServiciosPublicos.lean,77,lodc,18,sí,no,1.0,37,37,sí,las facturas deberán ser entregadas al usuario con no menos de diez días de anticipación a su vencimiento
@@ -3456,6 +3479,37 @@ Iva.lean,297,lrti,27,sí,no,1.0,innumerado-tras-74-1,innumerado-tras-74-1,sí,la
 Iva.lean,305,lrti,10,sí,no,1.0,innumerado-tras-74-1,74 innumerado-tras-74-1,sí,se cobrará una multa del 100 adicional sobre dichos valores
 Iva.lean,316,lrti,13,sí,no,1.0,74,74,sí,en un tiempo no mayor a noventa 90 días de presentada su solicitud
 Iva.lean,317,lrti,6,sí,no,1.0,74,74,sí,se reconocerán los respectivos intereses legales
+LrtiPagosIvaIce.lean,25,lrti,32,sí,no,1.0,13,13,sí,las comisiones por exportaciones que consten en el respectivo contrato y las pagadas para la promoción del turismo recep
+LrtiPagosIvaIce.lean,36,lrti,33,sí,no,1.0,13,13,sí,el 75 de las primas de cesión o reaseguros contratados con sociedades que no tengan establecimiento permanente o represe
+LrtiPagosIvaIce.lean,40,lrti,11,sí,no,1.0,13,13,sí,se retendrá en la fuente sobre el 100 de las primas
+LrtiPagosIvaIce.lean,53,lrti,23,sí,no,1.0,13,13,sí,los pagos efectuados por las agencias internacionales de prensa registradas en la secretaría de comunicación del estado
+LrtiPagosIvaIce.lean,55,lrti,19,sí,no,1.0,13,13,sí,el 90 del valor de los contratos de fletamento de naves para empresas de transporte aéreo o marítimo internacional
+LrtiPagosIvaIce.lean,65,lrti,15,sí,no,1.0,51.5,51.5,sí,en la proporción que le corresponda de acuerdo con su participación efectiva en la cfc
+LrtiPagosIvaIce.lean,74,lrti,23,sí,no,1.0,51.5,51.5,sí,únicamente podrá disminuirse de la base imponible positiva declarada en ejercicios fiscales posteriores correspondiente
+LrtiPagosIvaIce.lean,88,lrti,29,sí,no,1.0,55,55,sí,siempre que el valor en aduana del envío sea menor o igual al equivalente al 5 de la fracción básica desgravada del impu
+LrtiPagosIvaIce.lean,103,lrti,25,sí,no,1.0,56,56,sí,que cobren a sus miembros cánones alícuotas o cuotas que no excedan de 1 500 dólares de los estados unidos de américa en
+LrtiPagosIvaIce.lean,113,lrti,20,sí,no,1.0,56,56,sí,permanezca en el país por menos de 90 días y no cuente con residencia temporal o permanente en el país
+LrtiPagosIvaIce.lean,124,lrti,31,sí,no,1.0,59,59,sí,la base imponible en las importaciones es el resultado de sumar al valor en aduana los impuestos aranceles tasas derecho
+LrtiPagosIvaIce.lean,142,lrti,26,sí,no,1.0,innumerado-tras-66-1,innumerado-tras-66-1,sí,como gasto deducible únicamente en la declaración de impuesto a la renta correspondiente al ejercicio económico en el qu
+LrtiPagosIvaIce.lean,153,lrti,9,sí,no,1.0,72 74,72 74,sí,en un tiempo no mayor a noventa 90 días
+LrtiPagosIvaIce.lean,154,lrti,16,sí,no,1.0,72 74,72,sí,se reconocerán intereses si vencido el término antes indicado no se hubiese reembolsado el iva reclamado
+LrtiPagosIvaIce.lean,163,lrti,26,sí,no,1.0,72,72 73,sí,de detectarse falsedad en la información el responsable será sancionado con una multa equivalente al doble del valor con
+LrtiPagosIvaIce.lean,173,lrti,7,sí,no,1.0,72,72,sí,no es aplicable a la actividad petrolera
+LrtiPagosIvaIce.lean,174,lrti,26,sí,no,1.0,72,72,sí,excepto en exportaciones mineras en las que será aplicable el reintegro del iva pagado por los periodos correspondientes
+LrtiPagosIvaIce.lean,198,lrti,21,sí,no,1.0,innumerado-tras-74-2,innumerado-tras-74-2,sí,tienen derecho a que el 50 del impuesto al valor agregado pagado en gastos de desarrollo pre producción y post producció
+LrtiPagosIvaIce.lean,200,lrti,27,sí,no,1.0,innumerado-tras-74-2,innumerado-tras-74-2,sí,no están abarcadas en este incentivo las sociedades que se dediquen a las actividades de programación y transmisión aún
+LrtiPagosIvaIce.lean,211,lrti,23,sí,no,1.0,76,76,sí,el precio de venta del fabricante menos el iva y el ice más un treinta por ciento 30 de margen mínimo de comercializació
+LrtiPagosIvaIce.lean,217,lrti,35,sí,no,1.0,76,76,sí,no será inferior al resultado de incrementar al precio de venta del fabricante menos el iva y el ice o al precio ex adua
+LrtiPagosIvaIce.lean,231,lrti,16,sí,no,1.0,76,76,sí,la base imponible corresponderá al total de litros vendidos o importados multiplicado por su grado alcohólico
+LrtiPagosIvaIce.lean,240,lrti,24,sí,no,1.0,76,76,sí,supere el valor de cuatro coma setenta y dos dólares de los estados unidos de américa usd 4 72 por litro de bebida alcoh
+LrtiPagosIvaIce.lean,242,lrti,21,sí,no,1.0,76,76,sí,sobre el excedente que resulte del precio de venta del fabricante o ex aduana menos el valor antes referido por litro
+LrtiPagosIvaIce.lean,245,lrti,20,sí,no,1.0,76,76,sí,siempre que su precio de venta del fabricante o ex aduana supere dos veces el límite señalado en este artículo
+LrtiPagosIvaIce.lean,262,lrti,10,sí,no,1.0,77,77 82,sí,contengan menos del setenta por ciento 70 de ingredientes nacionales
+LrtiPagosIvaIce.lean,268,lrti,9,sí,no,1.0,77,77,sí,no podrán venderlas o enajenarlas durante cinco 5 años
+LrtiPagosIvaIce.lean,273,lrti,29,sí,no,1.0,77,77,sí,cuya base imponible según lo previsto en el artículo 76 de esta ley sea de hasta treinta mil dólares de los estados unid
+LrtiPagosIvaIce.lean,276,lrti,11,sí,no,1.0,77,77,sí,esta exoneración aplicará a razón de un vehículo por sujeto pasivo
+LrtiPagosIvaIce.lean,286,lrti,16,sí,no,1.0,77,77,sí,contengan como mínimo la adición del cincuenta por ciento 50 de materia prima reciclada post consumo
+LrtiPagosIvaIce.lean,288,lrti,7,sí,no,1.0,77,77,sí,jugos con contenido natural mayor al 50
 RentaPersonas.lean,22,lrti,30,sí,no,1.0,16,16,sí,la base imponible está constituida por la totalidad de los ingresos ordinarios y extraordinarios gravados con el impuest
 RentaPersonas.lean,29,lrti,26,sí,no,1.0,17,17,sí,menos el valor de los aportes personales al iess excepto cuando éstos sean pagados por el empleador sin que pueda dismin
 RentaPersonas.lean,31,lrti,24,sí,no,1.0,17,17,sí,a la base imponible prevista en el inciso anterior se sumará por una sola vez el impuesto a la renta asumido por el empl
@@ -3471,18 +3525,19 @@ RentaPersonas.lean,169,lrti,15,sí,no,1.0,36,36,sí,los beneficiarios pagarán e
 RentaPersonas.lean,184,lrti,11,sí,no,1.0,36,36,sí,impuesto a la renta sobre rentas provenientes de herencias legados donaciones
 RentaPersonas.lean,185,lrti,15,sí,no,1.0,36,36,sí,0 78 527 157 053 314 108 471 193 628 268 785 321 942 353
 RentaPersonas.lean,186,lrti,20,sí,no,1.0,36,36,sí,0 5 3 926 10 19 632 15 43 195 20 74 609 25 113 873 30 160 982 35
-RentaPersonas.lean,203,lrti,51,sí,no,1.0,36,36,sí,se exonera del pago del impuesto a la herencia a los beneficiarios dentro del primer grado de consanguinidad con el caus
-RentaPersonas.lean,233,lrti,14,sí,no,1.0,36,36,sí,dentro del plazo de seis meses a contarse desde la aceptación expresa o tácita
-RentaPersonas.lean,238,lrti,26,sí,no,1.0,36,36,sí,prescribirá en diez años contados a partir de la fecha que fueron exigibles y en quince años si resulta incompleta o si
-RentaPersonas.lean,264,lrti,11,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el valor de la canasta familiar básica multiplicado por siete 7
-RentaPersonas.lean,265,lrti,12,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,1 9 2 11 3 14 4 17 5 o más 20
-RentaPersonas.lean,266,lrti,11,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el valor de la canasta familiar básica multiplicado por cien 100
-RentaPersonas.lean,277,lrti,33,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el monto de la rebaja por gastos personales será equivalente al 18 del menor valor entre los gastos personales declarado
-RentaPersonas.lean,284,lrti,24,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,si el valor de la rebaja aplicada supera al del impuesto a la renta causado no se configurará pago en exceso por la dife
-RentaPersonas.lean,326,lrti,28,sí,no,1.0,41,41,sí,será equivalente al cincuenta por ciento 50 del impuesto a la renta causado del ejercicio fiscal anterior menos las rete
-RentaPersonas.lean,341,lrti,25,sí,no,1.0,42,42,sí,las personas naturales cuyos ingresos brutos durante el ejercicio fiscal no excedieren de la fracción básica no gravada
-RentaPersonas.lean,343,lrti,24,sí,no,1.0,42,42,sí,los contribuyentes domiciliados en el exterior que no tengan representante en el país y que exclusivamente tengan ingres
-RentaPersonas.lean,350,lrti,21,sí,no,1.0,42,42,sí,todas las demás personas están obligadas a presentar declaración aún cuando la totalidad de sus rentas estén constituida
+RentaPersonas.lean,205,lrti,27,sí,no,1.0,36 43,36,sí,con excepción de los hijos del causante que sean menores de edad o con discapacidad en el porcentaje y proporcionalidad
+RentaPersonas.lean,215,lrti,33,sí,no,1.0,36 43,36,sí,en el caso de que los beneficiarios de herencias y legados se encuentren dentro del primer grado de consanguinidad con e
+RentaPersonas.lean,251,lrti,14,sí,no,1.0,36,36,sí,dentro del plazo de seis meses a contarse desde la aceptación expresa o tácita
+RentaPersonas.lean,256,lrti,26,sí,no,1.0,36,36,sí,prescribirá en diez años contados a partir de la fecha que fueron exigibles y en quince años si resulta incompleta o si
+RentaPersonas.lean,282,lrti,11,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el valor de la canasta familiar básica multiplicado por siete 7
+RentaPersonas.lean,283,lrti,12,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,1 9 2 11 3 14 4 17 5 o más 20
+RentaPersonas.lean,284,lrti,11,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el valor de la canasta familiar básica multiplicado por cien 100
+RentaPersonas.lean,295,lrti,33,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,el monto de la rebaja por gastos personales será equivalente al 18 del menor valor entre los gastos personales declarado
+RentaPersonas.lean,302,lrti,24,sí,no,1.0,innumerado-tras-10-2,innumerado-tras-10-2,sí,si el valor de la rebaja aplicada supera al del impuesto a la renta causado no se configurará pago en exceso por la dife
+RentaPersonas.lean,344,lrti,28,sí,no,1.0,41,41,sí,será equivalente al cincuenta por ciento 50 del impuesto a la renta causado del ejercicio fiscal anterior menos las rete
+RentaPersonas.lean,359,lrti,25,sí,no,1.0,42,42,sí,las personas naturales cuyos ingresos brutos durante el ejercicio fiscal no excedieren de la fracción básica no gravada
+RentaPersonas.lean,361,lrti,24,sí,no,1.0,42,42,sí,los contribuyentes domiciliados en el exterior que no tengan representante en el país y que exclusivamente tengan ingres
+RentaPersonas.lean,368,lrti,21,sí,no,1.0,42,42,sí,todas las demás personas están obligadas a presentar declaración aún cuando la totalidad de sus rentas estén constituida
 RentaSectorial.lean,21,lrti,8,sí,no,1.0,19,19,sí,todas las sociedades están obligadas a llevar contabilidad
 RentaSectorial.lean,21,lrti,22,sí,no,1.0,19,19,sí,también lo estarán las personas naturales y sucesiones indivisas cuyos ingresos brutos del ejercicio fiscal inmediato an
 RentaSectorial.lean,36,lrti,35,sí,no,1.0,26,26,sí,la utilidad o pérdida en la transferencia de activos sujetos a depreciación se establecerá restando del precio de venta
@@ -3523,35 +3578,36 @@ RentaSociedades.lean,88,lrti,9,sí,no,1.0,innumerado-tras-37-2,innumerado-tras-3
 RentaSociedades.lean,90,lrti,27,sí,no,1.0,innumerado-tras-37-2,innumerado-tras-37-2,sí,siempre que los beneficiarios efectivos de las acciones participaciones o derechos representativos de capital sean los m
 RentaSociedades.lean,101,lrti,16,sí,no,1.0,37.1,37.1,sí,tendrán una reducción porcentual del diez por ciento 10 en programas o proyectos calificados como prioritarios
 RentaSociedades.lean,102,lrti,13,sí,no,1.0,37.1,37.1,sí,y del ocho por ciento 8 en el resto de programas y proyectos
-RentaSociedades.lean,122,lrti,23,sí,no,1.0,37.2,37.2,sí,gozarán de una reducción de tres puntos porcentuales 3 sobre la tarifa del impuesto a la renta aplicable hasta por quinc
-RentaSociedades.lean,123,lrti,22,sí,no,1.0,37.2,37.2 37.3,sí,el plazo de la reducción se contará desde el primer ejercicio fiscal en que se generaren utilidades atribuibles a la nue
-RentaSociedades.lean,125,lrti,29,sí,no,1.0,37.2,37.2,sí,la reducción acumulada durante el periodo de la inversión no excederá en ningún caso el monto de la inversión o el plazo
-RentaSociedades.lean,145,lrti,18,sí,no,1.0,37.3,37.3,sí,una reducción especial de hasta cinco puntos porcentuales 5 sobre la tarifa de impuesto a la renta aplicable
-RentaSociedades.lean,146,lrti,21,sí,no,1.0,37.3,37.3,sí,no excederá en ningún caso el monto de la inversión o el plazo del beneficio estipulado en el contrato de inversión
-RentaSociedades.lean,167,lrti,36,sí,no,1.0,innumerado-tras-37.3-2,innumerado-tras-37.3-2,sí,las sociedades que tengan la condición de micro y pequeñas empresas así como aquellas que tengan condiciones de exportad
-RentaSociedades.lean,169,lrti,20,sí,no,1.0,innumerado-tras-37.3-2,innumerado-tras-37.3-2,sí,para exportadores habituales esta tarifa se aplicará siempre que en el correspondiente ejercicio fiscal se mantenga o in
-RentaSociedades.lean,185,lrti,11,sí,no,1.0,39,39,sí,pagarán la tarifa general prevista para sociedades sobre dicho ingreso gravable
-RentaSociedades.lean,187,lrti,17,sí,no,1.0,39,39,sí,se les aplicará una retención en la fuente equivalente a la máxima tarifa prevista para personas naturales
-RentaSociedades.lean,196,lrti,7,sí,no,1.0,39,39,sí,el 20 o más del valor real
-RentaSociedades.lean,197,lrti,9,sí,no,1.0,39,39,sí,un monto acumulado superior a trescientas fracciones básicas desgravadas
-RentaSociedades.lean,198,lrti,9,sí,no,1.0,39,39,sí,este monto se ampliará a mil fracciones básicas desgravadas
-RentaSociedades.lean,198,lrti,12,sí,no,1.0,39,39,sí,cuando dicha transacción no supere el 10 del total del capital accionario
-RentaSociedades.lean,199,lrti,13,sí,no,1.0,39,39,sí,no aplicará si existe un beneficiario efectivo que sea residente fiscal del ecuador
-RentaSociedades.lean,227,lrti,14,sí,no,1.0,39.2,39.2,sí,al impuesto a la renta único del 12 sobre el importe del monto distribuido
-RentaSociedades.lean,228,lrti,12,sí,no,1.0,39.2,39.2,sí,la distribución que se haga a una sociedad residente en el ecuador
-RentaSociedades.lean,229,lrti,43,sí,no,1.0,39.2,39.2,sí,en caso de que la distribución de dividendos sea realizada a no residentes se aplicará una tarifa del 10 sin embargo si
-RentaSociedades.lean,232,lrti,6,sí,no,1.0,39.2,39.2,sí,se aplicará una tarifa del 14
-RentaSociedades.lean,233,lrti,13,sí,no,1.0,39.2,39.2,sí,sobre los dividendos que correspondan a dicho incumplimiento con la tarifa del 14
-RentaSociedades.lean,258,lrti,41,sí,no,1.0,39.2,39.2,sí,cuando el perceptor sea una persona natural residente en el ecuador este tendrá derecho a una franja exenta de tres sala
-RentaSociedades.lean,263,lrti,5,sí,no,1.0,39.2,39.2,sí,el 100 del impuesto causado
-RentaSociedades.lean,284,lrti,28,sí,no,1.0,39.2,39.2,sí,se compensará como crédito tributario el valor pagado en el exterior relativo a dichos dividendos hasta el límite equiva
-RentaSociedades.lean,295,lrti,23,sí,no,1.0,39.3,39.3,sí,estarán sujetos a una retención en la fuente del impuesto a la renta del 15 si el perceptor es residente en paraísos fis
-RentaSociedades.lean,297,lrti,14,sí,no,1.0,39.3,39.3,sí,se aplicará la retención en la fuente con la tarifa general prevista para sociedades
-RentaSociedades.lean,307,lrti,26,sí,no,1.0,11,11,sí,con las utilidades gravables que obtuvieren dentro de los cinco períodos impositivos siguientes sin que se exceda en cad
-RentaSociedades.lean,335,lrti,31,sí,no,1.0,11,11,sí,en caso de liquidación de la sociedad o terminación de sus actividades en el país el saldo de la pérdida acumulada duran
-RentaSociedades.lean,341,lrti,9,sí,no,1.0,11,11,sí,no se aceptará la deducción de pérdidas por enajenación
-RentaSociedades.lean,342,lrti,8,sí,no,1.0,11,11,sí,cuando la transacción tenga lugar entre partes relacionadas
-RentaSociedades.lean,342,lrti,12,sí,no,1.0,11,11,sí,sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad
+RentaSociedades.lean,115,lrti,6,sí,no,1.0,37.1 37.2,37.2,sí,reducción de tres puntos porcentuales 3
+RentaSociedades.lean,132,lrti,23,sí,no,1.0,37.2,37.2,sí,gozarán de una reducción de tres puntos porcentuales 3 sobre la tarifa del impuesto a la renta aplicable hasta por quinc
+RentaSociedades.lean,133,lrti,22,sí,no,1.0,37.2,37.2 37.3,sí,el plazo de la reducción se contará desde el primer ejercicio fiscal en que se generaren utilidades atribuibles a la nue
+RentaSociedades.lean,135,lrti,29,sí,no,1.0,37.2,37.2,sí,la reducción acumulada durante el periodo de la inversión no excederá en ningún caso el monto de la inversión o el plazo
+RentaSociedades.lean,155,lrti,18,sí,no,1.0,37.3,37.3,sí,una reducción especial de hasta cinco puntos porcentuales 5 sobre la tarifa de impuesto a la renta aplicable
+RentaSociedades.lean,156,lrti,21,sí,no,1.0,37.3,37.3,sí,no excederá en ningún caso el monto de la inversión o el plazo del beneficio estipulado en el contrato de inversión
+RentaSociedades.lean,177,lrti,36,sí,no,1.0,innumerado-tras-37.3-2,innumerado-tras-37.3-2,sí,las sociedades que tengan la condición de micro y pequeñas empresas así como aquellas que tengan condiciones de exportad
+RentaSociedades.lean,179,lrti,20,sí,no,1.0,innumerado-tras-37.3-2,innumerado-tras-37.3-2,sí,para exportadores habituales esta tarifa se aplicará siempre que en el correspondiente ejercicio fiscal se mantenga o in
+RentaSociedades.lean,195,lrti,11,sí,no,1.0,39,39,sí,pagarán la tarifa general prevista para sociedades sobre dicho ingreso gravable
+RentaSociedades.lean,197,lrti,17,sí,no,1.0,39,39,sí,se les aplicará una retención en la fuente equivalente a la máxima tarifa prevista para personas naturales
+RentaSociedades.lean,206,lrti,7,sí,no,1.0,39,39,sí,el 20 o más del valor real
+RentaSociedades.lean,207,lrti,9,sí,no,1.0,39,39,sí,un monto acumulado superior a trescientas fracciones básicas desgravadas
+RentaSociedades.lean,208,lrti,9,sí,no,1.0,39,39,sí,este monto se ampliará a mil fracciones básicas desgravadas
+RentaSociedades.lean,208,lrti,12,sí,no,1.0,39,39,sí,cuando dicha transacción no supere el 10 del total del capital accionario
+RentaSociedades.lean,209,lrti,13,sí,no,1.0,39,39,sí,no aplicará si existe un beneficiario efectivo que sea residente fiscal del ecuador
+RentaSociedades.lean,237,lrti,14,sí,no,1.0,39.2,39.2,sí,al impuesto a la renta único del 12 sobre el importe del monto distribuido
+RentaSociedades.lean,238,lrti,12,sí,no,1.0,39.2,39.2,sí,la distribución que se haga a una sociedad residente en el ecuador
+RentaSociedades.lean,239,lrti,43,sí,no,1.0,39.2,39.2,sí,en caso de que la distribución de dividendos sea realizada a no residentes se aplicará una tarifa del 10 sin embargo si
+RentaSociedades.lean,242,lrti,6,sí,no,1.0,39.2,39.2,sí,se aplicará una tarifa del 14
+RentaSociedades.lean,243,lrti,13,sí,no,1.0,39.2,39.2,sí,sobre los dividendos que correspondan a dicho incumplimiento con la tarifa del 14
+RentaSociedades.lean,268,lrti,41,sí,no,1.0,39.2,39.2,sí,cuando el perceptor sea una persona natural residente en el ecuador este tendrá derecho a una franja exenta de tres sala
+RentaSociedades.lean,273,lrti,5,sí,no,1.0,39.2,39.2,sí,el 100 del impuesto causado
+RentaSociedades.lean,294,lrti,28,sí,no,1.0,39.2,39.2,sí,se compensará como crédito tributario el valor pagado en el exterior relativo a dichos dividendos hasta el límite equiva
+RentaSociedades.lean,305,lrti,23,sí,no,1.0,39.3,39.3,sí,estarán sujetos a una retención en la fuente del impuesto a la renta del 15 si el perceptor es residente en paraísos fis
+RentaSociedades.lean,307,lrti,14,sí,no,1.0,39.3,39.3,sí,se aplicará la retención en la fuente con la tarifa general prevista para sociedades
+RentaSociedades.lean,317,lrti,26,sí,no,1.0,11,11,sí,con las utilidades gravables que obtuvieren dentro de los cinco períodos impositivos siguientes sin que se exceda en cad
+RentaSociedades.lean,345,lrti,31,sí,no,1.0,11,11,sí,en caso de liquidación de la sociedad o terminación de sus actividades en el país el saldo de la pérdida acumulada duran
+RentaSociedades.lean,351,lrti,9,sí,no,1.0,11,11,sí,no se aceptará la deducción de pérdidas por enajenación
+RentaSociedades.lean,352,lrti,8,sí,no,1.0,11,11,sí,cuando la transacción tenga lugar entre partes relacionadas
+RentaSociedades.lean,352,lrti,12,sí,no,1.0,11,11,sí,sus parientes dentro del cuarto grado de consanguinidad o segundo de afinidad
 ResidenciaYBeneficios.lean,22,lrti,17,sí,no,1.0,4.1,4.1,sí,ciento ochenta y tres 183 días calendario o más consecutivos o no en el mismo período fiscal
 ResidenciaYBeneficios.lean,24,lrti,25,sí,no,1.0,4.1,4.1,sí,no haya permanecido en ningún otro país o jurisdicción más de ciento ochenta y tres 183 días calendario consecutivos o n
 ResidenciaYBeneficios.lean,35,lrti,11,sí,no,1.0,4.1,4.1,sí,el mayor valor de ingresos con respecto a cualquier otro país
@@ -3815,3 +3871,55 @@ LopdInclusionLaboral.lean,297,lopd,24,sí,no,1.0,57 152,57,sí,el permiso por ma
 LopdInclusionLaboral.lean,308,lopd,19,sí,no,1.0,57 330,57,sí,se prohíbe disminuir la remuneración de la o del trabajador con discapacidad por cualquier circunstancia relativa a su c
 LopdInclusionLaboral.lean,320,lopd,45,sí,no,1.0,57 58,58,sí,las y los servidores públicos y las y los empleados privados contratados en jornada de trabajo de ocho horas diarias que
 LopdInclusionLaboral.lean,338,lopd,51,sí,no,1.0,58,58,sí,el permiso médico otorgado a la niña niño o adolescente con discapacidad se trasladará a la persona en calidad de sustit
+LopdSanciones.lean,22,lopd,22,sí,no,1.0,66,66,sí,no se podrá impedir el libre ingreso permanencia ilimitada circulación y ejercicio de este derecho con excepción de los
+LopdSanciones.lean,43,lopd,15,sí,no,1.0,126 127 128,126,sí,se impondrá sanción pecuniaria de uno a cinco salarios básicos unificados del trabajador en general
+LopdSanciones.lean,44,lopd,15,sí,no,1.0,126 127 128,127,sí,se impondrá sanción pecuniaria de seis a diez salarios básicos unificados del trabajador en general
+LopdSanciones.lean,46,lopd,15,sí,no,1.0,126 127 128,128,sí,se impondrá sanción pecuniaria de once a quince salarios básicos unificados del trabajador en general
+LopdSanciones.lean,74,lopd,13,sí,no,1.0,126 127 128,126,sí,o la suspensión de actividades hasta por ocho días en caso de reincidencia
+LopdSanciones.lean,75,lopd,14,sí,no,1.0,126 127 128,127,sí,o suspensión de actividades hasta por quince días a juicio de la autoridad sancionadora
+LopdSanciones.lean,77,lopd,14,sí,no,1.0,126 127 128,128,sí,o suspensión de actividades hasta por treinta días a juicio de la autoridad sancionadora
+LopdSanciones.lean,93,lopd,11,sí,no,1.0,126,126,sí,negar o retrasar de manera injustificada por más de 10 días
+LopdSanciones.lean,97,lopd,21,sí,no,1.0,66 128,128,sí,impedir la asistencia e ingreso de animales adiestrados de asistencia debidamente certificados por la autoridad competen
+LopdSanciones.lean,112,lopd,28,sí,no,1.0,129,129,sí,en caso de concurrencia de infracciones se impondrá la sanción por la infracción más grave de ser todas de igual graveda
+LopdSanciones.lean,131,lopd,16,sí,no,1.0,130,130,sí,la acción para sancionar estas infracciones prescribe en ciento ochenta días luego de cometida la infracción
+LopdSanciones.lean,142,lopd,9,sí,no,1.0,134,134,sí,dentro de las veinticuatro horas siguientes a su presentación
+LopdSanciones.lean,147,lopd,19,sí,no,1.0,134,134,sí,no podrá fijarse en un término mayor de tres días desde la fecha en que se calificó la reclamación
+LopdSanciones.lean,149,lopd,11,sí,no,1.0,134,134,sí,se dispondrá que se complete en el término de tres días
+LopdSanciones.lean,153,lopd,25,sí,no,1.0,136,136,sí,podrá suspender la audiencia por una sola vez y señalar una nueva fecha y hora para su continuación dentro del término m
+LopdSanciones.lean,160,lopd,19,sí,no,1.0,136,136,sí,si la audiencia se extiende más allá de las dieciocho horas se suspenderá para continuarla en el día siguiente
+LopdSanciones.lean,165,lopd,26,sí,no,1.0,137,137,sí,en la misma audiencia o dentro de los dos días hábiles siguientes y en este caso se notificará a los intervinientes en l
+LopdSanciones.lean,172,lopd,20,sí,no,1.0,137,137,sí,de inmediato o en su defecto dentro del plazo de cinco días contados desde la notificación de la resolución correspondie
+LopdSanciones.lean,178,lopd,21,sí,no,1.0,137,137,sí,multas de entre uno y quince salarios básicos unificados del trabajador en general o clausura de hasta treinta días del
+LopdSanciones.lean,195,lopd,30,sí,no,1.0,138,138,sí,el recurso de reposición debe proponerse en el término de tres días ante el mismo organismo que la pronunció quien la re
+LopdSanciones.lean,203,lopd,17,sí,no,1.0,140,140,sí,en ningún caso el procedimiento sustanciado ante el organismo administrativo podrá durar más de treinta días término
+LopdSanciones.lean,208,lopd,20,sí,no,1.0,141,141,sí,se sancionará a las y los responsables con multa de uno a cinco salarios básicos unificados del trabajador en general
+LopdSanciones.lean,214,lopd,29,sí,no,1.0,140 141,141,sí,cuando excedan los plazos máximos contemplados para la duración del procedimiento se sancionará a los responsables del r
+LopdSeguridadSocial.lean,28,lopd,24,sí,no,1.0,102,102,sí,a quienes les sobrevenga una discapacidad permanente total o permanente absoluta tendrán derecho a la pensión por discap
+LopdSeguridadSocial.lean,48,lopd,13,sí,no,1.0,103,103,sí,que acrediten trescientas aportaciones sin límite de edad tendrán derecho a una pensión
+LopdSeguridadSocial.lean,50,lopd,19,sí,no,1.0,103,103,sí,en los casos de personas con discapacidad intelectual tendrán derecho a la pensión jubilar cuando acrediten doscientas c
+LopdSeguridadSocial.lean,65,lopd,25,sí,no,1.0,103,103,sí,será igual al sesenta y ocho punto setenta y cinco por ciento del promedio de los cinco años de mejor remuneración básic
+LopdSeguridadSocial.lean,76,lopd,42,sí,no,1.0,103 129,103,sí,por una sola vez cinco salarios básicos unificados del trabajador en general por cada año de servicio en una misma insti
+LopdSeguridadSocial.lean,100,lopd,25,sí,no,1.0,103,103,sí,tendrá derecho a una mejora en su pensión de jubilación una vez que cese en su nuevo empleo y haya realizado como mínimo
+LopdVehiculos.lean,37,lopd,18,sí,no,1.0,88,88,sí,cuyo precio fob sea de hasta un monto equivalente a sesenta salarios básicos unificados del trabajador en general
+LopdVehiculos.lean,39,lopd,19,sí,no,1.0,88,88,sí,cuyo precio fob sea de hasta un monto equivalente a ciento veinte salarios básicos unificados del trabajador en general
+LopdVehiculos.lean,46,lopd,16,sí,no,1.0,88,88,sí,cuando el valor fob supere los montos establecidos en los incisos anteriores no aplicará este beneficio
+LopdVehiculos.lean,65,lopd,22,sí,no,1.0,89 90,89,sí,deberá ser autorizada por la autoridad aduanera previo el cumplimiento de los requisitos correspondientes en el plazo má
+LopdVehiculos.lean,68,lopd,8,sí,no,1.0,89 90,89 90,sí,en el plazo máximo de treinta 30 días
+LopdVehiculos.lean,71,lopd,44,sí,no,1.0,88 89,89,sí,siempre que sea nuevo o que su año modelo corresponda a los últimos tres años anteriores a la importación para el cálcul
+LopdVehiculos.lean,75,lopd,14,sí,no,1.0,88 89,88,sí,el vehículo a importarse podrá ser nuevo o de hasta tres años de fabricación
+LopdVehiculos.lean,87,lopd,22,sí,no,1.0,88 89 90,89,sí,podrá acceder a una nueva exoneración una vez transcurridos cinco años contados a partir del levante de la declaración a
+LopdVehiculos.lean,89,lopd,6,sí,no,1.0,88 89 90,90,sí,a partir de la compra local
+LopdVehiculos.lean,90,lopd,7,sí,no,1.0,88 89 90,88,sí,por una sola vez cada cinco años
+LopdVehiculos.lean,132,lopd,6,sí,no,1.0,92 93,92,sí,no podrá ser objeto de enajenación
+LopdVehiculos.lean,132,lopd,22,sí,no,1.0,92 93,92,sí,transcurrido el plazo de cuatro años contados desde la fecha de la importación o compra local de los vehículos podrán se
+LopdVehiculos.lean,134,lopd,15,sí,no,1.0,92 93,93,sí,excepcionalmente podrá transferirse el dominio del vehículo con anterioridad al plazo determinado en esta ley
+LopdVehiculos.lean,136,lopd,15,sí,no,1.0,92 93,93,sí,dentro del plazo de un año contado desde el levante de la importación o adquisición
+LopdVehiculos.lean,146,lopd,11,sí,no,1.0,92 93 95,92,sí,por el tiempo restante para completar el plazo de cinco años
+LopdVehiculos.lean,149,lopd,12,sí,no,1.0,92 93 95,93,sí,calculados desde la fecha de la presentación de la solicitud de transferencia
+LopdVehiculos.lean,150,lopd,11,sí,no,1.0,92 93 95,95,sí,calculados desde la fecha del fallecimiento de la persona con discapacidad
+LopdVehiculos.lean,169,lopd,24,sí,no,1.0,93,93,sí,impedida de acogerse nuevamente a este beneficio hasta que transcurra los cinco años contados desde la fecha de levante
+LopdVehiculos.lean,175,lopd,14,sí,no,1.0,92,92,sí,en un plazo máximo de sesenta días contados desde que se efectúe la solicitud
+LopdVehiculos.lean,196,lopd,12,sí,no,1.0,94,94,sí,deberá ser conducidos por la persona con discapacidad beneficiaria de la exoneración
+LopdVehiculos.lean,198,lopd,11,sí,no,1.0,94,94,sí,comprendidos hasta el segundo grado de consanguinidad y primero de afinidad
+LopdVehiculos.lean,199,lopd,29,sí,no,1.0,94,94,sí,siempre que justifique que la persona con discapacidad se encuentra bajo su protección cuidado o relación de dependencia
+LopdVehiculos.lean,202,lopd,8,sí,no,1.0,94,94,sí,debidamente justificadas y comprobables de ser el caso
