@@ -202,3 +202,6 @@ import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios
 import LeyesEcuador.DefensaConsumidor.ConsumidorSanciones
+import LeyesEcuador.Discapacidades.LopdVehiculos
+import LeyesEcuador.Discapacidades.LopdSeguridadSocial
+import LeyesEcuador.Discapacidades.LopdSanciones
