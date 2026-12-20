@@ -404,24 +404,24 @@ articulo,estado,archivo,nota
 369,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis y colaboradores diez a trece; delitos listados veintiséis a treinta y diecinueve a veintidós
 369.1,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis años
 370,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tres a cinco años; fin de menos de cinco años (I-524)
-370.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-371,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-372,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-373,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-374,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-375,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-376,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-377,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-378,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-379,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-380,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-381,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-382,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-383,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-384,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-385,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-386,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-387,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+370.1,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"siete a diez y multa de 200 a 500 SBU; uso delictivo, diez a trece y 600 SBU; servidores, máximo más un tercio"
+371,sin_regla,,definición: las infracciones de tránsito son culposas; no fija pena ni plazo
+372,formalizado,LeyesEcuador/COIP/COIPTransito.lean,pena natural: parientes hasta el cuarto grado de consanguinidad o segundo de afinidad
+373,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"peatón, pasajero o controlador: las mismas penas sin pérdida de puntos"
+374,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"agravantes: máximo de la pena; con vehículo sustraído, máximo aumentado en la mitad"
+375,formalizado,LeyesEcuador/COIP/COIPTransito.lean,suspensión de la licencia por el tiempo de la condena
+376,formalizado,LeyesEcuador/COIP/COIPTransito.lean,diez a doce años y revocatoria de la licencia
+377,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"uno a tres; acciones ilegítimas, tres a cinco; suspensión de seis meses; la misma multa sin multa (I-527)"
+378,formalizado,LeyesEcuador/COIP/COIPTransito.lean,tres a cinco años
+379,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"Art. 152 menos un cuarto del mínimo; ebrio, máximo más un tercio (I-525)"
+380,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"daños de más de dos SBU: multas de dos, cinco, cuatro o siete SBU y seis o nueve puntos; ebrio, más un tercio y treinta a cuarenta y cinco días"
+381,formalizado,LeyesEcuador/COIP/COIPTransito.lean,seis meses a un año y suspensión por el mismo plazo
+382,formalizado,LeyesEcuador/COIP/COIPTransito.lean,treinta a ciento ochenta días y suspensión por el mismo tiempo
+383,formalizado,LeyesEcuador/COIP/COIPTransito.lean,cinco puntos; transporte público el doble (I-526); prisión declarada inconstitucional
+384,formalizado,LeyesEcuador/COIP/COIPTransito.lean,quince puntos y treinta días
+385,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"escala por gramos de alcohol; transporte público desde 0,1 gramos, treinta puntos y noventa días (I-528)"
+386,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"tres días, un SBU y diez puntos; excepciones de los numerales 1 y 3; segundo grupo dos SBU y retención de hasta siete días"
+387,formalizado,LeyesEcuador/COIP/COIPTransito.lean,cincuenta por ciento de un SBU y nueve puntos; ciclistas y peatones solo multa
 388,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 389,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 390,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar

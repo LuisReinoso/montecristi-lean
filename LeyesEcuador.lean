@@ -217,3 +217,4 @@ import LeyesEcuador.COIP.COIPAdministracionTributos
 import LeyesEcuador.COIP.COIPAduanaEconomia
 import LeyesEcuador.COIP.COIPFinancieroEstado
 import LeyesEcuador.COIP.COIPSeguridadTerrorismo
+import LeyesEcuador.COIP.COIPTransito
