@@ -375,92 +375,92 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 373,sin_regla,,define los curadores adjuntos
 374,sin_regla,,define el curador especial
 375,sin_regla,,define pupilos
-376,pendiente,,
-377,pendiente,,
-378,pendiente,,
-379,pendiente,,
-380,pendiente,,
-381,pendiente,,
-382,pendiente,,
-383,pendiente,,
-384,pendiente,,
-385,pendiente,,
-386,pendiente,,
-387,pendiente,,
-388,pendiente,,
-389,pendiente,,
-390,pendiente,,
-391,pendiente,,
-392,pendiente,,
-393,pendiente,,
-394,pendiente,,
-395,pendiente,,
-396,pendiente,,
-397,pendiente,,
-398,pendiente,,
-399,pendiente,,
-400,pendiente,,
-401,pendiente,,
-402,pendiente,,
-403,pendiente,,
-404,pendiente,,
-405,pendiente,,
-406,pendiente,,
-407,pendiente,,
-408,pendiente,,
-409,pendiente,,
-410,pendiente,,
-411,pendiente,,
-412,pendiente,,
-413,pendiente,,
-414,pendiente,,
-415,pendiente,,
-416,pendiente,,
-417,pendiente,,
-418,pendiente,,
-419,pendiente,,
-420,pendiente,,
-421,pendiente,,
-422,pendiente,,
-423,pendiente,,
-424,pendiente,,
-425,pendiente,,
-426,pendiente,,
-427,pendiente,,
-428,pendiente,,
-429,pendiente,,
-430,pendiente,,
-431,pendiente,,
-432,pendiente,,
-433,pendiente,,
-434,pendiente,,
-435,pendiente,,
-436,pendiente,,
-437,pendiente,,
-438,pendiente,,
-439,pendiente,,
-440,pendiente,,
-441,pendiente,,
-442,pendiente,,
-443,pendiente,,
-444,pendiente,,
-445,pendiente,,
-446,pendiente,,
-447,pendiente,,
-448,pendiente,,
-449,pendiente,,
-450,pendiente,,
-451,pendiente,,
-452,pendiente,,
-453,pendiente,,
-454,pendiente,,
-455,pendiente,,
-456,pendiente,,
-457,pendiente,,
-458,pendiente,,
-459,pendiente,,
-460,pendiente,,
-461,pendiente,,
+376,sin_regla,,varios pupilos bajo una guarda si hay indivisión de patrimonios
+377,sin_regla,,"no hay guardador para quien está bajo patria potestad, salvo suspensión"
+378,sin_regla,,"no se da segundo guardador, solo curador adjunto"
+379,sin_regla,,"curador agregado por complicación de los negocios, a juicio del juez"
+380,sin_regla,,administrador designado por el donante o testador
+381,sin_regla,,"clasifica las guardas en testamentarias, legítimas y dativas"
+382,sin_regla,,padres dan tutor por testamento a hijos fuera de patria potestad
+383,sin_regla,,curador testamentario para menores o interdictos
+384,sin_regla,,curador testamentario del hijo que está por nacer
+385,sin_regla,,padre o madre privados de patria potestad no nombran guardador
+386,sin_regla,,guarda nombrada por quien dona o deja bienes no legitimarios
+387,sin_regla,,varios guardadores testamentarios simultáneos
+388,sin_regla,,reparto de pupilos entre varios guardadores testamentarios
+389,sin_regla,,el juez reparte funciones si el testador no lo hizo
+390,sin_regla,,sustitución o sucesión de guardadores testamentarios
+391,sin_regla,,guardas testamentarias admiten condición y plazo
+392,sin_regla,,cuándo tiene lugar la guarda legítima
+393,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+394,sin_regla,,reemplazo del guardador legítimo por otro de la misma especie
+395,sin_regla,,la guarda dativa es supletoria
+396,sin_regla,,guardador interino durante el retardo o impedimento
+397,sin_regla,,el juez oye a los parientes para elegir guardador dativo
+398,sin_regla,,define el discernimiento; excepción del curador ad litem
+399,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+400,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+401,sin_regla,,hipoteca o prenda en lugar de fianza
+402,sin_regla,,nulidad de actos anteriores al discernimiento y su convalidación
+403,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+404,sin_regla,,el testador no exime del inventario
+405,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+406,sin_regla,,forma del inventario según el procedimiento civil
+407,sin_regla,,contenido del inventario
+408,sin_regla,,inventario adicional de bienes nuevos
+409,sin_regla,,el inventario incluye cosas ajenas halladas entre las propias
+410,sin_regla,,la aserción del inventario no prueba dominio
+411,sin_regla,,el error en el inventario no excusa salvo prueba
+412,sin_regla,,no se oye al guardador que inventarió a sabiendas cosas no recibidas
+413,sin_regla,,lo oscuro del inventario se interpreta a favor del pupilo
+414,sin_regla,,el sucesor recibe por el inventario anterior
+415,sin_regla,,el guardador representa al pupilo
+416,sin_regla,,deber de conservación; responde hasta la culpa leve
+417,sin_regla,,el consultor testamentario no exime de responsabilidad
+418,sin_regla,,enajenar raíces del pupilo requiere decisión judicial
+419,sin_regla,,venta en pública subasta
+420,sin_regla,,excepciones a la autorización del Art. 418
+421,sin_regla,,división de bienes del pupilo requiere orden judicial
+422,sin_regla,,repudiar herencia requiere permiso; aceptar con beneficio de inventario
+423,sin_regla,,donaciones o legados con gravamen requieren tasación
+424,sin_regla,,aprobación judicial de la partición
+425,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+426,sin_regla,,destino del dinero para comprar raíces
+427,sin_regla,,prohíbe donar raíces del pupilo; muebles solo por causa grave
+428,sin_regla,,la remisión gratuita sigue las reglas de la donación
+429,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+430,sin_regla,,el pago al guardador libera al deudor
+431,sin_regla,,"prestar el dinero ocioso al interés corriente de plaza, sin tasa fija"
+432,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+433,sin_regla,,deber de cobrar las deudas del pupilo
+434,sin_regla,,deber de interrumpir prescripciones
+435,sin_regla,,reembolso de anticipaciones con autorización
+436,sin_regla,,expresar la representación en la escritura
+437,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+438,sin_regla,,varios guardadores actúan de consuno; el juez dirime
+439,sin_regla,,abono de gastos del cargo
+440,sin_regla,,deber de rendir cuenta; no se puede exonerar
+441,sin_regla,,el juez puede pedir cuentas durante el cargo
+442,sin_regla,,entrega de bienes al expirar el cargo
+443,sin_regla,,cuenta única o por administración separada
+444,sin_regla,,responsabilidad solidaria y subsidiaria de los guardadores
+445,sin_regla,,sin responsabilidad subsidiaria entre cantones distintos
+446,sin_regla,,solidaridad si la división fue por acuerdo privado
+447,sin_regla,,discusión y aprobación judicial de la cuenta
+448,sin_regla,,juramento in litem del pupilo sobre el perjuicio
+449,sin_regla,,intereses corrientes del saldo desde el cierre o la mora
+450,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+451,sin_regla,,guardador putativo: obligaciones y retribución
+452,sin_regla,,quien toma la administración actúa como agente oficioso
+453,sin_regla,,el tutor se conforma a quien cría y educa al pupilo
+454,sin_regla,,el tutor hace cumplir a los encargados de la crianza
+455,sin_regla,,gastos de crianza según la posición social; máximo fijado por el juez
+456,sin_regla,,enajenar bienes si los frutos no alcanzan
+457,sin_regla,,reclamar alimentos a los obligados en caso de indigencia
+458,sin_regla,,la negligencia continuada es causa de remoción
+459,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+460,sin_regla,,"facultades del menor sobre su peculio profesional, como el hijo de familia"
+461,sin_regla,,el tutor puede confiar al menor adulto parte de la administración
 462,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 463,pendiente,,
 464,pendiente,,

@@ -209,3 +209,4 @@ import LeyesEcuador.CodigoCivil.CivilObligaciones
 import LeyesEcuador.CodigoCivil.CivilCompraventa
 import LeyesEcuador.CodigoCivil.CivilFamilia
 import LeyesEcuador.CodigoCivil.CivilAlimentos
+import LeyesEcuador.CodigoCivil.CivilTutelas
