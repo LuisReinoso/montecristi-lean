@@ -196,6 +196,7 @@ Art. 153: "Si se produce la muerte, la pena privativa de libertad será de dieci
 años." -/
 def abandonoPersona : Rango := rangoAnios 1 3
 
+/-- Cada extremo del rango de las lesiones sube un tercio (I-518). -/
 def lesionesPorAbandono (r : Rango) : Rango := ⟨r.min + r.min / 3, r.max + r.max / 3⟩
 
 def abandonoConMuerte : Rango := rangoAnios 16 19

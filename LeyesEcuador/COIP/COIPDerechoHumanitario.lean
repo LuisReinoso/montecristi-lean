@@ -19,7 +19,7 @@ def homicidioPersonaProtegida : Rango := rangoAnios 22 26
 
 /-- Art. 116: el atentado a la integridad sexual de persona protegida "será sancionada conforme con
 las penas previstas en cada uno de los delitos contra la integridad sexual y reproductiva, aumentada
-en un tercio." Cada extremo del rango del delito sexual sube un tercio. -/
+en un tercio." Cada extremo del rango del delito sexual sube un tercio (I-518). -/
 def atentadoSexualPersonaProtegida (delitoSexual : Rango) : Rango :=
   ⟨delitoSexual.min + delitoSexual.min / 3, delitoSexual.max + delitoSexual.max / 3⟩
 
