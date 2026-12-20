@@ -422,16 +422,16 @@ articulo,estado,archivo,nota
 385,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"escala por gramos de alcohol; transporte público desde 0,1 gramos, treinta puntos y noventa días (I-528)"
 386,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"tres días, un SBU y diez puntos; excepciones de los numerales 1 y 3; segundo grupo dos SBU y retención de hasta siete días"
 387,formalizado,LeyesEcuador/COIP/COIPTransito.lean,cincuenta por ciento de un SBU y nueve puntos; ciclistas y peatones solo multa
-388,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-389,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-390,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-391,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-392,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-393,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-394,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-395,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-396,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-397,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+388,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,tercera clase: cuarenta por ciento de un SBU; ciclistas y peatones solo multa
+389,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,cuarta clase: treinta por ciento de un SBU; treinta días para documentar un vehículo nuevo
+390,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,quinta clase: quince por ciento de un SBU
+391,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,sexta clase: diez por ciento de un SBU
+392,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,séptima clase: cinco por ciento de un SBU; traspaso en treinta días
+393,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,trabajo comunitario de hasta cincuenta horas o uno a cinco días
+394,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,cinco a diez días
+395,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,diez a quince días
+396,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,quince a treinta días; lesiones de hasta tres días
+397,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,cincuenta a cien horas y prohibición de ingreso hasta un año; uno a diez días y multa del veinticinco por ciento de un SBU
 398,sin_regla,,regla de trámite o definición sin cifra ni plazo
 399,sin_regla,,regla de trámite o definición sin cifra ni plazo
 400,sin_regla,,regla de trámite o definición sin cifra ni plazo
