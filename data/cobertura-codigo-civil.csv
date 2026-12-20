@@ -2237,77 +2237,77 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2235,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
 2236,sin_regla,,acción popular por daño contingente
 2237,sin_regla,,costas y remuneración del actor popular
-2238,pendiente,,
-2239,pendiente,,
-2240,pendiente,,
-2241,pendiente,,
-2242,pendiente,,
-2243,pendiente,,
-2244,pendiente,,
-2245,pendiente,,
-2246,pendiente,,
-2247,pendiente,,
-2248,pendiente,,
-2249,pendiente,,
-2250,pendiente,,
-2251,pendiente,,
-2252,pendiente,,
-2253,pendiente,,
-2254,pendiente,,
-2255,pendiente,,
-2256,pendiente,,
-2257,pendiente,,
-2258,pendiente,,
-2259,pendiente,,
-2260,pendiente,,
-2261,pendiente,,
-2262,pendiente,,
-2263,pendiente,,
-2264,pendiente,,
-2265,pendiente,,
-2266,pendiente,,
-2267,pendiente,,
-2268,pendiente,,
-2269,pendiente,,
-2270,pendiente,,
-2271,pendiente,,
-2272,pendiente,,
-2273,pendiente,,
-2274,pendiente,,
-2275,pendiente,,
-2276,pendiente,,
-2277,pendiente,,
-2278,pendiente,,
-2279,pendiente,,
-2280,pendiente,,
-2281,pendiente,,
-2282,pendiente,,
-2283,pendiente,,
-2284,pendiente,,
-2285,pendiente,,
-2286,pendiente,,
-2287,pendiente,,
-2288,pendiente,,
-2289,pendiente,,
-2290,pendiente,,
-2291,pendiente,,
-2292,pendiente,,
-2293,pendiente,,
-2294,pendiente,,
-2295,pendiente,,
-2296,pendiente,,
-2297,pendiente,,
-2298,pendiente,,
-2299,pendiente,,
-2300,pendiente,,
-2301,pendiente,,
-2302,pendiente,,
-2303,pendiente,,
-2304,pendiente,,
-2305,pendiente,,
-2306,pendiente,,
-2307,pendiente,,
-2308,pendiente,,
+2238,sin_regla,,define la fianza
+2239,sin_regla,,"fianza convencional, legal o judicial"
+2240,sin_regla,,sustitución de la fianza por prenda o hipoteca
+2241,sin_regla,,la obligación afianzada puede ser civil o natural
+2242,sin_regla,,"fianza de obligaciones condicionales, a plazo o futuras"
+2243,sin_regla,,fianza a plazo o bajo condición
+2244,sin_regla,,remuneración del fiador
+2245,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2246,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2247,sin_regla,,se afianza aún sin noticia del deudor
+2248,sin_regla,,fianza a persona jurídica y herencia yacente
+2249,sin_regla,,la fianza comprende los accesorios y ciertas costas
+2250,sin_regla,,deudores obligados a dar fianza
+2251,sin_regla,,nueva fianza si el fiador cae en insolvencia
+2252,sin_regla,,requisitos del fiador y de sus bienes
+2253,sin_regla,,el fiador responde hasta de la culpa leve
+2254,sin_regla,,transmisión a los herederos del fiador
+2255,sin_regla,,el fiador puede pagar antes de ser reconvenido
+2256,sin_regla,,excepciones reales y personales
+2257,sin_regla,,rebaja si el acreedor impidió la subrogación
+2258,sin_regla,,requerimiento del fiador al acreedor
+2259,sin_regla,,define el beneficio de excusión
+2260,sin_regla,,requisitos del beneficio de excusión
+2261,sin_regla,,bienes que no cuentan para la excusión
+2262,sin_regla,,la renuncia del fiador no alcanza al subfiador
+2263,sin_regla,,anticipo de los costos de la excusión
+2264,sin_regla,,excusión de los codeudores solidarios
+2265,sin_regla,,la excusión se opone una sola vez
+2266,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2267,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2268,sin_regla,,excusión del subfiador
+2269,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2270,sin_regla,,división entre fiadores aunque afiancen por separado
+2271,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2272,sin_regla,,reembolso del fiador con intereses y gastos
+2273,sin_regla,,acción contra el tercero que encargó la fianza
+2274,sin_regla,,fiador de varios deudores solidarios
+2275,sin_regla,,el fiador que pagó antes del plazo espera su vencimiento
+2276,sin_regla,,condonación al fiador sin acción contra el deudor
+2277,sin_regla,,casos sin acción de reembolso
+2278,sin_regla,,el deudor que pagó sin avisar al fiador
+2279,sin_regla,,el fiador que pagó sin avisar al deudor
+2280,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2281,sin_regla,,excepciones que no oponen los cofiadores
+2282,sin_regla,,responsabilidad del subfiador frente a los cofiadores
+2283,sin_regla,,modos de extinguirse la fianza
+2284,sin_regla,,dación en pago extingue la fianza
+2285,sin_regla,,extinción por confusión
+2286,sin_regla,,define la prenda
+2287,sin_regla,,prenda bajo condición o plazo
+2288,sin_regla,,se perfecciona por la entrega
+2289,sin_regla,,empeña quien puede enajenar
+2290,sin_regla,,prenda constituida por un tercero
+2291,sin_regla,,prenda de créditos
+2292,sin_regla,,prenda de cosa ajena
+2293,sin_regla,,reemplazo de la prenda reclamada por su dueño
+2294,sin_regla,,no se toma prenda sin voluntad del deudor
+2295,sin_regla,,recuperación de la tenencia de la prenda
+2296,sin_regla,,el acreedor conserva la prenda como buen padre de familia
+2297,sin_regla,,el acreedor no usa la prenda
+2298,sin_regla,,restitución tras el pago total
+2299,sin_regla,,venta en subasta o adjudicación; pacto comisorio prohibido
+2300,sin_regla,,acreedor y deudor pueden licitar
+2301,sin_regla,,el deudor puede pagar antes de la venta
+2302,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2303,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2304,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2305,sin_regla,,restitución con aumentos; frutos imputables
+2306,sin_regla,,derecho del comprador de la cosa empeñada
+2307,sin_regla,,indivisibilidad de la prenda
+2308,sin_regla,,extinción del derecho de prenda
 2309,pendiente,,
 2310,pendiente,,
 2311,pendiente,,
