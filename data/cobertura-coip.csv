@@ -5,7 +5,7 @@ articulo,estado,archivo,nota
 4,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 5,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,favorabilidad (igual al Art. 76.5 de la Constitución) y prohibición de empeorar la situación
 6,formalizado,LeyesEcuador/COIP/Responsabilidad.lean LeyesEcuador/COIP/MedidasCautelares.lean,audiencia de flagrancia en 24 horas (igual al Art. 77.1 de la Constitución); presunción de minoría de edad (I-511)
-7,pendiente,,"plazo, cifra o requisito sin formalizar"
+7,sin_regla,,separación de personas privadas de libertad por criterios; sin cifra ni plazo
 8,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 9,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
 10,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
@@ -49,7 +49,7 @@ articulo,estado,archivo,nota
 44,formalizado,LeyesEcuador/COIP/Penas.lean,"atenuantes y agravantes: mínimo menos un tercio, máximo más un tercio (I-505)"
 45,sin_regla,,definición o principio de la parte general sin cifra
 46,formalizado,LeyesEcuador/COIP/Penas.lean,atenuante trascendental: un tercio de la pena
-47,pendiente,,"plazo, cifra o requisito sin formalizar"
+47,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,lista de agravantes; el numeral 20 inconstitucional y los 25 y 26 derogados no cuentan para el Art. 44
 48,sin_regla,,definición o principio de la parte general sin cifra
 49,sin_regla,,definición o principio de la parte general sin cifra
 50,sin_regla,,definición o principio de la parte general sin cifra
@@ -63,7 +63,7 @@ articulo,estado,archivo,nota
 58,formalizado,LeyesEcuador/COIP/Penas.lean,tres clases de pena
 59,formalizado,LeyesEcuador/COIP/Penas.lean,cuarenta años; descuento de la prisión preventiva
 60,sin_regla,,definición o principio de la parte general sin cifra
-61,pendiente,,"plazo, cifra o requisito sin formalizar"
+61,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,expulsión y prohibición de retorno por diez años; quince días para resolver; matrimonio de dos años
 61.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 62,sin_regla,,definición o principio de la parte general sin cifra
 63,formalizado,LeyesEcuador/COIP/Multas.lean,"servicio comunitario: 240, 180 y 120 horas; tres horas diarias y quince semanales (I-507)"
@@ -71,7 +71,7 @@ articulo,estado,archivo,nota
 65,sin_regla,,definición o principio de la parte general sin cifra
 66,sin_regla,,definición o principio de la parte general sin cifra
 67,sin_regla,,definición o principio de la parte general sin cifra
-68,pendiente,,"plazo, cifra o requisito sin formalizar"
+68,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,pérdida de derechos de participación desde el fin de la pena; diez a veinticinco años en corrupción
 69,formalizado,LeyesEcuador/COIP/Multas.lean,formas de pago de la multa; servicio comunitario solo con penas de hasta seis meses
 70,formalizado,LeyesEcuador/COIP/Multas.lean,tabla de multas en salarios básicos por rango de pena (I-506)
 71,sin_regla,,definición o principio de la parte general sin cifra
@@ -446,10 +446,10 @@ articulo,estado,archivo,nota
 409,sin_regla,,regla de trámite o definición sin cifra ni plazo
 410,sin_regla,,regla de trámite o definición sin cifra ni plazo
 411,sin_regla,,regla de trámite o definición sin cifra ni plazo
-412,pendiente,,"plazo, cifra o requisito sin formalizar"
-413,pendiente,,"plazo, cifra o requisito sin formalizar"
+412,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,oportunidad: pena de hasta cinco años (I-529) o culposa con daño grave; exclusiones
+413,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,tres días para enviar al fiscal superior y diez para ratificar o revocar
 414,sin_regla,,regla de trámite o definición sin cifra ni plazo
-415,pendiente,,"plazo, cifra o requisito sin formalizar"
+415,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,acción privada; lesiones de hasta treinta días salvo violencia intrafamiliar y tránsito
 416,sin_regla,,regla de trámite o definición sin cifra ni plazo
 417,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"máximo de la pena con piso de cinco años, seis meses, dos años, tres meses y un año (I-508)"
 418,formalizado,LeyesEcuador/COIP/Prescripcion.lean,extinción por pago del máximo de la multa
@@ -458,16 +458,16 @@ articulo,estado,archivo,nota
 421,sin_regla,,regla de trámite o definición sin cifra ni plazo
 422,sin_regla,,regla de trámite o definición sin cifra ni plazo
 422.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-423,pendiente,,"plazo, cifra o requisito sin formalizar"
+423,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,remisión de la denuncia en veinticuatro horas
 424,sin_regla,,regla de trámite o definición sin cifra ni plazo
 425,sin_regla,,regla de trámite o definición sin cifra ni plazo
 426,sin_regla,,regla de trámite o definición sin cifra ni plazo
 427,sin_regla,,regla de trámite o definición sin cifra ni plazo
 428,sin_regla,,regla de trámite o definición sin cifra ni plazo
 429,sin_regla,,regla de trámite o definición sin cifra ni plazo
-430,pendiente,,"plazo, cifra o requisito sin formalizar"
+430,sin_regla,,contenido de la denuncia; sin cifra ni plazo
 430.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-430.2,pendiente,,"plazo, cifra o requisito sin formalizar"
+430.2,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,"compensación del diez al veinte por ciento de lo recuperado, con sentencia ejecutoriada"
 431,sin_regla,,regla de trámite o definición sin cifra ni plazo
 432,sin_regla,,regla de trámite o definición sin cifra ni plazo
 433,pendiente,,"plazo, cifra o requisito sin formalizar"
