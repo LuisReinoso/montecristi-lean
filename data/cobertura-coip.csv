@@ -511,33 +511,33 @@ articulo,estado,archivo,nota
 471,sin_regla,,regla de trámite o definición sin cifra ni plazo
 472,sin_regla,,regla de trámite o definición sin cifra ni plazo
 473,sin_regla,,regla de trámite o definición sin cifra ni plazo
-474,pendiente,,"plazo, cifra o requisito sin formalizar"
-474.1,pendiente,,"plazo, cifra o requisito sin formalizar"
-474.2,pendiente,,"plazo, cifra o requisito sin formalizar"
-474.3,pendiente,,"plazo, cifra o requisito sin formalizar"
-474.4,pendiente,,"plazo, cifra o requisito sin formalizar"
+474,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,destrucción de sustancias en quince días; precursores en sesenta
+474.1,sin_regla,,destino de materiales mineralizados; el plazo del informe lo fija el fiscal
+474.2,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,"pericias de armas en noventa días; el juez en diez, si calla se concede"
+474.3,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,"armas sin sospechoso: treinta días a la Fiscalía y quince al juez, luego ocupación de pleno derecho"
+474.4,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,términos de diez días; armas en custodia por más de cinco años
 474.5,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 475,sin_regla,,regla de trámite o definición sin cifra ni plazo
-476,pendiente,,"plazo, cifra o requisito sin formalizar"
+476,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,interceptación de noventa días más una prórroga; delincuencia organizada seis meses más seis
 477,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.1,pendiente,,"plazo, cifra o requisito sin formalizar"
+477.1,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,conservación de datos por noventa días prorrogables; notificación en ocho horas
 477.2,sin_regla,,regla de trámite o definición sin cifra ni plazo
 477.3,sin_regla,,regla de trámite o definición sin cifra ni plazo
 477.4,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.5,pendiente,,"plazo, cifra o requisito sin formalizar"
+477.5,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,preservación pedida desde el extranjero por noventa días prorrogables
 477.6,sin_regla,,regla de trámite o definición sin cifra ni plazo
 477.7,sin_regla,,regla de trámite o definición sin cifra ni plazo
 477.8,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.9,pendiente,,"plazo, cifra o requisito sin formalizar"
+477.9,sin_regla,,punto de contacto disponible todo el tiempo; no fija plazo
 477.10,sin_regla,,regla de trámite o definición sin cifra ni plazo
-478,pendiente,,"plazo, cifra o requisito sin formalizar"
-479,pendiente,,"plazo, cifra o requisito sin formalizar"
+478,sin_regla,,reglas de registro y armas blancas; sin cifra ni plazo
+479,sin_regla,,casos de registro de vehículos sin orden judicial; sin cifra ni plazo
 480,sin_regla,,regla de trámite o definición sin cifra ni plazo
 481,sin_regla,,regla de trámite o definición sin cifra ni plazo
 482,sin_regla,,regla de trámite o definición sin cifra ni plazo
 483,sin_regla,,regla de trámite o definición sin cifra ni plazo
 483.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-484,pendiente,,"plazo, cifra o requisito sin formalizar"
+484,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,identidad encubierta por dos años prorrogables por dos
 484.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
 485,sin_regla,,regla de trámite o definición sin cifra ni plazo
 486,sin_regla,,regla de trámite o definición sin cifra ni plazo
@@ -547,7 +547,7 @@ articulo,estado,archivo,nota
 490,sin_regla,,regla de trámite o definición sin cifra ni plazo
 491,sin_regla,,regla de trámite o definición sin cifra ni plazo
 492,sin_regla,,regla de trámite o definición sin cifra ni plazo
-493,pendiente,,"plazo, cifra o requisito sin formalizar"
+493,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,pena del cooperador no menor del veinte por ciento del mínimo; diez por ciento con la cúpula
 494,sin_regla,,regla de trámite o definición sin cifra ni plazo
 495,sin_regla,,regla de trámite o definición sin cifra ni plazo
 496,sin_regla,,regla de trámite o definición sin cifra ni plazo
