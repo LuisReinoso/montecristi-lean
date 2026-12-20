@@ -328,27 +328,27 @@ articulo,estado,archivo,nota
 298,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,"defraudación tributaria: 1 a 3, 3 a 5, 5 a 7 o 7 a 10 años según el numeral y el monto de 100 salarios básicos; agravada con servidor; diez días para entregar retenciones"
 299,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,defraudación aduanera sobre 150 salarios básicos: 6 meses a 2 años y multa de diez veces los tributos
 300,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,receptación aduanera sobre 150 salarios básicos: 1 a 3 años y multa del duplo; 72 horas para acreditar (sentencia 67-19-IN/24)
-301,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-302,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-303,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-304,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-305,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-306,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-307,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-308,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-309,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-310,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-311,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-312,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-313,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-314,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-315,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-316,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-317,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+301,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,contrabando desde 10 salarios básicos: 3 a 5 años y multa de hasta seis veces el valor en aduana; 72 horas (sentencia 14-19-CN/20)
+302,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,"mal uso de exenciones sobre 150 salarios básicos: 3 a 5 años y hasta diez veces los tributos; adquirente, 1 a 3 años"
+303,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,agravantes aduaneras: el máximo; tributos sobre 300 salarios básicos; incapacidad del servidor por el doble de la pena
+304,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,tráfico de moneda: 1 a 3 años
+305,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,instrumentos para falsificar moneda: 3 a 5 años
+306,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,falsificación de moneda: 5 a 7 años
+307,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,pánico económico: 5 a 7 años
+308,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,agiotaje: 1 a 3 años
+309,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,"usura: 5 a 7 años; más de cinco víctimas, 7 a 10"
+310,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,divulgación de información financiera reservada: 3 a 5 años
+311,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,ocultamiento de información: 3 a 5 años
+312,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,falsedad de información en el mercado de valores: 3 a 5 años
+313,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,defraudaciones bursátiles: 3 a 5 años
+314,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,"falsedad documental en el mercado de valores: 3 a 5 años; servidor público, 7 a 10"
+315,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,autorización indebida de seguros: 3 a 5 años
+316,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,operaciones indebidas de seguros: 1 a 3 años
+317,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,"lavado de activos por monto: 5 a 7, 10 a 13 o 19 a 22 años; multa del quíntuplo; máximo con comercio exterior (I-520)"
 318,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-319,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-320,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-320.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+319,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,omisión de control de lavado: 6 meses a 1 año
+320,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,simulación de exportaciones o importaciones: 3 a 5 años
+320.1,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,corrupción privada: 5 a 7 o 7 a 10 años y multa de 500 a 1000 salarios básicos; el máximo
 321,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 322,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 323,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
