@@ -2190,53 +2190,53 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2188,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
 2189,sin_regla,,deber de continuar la gestión
 2190,sin_regla,,reembolso si el negocio fue bien administrado
-2191,pendiente,,
-2192,pendiente,,
-2193,pendiente,,
-2194,pendiente,,
-2195,pendiente,,
-2196,pendiente,,
-2197,pendiente,,
-2198,pendiente,,
-2199,pendiente,,
-2200,pendiente,,
-2201,pendiente,,
-2202,pendiente,,
-2203,pendiente,,
-2204,pendiente,,
-2205,pendiente,,
-2206,pendiente,,
-2207,pendiente,,
-2208,pendiente,,
-2209,pendiente,,
-2210,pendiente,,
-2211,pendiente,,
-2212,pendiente,,
-2213,pendiente,,
-2214,pendiente,,
-2215,pendiente,,
-2216,pendiente,,
-2217,pendiente,,
-2218,pendiente,,
-2219,pendiente,,
-2220,pendiente,,
-2221,pendiente,,
-2222,pendiente,,
-2223,pendiente,,
-2224,pendiente,,
-2225,pendiente,,
-2226,pendiente,,
-2227,pendiente,,
-2228,pendiente,,
-2229,pendiente,,
-2230,pendiente,,
-2231,pendiente,,
-2232,pendiente,,
-2233,pendiente,,
-2234,pendiente,,
-2235,pendiente,,
-2236,pendiente,,
-2237,pendiente,,
+2191,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2192,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2193,sin_regla,,gestión del negocio de persona distinta a la creída
+2194,sin_regla,,el gerente debe rendir cuenta antes de demandar
+2195,sin_regla,,repetición del pago por error
+2196,sin_regla,,no se repite lo pagado por obligación natural
+2197,sin_regla,,repetición por error de derecho
+2198,sin_regla,,carga de la prueba del pago indebido
+2199,sin_regla,,el pago indebido no se presume donación
+2200,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2201,sin_regla,,deterioros en poder del que recibió de buena fe
+2202,sin_regla,,venta de buena fe de la especie recibida
+2203,sin_regla,,acción contra terceros que tienen la especie
+2204,sin_regla,,define el cuasicontrato de comunidad
+2205,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2206,sin_regla,,deudas de la cosa universal como las hereditarias
+2207,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2208,sin_regla,,el comunero debe lo que saca e intereses corrientes; culpa leve
+2209,sin_regla,,contribución a obras y reparaciones según la cuota
+2210,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2211,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2212,sin_regla,,causas de terminación de la comunidad
+2213,sin_regla,,la división sigue las reglas de la partición
+2214,sin_regla,,obligación de indemnizar el daño por delito o cuasidelito
+2215,sin_regla,,quiénes pueden pedir la indemnización
+2216,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2217,sin_regla,,solidaridad de los coautores
+2218,sin_regla,,el ebrio es responsable
+2219,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2220,sin_regla,,responsabilidad por el hecho de los dependientes
+2221,sin_regla,,responsabilidad de los padres por mala educación
+2222,sin_regla,,responsabilidad de empleadores por empleados domésticos
+2223,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2224,sin_regla,,ruina por vicio de construcción remite al Art. 1937
+2225,sin_regla,,repetición contra el dependiente capaz
+2226,sin_regla,,daños causados por animales
+2227,sin_regla,,animal fiero sin utilidad
+2228,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2229,sin_regla,,regla general de reparación y casos especiales
+2230,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2231,sin_regla,,indemnización por imputaciones injuriosas
+2232,sin_regla,,reparación de daños meramente morales a prudencia del juez
+2233,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2234,sin_regla,,independencia de las indemnizaciones por daño moral
+2235,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2236,sin_regla,,acción popular por daño contingente
+2237,sin_regla,,costas y remuneración del actor popular
 2238,pendiente,,
 2239,pendiente,,
 2240,pendiente,,
