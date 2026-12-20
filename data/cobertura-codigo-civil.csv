@@ -1213,133 +1213,133 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1211,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1212,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1213,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1214,pendiente,,
-1215,pendiente,,
-1216,pendiente,,
-1217,pendiente,,
-1218,pendiente,,
-1219,pendiente,,
-1220,pendiente,,
-1221,pendiente,,
-1222,pendiente,,
-1223,pendiente,,
-1224,pendiente,,
-1225,pendiente,,
-1226,pendiente,,
-1227,pendiente,,
-1228,pendiente,,
-1229,pendiente,,
-1230,pendiente,,
-1231,pendiente,,
-1232,pendiente,,
-1233,pendiente,,
-1234,pendiente,,
-1235,pendiente,,
-1236,pendiente,,
-1237,pendiente,,
-1238,pendiente,,
-1239,pendiente,,
-1240,pendiente,,
-1241,pendiente,,
-1242,pendiente,,
-1243,pendiente,,
-1244,pendiente,,
-1245,pendiente,,
-1246,pendiente,,
-1247,pendiente,,
-1248,pendiente,,
-1249,pendiente,,
-1250,pendiente,,
-1251,pendiente,,
-1252,pendiente,,
-1253,pendiente,,
-1254,pendiente,,
-1255,pendiente,,
-1256,pendiente,,
-1257,pendiente,,
-1258,pendiente,,
-1259,pendiente,,
-1260,pendiente,,
-1261,pendiente,,
-1262,pendiente,,
-1263,pendiente,,
-1264,pendiente,,
-1265,pendiente,,
-1266,pendiente,,
-1267,pendiente,,
-1268,pendiente,,
-1269,pendiente,,
-1270,pendiente,,
-1271,pendiente,,
-1272,pendiente,,
-1273,pendiente,,
-1274,pendiente,,
-1275,pendiente,,
-1276,pendiente,,
-1277,pendiente,,
-1278,pendiente,,
-1279,pendiente,,
-1280,pendiente,,
-1281,pendiente,,
-1282,pendiente,,
-1283,pendiente,,
-1284,pendiente,,
-1285,pendiente,,
-1286,pendiente,,
-1287,pendiente,,
-1288,pendiente,,
-1289,pendiente,,
-1290,pendiente,,
-1291,pendiente,,
-1292,pendiente,,
-1293,pendiente,,
-1294,pendiente,,
-1295,pendiente,,
-1296,pendiente,,
-1297,pendiente,,
-1298,pendiente,,
-1299,pendiente,,
-1300,pendiente,,
-1301,pendiente,,
-1302,pendiente,,
-1303,pendiente,,
-1304,pendiente,,
-1305,pendiente,,
-1306,pendiente,,
-1307,pendiente,,
-1308,pendiente,,
-1309,pendiente,,
-1310,pendiente,,
-1311,pendiente,,
-1312,pendiente,,
-1313,pendiente,,
-1314,pendiente,,
-1315,pendiente,,
-1316,pendiente,,
-1317,pendiente,,
-1318,pendiente,,
-1319,pendiente,,
-1320,pendiente,,
-1321,pendiente,,
-1322,pendiente,,
-1323,pendiente,,
-1324,pendiente,,
-1325,pendiente,,
-1326,pendiente,,
-1327,pendiente,,
-1328,pendiente,,
-1329,pendiente,,
-1330,pendiente,,
-1331,pendiente,,
-1332,pendiente,,
-1333,pendiente,,
-1334,pendiente,,
-1335,pendiente,,
-1336,pendiente,,
-1337,pendiente,,
-1338,pendiente,,
-1339,pendiente,,
-1340,pendiente,,
+1214,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1215,sin_regla,,"la legítima rigorosa no admite condición, plazo ni gravamen"
+1216,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1217,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1218,sin_regla,,libre distribución de la cuarta de mejoras entre los descendientes
+1219,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1220,sin_regla,,el deudor de la legítima señala las especies con que paga
+1221,sin_regla,,qué se imputa a la legítima; gastos de educación y regalos de costumbre excluidos
+1222,sin_regla,,la acumulación no aprovecha a acreedores ni a otros asignatarios
+1223,sin_regla,,resolución de donaciones a quien no es o deja de ser legitimario
+1224,sin_regla,,resolución de donaciones a título de mejora a quien no es descendiente
+1225,sin_regla,,no se imputan a la legítima de uno las donaciones hechas a otro
+1226,sin_regla,,imputación a la legítima de los pagos de deudas del legitimario
+1227,sin_regla,,promesa de no disponer de la cuarta de mejoras; nulidad de otros pactos
+1228,sin_regla,,frutos de las cosas donadas a título de legítima o mejora
+1229,sin_regla,,conservación de especies donadas y pago del saldo
+1230,sin_regla,,define el desheredamiento
+1231,sin_regla,,causas de desheredamiento de descendientes y ascendientes; calificación judicial
+1232,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1233,sin_regla,,alcance del desheredamiento y alimentos necesarios
+1234,sin_regla,,revocación del desheredamiento; no lo revoca la reconciliación
+1235,sin_regla,,el testamento válido solo se invalida por revocación; caducidad de los privilegiados
+1236,sin_regla,,revocación expresa del testamento solemne
+1237,sin_regla,,la revocación del testamento revocatorio no revive el primero
+1238,sin_regla,,subsisten las disposiciones compatibles de testamentos anteriores
+1239,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1240,sin_regla,,lo que se reclama por la acción de reforma
+1241,sin_regla,,el legitimario preterido se entiende instituido en su legítima
+1242,sin_regla,,contribuyen a la legítima los legitimarios del mismo orden y grado
+1243,sin_regla,,reforma por disponer de la cuarta de mejoras a favor de extraños
+1244,sin_regla,,acción de reforma del cónyuge por su porción conyugal
+1245,sin_regla,,guarda de muebles y papeles bajo llave y sello
+1246,sin_regla,,exhortos para la guarda de bienes en otros cantones
+1247,sin_regla,,el costo de sellos e inventarios grava los bienes de la sucesión
+1248,sin_regla,,libertad de aceptar o repudiar; representantes de los incapaces
+1249,sin_regla,,no se acepta antes de deferida la asignación; repudiación intempestiva
+1250,sin_regla,,no se acepta ni repudia bajo condición o plazo
+1251,sin_regla,,no se acepta una parte y se repudia el resto
+1252,sin_regla,,aceptar una asignación y repudiar otra; asignaciones gravadas
+1253,sin_regla,,la transferencia del objeto deferido supone aceptación
+1254,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1255,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1256,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1257,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1258,sin_regla,,la repudiación no se presume salvo en los casos legales
+1259,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1260,sin_regla,,rescisión de la repudiación solo por fuerza o dolo
+1261,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1262,sin_regla,,efecto retroactivo de la aceptación o repudiación
+1263,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1264,sin_regla,,aceptación expresa o tácita
+1265,sin_regla,,qué es tomar el título de heredero
+1266,sin_regla,,actos conservativos no suponen aceptación
+1267,sin_regla,,la enajenación de efectos hereditarios es acto de heredero salvo autorización
+1268,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1269,sin_regla,,la declaración judicial de heredero vale respecto de los demás acreedores
+1270,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1271,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1272,sin_regla,,el testador no puede prohibir el beneficio de inventario
+1273,sin_regla,,herencias del Estado e incapaces se aceptan con beneficio de inventario
+1274,sin_regla,,los herederos fiduciarios aceptan con beneficio de inventario
+1275,sin_regla,,se conserva la facultad de aceptar con beneficio mientras no haya acto de heredero
+1276,sin_regla,,formación del inventario remite a tutores y curadores
+1277,sin_regla,,bienes de la sociedad que continúa con los herederos se inventarían
+1278,sin_regla,,quiénes asisten al inventario y reclaman contra él
+1279,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1280,sin_regla,,el beneficiario responde de los bienes que sobrevengan
+1281,sin_regla,,el beneficiario responde de los créditos como si los hubiera cobrado
+1282,sin_regla,,no hay confusión de deudas y créditos del beneficiario
+1283,sin_regla,,responsabilidad del beneficiario por la conservación de las especies
+1284,sin_regla,,exoneración del beneficiario abandonando los bienes
+1285,sin_regla,,rendición de cuentas al consumirse los bienes
+1286,sin_regla,,prueba de la excepción de bienes consumidos
+1287,sin_regla,,acción de petición de herencia
+1288,sin_regla,,la acción se extiende a los aumentos de la herencia
+1289,sin_regla,,frutos y mejoras remiten a la acción reivindicatoria
+1290,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1291,sin_regla,,acción reivindicatoria del heredero contra terceros
+1292,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1293,sin_regla,,define los albaceas
+1294,sin_regla,,a falta de albacea ejecutan los herederos
+1295,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1296,sin_regla,,la incapacidad sobreviniente termina el albaceazgo
+1297,sin_regla,,plazo razonable que fija el juez para que comparezca el albacea
+1298,sin_regla,,el albacea rechaza libremente; indignidad si no prueba inconveniente grave
+1299,sin_regla,,dimisión con causa priva de una parte proporcionada que no se fija
+1300,sin_regla,,el albaceazgo no se transmite
+1301,sin_regla,,el albaceazgo es indelegable salvo facultad expresa
+1302,sin_regla,,responsabilidad solidaria de los albaceas
+1303,sin_regla,,el juez divide las atribuciones de los albaceas
+1304,sin_regla,,los albaceas obran de consuno; discordias
+1305,sin_regla,,el albacea vela por la seguridad de los bienes e inventario
+1306,sin_regla,,avisos de apertura de la sucesión y citación a acreedores
+1307,sin_regla,,hijuela para pagar las deudas conocidas
+1308,sin_regla,,responsabilidad por omitir avisos e hijuela
+1309,sin_regla,,pago de deudas con intervención de los herederos
+1310,sin_regla,,acción de los acreedores contra los herederos si el albacea está en mora
+1311,sin_regla,,pago de legados por el albacea o los herederos
+1312,sin_regla,,providencias para cumplir legados de beneficencia
+1313,sin_regla,,caución por temor de pérdida de especies legadas
+1314,sin_regla,,venta de muebles e inmuebles para pagar deudas y legados
+1315,sin_regla,,remite a los Arts. 419 y 437
+1316,sin_regla,,el albacea comparece en juicio solo para ciertos fines
+1317,sin_regla,,tenencia de bienes conferida al albacea
+1318,sin_regla,,seguridades exigibles al albacea tenedor
+1319,sin_regla,,el testador no amplía facultades ni exonera obligaciones del albacea
+1320,sin_regla,,el albacea responde hasta de culpa leve
+1321,sin_regla,,remoción del albacea por culpa grave o dolo
+1322,sin_regla,,prohibición de cumplir disposiciones contrarias a la ley
+1323,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1324,sin_regla,,el albaceazgo dura el tiempo que fija el testador
+1325,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1326,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1327,sin_regla,,el plazo no impide la partición
+1328,sin_regla,,terminación del albaceazgo al evacuar el cargo
+1329,sin_regla,,legados pendientes no prolongan el albaceazgo salvo tenencia
+1330,sin_regla,,el albacea rinde cuenta al cesar
+1331,sin_regla,,pago o cobro del saldo de las cuentas del albacea
+1332,sin_regla,,define el albacea fiduciario
+1333,sin_regla,,requisitos de los encargos secretos
+1334,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1335,sin_regla,,juramento del albacea fiduciario
+1336,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1337,sin_regla,,el albacea fiduciario no revela el encargo
+1338,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1339,sin_regla,,se respeta la partición hecha por el difunto
+1340,sin_regla,,el coasignatario condicional no pide la partición mientras pende la condición
 1341,pendiente,,
 1342,pendiente,,
 1343,pendiente,,

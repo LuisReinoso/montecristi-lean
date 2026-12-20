@@ -204,3 +204,4 @@ import LeyesEcuador.Discapacidades.LopdBeneficios
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento
+import LeyesEcuador.CodigoCivil.CivilHerencia
