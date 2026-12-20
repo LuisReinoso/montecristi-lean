@@ -1509,57 +1509,57 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1507,pendiente,,
 1508,pendiente,,
 1509,pendiente,,
-1510,pendiente,,
-1511,pendiente,,
-1512,pendiente,,
-1513,pendiente,,
-1514,pendiente,,
-1515,pendiente,,
-1516,pendiente,,
-1517,pendiente,,
-1518,pendiente,,
-1519,pendiente,,
-1520,pendiente,,
-1521,pendiente,,
-1522,pendiente,,
-1523,pendiente,,
-1524,pendiente,,
-1525,pendiente,,
-1526,pendiente,,
-1527,pendiente,,
-1528,pendiente,,
-1529,pendiente,,
-1530,pendiente,,
-1531,pendiente,,
-1532,pendiente,,
-1533,pendiente,,
-1534,pendiente,,
-1535,pendiente,,
-1536,pendiente,,
-1537,pendiente,,
-1538,pendiente,,
-1539,pendiente,,
-1540,pendiente,,
-1541,pendiente,,
-1542,pendiente,,
-1543,pendiente,,
-1544,pendiente,,
-1545,pendiente,,
-1546,pendiente,,
-1547,pendiente,,
-1548,pendiente,,
-1549,pendiente,,
-1550,pendiente,,
-1551,pendiente,,
-1552,pendiente,,
-1553,pendiente,,
-1554,pendiente,,
-1555,pendiente,,
-1556,pendiente,,
-1557,pendiente,,
-1558,pendiente,,
-1559,pendiente,,
-1560,pendiente,,
+1510,sin_regla,,define el plazo expreso y tácito; el juez solo interpreta plazos oscuros
+1511,sin_regla,,lo pagado antes del plazo no se restituye
+1512,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1513,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1514,sin_regla,,remite a las asignaciones testamentarias a día
+1515,sin_regla,,define la obligación alternativa
+1516,sin_regla,,el deudor paga una cosa entera y elige salvo pacto
+1517,sin_regla,,el acreedor demanda bajo la alternativa
+1518,sin_regla,,enajenación o pérdida de una cosa alternativa según quién elige
+1519,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1520,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1521,sin_regla,,define la obligación facultativa
+1522,sin_regla,,en la facultativa solo se pide la cosa debida; pérdida sin culpa
+1523,sin_regla,,en la duda la obligación se tiene por alternativa
+1524,sin_regla,,define la obligación de género
+1525,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1526,sin_regla,,la pérdida de algunas cosas del género no extingue la obligación
+1527,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1528,sin_regla,,la cosa debida solidariamente es una misma aunque se deba de diversos modos
+1529,sin_regla,,pago a cualquiera de los acreedores solidarios; efectos de condonación y novación
+1530,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1531,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1532,sin_regla,,renuncia expresa o tácita de la solidaridad
+1533,sin_regla,,renuncia de la solidaridad en pensiones periódicas
+1534,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1535,sin_regla,,la novación con un deudor solidario libera a los otros
+1536,sin_regla,,excepciones que opone el deudor solidario
+1537,sin_regla,,pérdida de la cosa por culpa de un deudor solidario
+1538,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1539,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1540,sin_regla,,define obligaciones divisibles e indivisibles
+1541,sin_regla,,la solidaridad no hace indivisible la obligación
+1542,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1543,sin_regla,,en la indivisible cada deudor debe y cada acreedor exige el total
+1544,sin_regla,,los herederos de la indivisible deben y exigen el total
+1545,sin_regla,,la interrupción de la prescripción alcanza a todos los deudores de la indivisible
+1546,sin_regla,,plazo para entenderse con los demás deudores de la indivisible
+1547,sin_regla,,el cumplimiento por uno extingue la indivisible para todos
+1548,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1549,sin_regla,,la acción de perjuicios de la indivisible es divisible
+1550,sin_regla,,solo responde el codeudor que rehúsa el hecho común
+1551,sin_regla,,define la cláusula penal
+1552,sin_regla,,nulidad de la principal y de la pena; promesa por otro
+1553,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1554,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1555,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1556,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1557,sin_regla,,la hipoteca persigue toda la pena
+1558,sin_regla,,la pena se exige aunque no haya perjuicio
+1559,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1560,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
 1561,pendiente,,
 1562,pendiente,,
 1563,pendiente,,
