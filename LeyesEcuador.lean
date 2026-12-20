@@ -216,3 +216,4 @@ import LeyesEcuador.CodigoCivil.CivilExtincion
 import LeyesEcuador.CodigoCivil.CivilParticion
 import LeyesEcuador.CodigoCivil.CivilDonaciones
 import LeyesEcuador.CodigoCivil.CivilCondiciones
+import LeyesEcuador.CodigoCivil.CivilSociedad

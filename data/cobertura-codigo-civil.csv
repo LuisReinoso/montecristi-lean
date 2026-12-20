@@ -1956,69 +1956,69 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1954,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
 1955,sin_regla,,la muerte del acarreador o del pasajero no termina el contrato
 1956,sin_regla,,remite a ordenanzas y al Código de Comercio
-1957,pendiente,,
-1958,pendiente,,
-1959,pendiente,,
-1960,pendiente,,
-1961,pendiente,,
-1962,pendiente,,
-1963,pendiente,,
-1964,pendiente,,
-1965,pendiente,,
-1966,pendiente,,
-1967,pendiente,,
-1968,pendiente,,
-1969,pendiente,,
-1970,pendiente,,
-1971,pendiente,,
-1972,pendiente,,
-1973,pendiente,,
-1974,pendiente,,
-1975,pendiente,,
-1976,pendiente,,
-1977,pendiente,,
-1978,pendiente,,
-1979,pendiente,,
-1980,pendiente,,
-1981,pendiente,,
-1982,pendiente,,
-1983,pendiente,,
-1984,pendiente,,
-1985,pendiente,,
-1986,pendiente,,
-1987,pendiente,,
-1988,pendiente,,
-1989,pendiente,,
-1990,pendiente,,
-1991,pendiente,,
-1992,pendiente,,
-1993,pendiente,,
-1994,pendiente,,
-1995,pendiente,,
-1996,pendiente,,
-1997,pendiente,,
-1998,pendiente,,
-1999,pendiente,,
-2000,pendiente,,
-2001,pendiente,,
-2002,pendiente,,
-2003,pendiente,,
-2004,pendiente,,
-2005,pendiente,,
-2006,pendiente,,
-2007,pendiente,,
-2008,pendiente,,
-2009,pendiente,,
-2010,pendiente,,
-2011,pendiente,,
-2012,pendiente,,
-2013,pendiente,,
-2014,pendiente,,
-2015,pendiente,,
-2016,pendiente,,
-2017,pendiente,,
-2018,pendiente,,
-2019,pendiente,,
+1957,sin_regla,,define la sociedad; persona jurídica distinta
+1958,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1959,sin_regla,,cada socio aporta y participa en beneficios
+1960,sin_regla,,prohíbe la sociedad a título universal
+1961,sin_regla,,liquidación de la sociedad de hecho
+1962,sin_regla,,la nulidad no perjudica a terceros de buena fe
+1963,sin_regla,,sociedad civil o comercial
+1964,sin_regla,,sociedad civil sujeta a reglas comerciales
+1965,sin_regla,,"sociedad colectiva, en comandita o anónima"
+1966,sin_regla,,prohibiciones al comanditario
+1967,sin_regla,,colectivas con socios comanditarios
+1968,sin_regla,,anónimas civiles siguen las reglas comerciales
+1969,sin_regla,,principio y fin de la sociedad sin plazo expreso
+1970,sin_regla,,libertad para fijar la división de ganancias y pérdidas
+1971,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1972,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1973,sin_regla,,cuota del socio industrial fijada por el juez
+1974,sin_regla,,la división recae sobre el resultado definitivo
+1975,sin_regla,,administración confiada a uno o más socios
+1976,sin_regla,,renuncia y remoción del administrador estatutario
+1977,sin_regla,,continuación tras la renuncia o remoción
+1978,sin_regla,,"administración por acto posterior, revocable por la mayoría"
+1979,sin_regla,,el administrador puede obrar contra el parecer de los otros
+1980,sin_regla,,varios administradores obran por separado
+1981,sin_regla,,el administrador se ciñe al giro ordinario
+1982,sin_regla,,conservación del capital fijo sin gravarlo
+1983,sin_regla,,actos dentro de los límites obligan a la sociedad
+1984,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1985,sin_regla,,administración por todos los socios
+1986,sin_regla,,aportes en propiedad o usufructo
+1987,sin_regla,,retardo en el aporte por culpa leve
+1988,sin_regla,,riesgo de la cosa aportada
+1989,sin_regla,,saneamiento del cuerpo cierto aportado
+1990,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1991,sin_regla,,no se exige aporte mayor que el pactado
+1992,sin_regla,,incorporación de terceros requiere consentimiento
+1993,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1994,sin_regla,,el socio comunica lo recibido de un crédito social
+1995,sin_regla,,productos de las gestiones pertenecen a la sociedad
+1996,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1997,sin_regla,,responsabilidad del socio por culpa leve
+1998,sin_regla,,socio que contrata a su propio nombre
+1999,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+2000,sin_regla,,acción de los acreedores personales del socio
+2001,sin_regla,,remite al parágrafo 2 sobre comanditarios y accionistas
+2002,sin_regla,,disolución por expiración del plazo; prórroga unánime
+2003,sin_regla,,disolución por finalización del negocio
+2004,sin_regla,,disolución por insolvencia o extinción del objeto
+2005,sin_regla,,disolución por falta de aporte
+2006,sin_regla,,pérdida de la cosa aportada
+2007,sin_regla,,disolución por muerte de un socio
+2008,sin_regla,,continuación con herederos en ciertas sociedades
+2009,sin_regla,,derechos de los herederos del socio difunto
+2010,sin_regla,,disolución por incapacidad o insolvencia de un socio
+2011,sin_regla,,disolución por consentimiento unánime
+2012,sin_regla,,disolución por renuncia de un socio
+2013,sin_regla,,la renuncia requiere notificación
+2014,sin_regla,,no vale la renuncia de mala fe o intempestiva
+2015,sin_regla,,renuncia de mala fe y sus efectos
+2016,sin_regla,,renuncia intempestiva y sus efectos
+2017,sin_regla,,retiro de hecho equivale a renuncia
+2018,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+2019,sin_regla,,división del haber social según las reglas de la partición
 2020,pendiente,,
 2021,pendiente,,
 2022,pendiente,,
