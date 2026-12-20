@@ -214,26 +214,26 @@ articulo,estado,archivo,nota
 199,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,"abigeato: 1 a 3, 3 a 5, 5 a 7 o 22 a 26 años"
 200,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,usurpación: 6 meses a 2 años o 1 a 3 años
 201,formalizado,LeyesEcuador/COIP/COIPPropiedad.lean,tráfico de tierras: 5 a 7 años o el máximo; persona jurídica: 100 a 200 salarios básicos
-202,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-203,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-204,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-205,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-206,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-207,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-208,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-208A,pendiente,,tipo penal con letra en el número; rango de pena sin formalizar
-208B,pendiente,,tipo penal con letra en el número; rango de pena sin formalizar
-208C,pendiente,,tipo penal con letra en el número; rango de pena sin formalizar
-209,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-210,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-211,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-212,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-213,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-214,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-215,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-216,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-217,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-217.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+202,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"receptación: 6 meses a 2 años, como el hurto"
+203,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,comercialización de bienes policiales robados: 3 a 5 años
+204,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"daño a bien ajeno: 2 a 6 meses, 1 a 3, 3 a 5 o 5 a 7 años"
+205,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,insolvencia fraudulenta: 3 a 5 años; persona jurídica: 50 a 100 salarios básicos
+206,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,quiebra fraudulenta del comerciante: 1 a 3 años
+207,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,quiebra fraudulenta de persona jurídica: 3 a 5 años
+208,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,ocultamiento en beneficio del fallido: 6 meses a 2 años
+208A,pendiente,,"actos lesivos a la propiedad intelectual: 6 meses a 1 año y multa de 8 a 300 salarios básicos; leído y formalizado en COIPPropiedadSalud.lean, pero el comparador cuenta el encabezado con letra dentro del Art. 208 y no puede verificar la cita"
+208B,pendiente,,"actos lesivos a los derechos de autor: 6 meses a 1 año y multa de 8 a 300 salarios básicos; leído y formalizado en COIPPropiedadSalud.lean, pero el comparador cuenta el encabezado con letra dentro del Art. 208 y no puede verificar la cita"
+208C,pendiente,,"escala comercial sobre 50 salarios básicos; traslado de 5 días; conciliación sin tope de monto; leído y formalizado en COIPPropiedadSalud.lean, pero el comparador cuenta el encabezado con letra dentro del Art. 208 y no puede verificar la cita"
+209,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,contravención de hurto hasta el 50 % de un salario básico: 15 a 30 días
+210,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,contravención de abigeato hasta un salario básico: 15 a 30 días
+211,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,alteración de identidad: 1 a 3 o 3 a 5 años
+212,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,suplantación de identidad: 1 a 3 años
+213,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"tráfico de migrantes: 7 a 10, 10 a 13 o 22 a 26 años"
+214,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"manipulación genética: 3 a 5, 5 a 7 o 7 a 10 años"
+215,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,daño permanente a la salud: 7 a 10 años
+216,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"contaminación de alimentos: 3 a 5 años; culposa, 2 a 6 meses"
+217,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"caducados: 6 meses a 2 años, 6 meses a 1 año, 3 a 5 o 10 a 13 años; inhabilitación de 6 meses; persona jurídica: 30 a 50 salarios básicos"
+217.1,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"falsificados: 5 a 7, 7 a 10 o 10 a 13 años; inhabilitación de 1 año; persona jurídica: 50 a 100 salarios básicos"
 218,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 219,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 220,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar

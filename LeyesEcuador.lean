@@ -208,3 +208,4 @@ import LeyesEcuador.COIP.COIPVidaIntegridad
 import LeyesEcuador.COIP.COIPLibertadSexual
 import LeyesEcuador.COIP.COIPIgualdadIntimidad
 import LeyesEcuador.COIP.COIPPropiedad
+import LeyesEcuador.COIP.COIPPropiedadSalud
