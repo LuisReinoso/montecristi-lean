@@ -207,3 +207,4 @@ import LeyesEcuador.CodigoCivil.CivilArrendamiento
 import LeyesEcuador.CodigoCivil.CivilHerencia
 import LeyesEcuador.CodigoCivil.CivilObligaciones
 import LeyesEcuador.CodigoCivil.CivilCompraventa
+import LeyesEcuador.CodigoCivil.CivilFamilia
