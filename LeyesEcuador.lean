@@ -212,3 +212,4 @@ import LeyesEcuador.CodigoCivil.CivilAlimentos
 import LeyesEcuador.CodigoCivil.CivilTutelas
 import LeyesEcuador.CodigoCivil.CivilCuradurias
 import LeyesEcuador.CodigoCivil.CivilPago
+import LeyesEcuador.CodigoCivil.CivilExtincion

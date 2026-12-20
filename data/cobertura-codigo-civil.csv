@@ -1660,42 +1660,42 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1658,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
 1659,sin_regla,,reserva con nuevo deudor o deudores solidarios
 1660,sin_regla,,renovación de prendas e hipotecas
-1661,pendiente,,
-1662,pendiente,,
-1663,pendiente,,
-1664,pendiente,,
-1665,pendiente,,
-1666,pendiente,,
-1667,pendiente,,
-1668,pendiente,,
-1669,pendiente,,
-1670,pendiente,,
-1671,pendiente,,
-1672,pendiente,,
-1673,pendiente,,
-1674,pendiente,,
-1675,pendiente,,
-1676,pendiente,,
-1677,pendiente,,
-1678,pendiente,,
-1679,pendiente,,
-1680,pendiente,,
-1681,pendiente,,
-1682,pendiente,,
-1683,pendiente,,
-1684,pendiente,,
-1685,pendiente,,
-1686,pendiente,,
-1687,pendiente,,
-1688,pendiente,,
-1689,pendiente,,
-1690,pendiente,,
-1691,pendiente,,
-1692,pendiente,,
-1693,pendiente,,
-1694,pendiente,,
-1695,pendiente,,
-1696,pendiente,,
+1661,sin_regla,,la novación libera a codeudores que no accedieron
+1662,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1663,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1664,sin_regla,,el cambio de lugar del pago deja subsistentes las garantías
+1665,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1666,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1667,sin_regla,,novación condicionada a que accedan los codeudores
+1668,sin_regla,,la remisión exige capacidad de disponer
+1669,sin_regla,,la remisión liberal sigue las reglas de la donación
+1670,sin_regla,,remisión tácita por entrega o destrucción del título
+1671,sin_regla,,define la compensación
+1672,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1673,sin_regla,,la compensación exige deudas recíprocas
+1674,sin_regla,,compensación opuesta por el mandatario
+1675,sin_regla,,compensación frente al cesionario
+1676,sin_regla,,el deudor que no alegó la compensación conserva sus garantías
+1677,sin_regla,,la compensación no perjudica a terceros embargantes
+1678,sin_regla,,deudas que no admiten compensación
+1679,sin_regla,,remite a las reglas de imputación del pago
+1680,sin_regla,,compensación entre deudas pagaderas en lugares distintos
+1681,sin_regla,,define la confusión
+1682,sin_regla,,efectos de la confusión sobre la fianza
+1683,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1684,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1685,sin_regla,,el beneficio de inventario impide la confusión
+1686,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1687,sin_regla,,presunción de culpa si la cosa perece en poder del deudor
+1688,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1689,sin_regla,,se observa lo pactado sobre caso fortuito
+1690,sin_regla,,carga de la prueba del caso fortuito
+1691,sin_regla,,reaparición de la cosa perdida
+1692,sin_regla,,el ladrón no alega caso fortuito
+1693,sin_regla,,cesión de acciones contra el culpable de la pérdida
+1694,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1695,sin_regla,,el deudor responde por hecho de sus dependientes
+1696,sin_regla,,responsabilidad atenuada durante el retardo del acreedor
 1697,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1698,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
 1699,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
@@ -1714,23 +1714,23 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1712,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1713,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1714,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1715,pendiente,,
+1715,sin_regla,,carga de la prueba; remite al Código Orgánico General de Procesos
 1716,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
-1717,pendiente,,
-1718,pendiente,,
-1719,pendiente,,
-1720,pendiente,,
-1721,pendiente,,
-1722,pendiente,,
-1723,pendiente,,
-1724,pendiente,,
-1725,pendiente,,
-1726,pendiente,,
-1727,pendiente,,
-1728,pendiente,,
-1729,pendiente,,
-1730,pendiente,,
-1731,pendiente,,
+1717,sin_regla,,valor probatorio del instrumento público
+1718,sin_regla,,la falta de instrumento público no se suple
+1719,sin_regla,,valor del instrumento privado reconocido
+1720,sin_regla,,fecha cierta del instrumento privado frente a terceros
+1721,sin_regla,,valor de los papeles domésticos
+1722,sin_regla,,notas del acreedor al margen de la escritura
+1723,sin_regla,,valor de lo enunciativo del instrumento
+1724,sin_regla,,contraescrituras frente a terceros
+1725,sin_regla,,no se admiten testigos para obligaciones que debieron escribirse
+1726,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1727,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1728,sin_regla,,excepciones por principio de prueba por escrito
+1729,sin_regla,,presunciones legales y judiciales
+1730,sin_regla,,valor de la confesión judicial
+1731,sin_regla,,remite al Código de Procedimiento Civil sobre juramento e inspección
 1732,sin_regla,,"define la compraventa, el vendedor, el comprador y el precio"
 1733,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
 1734,sin_regla,,son hábiles para vender quienes la ley no declara inhábiles
