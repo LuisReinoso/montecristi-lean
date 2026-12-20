@@ -2115,81 +2115,81 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2113,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
 2114,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 2115,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
-2116,pendiente,,
-2117,pendiente,,
-2118,pendiente,,
-2119,pendiente,,
-2120,pendiente,,
-2121,pendiente,,
-2122,pendiente,,
-2123,pendiente,,
-2124,pendiente,,
-2125,pendiente,,
-2126,pendiente,,
-2127,pendiente,,
-2128,pendiente,,
-2129,pendiente,,
-2130,pendiente,,
-2131,pendiente,,
-2132,pendiente,,
-2133,pendiente,,
-2134,pendiente,,
-2135,pendiente,,
-2136,pendiente,,
-2137,pendiente,,
-2138,pendiente,,
-2139,pendiente,,
-2140,pendiente,,
-2141,pendiente,,
-2142,pendiente,,
-2143,pendiente,,
-2144,pendiente,,
-2145,pendiente,,
-2146,pendiente,,
-2147,pendiente,,
-2148,pendiente,,
-2149,pendiente,,
-2150,pendiente,,
-2151,pendiente,,
-2152,pendiente,,
-2153,pendiente,,
-2154,pendiente,,
-2155,pendiente,,
-2156,pendiente,,
-2157,pendiente,,
-2158,pendiente,,
-2159,pendiente,,
-2160,pendiente,,
-2161,pendiente,,
-2162,pendiente,,
-2163,pendiente,,
-2164,pendiente,,
-2165,pendiente,,
-2166,pendiente,,
-2167,pendiente,,
-2168,pendiente,,
-2169,pendiente,,
-2170,pendiente,,
-2171,pendiente,,
-2172,pendiente,,
-2173,pendiente,,
-2174,pendiente,,
-2175,pendiente,,
-2176,pendiente,,
-2177,pendiente,,
-2178,pendiente,,
-2179,pendiente,,
-2180,pendiente,,
-2181,pendiente,,
-2182,pendiente,,
-2183,pendiente,,
-2184,pendiente,,
-2185,pendiente,,
-2186,pendiente,,
-2187,pendiente,,
-2188,pendiente,,
-2189,pendiente,,
-2190,pendiente,,
+2116,sin_regla,,define el depósito
+2117,sin_regla,,se perfecciona por la entrega
+2118,sin_regla,,formas de la entrega
+2119,sin_regla,,depósito propiamente dicho y secuestro
+2120,sin_regla,,define el depósito propiamente dicho
+2121,sin_regla,,el error no invalida el depósito
+2122,sin_regla,,se cree al depositario si faltó el escrito
+2123,sin_regla,,capacidad de las partes en el depósito
+2124,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2125,sin_regla,,el depositario no usa la cosa sin permiso
+2126,sin_regla,,depósito de dinero sin cierre: se presume permiso de emplearlo
+2127,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2128,sin_regla,,respetar sellos y cerraduras
+2129,sin_regla,,fractura de sellos: se está a la declaración del depositante
+2130,sin_regla,,secreto del depósito de confianza
+2131,sin_regla,,restitución a voluntad del depositante
+2132,sin_regla,,el depositario puede exigir que se disponga de la cosa
+2133,sin_regla,,restitución de la misma cosa
+2134,sin_regla,,restitución con accesiones y frutos
+2135,sin_regla,,caso fortuito sin mora
+2136,sin_regla,,venta por herederos que ignoraban el depósito
+2137,sin_regla,,transporte a cargo del depositante
+2138,sin_regla,,remite a los Arts. 2084 a 2088
+2139,sin_regla,,retención solo por expensas y perjuicios
+2140,sin_regla,,expensas y perjuicios a cargo del depositante
+2141,sin_regla,,define el depósito necesario
+2142,sin_regla,,toda prueba es admisible en el depósito necesario
+2143,sin_regla,,depósito necesario aceptado por un adulto incapaz
+2144,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2145,sin_regla,,remite a las reglas del depósito voluntario
+2146,sin_regla,,efectos introducidos en hoteles
+2147,sin_regla,,responsabilidad del hotelero
+2148,sin_regla,,seguridad de los efectos que conserva el alojado
+2149,sin_regla,,prueba de los efectos desaparecidos
+2150,sin_regla,,aviso de efectos de gran valor
+2151,sin_regla,,negligencia del alojado absuelve
+2152,sin_regla,,exoneración convenida
+2153,sin_regla,,"extiende a fondas, cafés y semejantes"
+2154,sin_regla,,define el secuestro
+2155,sin_regla,,reglas del secuestro
+2156,sin_regla,,secuestro de muebles y raíces
+2157,sin_regla,,secuestro convencional o judicial
+2158,sin_regla,,obligaciones de los depositantes con el secuestre
+2159,sin_regla,,el secuestre reclama la tenencia
+2160,sin_regla,,el secuestre de inmuebles es mandatario
+2161,sin_regla,,el secuestre no se exonera antes de la sentencia
+2162,sin_regla,,restitución al adjudicatario
+2163,sin_regla,,enumera los contratos aleatorios
+2164,sin_regla,,remite al Art. 1482 para juegos de azar
+2165,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2166,sin_regla,,dolo en la apuesta
+2167,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2168,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2169,sin_regla,,define la renta vitalicia
+2170,sin_regla,,renta a favor de varias personas
+2171,sin_regla,,renta durante la vida de varios individuos
+2172,sin_regla,,precio en dinero o cosas; pensión en dinero
+2173,sin_regla,,libertad para fijar la pensión
+2174,sin_regla,,escritura pública y entrega del precio
+2175,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2176,sin_regla,,no hay rescisión por falta de pago
+2177,sin_regla,,acción por pensiones atrasadas y seguridades
+2178,sin_regla,,anulación si no se prestan seguridades
+2179,sin_regla,,transmisión si el tercero sobrevive
+2180,sin_regla,,prueba de la existencia de la persona
+2181,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2182,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2183,sin_regla,,renta gratuita sigue las reglas de donaciones y legados
+2184,sin_regla,,fuentes extracontractuales de las obligaciones
+2185,sin_regla,,enumera los cuasicontratos
+2186,sin_regla,,define la agencia oficiosa
+2187,sin_regla,,obligaciones del gerente como las del mandatario
+2188,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2189,sin_regla,,deber de continuar la gestión
+2190,sin_regla,,reembolso si el negocio fue bien administrado
 2191,pendiente,,
 2192,pendiente,,
 2193,pendiente,,
