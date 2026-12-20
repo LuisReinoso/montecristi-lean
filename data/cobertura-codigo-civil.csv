@@ -1340,66 +1340,66 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1338,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
 1339,sin_regla,,se respeta la partición hecha por el difunto
 1340,sin_regla,,el coasignatario condicional no pide la partición mientras pende la condición
-1341,pendiente,,
-1342,pendiente,,
-1343,pendiente,,
-1344,pendiente,,
-1345,pendiente,,
-1346,pendiente,,
-1347,pendiente,,
-1348,pendiente,,
-1349,pendiente,,
-1350,pendiente,,
-1351,pendiente,,
-1352,pendiente,,
-1353,pendiente,,
-1354,pendiente,,
-1355,pendiente,,
-1356,pendiente,,
-1357,pendiente,,
-1358,pendiente,,
-1359,pendiente,,
-1360,pendiente,,
-1361,pendiente,,
-1362,pendiente,,
-1363,pendiente,,
-1364,pendiente,,
-1365,pendiente,,
-1366,pendiente,,
-1367,pendiente,,
-1368,pendiente,,
-1369,pendiente,,
-1370,pendiente,,
-1371,pendiente,,
-1372,pendiente,,
-1373,pendiente,,
-1374,pendiente,,
-1375,pendiente,,
-1376,pendiente,,
-1377,pendiente,,
-1378,pendiente,,
-1379,pendiente,,
-1380,pendiente,,
-1381,pendiente,,
-1382,pendiente,,
-1383,pendiente,,
-1384,pendiente,,
-1385,pendiente,,
-1386,pendiente,,
-1387,pendiente,,
-1388,pendiente,,
-1389,pendiente,,
-1390,pendiente,,
-1391,pendiente,,
-1392,pendiente,,
-1393,pendiente,,
-1394,pendiente,,
-1395,pendiente,,
-1396,pendiente,,
-1397,pendiente,,
-1398,pendiente,,
-1399,pendiente,,
-1400,pendiente,,
+1341,sin_regla,,el cesionario de una cuota puede pedir la partición
+1342,sin_regla,,herederos del coasignatario forman una sola persona
+1343,sin_regla,,guardadores necesitan autorización judicial para partir
+1344,sin_regla,,competencia del juez del domicilio del causante
+1345,sin_regla,,partición por los coasignatarios capaces
+1346,sin_regla,,partición judicial si hay incapaces
+1347,sin_regla,,controversias sucesorias se deciden antes de partir
+1348,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1349,sin_regla,,"costas comunes a prorrata, sin cuota fija"
+1350,sin_regla,,el juez se sujeta a las reglas del Título salvo acuerdo unánime
+1351,sin_regla,,tasación por peritos salvo acuerdo
+1352,sin_regla,,el juez forma el lote para deudas
+1353,sin_regla,,"reglas de adjudicación: licitación, preferencia del legitimario, continuidad, igualdad"
+1354,sin_regla,,reparto de frutos durante la indivisión según cuotas insolutas
+1355,sin_regla,,frutos pendientes son parte de las especies
+1356,sin_regla,,heredero que asume mayor cuota de deudas
+1357,sin_regla,,separación previa de patrimonios confundidos
+1358,sin_regla,,protocolización e hipoteca legal de la hijuela
+1359,sin_regla,,entrega de títulos; al de mayor parte o por sorteo
+1360,sin_regla,,efecto declarativo de la partición
+1361,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1362,sin_regla,,casos en que no hay saneamiento
+1363,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1364,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1365,sin_regla,,objetos omitidos no rescinden la partición
+1366,sin_regla,,atajar la rescisión con el suplemento en numerario
+1367,sin_regla,,quien enajenó su porción no puede pedir rescisión
+1368,sin_regla,,remite a las reglas generales de prescripción de la rescisión
+1369,sin_regla,,conserva otros recursos de indemnización
+1370,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1371,sin_regla,,la insolvencia de un heredero no grava a los otros
+1372,sin_regla,,deudas entre usufructuarios y propietarios según los Arts. 1384 y 1388
+1373,sin_regla,,confusión parcial del heredero acreedor o deudor
+1374,sin_regla,,división de deudas por el testador y opción de los acreedores
+1375,sin_regla,,división de deudas por partición o convenio
+1376,sin_regla,,cargas testamentarias comunes o particulares
+1377,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1378,sin_regla,,cuándo contribuyen los legatarios
+1379,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1380,sin_regla,,el legatario gravado responde hasta su provecho
+1381,sin_regla,,acción solidaria del acreedor hipotecario sobre los inmuebles
+1382,sin_regla,,subrogación del legatario que pagó una deuda hipotecaria
+1383,sin_regla,,legados con causa onerosa
+1384,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1385,sin_regla,,cargas impuestas por el testamento al usufructuario o propietario
+1386,sin_regla,,cargas sin determinar sobre cosa en usufructo
+1387,sin_regla,,usufructo constituido en la partición sigue el Art. 1384
+1388,sin_regla,,deudas entre fiduciario y fideicomisario
+1389,sin_regla,,acciones de los acreedores testamentarios
+1390,sin_regla,,orden de pago a acreedores y legatarios
+1391,sin_regla,,gastos de entrega son parte del legado
+1392,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1393,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1394,sin_regla,,define el beneficio de separación
+1395,sin_regla,,basta que se deba a día cierto o bajo condición
+1396,sin_regla,,casos en que no tiene lugar la separación
+1397,sin_regla,,los acreedores del heredero no piden separación
+1398,sin_regla,,la separación aprovecha a los demás acreedores
+1399,sin_regla,,acción posterior contra bienes del heredero
+1400,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
 1401,pendiente,,
 1402,pendiente,,
 1403,pendiente,,
