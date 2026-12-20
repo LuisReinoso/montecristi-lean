@@ -375,35 +375,35 @@ articulo,estado,archivo,nota
 343,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"uno a tres; con armas, tres a cinco"
 344,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,uno a tres años
 345,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"cinco a siete; sectores estratégicos, siete a diez"
-346,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-347,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-348,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-349,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-350,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-351,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-352,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-353,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-354,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-355,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-356,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-357,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-358,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+346,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,uno a tres años
+347,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,siete a diez años
+348,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,uno a tres años
+349,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,cinco a siete años
+350,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,seis meses a dos años
+351,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,seis meses a dos años
+352,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tres a cinco años
+353,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,siete a diez en paz; diez a trece en conflicto armado
+354,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,siete a diez en paz; diez a trece en conflicto armado
+355,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tres a cinco años
+356,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"tres a cinco; reservista uno a tres; en conflicto, el máximo de cada conducta (I-522)"
+357,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tres meses a un año; el máximo por complot o en territorio enemigo
+358,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tres meses a un año; el máximo por complot o en territorio enemigo
 359,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-360,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-360.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-361,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-362,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-362.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-362.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-363,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-364,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-365,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-366,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-367,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+360,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tenencia seis meses a un año; porte tres a cinco; exención por renovación de hasta noventa días (I-523)
+360.1,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tenencia diez a trece; porte diecinueve a veintidós
+361,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"cinco a siete; alteradas, siete a diez"
+362,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"dieciséis a diecinueve; quien dirige, diecinueve a veintidós; químicas o para conflicto, veintidós a veintiséis"
+362.1,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"uno a tres; tres a cinco; Policía o Fuerzas Armadas, cinco a siete"
+362.2,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"uno a tres; tres a cinco; servidor o custodio, cinco a siete"
+363,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,seis meses a dos años
+364,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,diez a trece años
+365,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,contravención de quince a treinta días
+366,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"diecinueve a veintidós; veintidós a veintiséis; con muerte veintiséis a treinta; desde la cárcel, máximo más un tercio"
+367,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis; multa del duplo de los fondos; inhabilitación por el doble
 368,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-369,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-369.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-370,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+369,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis y colaboradores diez a trece; delitos listados veintiséis a treinta y diecinueve a veintidós
+369.1,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis años
+370,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tres a cinco años; fin de menos de cinco años (I-524)
 370.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 371,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 372,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
