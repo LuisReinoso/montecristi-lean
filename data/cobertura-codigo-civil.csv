@@ -335,46 +335,46 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 333,sin_regla,,prueba de la edad y la muerte por partidas
 334,sin_regla,,presunción de autenticidad de las partidas
 335,sin_regla,,impugnación por falta de identidad personal
-336,pendiente,,
-337,pendiente,,
-338,pendiente,,
-339,pendiente,,
-340,pendiente,,
-341,pendiente,,
-342,pendiente,,
-343,pendiente,,
-344,pendiente,,
-345,pendiente,,
-346,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
-350,pendiente,,
-351,pendiente,,
-352,pendiente,,
-353,pendiente,,
-354,pendiente,,
-355,pendiente,,
-356,pendiente,,
-357,pendiente,,
-358,pendiente,,
-359,pendiente,,
-360,pendiente,,
-361,pendiente,,
-362,pendiente,,
-363,pendiente,,
-364,pendiente,,
-365,pendiente,,
-366,pendiente,,
-367,pendiente,,
-368,pendiente,,
-369,pendiente,,
-370,pendiente,,
-371,pendiente,,
-372,pendiente,,
-373,pendiente,,
-374,pendiente,,
-375,pendiente,,
+336,sin_regla,,"las partidas prueban la declaración, no su veracidad"
+337,sin_regla,,prueba supletoria del estado civil
+338,sin_regla,,define la posesión notoria del estado de matrimonio
+339,sin_regla,,define la posesión notoria del estado de hijo
+340,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+341,sin_regla,,prueba de la posesión notoria por testimonios fidedignos
+342,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+343,sin_regla,,el fallo sobre la calidad de hijo vale respecto de todos
+344,sin_regla,,requisitos para que el fallo valga respecto de todos
+345,sin_regla,,define el legítimo contradictor
+346,sin_regla,,los herederos representan al contradictor fallecido
+347,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+348,sin_regla,,no se opone prescripción ni sentencia ajena al verdadero padre o hijo
+349,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+350,sin_regla,,las reglas generales de alimentos ceden ante las especiales
+351,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+352,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+353,sin_regla,,los incapaces pueden recibir alimentos
+354,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+355,sin_regla,,alimentos provisionales y restitución
+356,sin_regla,,solidaridad por dolo para obtener alimentos
+357,sin_regla,,la tasación considera las facultades del deudor
+358,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+359,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+360,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+361,sin_regla,,el juez regla la forma y cuantía; capital consignado
+362,sin_regla,,el derecho de alimentos es intransmisible e irrenunciable
+363,sin_regla,,no se compensa lo que el alimentario debe
+364,sin_regla,,"pensiones atrasadas renunciables, compensables y transmisibles"
+365,sin_regla,,asignaciones alimenticias voluntarias siguen la voluntad del donante
+366,sin_regla,,imputación de asignaciones alimenticias a la libre disposición
+367,sin_regla,,define tutelas y curadurías
+368,sin_regla,,remite a los títulos especiales
+369,sin_regla,,la tutela se extiende a bienes y personas
+370,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+371,sin_regla,,los interdictos están sujetos a curaduría general
+372,sin_regla,,define los curadores de bienes
+373,sin_regla,,define los curadores adjuntos
+374,sin_regla,,define el curador especial
+375,sin_regla,,define pupilos
 376,pendiente,,
 377,pendiente,,
 378,pendiente,,
