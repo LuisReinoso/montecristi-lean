@@ -470,18 +470,18 @@ articulo,estado,archivo,nota
 430.2,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,"compensación del diez al veinte por ciento de lo recuperado, con sentencia ejecutoriada"
 431,sin_regla,,regla de trámite o definición sin cifra ni plazo
 432,sin_regla,,regla de trámite o definición sin cifra ni plazo
-433,pendiente,,"plazo, cifra o requisito sin formalizar"
-434,pendiente,,"plazo, cifra o requisito sin formalizar"
-435,pendiente,,"plazo, cifra o requisito sin formalizar"
-436,pendiente,,"plazo, cifra o requisito sin formalizar"
-437,pendiente,,"plazo, cifra o requisito sin formalizar"
-438,pendiente,,"plazo, cifra o requisito sin formalizar"
+433,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,tres días para completar la acusación particular
+434,sin_regla,,contenido de la acusación particular; sin cifra ni plazo
+435,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,citación con tres boletas en tres días distintos o una en domicilio judicial
+436,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,procurador común en cuarenta y ocho horas salvo varios afectados
+437,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,desistimiento con consentimiento del acusado; los representantes no desisten
+438,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,renuncia; no cabe para representantes ni en delitos sexuales o violencia intrafamiliar
 439,sin_regla,,regla de trámite o definición sin cifra ni plazo
 440,sin_regla,,regla de trámite o definición sin cifra ni plazo
 441,sin_regla,,regla de trámite o definición sin cifra ni plazo
 442,sin_regla,,regla de trámite o definición sin cifra ni plazo
 443,sin_regla,,regla de trámite o definición sin cifra ni plazo
-444,pendiente,,"plazo, cifra o requisito sin formalizar"
+444,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,doce horas de retención; clausura de treinta más treinta días; destino final en tres meses o un año
 445,sin_regla,,regla de trámite o definición sin cifra ni plazo
 446,sin_regla,,regla de trámite o definición sin cifra ni plazo
 447,sin_regla,,regla de trámite o definición sin cifra ni plazo
@@ -497,16 +497,16 @@ articulo,estado,archivo,nota
 457,sin_regla,,regla de trámite o definición sin cifra ni plazo
 458,sin_regla,,regla de trámite o definición sin cifra ni plazo
 459,sin_regla,,regla de trámite o definición sin cifra ni plazo
-460,pendiente,,"plazo, cifra o requisito sin formalizar"
+460,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,ocho horas de cierre; partes en veinticuatro horas; peritaje de vehículos en setenta y dos horas
 461,sin_regla,,regla de trámite o definición sin cifra ni plazo
 462,sin_regla,,regla de trámite o definición sin cifra ni plazo
-463,pendiente,,"plazo, cifra o requisito sin formalizar"
-464,pendiente,,"plazo, cifra o requisito sin formalizar"
-465,pendiente,,"plazo, cifra o requisito sin formalizar"
-466,pendiente,,"plazo, cifra o requisito sin formalizar"
+463,sin_regla,,reglas de obtención de muestras; sin cifra ni plazo
+464,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,examen en veinticuatro horas; la negativa se presume grado máximo del Art. 385
+465,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,remisión de exámenes en veinticuatro horas
+466,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,fila de reconocimiento de al menos diez personas
 467,sin_regla,,regla de trámite o definición sin cifra ni plazo
 468,sin_regla,,regla de trámite o definición sin cifra ni plazo
-469,pendiente,,"plazo, cifra o requisito sin formalizar"
+469,sin_regla,,peritaje de maquinarias y vehículos en el plazo que fije el fiscal; el artículo no da cifra
 470,sin_regla,,regla de trámite o definición sin cifra ni plazo
 471,sin_regla,,regla de trámite o definición sin cifra ni plazo
 472,sin_regla,,regla de trámite o definición sin cifra ni plazo

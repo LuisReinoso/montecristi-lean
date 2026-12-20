@@ -220,3 +220,4 @@ import LeyesEcuador.COIP.COIPSeguridadTerrorismo
 import LeyesEcuador.COIP.COIPTransito
 import LeyesEcuador.COIP.COIPContravenciones
 import LeyesEcuador.COIP.COIPAgravantesOportunidad
+import LeyesEcuador.COIP.COIPAcusacionDiligencias
