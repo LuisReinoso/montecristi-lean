@@ -287,28 +287,28 @@ articulo,estado,archivo,nota
 260,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,"minería ilegal: 16 a 20, 13 a 16, 22 a 26 o 26 a 30 años con multa de 1000 a 1500 salarios básicos"
 261,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,financiamiento de minería ilegal: 3 a 5 años
 262,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,paralización del servicio de combustibles: 6 meses a 1 año
-263,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-264,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-265,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-266,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-267,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+263,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,adulteración de combustibles: 1 a 3 años
+264,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"comercio ilegal de combustibles por escala: 2 a 6 meses, 6 meses a 1 año, 1 a 3 o 3 a 5 años"
+265,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,combustibles en zonas fronterizas: las penas del Art. 264
+266,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,sustracción de hidrocarburos: 5 a 7 años
+267,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,persona jurídica en hidrocarburos: 500 a 1000 salarios básicos
 267.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-268,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-269,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-270,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-270.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-271,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-272,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-273,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-274,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-275,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-276,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-277,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-278,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-279,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-280,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-281,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-282,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+268,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"prevaricato de jueces: 5 a 7 años, multa de 20 a 30 salarios básicos e inhabilitación de 12 meses; 7 a 10 años"
+269,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,prevaricato de abogados: 1 a 3 años
+270,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"perjurio y falso testimonio: 3 a 5 o 1 a 3 años; en causa penal, 7 a 10 o 5 a 7"
+270.1,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"obstrucción de la justicia: 5 a 7 años y multa de 24 a 40 salarios básicos; en emergencia, el máximo"
+271,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,denuncia maliciosa: 6 meses a 1 año
+272,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,fraude procesal: 1 a 3 años
+273,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,revelación de identidad protegida: 5 a 7 o 7 a 10 años con multa de 24 a 80 salarios básicos
+274,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"evasión: 1 a 3, 3 a 5 o 6 meses a 1 año; quien se fuga, 1 a 3 años"
+275,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"ingreso de artículos prohibidos: 1 a 3 años, 3 años o 5 a 7 años; servidor, el doble del máximo"
+276,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"omisión de denuncia profesional: 2 a 6 meses, el máximo o el máximo más un tercio"
+277,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,omisión de denuncia del servidor: 15 a 30 días
+278,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"peculado: 10 a 13, 5 a 7 o 7 a 10 años; máximo en emergencia; inhabilitación perpetua; señales del 10 % y 25 % en empresas públicas"
+279,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"enriquecimiento ilícito por tramos de 200 y 400 salarios básicos: 3 a 5, 5 a 7 o 7 a 10 años (I-519)"
+280,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"cohecho: 3 a 5, 5 a 7 o 7 a 10 años; máximo en emergencia; persona jurídica: 500 a 1000 salarios básicos"
+281,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,concusión: 3 a 5 o 5 a 7 años; máximo en emergencia
+282,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,incumplimiento de decisiones legítimas: 1 a 3 o 3 a 5 años; el máximo
 283,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 284,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 285,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar

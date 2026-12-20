@@ -249,7 +249,8 @@ def propiedadSalud : List Rango :=
 /-- Todos los rangos de los Arts. 202 a 217.1 están bien formados y caben en el Art. 59. -/
 theorem propiedad_salud_validos : rangosValidos (⟨15, 30⟩ :: propiedadSalud) = true := by decide
 
-/-- Todos tienen numeral en el Art. 70, también las contravenciones de quince a treinta días. -/
+/-- Todos, salvo las contravenciones de quince a treinta días (I-506), tienen numeral en el
+Art. 70. -/
 theorem propiedad_salud_con_multa : rangosConMulta propiedadSalud = true := by decide
 
 end LeyesEcuador.COIP
