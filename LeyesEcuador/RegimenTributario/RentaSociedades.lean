@@ -103,13 +103,23 @@ porcentual del diez por ciento (10%) en programas o proyectos calificados como p
 del ocho por ciento (8%) en el resto de programas y proyectos". -/
 def reduccionPorReinversion (prioritario : Bool) : Nat := if prioritario then 10 else 8
 
-/-- Primera lectura (I-310): la reducción se resta en puntos de la tarifa. -/
+/-- Lectura descartada (I-310): la reducción se resta en puntos de la tarifa. -/
 def tarifaReinversionEnPuntos (tarifa : Nat) (prioritario : Bool) : Nat :=
   tarifa - reduccionPorReinversion prioritario
 
-/-- Segunda lectura (I-310): la reducción es un porcentaje de la tarifa, en décimas de punto. -/
+/-- Lectura adoptada (I-310): la reducción es un porcentaje de la tarifa, en décimas de punto. -/
 def tarifaReinversionProporcionalDecimas (tarifa : Nat) (prioritario : Bool) : Nat :=
   tarifa * 10 - tarifa * 10 * reduccionPorReinversion prioritario / 100
+
+/-- Art. 37.1: la tarifa de quien reinvierte, en décimas de punto. El artículo dice "reducción
+porcentual", y el Art. 37.2, cuando resta puntos, dice "reducción de tres puntos porcentuales
+(3%)": la reducción del Art. 37.1 es un porcentaje de la tarifa (I-310). -/
+abbrev tarifaReinversionDecimas : Nat → Bool → Nat := tarifaReinversionProporcionalDecimas
+
+/-- Una sociedad con tarifa de 25 % que reinvierte en un proyecto prioritario paga 22,5 %; en
+otro proyecto, 23 %. -/
+example : tarifaReinversionDecimas tarifaSociedades true = 225 ∧
+    tarifaReinversionDecimas tarifaSociedades false = 230 := by decide
 
 /-- Las dos lecturas dan tarifas distintas: 15 % frente a 22,5 % en un proyecto prioritario. -/
 theorem lecturas_de_37_1_difieren :

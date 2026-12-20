@@ -205,3 +205,4 @@ import LeyesEcuador.DefensaConsumidor.ConsumidorSanciones
 import LeyesEcuador.Discapacidades.LopdVehiculos
 import LeyesEcuador.Discapacidades.LopdSeguridadSocial
 import LeyesEcuador.Discapacidades.LopdSanciones
+import LeyesEcuador.RegimenTributario.LrtiPagosIvaIce

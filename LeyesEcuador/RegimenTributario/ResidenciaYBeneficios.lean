@@ -170,7 +170,7 @@ def baseHerencia (valorBienes gastosNoCubiertos deudas derechosAlbacea : Nat) : 
 
 /-- Un sobrino que hereda US$ 200.000 con US$ 40.000 de deudas paga US$ 3.926 más el 10 % de lo
 que pasa de US$ 157.053 (I-306). -/
-example : impuestoHerencia2026 .otro false (baseHerencia (usd 200000) 0 (usd 40000) 0) =
+example : impuestoHerencia2026 .otro (baseHerencia (usd 200000) 0 (usd 40000) 0) =
     usd 3926 + porcentaje 10 (usd 160000 - usd 157053) := by
   decide
 

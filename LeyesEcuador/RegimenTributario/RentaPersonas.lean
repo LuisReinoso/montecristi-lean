@@ -192,7 +192,9 @@ def tablaHerencias2026 : List Tramo :=
 
 /-- Parentesco del beneficiario con el causante. -/
 inductive Beneficiario where
-  /-- Hijos y padres: primer grado de consanguinidad. -/
+  /-- Hijos del causante menores de edad o con discapacidad. -/
+  | hijoMenorOConDiscapacidad
+  /-- Los demás hijos y los padres: primer grado de consanguinidad. -/
   | primerGrado
   /-- Cónyuge sobreviviente. -/
   | conyuge
@@ -200,30 +202,46 @@ inductive Beneficiario where
   | otro
   deriving Repr, DecidableEq
 
-/-- Art. 36, literal d): "Se exonera del pago del Impuesto a la Herencia a los beneficiarios
-dentro del primer grado de consanguinidad con el causante. Tampoco se causará el impuesto en el
-caso de que el beneficiario sea uno de los cónyuges supervivientes, siempre que no existan hijos
-que puedan acceder a la masa hereditaria." El modelo calcula herencias y legados; para las
-donaciones se usa `impuestoPorTabla` sin exoneración. La copia advierte que la Sentencia
-110-21-IN/22 declaró inconstitucional la reforma de 2021 a este literal; el modelo sigue el texto
-del cuerpo del artículo (I-306). -/
-def impuestoHerencia2026 (b : Beneficiario) (hayHijos : Bool) (base : Nat) : Nat :=
+/-- Art. 36, literal d): pagan el impuesto los beneficiarios de herencias y legados "con excepción
+de los hijos del causante que sean menores de edad o con discapacidad en el porcentaje y
+proporcionalidad que se señale en la respectiva ley". El modelo recibe ya resuelto si el hijo está
+en la excepción.
+
+El cuerpo del literal en la copia consolidada exonera al primer grado y al cónyuge sin hijos. Esa
+exoneración la agregó el Art. 43, numeral 2, de la Ley Orgánica para el Desarrollo Económico y la
+Sostenibilidad Fiscal tras la Pandemia COVID-19, que la Sentencia 110-21-IN/22 (R.O. E.C. 160,
+11-I-2023, decisión 4) declaró inconstitucional por el fondo, con efectos a futuro. Según la sentencia
+(párr. 327), sigue vigente el texto previo a ese decreto-ley. Ese texto,
+que la copia reproduce en su nota, dice: "En el caso de que los beneficiarios de herencias y
+legados se encuentren dentro del primer grado de consanguinidad con el causante, las tarifas de
+la tabla precedente serán reducidas a la mitad." El cónyuge paga la tabla entera (I-306). Reducir
+a la mitad cada tarifa reduce a la mitad el impuesto, que se redondea hacia abajo (I-01). -/
+def impuestoHerencia2026 (b : Beneficiario) (base : Nat) : Nat :=
   match b with
-  | .primerGrado => 0
-  | .conyuge => if hayHijos then impuestoPorTabla tablaHerencias2026 base else 0
+  | .hijoMenorOConDiscapacidad => 0
+  | .primerGrado => impuestoPorTabla tablaHerencias2026 base / 2
+  | .conyuge => impuestoPorTabla tablaHerencias2026 base
   | .otro => impuestoPorTabla tablaHerencias2026 base
 
-theorem hijos_no_pagan (h : Bool) (base : Nat) : impuestoHerencia2026 .primerGrado h base = 0 :=
+theorem hijo_menor_no_paga (base : Nat) : impuestoHerencia2026 .hijoMenorOConDiscapacidad base = 0 :=
   rfl
 
-theorem conyuge_sin_hijos_no_paga (base : Nat) : impuestoHerencia2026 .conyuge false base = 0 :=
-  rfl
+/-- El primer grado paga la mitad que cualquier otra persona, con el redondeo a favor. -/
+theorem primer_grado_paga_la_mitad (base : Nat) :
+    2 * impuestoHerencia2026 .primerGrado base ≤ impuestoHerencia2026 .otro base := by
+  simp only [impuestoHerencia2026]; omega
 
-/-- Una herencia de US$ 200.000 a un sobrino paga US$ 3.926 más el 10 % de US$ 42.947: US$ 8.220,70. -/
-example : impuestoHerencia2026 .otro false (usd 200000) = 822070 := by decide
+/-- El cónyuge paga como cualquier otra persona. -/
+theorem conyuge_paga_la_tabla (base : Nat) :
+    impuestoHerencia2026 .conyuge base = impuestoHerencia2026 .otro base := rfl
+
+/-- Una herencia de US$ 200.000 a un sobrino paga US$ 3.926 más el 10 % de US$ 42.947: US$ 8.220,70.
+Un hijo mayor de edad paga la mitad: US$ 4.110,35. -/
+example : impuestoHerencia2026 .otro (usd 200000) = 822070 ∧
+    impuestoHerencia2026 .primerGrado (usd 200000) = 411035 := by decide
 
 /-- Hasta US$ 78.527 la herencia no paga. -/
-example : impuestoHerencia2026 .otro false (usd 78527) = 0 := by decide
+example : impuestoHerencia2026 .otro (usd 78527) = 0 := by decide
 
 /-- Hallazgo: la Tabla Nro. 2 tampoco es monótona; en US$ 628.268 el impuesto baja un dólar. -/
 theorem tabla_herencias_baja_en_628268 :
