@@ -1731,101 +1731,101 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1729,pendiente,,
 1730,pendiente,,
 1731,pendiente,,
-1732,pendiente,,
-1733,pendiente,,
-1734,pendiente,,
-1735,pendiente,,
-1736,pendiente,,
-1737,pendiente,,
-1738,pendiente,,
-1739,pendiente,,
-1740,pendiente,,
-1741,pendiente,,
-1742,pendiente,,
-1743,pendiente,,
-1744,pendiente,,
-1745,pendiente,,
-1746,pendiente,,
-1747,pendiente,,
-1748,pendiente,,
-1749,pendiente,,
-1750,pendiente,,
-1751,pendiente,,
-1752,pendiente,,
-1753,pendiente,,
-1754,pendiente,,
-1755,pendiente,,
-1756,pendiente,,
-1757,pendiente,,
-1758,pendiente,,
-1759,pendiente,,
-1760,pendiente,,
-1761,pendiente,,
-1762,pendiente,,
-1763,pendiente,,
-1764,pendiente,,
-1765,pendiente,,
-1766,pendiente,,
-1767,pendiente,,
-1768,pendiente,,
-1769,pendiente,,
-1770,pendiente,,
-1771,pendiente,,
-1772,pendiente,,
-1773,pendiente,,
-1774,pendiente,,
-1775,pendiente,,
-1776,pendiente,,
-1777,pendiente,,
-1778,pendiente,,
-1779,pendiente,,
-1780,pendiente,,
-1781,pendiente,,
-1782,pendiente,,
-1783,pendiente,,
-1784,pendiente,,
-1785,pendiente,,
-1786,pendiente,,
-1787,pendiente,,
-1788,pendiente,,
-1789,pendiente,,
-1790,pendiente,,
-1791,pendiente,,
-1792,pendiente,,
-1793,pendiente,,
-1794,pendiente,,
-1795,pendiente,,
-1796,pendiente,,
-1797,pendiente,,
-1798,pendiente,,
-1799,pendiente,,
-1800,pendiente,,
-1801,pendiente,,
-1802,pendiente,,
-1803,pendiente,,
-1804,pendiente,,
-1805,pendiente,,
-1806,pendiente,,
-1807,pendiente,,
-1808,pendiente,,
-1809,pendiente,,
-1810,pendiente,,
-1811,pendiente,,
-1812,pendiente,,
-1813,pendiente,,
-1814,pendiente,,
-1815,pendiente,,
-1816,pendiente,,
-1817,pendiente,,
-1818,pendiente,,
-1819,pendiente,,
-1820,pendiente,,
-1821,pendiente,,
-1822,pendiente,,
-1823,pendiente,,
-1824,pendiente,,
-1825,pendiente,,
-1826,pendiente,,
+1732,sin_regla,,"define la compraventa, el vendedor, el comprador y el precio"
+1733,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1734,sin_regla,,son hábiles para vender quienes la ley no declara inhábiles
+1735,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1736,sin_regla,,prohibición de vender bienes públicos sin autorización
+1737,sin_regla,,"prohibición de comprar a empleados, jueces y abogados en ciertos bienes"
+1738,sin_regla,,tutores y curadores no compran bienes del pupilo salvo las reglas de su título
+1739,sin_regla,,"mandatarios, síndicos y albaceas remiten al Art. 2048"
+1740,sin_regla,,perfección de la venta; escritura pública para raíces y sucesiones
+1741,sin_regla,,retracto mientras no se otorgue la escritura pactada
+1742,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1743,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1744,sin_regla,,arras como parte del precio perfeccionan la venta; presunción de retracto
+1745,sin_regla,,impuestos y costas de la escritura a cargo del vendedor salvo pacto
+1746,sin_regla,,"la venta puede ser pura, condicional, a plazo o alternativa"
+1747,sin_regla,,determinación del precio; precio de plaza del día de la entrega
+1748,sin_regla,,precio fijado por un tercero; no por una de las partes
+1749,sin_regla,,cosas que pueden venderse
+1750,sin_regla,,nulidad de la venta de todos los bienes presentes o futuros
+1751,sin_regla,,cada comunero vende su cuota
+1752,sin_regla,,venta de cosa futura bajo condición de existir
+1753,sin_regla,,venta de cosa que no existe o falta en parte considerable
+1754,sin_regla,,la venta de cosa ajena vale sin perjuicio del dueño
+1755,sin_regla,,la compra de cosa propia no vale
+1756,sin_regla,,los frutos pertenecen al comprador salvo plazo o condición
+1757,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1758,sin_regla,,ratificación del dueño en la venta de cosa ajena
+1759,sin_regla,,el vendedor que adquiere después el dominio
+1760,sin_regla,,riesgos de la especie vendida
+1761,sin_regla,,"riesgos en las ventas a peso, cuenta o medida"
+1762,sin_regla,,inasistencia al peso o medida; desistimiento
+1763,sin_regla,,venta a prueba
+1764,sin_regla,,obligaciones del vendedor: entrega y saneamiento
+1765,sin_regla,,costos de entrega y transporte
+1766,sin_regla,,tiempo de la entrega y retardo del vendedor
+1767,sin_regla,,mora del comprador en recibir
+1768,sin_regla,,el vendedor entrega lo que expresa el contrato
+1769,sin_regla,,la venta de una hembra comprende la cría que no se alimenta sola
+1770,sin_regla,,la venta de una finca comprende sus accesorios inmuebles
+1771,sin_regla,,venta de predio por cabida o como cuerpo cierto
+1772,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1773,sin_regla,,predio vendido como cuerpo cierto o con linderos
+1774,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1775,sin_regla,,las reglas de cabida se aplican a conjuntos de mercaderías
+1776,sin_regla,,remite a la lesión enorme
+1777,sin_regla,,objeto del saneamiento
+1778,sin_regla,,define la evicción
+1779,sin_regla,,el vendedor sanea evicciones de causa anterior
+1780,sin_regla,,indivisibilidad de la acción de saneamiento y división en dinero
+1781,sin_regla,,acción de saneamiento contra el tercero antecesor
+1782,sin_regla,,nulidad del pacto de no sanear con mala fe
+1783,sin_regla,,citación del vendedor al juicio de evicción
+1784,sin_regla,,el vendedor que comparece asume la defensa
+1785,sin_regla,,allanamiento del vendedor al saneamiento
+1786,sin_regla,,casos en que cesa la obligación de sanear
+1787,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1788,sin_regla,,descuento por deterioros de que el comprador sacó provecho
+1789,sin_regla,,"reembolso de mejoras necesarias, útiles y voluptuarias"
+1790,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1791,sin_regla,,en ventas forzadas solo se restituye el precio
+1792,sin_regla,,el pacto de no sanear no exime de restituir el precio; evicción parcial
+1793,sin_regla,,restituciones en la rescisión por evicción parcial
+1794,sin_regla,,saneamiento de la evicción parcial
+1795,sin_regla,,perjuicios si la sentencia niega la evicción
+1796,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1797,sin_regla,,define la acción redhibitoria
+1798,sin_regla,,calidades de los vicios redhibitorios
+1799,sin_regla,,el pacto de no sanear vicios no cubre los conocidos
+1800,sin_regla,,opción entre rescisión y rebaja del precio
+1801,sin_regla,,indemnización si el vendedor conocía los vicios
+1802,sin_regla,,pérdida de la cosa viciosa y rebaja del precio
+1803,sin_regla,,las partes pueden hacer redhibitorios otros vicios
+1804,sin_regla,,acción redhibitoria por la cosa viciosa y no por el conjunto
+1805,sin_regla,,ventas forzadas y acción redhibitoria
+1806,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1807,sin_regla,,prescrita la redhibitoria queda la rebaja del precio
+1808,sin_regla,,vicios menores dan solo rebaja del precio
+1809,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1810,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1811,sin_regla,,obligación de pagar el precio
+1812,sin_regla,,lugar y tiempo del pago; depósito del precio por turbación
+1813,sin_regla,,mora del comprador: precio o resolución; consignación
+1814,sin_regla,,cláusula de no transferir el dominio sino pagado el precio
+1815,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1816,sin_regla,,resolución contra terceros remite a los Arts. 1506 y 1507
+1817,sin_regla,,define el pacto comisorio
+1818,sin_regla,,el pacto comisorio no priva de la elección del Art. 1813
+1819,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1820,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1821,sin_regla,,define el pacto de retroventa
+1822,sin_regla,,retroventa contra terceros remite a los Arts. 1506 y 1507
+1823,sin_regla,,restituciones en la retroventa
+1824,sin_regla,,el derecho de retroventa no puede cederse
+1825,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1826,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
 1827,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1828,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1829,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
