@@ -462,68 +462,68 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 460,sin_regla,,"facultades del menor sobre su peculio profesional, como el hijo de familia"
 461,sin_regla,,el tutor puede confiar al menor adulto parte de la administración
 462,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-463,pendiente,,
-464,pendiente,,
-465,pendiente,,
-466,pendiente,,
-467,pendiente,,
-468,pendiente,,
-469,pendiente,,
-470,pendiente,,
-471,pendiente,,
-472,pendiente,,
+463,sin_regla,,curaduría legítima o dativa del disipador
+464,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+465,sin_regla,,el cónsul puede provocar la interdicción del extranjero
+466,sin_regla,,la disipación se prueba con hechos repetidos de dilapidación
+467,sin_regla,,interdicción provisional a juicio del juez
+468,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+469,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+470,sin_regla,,el curador del cónyuge interviene en la sociedad conyugal
+471,sin_regla,,el cónyuge acepta o renuncia la curaduría y puede pedir liquidación
+472,sin_regla,,padres curadores nombran sucesor por testamento
 473,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-474,pendiente,,
-475,pendiente,,
-476,pendiente,,
-477,pendiente,,
-478,pendiente,,
-479,pendiente,,
-480,pendiente,,
-481,pendiente,,
-482,pendiente,,
-483,pendiente,,
-484,pendiente,,
-485,pendiente,,
-486,pendiente,,
-487,pendiente,,
-488,pendiente,,
-489,pendiente,,
-490,pendiente,,
-491,pendiente,,
-492,pendiente,,
-493,pendiente,,
-494,pendiente,,
-495,pendiente,,
-496,pendiente,,
+474,sin_regla,,cantidad para gastos personales señalada por el juez
+475,sin_regla,,rehabilitación del disipador
+476,sin_regla,,formalidades de la rehabilitación
+477,sin_regla,,remite a este Título para ebrios y toxicómanos
+478,sin_regla,,privación de administración aunque haya intervalos lúcidos
+479,sin_regla,,los padres cuidan hasta la mayor edad y luego provocan la interdicción
+480,sin_regla,,el tutor no sigue como curador sin interdicción
+481,sin_regla,,quiénes provocan la interdicción por demencia
+482,sin_regla,,el juez examina personalmente al demandado
+483,sin_regla,,remite a los Arts. 467 y 468
+484,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+485,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+486,sin_regla,,nulidad de actos posteriores a la interdicción
+487,sin_regla,,libertad personal; medidas solo con autorización judicial
+488,sin_regla,,destino de frutos y capitales
+489,sin_regla,,rehabilitación de la persona con demencia
+490,sin_regla,,curaduría de la persona sorda que no puede darse a entender
+491,sin_regla,,"extiende los Arts. 479, 480, 484 y 485 a la persona sorda"
+492,sin_regla,,destino de frutos para la persona sorda
+493,sin_regla,,cese de la curaduría de la persona sorda
+494,sin_regla,,requisitos para nombrar curador de bienes del ausente
+495,sin_regla,,quiénes piden curador de bienes del ausente
+496,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
 497,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-498,pendiente,,
-499,pendiente,,
-500,pendiente,,
-501,pendiente,,
-502,pendiente,,
-503,pendiente,,
-504,pendiente,,
-505,pendiente,,
-506,pendiente,,
-507,pendiente,,
-508,pendiente,,
-509,pendiente,,
-510,pendiente,,
-511,pendiente,,
-512,pendiente,,
-513,pendiente,,
-514,pendiente,,
-515,pendiente,,
-516,pendiente,,
-517,pendiente,,
-518,pendiente,,
-519,pendiente,,
+498,sin_regla,,remite al Título de la Sociedad Conyugal
+499,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+500,sin_regla,,el procurador del ausente queda subordinado al curador
+501,sin_regla,,deber de averiguar el paradero del ausente
+502,sin_regla,,curador dativo de la herencia yacente
+503,sin_regla,,el cónsul propone curador para herederos extranjeros
+504,sin_regla,,discernimiento al curador propuesto por el cónsul
+505,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+506,sin_regla,,curador de los bienes del hijo póstumo
+507,sin_regla,,curador adjunto presunto para los derechos eventuales
+508,sin_regla,,curadores de bienes limitados a custodia y conservación
+509,sin_regla,,prohibiciones especiales a curadores de bienes
+510,sin_regla,,validez con autorización judicial previa
+511,sin_regla,,curadores de bienes ejercen las acciones del representado
+512,sin_regla,,causas de expiración de las curadurías de bienes
+513,sin_regla,,facultades de los curadores adjuntos
+514,sin_regla,,independencia de los curadores adjuntos
+515,sin_regla,,curadurías especiales son dativas
+516,sin_regla,,"el curador especial no hace inventario, solo recibo"
+517,sin_regla,,anuncia incapacidades y excusas
+518,sin_regla,,lista de incapacidades sin cifras
+519,sin_regla,,incapacidad de la Fuerza Pública y cargos fuera del país
 520,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-521,pendiente,,
-522,pendiente,,
-523,pendiente,,
-524,pendiente,,
+521,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+522,sin_regla,,el padrastro no es tutor del entenado
+523,sin_regla,,el cónyuge curador de sus hijos requiere consentimiento del otro
+524,sin_regla,,el hijo no es curador del padre disipador
 525,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 526,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 527,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
@@ -539,49 +539,49 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 537,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
 538,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 539,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-540,pendiente,,
-541,pendiente,,
-542,pendiente,,
+540,sin_regla,,dilación evitable: responsabilidad e inadmisibilidad de excusas
+541,sin_regla,,excusas supervenientes no prescriben
+542,sin_regla,,"plazo judicial para el nombrado ausente, sin cifra legal"
 543,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-544,pendiente,,
+544,sin_regla,,responsabilidad por el retardo al apelar
 545,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-546,pendiente,,
-547,pendiente,,
-548,pendiente,,
-549,pendiente,,
-550,pendiente,,
-551,pendiente,,
-552,pendiente,,
-553,pendiente,,
-554,pendiente,,
-555,pendiente,,
-556,pendiente,,
-557,pendiente,,
-558,pendiente,,
-559,pendiente,,
-560,pendiente,,
-561,pendiente,,
-562,pendiente,,
-563,pendiente,,
-564,pendiente,,
-565,pendiente,,
-566,pendiente,,
-567,pendiente,,
-568,pendiente,,
-569,pendiente,,
-570,pendiente,,
-571,pendiente,,
-572,pendiente,,
-573,pendiente,,
-574,pendiente,,
-575,pendiente,,
-576,pendiente,,
-577,pendiente,,
-578,pendiente,,
-579,pendiente,,
-580,pendiente,,
-581,pendiente,,
-582,pendiente,,
+546,sin_regla,,vigencia de una nueva distribución de la décima
+547,sin_regla,,los gastos necesarios no se imputan a la décima
+548,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+549,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+550,sin_regla,,incapacidad preexistente quita la asignación
+551,sin_regla,,"décima entre interino y propietario, en parte proporcionada sin pauta"
+552,sin_regla,,pérdida de la décima por fraude o descuido
+553,sin_regla,,cargo gratuito si los frutos son escasos
+554,sin_regla,,la décima se cobra a medida que se realizan los frutos
+555,sin_regla,,frutos pendientes siguen las reglas del usufructo
+556,sin_regla,,qué frutos cuentan para la décima
+557,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+558,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+559,sin_regla,,presunción de descuido habitual
+560,sin_regla,,remoción de las demás guardas por fraude o culpa grave
+561,sin_regla,,quién promueve la remoción
+562,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+563,sin_regla,,indemnización y persecución penal del removido
+564,sin_regla,,define persona jurídica
+565,sin_regla,,personas jurídicas requieren ley o aprobación presidencial
+566,sin_regla,,excluye sociedades industriales y entidades públicas
+567,sin_regla,,aprobación de estatutos por el Presidente
+568,sin_regla,,separación patrimonial de la corporación
+569,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+570,sin_regla,,representación de las corporaciones
+571,sin_regla,,actos del representante dentro de sus límites
+572,sin_regla,,fuerza obligatoria de los estatutos
+573,sin_regla,,policía correccional según los estatutos
+574,sin_regla,,defraudaciones según estatutos y leyes comunes
+575,sin_regla,,conservación indefinida de bienes raíces
+576,sin_regla,,acción de los acreedores sobre los bienes de la corporación
+577,sin_regla,,disolución con aprobación de la autoridad
+578,sin_regla,,integración o renovación por la autoridad
+579,sin_regla,,destino de los bienes al disolverse
+580,sin_regla,,estatutos de las fundaciones de beneficencia
+581,sin_regla,,extiende los Arts. 568 a 579 a las fundaciones
+582,sin_regla,,las fundaciones perecen con sus bienes
 583,pendiente,,
 584,pendiente,,
 585,pendiente,,
