@@ -541,7 +541,7 @@ Notas:
   Equidad Tributaria, que le daba jerarquía de orgánica (ver I-301).
 - La copia trae en el cuerpo del Art. 36, literal d), la exoneración del impuesto a la herencia al
   primer grado y al cónyuge sin hijos. La Sentencia 110-21-IN/22 (R.O. E.C. 160, 11-I-2023, bajada
-  del sitio del Registro Oficial el 20-XII-2026) la declaró inconstitucional con efectos a futuro
+  del sitio del Registro Oficial el 20-XII-2026 y anotada en `data/ediciones.csv`) la declaró inconstitucional con efectos a futuro
   (decisión 4) y dice que rige el texto previo (párr. 327), que la copia reproduce en nota: tarifas
   a la mitad para el primer grado. El modelo sigue ese texto (I-306).
 - Las tablas de la base imponible de personas naturales (Art. 36) y otras cifras en dólares las
