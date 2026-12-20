@@ -1400,67 +1400,67 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1398,sin_regla,,la separación aprovecha a los demás acreedores
 1399,sin_regla,,acción posterior contra bienes del heredero
 1400,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
-1401,pendiente,,
-1402,pendiente,,
-1403,pendiente,,
-1404,pendiente,,
-1405,pendiente,,
-1406,pendiente,,
-1407,pendiente,,
-1408,pendiente,,
-1409,pendiente,,
-1410,pendiente,,
-1411,pendiente,,
-1412,pendiente,,
-1413,pendiente,,
-1414,pendiente,,
-1415,pendiente,,
-1416,pendiente,,
-1417,pendiente,,
-1418,pendiente,,
-1419,pendiente,,
-1420,pendiente,,
-1421,pendiente,,
-1422,pendiente,,
-1423,pendiente,,
-1424,pendiente,,
-1425,pendiente,,
-1426,pendiente,,
-1427,pendiente,,
-1428,pendiente,,
-1429,pendiente,,
-1430,pendiente,,
-1431,pendiente,,
-1432,pendiente,,
-1433,pendiente,,
-1434,pendiente,,
-1435,pendiente,,
-1436,pendiente,,
-1437,pendiente,,
-1438,pendiente,,
-1439,pendiente,,
-1440,pendiente,,
-1441,pendiente,,
-1442,pendiente,,
-1443,pendiente,,
-1444,pendiente,,
-1445,pendiente,,
-1446,pendiente,,
-1447,pendiente,,
-1448,pendiente,,
-1449,pendiente,,
-1450,pendiente,,
-1451,pendiente,,
-1452,pendiente,,
-1453,pendiente,,
-1454,pendiente,,
-1455,pendiente,,
-1456,pendiente,,
-1457,pendiente,,
-1458,pendiente,,
-1459,pendiente,,
-1460,pendiente,,
-1461,pendiente,,
+1401,sin_regla,,inscripción del auto de separación sobre raíces
+1402,sin_regla,,define la donación entre vivos
+1403,sin_regla,,habilidad general para donar
+1404,sin_regla,,inhábiles para donar sin libre administración
+1405,sin_regla,,capacidad general para recibir donaciones
+1406,sin_regla,,el donatario debe existir al donar o al cumplirse la condición
+1407,sin_regla,,extiende las incapacidades del Art. 1006
+1408,sin_regla,,nula la donación al curador antes de rendir cuentas
+1409,sin_regla,,la donación no se presume
+1410,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1411,sin_regla,,comodato y mutuo sin interés no son donación
+1412,sin_regla,,servicios gratuitos no son donación
+1413,sin_regla,,fianza o prenda a favor de tercero no son donación
+1414,sin_regla,,sin aumento de patrimonio no hay donación
+1415,sin_regla,,no interrumpir la prescripción no es donación
+1416,sin_regla,,donación de raíces requiere escritura e inscripción
+1417,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1418,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1419,sin_regla,,donación a plazo o condición requiere escritura
+1420,sin_regla,,donaciones con causa onerosa por escritura pública
+1421,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1422,sin_regla,,donaciones entre esposos en capitulaciones sin insinuación
+1423,sin_regla,,inventario solemne en donaciones a título universal
+1424,sin_regla,,"reserva para la congrua subsistencia, sin cifra"
+1425,sin_regla,,no comprende bienes futuros
+1426,sin_regla,,el Art. 1417 se aplica a las donaciones fideicomisarias
+1427,sin_regla,,quién acepta la donación
+1428,sin_regla,,revocable hasta aceptarse y notificarse
+1429,sin_regla,,irrevocable con la aceptación del fiduciario
+1430,sin_regla,,alteración del fideicomiso por donante y fiduciario
+1431,sin_regla,,no hay derecho de transmisión
+1432,sin_regla,,remite a las reglas de las asignaciones testamentarias y de los contratos
+1433,sin_regla,,beneficio de competencia del donante
+1434,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1435,sin_regla,,los acreedores conservan sus acciones contra el donante
+1436,sin_regla,,gravamen de pagar deudas hasta una cantidad expresada
+1437,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1438,sin_regla,,sin saneamiento en la donación gratuita
+1439,sin_regla,,saneamiento en donaciones con causa onerosa
+1440,sin_regla,,el nacimiento de hijos no resuelve la donación
+1441,sin_regla,,rescindibles en el caso del Art. 1383
+1442,sin_regla,,mora del donatario: cumplimiento o rescisión
+1443,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1444,sin_regla,,revocación por ingratitud
+1445,sin_regla,,el donatario ingrato es poseedor de mala fe
+1446,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1447,sin_regla,,quién ejerce la acción por el donante impedido
+1448,sin_regla,,efectos contra terceros poseedores
+1449,sin_regla,,define las donaciones remuneratorias
+1450,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1451,sin_regla,,evicción de la donación remuneratoria
+1452,sin_regla,,remite a las reglas del Título
+1453,sin_regla,,fuentes de las obligaciones
+1454,sin_regla,,define contrato
+1455,sin_regla,,contrato unilateral y bilateral
+1456,sin_regla,,contrato gratuito y oneroso
+1457,sin_regla,,contrato conmutativo y aleatorio
+1458,sin_regla,,contrato principal y accesorio
+1459,sin_regla,,"contrato real, solemne y consensual"
+1460,sin_regla,,"cosas de la esencia, naturaleza y accidentales"
+1461,sin_regla,,"requisitos del acto: capacidad, consentimiento, objeto y causa lícitos"
 1462,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 1463,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 1464,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
