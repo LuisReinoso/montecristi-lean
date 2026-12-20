@@ -2019,85 +2019,85 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2017,sin_regla,,retiro de hecho equivale a renuncia
 2018,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
 2019,sin_regla,,división del haber social según las reglas de la partición
-2020,pendiente,,
-2021,pendiente,,
-2022,pendiente,,
-2023,pendiente,,
-2024,pendiente,,
-2025,pendiente,,
-2026,pendiente,,
-2027,pendiente,,
-2028,pendiente,,
-2029,pendiente,,
-2030,pendiente,,
-2031,pendiente,,
-2032,pendiente,,
-2033,pendiente,,
-2034,pendiente,,
-2035,pendiente,,
-2036,pendiente,,
-2037,pendiente,,
-2038,pendiente,,
-2039,pendiente,,
-2040,pendiente,,
-2041,pendiente,,
-2042,pendiente,,
-2043,pendiente,,
-2044,pendiente,,
-2045,pendiente,,
-2046,pendiente,,
-2047,pendiente,,
-2048,pendiente,,
-2049,pendiente,,
-2050,pendiente,,
-2051,pendiente,,
-2052,pendiente,,
-2053,pendiente,,
-2054,pendiente,,
-2055,pendiente,,
-2056,pendiente,,
-2057,pendiente,,
-2058,pendiente,,
-2059,pendiente,,
-2060,pendiente,,
-2061,pendiente,,
-2062,pendiente,,
-2063,pendiente,,
-2064,pendiente,,
-2065,pendiente,,
-2066,pendiente,,
-2067,pendiente,,
-2068,pendiente,,
-2069,pendiente,,
-2070,pendiente,,
-2071,pendiente,,
-2072,pendiente,,
-2073,pendiente,,
-2074,pendiente,,
-2075,pendiente,,
-2076,pendiente,,
-2077,pendiente,,
-2078,pendiente,,
-2079,pendiente,,
-2080,pendiente,,
-2081,pendiente,,
-2082,pendiente,,
-2083,pendiente,,
-2084,pendiente,,
-2085,pendiente,,
-2086,pendiente,,
-2087,pendiente,,
-2088,pendiente,,
-2089,pendiente,,
-2090,pendiente,,
-2091,pendiente,,
-2092,pendiente,,
-2093,pendiente,,
-2094,pendiente,,
-2095,pendiente,,
-2096,pendiente,,
-2097,pendiente,,
-2098,pendiente,,
+2020,sin_regla,,define el mandato
+2021,sin_regla,,mandato gratuito o remunerado; honorario
+2022,sin_regla,,profesiones liberales sujetas al mandato
+2023,sin_regla,,el mero consejo no obliga salvo malicia
+2024,sin_regla,,cuándo hay verdadero mandato
+2025,sin_regla,,la recomendación no es mandato
+2026,sin_regla,,mandatario de buena fe en mandato nulo es agente oficioso
+2027,sin_regla,,formas del encargo y su prueba
+2028,sin_regla,,perfección por aceptación; retractación
+2029,sin_regla,,silencio del profesional como aceptación
+2030,sin_regla,,uno o más mandantes y mandatarios
+2031,sin_regla,,división de la gestión entre mandatarios
+2032,sin_regla,,mandatario menor de edad
+2033,sin_regla,,"el mandatario responde hasta de la culpa leve, graduada sin cifra"
+2034,sin_regla,,mandato especial y general
+2035,sin_regla,,ceñirse a los términos del mandato
+2036,sin_regla,,el mandato confiere solo actos de administración
+2037,sin_regla,,cláusula de libre administración
+2038,sin_regla,,recta ejecución y medios equivalentes
+2039,sin_regla,,delegación del mandato y responsabilidad
+2040,sin_regla,,delegación no autorizada no obliga al mandante
+2041,sin_regla,,delegación autorizada crea nuevo mandato
+2042,sin_regla,,acciones del mandante contra el delegado
+2043,sin_regla,,gratificaciones ligeras no son donación
+2044,sin_regla,,aceptación de lo debido al mandante
+2045,sin_regla,,transigir no comprende comprometer
+2046,sin_regla,,el poder para vender comprende recibir el precio
+2047,sin_regla,,hipotecar no comprende vender
+2048,sin_regla,,el mandatario no compra lo que debe vender
+2049,sin_regla,,préstamo por el mandatario al interés designado
+2050,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2051,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2052,sin_regla,,interpretación más amplia si no puede consultar
+2053,sin_regla,,abstenerse de ejecuciones perniciosas
+2054,sin_regla,,imposibilidad de seguir instrucciones
+2055,sin_regla,,contratar a nombre propio o del mandante
+2056,sin_regla,,pacto de responsabilidad por la solvencia de los deudores
+2057,sin_regla,,especies metálicas perecen para el mandatario
+2058,sin_regla,,responsabilidad ante terceros por exceso de poder
+2059,sin_regla,,deber de rendir cuenta
+2060,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2061,sin_regla,,responde de lo recibido y de lo no recibido por su culpa
+2062,sin_regla,,obligaciones del mandante
+2063,sin_regla,,el incumplimiento del mandante autoriza a desistir
+2064,sin_regla,,el mandante cumple lo contraído dentro del mandato
+2065,sin_regla,,ejecución parcial
+2066,sin_regla,,derecho de retención del mandatario
+2067,sin_regla,,causas de terminación del mandato
+2068,sin_regla,,revocación expresa o tácita
+2069,sin_regla,,revocación desde que la conoce el mandatario
+2070,sin_regla,,restitución de instrumentos al revocar
+2071,sin_regla,,la renuncia no termina las obligaciones de inmediato
+2072,sin_regla,,muerte del mandante: finalizar la gestión principiada
+2073,sin_regla,,mandatos que no se extinguen por la muerte
+2074,sin_regla,,deber de aviso de los herederos del mandatario
+2075,sin_regla,,falta de uno de los mandatarios conjuntos
+2076,sin_regla,,validez de lo actuado ignorando la expiración
+2077,sin_regla,,define el comodato
+2078,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2079,sin_regla,,el comodante conserva sus derechos
+2080,sin_regla,,uso convenido u ordinario
+2081,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2082,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2083,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2084,sin_regla,,a quién se restituye
+2085,sin_regla,,el comodatario no retiene salvo el Art. 2096
+2086,sin_regla,,"cosa ajena, perdida o hurtada"
+2087,sin_regla,,suspensión de la restitución de armas
+2088,sin_regla,,el comodatario que es dueño no restituye
+2089,sin_regla,,transmisión a los herederos
+2090,sin_regla,,enajenación por los herederos del comodatario
+2091,sin_regla,,reclamo del dueño antes de terminar el comodato
+2092,sin_regla,,solidaridad de varios comodatarios
+2093,sin_regla,,no se extingue por muerte del comodante
+2094,sin_regla,,expensas extraordinarias y urgentes
+2095,sin_regla,,perjuicios por mala calidad de la cosa
+2096,sin_regla,,retención por las indemnizaciones
+2097,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2098,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
 2099,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 2100,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 2101,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
