@@ -349,32 +349,32 @@ articulo,estado,archivo,nota
 319,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,omisión de control de lavado: 6 meses a 1 año
 320,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,simulación de exportaciones o importaciones: 3 a 5 años
 320.1,formalizado,LeyesEcuador/COIP/COIPAduanaEconomia.lean,corrupción privada: 5 a 7 o 7 a 10 años y multa de 500 a 1000 salarios básicos; el máximo
-321,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-322,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-323,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-324,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-325,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-326,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-327,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-328,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-328.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-329,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-330,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-331,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-332,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-333,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-334,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-335,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-336,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-337,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-338,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-339,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-340,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-341,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-342,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-343,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-344,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-345,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+321,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,contravención de quince a treinta días
+322,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,pena de cinco a siete años
+323,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"pena de cinco a siete años; operaciones cambiarias, tres a cinco"
+324,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,pena de tres a cinco años
+325,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,multa de la persona jurídica según el máximo de la pena (I-521)
+326,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,multa de diez a veinte SBU a la entidad; uno a tres años a quien autoriza
+327,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"uno a tres años; instrumento público, tres a cinco"
+328,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"público cinco a siete; privado tres a cinco; el uso, la misma pena"
+328.1,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"multa de cinco a diez SBU, sin prisión"
+329,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,seis meses a dos años
+330,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"seis meses a dos años; quien favorece, tres meses a un año"
+331,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,tres a cinco años e inhabilitación por el doble de la pena
+332,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,seis meses a dos años
+333,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,uno a tres años
+334,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,cinco a siete años e inhabilitación por el doble
+335,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,pérdida de derechos de participación por seis meses
+336,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"cinco a siete; en armas o impidiendo elecciones, siete a diez"
+337,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,uno a tres años
+338,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,cinco a siete años e inhabilitación por seis meses
+339,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,diez a trece años
+340,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,tres a cinco años
+341,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,diez a trece años; desplaza la tentativa general
+342,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"uno a tres; apología seis meses a un año; en peligro o conflicto, cinco a siete"
+343,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"uno a tres; con armas, tres a cinco"
+344,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,uno a tres años
+345,formalizado,LeyesEcuador/COIP/COIPFinancieroEstado.lean,"cinco a siete; sectores estratégicos, siete a diez"
 346,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 347,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 348,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar

@@ -215,3 +215,4 @@ import LeyesEcuador.COIP.COIPAmbiente
 import LeyesEcuador.COIP.COIPJusticiaAdministracion
 import LeyesEcuador.COIP.COIPAdministracionTributos
 import LeyesEcuador.COIP.COIPAduanaEconomia
+import LeyesEcuador.COIP.COIPFinancieroEstado
