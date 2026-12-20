@@ -251,20 +251,20 @@ articulo,estado,archivo,nota
 232,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,ataque a sistemas informáticos: 3 a 5 o 5 a 7 años
 233,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,"información reservada: 5 a 7, 3 a 5 o 7 a 10 años; inhabilitación de 6 meses"
 234,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,acceso no consentido a un sistema: 3 a 5 años
-234.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-234.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-234.3,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-234.4,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-235,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-236,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-237,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-238,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-239,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-240,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-241,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-242,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-243,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-244,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+234.1,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,falsificación informática: 3 a 5 años
+234.2,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,delitos informáticos contra sistemas críticos: máximo más un tercio
+234.3,sin_regla,,remite a los Arts. 49 y 71 para la responsabilidad de las personas jurídicas
+234.4,sin_regla,,"definiciones de contenido digital, datos de tráfico, proveedor y sistema informático"
+235,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,engaño al comprador: 6 meses a 1 año; persona jurídica: 10 a 15 salarios básicos
+236,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,casinos y casas de apuestas: 1 a 3 o 3 a 5 años
+237,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,"destrucción de patrimonio cultural: 1 a 3 años; irreparable, el máximo"
+238,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,tráfico de patrimonio cultural: 5 a 7 o 7 a 10 años
+239,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,falsificación de patrimonio cultural: 6 meses a 2 años
+240,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,"sustracción de patrimonio cultural: 3 a 5, 5 a 7 o 7 a 10 años"
+241,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,impedimento de huelga: 2 a 6 meses o 6 meses a 1 año
+242,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,retención de aportes por más de 90 días: 1 a 3 años
+243,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,persona jurídica que no afilia: 3 a 5 salarios básicos por empleado si no paga en 48 horas
+244,formalizado,LeyesEcuador/COIP/COIPMercadoCulturaTrabajo.lean,contravención por no afiliar en 30 días: 3 a 7 días si no paga en 48 horas
 245,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 246,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 247,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
