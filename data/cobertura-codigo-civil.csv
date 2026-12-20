@@ -1465,50 +1465,50 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1463,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 1464,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1465,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1466,pendiente,,
-1467,pendiente,,
-1468,pendiente,,
-1469,pendiente,,
-1470,pendiente,,
-1471,pendiente,,
-1472,pendiente,,
-1473,pendiente,,
-1474,pendiente,,
-1475,pendiente,,
-1476,pendiente,,
-1477,pendiente,,
-1478,pendiente,,
-1479,pendiente,,
-1480,pendiente,,
-1481,pendiente,,
-1482,pendiente,,
-1483,pendiente,,
-1484,pendiente,,
-1485,pendiente,,
-1486,pendiente,,
-1487,pendiente,,
-1488,pendiente,,
-1489,pendiente,,
-1490,pendiente,,
-1491,pendiente,,
-1492,pendiente,,
-1493,pendiente,,
-1494,pendiente,,
-1495,pendiente,,
-1496,pendiente,,
-1497,pendiente,,
-1498,pendiente,,
-1499,pendiente,,
-1500,pendiente,,
-1501,pendiente,,
-1502,pendiente,,
-1503,pendiente,,
-1504,pendiente,,
-1505,pendiente,,
-1506,pendiente,,
-1507,pendiente,,
-1508,pendiente,,
-1509,pendiente,,
+1466,sin_regla,,promesa del hecho de un tercero; perjuicios si no ratifica
+1467,sin_regla,,enumera los vicios del consentimiento
+1468,sin_regla,,el error de derecho no vicia
+1469,sin_regla,,error sobre la especie del acto o la identidad de la cosa
+1470,sin_regla,,error sobre la sustancia o calidad esencial
+1471,sin_regla,,error sobre la persona
+1472,sin_regla,,fuerza que vicia; temor reverencial
+1473,sin_regla,,la fuerza de un tercero también vicia
+1474,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1475,sin_regla,,el dolo no se presume
+1476,sin_regla,,objeto de la declaración de voluntad
+1477,sin_regla,,"cosas futuras, determinadas y posibles"
+1478,sin_regla,,objeto ilícito contra el Derecho Público
+1479,sin_regla,,prohíbe pactos sobre sucesión de persona viva
+1480,sin_regla,,objeto ilícito en ciertas enajenaciones
+1481,sin_regla,,no vale la condonación del dolo futuro
+1482,sin_regla,,objeto ilícito en juegos de azar y ventas prohibidas
+1483,sin_regla,,causa real y lícita
+1484,sin_regla,,no se repite lo dado por causa ilícita a sabiendas
+1485,sin_regla,,la renuncia a la acción de nulidad no vale
+1486,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1487,sin_regla,,la sentencia absolutoria no extingue la obligación natural
+1488,sin_regla,,garantías de terceros sobre obligaciones naturales valen
+1489,sin_regla,,define la obligación condicional
+1490,sin_regla,,condición positiva o negativa
+1491,sin_regla,,la condición positiva debe ser posible
+1492,sin_regla,,condición negativa de cosa imposible
+1493,sin_regla,,"condición potestativa, casual y mixta"
+1494,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1495,sin_regla,,condición suspensiva y resolutoria
+1496,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1497,sin_regla,,condiciones testamentarias que se hacen imposibles
+1498,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1499,sin_regla,,la condición se cumple del modo entendido por las partes
+1500,sin_regla,,cumplimiento literal de las condiciones
+1501,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1502,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1503,sin_regla,,restitución al cumplirse la condición resolutoria
+1504,sin_regla,,frutos intermedios no se deben
+1505,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1506,sin_regla,,no hay reivindicación de muebles contra terceros de buena fe
+1507,sin_regla,,enajenación de inmuebles bajo condición inscrita
+1508,sin_regla,,transmisión del derecho condicional a herederos
+1509,sin_regla,,remite a las asignaciones condicionales del Libro III
 1510,sin_regla,,define el plazo expreso y tácito; el juez solo interpreta plazos oscuros
 1511,sin_regla,,lo pagado antes del plazo no se restituye
 1512,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
