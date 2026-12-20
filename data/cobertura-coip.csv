@@ -234,23 +234,23 @@ articulo,estado,archivo,nota
 216,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"contaminación de alimentos: 3 a 5 años; culposa, 2 a 6 meses"
 217,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"caducados: 6 meses a 2 años, 6 meses a 1 año, 3 a 5 o 10 a 13 años; inhabilitación de 6 meses; persona jurídica: 30 a 50 salarios básicos"
 217.1,formalizado,LeyesEcuador/COIP/COIPPropiedadSalud.lean,"falsificados: 5 a 7, 7 a 10 o 10 a 13 años; inhabilitación de 1 año; persona jurídica: 50 a 100 salarios básicos"
-218,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-219,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-220,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-221,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-222,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-223,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-224,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-225,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-226,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-227,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-228,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-229,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-230,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-231,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-232,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-233,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-234,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+218,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,desatención de una emergencia de salud: 1 a 3 o 13 a 16 años; persona jurídica: 30 a 50 salarios básicos
+219,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,"producción ilícita: 13 a 16 años; precursores, 7 a 10 años y multa de 20 a 30 salarios básicos"
+220,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,"tráfico por escalas: 3 a 5, 5 a 7, 19 a 22 y 22 a 26 años; precursores, 7 a 10; a menores, máximo más un tercio; varias sustancias sin acumulación"
+221,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,financiamiento del tráfico: 16 a 19 años y multa de 600 a 1200 salarios básicos
+222,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,siembra o cultivo: 1 a 3 años
+223,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,suministro de sustancias sin consentimiento: 1 a 3 años
+224,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,prescripción injustificada: 1 a 3 o 3 a 5 años
+225,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,"incriminación de mala fe: 5 a 7 años; servidor público, el máximo"
+226,sin_regla,,pena de destrucción de los objetos materiales del tráfico; sin cifra
+227,sin_regla,,define las sustancias catalogadas por remisión a la normativa
+228,sin_regla,,remite a la normativa la cantidad admisible para consumo personal
+229,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,revelación de bases de datos: 1 a 3 o 3 a 5 años
+230,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,interceptación ilegal de datos: 3 a 5 años
+231,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,transferencia electrónica de activo patrimonial: 3 a 5 años
+232,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,ataque a sistemas informáticos: 3 a 5 o 5 a 7 años
+233,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,"información reservada: 5 a 7, 3 a 5 o 7 a 10 años; inhabilitación de 6 meses"
+234,formalizado,LeyesEcuador/COIP/COIPDrogasInformatica.lean,acceso no consentido a un sistema: 3 a 5 años
 234.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 234.2,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 234.3,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar

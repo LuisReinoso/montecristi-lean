@@ -209,3 +209,4 @@ import LeyesEcuador.COIP.COIPLibertadSexual
 import LeyesEcuador.COIP.COIPIgualdadIntimidad
 import LeyesEcuador.COIP.COIPPropiedad
 import LeyesEcuador.COIP.COIPPropiedadSalud
+import LeyesEcuador.COIP.COIPDrogasInformatica
