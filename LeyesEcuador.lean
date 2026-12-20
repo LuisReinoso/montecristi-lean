@@ -213,3 +213,4 @@ import LeyesEcuador.COIP.COIPDrogasInformatica
 import LeyesEcuador.COIP.COIPMercadoCulturaTrabajo
 import LeyesEcuador.COIP.COIPAmbiente
 import LeyesEcuador.COIP.COIPJusticiaAdministracion
+import LeyesEcuador.COIP.COIPAdministracionTributos

@@ -309,25 +309,25 @@ articulo,estado,archivo,nota
 280,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"cohecho: 3 a 5, 5 a 7 o 7 a 10 años; máximo en emergencia; persona jurídica: 500 a 1000 salarios básicos"
 281,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,concusión: 3 a 5 o 5 a 7 años; máximo en emergencia
 282,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,incumplimiento de decisiones legítimas: 1 a 3 o 3 a 5 años; el máximo
-283,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-284,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-285,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-286,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-287,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-288,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-289,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-290,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-291,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-292,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-293,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-294,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-294.1,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-295,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-296,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-297,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-298,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-299,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
-300,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
+283,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,"ataque o resistencia: 6 meses a 2 años, 1 a 3 o 3 a 5 años; incitación, un tercio más; con lesiones 5 a 7, con muerte 22 a 26"
+284,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,ruptura de sellos: 1 a 3 años
+285,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,tráfico de influencias: 3 a 5 años; máximo en emergencia; persona jurídica: 500 a 1000 salarios básicos
+286,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,oferta de tráfico de influencias: 3 a 5 años; máximo en emergencia
+287,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,usurpación de funciones públicas: 1 a 3 años o 6 meses a 1 año
+288,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,uso de la fuerza pública contra órdenes: 1 a 3 años
+289,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,testaferrismo: 3 a 5 años o la pena del delito encubierto; persona jurídica: 500 a 1000 salarios básicos
+290,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,delitos contra bienes institucionales: 1 a 3 años
+291,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,elusión de responsabilidades: 6 meses a 1 año
+292,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,alteración de evidencias: 1 a 3 años
+293,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,"extralimitación: reglas de lesiones; con muerte, 7 a 10 años"
+294,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,abuso de facultades: 1 a 3 años
+294.1,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,sobreprecios en contratación pública: 5 a 7 años; máximo en emergencia (sentencia 129-21-IN/25)
+295,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,negativa a prestar auxilio: 15 a 30 días
+296,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,usurpación de uniformes e insignias: 15 a 30 días
+297,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,enriquecimiento privado no justificado sobre 200 salarios básicos: 3 a 5 años
+298,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,"defraudación tributaria: 1 a 3, 3 a 5, 5 a 7 o 7 a 10 años según el numeral y el monto de 100 salarios básicos; agravada con servidor; diez días para entregar retenciones"
+299,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,defraudación aduanera sobre 150 salarios básicos: 6 meses a 2 años y multa de diez veces los tributos
+300,formalizado,LeyesEcuador/COIP/COIPAdministracionTributos.lean,receptación aduanera sobre 150 salarios básicos: 1 a 3 años y multa del duplo; 72 horas para acreditar (sentencia 67-19-IN/24)
 301,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 302,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
 303,pendiente,,tipo penal o definición del Título IV; rango de pena sin formalizar
