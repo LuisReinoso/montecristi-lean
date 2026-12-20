@@ -64,10 +64,18 @@ def alcabalaDeUnaParteEnPermuta (valorQueTransfiere : Nat) : Nat :=
   alcabala valorQueTransfiere - porcentaje 30 (alcabala valorQueTransfiere)
 
 /-- Art. 533: "En los casos de permuta se causará únicamente el setenta y cinco
-por ciento del impuesto total, a cargo de uno de los contratantes." Cuál de las
-dos reglas de permuta rige queda abierto (I-724). -/
+por ciento del impuesto total, a cargo de uno de los contratantes." Este
+inciso está entre las rebajas del Art. 533 y se aplica a la permuta que repite,
+dentro de tres años, un traspaso del mismo inmueble (I-724). -/
 def alcabalaDePermutaArt533 (valorA valorB : Nat) : Nat :=
   porcentaje 75 (alcabala valorA + alcabala valorB)
+
+/-- Alcabala total de una permuta (I-724): el Art. 532, literal g) para toda
+permuta y el Art. 533 cuando la permuta repite un traspaso dentro de los tres
+años. -/
+def alcabalaDePermuta (valorA valorB : Nat) (repiteDentroDeTresAnios : Bool) : Nat :=
+  if repiteDentroDeTresAnios then alcabalaDePermutaArt533 valorA valorB
+  else alcabalaDeUnaParteEnPermuta valorA + alcabalaDeUnaParteEnPermuta valorB
 
 /-- Las dos reglas de permuta no dan lo mismo: en una permuta de dos casas de
 US$ 100 000, el Art. 532 g) cobra US$ 1 400 entre las dos partes y el Art. 533,
@@ -76,6 +84,9 @@ example :
     alcabalaDeUnaParteEnPermuta (usd 100000) + alcabalaDeUnaParteEnPermuta (usd 100000)
       = usd 1400 ∧
     alcabalaDePermutaArt533 (usd 100000) (usd 100000) = usd 1500 := by decide
+
+example : alcabalaDePermuta (usd 100000) (usd 100000) false = usd 1400 := by decide
+example : alcabalaDePermuta (usd 100000) (usd 100000) true = usd 1500 := by decide
 
 /-! ## Art. 533: rebajas por transferencias repetidas -/
 

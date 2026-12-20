@@ -72,13 +72,17 @@ modalidad típica de la contratación laboral estable o permanente, su extinció
 se producirá únicamente por las causas y los procedimientos establecidos en
 este Código." Y se exceptúan "Los contratos por obra cierta, que no sean
 habituales en la actividad de la empresa o empleador;", "Los contratos
-eventuales, ocasionales y de temporada;" y "Los de aprendizaje; y,".
+eventuales, ocasionales y de temporada;", "Los de aprendizaje; y," y "Los
+demás que determine la ley."
 
-El modelo marca como exceptuados solo los que el artículo enumera (I-66). -/
+El contrato por obra o servicio determinado entra por el literal d): el
+Art. 16.1 dice que "una vez concluida la labor o actividad para la cual fue
+contratado el trabajador, terminará la relación de trabajo" (I-66). -/
 def exceptuadoDeEstabilidad (c : ClaseContrato) (habitualEnLaEmpresa : Bool) : Bool :=
   match c with
   | .obraCierta => !habitualEnLaEmpresa
   | .eventual | .ocasional | .temporada | .aprendizaje => true
+  | .obraOServicioDeterminado => true
   | _ => false
 
 /-- El contrato indefinido nunca está exceptuado: se extingue solo por las
@@ -88,6 +92,15 @@ theorem indefinido_estable (h : Bool) : exceptuadoDeEstabilidad .indefinido h = 
 /-- Una obra cierta habitual no está exceptuada. -/
 theorem obra_cierta_habitual_estable :
     exceptuadoDeEstabilidad .obraCierta true = false := rfl
+
+/-- El contrato por obra o servicio determinado termina con la labor, aunque
+sea del giro del negocio (I-66). -/
+theorem obra_o_servicio_exceptuado (h : Bool) :
+    exceptuadoDeEstabilidad .obraOServicioDeterminado h = true := rfl
+
+/-- El contrato por tarea no está exceptuado: el Art. 16 lo define por la
+cantidad de obra de cada jornada, no por un término de la relación. -/
+theorem tarea_estable (h : Bool) : exceptuadoDeEstabilidad .tarea h = false := rfl
 
 /-! ## Art. 16.1: obra o servicio determinado dentro del giro del negocio -/
 

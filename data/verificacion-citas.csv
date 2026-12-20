@@ -593,40 +593,42 @@ ClasesContrato.lean,24,codigo-trabajo,8,sí,sí,1.0,11 14 19,11,sí,por tiempo i
 ClasesContrato.lean,25,codigo-trabajo,19,sí,no,1.0,11 14 19,11,sí,por obra cierta por obra o servicio determinado dentro del giro del negocio por tarea y a destajo y
 ClasesContrato.lean,49,codigo-trabajo,20,sí,sí,1.0,12,12,sí,el contrato es expreso cuando el empleador y el trabajador acuerden las condiciones sea de palabra o reduciéndolas a esc
 ClasesContrato.lean,50,codigo-trabajo,16,sí,sí,1.0,12,12,sí,a falta de estipulación expresa se considera tácito toda relación de trabajo entre empleador y trabajador
-ClasesContrato.lean,70,codigo-trabajo,34,sí,no,1.0,14,14,sí,el contrato individual de trabajo a tiempo indefinido es la modalidad típica de la contratación laboral estable o perman
-ClasesContrato.lean,73,codigo-trabajo,17,sí,sí,1.0,14,14,sí,los contratos por obra cierta que no sean habituales en la actividad de la empresa o empleador
-ClasesContrato.lean,74,codigo-trabajo,7,sí,sí,1.0,14,14,sí,los contratos eventuales ocasionales y de temporada
-ClasesContrato.lean,94,codigo-trabajo,52,sí,no,1.0,16.1,16.1,sí,para la ejecución de nuevas obras o servicios el empleador tendrá la obligación de contratar nuevamente a los trabajador
-ClasesContrato.lean,107,codigo-trabajo,51,sí,no,1.0,16.1,16.1,sí,si conforme lo establecido en el inciso anterior el trabajador no es llamado para prestar sus servicios a pesar de que o
-ClasesContrato.lean,111,codigo-trabajo,27,sí,no,1.0,16.1,16.1,sí,en los casos que el trabajador no acuda al llamado efectuado por el empleador la obligación de contratarlo para la ejecu
-ClasesContrato.lean,125,codigo-trabajo,16,sí,no,1.0,16.1 185,16.1,sí,siendo procedente el pago de la bonificación por desahucio conforme lo establecido en el artículo 185
-ClasesContrato.lean,133,codigo-trabajo,23,sí,no,1.0,17,17,sí,no podrá tener una duración mayor de ciento ochenta días continuos o discontinuos dentro de un lapso de trescientos sese
-ClasesContrato.lean,138,codigo-trabajo,26,sí,sí,1.0,17,17,sí,si la circunstancia o requerimiento de los servicios del trabajador se repite por más de dos períodos anuales el contrat
-ClasesContrato.lean,143,codigo-trabajo,10,sí,sí,1.0,17,17,sí,cuya duración no excederá de treinta días en un año
-ClasesContrato.lean,147,codigo-trabajo,29,sí,no,1.0,17,17,sí,el sueldo o salario que se pague en los contratos eventuales tendrá un incremento del 35 del valor hora del salario bási
-ClasesContrato.lean,164,codigo-trabajo,22,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,17,sí,las exigencias circunstanciales que motivan la contratación el nombre o nombres de los reemplazados y el plazo de duraci
-ClasesContrato.lean,187,codigo-trabajo,13,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,que requieran conocimientos técnicos o de un arte o de una profesión determinada
-ClasesContrato.lean,194,codigo-trabajo,6,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los por grupo o por equipo
-ClasesContrato.lean,198,codigo-trabajo,8,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los demás que se determine en la ley
-ClasesContrato.lean,206,codigo-trabajo,7,sí,sí,1.0,19,19,sí,se celebrarán por escrito los siguientes contratos
-ClasesContrato.lean,207,codigo-trabajo,9,sí,no,1.0,19,19,sí,de cinco salarios básicos unificados de trabajador en general
-ClasesContrato.lean,208,codigo-trabajo,8,sí,sí,1.0,19,19,sí,que tengan más de un año de duración
-ClasesContrato.lean,258,codigo-trabajo,23,sí,no,1.0,20,20,sí,en caso de no haberse celebrado contrato escrito el adolescente podrá probar la relación laboral por cualquier medio inc
-ClasesContrato.lean,264,codigo-trabajo,24,sí,no,1.0,20,20,sí,siempre que una persona se beneficie del trabajo de un adolescente se presume para todos los efectos legales la existenc
-ClasesContrato.lean,276,codigo-trabajo,10,sí,sí,1.0,21,21,sí,en el contrato escrito deberán consignarse necesariamente cláusulas referentes a
-ClasesContrato.lean,279,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la clase o clases de trabajo objeto del contrato
-ClasesContrato.lean,281,codigo-trabajo,18,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la manera como ha de ejecutarse si por unidades de tiempo por unidades de obra por tarea etc
-ClasesContrato.lean,284,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la cuantía y forma de pago de la remuneración
-ClasesContrato.lean,286,codigo-trabajo,5,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21 234,sí,tiempo de duración del contrato
-ClasesContrato.lean,288,codigo-trabajo,11,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,lugar en que debe ejecutarse la obra o el trabajo y
-ClasesContrato.lean,290,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la declaración de si se establecen o no sanciones
-ClasesContrato.lean,305,codigo-trabajo,26,sí,sí,1.0,40,40,sí,el empleador no podrá hacer efectivas las obligaciones contraídas por el trabajador en los contratos que debiendo haber
-ClasesContrato.lean,311,codigo-trabajo,13,sí,sí,1.0,40,40,sí,pero el trabajador sí podrá hacer valer los derechos emanados de tales contratos
-ClasesContrato.lean,315,codigo-trabajo,18,sí,sí,1.0,40,40,sí,todo motivo de nulidad que afecte a un contrato de trabajo sólo podrá ser alegado por el trabajador
-ClasesContrato.lean,335,codigo-trabajo,9,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el teletrabajo puede revestir una de las siguientes formas
-ClasesContrato.lean,344,codigo-trabajo,29,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,no se considerará teletrabajo si el trabajador presta servicios en lugares designados y habilitados por el empleador aun
-ClasesContrato.lean,357,codigo-trabajo,18,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el tiempo de desconexión deberá ser de al menos doce horas continuas en un periodo de veinticuatro horas
-ClasesContrato.lean,363,codigo-trabajo,25,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,en ningún caso el empleador podrá establecer comunicaciones ni formular órdenes u otros requerimientos en días de descan
+ClasesContrato.lean,70,codigo-trabajo,34,sí,no,1.0,14 16.1,14,sí,el contrato individual de trabajo a tiempo indefinido es la modalidad típica de la contratación laboral estable o perman
+ClasesContrato.lean,73,codigo-trabajo,17,sí,sí,1.0,14 16.1,14,sí,los contratos por obra cierta que no sean habituales en la actividad de la empresa o empleador
+ClasesContrato.lean,74,codigo-trabajo,7,sí,sí,1.0,14 16.1,14,sí,los contratos eventuales ocasionales y de temporada
+ClasesContrato.lean,75,codigo-trabajo,6,sí,sí,1.0,14 16.1,14,sí,los demás que determine la ley
+ClasesContrato.lean,79,codigo-trabajo,19,sí,no,1.0,14 16.1,16.1,sí,una vez concluida la labor o actividad para la cual fue contratado el trabajador terminará la relación de trabajo
+ClasesContrato.lean,107,codigo-trabajo,52,sí,no,1.0,16.1,16.1,sí,para la ejecución de nuevas obras o servicios el empleador tendrá la obligación de contratar nuevamente a los trabajador
+ClasesContrato.lean,120,codigo-trabajo,51,sí,no,1.0,16.1,16.1,sí,si conforme lo establecido en el inciso anterior el trabajador no es llamado para prestar sus servicios a pesar de que o
+ClasesContrato.lean,124,codigo-trabajo,27,sí,no,1.0,16.1,16.1,sí,en los casos que el trabajador no acuda al llamado efectuado por el empleador la obligación de contratarlo para la ejecu
+ClasesContrato.lean,138,codigo-trabajo,16,sí,no,1.0,16.1 185,16.1,sí,siendo procedente el pago de la bonificación por desahucio conforme lo establecido en el artículo 185
+ClasesContrato.lean,146,codigo-trabajo,23,sí,no,1.0,17,17,sí,no podrá tener una duración mayor de ciento ochenta días continuos o discontinuos dentro de un lapso de trescientos sese
+ClasesContrato.lean,151,codigo-trabajo,26,sí,sí,1.0,17,17,sí,si la circunstancia o requerimiento de los servicios del trabajador se repite por más de dos períodos anuales el contrat
+ClasesContrato.lean,156,codigo-trabajo,10,sí,sí,1.0,17,17,sí,cuya duración no excederá de treinta días en un año
+ClasesContrato.lean,160,codigo-trabajo,29,sí,no,1.0,17,17,sí,el sueldo o salario que se pague en los contratos eventuales tendrá un incremento del 35 del valor hora del salario bási
+ClasesContrato.lean,177,codigo-trabajo,22,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,17,sí,las exigencias circunstanciales que motivan la contratación el nombre o nombres de los reemplazados y el plazo de duraci
+ClasesContrato.lean,200,codigo-trabajo,13,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,que requieran conocimientos técnicos o de un arte o de una profesión determinada
+ClasesContrato.lean,207,codigo-trabajo,6,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los por grupo o por equipo
+ClasesContrato.lean,211,codigo-trabajo,8,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,19,sí,los demás que se determine en la ley
+ClasesContrato.lean,219,codigo-trabajo,7,sí,sí,1.0,19,19,sí,se celebrarán por escrito los siguientes contratos
+ClasesContrato.lean,220,codigo-trabajo,9,sí,no,1.0,19,19,sí,de cinco salarios básicos unificados de trabajador en general
+ClasesContrato.lean,221,codigo-trabajo,8,sí,sí,1.0,19,19,sí,que tengan más de un año de duración
+ClasesContrato.lean,271,codigo-trabajo,23,sí,no,1.0,20,20,sí,en caso de no haberse celebrado contrato escrito el adolescente podrá probar la relación laboral por cualquier medio inc
+ClasesContrato.lean,277,codigo-trabajo,24,sí,no,1.0,20,20,sí,siempre que una persona se beneficie del trabajo de un adolescente se presume para todos los efectos legales la existenc
+ClasesContrato.lean,289,codigo-trabajo,10,sí,sí,1.0,21,21,sí,en el contrato escrito deberán consignarse necesariamente cláusulas referentes a
+ClasesContrato.lean,292,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la clase o clases de trabajo objeto del contrato
+ClasesContrato.lean,294,codigo-trabajo,18,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la manera como ha de ejecutarse si por unidades de tiempo por unidades de obra por tarea etc
+ClasesContrato.lean,297,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la cuantía y forma de pago de la remuneración
+ClasesContrato.lean,299,codigo-trabajo,5,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21 234,sí,tiempo de duración del contrato
+ClasesContrato.lean,301,codigo-trabajo,11,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,lugar en que debe ejecutarse la obra o el trabajo y
+ClasesContrato.lean,303,codigo-trabajo,9,sí,sí,1.0,11 12 14 16.1 17 19 20 21 40,21,sí,la declaración de si se establecen o no sanciones
+ClasesContrato.lean,318,codigo-trabajo,26,sí,sí,1.0,40,40,sí,el empleador no podrá hacer efectivas las obligaciones contraídas por el trabajador en los contratos que debiendo haber
+ClasesContrato.lean,324,codigo-trabajo,13,sí,sí,1.0,40,40,sí,pero el trabajador sí podrá hacer valer los derechos emanados de tales contratos
+ClasesContrato.lean,328,codigo-trabajo,18,sí,sí,1.0,40,40,sí,todo motivo de nulidad que afecte a un contrato de trabajo sólo podrá ser alegado por el trabajador
+ClasesContrato.lean,348,codigo-trabajo,9,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el teletrabajo puede revestir una de las siguientes formas
+ClasesContrato.lean,357,codigo-trabajo,29,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,no se considerará teletrabajo si el trabajador presta servicios en lugares designados y habilitados por el empleador aun
+ClasesContrato.lean,370,codigo-trabajo,18,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,el tiempo de desconexión deberá ser de al menos doce horas continuas en un periodo de veinticuatro horas
+ClasesContrato.lean,376,codigo-trabajo,25,sí,no,1.0,innumerado-tras-16-1,innumerado-tras-16-1,sí,en ningún caso el empleador podrá establecer comunicaciones ni formular órdenes u otros requerimientos en días de descan
 ConflictoColectivo.lean,33,codigo-trabajo,5,sí,sí,1.0,468,227 468,sí,concediéndole tres días para contestar
 ConflictoColectivo.lean,48,codigo-trabajo,6,sí,sí,1.0,497,497,sí,no contestare en el término legal
 ConflictoColectivo.lean,52,codigo-trabajo,27,sí,sí,1.0,469,469,sí,si la contestación fuere favorable a las peticiones de los trabajadores se extenderá un acta firmada por las partes ante
@@ -821,44 +823,44 @@ Huelga.lean,128,codigo-trabajo,22,sí,sí,1.0,514,514,sí,el plazo de veinte dí
 Huelga.lean,140,codigo-trabajo,58,sí,sí,1.0,515,515,sí,dentro de las cuarenta y ocho horas de recibida por el empleador la notificación a que alude el artículo anterior las pa
 IndemnizacionAccidente.lean,29,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
 IndemnizacionAccidente.lean,30,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
-IndemnizacionAccidente.lean,42,codigo-trabajo,5,sí,no,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,padres menores de quince años
-IndemnizacionAccidente.lean,43,codigo-trabajo,8,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,la atribución señalada en el artículo que precede
-IndemnizacionAccidente.lean,58,codigo-trabajo,43,sí,sí,1.0,369,369,sí,si el accidente causa la muerte del trabajador y ésta se produce dentro de los ciento ochenta días siguientes al acciden
-IndemnizacionAccidente.lean,76,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si la muerte debida al accidente sobreviene después de los ciento ochenta días contados desde la fecha del accidente el
-IndemnizacionAccidente.lean,79,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si por consecuencia del accidente el trabajador falleciere después de los trescientos sesenta y cinco días pero antes de
-IndemnizacionAccidente.lean,83,codigo-trabajo,19,sí,sí,1.0,369,369,sí,si la víctima falleciere después de dos años del accidente no habrá derecho a reclamar la indemnización por muerte
-IndemnizacionAccidente.lean,92,codigo-trabajo,37,sí,sí,1.0,369,369,sí,en los casos contemplados en los dos incisos anteriores el empleador podrá eximirse del pago de la indemnización proband
-IndemnizacionAccidente.lean,128,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
-IndemnizacionAccidente.lean,129,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
-IndemnizacionAccidente.lean,153,codigo-trabajo,15,sí,sí,1.0,370,370,sí,la indemnización consistirá en una cantidad igual al sueldo o salario total de cuatro años
-IndemnizacionAccidente.lean,158,codigo-trabajo,24,sí,sí,1.0,370,370,sí,o en una renta vitalicia equivalente a un sesenta y seis por ciento de la última renta o remuneración mensual percibida
-IndemnizacionAccidente.lean,177,codigo-trabajo,31,sí,sí,1.0,371,371,sí,si el trabajador accidentado tuviere a su cargo y cuidado tres o más hijos menores o tres o más hijas solteras se pagará
-IndemnizacionAccidente.lean,179,codigo-trabajo,18,sí,sí,1.0,371,371,sí,se tomará el tanto por ciento que corresponda entre el máximo y el mínimo fijados en el cuadro
-IndemnizacionAccidente.lean,187,codigo-trabajo,19,sí,sí,1.0,371,371,sí,los porcentajes fijados en el antedicho cuadro se computarán sobre el importe del sueldo o salario de cuatro años
-IndemnizacionAccidente.lean,210,codigo-trabajo,23,sí,sí,1.0,373,373,sí,la indemnización por incapacidad temporal será del setenta y cinco por ciento de la remuneración que tuvo el trabajador
-IndemnizacionAccidente.lean,216,codigo-trabajo,7,sí,sí,1.0,373,373,sí,no excederá del plazo de un año
-IndemnizacionAccidente.lean,231,codigo-trabajo,16,sí,sí,1.0,373,373,sí,debiendo ser entregada por semanas o mensualidades vencidas según se trate de obrero o de empleado
-IndemnizacionAccidente.lean,235,codigo-trabajo,47,sí,sí,1.0,373,373,sí,si a los seis meses de iniciada una incapacidad no estuviere el trabajador en aptitud de volver a sus labores él o su em
-IndemnizacionAccidente.lean,243,codigo-trabajo,7,sí,sí,1.0,373,373,sí,estos exámenes pueden repetirse cada tres meses
-IndemnizacionAccidente.lean,251,codigo-trabajo,50,sí,sí,1.0,374,374,sí,si el accidente se produjere en la persona de un trabajador llamado a ejecutar un trabajo ocasional que por su índole de
-IndemnizacionAccidente.lean,259,codigo-trabajo,25,sí,sí,1.0,385,385,sí,la disminución no podrá ser en caso alguno mayor del treinta por ciento sin perjuicio de lo dispuesto en el artículo 374
-IndemnizacionAccidente.lean,261,codigo-trabajo,19,sí,sí,1.0,385,385,sí,siendo concurrentes las aludidas circunstancias la rebaja no excederá del cincuenta por ciento del monto de la indemniza
-IndemnizacionAccidente.lean,296,codigo-trabajo,33,sí,sí,1.0,375,375,sí,declarada una disminución permanente parcial para el trabajo si ésta aumentare puede ser revisada dentro del plazo de un
-IndemnizacionAccidente.lean,307,codigo-trabajo,60,sí,sí,1.0,376,376,sí,la enfermedad debe ser de las catalogadas en el artículo 363 de este código para la clase de trabajo realizado por la ví
-IndemnizacionAccidente.lean,316,codigo-trabajo,35,sí,sí,1.0,376,376,sí,los empleadores que ocuparon a la víctima en el trabajo o trabajos a que se debió la enfermedad estarán obligados a paga
-IndemnizacionAccidente.lean,357,codigo-trabajo,35,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,el varón mayor de dieciocho años a no ser que por incapacidad total y permanente para el trabajo y que por carecer de bi
-IndemnizacionAccidente.lean,359,codigo-trabajo,19,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,toda persona que pasa de sesenta años se entenderá incapacitada para el trabajo en los términos del numeral anterior
-IndemnizacionAccidente.lean,367,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las descendientes casadas a la fecha del fallecimiento de la víctima
-IndemnizacionAccidente.lean,372,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la viuda que por su culpa hubiere estado separada de su marido durante los tres últimos años por lo menos a la fecha de
-IndemnizacionAccidente.lean,377,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la madre que hubiere abandonado a su hijo en la infancia
-IndemnizacionAccidente.lean,381,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las hermanas casadas así como las solteras que no hubieren vivido a cargo del trabajador cuando menos el año anterior a
-IndemnizacionAccidente.lean,388,codigo-trabajo,9,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,los nietos que subsistieren a expensas de su padre
-IndemnizacionAccidente.lean,392,codigo-trabajo,6,sí,sí,1.0,378,378,sí,no tendrán derecho a la indemnización
-IndemnizacionAccidente.lean,417,codigo-trabajo,37,sí,sí,1.0,382,382,sí,el empleador podrá otorgar pensiones vitalicias en vez de las indemnizaciones establecidas en el inciso primero del artí
-IndemnizacionAccidente.lean,424,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales pensiones serán equivalentes al cuarenta por ciento de la última remuneración percibida por el trabajador
-IndemnizacionAccidente.lean,429,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
-IndemnizacionAccidente.lean,446,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
-IndemnizacionAccidente.lean,456,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
+IndemnizacionAccidente.lean,43,codigo-trabajo,5,sí,no,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,padres menores de quince años
+IndemnizacionAccidente.lean,44,codigo-trabajo,8,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,381,sí,la atribución señalada en el artículo que precede
+IndemnizacionAccidente.lean,59,codigo-trabajo,43,sí,sí,1.0,369,369,sí,si el accidente causa la muerte del trabajador y ésta se produce dentro de los ciento ochenta días siguientes al acciden
+IndemnizacionAccidente.lean,77,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si la muerte debida al accidente sobreviene después de los ciento ochenta días contados desde la fecha del accidente el
+IndemnizacionAccidente.lean,80,codigo-trabajo,39,sí,sí,1.0,369,369,sí,si por consecuencia del accidente el trabajador falleciere después de los trescientos sesenta y cinco días pero antes de
+IndemnizacionAccidente.lean,84,codigo-trabajo,19,sí,sí,1.0,369,369,sí,si la víctima falleciere después de dos años del accidente no habrá derecho a reclamar la indemnización por muerte
+IndemnizacionAccidente.lean,94,codigo-trabajo,37,sí,sí,1.0,369,369,sí,en los casos contemplados en los dos incisos anteriores el empleador podrá eximirse del pago de la indemnización proband
+IndemnizacionAccidente.lean,131,codigo-trabajo,6,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los ciento ochenta días
+IndemnizacionAccidente.lean,132,codigo-trabajo,13,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,369,sí,después de los trescientos sesenta y cinco días pero antes de dos años
+IndemnizacionAccidente.lean,157,codigo-trabajo,15,sí,sí,1.0,370,370,sí,la indemnización consistirá en una cantidad igual al sueldo o salario total de cuatro años
+IndemnizacionAccidente.lean,162,codigo-trabajo,24,sí,sí,1.0,370,370,sí,o en una renta vitalicia equivalente a un sesenta y seis por ciento de la última renta o remuneración mensual percibida
+IndemnizacionAccidente.lean,181,codigo-trabajo,31,sí,sí,1.0,371,371,sí,si el trabajador accidentado tuviere a su cargo y cuidado tres o más hijos menores o tres o más hijas solteras se pagará
+IndemnizacionAccidente.lean,183,codigo-trabajo,18,sí,sí,1.0,371,371,sí,se tomará el tanto por ciento que corresponda entre el máximo y el mínimo fijados en el cuadro
+IndemnizacionAccidente.lean,191,codigo-trabajo,19,sí,sí,1.0,371,371,sí,los porcentajes fijados en el antedicho cuadro se computarán sobre el importe del sueldo o salario de cuatro años
+IndemnizacionAccidente.lean,214,codigo-trabajo,23,sí,sí,1.0,373,373,sí,la indemnización por incapacidad temporal será del setenta y cinco por ciento de la remuneración que tuvo el trabajador
+IndemnizacionAccidente.lean,220,codigo-trabajo,7,sí,sí,1.0,373,373,sí,no excederá del plazo de un año
+IndemnizacionAccidente.lean,235,codigo-trabajo,16,sí,sí,1.0,373,373,sí,debiendo ser entregada por semanas o mensualidades vencidas según se trate de obrero o de empleado
+IndemnizacionAccidente.lean,239,codigo-trabajo,47,sí,sí,1.0,373,373,sí,si a los seis meses de iniciada una incapacidad no estuviere el trabajador en aptitud de volver a sus labores él o su em
+IndemnizacionAccidente.lean,247,codigo-trabajo,7,sí,sí,1.0,373,373,sí,estos exámenes pueden repetirse cada tres meses
+IndemnizacionAccidente.lean,255,codigo-trabajo,50,sí,sí,1.0,374,374,sí,si el accidente se produjere en la persona de un trabajador llamado a ejecutar un trabajo ocasional que por su índole de
+IndemnizacionAccidente.lean,263,codigo-trabajo,25,sí,sí,1.0,385,385,sí,la disminución no podrá ser en caso alguno mayor del treinta por ciento sin perjuicio de lo dispuesto en el artículo 374
+IndemnizacionAccidente.lean,265,codigo-trabajo,19,sí,sí,1.0,385,385,sí,siendo concurrentes las aludidas circunstancias la rebaja no excederá del cincuenta por ciento del monto de la indemniza
+IndemnizacionAccidente.lean,300,codigo-trabajo,33,sí,sí,1.0,375,375,sí,declarada una disminución permanente parcial para el trabajo si ésta aumentare puede ser revisada dentro del plazo de un
+IndemnizacionAccidente.lean,311,codigo-trabajo,60,sí,sí,1.0,376,376,sí,la enfermedad debe ser de las catalogadas en el artículo 363 de este código para la clase de trabajo realizado por la ví
+IndemnizacionAccidente.lean,320,codigo-trabajo,35,sí,sí,1.0,376,376,sí,los empleadores que ocuparon a la víctima en el trabajo o trabajos a que se debió la enfermedad estarán obligados a paga
+IndemnizacionAccidente.lean,361,codigo-trabajo,35,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,el varón mayor de dieciocho años a no ser que por incapacidad total y permanente para el trabajo y que por carecer de bi
+IndemnizacionAccidente.lean,363,codigo-trabajo,19,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,toda persona que pasa de sesenta años se entenderá incapacitada para el trabajo en los términos del numeral anterior
+IndemnizacionAccidente.lean,373,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las descendientes casadas a la fecha del fallecimiento de la víctima
+IndemnizacionAccidente.lean,378,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la viuda que por su culpa hubiere estado separada de su marido durante los tres últimos años por lo menos a la fecha de
+IndemnizacionAccidente.lean,383,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,la madre que hubiere abandonado a su hijo en la infancia
+IndemnizacionAccidente.lean,387,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las hermanas casadas así como las solteras que no hubieren vivido a cargo del trabajador cuando menos el año anterior a
+IndemnizacionAccidente.lean,394,codigo-trabajo,9,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,los nietos que subsistieren a expensas de su padre
+IndemnizacionAccidente.lean,398,codigo-trabajo,6,sí,sí,1.0,378,378,sí,no tendrán derecho a la indemnización
+IndemnizacionAccidente.lean,433,codigo-trabajo,37,sí,sí,1.0,382,382,sí,el empleador podrá otorgar pensiones vitalicias en vez de las indemnizaciones establecidas en el inciso primero del artí
+IndemnizacionAccidente.lean,440,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales pensiones serán equivalentes al cuarenta por ciento de la última remuneración percibida por el trabajador
+IndemnizacionAccidente.lean,445,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
+IndemnizacionAccidente.lean,462,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
+IndemnizacionAccidente.lean,472,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
 IndemnizacionRiesgos.lean,34,codigo-trabajo,22,sí,sí,1.0,401,401,sí,lo que se deba por concepto de indemnizaciones según este título se tendrá como crédito privilegiado con preferencia aun
 IndemnizacionRiesgos.lean,57,codigo-trabajo,20,sí,sí,1.0,402,402,sí,dentro del plazo que se le conceda el que no podrá exceder de sesenta días ni ser menor de treinta
 IndemnizacionRiesgos.lean,67,codigo-trabajo,9,sí,sí,1.0,402,402,sí,se recargarán las indemnizaciones en un cincuenta por ciento
@@ -1254,6 +1256,12 @@ VistoBueno.lean,28,codigo-trabajo,13,sí,sí,1.0,621,621,sí,dictará su resoluc
 VistoBueno.lean,46,codigo-trabajo,12,sí,sí,1.0,622,622,sí,siempre que consigne el valor de la remuneración equivalente a un mes
 VistoBueno.lean,49,codigo-trabajo,13,sí,sí,1.0,622,622,sí,la misma que será entregada al trabajador si el visto bueno fuere negado
 VistoBueno.lean,60,codigo-trabajo,11,sí,sí,1.0,623,623,sí,dictará su resolución en el término máximo de cuatro días improrrogables
+CTribReforma2026.lean,35,codigo-tributario,16,sí,no,1.0,11,11,sí,las normas que se refieran a tributos cuya determinación o liquidación deban realizarse por períodos anuales
+CTribReforma2026.lean,36,codigo-tributario,24,sí,no,1.0,11,11,sí,se aplicarán desde el primer día del siguiente año calendario y desde el primer día del mes siguiente cuando se trate de
+CTribReforma2026.lean,63,codigo-tributario,15,sí,no,1.0,104 132,132,sí,120 días hábiles contados desde el día hábil siguiente al de la presentación del reclamo
+CTribReforma2026.lean,67,codigo-tributario,11,sí,no,1.0,132,132,sí,las reclamaciones aduaneras en las que la resolución se expedirá en
+CTribReforma2026.lean,68,codigo-tributario,9,sí,no,1.0,132,132,sí,días hábiles por el gerente distrital de aduana respectivo
+CTribReforma2026.lean,101,codigo-tributario,15,sí,no,1.0,214,214,sí,días contados desde el día hábil siguiente al de la notificación del auto de pago
 Caducidad.lean,38,codigo-tributario,31,sí,no,1.0,94,94,sí,caduca la facultad de la administración para determinar la obligación tributaria sin que se requiera de pronunciamiento
 Caducidad.lean,42,codigo-tributario,20,sí,no,1.0,94,94,sí,para el caso del sujeto pasivo que no haya presentado su declaración el plazo de caducidad será de seis años
 Caducidad.lean,45,codigo-tributario,17,sí,no,1.0,94,94,sí,la facultad determinadora caducará en un año contado desde la fecha de la notificación de tales actos
@@ -1488,19 +1496,19 @@ CorteConstitucional.lean,274,logjcc,14,sí,no,1.0,197 198 199,197,sí,estará in
 CorteConstitucional.lean,275,logjcc,12,sí,no,1.0,197 198 199,198,sí,compuesta por tres juezas o jueces que actuarán mensualmente de manera rotativa
 CorteConstitucional.lean,277,logjcc,15,sí,no,1.0,197 198 199,199,sí,compuestas cada una por tres juezas o jueces designados para cada caso por el pleno
 HabeasCorpus.lean,22,logjcc,35,sí,no,1.0,43,43,sí,a la inmediata excarcelación de la persona procesada cuando haya caducado la prisión preventiva por haber transcurrido s
-HabeasCorpus.lean,47,logjcc,23,sí,no,1.0,43,43,sí,a ser puesta a disposición del juez o tribunal competente inmediatamente y no más tarde de las veinticuatro horas siguie
-HabeasCorpus.lean,58,logjcc,13,sí,no,1.0,43,43,sí,a no ser detenida por deudas excepto en el caso de pensiones alimenticias
-HabeasCorpus.lean,70,logjcc,21,sí,no,1.0,44,44,sí,dentro de las veinticuatro horas siguientes a la presentación de la acción la jueza o juez dirigirá y realizará la audie
-HabeasCorpus.lean,74,logjcc,26,sí,no,1.0,44,44,sí,la jueza o juez dictará sentencia en la audiencia y dentro de las veinticuatro horas después de finalizada notificará la
-HabeasCorpus.lean,119,logjcc,11,sí,no,1.0,45,45,sí,la privación arbitraria o ilegítima se presumirá en los siguientes casos
-HabeasCorpus.lean,120,logjcc,9,sí,no,1.0,45,45,sí,cuando la persona no fuere presentada a la audiencia
-HabeasCorpus.lean,120,logjcc,10,sí,no,1.0,45,45,sí,cuando no se exhiba la orden de privación de libertad
-HabeasCorpus.lean,121,logjcc,14,sí,no,1.0,45,45,sí,cuando la orden de privación de libertad no cumpla los requisitos legales o constitucionales
-HabeasCorpus.lean,122,logjcc,13,sí,no,1.0,45,45,sí,cuando se hubiere incurrido en vicios de procedimiento en la privación de libertad
-HabeasCorpus.lean,123,logjcc,8,sí,no,1.0,45,45,sí,cuando no se justifique la privación de libertad
-HabeasCorpus.lean,130,logjcc,15,sí,no,1.0,45,45,sí,en caso de verificarse cualquier forma de tortura se dispondrá la libertad de la víctima
-HabeasCorpus.lean,132,logjcc,8,sí,no,1.0,45,45,sí,dispondrá la inmediata libertad y la reparación integral
-HabeasCorpus.lean,150,logjcc,61,sí,no,1.0,46,46,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de alguna servidora o
+HabeasCorpus.lean,58,logjcc,23,sí,no,1.0,43,43,sí,a ser puesta a disposición del juez o tribunal competente inmediatamente y no más tarde de las veinticuatro horas siguie
+HabeasCorpus.lean,69,logjcc,13,sí,no,1.0,43,43,sí,a no ser detenida por deudas excepto en el caso de pensiones alimenticias
+HabeasCorpus.lean,81,logjcc,21,sí,no,1.0,44,44,sí,dentro de las veinticuatro horas siguientes a la presentación de la acción la jueza o juez dirigirá y realizará la audie
+HabeasCorpus.lean,85,logjcc,26,sí,no,1.0,44,44,sí,la jueza o juez dictará sentencia en la audiencia y dentro de las veinticuatro horas después de finalizada notificará la
+HabeasCorpus.lean,130,logjcc,11,sí,no,1.0,45,45,sí,la privación arbitraria o ilegítima se presumirá en los siguientes casos
+HabeasCorpus.lean,131,logjcc,9,sí,no,1.0,45,45,sí,cuando la persona no fuere presentada a la audiencia
+HabeasCorpus.lean,131,logjcc,10,sí,no,1.0,45,45,sí,cuando no se exhiba la orden de privación de libertad
+HabeasCorpus.lean,132,logjcc,14,sí,no,1.0,45,45,sí,cuando la orden de privación de libertad no cumpla los requisitos legales o constitucionales
+HabeasCorpus.lean,133,logjcc,13,sí,no,1.0,45,45,sí,cuando se hubiere incurrido en vicios de procedimiento en la privación de libertad
+HabeasCorpus.lean,134,logjcc,8,sí,no,1.0,45,45,sí,cuando no se justifique la privación de libertad
+HabeasCorpus.lean,141,logjcc,15,sí,no,1.0,45,45,sí,en caso de verificarse cualquier forma de tortura se dispondrá la libertad de la víctima
+HabeasCorpus.lean,143,logjcc,8,sí,no,1.0,45,45,sí,dispondrá la inmediata libertad y la reparación integral
+HabeasCorpus.lean,161,logjcc,61,sí,no,1.0,46,46,sí,cuando se desconozca el lugar de la privación de libertad y existan indicios sobre la intervención de alguna servidora o
 Incumplimiento.lean,27,logjcc,26,sí,no,1.0,52,52,sí,esta acción procederá cuando la norma sentencia decisión o informe cuyo cumplimiento se persigue contengan una obligació
 Incumplimiento.lean,46,logjcc,33,sí,no,1.0,53,53,sí,la acción por incumplimiento procederá en contra de toda autoridad pública y contra de personas naturales o jurídicas pa
 Incumplimiento.lean,48,logjcc,32,sí,no,1.0,53,53,sí,procederá contra particulares también en el caso de que las sentencias decisiones o informes de organismos internacional
@@ -1646,16 +1654,95 @@ Jubilacion.lean,424,ley-seguridad-social,33,sí,no,1.0,231,231,sí,la aportació
 Jubilacion.lean,443,ley-seguridad-social,30,sí,no,1.0,234,234,sí,las pensiones mínimas de invalidez de vejez de incapacidad permanente total o absoluta de riesgos del trabajo se estable
 Jubilacion.lean,460,ley-seguridad-social,16,sí,no,1.0,234,234,sí,la pensión mínima del grupo familiar de montepío será equivalente al 50 del salario básico unificado
 Jubilacion.lean,496,ley-seguridad-social,26,sí,no,1.0,234,234,sí,las pensiones del sistema de seguridad social se incrementarán al inicio de cada año en la misma proporción que la infla
+LssMoraYCertificados.lean,22,ley-seguridad-social,14,sí,no,1.0,1.1,1.1,sí,en los primeros treinta 30 días de cada ejercicio fiscal sus estados financieros detallados
+LssMoraYCertificados.lean,31,ley-seguridad-social,43,sí,no,1.0,11,11,sí,para efecto del aporte en ningún caso el sueldo básico mensual será inferior al sueldo básico unificado al sueldo básico
+LssMoraYCertificados.lean,42,ley-seguridad-social,12,sí,no,1.0,11,11,sí,la compensación económica para alcanzar el salario digno no será materia gravada
+LssMoraYCertificados.lean,52,ley-seguridad-social,41,sí,no,1.0,14,14,sí,la suma de las exenciones comprendidas en los numerales 1 al 5 de este artículo no podrá superar en ningún caso una cuan
+LssMoraYCertificados.lean,69,ley-seguridad-social,18,sí,no,1.0,15.1,15.1,sí,servirán para el computo de los períodos de aporte necesarios para acceder a las prestaciones económicas del sistema
+LssMoraYCertificados.lean,75,ley-seguridad-social,25,sí,no,1.0,15.1,15.1,sí,la determinación del monto de la pensión se realizará aplicando la fórmula de cálculo que mas beneficie a la persona afi
+LssMoraYCertificados.lean,93,ley-seguridad-social,37,sí,no,1.0,innumerado-tras-62-1,innumerado-tras-62-1,sí,los plazos de concesión de los préstamos hipotecarios serán de hasta veinte y cinco años para el caso de adquisición o c
+LssMoraYCertificados.lean,105,ley-seguridad-social,26,sí,no,1.0,innumerado-tras-62-1,innumerado-tras-62-1,sí,en caso de incumplimiento por parte del beneficiario del préstamo en el pago de tres cuotas mensuales o más se declarará
+LssMoraYCertificados.lean,110,ley-seguridad-social,11,sí,no,1.0,innumerado-tras-62-1,innumerado-tras-62-1,sí,los afiliados y jubilados podrán acceder a un sólo crédito hipotecario
+LssMoraYCertificados.lean,111,ley-seguridad-social,26,sí,no,1.0,innumerado-tras-62-1,innumerado-tras-62-1,sí,aquellos afiliados que se encuentren en mora de sus obligaciones con el iess ni aquellos que tengan calificación d o e e
+LssMoraYCertificados.lean,118,ley-seguridad-social,15,sí,no,1.0,innumerado-tras-62-1,innumerado-tras-62-1,sí,estos serán obligados a solucionar sus deudas en un plazo no mayor de treinta días
+LssMoraYCertificados.lean,123,ley-seguridad-social,31,sí,no,1.0,innumerado-tras-62-2,innumerado-tras-62-2,sí,los préstamos hipotecarios que conceda el iess a sus afiliados están exentos del pago de toda clase de impuestos sólo se
+LssMoraYCertificados.lean,131,ley-seguridad-social,22,sí,no,1.0,80,80,sí,el instituto retendrá en concepto de multa los aportes personales y patronales así como los fondos de reserva que se hub
+LssMoraYCertificados.lean,141,ley-seguridad-social,24,sí,no,1.0,83,83,sí,podrá ejercerlo en el pago siguiente o subsiguiente como plazo máximo si no lo hiciere esos aportes personales quedarán
+LssMoraYCertificados.lean,152,ley-seguridad-social,9,sí,no,1.0,85,85,sí,dentro del término de cuarenta y ocho 48 horas
+LssMoraYCertificados.lean,156,ley-seguridad-social,27,sí,no,1.0,85,85,sí,el reintegro del capital adeudado con un recargo equivalente a la tasa de interés interbancaria vigente a la fecha de la
+LssMoraYCertificados.lean,174,ley-seguridad-social,32,sí,no,1.0,86 87,86,sí,ni el fisco ni los demás organismos y entidades que integran el sector público podrán abonar a los contratistas cantidad
+LssMoraYCertificados.lean,177,ley-seguridad-social,17,sí,no,1.0,86 87,87,sí,la certificación que acredite estar al día en el pago de aportes fondos de reserva y descuentos
+LssMoraYCertificados.lean,183,ley-seguridad-social,32,sí,no,1.0,86,86,sí,el fondo de garantía que se establezca en los contratos de ejecución de obras cualquiera sea su forma no podrá devolvers
+LssMoraYCertificados.lean,190,ley-seguridad-social,28,sí,no,1.0,88,88,sí,en el plazo perentorio de quince 15 días contados desde la fecha de presentación de la respectiva solicitud y tendrá val
+LssMoraYCertificados.lean,198,ley-seguridad-social,10,sí,no,1.0,88,88,sí,mediante certificación del iess que no se halla en mora
+LssMoraYCertificados.lean,205,ley-seguridad-social,17,sí,no,1.0,97,97,sí,dentro del plazo de treinta 30 días a partir de la fecha de presentación de la solicitud
+LssMoraYCertificados.lean,212,ley-seguridad-social,15,sí,no,1.0,90,90,sí,solamente se interrumpirán si tales entidades suscribieren convenios de purga de mora patronal debidamente garantizados
+LssMoraYCertificados.lean,218,ley-seguridad-social,11,sí,no,1.0,91,91,sí,cuando el deudor incumpliere el pago de dos o más dividendos
+LssMoraYCertificados.lean,222,ley-seguridad-social,9,sí,no,1.0,100,100,sí,prohíbese la exoneración de intereses multas y más recargos
+LssMoraYCertificados.lean,223,ley-seguridad-social,10,sí,no,1.0,100,100,sí,se cuidará de incluir los intereses multas y más recargos
+LssMoraYCertificados.lean,231,ley-seguridad-social,17,sí,no,1.0,93,93,sí,podrán ser de un valor igual al valor neto de la obligación con sus intereses y recargos
+LssMoraYCertificados.lean,239,ley-seguridad-social,14,sí,no,1.0,98,98,sí,que estuvieren en mora en sus obligaciones patronales por más de noventa 90 días
+LssMoraYCertificados.lean,243,ley-seguridad-social,12,sí,no,1.0,99,99,sí,analizará obligatoriamente cada tres 3 meses la situación de la mora patronal
+LssMoraYCertificados.lean,247,ley-seguridad-social,9,sí,no,1.0,99,99,sí,acogerse a las prestaciones y beneficios del seguro social
+LssMoraYCertificados.lean,248,ley-seguridad-social,13,sí,no,1.0,99,99,sí,se levantarán estas sanciones cuando se hubiere cancelado la obligación que las causó
+LssMoraYCertificados.lean,255,ley-seguridad-social,13,sí,no,1.0,150,150,sí,antes de cumplidas las cinco jornadas por semana del trabajador de la construcción
+LssMoraYCertificados.lean,256,ley-seguridad-social,8,sí,no,1.0,150,150,sí,por la parte proporcional de la semana integral
+LssMoraYCertificados.lean,266,ley-seguridad-social,29,sí,no,1.0,177 223,223,sí,los aportes resultantes de la suma de los ingresos individuales que excedieren la suma de quinientos dólares de los esta
+LssMoraYCertificados.lean,276,ley-seguridad-social,28,sí,no,1.0,223,223,sí,el afiliado tendrá un plazo de treinta 30 días para decidir el destino de ese aporte excedente si no lo hiciere esos apo
+LssMoraYCertificados.lean,284,ley-seguridad-social,8,sí,no,1.0,247,247,sí,con una periodicidad no mayor de un año
+LssMoraYCertificados.lean,288,ley-seguridad-social,22,sí,no,1.0,248,248,sí,dentro del plazo de sesenta 60 días desde la recepción de la notificación de la información el asegurado podrá consignar
+LssMoraYCertificados.lean,290,ley-seguridad-social,15,sí,no,1.0,248,248,sí,conformidad con los datos registrados e informados salvo que se pruebe error u omisión evidentes
+LssMoraYCertificados.lean,300,ley-seguridad-social,18,sí,no,1.0,287,287,sí,no se admitirán excepciones cualquiera fuera el motivo o fundamento de estas sino después de realizada la consignación
+LssMoraYCertificados.lean,306,ley-seguridad-social,18,sí,no,1.0,307,307,sí,del cero punto cinco por ciento 0 5 sobre el valor de las primas netas de seguros directos
+LssMoraYCertificados.lean,308,ley-seguridad-social,8,sí,no,1.0,307,307,sí,sobre el valor de las cuotas de afiliación
+LssMoraYCertificados.lean,308,ley-seguridad-social,25,sí,no,1.0,307,307,sí,están exentos de esta contribución obligatoria al seguro social campesino los seguros que contraten por cuenta de sus af
+LssPrestacionesYTransicion.lean,22,ley-seguridad-social,34,sí,no,1.0,156,156,sí,toda lesión corporal y todo estado mórbido originado con ocasión o por consecuencia del trabajo que realiza el afiliado
+LssPrestacionesYTransicion.lean,25,ley-seguridad-social,22,sí,no,1.0,156,156,sí,no están amparados los accidentes que se originen por dolo o imprudencia temeraria del afiliado ni las enfermedades excl
+LssPrestacionesYTransicion.lean,32,ley-seguridad-social,14,sí,no,1.0,158,158,sí,se les pagará el cien por ciento 100 de su remuneración el primer mes
+LssPrestacionesYTransicion.lean,54,ley-seguridad-social,13,sí,no,1.0,172 226 227 228,226,sí,hubieren completado todos los requisitos para acreditar derecho a jubilación ordinaria de vejez
+LssPrestacionesYTransicion.lean,56,ley-seguridad-social,7,sí,no,1.0,172 226 227 228,227 230,sí,cincuenta 50 o más años de edad
+LssPrestacionesYTransicion.lean,57,ley-seguridad-social,7,sí,no,1.0,172 226 227 228,228,sí,cuarenta 40 o más años de edad
+LssPrestacionesYTransicion.lean,57,ley-seguridad-social,7,sí,no,1.0,172 226 227 228,228,sí,salvo que optaren por el régimen mixto
+LssPrestacionesYTransicion.lean,58,ley-seguridad-social,8,sí,no,1.0,172 226 227 228,228,sí,dentro del plazo de ciento ochenta 180 días
+LssPrestacionesYTransicion.lean,59,ley-seguridad-social,16,sí,no,1.0,172 226 227 228,172,sí,menores de cuarenta 40 años de edad a la fecha de vigencia de la presente ley
+LssPrestacionesYTransicion.lean,76,ley-seguridad-social,5,sí,no,1.0,170 283 284,170 172,sí,menores de cuarenta 40 años
+LssPrestacionesYTransicion.lean,77,ley-seguridad-social,7,sí,no,1.0,170 283 284,170,sí,ejerciten la opción por el sistema mixto
+LssPrestacionesYTransicion.lean,86,ley-seguridad-social,13,sí,no,1.0,187,187,sí,se registran como tiempo trabajado para el cálculo de los tiempos de aportación
+LssPrestacionesYTransicion.lean,93,ley-seguridad-social,25,sí,no,1.0,189,189,sí,el asegurado registre no menos de sesenta 60 imposiciones mensuales de las cuales no menos de seis 6 deberán ser inmedia
+LssPrestacionesYTransicion.lean,101,ley-seguridad-social,11,sí,no,1.0,189,189,sí,no podrá exceder de un plazo máximo de un 1 año
+LssPrestacionesYTransicion.lean,107,ley-seguridad-social,5,sí,no,1.0,190,190,sí,prescripción suscrita por médico especialista
+LssPrestacionesYTransicion.lean,122,ley-seguridad-social,13,sí,no,1.0,191,191,sí,el incumplimiento de este requisito traerá consigo la inmediata suspensión de la prestación
+LssPrestacionesYTransicion.lean,123,ley-seguridad-social,19,sí,no,1.0,191,191,sí,el subsidio dejará de entregarse al beneficiario si de los exámenes médicos se concluye que ha cesado la incapacidad
+LssPrestacionesYTransicion.lean,129,ley-seguridad-social,13,sí,no,1.0,185 192,192,sí,subsistiera hasta el cumplimiento de la edad mínima para jubilación ordinaria de vejez
+LssPrestacionesYTransicion.lean,149,ley-seguridad-social,11,sí,no,1.0,194,194,sí,por más de dos 2 años inmediatamente anteriores a la muerte
+LssPrestacionesYTransicion.lean,151,ley-seguridad-social,35,sí,no,1.0,194,194,sí,no tendrá derecho a pensión de viudez el cónyuge del beneficiario de jubilación de vejez por edad avanzada si la muerte
+LssPrestacionesYTransicion.lean,153,ley-seguridad-social,20,sí,no,1.0,194,194,sí,no habrá derecho a pensión de viudez si más de una persona acredita ante el iess su condición de conviviente
+LssPrestacionesYTransicion.lean,155,ley-seguridad-social,17,sí,no,1.0,194,194,sí,perderá el derecho a pensión de viudez quien contrajera segundas nupcias o entrare en nueva unión libre
+LssPrestacionesYTransicion.lean,170,ley-seguridad-social,8,sí,no,1.0,195,195,sí,hasta alcanzar los dieciocho 18 años de edad
+LssPrestacionesYTransicion.lean,171,ley-seguridad-social,20,sí,no,1.0,195,195,sí,el hijo o la hija de cualquier edad incapacitado para el trabajo y que haya vivido a cargo del causante
+LssPrestacionesYTransicion.lean,180,ley-seguridad-social,30,sí,no,1.0,196,196,sí,a falta de viuda o viudo conviviente con derecho e hijos tendrán derecho a montepío los padres del asegurado o jubilado
+LssPrestacionesYTransicion.lean,187,ley-seguridad-social,21,sí,no,1.0,198,198,sí,a falta de éstos podrá reclamar el subsidio la persona que demostrare ante el iess haber cancelado los costos del funera
+LssPrestacionesYTransicion.lean,195,ley-seguridad-social,38,sí,no,1.0,178 200,200,sí,habrá una mejora del cincuenta por ciento 50 sobre las remuneraciones imponibles que hubieren quedado registradas en el
+LssPrestacionesYTransicion.lean,207,ley-seguridad-social,31,sí,no,1.0,230,230,sí,podrá aplicarse la base de cálculo señalada en el artículo 239 sin tomar en cuenta el límite máximo imponible al régimen
+LssPrestacionesYTransicion.lean,213,ley-seguridad-social,28,sí,no,1.0,239,239,sí,para los afiliados comprendidos en este régimen de transición no regirá el límite del máximo imponible al régimen solida
+LssPrestacionesYTransicion.lean,224,ley-seguridad-social,20,sí,no,1.0,205,205,sí,tenga setenta 70 o más años de edad o cualquiera sea su edad esté incapacitado en forma absoluta y permanente
+LssPrestacionesYTransicion.lean,226,ley-seguridad-social,14,sí,no,1.0,205,205,sí,un ingreso total inferior al cincuenta por ciento 50 del salario mínimo de aportación
+LssPrestacionesYTransicion.lean,228,ley-seguridad-social,28,sí,no,1.0,205,205,sí,la diferencia entre el cincuenta por ciento 50 del salario mínimo de aportación al seguro universal obligatorio de sus a
+LssPrestacionesYTransicion.lean,252,ley-seguridad-social,9,sí,no,1.0,186 211,205 211,sí,incapacitado en forma absoluta y permanente para todo trabajo
+LssPrestacionesYTransicion.lean,253,ley-seguridad-social,18,sí,no,1.0,186 211,211,sí,a la edad de setenta 70 años no hubiere configurado causal ordinaria de vejez o por edad avanzada
+LssPrestacionesYTransicion.lean,261,ley-seguridad-social,16,sí,no,1.0,218,218,sí,igual al cuarenta y cinco por ciento 45 del promedio mensual de las remuneraciones imponibles actualizadas
+LssPrestacionesYTransicion.lean,277,ley-seguridad-social,19,sí,no,1.0,236,236,sí,en el mes de diciembre y la decimocuarta pensión en el mes de abril o septiembre según la región
+LssPrestacionesYTransicion.lean,285,ley-seguridad-social,34,sí,no,1.0,237,237,sí,el iess cubrirá el sesenta por ciento 60 de la pensión respectiva y el estado continuará financiando obligatoriamente el
 Organizacion.lean,21,ley-seguridad-social,11,sí,no,1.0,28,28,sí,el consejo directivo del iess estará integrado por tres miembros principales
 Organizacion.lean,25,ley-seguridad-social,16,sí,no,1.0,28,28,sí,deberá instalar sus sesiones con la presencia de al menos dos de sus tres vocales miembros
 Organizacion.lean,29,ley-seguridad-social,16,sí,no,1.0,28.3,28.3,sí,el quorum para la instalación de cada sesión estará conformado con mínimo 3 de sus miembros
-Organizacion.lean,54,ley-seguridad-social,20,sí,no,1.0,28 32,28,sí,el periodo de duración será de cuatro años y podrán reelegirse por una sola vez de forma consecutiva o no
-Organizacion.lean,56,ley-seguridad-social,20,sí,no,1.0,28 32,32,sí,designado por el consejo directivo para un período de cuatro 4 años y podrá ser reelegido por una sola vez
-Organizacion.lean,78,ley-seguridad-social,16,sí,no,1.0,29 37 42 44,29,sí,acreditar experiencia en el desempeño de ellas por un período no menor de diez 10 años
-Organizacion.lean,80,ley-seguridad-social,9,sí,no,1.0,29 37 42 44,37,sí,en los cinco 5 años anteriores a su nominación
-Organizacion.lean,81,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,42,sí,de reconocida solvencia y quince 15 años de experiencia profesional
-Organizacion.lean,82,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,44,sí,de reconocida solvencia y diez 10 años de experiencia profesional
-Organizacion.lean,101,ley-seguridad-social,12,sí,no,1.0,37,37,sí,nombrado por el director general para un período de cuatro 4 años
+Organizacion.lean,60,ley-seguridad-social,20,sí,no,1.0,28 32,28,sí,el periodo de duración será de cuatro años y podrán reelegirse por una sola vez de forma consecutiva o no
+Organizacion.lean,62,ley-seguridad-social,20,sí,no,1.0,28 32,32,sí,designado por el consejo directivo para un período de cuatro 4 años y podrá ser reelegido por una sola vez
+Organizacion.lean,84,ley-seguridad-social,16,sí,no,1.0,29 37 42 44,29,sí,acreditar experiencia en el desempeño de ellas por un período no menor de diez 10 años
+Organizacion.lean,86,ley-seguridad-social,9,sí,no,1.0,29 37 42 44,37,sí,en los cinco 5 años anteriores a su nominación
+Organizacion.lean,87,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,42,sí,de reconocida solvencia y quince 15 años de experiencia profesional
+Organizacion.lean,88,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,44,sí,de reconocida solvencia y diez 10 años de experiencia profesional
+Organizacion.lean,107,ley-seguridad-social,12,sí,no,1.0,37,37,sí,nombrado por el director general para un período de cuatro 4 años
 Recaudacion.lean,24,ley-seguridad-social,42,sí,no,1.0,73,73,sí,desde el primer día de labor y a remitir al iess el aviso de entrada dentro de los primeros quince 15 días con excepción
 Recaudacion.lean,37,ley-seguridad-social,42,sí,no,1.0,73,73,sí,el empleador dará aviso al iess de la modificación del sueldo o salario la enfermedad la separación del trabajador u otr
 Recaudacion.lean,43,ley-seguridad-social,32,sí,no,1.0,73,73,sí,pagar las aportaciones del seguro universal obligatorio de sus afiliados dentro del plazo de quince 15 días posteriores
@@ -1851,22 +1938,22 @@ AlcabalaYUtilidades.lean,39,cootad,40,sí,no,1.0,532,532,sí,si el contribuyente
 AlcabalaYUtilidades.lean,53,cootad,38,sí,no,1.0,532,532,sí,podrá pagarse provisionalmente el impuesto con base en el avalúo existente o del valor fijado en el contrato más un vein
 AlcabalaYUtilidades.lean,60,cootad,35,sí,no,1.0,532,532,sí,en las permutas cada uno de los contratantes pagará el impuesto sobre el valor de la propiedad que transfiera pero habrá
 AlcabalaYUtilidades.lean,66,cootad,24,sí,no,1.0,533,533,sí,en los casos de permuta se causará únicamente el setenta y cinco por ciento del impuesto total a cargo de uno de los con
-AlcabalaYUtilidades.lean,82,cootad,61,sí,no,1.0,533,533,sí,que se repitiese dentro de los tres años contados desde la fecha en que se efectuó el acto o contrato anteriormente suje
-AlcabalaYUtilidades.lean,117,cootad,48,sí,no,1.0,534,534,sí,que se efectuaren a las sociedades cooperativas cuando su capital no exceda de diez remuneraciones mensuales mínimas uni
-AlcabalaYUtilidades.lean,131,cootad,22,sí,no,1.0,536,536,sí,el monto del impuesto adicional no podrá exceder del cincuenta por ciento 50 de la tarifa básica que establece el artícu
-AlcabalaYUtilidades.lean,135,cootad,36,sí,no,1.0,536,536,sí,ni la suma de los adicionales excederá del ciento por ciento de esa tarifa básica en caso de que excediere se cobrará ún
-AlcabalaYUtilidades.lean,156,cootad,43,sí,no,1.0,530,530,sí,cuando un inmueble estuviere ubicado en la jurisdicción de dos o más municipios éstos cobrarán el impuesto en proporción
-AlcabalaYUtilidades.lean,168,cootad,19,sí,no,1.0,530,530,sí,el tesorero remitirá el impuesto total o su parte proporcional según el caso dentro de cuarenta y ocho horas
-AlcabalaYUtilidades.lean,172,cootad,19,sí,no,1.0,530,530,sí,en caso de no hacerlo incurrirá en la multa del tres por ciento mensual del impuesto que deba remitir
-AlcabalaYUtilidades.lean,181,cootad,20,sí,no,1.0,537 560,537,sí,serán sancionados con una multa igual al ciento por ciento del monto del tributo que se hubiere dejado de cobrar
-AlcabalaYUtilidades.lean,184,cootad,17,sí,no,1.0,537 560,560,sí,una multa igual al cien por ciento del monto del tributo que se hubiere dejado de cobrar
-AlcabalaYUtilidades.lean,188,cootad,36,sí,no,1.0,537 560,537,sí,aún cuando se efectúe la cabal recaudación del impuesto serán sancionados con una multa que fluctuará entre el 25 y el 1
-AlcabalaYUtilidades.lean,191,cootad,22,sí,no,1.0,537 560,560,sí,multa que fluctúe entre el veinticinco por ciento 25 y el ciento veinticinco por ciento 125 de la remuneración mensual m
-AlcabalaYUtilidades.lean,206,cootad,21,sí,no,1.0,557 559,557,sí,las municipalidades deducirán de las utilidades los valores pagados por concepto de contribuciones especiales de mejoras
-AlcabalaYUtilidades.lean,208,cootad,14,sí,no,1.0,557 559,559,sí,además de las deducciones que hayan de efectuarse por mejoras y costo de adquisición
-AlcabalaYUtilidades.lean,215,cootad,50,sí,no,1.0,559,559,sí,el cinco por ciento 5 de las utilidades líquidas por cada año que haya transcurrido a partir del momento de la adquisici
-AlcabalaYUtilidades.lean,219,cootad,12,sí,no,1.0,559,559,sí,la desvalorización de la moneda según informe al respecto del banco central
-AlcabalaYUtilidades.lean,225,cootad,29,sí,no,1.0,556,556,sí,se establece el impuesto del diez por ciento 10 sobre las utilidades y plusvalía que provengan de la transferencia de in
+AlcabalaYUtilidades.lean,93,cootad,61,sí,no,1.0,533,533,sí,que se repitiese dentro de los tres años contados desde la fecha en que se efectuó el acto o contrato anteriormente suje
+AlcabalaYUtilidades.lean,128,cootad,48,sí,no,1.0,534,534,sí,que se efectuaren a las sociedades cooperativas cuando su capital no exceda de diez remuneraciones mensuales mínimas uni
+AlcabalaYUtilidades.lean,142,cootad,22,sí,no,1.0,536,536,sí,el monto del impuesto adicional no podrá exceder del cincuenta por ciento 50 de la tarifa básica que establece el artícu
+AlcabalaYUtilidades.lean,146,cootad,36,sí,no,1.0,536,536,sí,ni la suma de los adicionales excederá del ciento por ciento de esa tarifa básica en caso de que excediere se cobrará ún
+AlcabalaYUtilidades.lean,167,cootad,43,sí,no,1.0,530,530,sí,cuando un inmueble estuviere ubicado en la jurisdicción de dos o más municipios éstos cobrarán el impuesto en proporción
+AlcabalaYUtilidades.lean,179,cootad,19,sí,no,1.0,530,530,sí,el tesorero remitirá el impuesto total o su parte proporcional según el caso dentro de cuarenta y ocho horas
+AlcabalaYUtilidades.lean,183,cootad,19,sí,no,1.0,530,530,sí,en caso de no hacerlo incurrirá en la multa del tres por ciento mensual del impuesto que deba remitir
+AlcabalaYUtilidades.lean,192,cootad,20,sí,no,1.0,537 560,537,sí,serán sancionados con una multa igual al ciento por ciento del monto del tributo que se hubiere dejado de cobrar
+AlcabalaYUtilidades.lean,195,cootad,17,sí,no,1.0,537 560,560,sí,una multa igual al cien por ciento del monto del tributo que se hubiere dejado de cobrar
+AlcabalaYUtilidades.lean,199,cootad,36,sí,no,1.0,537 560,537,sí,aún cuando se efectúe la cabal recaudación del impuesto serán sancionados con una multa que fluctuará entre el 25 y el 1
+AlcabalaYUtilidades.lean,202,cootad,22,sí,no,1.0,537 560,560,sí,multa que fluctúe entre el veinticinco por ciento 25 y el ciento veinticinco por ciento 125 de la remuneración mensual m
+AlcabalaYUtilidades.lean,217,cootad,21,sí,no,1.0,557 559,557,sí,las municipalidades deducirán de las utilidades los valores pagados por concepto de contribuciones especiales de mejoras
+AlcabalaYUtilidades.lean,219,cootad,14,sí,no,1.0,557 559,559,sí,además de las deducciones que hayan de efectuarse por mejoras y costo de adquisición
+AlcabalaYUtilidades.lean,226,cootad,50,sí,no,1.0,559,559,sí,el cinco por ciento 5 de las utilidades líquidas por cada año que haya transcurrido a partir del momento de la adquisici
+AlcabalaYUtilidades.lean,230,cootad,12,sí,no,1.0,559,559,sí,la desvalorización de la moneda según informe al respecto del banco central
+AlcabalaYUtilidades.lean,236,cootad,29,sí,no,1.0,556,556,sí,se establece el impuesto del diez por ciento 10 sobre las utilidades y plusvalía que provengan de la transferencia de in
 ContribucionMejoras.lean,33,cootad,29,sí,no,1.0,578,578,sí,la base de este tributo será el costo de la obra respectiva prorrateado entre las propiedades beneficiadas en la forma y
 ContribucionMejoras.lean,40,cootad,26,sí,no,1.0,576,576,sí,los propietarios solamente responderán hasta por el valor de la propiedad de acuerdo con el avalúo municipal actualizado
 ContribucionMejoras.lean,48,cootad,58,sí,no,1.0,579 580,579,sí,a el cuarenta por ciento 40 será prorrateado entre todas las propiedades sin excepción en proporción a las medidas de su
@@ -1880,6 +1967,92 @@ ContribucionMejoras.lean,126,cootad,28,sí,no,1.0,588,588,sí,costos de los estu
 ContribucionMejoras.lean,132,cootad,12,sí,no,1.0,588,588,sí,los costos de las obras cuyo reembolso se permite son los siguientes
 ContribucionMejoras.lean,146,cootad,26,sí,no,1.0,590,590,sí,en el caso de división de propiedades con débitos pendientes por contribución de mejoras los propietarios tendrán derech
 ContribucionMejoras.lean,153,cootad,38,sí,no,1.0,593,593,sí,el monto total de este tributo no podrá exceder del cincuenta por ciento 50 del mayor valor experimentado por el inmuebl
+CootadAutoridades.lean,25,cootad,25,sí,no,1.0,6,6,sí,en los casos en que por convenio deba recaudarlos los gobiernos autónomos tendrán derecho a beneficiarse hasta con un di
+CootadAutoridades.lean,36,cootad,23,sí,no,1.0,34 47,34,sí,remover con el voto conforme de las dos terceras partes de sus integrantes al gobernador o gobernadora regional y consej
+CootadAutoridades.lean,38,cootad,23,sí,no,1.0,34 47,47,sí,remover con el voto conforme de las dos terceras partes de sus integrantes al prefecto o prefecta o al viceprefecto o vi
+CootadAutoridades.lean,46,cootad,32,sí,no,1.0,67,67,sí,remover al presidente o presidenta o vocales del gobierno autónomo descentralizado parroquial rural que hubiere incurrid
+CootadAutoridades.lean,58,cootad,29,sí,no,1.0,34 47 67,34,sí,conceder licencias a los miembros del gobierno regional que acumulados no sobrepasen sesenta días en el caso de enfermed
+CootadAutoridades.lean,61,cootad,14,sí,no,1.0,34 47 67,47,sí,conceder licencias a los miembros del gobierno provincial que acumulados no sobrepasen sesenta días
+CootadAutoridades.lean,63,cootad,15,sí,no,1.0,34 47 67,67,sí,conceder licencias a los miembros del gobierno parroquial rural que acumulados no sobrepasen sesenta días
+CootadAutoridades.lean,76,cootad,21,sí,no,1.0,39 62 71 92,39,sí,subrogar al gobernador o gobernadora en caso de ausencia temporal mayor a tres días durante el tiempo que dure la misma
+CootadAutoridades.lean,78,cootad,22,sí,no,1.0,39 62 71 92,62,sí,subrogar al alcalde o alcaldesa en caso de ausencia temporal mayor a tres días y durante el tiempo que dure la misma
+CootadAutoridades.lean,80,cootad,14,sí,no,1.0,39 62 71 92,92,sí,subrogar al alcalde o alcaldesa metropolitano en caso de ausencia temporal mayor tres días
+CootadAutoridades.lean,81,cootad,29,sí,no,1.0,39 62 71 92,71,sí,en caso de ausencia temporal mayor a tres días o definitiva de la presidenta o del presidente de la junta parroquial rur
+CootadAutoridades.lean,90,cootad,13,sí,no,1.0,39 62 92,39 52 62 92,sí,la autoridad reemplazante recibirá la remuneración correspondiente a la primera autoridad del ejecutivo
+CootadAutoridades.lean,99,cootad,80,sí,no,1.0,45,45,sí,a en las provincias que tengan hasta cien mil habitantes del área rural el consejo provincial contará con tres president
+CootadAutoridades.lean,123,cootad,29,sí,no,1.0,46,46,sí,el consejo nacional electoral en un plazo máximo de diez días a partir de la posesión de los integrantes de las juntas p
+CootadAutoridades.lean,128,cootad,33,sí,no,1.0,46,46,sí,en ningún caso un mismo presidente o presidenta podrá integrar el consejo por dos ocasiones consecutivas con excepción d
+CootadAutoridades.lean,139,cootad,12,sí,no,1.0,61,61,sí,elegido por la mayoría absoluta del concejo municipal de entre sus miembros
+CootadAutoridades.lean,143,cootad,17,sí,no,1.0,61,61,sí,el o la concejal electa durará dos años en sus funciones y podrá ser reelegida o reelegido
+CootadAutoridades.lean,152,cootad,17,sí,no,1.0,94,94,sí,luego de una consulta aprobada por al menos las dos terceras partes de los votos válidos emitidos
+CootadBienes.lean,22,cootad,22,sí,no,1.0,423,423,sí,previa resolución del órgano de legislación del gobierno autónomo descentralizado con el voto favorable de las dos terce
+CootadBienes.lean,28,cootad,33,sí,no,1.0,436,436,sí,con el voto de los dos tercios de los integrantes para la autorización no se podrá contemplar un valor inferior al de la
+CootadBienes.lean,41,cootad,28,sí,no,1.0,424,424,sí,se entregará como mínimo el quince por ciento 15 calculado del área útil urbanizable del terreno o predio a urbanizar en
+CootadBienes.lean,43,cootad,15,sí,no,1.0,424,424,sí,destinando exclusivamente para áreas verdes al menos el cincuenta por ciento de la superficie entregada
+CootadBienes.lean,44,cootad,26,sí,no,1.0,424,424,sí,la entrega de áreas verdes comunitarias y de vías no excederá del treinta y cinco por ciento 35 del área útil urbanizabl
+CootadBienes.lean,58,cootad,56,sí,no,1.0,424,424,sí,en el caso de predios con una superficie inferior a tres mil metros cuadrados la municipalidad o distrito metropolitano
+CootadBienes.lean,72,cootad,24,sí,no,1.0,434,434,sí,el pago de una tasa o prestación patrimonial equivalente al menos al cincuenta por ciento 50 de las utilidades líquidas
+CootadBienes.lean,80,cootad,28,sí,no,1.0,443,443,sí,la venta de los bienes muebles se hará a través del portal de compras públicas cuando el precio base de remate sea igual
+CootadBienes.lean,82,cootad,12,sí,no,1.0,443,443,sí,cuando el valor no supere la base señalada se rematarán al martillo
+CootadBienes.lean,94,cootad,16,sí,no,1.0,452,452,sí,mediante títulos de crédito negociables con vencimientos semestrales con un plazo no mayor a veinticinco años
+CootadBienes.lean,97,cootad,20,sí,no,1.0,452,452,sí,del valor a pagar se descontarán los impuestos tasas y contribuciones que el titular esté adeudando por el inmueble expr
+CootadBienes.lean,114,cootad,34,sí,no,1.0,460,460,sí,los contratos de arrendamiento de locales en los que la cuantía anual de la pensión sea menor de la base para el procedi
+CootadBienes.lean,120,cootad,20,sí,no,1.0,460,460,sí,si en el plazo de tres años no se hubiese dado el uso correspondiente se procederá a su inmediata reversión
+CootadBienes.lean,126,cootad,21,sí,no,1.0,461,461,sí,todo pago se imputará en primer término a las costas en segundo lugar a los intereses y en último al capital
+CootadCompetenciasFinanzas.lean,26,cootad,17,sí,no,1.0,118,118,sí,a un delegado o delegada permanente del presidente de la república quien lo presidirá con voto dirimente
+CootadCompetenciasFinanzas.lean,32,cootad,19,sí,no,1.0,118,118,sí,el quórum de las sesiones del consejo nacional de competencias se conformará con la mayoría absoluta de sus miembros
+CootadCompetenciasFinanzas.lean,40,cootad,19,sí,no,1.0,121 253,121,sí,las resoluciones del consejo nacional de competencias serán debidamente motivadas y adoptadas por la mayoría absoluta de
+CootadCompetenciasFinanzas.lean,42,cootad,9,sí,no,1.0,121 253,121,sí,en caso de empate el presidente tendrá voto dirimente
+CootadCompetenciasFinanzas.lean,60,cootad,16,sí,no,1.0,123,123,sí,integrada en partes iguales por representantes técnicos del gobierno central y de los gobiernos autónomos descentralizad
+CootadCompetenciasFinanzas.lean,63,cootad,7,sí,no,1.0,123,123,sí,tres representantes con capacidad de decisión institucional
+CootadCompetenciasFinanzas.lean,73,cootad,20,sí,no,1.0,139,139,sí,es obligación de dichos gobiernos actualizar cada dos años los catastros y la valoración de la propiedad urbana y rural
+CootadCompetenciasFinanzas.lean,81,cootad,35,sí,no,1.0,154,154,sí,en el plazo máximo de tres meses contados desde la publicación en el registro oficial de la resolución los ministerios c
+CootadCompetenciasFinanzas.lean,90,cootad,59,sí,no,1.0,157,157,sí,exclusivamente en los siguientes casos a por omisión del ejercicio de una o más competencias o la prestación de uno o má
+CootadCompetenciasFinanzas.lean,104,cootad,26,sí,no,1.0,157,157,sí,en casos de emergencia declarada un nivel de gobierno podrá asumir subsidiariamente las competencias de otro sin necesid
+CootadCompetenciasFinanzas.lean,118,cootad,14,sí,no,1.0,168,168,sí,los ejecutivos de los gobiernos autónomos descentralizados remitirán trimestralmente la información financiera y presupu
+CootadCompetenciasFinanzas.lean,119,cootad,26,sí,no,1.0,168,168,sí,en el caso de incumplimiento deliberado de esta obligación será sancionado con el veinticinco por ciento 25 de la remune
+CootadCompetenciasFinanzas.lean,132,cootad,32,sí,no,1.0,169,169,sí,la previsión del impacto presupuestario y financiero de las medidas de compensación no será menor a la respectiva dismin
+CootadCompetenciasFinanzas.lean,145,cootad,38,sí,no,1.0,176,176,sí,el gobierno central tendrá noventa días de plazo para otorgar las garantías para la obtención de créditos contraídos por
+CootadCompetenciasFinanzas.lean,153,cootad,14,sí,no,1.0,180,180,sí,serán beneficiarios de una milésima por ciento 0 001 adicional al impuesto de alcabalas
+CootadCompetenciasFinanzas.lean,162,cootad,24,sí,no,1.0,182,182,sí,el propietario no responderá por concepto de contribución especial de mejoras sino hasta el valor de su propiedad establ
+CootadCompetenciasFinanzas.lean,172,cootad,20,sí,no,1.0,182,182,sí,serán recaudadas por el gobierno autónomo descentralizado provincial hasta en diez anualidades contadas desde la termina
+CootadCompetenciasFinanzas.lean,180,cootad,35,sí,no,1.0,186,186,sí,cuyo cincuenta por ciento 50 se reinvertirá equitativamente entre todas las parroquias rurales de la respectiva circunsc
+CootadGestionTesoreria.lean,19,cootad,32,sí,no,1.0,282,282,sí,en las empresas de economía mixta en que participan los gobiernos autónomos descentralizados deberá el sector público po
+CootadGestionTesoreria.lean,36,cootad,16,sí,no,1.0,287,287,sí,1 la resolución de cada uno de los órganos legislativos de los gobiernos autónomos descentralizados integrantes
+CootadGestionTesoreria.lean,38,cootad,7,sí,no,1.0,287,287,sí,2 la suscripción del convenio de mancomunidad
+CootadGestionTesoreria.lean,38,cootad,19,sí,no,1.0,287,287,sí,3 la publicación del convenio y de las resoluciones habilitantes de cada gobierno autónomo descentralizado en el registr
+CootadGestionTesoreria.lean,40,cootad,15,sí,no,1.0,287,287,sí,4 la inscripción de la conformación de la mancomunidad en el consejo nacional de competencias
+CootadGestionTesoreria.lean,54,cootad,31,sí,no,1.0,288,288,sí,la reforma al convenio de una mancomunidad deberá realizarse cumpliendo el mismo procedimiento y requisitos que los exig
+CootadGestionTesoreria.lean,70,cootad,30,sí,no,1.0,313,313,sí,serán financiadas por el aporte de sus miembros en el cinco por mil de las transferencias que reciban de los ingresos pe
+CootadGestionTesoreria.lean,75,cootad,50,sí,no,1.0,313,313,sí,para el caso de la entidad asociativa de los gobiernos autónomos descentralizados parroquiales rurales el aporte será de
+CootadGestionTesoreria.lean,92,cootad,15,sí,no,1.0,313,313,sí,las entidades rendirán cuentas semestralmente ante sus socios del uso de los recursos que reciban
+CootadGestionTesoreria.lean,99,cootad,13,sí,no,1.0,345,345,sí,deberá observarla dentro del plazo de veinticuatro horas ante la máxima autoridad financiera
+CootadGestionTesoreria.lean,103,cootad,12,sí,no,1.0,347,347,sí,se prohíbe a los gobiernos autónomos descentralizados dar en préstamo sus fondos
+CootadGestionTesoreria.lean,104,cootad,12,sí,no,1.0,347,347,sí,serán sancionados con una multa igual al doble del monto del préstamo
+CootadGestionTesoreria.lean,112,cootad,14,sí,no,1.0,348 349,348,sí,los fondos de los gobiernos autónomos descentralizados serán depositados diariamente en la subcuenta propia
+CootadGestionTesoreria.lean,113,cootad,9,sí,no,1.0,348 349,349,sí,el tesorero depositará diariamente los fondos correspondientes a terceros
+CootadGestionTesoreria.lean,114,cootad,22,sí,no,1.0,348 349,349,sí,en los lugares en que no existieren sucursales o agencias de los prenombrados bancos se transferirán vía electrónica los
+CootadSuelo.lean,22,cootad,21,sí,no,1.0,475,475,sí,el concejo podrá acordar la suspensión hasta por un año del otorgamiento de autorizaciones de fraccionamiento de terreno
+CootadSuelo.lean,27,cootad,33,sí,no,1.0,476,476,sí,la municipalidad podrá sancionar con una multa equivalente al avalúo del terreno a los responsables excepto cuando el co
+CootadSuelo.lean,36,cootad,35,sí,no,1.0,479,479,sí,en el término de sesenta días contados desde la entrega de tales documentos lo hará la municipalidad el costo más un rec
+CootadSuelo.lean,48,cootad,25,sí,no,1.0,481.1,481.1,sí,los excedentes que no superen el error técnico de medición se rectificarán y regularizarán a favor del propietario del l
+CootadSuelo.lean,50,cootad,32,sí,no,1.0,481.1,481.1,sí,si el excedente supera el error técnico de medición previsto en la respectiva ordenanza del gobierno autónomo descentral
+CootadSuelo.lean,65,cootad,16,sí,no,1.0,482,482,sí,el respectivo título de crédito por un valor igual al de la base de la subasta
+CootadSuelo.lean,66,cootad,12,sí,no,1.0,482,482,sí,para tal pago la municipalidad podrá otorgar plazos de hasta cinco años
+CootadSuelo.lean,74,cootad,22,sí,no,1.0,486,486,sí,podrán presentar observaciones en el término de tres días contados a partir del siguiente día de la notificación del inf
+CootadSuelo.lean,80,cootad,33,sí,no,1.0,486,486,sí,la acción prevista en este literal prescribirá en el plazo de diez años contados desde la fecha de inscripción de la res
+CootadSuelo.lean,87,cootad,21,sí,no,1.0,488,488,sí,siempre que dicha servidumbre no implique la ocupación gratuita de más del diez por ciento de la superficie del predio a
+CootadSuelo.lean,98,cootad,6,sí,no,1.0,594,594,sí,a predios ubicados en zonas urbanas
+CootadSuelo.lean,98,cootad,12,sí,no,1.0,594,594,sí,que hayan permanecido sin edificar y en poder de una misma persona
+CootadSuelo.lean,99,cootad,25,sí,no,1.0,594,594,sí,por un período de cinco años o más y cuyo propietario no proceda a construir en un plazo de tres años después de ser not
+CootadSuelo.lean,101,cootad,48,sí,no,1.0,594,594,sí,b predios dentro de los límites urbanos o de las áreas de expansión de diez mil metros cuadrados o más de superficie cuy
+CootadSuelo.lean,105,cootad,34,sí,no,1.0,594,594,sí,c las edificaciones deterioradas que no estén calificadas como patrimonio cultural si no fueren reconstruidas o nuevamen
+CootadSuelo.lean,127,cootad,24,sí,no,1.0,452 596,596,sí,el pago del justo precio del inmueble se efectuará mediante títulos de crédito con vencimientos semestrales a un plazo n
+CootadSuelo.lean,135,cootad,16,sí,no,1.0,596,596,sí,se deberá deducir los créditos a favor de la municipalidad por conceptos tributarios y no tributarios
+CootadSuelo.lean,136,cootad,27,sí,no,1.0,596,596,sí,previo al pago del justo precio el gobierno autónomo descentralizado deducirá los pagos totales o parciales que los pose
+CootadSuelo.lean,139,cootad,26,sí,no,1.0,596,596,sí,si quien alega ser el propietario del inmueble que pretende regularizarse lo hubiere lotizado contraviniendo disposicion
+CootadSuelo.lean,148,cootad,43,sí,no,1.0,596,596,sí,los lotes adjudicados quedarán constituidos en patrimonio familiar y no podrán ser enajenados durante un plazo de diez a
+CootadSuelo.lean,157,cootad,20,sí,no,1.0,598,598,sí,los consejos cantonales para la protección de derechos se constituirán con la participación paritaria de representantes
 CreacionCircunscripciones.lean,25,cootad,45,sí,no,1.0,15,15,sí,dos o más provincias con continuidad territorial superficie regional mayor a veinte mil kilómetros cuadrados y un número
 CreacionCircunscripciones.lean,28,cootad,19,sí,no,1.0,15,15,sí,que el territorio de la región a conformarse no supere el veinte por ciento del total del territorio nacional
 CreacionCircunscripciones.lean,51,cootad,26,sí,no,1.0,16,16,sí,se iniciará con las resoluciones adoptadas por los consejos provinciales respectivos con el voto favorable de las dos te
@@ -2249,9 +2422,9 @@ RegimenDisciplinario.lean,249,losep,20,sí,no,1.0,80,80,sí,la servidora o servi
 RegimenDisciplinario.lean,251,losep,23,sí,no,1.0,80,80,sí,será nuevamente evaluado en el plazo de tres meses y si nuevamente mereciere la calificación de regular dará lugar a que
 RegimenDisciplinario.lean,254,losep,8,sí,no,1.0,80,80,sí,será considerado para los ascensos promociones o reconocimientos
 RegimenDisciplinario.lean,262,losep,28,sí,no,1.0,77,77,sí,las evaluaciones a las y los servidores públicos se realizarán una vez al año a excepción de las y los servidores que hu
-RegimenDisciplinario.lean,282,losep,13,sí,no,1.0,90,90,sí,en el término de noventa días contados desde la notificación del acto administrativo
-RegimenDisciplinario.lean,287,losep,25,sí,no,1.0,91,91,sí,caducarán en el término de noventa días contados desde la fecha en que pudieron hacerse efectivos salvo que tuvieren otr
-RegimenDisciplinario.lean,294,losep,51,sí,no,1.0,92,92,sí,igualmente prescribirán en el término de noventa días las acciones de la autoridad para imponer las sanciones disciplina
+RegimenDisciplinario.lean,301,losep,13,sí,no,1.0,90,90,sí,en el término de noventa días contados desde la notificación del acto administrativo
+RegimenDisciplinario.lean,306,losep,25,sí,no,1.0,91,91,sí,caducarán en el término de noventa días contados desde la fecha en que pudieron hacerse efectivos salvo que tuvieren otr
+RegimenDisciplinario.lean,313,losep,51,sí,no,1.0,92,92,sí,igualmente prescribirán en el término de noventa días las acciones de la autoridad para imponer las sanciones disciplina
 RemuneracionUnificada.lean,28,losep,33,sí,no,1.0,innumerado-tras-4.1-2,innumerado-tras-4.1-2,sí,en caso de duda sobre el alcance de las disposiciones de esta ley las y los funcionarios judiciales y administrativos la
 RemuneracionUnificada.lean,62,losep,16,sí,no,1.0,96,96,sí,en esta remuneración mensual unificada no se sumarán aquellos ingresos que correspondan a los siguientes conceptos
 RemuneracionUnificada.lean,69,losep,12,sí,no,1.0,96,96,sí,resulta de dividir para doce la suma de todos los ingresos anuales
@@ -2640,18 +2813,71 @@ CompaniasSociosYCapital.lean,282,ley-companias,12,sí,no,1.0,innumerado-tras-317
 Apremios.lean,21,cogep,20,sí,sí,1.0,127,127,sí,la o el juzgador en el término de cuarenta y ocho horas convocará audiencia en la que resolverá dicha solicitud
 Apremios.lean,25,cogep,8,sí,sí,1.0,130,130,sí,podrá impugnarse en el término de tres días
 Apremios.lean,28,cogep,42,sí,sí,1.0,133,133,sí,las providencias preventivas si no se propone la demanda en lo principal caducarán en el término de quince días de orden
-Apremios.lean,49,cogep,18,sí,sí,1.0,135 137,135,sí,la o el juzgador puede ordenar la aplicación de un apremio personal cuando la ley expresamente lo autorice
-Apremios.lean,62,cogep,61,sí,no,1.0,137,137,sí,en caso de que el alimentante incumpla el pago de dos o más pensiones alimenticias sean o no sucesivas la o el juzgador
-Apremios.lean,75,cogep,38,sí,no,1.0,137,137,sí,no cabe apremio personal en contra de las o los obligados subsidiarios ni garantes o en contra de personas discapacitada
-Apremios.lean,82,cogep,12,sí,no,1.0,137,137,sí,la o el juzgador dispondrá el apremio total hasta por treinta días
-Apremios.lean,82,cogep,22,sí,no,1.0,137,137,sí,en caso de reincidencia el apremio personal total se extenderá por sesenta días más y hasta un máximo de ciento ochenta
-Apremios.lean,102,cogep,58,sí,no,1.0,137,137,sí,el apremio personal parcial consistirá en la privación de la libertad entre las veintidós horas de cada día hasta las se
-Apremios.lean,140,cogep,19,sí,no,1.0,137,137,sí,si el alimentante no compareciere a la audiencia la o el juzgador aplicará el régimen de apremio personal total
-Apremios.lean,141,cogep,14,sí,no,1.0,137,137,sí,en caso de incumplimiento del compromiso de pago el juzgador dispondrá el apremio parcial
-Apremios.lean,142,cogep,24,sí,no,1.0,137,137,sí,en los casos de reincidencia en el incumplimiento del pago o incumplimiento del apremio personal parcial la o el juzgado
-Apremios.lean,156,cogep,33,sí,sí,1.0,139,139,sí,transcurra el término de treinta días desde la fecha en que se emitió la providencia y no se haya hecho efectiva dejando
-Apremios.lean,164,cogep,19,sí,sí,1.0,138,138,sí,podrán cesar si la o el obligado rinde garantía real o personal estimada suficiente por la o el juzgador
-Apremios.lean,165,cogep,17,sí,sí,1.0,138,138,sí,los demás apremios e inhabilidades sólo cesarán con la totalidad del pago adeudado y sus respectivos intereses
+Apremios.lean,39,cogep,10,sí,sí,1.0,133,133,sí,de ordenadas o de que se hizo exigible la obligación
+Apremios.lean,67,cogep,18,sí,sí,1.0,135 137,135,sí,la o el juzgador puede ordenar la aplicación de un apremio personal cuando la ley expresamente lo autorice
+Apremios.lean,80,cogep,61,sí,no,1.0,137,137,sí,en caso de que el alimentante incumpla el pago de dos o más pensiones alimenticias sean o no sucesivas la o el juzgador
+Apremios.lean,93,cogep,38,sí,no,1.0,137,137,sí,no cabe apremio personal en contra de las o los obligados subsidiarios ni garantes o en contra de personas discapacitada
+Apremios.lean,100,cogep,12,sí,no,1.0,137,137,sí,la o el juzgador dispondrá el apremio total hasta por treinta días
+Apremios.lean,100,cogep,22,sí,no,1.0,137,137,sí,en caso de reincidencia el apremio personal total se extenderá por sesenta días más y hasta un máximo de ciento ochenta
+Apremios.lean,120,cogep,58,sí,no,1.0,137,137,sí,el apremio personal parcial consistirá en la privación de la libertad entre las veintidós horas de cada día hasta las se
+Apremios.lean,158,cogep,19,sí,no,1.0,137,137,sí,si el alimentante no compareciere a la audiencia la o el juzgador aplicará el régimen de apremio personal total
+Apremios.lean,159,cogep,14,sí,no,1.0,137,137,sí,en caso de incumplimiento del compromiso de pago el juzgador dispondrá el apremio parcial
+Apremios.lean,160,cogep,24,sí,no,1.0,137,137,sí,en los casos de reincidencia en el incumplimiento del pago o incumplimiento del apremio personal parcial la o el juzgado
+Apremios.lean,174,cogep,33,sí,sí,1.0,139,139,sí,transcurra el término de treinta días desde la fecha en que se emitió la providencia y no se haya hecho efectiva dejando
+Apremios.lean,182,cogep,19,sí,sí,1.0,138,138,sí,podrán cesar si la o el obligado rinde garantía real o personal estimada suficiente por la o el juzgador
+Apremios.lean,183,cogep,17,sí,sí,1.0,138,138,sí,los demás apremios e inhabilidades sólo cesarán con la totalidad del pago adeudado y sus respectivos intereses
+COGEPCitacionPruebaYEjecucion.lean,23,cogep,24,sí,sí,1.0,14,14,sí,la o el juzgador requerido contestará cediendo o contradiciendo en forma motivada en el término de tres días contados de
+COGEPCitacionPruebaYEjecucion.lean,27,cogep,16,sí,sí,1.0,14,14,sí,la resolución del conflicto de competencia en ningún caso deberá superar el término de diez días
+COGEPCitacionPruebaYEjecucion.lean,31,cogep,15,sí,no,1.0,14,14,sí,para que en el término de hasta tres días la entidad notificada presente sus argumentos
+COGEPCitacionPruebaYEjecucion.lean,32,cogep,18,sí,no,1.0,14,14,sí,resolverá en mérito de los autos en hasta diez días de recibidos los argumentos de la entidad notificada
+COGEPCitacionPruebaYEjecucion.lean,52,cogep,16,sí,no,1.0,55,55,sí,se le citará por medio de tres boletas que se entregarán en días distintos y seguidos
+COGEPCitacionPruebaYEjecucion.lean,53,cogep,21,sí,no,1.0,55,55,sí,la citación telemática se realizará con el envío de tres boletas de citación al demandado en tres días distintos y segui
+COGEPCitacionPruebaYEjecucion.lean,68,cogep,29,sí,sí,1.0,56,56,sí,mensajes que se transmitirán en tres fechas distintas por lo menos tres veces al día en una radiodifusora de la localida
+COGEPCitacionPruebaYEjecucion.lean,81,cogep,8,sí,sí,1.0,56,56,sí,publicaciones que se realizarán en tres fechas distintas
+COGEPCitacionPruebaYEjecucion.lean,85,cogep,19,sí,sí,1.0,56,56,sí,transcurridos veinte días desde la última publicación o transmisión del mensaje radial comenzará el término para contest
+COGEPCitacionPruebaYEjecucion.lean,99,cogep,12,sí,sí,1.0,59,59,sí,a tres miembros de la comunidad que sean reconocidos como sus dirigentes
+COGEPCitacionPruebaYEjecucion.lean,100,cogep,9,sí,sí,1.0,59,59,sí,se entregará copias en el idioma de la comunidad
+COGEPCitacionPruebaYEjecucion.lean,110,cogep,26,sí,sí,1.0,96,96,sí,la orden de expropiación total en el caso de que quede para el dueño una parte inferior al 15 de la propiedad por extens
+COGEPCitacionPruebaYEjecucion.lean,120,cogep,38,sí,sí,1.0,96,96,sí,si se trata de la expropiación total del predio y el precio es inferior al monto de lo adeudado se ordenará pagar todo e
+COGEPCitacionPruebaYEjecucion.lean,135,cogep,15,sí,sí,1.0,105,105,sí,tendrá el término de cinco días para presentar y probar su oposición a la homologación
+COGEPCitacionPruebaYEjecucion.lean,139,cogep,19,sí,sí,1.0,105,105,sí,la o el juzgador resolverá en el término de treinta días contados desde la fecha en que se citó
+COGEPCitacionPruebaYEjecucion.lean,143,cogep,19,sí,sí,1.0,105,105,sí,la audiencia deberá ser convocada dentro del término máximo de veinte días contados desde que se presentó la oposición
+COGEPCitacionPruebaYEjecucion.lean,155,cogep,16,sí,sí,1.0,191,191,sí,la o el testigo será notificado mediante boleta con tres días de anticipación a la diligencia
+COGEPCitacionPruebaYEjecucion.lean,168,cogep,16,sí,sí,1.0,196,196,sí,advirtiendo que en caso de no hacerlo en el término de treinta días estos serán destruidos
+COGEPCitacionPruebaYEjecucion.lean,173,cogep,36,sí,no,1.0,204,204,sí,quince días antes de la audiencia de juicio en los procedimientos ordinarios y diez días antes de la audiencia única en
+COGEPCitacionPruebaYEjecucion.lean,184,cogep,33,sí,sí,1.0,225,225,sí,el informe pericial será notificado a las partes con el término de por lo menos diez días antes de la audiencia término
+COGEPCitacionPruebaYEjecucion.lean,195,cogep,11,sí,sí,1.0,273,273,sí,dispondrá remitir el proceso dentro del término máximo de treinta días
+COGEPCitacionPruebaYEjecucion.lean,199,cogep,27,sí,no,1.0,283,283,sí,si se admite el recurso de hecho deberá tramitarse la apelación y se dará traslado a la otra parte en el término previst
+COGEPCitacionPruebaYEjecucion.lean,232,cogep,26,sí,sí,1.0,306 320,306,sí,el término para proponer la demanda será de noventa días contados a partir del día siguiente a la fecha en que se notifi
+COGEPCitacionPruebaYEjecucion.lean,233,cogep,23,sí,sí,1.0,306 320,306,sí,el plazo para proponer la demanda será de tres años a partir del día siguiente a la fecha de expedición del acto impugna
+COGEPCitacionPruebaYEjecucion.lean,235,cogep,11,sí,sí,1.0,306 320,306,sí,se podrá proponer la demanda dentro del plazo de cinco años
+COGEPCitacionPruebaYEjecucion.lean,236,cogep,12,sí,sí,1.0,306 320,306,sí,la acción de lesividad podrá interponerse en el término de noventa días
+COGEPCitacionPruebaYEjecucion.lean,236,cogep,22,sí,no,1.0,306 320,306,sí,el término para demandar será de sesenta días a partir del día siguiente al que se notificó con el acto administrativo t
+COGEPCitacionPruebaYEjecucion.lean,238,cogep,18,sí,sí,1.0,306 320,306,sí,se propondrán en el plazo de tres años desde que se produjo el pago o desde la determinación
+COGEPCitacionPruebaYEjecucion.lean,273,cogep,32,sí,no,1.0,317,317,sí,para que el trámite de las excepciones suspenda la ejecución coactiva será necesaria la consignación del diez por ciento
+COGEPCitacionPruebaYEjecucion.lean,282,cogep,21,sí,sí,1.0,317,317,sí,se suspendieren por treinta días o el actor no presenta ningún escrito o petición durante ese término antes de la senten
+COGEPCitacionPruebaYEjecucion.lean,283,cogep,6,sí,sí,1.0,317,317,sí,a favor de la institución acreedora
+COGEPCitacionPruebaYEjecucion.lean,287,cogep,19,sí,sí,1.0,324,324,sí,para que se haga efectiva la suspensión el tribunal ordenará al actor rendir caución del 10 de la obligación
+COGEPCitacionPruebaYEjecucion.lean,292,cogep,12,sí,sí,1.0,324,324,sí,dispondrá que se rinda la caución en el término de veinticinco días
+COGEPCitacionPruebaYEjecucion.lean,308,cogep,33,sí,sí,1.0,332,332,sí,la o el juzgador en todos los casos deberá señalar la pensión provisional de alimentos a favor de las hijas e hijos meno
+COGEPCitacionPruebaYEjecucion.lean,320,cogep,29,sí,sí,1.0,371,371,sí,previamente la o el actor tendrá el término de cinco días para presentar los comprobantes de respaldo de gastos conforme
+COGEPCitacionPruebaYEjecucion.lean,324,cogep,27,sí,sí,1.0,383,383,sí,las cuentas podrán ser impugnadas por las o los interesados dentro del término de diez días desde la fecha en que hayan
+COGEPCitacionPruebaYEjecucion.lean,334,cogep,23,sí,no,1.0,55.1,55.1,sí,la citación se realizará conforme las reglas de la citación telemática previstas a continuación del numeral 3 del tercer
+COGEPCitacionPruebaYEjecucion.lean,339,cogep,46,sí,no,1.0,68.1,68.1,sí,a los herederos conocidos se les notificará en persona o por una sola boleta a los herederos desconocidos o de quienes n
+COGEPCitacionPruebaYEjecucion.lean,350,cogep,20,sí,sí,1.0,117,117,sí,deberán ser presentados físicamente en la unidad judicial a más tardar el día siguiente del envío de la petición electró
+COGEPCitacionPruebaYEjecucion.lean,370,cogep,19,sí,sí,1.0,175,175,sí,pueda acarrearle responsabilidad penal personal a su cónyuge o conviviente en unión de hecho o a sus familiares comprend
+COGEPCitacionPruebaYEjecucion.lean,372,cogep,10,sí,sí,1.0,175,22 175,sí,dentro del cuarto grado de consanguinidad o segundo de afinidad
+COGEPCitacionPruebaYEjecucion.lean,389,cogep,21,sí,sí,1.0,343,343,sí,con asistencia de las personas que los representen de la o del secretario del juzgado de dos testigos y del perito
+COGEPCitacionPruebaYEjecucion.lean,395,cogep,23,sí,sí,1.0,344,344,sí,exigirá un apunte privado con las firmas del representante legal y de tres de los parientes más cercanos que sean mayore
+COGEPCitacionPruebaYEjecucion.lean,406,cogep,19,sí,no,1.0,380,380,sí,si el copartícipe rehusa del depósito dentro del tercer día de notificado se notificará a otro de los copartícipes
+COGEPCitacionPruebaYEjecucion.lean,410,cogep,18,sí,sí,1.0,380,380,sí,el otro cónyuge si es mayor de edad se considerará depositario de dicha cuota y tendrá su administración
+COGEPCitacionPruebaYEjecucion.lean,425,cogep,43,sí,sí,1.0,385,385,sí,si un bien raíz es embargado por una o un acreedor no hipotecario y luego ocurre que una o un acreedor hipotecario obtie
+COGEPCitacionPruebaYEjecucion.lean,427,cogep,26,sí,sí,1.0,385,385,sí,lo mismo ocurrirá si el primer embargo se ha obtenido por una o un acreedor hipotecario y el segundo se pide por otro co
+COGEPCitacionPruebaYEjecucion.lean,452,cogep,23,sí,sí,1.0,386,386,sí,excepto el de alimentos legales se cancelará el embargo anterior y se efectuará el ordenado en el acta o en el fallo lab
+COGEPCitacionPruebaYEjecucion.lean,460,cogep,24,sí,sí,1.0,392,392,sí,en todo caso la o el acreedor que ha vencido no podrá oponerse si el precio ofrecido es mayor al monto de la obligación
+COGEPCitacionPruebaYEjecucion.lean,468,cogep,15,sí,sí,1.0,406,406,sí,si se verifica en día distinto del que sea señalado por la o el juzgador
+COGEPCitacionPruebaYEjecucion.lean,469,cogep,16,sí,sí,1.0,406,406,sí,si no se ha publicitado el remate en la forma ordenada por la o el juzgador
+COGEPCitacionPruebaYEjecucion.lean,476,cogep,12,sí,sí,1.0,434,434,sí,una vez notificado su nombramiento tendrá veinticuatro horas para aceptarlo o excusarse
 Concursal.lean,21,cogep,12,sí,sí,1.0,415 419,415,sí,solventar sus acreencias en un plazo razonable no mayor a tres años
 Concursal.lean,22,cogep,13,sí,sí,1.0,415 419,419,sí,el tiempo de espera que solicita que no podrá exceder de tres años
 Concursal.lean,31,cogep,14,sí,sí,1.0,420,420,sí,dentro del término máximo de diez días desde la fecha de nombramiento y posesión
@@ -2885,6 +3111,84 @@ Candidaturas.lean,247,codigo-democracia,13,sí,no,1.0,105,105,sí,se subsanen en
 Candidaturas.lean,266,codigo-democracia,9,sí,no,1.0,107,107,sí,dentro de las veinticuatro horas posteriores a la calificación
 Candidaturas.lean,272,codigo-democracia,32,sí,no,1.0,108,108,sí,ninguna persona podrá ser candidato o candidata para más de una dignidad de elección popular y si de hecho esto se produ
 Candidaturas.lean,286,codigo-democracia,18,sí,no,1.0,112,112,sí,serán utilizadas las papeletas ya impresas computándose para el nuevo candidato los votos emitidos para el inscrito ante
+CdFinanciamientoYContencioso.lean,19,codigo-democracia,32,sí,no,1.0,72 269,72,sí,excepto en los casos previstos en los numerales 12 13 y 15 del artículo 269 de la presente ley y el recurso excepcional
+CdFinanciamientoYContencioso.lean,37,codigo-democracia,17,sí,no,1.0,202.2,202.2,sí,en las elecciones presidenciales el consejo nacional electoral realizará un debate obligatorio en primera y segunda vuel
+CdFinanciamientoYContencioso.lean,39,codigo-democracia,14,sí,no,1.0,202.2,202.2,sí,organizará debates obligatorios en aquellas jurisdicciones que cuenten con más de cien mil electores
+CdFinanciamientoYContencioso.lean,68,codigo-democracia,17,sí,no,1.0,219,219,sí,que mantengan litigios judiciales directos o indirectos con el estado por contratos de obras o servicios públicos
+CdFinanciamientoYContencioso.lean,69,codigo-democracia,20,sí,no,1.0,219,219,sí,las personas jurídicas de derecho privado con capitales nacionales extranjeros o mixtos no podrán brindar aportes a las
+CdFinanciamientoYContencioso.lean,76,codigo-democracia,5,sí,no,1.0,360,360,sí,congregaciones religiosas de cualquier denominación
+CdFinanciamientoYContencioso.lean,77,codigo-democracia,20,sí,no,1.0,360,360,sí,adicionalmente se aplicarán las prohibiciones establecidas para receptar aportes para el desarrollo de campañas electora
+CdFinanciamientoYContencioso.lean,89,codigo-democracia,28,sí,no,1.0,360,360,sí,se prohíbe a las organizaciones políticas recibir dinero en calidad de préstamos de personas naturales o jurídicas nacio
+CdFinanciamientoYContencioso.lean,96,codigo-democracia,21,sí,no,1.0,225,225,sí,todos los pagos o egresos superiores a cien dólares deberán hacerse mediante transferencias bancarias o cheques girados
+CdFinanciamientoYContencioso.lean,98,codigo-democracia,10,sí,no,1.0,225,225,sí,los egresos de hasta cien dólares podrán realizarse en efectivo
+CdFinanciamientoYContencioso.lean,102,codigo-democracia,20,sí,no,1.0,225,225,sí,se cancelarán dentro de un plazo perentorio de treinta días posteriores a la fecha de culminación de la campaña electora
+CdFinanciamientoYContencioso.lean,109,codigo-democracia,10,sí,no,1.0,237,237,sí,tendrán un plazo máximo de treinta días para su resolución
+CdFinanciamientoYContencioso.lean,113,codigo-democracia,7,sí,no,1.0,238 239 243,238,sí,en un plazo máximo de dos días
+CdFinanciamientoYContencioso.lean,114,codigo-democracia,6,sí,no,1.0,238 239 243,102 103 104 137 183 189 238 241 243,sí,en el plazo de tres días
+CdFinanciamientoYContencioso.lean,124,codigo-democracia,29,sí,no,1.0,240,240,sí,dentro del plazo de quince días contados a partir de la fecha de publicación del registro electoral el consejo nacional
+CdFinanciamientoYContencioso.lean,141,codigo-democracia,23,sí,no,1.0,241,241,sí,la petición no será admisible cuando en ella no se especifique si se solicita la ampliación la reforma la aclaración o l
+CdFinanciamientoYContencioso.lean,142,codigo-democracia,24,sí,no,1.0,241,241,sí,de las resoluciones sobre las objeciones en la etapa de inscripción de candidaturas y de los resultados numéricos provis
+CdFinanciamientoYContencioso.lean,149,codigo-democracia,14,sí,no,1.0,241,241,sí,se pronunciará en el plazo de tres días desde que se ingresa la solicitud
+CdFinanciamientoYContencioso.lean,153,codigo-democracia,32,sí,no,1.0,242,242,sí,las objeciones sobre los resultados numéricos podrán ser presentadas dentro del plazo de dos días desde su notificación
+CdFinanciamientoYContencioso.lean,176,codigo-democracia,10,sí,no,1.0,249,249,sí,se realizará una audiencia oral única de prueba y alegatos
+CdFinanciamientoYContencioso.lean,181,codigo-democracia,23,sí,no,1.0,250,250,sí,se realizará en un plazo no menor de ocho días ni mayor de doce días desde la fecha del auto que la dispone
+CdFinanciamientoYContencioso.lean,185,codigo-democracia,23,sí,no,1.0,259.1,259.1,sí,se realizará en un plazo no menor de tres días ni mayor de ocho contados desde la fecha del auto que la dispone
+CdFinanciamientoYContencioso.lean,207,codigo-democracia,21,sí,no,1.0,251,251,sí,no compareciere en el día y hora señalados y no justificare su inasistencia la audiencia se llevará a cabo en rebeldía
+CdFinanciamientoYContencioso.lean,209,codigo-democracia,12,sí,no,1.0,251,251,sí,la ausencia del legitimado activo a la audiencia se entenderá como abandono
+CdFinanciamientoYContencioso.lean,220,codigo-democracia,27,sí,no,1.0,269.3,269.3,sí,cuando los resultados consignados en las actas de escrutinio emanadas de los órganos electorales competentes contengan e
+CdFinanciamientoYContencioso.lean,228,codigo-democracia,6,sí,no,1.0,340,340,sí,durante el ejercicio de sus funciones
+CdFinanciamientoYContencioso.lean,230,codigo-democracia,7,sí,no,1.0,340,340,sí,deberán desafiliarse previo al ejercicio del cargo
+CdJuntasYEscrutinio.lean,30,codigo-democracia,51,sí,no,1.0,17,17,sí,ninguna autoridad podrá privar de la libertad a una consejera o consejero jueza o juez vocal de un organismo electoral f
+CdJuntasYEscrutinio.lean,38,codigo-democracia,39,sí,no,1.0,38,38,sí,no podrán ser privados de su libertad ni procesados penalmente salvo los casos de delito flagrante delitos sexuales y de
+CdJuntasYEscrutinio.lean,52,codigo-democracia,27,sí,no,1.0,38,38,sí,las y los vocales de las juntas provinciales fuero de corte provincial de justicia sin embargo no se reconocerá este fue
+CdJuntasYEscrutinio.lean,59,codigo-democracia,15,sí,no,1.0,27 28,27,sí,serán convocadas por quien esté ejerciendo la presidencia con al menos doce horas de antelación
+CdJuntasYEscrutinio.lean,61,codigo-democracia,8,sí,no,1.0,27 28,28,sí,con anticipación de doce horas por lo menos
+CdJuntasYEscrutinio.lean,64,codigo-democracia,8,sí,no,1.0,28,28,sí,a solicitud de tres consejeras o consejeros principales
+CdJuntasYEscrutinio.lean,68,codigo-democracia,24,sí,no,1.0,28 29,28,sí,si la sesión tiene el quórum mínimo de tres será necesario el voto de todas las consejeras o consejeros presentes para a
+CdJuntasYEscrutinio.lean,80,codigo-democracia,13,sí,no,1.0,43,43 54,sí,se integrarán con un mínimo de tres vocales y un máximo de cinco
+CdJuntasYEscrutinio.lean,84,codigo-democracia,13,sí,no,1.0,54,43 54,sí,se integrarán con un mínimo de tres vocales y un máximo de cinco
+CdJuntasYEscrutinio.lean,91,codigo-democracia,12,sí,no,1.0,43,43,sí,cada junta estará compuesta por igual número de vocales principales y suplentes
+CdJuntasYEscrutinio.lean,96,codigo-democracia,11,sí,no,1.0,44,44,sí,consten en el registro electoral y que sepan leer y escribir
+CdJuntasYEscrutinio.lean,97,codigo-democracia,23,sí,no,1.0,44,44,sí,la notificación de la designación a los vocales de las juntas receptoras del voto se realizará hasta quince días antes d
+CdJuntasYEscrutinio.lean,105,codigo-democracia,43,sí,no,1.0,45,45,sí,la o el vocal principal designado en primer lugar cumplirá las funciones de presidente o presidenta a falta del designad
+CdJuntasYEscrutinio.lean,119,codigo-democracia,33,sí,no,1.0,47,47,sí,si pasados treinta 30 minutos desde la hora fijada para la instalación estuvieren presentes únicamente dos vocales y no
+CdJuntasYEscrutinio.lean,129,codigo-democracia,31,sí,no,1.0,68,68,sí,se encuentran impedidos de integrar el tribunal las y los candidatos a cargos de elección popular y el personal en servi
+CdJuntasYEscrutinio.lean,135,codigo-democracia,17,sí,no,1.0,69,69,sí,incompatible con cualquier otra función excepto con la docencia universitaria fuera del horario de trabajo del tribunal
+CdJuntasYEscrutinio.lean,140,codigo-democracia,7,sí,no,1.0,75,75,sí,tener título de tercer nivel en derecho
+CdJuntasYEscrutinio.lean,142,codigo-democracia,7,sí,no,1.0,75,75,sí,por un lapso mínimo de cinco años
+CdJuntasYEscrutinio.lean,150,codigo-democracia,14,sí,no,1.0,78,78,sí,el listado de personas mayores de dieciséis años habilitadas para votar en cada elección
+CdJuntasYEscrutinio.lean,154,codigo-democracia,7,sí,no,1.0,78,78,sí,noventa días plazo previo a la convocatoria
+CdJuntasYEscrutinio.lean,155,codigo-democracia,12,sí,no,1.0,78,78,sí,en los quince días posteriores a la resolución de entrega del mismo
+CdJuntasYEscrutinio.lean,156,codigo-democracia,9,sí,no,1.0,78,78,sí,serán absueltas en el plazo máximo de diez días
+CdJuntasYEscrutinio.lean,157,codigo-democracia,13,sí,no,1.0,78,78,sí,será publicado en el plazo máximo de treinta días previo a la convocatoria
+CdJuntasYEscrutinio.lean,173,codigo-democracia,27,sí,no,1.0,80,80,sí,constarán en los padrones electorales las personas que hayan obtenido su cédula de identidad hasta el día que el consejo
+CdJuntasYEscrutinio.lean,178,codigo-democracia,20,sí,no,1.0,122,122,sí,si el elector no consta en el padrón electoral no podrá sufragar pero se le entregará un certificado de presentación
+CdJuntasYEscrutinio.lean,186,codigo-democracia,34,sí,no,1.0,87,87,sí,en un término de siete días después de la publicación de la resolución de destitución o del respectivo decreto ejecutivo
+CdJuntasYEscrutinio.lean,192,codigo-democracia,25,sí,no,1.0,87,87,sí,el consejo nacional electoral podrá disponer que las elecciones se realicen en un plazo menor a ciento veinte días conta
+CdJuntasYEscrutinio.lean,197,codigo-democracia,13,sí,no,1.0,90,90,sí,se realizarán cada cuatro años y no serán concurrentes con las elecciones nacionales
+CdJuntasYEscrutinio.lean,205,codigo-democracia,9,sí,no,1.0,125,125,sí,por sorteo se excluirán del escrutinio las papeletas excedentes
+CdJuntasYEscrutinio.lean,206,codigo-democracia,8,sí,no,1.0,125,125,sí,se continuará el escrutinio con las papeletas existentes
+CdJuntasYEscrutinio.lean,231,codigo-democracia,6,sí,no,1.0,126,126,sí,marcas por más de un candidato
+CdJuntasYEscrutinio.lean,232,codigo-democracia,17,sí,no,1.0,126,126,sí,marque más de una lista en las elecciones pluripersonales o exprese su preferencia por candidatos entre listas
+CdJuntasYEscrutinio.lean,234,codigo-democracia,11,sí,no,1.0,126,126,sí,los que no tengan marca alguna se considerarán votos en blanco
+CdJuntasYEscrutinio.lean,241,codigo-democracia,14,sí,no,1.0,160,160,sí,el elector indicará su preferencia por una sola lista según las dignidades que correspondan
+CdJuntasYEscrutinio.lean,255,codigo-democracia,20,sí,no,1.0,132,132,sí,a partir de las diecisiete horas 17h00 o diecinueve horas 19h00 en el caso de la junta especial del exterior
+CdJuntasYEscrutinio.lean,263,codigo-democracia,19,sí,no,1.0,132,132,sí,el escrutinio no durará más de diez 10 días contados desde el siguiente al que se realizaron las elecciones
+CdJuntasYEscrutinio.lean,267,codigo-democracia,28,sí,no,1.0,138,138,sí,existe inconsistencia numérica cuando la diferencia entre el número de sufragantes y el número de sufragios contabilizad
+CdJuntasYEscrutinio.lean,283,codigo-democracia,18,sí,no,1.0,134,134,sí,se declararán suspensas las actas que presenten inconsistencias numéricas o falta de firmas conjuntas del presidente y s
+CdJuntasYEscrutinio.lean,288,codigo-democracia,19,sí,no,1.0,143,143,sí,si las actas de escrutinio no llevaren ni la firma del presidente ni la del secretario de la junta
+CdJuntasYEscrutinio.lean,303,codigo-democracia,21,sí,no,1.0,139,139,sí,siempre y cuando se presenten dos copias de los resúmenes de resultados entregados a los sujetos políticos o de las acta
+CdJuntasYEscrutinio.lean,320,codigo-democracia,7,sí,no,1.0,143,143,sí,se declarará la nulidad de las votaciones
+CdJuntasYEscrutinio.lean,326,codigo-democracia,7,sí,no,1.0,144,144,sí,se declarará la nulidad de los escrutinios
+CdJuntasYEscrutinio.lean,327,codigo-democracia,7,sí,no,1.0,144,49 144,sí,las firmas del presidente y del secretario
+CdJuntasYEscrutinio.lean,327,codigo-democracia,5,sí,no,1.0,144,144,sí,se comprobare falsedad del acta
+CdJuntasYEscrutinio.lean,337,codigo-democracia,15,sí,no,1.0,148,148,sí,dispondrá hasta dentro de diez días que se repitan las elecciones cuyas votaciones fueron anuladas
+CdJuntasYEscrutinio.lean,350,codigo-democracia,34,sí,no,1.0,167,167,sí,se respetará el principio de paridad eligiendo entre los concejales a un hombre en caso de que la primera autoridad de l
+CdJuntasYEscrutinio.lean,356,codigo-democracia,8,sí,no,1.0,167,167,sí,asumirá su dignidad el respectivo binomio o suplente
+CdJuntasYEscrutinio.lean,357,codigo-democracia,10,sí,no,1.0,167,167,sí,asumirá sus funciones quien sea designada como vicealcaldesa o vicealcalde
+CdJuntasYEscrutinio.lean,367,codigo-democracia,15,sí,no,1.0,167.1,167.1,sí,aquellos candidatos principales y suplentes que sigan en la lista en el orden de votación
+CdJuntasYEscrutinio.lean,369,codigo-democracia,10,sí,no,1.0,167.1,167.1,sí,al candidato siguiente según la votación de la lista nacional
+CdJuntasYEscrutinio.lean,370,codigo-democracia,11,sí,no,1.0,167.1,167.1,sí,el candidato o candidata correspondiente de la siguiente lista más votada
 ConsultasYRevocatoria.lean,24,codigo-democracia,17,sí,no,1.0,187,187,sí,el respaldo de al menos el ocho por ciento de las personas inscritas en el registro electoral
 ConsultasYRevocatoria.lean,31,codigo-democracia,19,sí,no,1.0,188,188,sí,el respaldo de al menos el uno por ciento de ciudadanas y ciudadanos inscritos en el registro electoral nacional
 ConsultasYRevocatoria.lean,39,codigo-democracia,24,sí,no,1.0,193,193,sí,un número no inferior al cero punto veinte y cinco por ciento de las personas inscritas en el registro electoral de la j
@@ -2970,35 +3274,35 @@ InfraccionesElectorales.lean,141,codigo-democracia,28,sí,no,1.0,295,295,sí,pod
 InfraccionesElectorales.lean,146,codigo-democracia,10,sí,no,1.0,281,281,sí,se le multará con el doble del aporte ilícito recibido
 InfraccionesElectorales.lean,148,codigo-democracia,7,sí,no,1.0,281,281,sí,una multa equivalente al triple del aporte
 InfraccionesElectorales.lean,148,codigo-democracia,15,sí,no,1.0,281,281,sí,igual sanción se impondrá a las organizaciones políticas y responsables económicos que recepten dichos aportes
-InfraccionesElectorales.lean,169,codigo-democracia,22,sí,no,1.0,281 299,281 299,sí,cuando ellas o sus candidatos estén en mora del pago de multas o hayan sufrido sanciones por recibir aportaciones de ori
-InfraccionesElectorales.lean,176,codigo-democracia,13,sí,no,1.0,300,281 300,sí,no recibirán las franjas publicitarias a que tuvieran derecho en las siguientes elecciones
-InfraccionesElectorales.lean,181,codigo-democracia,12,sí,no,1.0,301,281 301,sí,serán suspendidas del registro nacional de organizaciones políticas por un período electoral
-InfraccionesElectorales.lean,182,codigo-democracia,8,sí,no,1.0,301,281 301,sí,serán eliminadas de forma definitiva de dicho registro
-InfraccionesElectorales.lean,193,codigo-democracia,6,sí,no,1.0,290 291 292,290,sí,de tres remuneraciones mensuales básicas unificadas
-InfraccionesElectorales.lean,194,codigo-democracia,11,sí,no,1.0,290 291 292,291,sí,equivalente al cincuenta por ciento de una remuneración mensual básica unificada
-InfraccionesElectorales.lean,195,codigo-democracia,11,sí,no,1.0,290 291 292,292,sí,el equivalente al diez por ciento de una remuneración mensual unificada
-InfraccionesElectorales.lean,197,codigo-democracia,12,sí,no,1.0,290 291 292,292,sí,el equivalente al quince por ciento de una remuneración mensual básica unificada
-InfraccionesElectorales.lean,226,codigo-democracia,7,sí,no,1.0,292,292,sí,motivo de salud o por impedimento físico
-InfraccionesElectorales.lean,235,codigo-democracia,15,sí,no,1.0,292,292,sí,calamidad doméstica grave ocurrida en el día de las elecciones o hasta ocho días antes
-InfraccionesElectorales.lean,243,codigo-democracia,8,sí,no,1.0,62 292,292,sí,teniendo la obligación de votar no hubieren sufragado
-InfraccionesElectorales.lean,263,codigo-democracia,6,sí,no,1.0,274,274,sí,tienen dos días plazo para pronunciarse
-InfraccionesElectorales.lean,267,codigo-democracia,14,sí,no,1.0,304,304,sí,la acción para denunciar las infracciones previstas en esta ley prescribirá en dos años
-InfraccionesElectorales.lean,268,codigo-democracia,5,sí,no,1.0,304,304,sí,dos años desde la denuncia
-InfraccionesElectorales.lean,269,codigo-democracia,11,sí,no,1.0,304,304,sí,la sanción prescribirá luego de cuatro años de ejecutoriado el fallo
+InfraccionesElectorales.lean,180,codigo-democracia,22,sí,no,1.0,281 299,281 299,sí,cuando ellas o sus candidatos estén en mora del pago de multas o hayan sufrido sanciones por recibir aportaciones de ori
+InfraccionesElectorales.lean,187,codigo-democracia,13,sí,no,1.0,300,281 300,sí,no recibirán las franjas publicitarias a que tuvieran derecho en las siguientes elecciones
+InfraccionesElectorales.lean,192,codigo-democracia,12,sí,no,1.0,301,281 301,sí,serán suspendidas del registro nacional de organizaciones políticas por un período electoral
+InfraccionesElectorales.lean,193,codigo-democracia,8,sí,no,1.0,301,281 301,sí,serán eliminadas de forma definitiva de dicho registro
+InfraccionesElectorales.lean,204,codigo-democracia,6,sí,no,1.0,290 291 292,290,sí,de tres remuneraciones mensuales básicas unificadas
+InfraccionesElectorales.lean,205,codigo-democracia,11,sí,no,1.0,290 291 292,291,sí,equivalente al cincuenta por ciento de una remuneración mensual básica unificada
+InfraccionesElectorales.lean,206,codigo-democracia,11,sí,no,1.0,290 291 292,292,sí,el equivalente al diez por ciento de una remuneración mensual unificada
+InfraccionesElectorales.lean,208,codigo-democracia,12,sí,no,1.0,290 291 292,292,sí,el equivalente al quince por ciento de una remuneración mensual básica unificada
+InfraccionesElectorales.lean,237,codigo-democracia,7,sí,no,1.0,292,292,sí,motivo de salud o por impedimento físico
+InfraccionesElectorales.lean,246,codigo-democracia,15,sí,no,1.0,292,292,sí,calamidad doméstica grave ocurrida en el día de las elecciones o hasta ocho días antes
+InfraccionesElectorales.lean,254,codigo-democracia,8,sí,no,1.0,62 292,292,sí,teniendo la obligación de votar no hubieren sufragado
+InfraccionesElectorales.lean,274,codigo-democracia,6,sí,no,1.0,274,274,sí,tienen dos días plazo para pronunciarse
+InfraccionesElectorales.lean,278,codigo-democracia,14,sí,no,1.0,304,304,sí,la acción para denunciar las infracciones previstas en esta ley prescribirá en dos años
+InfraccionesElectorales.lean,279,codigo-democracia,5,sí,no,1.0,304,304,sí,dos años desde la denuncia
+InfraccionesElectorales.lean,280,codigo-democracia,11,sí,no,1.0,304,304,sí,la sanción prescribirá luego de cuatro años de ejecutoriado el fallo
 Integracion.lean,40,codigo-democracia,6,sí,no,1.0,150,150,sí,quince asambleístas elegidos en circunscripción nacional
 Integracion.lean,49,codigo-democracia,33,sí,no,1.0,118 150,150,sí,dos asambleístas elegidos por cada provincia o distrito metropolitano y uno más por cada doscientos mil habitantes o fra
 Integracion.lean,63,codigo-democracia,31,sí,no,1.0,150,150,sí,en el caso en que una provincia cuente con un distrito metropolitano el número de asambleístas a elegir por tal circunsc
 Integracion.lean,85,codigo-democracia,33,sí,no,1.0,150,150,sí,las circunscripciones especiales del exterior elegirán un total de seis asambleístas distribuidos así dos por europa oce
 Integracion.lean,93,codigo-democracia,11,sí,no,1.0,150,150,sí,cada una de las regiones elegirá dos representantes a la asamblea
-Integracion.lean,109,codigo-democracia,46,sí,no,1.0,150,150,sí,en las circunscripciones electorales que elijan entre ocho y doce representantes se subdividirán a su vez en dos circuns
+Integracion.lean,109,codigo-democracia,46,sí,no,1.0,150 152 156,150,sí,en las circunscripciones electorales que elijan entre ocho y doce representantes se subdividirán a su vez en dos circuns
 Integracion.lean,145,codigo-democracia,17,sí,no,1.0,150,150,sí,garantizando que la diferencia entre asambleístas a elegir en cada nueva circunscripción no sea superior a uno
 Integracion.lean,169,codigo-democracia,28,sí,no,1.0,151,151,sí,los representantes al parlamento andino serán electos en número de cinco principales y cinco suplentes y los del parlame
 Integracion.lean,178,codigo-democracia,58,sí,no,1.0,152,152,sí,los consejos regionales y los concejos distritales metropolitanos autónomos se integrarán de la siguiente manera 1 con m
-Integracion.lean,211,codigo-democracia,85,sí,no,1.0,156,156,sí,los concejos municipales estarán integrados por concejales de acuerdo con el número siguiente 1 los municipios con más d
-Integracion.lean,220,codigo-democracia,5,sí,no,1.0,156,156,sí,más de cuatrocientos mil un
-Integracion.lean,253,codigo-democracia,49,sí,no,1.0,157,157,sí,en cada circunscripción se elegirá el número que resulte de multiplicar el total de concejales del cantón por el porcent
-Integracion.lean,278,codigo-democracia,18,sí,no,1.0,157,152 157,sí,las circunscripciones urbanas que elijan entre ocho y doce representantes se subdividirán a su vez en dos circunscripcio
-Integracion.lean,284,codigo-democracia,39,sí,no,1.0,158,158,sí,cada circunscripción que corresponde a una parroquia rural tendrá una junta parroquial conformada por cinco vocales elec
+Integracion.lean,209,codigo-democracia,85,sí,no,1.0,156,156,sí,los concejos municipales estarán integrados por concejales de acuerdo con el número siguiente 1 los municipios con más d
+Integracion.lean,218,codigo-democracia,5,sí,no,1.0,156,156,sí,más de cuatrocientos mil un
+Integracion.lean,251,codigo-democracia,49,sí,no,1.0,157,157,sí,en cada circunscripción se elegirá el número que resulte de multiplicar el total de concejales del cantón por el porcent
+Integracion.lean,276,codigo-democracia,18,sí,no,1.0,157,152 157,sí,las circunscripciones urbanas que elijan entre ocho y doce representantes se subdividirán a su vez en dos circunscripcio
+Integracion.lean,282,codigo-democracia,39,sí,no,1.0,158,158,sí,cada circunscripción que corresponde a una parroquia rural tendrá una junta parroquial conformada por cinco vocales elec
 OrganizacionesPoliticas.lean,29,codigo-democracia,22,sí,no,1.0,314,314,sí,solo podrán presentar candidaturas las organizaciones políticas que hayan sido legalmente registradas hasta noventa días
 OrganizacionesPoliticas.lean,35,codigo-democracia,21,sí,no,1.0,314 328,328,sí,las organizaciones políticas podrán inscribirse hasta noventa días antes de la convocatoria a elecciones para participar
 OrganizacionesPoliticas.lean,50,codigo-democracia,14,sí,no,1.0,328,328,sí,en el plazo de diez días admitirá o negará la solicitud presentada de inscripción
@@ -3018,27 +3322,27 @@ OrganizacionesPoliticas.lean,213,codigo-democracia,26,sí,no,1.0,327,327,sí,por
 OrganizacionesPoliticas.lean,218,codigo-democracia,24,sí,no,1.0,327,327,sí,la cancelación de una organización política podrá ser resuelta por el consejo nacional electoral hasta ciento veinte día
 OrganizacionesPoliticas.lean,235,codigo-democracia,15,sí,no,1.0,327,327,sí,las causales de los numerales 3 4 5 6 7 y 8 de este artículo
 OrganizacionesPoliticas.lean,239,codigo-democracia,14,sí,no,1.0,327.1,327.1,sí,las causales de los numerales 3 4 6 7 y 8 del artículo 327
-OrganizacionesPoliticas.lean,253,codigo-democracia,28,sí,no,1.0,338,338,sí,con el apoyo del diez por ciento del total de los registrados dentro de la organización política tendrán derecho a propo
-OrganizacionesPoliticas.lean,256,codigo-democracia,20,sí,no,1.0,338,338,sí,podrá ser realizada por una sola vez transcurrida por lo menos la mitad del período de desempeño de las funciones
-OrganizacionesPoliticas.lean,262,codigo-democracia,17,sí,no,1.0,106 338,338,sí,para la aprobación de la consulta interna se requerirá la mayoría absoluta de los votos válidos emitidos
-OrganizacionesPoliticas.lean,271,codigo-democracia,15,sí,no,1.0,341,341,sí,ningún ciudadano podrá estar afiliado o ser adherente permanente a más de una organización política
-OrganizacionesPoliticas.lean,275,codigo-democracia,5,sí,no,1.0,349,349,sí,al menos cada cuatro años
-OrganizacionesPoliticas.lean,275,codigo-democracia,8,sí,no,1.0,349,349,sí,podrán ser reelectos consecutivamente por una sola vez
-OrganizacionesPoliticas.lean,296,codigo-democracia,61,sí,no,1.0,355,355,sí,1 al menos el cinco por ciento de los votos válidos en dos elecciones pluripersonales consecutivas a nivel nacional o 2
-OrganizacionesPoliticas.lean,314,codigo-democracia,19,sí,no,1.0,355,355,sí,una partida cuyo monto será equivalente al cero coma tres por mil de los egresos fiscales constantes del mismo
-OrganizacionesPoliticas.lean,322,codigo-democracia,54,sí,no,1.0,355,355,sí,el cincuenta por ciento en partes iguales a cada una de las organizaciones políticas que tengan este derecho el treinta
-OrganizacionesPoliticas.lean,364,codigo-democracia,19,sí,no,1.0,355,355,sí,al menos el cincuenta por ciento de los recursos recibidos será para la formación y capacitación de nuevos líderes
-OrganizacionesPoliticas.lean,365,codigo-democracia,17,sí,no,1.0,355,355,sí,las organizaciones políticas no destinarán más del treinta por ciento de los recursos recibidos para funcionamiento inst
-OrganizacionesPoliticas.lean,372,codigo-democracia,33,sí,no,1.0,355,355,sí,cuando alguno o varios de sus integrantes alcancen por separado uno de estos requisitos la alianza recibirá un porcentaj
-OrganizacionesPoliticas.lean,382,codigo-democracia,7,sí,no,1.0,374,374,sí,desde diez hasta cien remuneraciones mensuales unificadas
-OrganizacionesPoliticas.lean,383,codigo-democracia,6,sí,no,1.0,374,374,sí,de hasta veinte y cuatro meses
-OrganizacionesPoliticas.lean,389,codigo-democracia,28,sí,no,1.0,374,374,sí,cuando un partido político se encuentre en mora por más de dos años con el servicio de rentas internas no podrá recibir
-OrganizacionesPoliticas.lean,394,codigo-democracia,29,sí,no,1.0,375,375,sí,suspenderá hasta por doce meses el registro a la organización política que omita entregar el informe económico financier
-OrganizacionesPoliticas.lean,397,codigo-democracia,7,sí,no,1.0,375,375,sí,el consejo nacional electoral cancelará su registro
-OrganizacionesPoliticas.lean,415,codigo-democracia,11,sí,no,1.0,376,376,sí,una multa equivalente al doble del monto de la contribución ilegal
-OrganizacionesPoliticas.lean,417,codigo-democracia,14,sí,no,1.0,376,376,sí,un monto que va de dos hasta cinco veces del valor del ingreso omitido
-OrganizacionesPoliticas.lean,431,codigo-democracia,13,sí,no,1.0,377 378,377,sí,se suspenderá el derecho a recibir financiamiento público anual hasta por dos años
-OrganizacionesPoliticas.lean,432,codigo-democracia,14,sí,no,1.0,377 378,378,sí,no podrán volver a ser elegidos ni podrán ser candidatos hasta por cinco años
+OrganizacionesPoliticas.lean,259,codigo-democracia,28,sí,no,1.0,338,338,sí,con el apoyo del diez por ciento del total de los registrados dentro de la organización política tendrán derecho a propo
+OrganizacionesPoliticas.lean,262,codigo-democracia,20,sí,no,1.0,338,338,sí,podrá ser realizada por una sola vez transcurrida por lo menos la mitad del período de desempeño de las funciones
+OrganizacionesPoliticas.lean,268,codigo-democracia,17,sí,no,1.0,106 338,338,sí,para la aprobación de la consulta interna se requerirá la mayoría absoluta de los votos válidos emitidos
+OrganizacionesPoliticas.lean,277,codigo-democracia,15,sí,no,1.0,341,341,sí,ningún ciudadano podrá estar afiliado o ser adherente permanente a más de una organización política
+OrganizacionesPoliticas.lean,281,codigo-democracia,5,sí,no,1.0,349,349,sí,al menos cada cuatro años
+OrganizacionesPoliticas.lean,281,codigo-democracia,8,sí,no,1.0,349,349,sí,podrán ser reelectos consecutivamente por una sola vez
+OrganizacionesPoliticas.lean,302,codigo-democracia,61,sí,no,1.0,355,355,sí,1 al menos el cinco por ciento de los votos válidos en dos elecciones pluripersonales consecutivas a nivel nacional o 2
+OrganizacionesPoliticas.lean,320,codigo-democracia,19,sí,no,1.0,355,355,sí,una partida cuyo monto será equivalente al cero coma tres por mil de los egresos fiscales constantes del mismo
+OrganizacionesPoliticas.lean,328,codigo-democracia,54,sí,no,1.0,355,355,sí,el cincuenta por ciento en partes iguales a cada una de las organizaciones políticas que tengan este derecho el treinta
+OrganizacionesPoliticas.lean,370,codigo-democracia,19,sí,no,1.0,355,355,sí,al menos el cincuenta por ciento de los recursos recibidos será para la formación y capacitación de nuevos líderes
+OrganizacionesPoliticas.lean,371,codigo-democracia,17,sí,no,1.0,355,355,sí,las organizaciones políticas no destinarán más del treinta por ciento de los recursos recibidos para funcionamiento inst
+OrganizacionesPoliticas.lean,378,codigo-democracia,33,sí,no,1.0,355,355,sí,cuando alguno o varios de sus integrantes alcancen por separado uno de estos requisitos la alianza recibirá un porcentaj
+OrganizacionesPoliticas.lean,388,codigo-democracia,7,sí,no,1.0,374,374,sí,desde diez hasta cien remuneraciones mensuales unificadas
+OrganizacionesPoliticas.lean,389,codigo-democracia,6,sí,no,1.0,374,374,sí,de hasta veinte y cuatro meses
+OrganizacionesPoliticas.lean,395,codigo-democracia,28,sí,no,1.0,374,374,sí,cuando un partido político se encuentre en mora por más de dos años con el servicio de rentas internas no podrá recibir
+OrganizacionesPoliticas.lean,400,codigo-democracia,29,sí,no,1.0,375,375,sí,suspenderá hasta por doce meses el registro a la organización política que omita entregar el informe económico financier
+OrganizacionesPoliticas.lean,403,codigo-democracia,7,sí,no,1.0,375,375,sí,el consejo nacional electoral cancelará su registro
+OrganizacionesPoliticas.lean,421,codigo-democracia,11,sí,no,1.0,376,376,sí,una multa equivalente al doble del monto de la contribución ilegal
+OrganizacionesPoliticas.lean,423,codigo-democracia,14,sí,no,1.0,376,376,sí,un monto que va de dos hasta cinco veces del valor del ingreso omitido
+OrganizacionesPoliticas.lean,437,codigo-democracia,13,sí,no,1.0,377 378,377,sí,se suspenderá el derecho a recibir financiamiento público anual hasta por dos años
+OrganizacionesPoliticas.lean,438,codigo-democracia,14,sí,no,1.0,377 378,378,sí,no podrán volver a ser elegidos ni podrán ser candidatos hasta por cinco años
 OrganosElectorales.lean,19,codigo-democracia,35,sí,no,1.0,24,24,sí,se integrará por cinco consejeras o consejeros principales que ejercerán sus funciones por seis años y se renovará parci
 OrganosElectorales.lean,22,codigo-democracia,17,sí,no,1.0,24,24,sí,existirán cinco consejeras o consejeros suplentes que se renovarán de igual forma que las y los principales
 OrganosElectorales.lean,34,codigo-democracia,21,sí,no,1.0,24,24,sí,para ser miembro del consejo nacional electoral se requiere ser ecuatoriana o ecuatoriano y estar en goce de los derecho

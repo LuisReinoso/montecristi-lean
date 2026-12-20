@@ -14,82 +14,82 @@ articulo,estado,archivo,nota
 13,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
 14,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,Suspensión de derechos: Art. 64 más sentencia del Tribunal
 15,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Reservas solo con estado de excepción, 30 días antes y 8 después"
-16,pendiente,,
-17,pendiente,,
+16,sin_regla,,prohíbe la intervención de autoridades extrañas; la fuerza pública obedece a los órganos electorales
+17,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,"privación de libertad solo por flagrancia, delitos sexuales o violencia"
 18,sin_regla,,declaración de principios o del objeto de la ley
 19,sin_regla,,funciones y organización de los órganos electorales
-20,pendiente,,
+20,sin_regla,,designación por concurso del Consejo de Participación; reemplazo por el siguiente puntaje con paridad
 21,sin_regla,,funciones y organización de los órganos electorales
 22,sin_regla,,funciones y organización de los órganos electorales
 23,sin_regla,,"regla de competencia, interpretación o supletoriedad"
 24,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,"Cinco consejeros por seis años, renovación 2 y 3, cinco suplentes: igual al Art. 218"
 25,sin_regla,,funciones y organización de los órganos electorales
-26,pendiente,,
-27,pendiente,,
-28,pendiente,,
+26,sin_regla,,clases de sesiones y quién las dirige
+27,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,convocatoria con doce horas de antelación
+28,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,"extraordinarias: doce horas, tres solicitantes, unanimidad con tres presentes"
 29,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Quórum de tres y mayoría de presentes; desempate de quien preside (I-1018)
 30,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Reconsideración con tres votos; lo reconsiderado por unanimidad de cinco
-31,pendiente,,
+31,sin_regla,,comisión general por el tiempo que fije el Pleno
 32,sin_regla,,funciones y organización de los órganos electorales
 33,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Orden del día con el apoyo de dos consejeros
-34,pendiente,,
+34,sin_regla,,los suplentes reemplazan en orden de prelación; posesión ante la presidencia
 35,sin_regla,,funciones y organización de los órganos electorales
 36,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Juntas electorales: quórum de tres y desempate (I-1018)
 37,sin_regla,,funciones y organización de los órganos electorales
-38,pendiente,,
-39,pendiente,,
+38,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,fuero y privación de libertad con autorización del Pleno
+39,sin_regla,,sesiones previa convocatoria; la junta del exterior funciona en Quito
 40,derogado,,"Sección derogada por el art. 13 de la ley del R.O.-S. 134, 3-II-2020"
 41,derogado,,"Sección derogada por el art. 13 de la ley del R.O.-S. 134, 3-II-2020"
 42,derogado,,"Sección derogada por el art. 13 de la ley del R.O.-S. 134, 3-II-2020"
-43,pendiente,,
-44,pendiente,,
-45,pendiente,,
-46,pendiente,,
-47,pendiente,,
+43,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,"juntas receptoras de tres a cinco vocales, igual número de suplentes"
+44,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,vocales que sepan leer y escribir; notificación 15 días antes
+45,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,preside el primer vocal según el orden de nombramiento
+46,sin_regla,,reemplazo indistinto de vocales y designación del secretario
+47,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,"tras 30 minutos, dos vocales designan al tercero"
 48,sin_regla,,organización de la votación y de las juntas; sin cifras
 49,sin_regla,,organización de la votación y de las juntas; sin cifras
 50,sin_regla,,organización de la votación y de las juntas; sin cifras
-51,pendiente,,
+51,sin_regla,,juntas del exterior con el horario y funciones de las nacionales
 52,sin_regla,,organización de la votación y de las juntas; sin cifras
 53,sin_regla,,organización de la votación y de las juntas; sin cifras
-54,pendiente,,
+54,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,juntas del exterior de tres a cinco vocales: igual al Art. 43
 55,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Remisión consular en un día
-56,pendiente,,
-57,pendiente,,
+56,sin_regla,,dónde votan los miembros de la fuerza pública
+57,sin_regla,,juntas especiales en los centros de rehabilitación social
 58,sin_regla,,funciones y organización de los órganos electorales
 59,sin_regla,,funciones y organización de los órganos electorales
 60,sin_regla,,funciones y organización de los órganos electorales
 61,sin_regla,,funciones y organización de los órganos electorales
 62,sin_regla,,funciones y organización de los órganos electorales
 63,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Tribunal de cinco jueces por seis años y cinco suplentes: igual al Art. 220
-64,pendiente,,
+64,sin_regla,,conjueces ocasionales por puntuación hasta la siguiente renovación parcial
 65,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,"Presidencia del Tribunal por tres años, reelegible sin límite"
 66,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,"Quórum de tres; tres votos en gestión, cinco presentes en sentencias (I-1019)"
-67,pendiente,,
-68,pendiente,,
-69,pendiente,,
+67,sin_regla,,remite a los requisitos de juez de la Corte Nacional y de la Constitución
+68,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,impedidos de integrar el Tribunal
+69,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,incompatible salvo docencia universitaria fuera del horario
 70,sin_regla,,funciones y organización de los órganos electorales
 71,sin_regla,,funciones y organización de los órganos electorales
-72,pendiente,,
+72,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,"una instancia salvo numerales 12, 13 y 15 del Art. 269"
 73,sin_regla,,funciones y organización de los órganos electorales
 74,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,Tribunal de cinco jueces por seis años y cinco suplentes: igual al Art. 220
-75,pendiente,,
+75,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,Secretario General: título en Derecho y cinco años de ejercicio
 76,sin_regla,,funciones y organización de los órganos electorales
 77,sin_regla,,funciones y organización de los órganos electorales
-78,pendiente,,
+78,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,mayores de 16; entrega 90 días antes; observaciones en 15 y 10 días; publicación 30 días antes
 79,sin_regla,,organización de la votación y de las juntas; sin cifras
-80,pendiente,,
+80,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,constan quienes se cedularon hasta el cierre del registro
 81,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
 82,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
 83,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
-84,pendiente,,
-84.1,pendiente,,
+84,sin_regla,,coordinación del calendario electoral con el Tribunal; sin plazo
+84.1,sin_regla,,publicación y difusión de la convocatoria
 85,formalizado,LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Convocatoria con 120 días de anticipación
 86,sin_regla,,reitera principios de paridad y alternancia en la convocatoria
-87,pendiente,,
+87,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,convocatoria en siete días tras la destitución o disolución
 88,formalizado,LeyesEcuador/CodigoDemocracia/OrganosElectorales.lean,La Corte Constitucional convoca tras 48 horas
 89,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Segunda vuelta: misma regla que el Art. 143 de la Constitución
-90,pendiente,,
+90,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,"seccionales cada cuatro años, no concurrentes"
 91,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Posesiones del 14, 19 y 24 de mayo; consejos provinciales el 29"
 92,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Posesiones del 14, 19 y 24 de mayo; consejos provinciales el 29"
 93,sin_regla,,registro electoral o trámite de candidaturas; sin cifras
@@ -121,34 +121,34 @@ articulo,estado,archivo,nota
 119,sin_regla,,organización de la votación y de las juntas; sin cifras
 120,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Listas cerradas y bloqueadas
 121,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Un solo escaño: gana la más alta votación
-122,pendiente,,
+122,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,sin padrón no se vota
 123,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,Prohibición de alcohol por 72 horas
-124,pendiente,,
-125,pendiente,,
-126,pendiente,,
+124,sin_regla,,escrutinio inmediato; primero las dignidades unipersonales
+125,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,se escrutan a lo más tantas papeletas como sufragantes
+126,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,votos nulos y blancos
 127,sin_regla,,escrutinio y proclamación; sin cifras
 innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de la ley del R.O.-S. 134, 3-II-2020; solo quedan las notas"
 128,derogado,,"Sección derogada por el art. 58 de la ley del R.O.-S. 134, 3-II-2020"
 129,derogado,,"Sección derogada por el art. 58 de la ley del R.O.-S. 134, 3-II-2020"
 130,derogado,,"Sección derogada por el art. 58 de la ley del R.O.-S. 134, 3-II-2020"
 131,derogado,,"Sección derogada por el art. 58 de la ley del R.O.-S. 134, 3-II-2020"
-132,pendiente,,
+132,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,escrutinio desde las 17h00 o 19h00 y hasta diez días
 133,sin_regla,,escrutinio y proclamación; sin cifras
-134,pendiente,,
+134,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,actas suspensas por inconsistencia o falta de firmas conjuntas
 135,sin_regla,,escrutinio y proclamación; sin cifras
 136,sin_regla,,escrutinio y proclamación; sin cifras
 137,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,"Notificación en un día; recurso de adjudicación solo en pluripersonales, tres días"
-138,pendiente,,
-139,pendiente,,
+138,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,inconsistencia numérica sobre un punto porcentual
+139,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,"sin acta, se escruta con dos copias"
 140,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Suspensión del escrutinio por más de 12 horas
 141,sin_regla,,escrutinio y proclamación; sin cifras
 142,derogado,,"Derogado por el art. 31 de la ley del R.O.-S. 634, 6-II-2012"
-143,pendiente,,
-144,pendiente,,
+143,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,nulidad de las votaciones; ni una ni otra firma
+144,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,nulidad de los escrutinios; falta cualquiera de las firmas
 145,sin_regla,,escrutinio y proclamación; sin cifras
 146,sin_regla,,escrutinio y proclamación; sin cifras
 147,formalizado,LeyesEcuador/CodigoDemocracia/SufragioYPosesion.lean,Nulidad de la elección: 30 % de juntas o más nulos que votos (I-1021)
-148,pendiente,,
+148,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,repetición dispuesta dentro de diez días
 149,derogado,,"Derogado por el art. 71 de la ley del R.O.-S. 134, 3-II-2020"
 150,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,"Asamblea: fórmula del Art. 118 de la Constitución, distritos, exterior, subdivisión (I-1001)"
 151,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Parlamentos Andino y Latinoamericano
@@ -160,15 +160,15 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 157,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Concejales urbanos y rurales: redondeo y mínimo de uno (I-1004)
 158,formalizado,LeyesEcuador/CodigoDemocracia/Integracion.lean,Vocales de juntas parroquiales
 159,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Un solo escaño: gana la más alta votación
-160,pendiente,,
+160,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,una sola lista por dignidad
 161,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,"Binomio presidencial, mayoría absoluta y plazo de 45 días para la segunda vuelta (I-17)"
 162,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Mayoría simple
 163,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean LeyesEcuador/CodigoDemocracia/Candidaturas.lean,Mayoría simple y binomio de mujer y hombre
 164,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,"Método de divisores 1, 2, 3, 4 (reforma de 2025); asigna todos los escaños (I-1005)"
 165,formalizado,LeyesEcuador/CodigoDemocracia/Adjudicacion.lean,Empate en el último escaño: preferencia de la candidata o sorteo
 166,sin_regla,,escrutinio y proclamación; sin cifras
-167,pendiente,,
-167.1,pendiente,,
+167,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,reemplazo antes de la posesión; vicealcaldía de distinto sexo
+167.1,formalizado,LeyesEcuador/CodigoDemocracia/CdJuntasYEscrutinio.lean,orden de convocatoria de reemplazos
 168,sin_regla,,participación ciudadana y observación electoral; sin cifras
 169,sin_regla,,participación ciudadana y observación electoral; sin cifras
 170,sin_regla,,participación ciudadana y observación electoral; sin cifras
@@ -205,7 +205,7 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 201,formalizado,LeyesEcuador/CodigoDemocracia/ConsultasYRevocatoria.lean,Mayoría absoluta de válidos o de sufragantes: igual al Art. 106
 202,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Campaña de 45 días y topes de promoción electoral; alianzas (I-1012)
 202.1,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Financiamiento público de la revocatoria
-202.2,pendiente,,
+202.2,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,debate presidencial obligatorio; locales con más de cien mil electores
 203,sin_regla,,democracia directa o propaganda; sin cifras
 204,sin_regla,,democracia directa o propaganda; sin cifras
 205,sin_regla,,democracia directa o propaganda; sin cifras
@@ -224,14 +224,14 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 216,sin_regla,,control del gasto y registros contables; sin cifras
 217,sin_regla,,control del gasto y registros contables; sin cifras
 218,sin_regla,,control del gasto y registros contables; sin cifras
-219,pendiente,,
+219,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,aportes de campaña prohibidos
 220,sin_regla,,control del gasto y registros contables; sin cifras
 221,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Aportes de personas: 5 % del tope y 30 % de sus ingresos; candidatos 10 %
 222,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Rentas promocionales hasta el 50 % del tope
 223,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Créditos hasta el 20 % del tope
 223.1,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Reintegro del 50 % bajo el 4 % (I-1013)
 224,sin_regla,,control del gasto y registros contables; sin cifras
-225,pendiente,,
+225,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,egresos en efectivo hasta US$ 100; cierre de la cuenta en 30 días
 226,sin_regla,,control del gasto y registros contables; sin cifras
 227,sin_regla,,control del gasto y registros contables; sin cifras
 228,sin_regla,,control del gasto y registros contables; sin cifras
@@ -243,12 +243,12 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 234,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,"Términos para resolver cuentas, subsanar y recurrir"
 235,derogado,,"Derogado por el art. 102 de la ley del R.O.-S. 134, 3-II-2020"
 236,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,"Términos para resolver cuentas, subsanar y recurrir"
-237,pendiente,,
-238,pendiente,,
+237,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,30 días fuera del período electoral
+238,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,"impugnación de adjudicación en dos días, resuelta en tres: igual al Art. 243"
 239,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Reclamos en dos días; impugnación resuelta en tres
-240,pendiente,,
-241,pendiente,,
-242,pendiente,,
+240,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,"reclamo sobre el registro en 15 días, resuelto en dos"
+241,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,corrección: especificar el pedido; tres días
+242,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,"objeción numérica en dos días, resuelta en tres"
 243,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Reclamos en dos días; impugnación resuelta en tres
 244,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 244.1,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
@@ -263,10 +263,10 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 248,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 248.1,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 248.2,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,Admisión en dos días; 15 o 30 días para resolver
-248.3,pendiente,,
-249,pendiente,,
-250,pendiente,,
-251,pendiente,,
+248.3,sin_regla,,"suspensión de plazos en incidentes, apertura de urnas, verificación de firmas y revisión"
+249,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,"audiencia oral única en queja, infracciones y recursos internos"
+250,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,apertura de paquetes entre ocho y doce días
+251,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,rebeldía del accionado y abandono del activo
 252,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 253,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 254,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
@@ -274,22 +274,22 @@ innumerado-tras-127-1,derogado,,"Agregado en 2012 y derogado por el art. 57 de l
 256,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 257,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 258,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
-259,pendiente,,
-259.1,pendiente,,
-259.2,pendiente,,
+259,sin_regla,,suspensión de audiencias solo por caso fortuito o fuerza mayor; audiencias telemáticas
+259.1,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,verificación de firmas entre tres y ocho días
+259.2,sin_regla,,audiencia de estrados excepcional a pedido de parte
 260,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 261,derogado,,"Derogado por el art. 117 de la ley del R.O.-S. 134, 3-II-2020"
 262,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 263,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 264,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 265,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
-266,pendiente,,
+266,sin_regla,,las sentencias del Tribunal son de última instancia e inmediato cumplimiento
 267,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 268,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 269,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 269.1,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 269.2,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
-269.3,pendiente,,
+269.3,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,recurso por resultados solo con error aritmético que perjudique
 269.4,sin_regla,,procedimiento contencioso electoral sin plazo ni cifra
 270,formalizado,LeyesEcuador/CodigoDemocracia/RecursosYQuejas.lean,"Queja en cinco días, apelación en dos; multa de 1 a 30 salarios"
 271,derogado,,"Derogado por el art. 123 de la ley del R.O.-S. 134, 3-II-2020"
@@ -365,13 +365,13 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 337,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
 338,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,"Consulta interna de revocatoria: 10 %, mitad del período, mayoría absoluta"
 339,sin_regla,,"lista de derechos, deberes o funciones sin regla computable"
-340,pendiente,,
+340,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,cargos que no pueden estar afiliados
 341,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Una sola afiliación
 342,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 343,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 344,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 345,sin_regla,,organización interna de las organizaciones políticas; sin cifras
-346,pendiente,,
+346,sin_regla,,el porcentaje de invitados lo fija el estatuto
 347,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 348,sin_regla,,organización interna de las organizaciones políticas; sin cifras
 349,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Elección cada cuatro años y una reelección
@@ -386,7 +386,7 @@ innumerado-tras-285-1,derogado,,Agregado en 2012; el art. 126 de la ley del R.O.
 357,formalizado,LeyesEcuador/CodigoDemocracia/OrganizacionesPoliticas.lean,Un año para completar los requisitos de partido
 358,formalizado,LeyesEcuador/CodigoDemocracia/GastoElectoral.lean,Espacio de las alianzas
 359,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
-360,pendiente,,
+360,formalizado,LeyesEcuador/CodigoDemocracia/CdFinanciamientoYContencioso.lean,aportes ordinarios prohibidos e incluye los del Art. 219
 361,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 362,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
 363,sin_regla,,financiamiento y vida interna de las organizaciones; sin cifras
