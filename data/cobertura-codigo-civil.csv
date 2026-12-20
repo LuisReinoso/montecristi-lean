@@ -1560,106 +1560,106 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1558,sin_regla,,la pena se exige aunque no haya perjuicio
 1559,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
 1560,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
-1561,pendiente,,
-1562,pendiente,,
-1563,pendiente,,
-1564,pendiente,,
-1565,pendiente,,
-1566,pendiente,,
-1567,pendiente,,
-1568,pendiente,,
-1569,pendiente,,
-1570,pendiente,,
-1571,pendiente,,
-1572,pendiente,,
-1573,pendiente,,
-1574,pendiente,,
-1575,pendiente,,
-1576,pendiente,,
-1577,pendiente,,
-1578,pendiente,,
-1579,pendiente,,
-1580,pendiente,,
-1581,pendiente,,
-1582,pendiente,,
-1583,pendiente,,
-1584,pendiente,,
-1585,pendiente,,
-1586,pendiente,,
-1587,pendiente,,
-1588,pendiente,,
-1589,pendiente,,
-1590,pendiente,,
-1591,pendiente,,
-1592,pendiente,,
-1593,pendiente,,
-1594,pendiente,,
-1595,pendiente,,
-1596,pendiente,,
-1597,pendiente,,
-1598,pendiente,,
-1599,pendiente,,
-1600,pendiente,,
-1601,pendiente,,
-1602,pendiente,,
-1603,pendiente,,
-1604,pendiente,,
-1605,pendiente,,
-1606,pendiente,,
-1607,pendiente,,
-1608,pendiente,,
-1609,pendiente,,
-1610,pendiente,,
-1611,pendiente,,
-1612,pendiente,,
-1613,pendiente,,
-1614,pendiente,,
-1615,pendiente,,
-1616,pendiente,,
+1561,sin_regla,,el contrato es ley para las partes
+1562,sin_regla,,buena fe en la ejecución de los contratos
+1563,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1564,sin_regla,,la obligación de dar contiene la de entregar y conservar
+1565,sin_regla,,deber de custodia con el debido cuidado
+1566,sin_regla,,riesgo del cuerpo cierto a cargo del acreedor salvo mora
+1567,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1568,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1569,sin_regla,,opciones del acreedor en la obligación de hacer
+1570,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1571,sin_regla,,la obligación de no hacer se resuelve en perjuicios
+1572,sin_regla,,la indemnización comprende daño emergente y lucro cesante
+1573,sin_regla,,perjuicios desde la mora o la contravención
+1574,sin_regla,,perjuicios previsibles salvo dolo
+1575,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1576,sin_regla,,regla de interpretación: intención de los contratantes
+1577,sin_regla,,regla de interpretación: materia del contrato
+1578,sin_regla,,regla de interpretación: efecto útil
+1579,sin_regla,,regla de interpretación: naturaleza del contrato
+1580,sin_regla,,regla de interpretación: interpretación sistemática
+1581,sin_regla,,regla de interpretación: el ejemplo no restringe
+1582,sin_regla,,cláusulas ambiguas a favor del deudor o contra quien las redactó
+1583,sin_regla,,lista de modos de extinguir las obligaciones
+1584,sin_regla,,define el pago efectivo
+1585,sin_regla,,el pago se hace según el tenor de la obligación
+1586,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1587,sin_regla,,gastos del pago a cargo del deudor
+1588,sin_regla,,cualquiera puede pagar por el deudor
+1589,sin_regla,,quien paga sin conocimiento del deudor solo tiene reembolso
+1590,sin_regla,,quien paga contra la voluntad del deudor no tiene reembolso
+1591,sin_regla,,validez del pago que transfiere propiedad
+1592,sin_regla,,a quién se paga válidamente
+1593,sin_regla,,ratificación del pago a persona diversa
+1594,sin_regla,,casos de nulidad del pago al acreedor
+1595,sin_regla,,quiénes reciben por otros
+1596,sin_regla,,formas de diputar para recibir el pago
+1597,sin_regla,,el diputado no necesita capacidad
+1598,sin_regla,,el poder para demandar no faculta a recibir
+1599,sin_regla,,la facultad de recibir no se transmite
+1600,sin_regla,,revocación del diputado designado por ambos
+1601,sin_regla,,pago al acreedor o al tercero designado
+1602,sin_regla,,causas de inhabilidad del diputado
+1603,sin_regla,,lugar convenido del pago
+1604,sin_regla,,lugar supletorio del pago
+1605,sin_regla,,mudanza de domicilio no cambia el lugar
+1606,sin_regla,,deterioros del cuerpo cierto y sus efectos
+1607,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1608,sin_regla,,el juez puede ordenar pagar lo no disputado
+1609,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1610,sin_regla,,deudas distintas se pagan por separado
+1611,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1612,sin_regla,,imputación a elección del deudor o en la carta de pago
+1613,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1614,sin_regla,,el pago por consignación vale contra la voluntad del acreedor
+1615,sin_regla,,define la consignación
+1616,sin_regla,,requisitos de la oferta previa a la consignación
 1617,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
 1618,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
-1619,pendiente,,
-1620,pendiente,,
-1621,pendiente,,
-1622,pendiente,,
-1623,pendiente,,
-1624,pendiente,,
-1625,pendiente,,
-1626,pendiente,,
-1627,pendiente,,
-1628,pendiente,,
-1629,pendiente,,
-1630,pendiente,,
-1631,pendiente,,
-1632,pendiente,,
-1633,pendiente,,
-1634,pendiente,,
-1635,pendiente,,
-1636,pendiente,,
-1637,pendiente,,
-1638,pendiente,,
-1639,pendiente,,
-1640,pendiente,,
-1641,pendiente,,
-1642,pendiente,,
-1643,pendiente,,
-1644,pendiente,,
-1645,pendiente,,
-1646,pendiente,,
-1647,pendiente,,
-1648,pendiente,,
-1649,pendiente,,
-1650,pendiente,,
-1651,pendiente,,
-1652,pendiente,,
-1653,pendiente,,
-1654,pendiente,,
-1655,pendiente,,
-1656,pendiente,,
-1657,pendiente,,
-1658,pendiente,,
-1659,pendiente,,
-1660,pendiente,,
+1619,sin_regla,,diligencias si el acreedor está ausente
+1620,sin_regla,,expensas de la consignación a cargo del acreedor
+1621,sin_regla,,efectos de la consignación desde su fecha
+1622,sin_regla,,retiro de la consignación antes de la aceptación
+1623,sin_regla,,retiro tras la extinción: obligación nueva
+1624,sin_regla,,define la subrogación
+1625,sin_regla,,subrogación legal o convencional
+1626,sin_regla,,casos de subrogación legal
+1627,sin_regla,,subrogación convencional en la carta de pago
+1628,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1629,sin_regla,,sin preferencia entre prestamistas subrogados
+1630,sin_regla,,define la cesión de bienes
+1631,sin_regla,,admisión judicial de la cesión
+1632,sin_regla,,prueba de inculpabilidad del deudor
+1633,sin_regla,,casos en que los acreedores pueden rechazar la cesión
+1634,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1635,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1636,sin_regla,,arrepentimiento de la cesión antes de la venta
+1637,sin_regla,,"arreglos con la mayoría de acreedores concurrentes, según el procedimiento"
+1638,sin_regla,,el acuerdo de la mayoría obliga; privilegiados que se abstienen
+1639,sin_regla,,la cesión no aprovecha a codeudores
+1640,sin_regla,,reglas de la cesión se aplican al embargo
+1641,sin_regla,,define el beneficio de competencia
+1642,sin_regla,,a quiénes se debe el beneficio de competencia
+1643,sin_regla,,no se piden alimentos y beneficio de competencia a la vez
+1644,sin_regla,,define la novación
+1645,sin_regla,,el mandatario necesita facultad especial para novar
+1646,sin_regla,,validez de ambas obligaciones para novar
+1647,sin_regla,,tres modos de novación
+1648,sin_regla,,diputación para pagar o recibir no es novación
+1649,sin_regla,,novación y condición suspensiva
+1650,sin_regla,,la intención de novar debe constar
+1651,sin_regla,,el nuevo deudor no nova sin liberar al primitivo
+1652,sin_regla,,delegación contra la voluntad es cesión de acciones
+1653,sin_regla,,sin acción contra el deudor liberado salvo reserva
+1654,sin_regla,,delegado que se creía deudor
+1655,sin_regla,,delegado por quien se creía deudor
+1656,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1657,sin_regla,,la novación extingue los privilegios
+1658,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1659,sin_regla,,reserva con nuevo deudor o deudores solidarios
+1660,sin_regla,,renovación de prendas e hipotecas
 1661,pendiente,,
 1662,pendiente,,
 1663,pendiente,,

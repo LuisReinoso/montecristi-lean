@@ -211,3 +211,4 @@ import LeyesEcuador.CodigoCivil.CivilFamilia
 import LeyesEcuador.CodigoCivil.CivilAlimentos
 import LeyesEcuador.CodigoCivil.CivilTutelas
 import LeyesEcuador.CodigoCivil.CivilCuradurias
+import LeyesEcuador.CodigoCivil.CivilPago
