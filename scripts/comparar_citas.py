@@ -69,6 +69,7 @@ norms = {
     "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
     "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
     "lopd": ("Discapacidades", "lopd-edicioneslegales-2025.pdf"),
+    "coplafip": ("Coplafip", "coplafip-lexis-2025.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -167,6 +168,10 @@ for norm, file_name in current_files.items():
     # La Ley de Compañías también escribe "Art. 276.Nota:" en los derogados.
     if norm == "ley-companias":
         current = re.sub(r"\bArt\. (\d+)\.(?=Nota:)", r"Art. \1.- ", current)
+
+    # El COPLAFIP escribe un innumerado con dos puntos ("Art. (..).-").
+    if norm == "coplafip":
+        current = current.replace("Art. (..).-", "Art. (...).-")
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.

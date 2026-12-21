@@ -14,6 +14,10 @@ R.O. 449, 20-X-2008.
 |-------------------|----------------|--------|
 | Lexis, publicado por el CACES | 30-V-2024 | <https://www.caces.gob.ec/wp-content/uploads/2026/08/CRE.pdf> |
 
+El 21-XII-2026 el CACES no respondió con un certificado verificable. La copia de Lexis del Cuerpo de
+Bomberos de Quito (<https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/constitucion26.pdf>, última reforma 30-V-2024) da el mismo resultado en
+todas las citas.
+
 Solo se leyó una copia consolidada. La consulta popular del 16-XI-2025 no
 aprobó ninguna reforma, así que no hay cambios posteriores conocidos.
 
@@ -76,6 +80,14 @@ Codificación 2005-017, R.O.-S. 167, 16-XII-2005.
 | Lexis, publicado por SENADI | 9-IV-2026 | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/22.-C%C3%B3digo-del-Trabajo.pdf> |
 | Ediciones Legales, publicado por Bicade | 14-V-2025 | <https://www.bicade.com.ec/wp-content/uploads/2025/05/CODIGO-DEL-TRABAJO-Actualizado-al-14-de-mayo-de-2025.pdf> |
 | Ediciones Legales, publicado por el Ministerio del Trabajo | 12-V-2023 | <https://www.trabajo.gob.ec/wp-content/uploads/2024/01/CODIGO_DEL_TRABAJO-CT.pdf> |
+
+El 21-XII-2026 el sitio del SENADI respondió 403 y el de Bicade, 404. Se revisó otra edición, la de
+Ediciones Legales que publica la ESPOL, con última reforma del 18-V-2026
+(<https://www.dspace.espol.edu.ec/bitstreams/803f1a69-34d0-4081-9b76-be66bfdecb23/download>). Lo que
+trae de esa fecha es la Resolución 04-2026 de la Corte Nacional (R.O.-S. 286), un criterio sobre el
+fondo global de la jubilación patronal (Art. 218) que no cambia el texto del código. 14 citas de la
+copia de Lexis no aparecen igual en esa edición. Las siete revisadas difieren en la escritura
+("quince (15) días", "Mas" por "Más") o en el corte del texto. Las citas se siguen comparando con Lexis.
 
 Las tres copias coinciden en los artículos formalizados. No se pudo descartar
 del todo una reforma entre abril y diciembre de 2026.
@@ -190,6 +202,9 @@ R.O.-2S. 52, 22-X-2009.
 |-------------------|----------------|--------|
 | Lexis, publicado por SENADI | 7-II-2023 | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/17.-Ley-Org%C3%A1nica-de-Garant%C3%ADas-Jurisdiccionales-y-Control-Constitucional.pdf> |
 | Ediciones Legales, publicado por la Defensoría Pública | 9-V-2024 | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3823/3/Ley%20Org%c3%a1nica%20de%20Garant%c3%adas%20Jurisdiccionales%20y%20Control%20Constitucional.%20%c3%9altima%20reforma.pdf> |
+
+El 21-XII-2026 el sitio del SENADI respondió 403. La copia de Lexis del Cuerpo de Bomberos de Quito
+(<https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/logjcc26.pdf>, misma última reforma) da el mismo resultado en todas las citas.
 
 Las citas se comparan con la copia de Lexis (`logjcc-lexis-2023.pdf`), que tiene 202 artículos.
 
@@ -624,6 +639,18 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   el artículo 1, numeral 49 de la ley del R.O.-6S. 142, manda entenderlos como la Junta de
   Política y Regulación Financiera y Monetaria.
 
+
+## Código Orgánico de Planificación y Finanzas Públicas (COPLAFIP)
+
+Segundo Suplemento del R.O. 306, 22-X-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | 13-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/copfp26.pdf> |
+| Ediciones Legales, publicado por la ESPE | 13-X-2025 | <https://usgn.espe.edu.ec/wp-content/uploads/2026/01/S4.-Codigo-Organico-de-Planificacion-y-Finanzas-Publicas.pdf> |
+
+Se bajó el 21 de diciembre de 2026 y se guarda como `coplafip-lexis-2025.pdf`. Las citas se
+comparan con esta copia. No se encontró una reforma posterior al 13-X-2025.
 
 ## Ley Orgánica de las Personas con Discapacidad
 
