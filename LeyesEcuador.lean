@@ -176,6 +176,9 @@ import LeyesEcuador.LeyCompanias.CompaniasAccionesDeResponsabilidad
 import LeyesEcuador.LeyCompanias.CompaniasFiscalizacionYBalances
 import LeyesEcuador.LeyCompanias.CompaniasSASCapitalYAcciones
 import LeyesEcuador.LeyCompanias.CompaniasSASAsambleaYActos
+import LeyesEcuador.LeyCompanias.CompaniasAuditoriaYBeneficioColectivo
+import LeyesEcuador.LeyCompanias.CompaniasTransformacionYFusion
+import LeyesEcuador.LeyCompanias.CompaniasEscisionEIntervencion
 import LeyesEcuador.COGEP.Terminos
 import LeyesEcuador.COGEP.Recursos
 import LeyesEcuador.COGEP.TiposDeProceso
