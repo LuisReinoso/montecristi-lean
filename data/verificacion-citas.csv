@@ -5252,6 +5252,27 @@ Rimpe.lean,145,lrti,22,sí,no,1.0,97.9,97.9,sí,efectuadas por negocios populare
 Rimpe.lean,161,lrti,22,sí,no,1.0,97.10,97.10,sí,no estarán sujetos a retención en la fuente del impuesto a la renta los pagos efectuados a contribuyentes categorizados
 Rimpe.lean,163,lrti,12,sí,no,1.0,97.10,63 97.10,sí,en los porcentajes que mediante resolución establezca el servicio de rentas internas
 Rimpe.lean,170,lrti,13,sí,no,1.0,97.10,97.10,sí,el valor de dichas retenciones constituirá crédito tributario para el pago del impuesto
+ComfBancaPublica.lean,22,comf,8,sí,no,1.0,373,373,sí,un delegado permanente del presidente de la república
+ComfBancaPublica.lean,22,comf,7,sí,no,1.0,373,373,sí,los titulares de tres secretarías de estado
+ComfBancaPublica.lean,23,comf,13,sí,no,1.0,373,373 innumerado-tras-520-7,sí,el titular de la secretaría de estado a cargo de la política económica
+ComfBancaPublica.lean,46,comf,9,sí,no,1.0,373 409,373 409,sí,dentro del plazo de ocho días de su designación
+ComfBancaPublica.lean,67,comf,11,sí,no,1.0,374,88 374 377,sí,experiencia profesional en áreas relacionadas de por lo menos cinco años
+ComfBancaPublica.lean,70,comf,5,sí,no,1.0,377,14 88 377,sí,título profesional de cuarto nivel
+ComfBancaPublica.lean,70,comf,11,sí,no,1.0,377,88 374 377,sí,experiencia profesional en áreas relacionadas de por lo menos cinco años
+ComfBancaPublica.lean,99,comf,26,sí,no,1.0,375 410,375 410,sí,aprobar las operaciones activas y contingentes que individualmente excedan el 2 del patrimonio técnico y sus garantías y
+ComfBancaPublica.lean,126,comf,33,sí,no,1.0,375,375,sí,en el caso de la entidad financiera pública a cargo del financiamiento a los gobiernos autónomos descentralizados las fu
+ComfBancaPublica.lean,138,comf,14,sí,no,1.0,382,382,sí,por disposición del directorio o por norma de carácter general que expida la junta
+ComfBancaPublica.lean,139,comf,28,sí,no,1.0,382,382,sí,cuando se comprometan recursos del presupuesto general del estado para los aumentos de capital suscrito y pagado se requ
+ComfBancaPublica.lean,148,comf,7,sí,no,1.0,194 383 415,383,sí,previa autorización del organismo de control pertinente
+ComfBancaPublica.lean,149,comf,14,sí,no,1.0,194 383 415,383,sí,aquellas operaciones no determinadas en este código deberán obtener la autorización de la junta
+ComfBancaPublica.lean,150,comf,9,sí,no,1.0,194 383 415,415,sí,que fueren previamente autorizadas por la superintendencia de bancos
+ComfBancaPublica.lean,151,comf,5,sí,no,1.0,194 383 415,415,sí,no definidas en este código
+ComfBancaPublica.lean,163,comf,35,sí,no,1.0,384,384,sí,a la fecha de vigencia de este código posean inversiones en el capital de entidades financieras de derecho privado de se
+ComfBancaPublica.lean,165,comf,5,sí,no,1.0,384,384,sí,deberán consolidar sus estados financieros
+ComfBancaPublica.lean,187,comf,18,sí,no,1.0,386,386,sí,de toda clase de impuestos fiscales municipales y especiales con excepción del impuesto al valor agregado por servicios
+ComfBancaPublica.lean,189,comf,10,sí,no,1.0,386,386,sí,por la emisión de títulos y obligaciones de carácter financiero
+ComfBancaPublica.lean,189,comf,10,sí,no,1.0,386,386,sí,del impuesto de alcabala de registro y sus respectivos adicionales
+ComfBancaPublica.lean,195,comf,27,sí,no,1.0,386 2415,386,sí,la prescripción de las acciones para la recuperación de sus créditos se operarán en el doble del tiempo establecido para
 ComfBancoCentral.lean,21,comf,24,sí,no,1.0,29,29,sí,el capital autorizado y pagado del banco central del ecuador no será inferior a cien millones de dólares de los estados
 ComfBancoCentral.lean,28,comf,6,sí,no,1.0,29,29,sí,se prohibe reducir el capital autorizado
 ComfBancoCentral.lean,39,comf,15,sí,no,1.0,29,29,sí,en el plazo de treinta días posteriores a la recepción del informe emitirá su pronunciamiento
@@ -5692,6 +5713,31 @@ ComfServidores.lean,358,comf,9,sí,no,1.0,71,71,sí,empezarán a regir desde la 
 ComfServidores.lean,373,comf,20,sí,no,1.0,72 77 93,72 77,sí,perderán su condición de reservados después de un 1 año desde la fecha de la resolución que dispone la liquidación
 ComfServidores.lean,375,comf,18,sí,no,1.0,72 77 93,93,sí,después de ciento ochenta días desde la fecha de la resolución que dispone la liquidación de una entidad
 ComfServidores.lean,389,comf,24,sí,no,1.0,72 77,72 77,sí,no tendrán el carácter de reservados ni gozarán de sigilo bancario ante la asamblea nacional fiscalía general del estado
+ComfSigilo.lean,19,comf,12,sí,no,1.0,345,345,sí,no estarán protegidos por la cobertura de la garantía de seguro privado
+ComfSigilo.lean,20,comf,9,sí,no,1.0,345,345,sí,sentenciadas por delitos de narcotráfico o lavado de activos
+ComfSigilo.lean,21,comf,8,sí,no,1.0,345,345,sí,que no estén legamente constituidas en el ecuador
+ComfSigilo.lean,25,comf,25,sí,no,1.0,344 346,346,sí,se computará la totalidad de las pólizas que registre cada persona natural o jurídica pública o privada en la empresa de
+ComfSigilo.lean,43,comf,22,sí,no,1.0,329 347,347,sí,se activará a partir de la notificación que haga el órgano de control a la corporación con la declaratoria de liquidació
+ComfSigilo.lean,48,comf,22,sí,no,1.0,331 347,347,sí,producirá la subrogación de pleno derecho a favor de la misma de los derechos de acreedor frente a la compañía de seguro
+ComfSigilo.lean,60,comf,18,sí,no,1.0,349,349,sí,una contribución básica de hasta el 0 7 sobre el valor de las primas netas de seguros directos
+ComfSigilo.lean,61,comf,18,sí,no,1.0,349,349,sí,una contribución variable de hasta el 0 8 del mismo valor en función de las calificaciones de riesgo
+ComfSigilo.lean,62,comf,15,sí,no,1.0,349,349,sí,cuyo máximo porcentaje no podrá sobrepasar en ningún caso el 120 de la contribución básica
+ComfSigilo.lean,88,comf,8,sí,no,1.0,353,353,sí,los depósitos y demás captaciones de cualquier naturaleza
+ComfSigilo.lean,91,comf,7,sí,no,1.0,353,353,sí,las demás operaciones quedan sujetas a reserva
+ComfSigilo.lean,93,comf,14,sí,no,1.0,353,353,sí,no habrá reserva respecto de la extinción total o parcial de las operaciones activas
+ComfSigilo.lean,96,comf,16,sí,no,1.0,353,353,sí,no se aplicará el sigilo ni reserva a los recursos de las entidades del sector público
+ComfSigilo.lean,103,comf,17,sí,no,1.0,353,353,sí,su titular o a quien haya sido expresamente autorizado por él o a quien lo represente legalmente
+ComfSigilo.lean,106,comf,9,sí,no,1.0,353,353,sí,la firma de auditoría externa contratada por la entidad
+ComfSigilo.lean,108,comf,22,sí,no,1.0,353,353,sí,quien demuestre un interés legítimo y siempre que no sea previsible que el conocimiento de esta información pueda ocasio
+ComfSigilo.lean,117,comf,8,sí,no,1.0,353 354,354,sí,no se aplican las disposiciones del artículo precedente
+ComfSigilo.lean,138,comf,24,sí,no,1.0,354,354,sí,la responsabilidad inherente al sigilo y la reserva el traslado de esta responsabilidad no aplica en el caso de los nume
+ComfSigilo.lean,150,comf,6,sí,no,1.0,360,360,sí,no tendrá restricciones para el titular
+ComfSigilo.lean,154,comf,5,sí,no,1.0,358,358,sí,los reportes de información crediticia
+ComfSigilo.lean,158,comf,13,sí,no,1.0,358 360,358,sí,la información de riesgo crediticio no tendrá una antigüedad mayor a 4 años
+ComfSigilo.lean,159,comf,23,sí,no,1.0,358 360,358,sí,harán referencia únicamente a las operaciones vigentes vencidas o canceladas de los dos 2 últimos años anteriores a la f
+ComfSigilo.lean,161,comf,11,sí,no,1.0,358 360,360,sí,la información de las operaciones de los tres 3 últimos años
+ComfSigilo.lean,168,comf,10,sí,no,1.0,358,358,sí,la última fecha de vigencia de la operación de crédito
+ComfSigilo.lean,186,comf,37,sí,no,1.0,innumerado-tras-360-1,innumerado-tras-360-1,sí,deberá iniciar en un máximo de sesenta 60 días transcurridos desde la autorización correspondiente caso contrario la ent
 ComfSolvencia.lean,24,comf,15,sí,no,1.0,165,165,sí,el capital suscrito y pagado será al menos el 50 del monto del capital autorizado
 ComfSolvencia.lean,33,comf,18,sí,no,1.0,168,168,sí,constituir un fondo de reserva legal que ascenderá al menos al 50 de su capital suscrito y pagado
 ComfSolvencia.lean,37,comf,18,sí,no,1.0,168,168,sí,para formar esta reserva legal las entidades financieras destinarán por lo menos el 10 de sus utilidades anuales

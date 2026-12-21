@@ -216,6 +216,8 @@ import LeyesEcuador.CodigoMonetario.ComfServicios
 import LeyesEcuador.CodigoMonetario.ComfProhibiciones
 import LeyesEcuador.CodigoMonetario.ComfSupervision
 import LeyesEcuador.CodigoMonetario.ComfLiquidacion
+import LeyesEcuador.CodigoMonetario.ComfSigilo
+import LeyesEcuador.CodigoMonetario.ComfBancaPublica
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios

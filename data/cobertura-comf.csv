@@ -392,49 +392,49 @@ innumerado-tras-6-1,sin_regla,,"Los reguladores procuran acoger estándares inte
 342,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Auditoría externa anual de las cuentas del Fondo de Liquidez
 343,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Devolución de aportes: total en exclusión o liquidación, solo el exceso en la fusión"
 344,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Fondo de Seguros Privados: póliza vigente, prima pagada entera y tope de la Junta"
-345,pendiente,,
-346,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
-350,pendiente,,
-351,pendiente,,
-352,pendiente,,
-353,pendiente,,
-354,pendiente,,
-355,pendiente,,
-356,pendiente,,
-357,pendiente,,
-358,pendiente,,
-359,pendiente,,
-360,pendiente,,
-innumerado-tras-360-1,pendiente,,
-361,pendiente,,
-362,pendiente,,
-363,pendiente,,
+345,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,Dos exclusiones del seguro privado: condenados por narcotráfico o lavado y pólizas de aseguradoras no constituidas en el Ecuador
+346,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,El monto protegido suma todas las pólizas de una persona en la aseguradora
+347,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,El Fondo se activa con la notificación de la liquidación y la COSEDE se subroga por lo pagado
+348,sin_regla,,"Crea el fideicomiso del Fondo de Seguros Privados, inembargable y exento de impuestos; quienes le prestan no pueden cobrar a los aportantes"
+349,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,"Contribución básica de hasta 0,7 % y variable de hasta 0,8 % y 120 % de la básica"
+350,sin_regla,,Las contribuciones al Fondo son inembargables y la COSEDE puede pedir que se debiten de las cuentas de la aseguradora
+351,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Auditoría externa anual del Fondo de Seguros Privados
+352,sin_regla,,"Protege los datos personales que guardan las entidades y remite los casos de entrega al titular, su autorización o el Código"
+353,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,"Sigilo de los depósitos y reserva de las demás operaciones, según quién pide"
+354,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,Ocho excepciones al sigilo; en los numerales 6 y 7 no se traslada la responsabilidad
+355,sin_regla,,Prohíbe divulgar información sujeta a sigilo o reserva a cualquier persona; la sanción es la del Art. 272
+356,sin_regla,,"Deber de organismos, accionistas y administradores de denunciar ""acto seguido"" los indicios de delito; valorar el indicio no es computable"
+357,sin_regla,,"Define el servicio de referencias crediticias, sus fuentes y quién lo presta; el contenido del registro lo determina la Junta"
+358,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,Información crediticia de hasta cuatro años y reportes de los dos últimos (I-1451)
+359,sin_regla,,La Junta regula los requisitos de las empresas de referencias crediticias; las tarifas se pactan libremente
+360,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,"Terceros autorizados consultan tres años; el titular, sin restricciones (I-1451)"
+innumerado-tras-360-1,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,La gestión de cobro empieza en sesenta días o la cobradora queda inhabilitada
+361,sin_regla,,Siete menciones mínimas del decreto que crea una entidad financiera pública; no dice qué pasa si falta una
+362,sin_regla,,La denominación de una entidad pública debe mostrar su naturaleza pública y distinguirse de las demás
+363,sin_regla,,La organización de las entidades públicas sigue lo que determine la Junta
 364,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"El Presidente puede cerrar por decreto una entidad pública, que se liquida de forma voluntaria"
-365,pendiente,,
-366,pendiente,,
-367,pendiente,,
-368,pendiente,,
-369,pendiente,,
-370,pendiente,,
-371,pendiente,,
-372,pendiente,,
-373,pendiente,,
-374,pendiente,,
-375,pendiente,,
-376,pendiente,,
-377,pendiente,,
-378,pendiente,,
-379,pendiente,,
-380,pendiente,,
-381,pendiente,,
-382,pendiente,,
-383,pendiente,,
-384,pendiente,,
-385,pendiente,,
-386,pendiente,,
+365,sin_regla,,"Naturaleza de derecho público y autonomía de las entidades financieras públicas, con el orden de normas que las rigen"
+366,sin_regla,,"El objeto, el tipo y los segmentos de cada entidad pública se fijan en su decreto de creación"
+367,sin_regla,,Patrimonio autónomo formado por los bienes que señale el decreto ejecutivo
+368,sin_regla,,"Duración, domicilio y estatuto de las entidades públicas, con aprobación del directorio y de la Superintendencia de Bancos; no fija años"
+369,sin_regla,,"Nueve objetivos del financiamiento público (vivienda, innovación, emprendimiento de mujeres y otros); son fines, no condiciones de un crédito"
+370,sin_regla,,Faculta a las entidades públicas a ser administradores fiduciarios
+371,sin_regla,,"El gobierno de una entidad pública es su directorio y su gerencia general, y sus miembros son administradores"
+372,sin_regla,,Atribuye a la Junta dictar las políticas públicas de las entidades financieras públicas
+373,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,Directorio de cinco miembros con voto dirimente y notificación en ocho días (I-1452)
+374,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,Requisitos de los delegados: tercer nivel y cinco años de experiencia
+375,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,El directorio aprueba o conoce lo que pasa del 2 % del patrimonio técnico; dos funciones pasan a la junta en el banco de los GAD
+376,sin_regla,,"Funciones del presidente del directorio público: convocar, presidir, firmar actas e informar"
+377,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,Requisitos del gerente: cuarto nivel y cinco años de experiencia
+378,sin_regla,,"Funciones del gerente general, incluida la coactiva; son atribuciones sin límite de monto en el artículo"
+379,sin_regla,,La gestión administrativa de las entidades públicas es desconcentrada
+380,sin_regla,,"El personal se rige por la LOSEP o el Código del Trabajo ""según el caso""; el criterio para separarlos está en esas leyes"
+381,sin_regla,,El capital y las reservas de las entidades públicas no pueden ser menores que los que determine la Junta; la cifra no está en la ley
+382,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,El aumento de capital con recursos del Presupuesto necesita dictamen previo de finanzas
+383,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"Operaciones del Art. 194 con permiso del organismo de control; las demás, con el de la Junta"
+384,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"Conservan las inversiones de más del 50 % que tenían al entrar en vigencia el Código, y consolidan"
+385,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Prohibiciones de la banca pública y su gravedad (I-1442)
+386,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"Exenciones, salvo el IVA por servicios, y prescripción en el doble del tiempo (I-1453)"
 387,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"Control de las entidades públicas, con la excepción de la de economía popular y solidaria"
 388,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Nulidad de los actos de control fuera del ámbito de la Contraloría o de las superintendencias
 389,pendiente,,
