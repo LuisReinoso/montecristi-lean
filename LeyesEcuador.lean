@@ -299,3 +299,7 @@ import LeyesEcuador.Coplafip.CoplafipModificaciones
 import LeyesEcuador.Coplafip.CoplafipDeuda
 import LeyesEcuador.Coplafip.CoplafipComiteDeuda
 import LeyesEcuador.Coplafip.CoplafipTesoreria
+import LeyesEcuador.Coplafip.CoplafipReglaDeuda
+import LeyesEcuador.Coplafip.CoplafipReglaGasto
+import LeyesEcuador.Coplafip.CoplafipMetas
+import LeyesEcuador.Coplafip.CoplafipCorrectivas

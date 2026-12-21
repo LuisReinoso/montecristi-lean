@@ -200,36 +200,36 @@ innumerado-tras-160-1,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,A
 175,sin_regla,,Contenido mínimo del sistema de información fiscal; la responsabilidad por incumplir se remite a otras normas y el período al reglamento
 176,sin_regla,,"Empresas y banca públicas publican estados financieros auditados, sin fecha ni sanción"
 177,sin_regla,,"Las entidades divulgan su información financiera y de gestión a la ciudadanía ""de conformidad con la ley"""
-innumerado-tras-177-1,pendiente,,sin leer
-innumerado-tras-177-2,pendiente,,sin leer
-innumerado-tras-177-3,pendiente,,sin leer
-innumerado-tras-177-4,pendiente,,sin leer
-innumerado-tras-177-5,pendiente,,sin leer
-innumerado-tras-177-6,pendiente,,sin leer
-innumerado-tras-177-7,pendiente,,sin leer
-innumerado-tras-177-8,pendiente,,sin leer
-innumerado-tras-177-9,pendiente,,sin leer
-innumerado-tras-177-10,pendiente,,sin leer
-innumerado-tras-177-11,pendiente,,sin leer
-innumerado-tras-177-12,pendiente,,sin leer
-innumerado-tras-177-13,pendiente,,sin leer
-innumerado-tras-177-14,pendiente,,sin leer
-innumerado-tras-177-15,pendiente,,sin leer
-innumerado-tras-177-16,pendiente,,sin leer
-innumerado-tras-177-17,pendiente,,sin leer
-innumerado-tras-177-18,pendiente,,sin leer
-innumerado-tras-177-19,pendiente,,sin leer
-innumerado-tras-177-20,pendiente,,sin leer
-innumerado-tras-177-21,pendiente,,sin leer
-innumerado-tras-177-22,pendiente,,sin leer
-innumerado-tras-177-23,pendiente,,sin leer
-innumerado-tras-177-24,pendiente,,sin leer
-innumerado-tras-177-25,pendiente,,sin leer
-innumerado-tras-177-26,pendiente,,sin leer
-innumerado-tras-177-27,pendiente,,sin leer
-innumerado-tras-177-28,pendiente,,sin leer
-innumerado-tras-177-29,pendiente,,sin leer
-innumerado-tras-177-30,pendiente,,sin leer
-178,pendiente,,sin leer
-179,pendiente,,sin leer
-180,pendiente,,sin leer
+innumerado-tras-177-1,sin_regla,,Ámbito de las reglas fiscales: remite a cada regla y respeta la autonomía de los GAD y la seguridad social; a los bancos públicos los envía a sus normas de liquidez
+innumerado-tras-177-2,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,"Egresos permanentes, igual al Art. 286 de la Constitución; quién califica la excepción (I-1719)"
+innumerado-tras-177-3,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,Límite de 40 % del PIB y camino de la Disposición Transitoria Vigésima Sexta (I-1714)
+innumerado-tras-177-4,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,"Límites de los GAD: 200 % y 25 %, o 300 % y 40 % (I-1715)"
+innumerado-tras-177-5,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,Quién aprueba el plan de una empresa pública y prohibición de darle crédito
+innumerado-tras-177-6,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,Condiciones para que la seguridad social se endeude
+innumerado-tras-177-7,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Qué metas de resultado primario obligan y a quién
+innumerado-tras-177-8,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Límite de aumento del gasto primario computable (I-1716)
+innumerado-tras-177-9,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,"Misma fórmula para los GAD, sin descontar preasignaciones"
+innumerado-tras-177-10,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,"Espacio contracíclico de hasta 1 % del PIB, con compensación (I-1717)"
+innumerado-tras-177-11,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Descuento del crecimiento de educación y salud
+innumerado-tras-177-12,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Actualización de la tasa de largo plazo cada dos años
+innumerado-tras-177-13,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Crecimiento del gasto permanente
+innumerado-tras-177-14,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Dictamen previo y fuente propia de los beneficios de la seguridad social
+innumerado-tras-177-15,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Aporte y uso del fondo de estabilización
+innumerado-tras-177-16,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,"Causales, duración y aprobación de la suspensión (I-1718)"
+innumerado-tras-177-17,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,15 de abril y siete días más
+innumerado-tras-177-18,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Calendario del Comité y dos tercios para rechazar (I-1702)
+innumerado-tras-177-19,sin_regla,,"Los objetivos y límites se publican por acuerdo ministerial y se actualizan cada año; no fija fecha, a diferencia de las metas del innumerado 20"
+innumerado-tras-177-20,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Publicación hasta el 30 de abril
+innumerado-tras-177-21,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Once miembros
+innumerado-tras-177-22,sin_regla,,Con qué reportes se comprueba el cumplimiento de las reglas y quién responde del seguimiento
+innumerado-tras-177-23,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Informes trimestrales
+innumerado-tras-177-24,sin_regla,,Informe anual sobre el cumplimiento del ejercicio anterior; la fecha la pone el calendario del reglamento
+innumerado-tras-177-25,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Bloqueo al pasar del 95 % del límite (I-1720)
+innumerado-tras-177-26,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Un mes para mitigar el riesgo advertido
+innumerado-tras-177-27,sin_regla,,"Constatado el incumplimiento, se comunica a la entidad para que corrija; los plazos están en los innumerados 28 a 30"
+innumerado-tras-177-28,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,"Contenido, quince días para las reformas y vigencia del plan (I-1721)"
+innumerado-tras-177-29,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Un mes para registrar el plan (I-1721)
+innumerado-tras-177-30,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Seguimiento trimestral y treinta días para aplicar las medidas
+178,sin_regla,,La máxima autoridad y los servidores de presupuesto responden por la gestión y las asignaciones; la presunta falta se comunica a las autoridades de control
+179,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Cinco infracciones; la sanción la fijan otras leyes
+180,sin_regla,,Responsabilidad administrativa por incumplir las reglas fiscales; la determina la Contraloría según su ley
