@@ -198,6 +198,9 @@ import LeyesEcuador.CodigoMonetario.ComfBancoCentral
 import LeyesEcuador.CodigoMonetario.ComfSolvencia
 import LeyesEcuador.CodigoMonetario.ComfLimitesCredito
 import LeyesEcuador.CodigoMonetario.ComfSanciones
+import LeyesEcuador.CodigoMonetario.ComfCheques
+import LeyesEcuador.CodigoMonetario.ComfChequesAcciones
+import LeyesEcuador.CodigoMonetario.ComfSeguroDepositos
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios

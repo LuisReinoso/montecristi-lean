@@ -623,6 +623,10 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   Monetaria", "Junta de Política y Regulación Financiera"). La nota general de Lexis, con base en
   el artículo 1, numeral 49 de la ley del R.O.-6S. 142, manda entenderlos como la Junta de
   Política y Regulación Financiera y Monetaria.
+- Remisiones que ya no encajan en el texto vigente. El Art. 315, numeral 4, manda restituir el
+  sobrante del seguro "luego de transcurrido el plazo establecido en el artículo 33", pero el
+  Art. 33 es la regla de respaldo y no tiene plazo: el modelo calcula la diferencia y no la fecha.
+  El Art. 516 todavía dice "juicio verbal sumario" (I-1421).
 
 
 ## Ley Orgánica de las Personas con Discapacidad

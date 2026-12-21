@@ -362,36 +362,36 @@ innumerado-tras-6-1,pendiente,,
 312,pendiente,,
 313,pendiente,,
 314,pendiente,,
-315,pendiente,,
-316,pendiente,,
-317,pendiente,,
-318,pendiente,,
-319,pendiente,,
-320,pendiente,,
-321,pendiente,,
-322,pendiente,,
-323,pendiente,,
-324,pendiente,,
-325,pendiente,,
-326,pendiente,,
-327,pendiente,,
-328,pendiente,,
-329,pendiente,,
-330,pendiente,,
-331,pendiente,,
-332,pendiente,,
-333,pendiente,,
-334,pendiente,,
-335,pendiente,,
-336,pendiente,,
-337,pendiente,,
-338,pendiente,,
-339,pendiente,,
-340,pendiente,,
+315,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Once lugares de pago; depósitos y proveedores partidos en el monto asegurado, tres meses para reclamar, prorrata del numeral 4 (I-1424, I-1425)"
+316,sin_regla,,Permite usar los valores no reclamados para pagar en el orden del Art. 315; es una facultad y el plazo lo fija cada liquidación
+317,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"No reclamado al final: dinero a la Cuenta Única del Tesoro, otros activos a la gestión inmobiliaria del Estado"
+318,sin_regla,,"Actos de cierre de la liquidación (conciliación, balance, informe final y extinción) sin plazo ni cifra"
+319,sin_regla,,Asigna la administración del Seguro de Depósitos a la COSEDE
+320,sin_regla,,Obliga a contribuir al Seguro de Depósitos y al Fondo de Liquidez; los montos los fijan los Arts. 326 y 336 por remisión a la Junta
+321,sin_regla,,Los recursos del seguro van en fideicomisos administrados por el Banco Central; regla de organización
+322,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,El seguro cubre depósitos en entidades autorizadas de los sectores privado y popular y solidario
+323,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Seis exclusiones del seguro: vinculados, administradores populares, exceso, exterior, obligaciones y condiciones incumplidas (I-1423)"
+324,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Un fideicomiso del seguro para el sector privado y otro para el popular y solidario
+325,sin_regla,,"Lista las seis fuentes de recursos del seguro y su naturaleza pública, inembargable y exenta de tributos; no fija cuánto aporta cada una"
+326,sin_regla,,Primas fija y variable del seguro según riesgo; el valor y la periodicidad los determina la Junta
+327,sin_regla,,"Principios de inversión del Seguro de Depósitos (seguridad, liquidez, diversificación y rentabilidad), sin límites numéricos"
+328,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Monto asegurado: dos fracciones básicas con piso de US$ 32.000; tope de otros segmentos y del fideicomiso (I-1423)
+329,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,El seguro es exigible desde la notificación de la liquidación forzosa a la COSEDE
+330,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,La COSEDE toma el lugar del acreedor por el valor pagado; requisitos y procedimiento remitidos a su norma
+331,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,La COSEDE se subroga por lo pagado; la deuda total de la entidad no cambia
+332,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Control de cada fideicomiso del seguro: Superintendencia de Bancos o de Economía Popular y Solidaria
+333,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Crédito del Fondo de Liquidez solo con la solvencia del Art. 190 y liquidez en regla
+334,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Un fideicomiso del Fondo de Liquidez por sector, igual que en el Art. 324"
+335,sin_regla,,"Fuentes del Fondo de Liquidez y su naturaleza privada e inembargable, al revés del seguro del Art. 325; sin montos"
+336,sin_regla,,Aportes al Fondo de Liquidez diferenciados por sector; monto y periodicidad los determina la Junta
+337,sin_regla,,Principios de inversión del Fondo de Liquidez y prohibición de comprar bonos del Ministerio de Finanzas; sin límite numérico
+338,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Crédito ordinario de un día hábil renovable y extraordinario de hasta 365 días
+339,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Ordinario hasta el aporte de la entidad; extraordinario con solvencia mínima
+340,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Aporte inicial de US$ 50.000 y garantía del 140 % del crédito extraordinario
 341,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Exposición del Fondo de Liquidez: 30 % de activos y 100 % del patrimonio técnico
-342,pendiente,,
-343,pendiente,,
-344,pendiente,,
+342,sin_regla,,"Auditoría externa anual de las cuentas del Fondo de Liquidez, calificada por la superintendencia de cada sector; no dice fecha ni consecuencia"
+343,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Devolución de aportes: total en exclusión o liquidación, solo el exceso en la fusión"
+344,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Fondo de Seguros Privados: póliza vigente, prima pagada entera y tope de la Junta"
 345,pendiente,,
 346,pendiente,,
 347,pendiente,,
@@ -534,46 +534,46 @@ innumerado-tras-360-1,pendiente,,
 475,pendiente,,
 476,pendiente,,
 477,pendiente,,
-478,pendiente,,
-479,pendiente,,
-480,pendiente,,
-481,pendiente,,
-482,pendiente,,
-483,pendiente,,
-484,pendiente,,
-485,pendiente,,
-486,pendiente,,
-487,pendiente,,
-488,pendiente,,
-489,pendiente,,
-490,pendiente,,
-491,pendiente,,
-492,pendiente,,
-493,pendiente,,
-494,pendiente,,
-495,pendiente,,
-496,pendiente,,
-497,pendiente,,
-498,pendiente,,
-499,pendiente,,
-500,pendiente,,
-501,pendiente,,
-502,pendiente,,
-503,pendiente,,
-504,pendiente,,
-505,pendiente,,
-506,pendiente,,
-507,pendiente,,
-508,pendiente,,
-509,pendiente,,
-510,pendiente,,
-511,pendiente,,
-512,pendiente,,
-513,pendiente,,
-514,pendiente,,
-515,pendiente,,
-516,pendiente,,
-517,pendiente,,
-518,pendiente,,
-519,pendiente,,
-520,pendiente,,
+478,sin_regla,,"Define el cheque y nombra a girador, girado y beneficiario"
+479,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Seis menciones; si falta una no vale como cheque
+480,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,La estipulación de intereses se tiene por inexistente: se paga el importe
+481,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Las firmas inválidas no liberan a los demás firmantes
+482,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Quien firma sin poder o excediéndolo se obliga por sí mismo
+483,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El girador siempre responde; la cláusula que lo exime no vale
+484,sin_regla,,Prohíbe emitir cheques por duplicado sin fijar la consecuencia
+485,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Hasta tres endosos dentro del monto de la Junta; el parcial es nulo y la condición no escrita
+486,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El endoso se escribe en el cheque y lo firma el endosante
+487,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El endoso transmite los derechos; prohibido en blanco o al portador
+488,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El endosante garantiza el pago salvo cláusula en contrario
+489,sin_regla,,Llama tenedor legítimo al beneficiario del cheque; calificación sin efecto propio en el artículo
+490,sin_regla,,"Las excepciones personales no se oponen al tenedor salvo que haya obrado a sabiendas en perjuicio del deudor, y eso lo califica el juez"
+491,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Endoso tras el protesto o el plazo: solo cesión ordinaria; sin fecha se presume anterior
+492,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,"El girado paga o protesta; multa por el valor del cheque si pone una leyenda, con tres excepciones"
+493,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Presentación en 20 días o en 90 si se giró en el exterior (I-1416)
+494,sin_regla,,Equipara la presentación en cámara de compensación a la presentación para el pago
+495,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Revocatoria sin efecto si no hay fondos; retención hasta seis meses tras el plazo de presentación
+496,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,La muerte del girador no invalida el cheque; con quiebra conocida no se paga
+497,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Pago parcial hasta los fondos disponibles; el saldo queda como protestado
+498,sin_regla,,"El girado comprueba la regularidad del endoso y la identidad de quien cobra, no la firma del endosante; deber de verificación sin medida"
+499,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,"Multa del 10 % del cheque protestado, debitada hasta el saldo (I-1419)"
+500,sin_regla,,Permite cruzar cheques según las normas de la Junta
+501,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Cheque no negociable: solo a cuenta del beneficiario o en moneda a este o al cesionario
+502,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Perjuicios del girado hasta el importe del cheque
+503,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El cheque certificado obliga al girado y libera al girador
+504,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Acción si se presentó a tiempo, no se pagó y hay protesto en una de tres formas"
+505,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Presentación tardía: pierde la acción contra el endosante y, si la liquidación consumió los fondos, contra el girador"
+506,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,Solidaridad: a cada obligado se le puede exigir la deuda entera
+507,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Reclamo: importe, intereses a la tasa máxima desde el protesto y gastos (I-1420)"
+508,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Regreso: suma pagada, intereses desde el pago y costas (I-1420)"
+509,sin_regla,,El obligado que paga puede exigir el cheque protestado y un recibo; derecho documental sin cálculo
+510,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,La fuerza mayor prorroga el plazo hasta que cesa; el hecho personal no
+511,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,Texto alterado: cada firmante debe según el texto que firmó
+512,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Prescripción de seis meses desde el fin del plazo de presentación, o desde el pago o la demanda (I-1417)"
+513,sin_regla,,Remite la interrupción de la prescripción del cheque a la ley general
+514,sin_regla,,Lista los asuntos que rige la ley del Estado donde se paga el cheque; el resultado depende de una ley extranjera
+515,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Presentación y protesto en día hábil; prórroga al primer día hábil y feriados intermedios incluidos (I-1416)
+516,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Título ejecutivo si falta de fondos y protesto en plazo, o comprobante de pago parcial (I-1421)"
+517,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El girado puede pagar hasta trece meses después de la emisión (I-1418)
+518,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Cheque falsificado: pérdida según numeración, culpa y reclamo en seis meses (I-1422)"
+519,sin_regla,,Atribuye a la Junta y al Banco Central la regulación de los cheques y de sus imágenes digitalizadas
+520,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Multas de 1 a 30 salarios básicos por incumplir el capítulo de cheques

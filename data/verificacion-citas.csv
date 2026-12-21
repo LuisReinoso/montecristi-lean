@@ -4827,6 +4827,61 @@ ComfBancoCentral.lean,229,comf,30,sí,no,1.0,128,128,sí,las operaciones de rede
 ComfBancoCentral.lean,278,comf,14,sí,no,1.0,56,56,sí,el banco central del ecuador no proporcionará financiamiento directo ni indirecto al gobierno central
 ComfBancoCentral.lean,279,comf,19,sí,no,1.0,56,56,sí,se exceptúa de éstas prohibiciones a las operaciones contingentes necesarias para la actividad de comercio exterior del
 ComfBancoCentral.lean,281,comf,32,sí,no,1.0,56,56,sí,el banco central del ecuador no comprará valores emitidos por el estado por ninguna entidad estatal del sector público s
+ComfCheques.lean,43,comf,16,sí,no,1.0,479,479,sí,el cheque en el que falte alguno de los requisitos indicados no tendrá validez como cheque
+ComfCheques.lean,55,comf,16,sí,no,1.0,480,480,sí,el importe del cheque no genera intereses por tanto toda estipulación sobre intereses se reputa inexistente
+ComfCheques.lean,65,comf,13,sí,no,1.0,481,481,sí,las obligaciones de cualesquiera otros firmantes no dejarán por eso de ser válidas
+ComfCheques.lean,82,comf,26,sí,no,1.0,482,482,sí,quien firme un cheque como representante de una persona de la que no tenga poder para actuar se obliga por sí mismo en v
+ComfCheques.lean,83,comf,14,sí,no,1.0,482,482,sí,la misma regla se aplica al representante que se ha excedido en sus poderes
+ComfCheques.lean,97,comf,21,sí,no,1.0,483 488 503,483,sí,el girador responde por el pago toda cláusula por la cual el girador se exima de esta responsabilidad no tiene valor
+ComfCheques.lean,99,comf,9,sí,no,1.0,483 488 503,488,sí,el endosante salvo cláusulas en contrario garantiza el pago
+ComfCheques.lean,100,comf,19,sí,no,1.0,483 488 503,503,sí,obliga a este a pagar el cheque a su presentación y libera al girador de la responsabilidad del pago
+ComfCheques.lean,124,comf,14,sí,no,1.0,486,486,sí,el endoso debe escribirse en el cheque y debe estar firmado por el endosante
+ComfCheques.lean,127,comf,8,sí,no,1.0,487,487,sí,prohíbase los endosos en blanco o al portador
+ComfCheques.lean,130,comf,5,sí,no,1.0,485,485,sí,el endoso parcial es nulo
+ComfCheques.lean,132,comf,15,sí,no,1.0,485,485,sí,se considerará no escrita toda condición a la que se subordine la transmisión del cheque
+ComfCheques.lean,146,comf,23,sí,no,1.0,485,485,sí,se podrán endosar cheques hasta por tres ocasiones y por los montos establecidos por la junta de política y regulación m
+ComfCheques.lean,149,comf,8,sí,no,1.0,485,485,sí,no se considerará como un endoso propiamente dicho
+ComfCheques.lean,172,comf,25,sí,no,1.0,491,491,sí,el endoso posterior al protesto o efectuado después de la terminación del plazo de presentación no produce otros efectos
+ComfCheques.lean,174,comf,14,sí,no,1.0,491,491,sí,el endoso sin fecha se presume hecho salvo prueba en contrario antes del protesto
+ComfCheques.lean,201,comf,26,sí,no,1.0,493,493,sí,los cheques girados y pagaderos en el ecuador deberán presentarse para el pago dentro del plazo de veinte días contados
+ComfCheques.lean,203,comf,29,sí,no,1.0,493,493,sí,los cheques girados en el exterior y pagaderos en el ecuador deberán presentarse para el pago dentro del plazo de novent
+ComfCheques.lean,211,comf,29,sí,no,1.0,515,515,sí,cuando el último día del plazo no sea día laborable quedará prorrogado hasta el primer día hábil siguiente los días feri
+ComfCheques.lean,218,comf,28,sí,no,1.0,515,515,sí,la presentación y el protesto de un cheque deben realizarse dentro de los plazos previstos en el artículo 493 y en un dí
+ComfCheques.lean,245,comf,30,sí,no,1.0,515 517,517,sí,el girado puede pagar un cheque aun después de expirados los plazos establecidos en el artículo 493 y dentro de los trec
+ComfCheques.lean,280,comf,14,sí,no,1.0,492 495 496 497,492,sí,a la presentación del cheque el girado está obligado a pagarlo o a protestarlo
+ComfCheques.lean,281,comf,28,sí,no,1.0,492 495 496 497,492,sí,se exceptúan de esta disposición los cheques rechazados por defectos de forma y los presentados después del plazo máximo
+ComfCheques.lean,283,comf,26,sí,no,1.0,492 495 496 497,495,sí,no surtirá efecto la revocatoria del cheque cuando no exista suficiente provisión de fondos y en este caso el banco esta
+ComfCheques.lean,285,comf,14,sí,no,1.0,492 495 496 497,496,sí,el girado que tuviere conocimiento de la quiebra del girador debe negar el pago
+ComfCheques.lean,311,comf,14,sí,no,1.0,496,496,sí,ni la muerte ni la incapacidad superviniente del girador afectan la validez del cheque
+ComfCheques.lean,320,comf,16,sí,no,1.0,492,492,sí,será sancionada por los organismos de control con una multa por el valor del correspondiente cheque
+ComfCheques.lean,322,comf,11,sí,no,1.0,492,492,sí,las imágenes digitalizadas de los cheques ingresados a cámara de compensación
+ComfCheques.lean,331,comf,45,sí,no,1.0,495,495,sí,hasta que un juez resuelva lo conveniente o hasta que el girador deje sin efecto la revocatoria o hasta el vencimiento d
+ComfCheques.lean,343,comf,36,sí,no,1.0,497,497,sí,el portador o tenedor puede admitir o rehusar a voluntad un pago parcial pero el girado está obligado a pagar el importe
+ComfCheques.lean,364,comf,24,sí,no,1.0,499,499,sí,se establece la multa del 10 sobre el valor de cada cheque protestado por insuficiencia de fondos que debe ser pagado po
+ComfCheques.lean,368,comf,19,sí,no,1.0,499,499,sí,será debitada por la entidad financiera de las cuentas del girador hasta el monto que se mantenga en depósito
+ComfCheques.lean,394,comf,21,sí,no,1.0,501,501,sí,únicamente podrá acreditar su valor en una cuenta perteneciente al beneficiario o pagarlo en moneda al propio beneficiar
+ComfCheques.lean,401,comf,23,sí,no,1.0,502,502,sí,el girado que no observe las disposiciones de esta sección responderá de los perjuicios hasta por una suma igual al impo
+ComfCheques.lean,415,comf,11,sí,no,1.0,520,520,sí,multas que estarán comprendidas entre uno y treinta salarios básicos unificados
+ComfChequesAcciones.lean,20,comf,6,sí,no,1.0,504,504,sí,en cualquiera de las formas siguientes
+ComfChequesAcciones.lean,32,comf,8,sí,no,1.0,504,504,sí,el girado se negare a extender la declaración
+ComfChequesAcciones.lean,40,comf,20,sí,no,1.0,504,504,sí,cuando presentando el cheque en tiempo hábil no fuere pagado siempre que la falta de pago se acredite por protesto
+ComfChequesAcciones.lean,53,comf,48,sí,no,1.0,505,505,sí,el portador o tenedor que no presentare el cheque para el pago dentro del plazo legal perderá su acción contra el endosa
+ComfChequesAcciones.lean,73,comf,16,sí,no,1.0,506,506,sí,todas las personas obligadas en virtud del cheque lo están solidariamente respecto al portador o tenedor
+ComfChequesAcciones.lean,79,comf,15,sí,no,1.0,506,506,sí,sin que pueda ser compelido a observar el orden en que aquellas se hubieren obligado
+ComfChequesAcciones.lean,91,comf,6,sí,no,1.0,507,507,sí,el importe del cheque no pagado
+ComfChequesAcciones.lean,91,comf,13,sí,no,1.0,507,507,sí,sus intereses a la tasa máxima a partir de la fecha del protesto
+ComfChequesAcciones.lean,92,comf,12,sí,no,1.0,507,507,sí,los gastos del protesto los de las notificaciones y las costas procesales
+ComfChequesAcciones.lean,98,comf,6,sí,no,1.0,508,508,sí,la suma íntegra pagada por él
+ComfChequesAcciones.lean,99,comf,16,sí,no,1.0,508,508,sí,los intereses de dicha suma calculados a la tasa máxima a partir del día del pago
+ComfChequesAcciones.lean,118,comf,16,sí,no,1.0,510 515,510,sí,por fuerza mayor o caso fortuito estos plazos se prorrogarán hasta cuando hayan cesado dichos acontecimientos
+ComfChequesAcciones.lean,120,comf,16,sí,no,1.0,510 515,510,sí,no se considerarán como casos de fuerza mayor los hechos puramente personales del portador o tenedor
+ComfChequesAcciones.lean,142,comf,36,sí,no,1.0,511,511,sí,en caso de alteración del texto de un cheque los firmantes posteriores a la alteración quedarán obligados con arreglo a
+ComfChequesAcciones.lean,154,comf,13,sí,no,1.0,512,512,sí,prescriben a los seis meses contados desde la expiración del plazo de presentación
+ComfChequesAcciones.lean,161,comf,31,sí,no,1.0,512,512,sí,prescriben a los seis meses a contar desde el día en que un obligado ha pagado el cheque o desde el día en que se ha eje
+ComfChequesAcciones.lean,191,comf,36,sí,no,1.0,516,516,sí,el cheque no pagado por falta o insuficiencia de fondos y protestado dentro del plazo de presentación constituye título
+ComfChequesAcciones.lean,194,comf,20,sí,no,1.0,516,516,sí,en los demás casos salvo disposición legal en contrario el pago de un cheque podrá reclamarse en juicio verbal sumario
+ComfChequesAcciones.lean,209,comf,27,sí,no,1.0,518,518,sí,corresponde a este o al girado según tenga uno u otro culpa en la pérdida si ninguno de los dos tuviere culpa la pérdida
+ComfChequesAcciones.lean,211,comf,21,sí,no,1.0,518,518,sí,si el girador no reclamare dentro de los seis meses de presentado por el girado el estado de la cuenta corriente
 ComfGobierno.lean,28,comf,21,sí,no,1.0,13,13,sí,la junta de política y regulación financiera y monetaria estará conformada por cinco miembros que ejercerán sus funcione
 ComfGobierno.lean,32,comf,9,sí,no,1.0,13,13,sí,durarán en su cargo un período de cuatro años
 ComfGobierno.lean,36,comf,9,sí,no,1.0,13,13,sí,los miembros podrán ser reelegidos por una sola vez
@@ -4902,6 +4957,44 @@ ComfSanciones.lean,233,comf,18,sí,no,1.0,240,240,sí,la falta de cumplimiento d
 ComfSanciones.lean,237,comf,11,sí,no,1.0,240 261,261,sí,falta de cumplimiento al nivel de encaje sobre depósitos o captaciones
 ComfSanciones.lean,254,comf,12,sí,no,1.0,272,272,sí,serán sancionadas con una multa de treinta y cinco salarios básicos unificados
 ComfSanciones.lean,261,comf,12,sí,no,1.0,275,275,sí,con una multa entre quinientos y dos mil quinientos salarios básicos unificados
+ComfSeguroDepositos.lean,24,comf,36,sí,no,1.0,328,328,sí,será igual a dos veces la fracción básica exenta vigente del impuesto a la renta pero en ningún caso inferior a usd 32 0
+ComfSeguroDepositos.lean,38,comf,23,sí,no,1.0,328,328,sí,en ningún caso podrán ser superiores al monto asegurado de los depósitos en las entidades financieras privadas y las del
+ComfSeguroDepositos.lean,70,comf,22,sí,no,1.0,322 323,322,sí,los depósitos efectuados en las entidades de los sectores financieros privado y popular y solidario autorizadas por los
+ComfSeguroDepositos.lean,72,comf,8,sí,no,1.0,322 323,323,sí,no estarán protegidos por el seguro de depósitos
+ComfSeguroDepositos.lean,74,comf,5,sí,no,1.0,322 323,323,sí,entidad financiera popular o solidaria
+ComfSeguroDepositos.lean,81,comf,6,sí,no,1.0,323 328,328,sí,para cada persona natural o jurídica
+ComfSeguroDepositos.lean,81,comf,5,sí,no,1.0,323 328,323,sí,el exceso del monto protegido
+ComfSeguroDepositos.lean,114,comf,23,sí,no,1.0,328,328,sí,el monto total a pagar por el seguro de depósitos en cada sector no podrá superar el total de patrimonio del respectivo
+ComfSeguroDepositos.lean,127,comf,12,sí,no,1.0,324 332 334,324,sí,fideicomiso del seguro de depósitos de las entidades del sector financiero privado
+ComfSeguroDepositos.lean,129,comf,14,sí,no,1.0,324 332 334,334,sí,fideicomiso del fondo de liquidez de las entidades del sector financiero popular y solidario
+ComfSeguroDepositos.lean,131,comf,9,sí,no,1.0,324 332 334,332,sí,estará sujeto al control de la superintendencia de bancos
+ComfSeguroDepositos.lean,132,comf,10,sí,no,1.0,324 332 334,332 444,sí,al control de la superintendencia de economía popular y solidaria
+ComfSeguroDepositos.lean,146,comf,27,sí,no,1.0,329,329,sí,el derecho al pago del seguro de depósitos se hará efectivo a partir de la fecha de notificación de la resolución con la
+ComfSeguroDepositos.lean,157,comf,17,sí,no,1.0,330 331,331,sí,se subrogará en los derechos de cobro respecto de los valores cubiertos por el seguro de depósitos
+ComfSeguroDepositos.lean,160,comf,16,sí,no,1.0,330 331,330,sí,adquiere en lugar del acreedor el derecho de cobro de la acreencia por el valor pagado
+ComfSeguroDepositos.lean,174,comf,17,sí,no,1.0,315,315,sí,los pagos derivados de la liquidación forzosa de una entidad financiera se efectuarán en el siguiente orden
+ComfSeguroDepositos.lean,223,comf,8,sí,no,1.0,315 317 322,315,sí,los depósitos hasta por el monto legalmente asegurado
+ComfSeguroDepositos.lean,224,comf,23,sí,no,1.0,315 317 322,315,sí,depósitos en exceso del valor asegurado de los grupos de atención prioritaria definidos en el artículo 35 de la constitu
+ComfSeguroDepositos.lean,226,comf,10,sí,no,1.0,315 317 322,315,sí,los depósitos por los montos que excedan el valor asegurado
+ComfSeguroDepositos.lean,233,comf,15,sí,no,1.0,315 317 322,315,sí,los proveedores de la entidad financiera hasta por el monto equivalente al seguro de depósito
+ComfSeguroDepositos.lean,247,comf,19,sí,no,1.0,315 317 322,315,sí,los valores no reclamados de los numerales anteriores dentro de los tres meses de notificado el llamado a cobro
+ComfSeguroDepositos.lean,299,comf,8,sí,no,1.0,315 317 322,315,sí,supere el valor pagado por este mismo concepto
+ComfSeguroDepositos.lean,300,comf,12,sí,no,1.0,315 317 322,315,sí,se deberá restituir la diferencia a la entidad financiera en liquidación forzosa
+ComfSeguroDepositos.lean,312,comf,31,sí,no,1.0,317,317,sí,deberán ser depositados por el liquidador en la cuenta única del tesoro nacional el resto de activos se transferirán a l
+ComfSeguroDepositos.lean,321,comf,15,sí,no,1.0,333,333,sí,que mantengan su patrimonio técnico dentro de los niveles mínimos exigidos por el artículo 190
+ComfSeguroDepositos.lean,322,comf,14,sí,no,1.0,333,333,sí,que hayan administrado su liquidez de conformidad con las regulaciones dictadas para el efecto
+ComfSeguroDepositos.lean,341,comf,10,sí,no,1.0,338,338,sí,créditos ordinarios cuyo plazo será de un día hábil renovable
+ComfSeguroDepositos.lean,342,comf,19,sí,no,1.0,338,338,sí,créditos extraordinarios que no podrán exceder del plazo de trescientos sesenta y cinco días a partir de su concesión
+ComfSeguroDepositos.lean,350,comf,25,sí,no,1.0,339 340,339,sí,los créditos ordinarios podrán concederse hasta por el monto equivalente al aporte que cada una de las entidades financi
+ComfSeguroDepositos.lean,353,comf,8,sí,no,1.0,339 340,339,sí,siempre que mantengan el nivel mínimo de solvencia
+ComfSeguroDepositos.lean,354,comf,14,sí,no,1.0,339 340,340,sí,garantías adecuadas por un monto no inferior al 140 del monto del crédito extraordinario
+ComfSeguroDepositos.lean,379,comf,40,sí,no,1.0,340,340,sí,el aporte inicial mínimo a este fideicomiso será de al menos cincuenta mil dólares de los estados unidos de américa usd
+ComfSeguroDepositos.lean,401,comf,6,sí,no,1.0,343,343,sí,serán restituidos en los siguientes casos
+ComfSeguroDepositos.lean,402,comf,7,sí,no,1.0,343,66 76 80 91 261 290 292 294 296 298 303 304 343 428 innumerado-tras-520-1,sí,exclusión y transferencia de activos y pasivos
+ComfSeguroDepositos.lean,402,comf,7,sí,no,1.0,343,343,sí,liquidación voluntaria o forzosa de la entidad
+ComfSeguroDepositos.lean,403,comf,8,sí,no,1.0,343,343,sí,el exceso del aporte en caso de fusiones
+ComfSeguroDepositos.lean,415,comf,11,sí,no,1.0,344,344,sí,que tengan pólizas vigentes con la totalidad de la prima cancelada
+ComfSeguroDepositos.lean,416,comf,23,sí,no,1.0,344,344,sí,cubrirá dentro del monto establecido por la junta el valor de los siniestros pendientes de pago a la fecha de la liquida
 ComfSolvencia.lean,24,comf,15,sí,no,1.0,165,165,sí,el capital suscrito y pagado será al menos el 50 del monto del capital autorizado
 ComfSolvencia.lean,33,comf,18,sí,no,1.0,168,168,sí,constituir un fondo de reserva legal que ascenderá al menos al 50 de su capital suscrito y pagado
 ComfSolvencia.lean,37,comf,18,sí,no,1.0,168,168,sí,para formar esta reserva legal las entidades financieras destinarán por lo menos el 10 de sus utilidades anuales
