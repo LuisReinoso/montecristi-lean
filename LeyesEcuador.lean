@@ -179,6 +179,10 @@ import LeyesEcuador.LeyCompanias.CompaniasSASAsambleaYActos
 import LeyesEcuador.LeyCompanias.CompaniasAuditoriaYBeneficioColectivo
 import LeyesEcuador.LeyCompanias.CompaniasTransformacionYFusion
 import LeyesEcuador.LeyCompanias.CompaniasEscisionEIntervencion
+import LeyesEcuador.LeyCompanias.CompaniasLiquidadorYCancelacion
+import LeyesEcuador.LeyCompanias.CompaniasLiquidacionAbreviada
+import LeyesEcuador.LeyCompanias.CompaniasExtranjerasYGrupos
+import LeyesEcuador.LeyCompanias.CompaniasSuperintendencia
 import LeyesEcuador.COGEP.Terminos
 import LeyesEcuador.COGEP.Recursos
 import LeyesEcuador.COGEP.TiposDeProceso
