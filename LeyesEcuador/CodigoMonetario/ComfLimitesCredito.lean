@@ -268,7 +268,7 @@ theorem cupo_grupo_dentro_del_210 {pt t i : Nat} (h : cupoCooperativaSegmento1 p
 
 /-- Art. 341: la exposición del Fondo de Liquidez con una entidad "no podrá
 exceder del 30% de sus activos, ni del equivalente al 100% del patrimonio
-técnico de esa entidad financiera". -/
+técnico de esa entidad financiera". `activos` son los del Fondo (I-1426). -/
 def exposicionFondoLiquidezPermitida (activos patrimonioTecnico exposicion : Nat) : Bool :=
   decide (exposicion * 100 ≤ activos * 30) && decide (exposicion ≤ patrimonioTecnico)
 
