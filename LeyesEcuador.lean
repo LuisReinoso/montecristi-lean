@@ -174,6 +174,8 @@ import LeyesEcuador.LeyCompanias.CompaniasNulidadYApelacion
 import LeyesEcuador.LeyCompanias.CompaniasDeberesDelAdministrador
 import LeyesEcuador.LeyCompanias.CompaniasAccionesDeResponsabilidad
 import LeyesEcuador.LeyCompanias.CompaniasFiscalizacionYBalances
+import LeyesEcuador.LeyCompanias.CompaniasSASCapitalYAcciones
+import LeyesEcuador.LeyCompanias.CompaniasSASAsambleaYActos
 import LeyesEcuador.COGEP.Terminos
 import LeyesEcuador.COGEP.Recursos
 import LeyesEcuador.COGEP.TiposDeProceso

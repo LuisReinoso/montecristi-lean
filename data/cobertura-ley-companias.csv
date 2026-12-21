@@ -389,86 +389,86 @@ innumerado-tras-300-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizaci
 315,sin_regla,,exención total de impuestos y derechos para constituir y reformar compañías de economía mixta; las exenciones temporales las decide el Ministerio de Finanzas
 316,sin_regla,,"compra del aporte del Estado por los privados y expropiación del capital privado, ambas al valor que fije un avalúo o balance previo"
 317,sin_regla,,"vencido el plazo de una compañía de servicios públicos, el Estado puede tomar todas las acciones y convertirla en entidad administrativa"
-innumerado-tras-317-1,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-2,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-3,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-4,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-1,sin_regla,,"la SAS es siempre mercantil, cualquiera que sea su actividad"
+innumerado-tras-317-2,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: persona jurídica desde la inscripción en el Registro de Sociedades
+innumerado-tras-317-3,sin_regla,,SAS: sus acciones no se inscriben en el Catastro de Mercado de Valores ni se negocian en bolsa
+innumerado-tras-317-4,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: actividades prohibidas; sin sectores estratégicos ni minería tras la sentencia 51-25-IN/25 (I-1242)
 innumerado-tras-317-5,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,SAS por contrato o acto unilateral
-innumerado-tras-317-6,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-7,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-8,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-9,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-10,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-11,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-12,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-6,sin_regla,,SAS: la Superintendencia presume veraces las declaraciones de los fundadores; si son falsas puede archivar el trámite
+innumerado-tras-317-7,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,"SAS: si el documento calla, plazo indefinido y cualquier actividad lícita"
+innumerado-tras-317-8,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: diez días de término para corregir la solicitud
+innumerado-tras-317-9,sin_regla,,SAS: los actos posteriores siguen las solemnidades de la constitución
+innumerado-tras-317-10,sin_regla,,"SAS: remite a la lista de actos con resolución previa, que está en innumerado-tras-317-80"
+innumerado-tras-317-11,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS en formación: responde quien contrató
+innumerado-tras-317-12,sin_regla,,SAS: su existencia se prueba con el certificado de la Superintendencia
 innumerado-tras-317-13,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,SAS: pago libre en 24 meses (I-1204)
-innumerado-tras-317-14,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-14,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: aporte en dinero en 24 meses
 innumerado-tras-317-15,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,"SAS: valor nominal de un dólar, sin capital mínimo"
-innumerado-tras-317-16,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-17,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-18,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-19,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-20,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-21,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-22,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-23,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-24,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-25,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-26,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-27,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-28,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-29,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-30,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-16,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: aporte en especie completo al suscribir; diferencia de avalúo a cargo de fundadores y peritos
+innumerado-tras-317-17,sin_regla,,SAS: las transferencias de bienes al constituir siguen esta ley; solo remite
+innumerado-tras-317-18,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: escritura pública si algún bien aportado la requiere
+innumerado-tras-317-19,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: unanimidad de la clase para quitarle derechos
+innumerado-tras-317-20,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: 24 meses para pagar el aumento
+innumerado-tras-317-21,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: preferencia renunciable en el estatuto y de treinta días si nada se pactó
+innumerado-tras-317-22,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: acciones nuevas a prorrata si se capitalizan cuentas patrimoniales
+innumerado-tras-317-23,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: un voto por acción salvo voto múltiple del estatuto
+innumerado-tras-317-24,sin_regla,,SAS: la cesión vale entre las partes desde la nota y frente a terceros desde el libro de acciones; el trámite es el de la anónima
+innumerado-tras-317-25,sin_regla,,SAS: el estatuto puede prohibir transferir acciones y debe constar en el título; qué efecto tiene violarlo está en innumerado-tras-317-27
+innumerado-tras-317-26,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: acciones libremente transferibles si el estatuto no pide autorización
+innumerado-tras-317-27,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: nulidad relativa de la transferencia contra el estatuto
+innumerado-tras-317-28,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,"SAS: exclusión por cambio de control con la mayoría de las acciones presentes, sin el afectado"
+innumerado-tras-317-29,sin_regla,,SAS: organización libre en el estatuto; el accionista único ejerce las funciones de todos los órganos
+innumerado-tras-317-30,sin_regla,,SAS: la asamblea puede reunirse fuera del domicilio con el quórum y la convocatoria ordinarios
 innumerado-tras-317-31,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: convocatoria con cinco días
-innumerado-tras-317-32,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-32,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: inspección en los cinco días hábiles anteriores o más si el estatuto lo dice
 innumerado-tras-317-33,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: segunda reunión entre 10 y 30 días hábiles
-innumerado-tras-317-34,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-34,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: quien asiste sin protestar renuncia a la convocatoria
 innumerado-tras-317-35,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: quórum de la mitad y mitad más uno de los presentes (I-1212)
-innumerado-tras-317-36,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-37,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-38,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-39,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-40,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-41,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-42,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-43,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-44,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-45,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-46,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-47,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-48,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-49,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-50,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-51,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-52,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-53,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-54,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-55,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-56,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-36,sin_regla,,SAS: preside el representante legal si nada se pactó; el secretario lo elige la asamblea
+innumerado-tras-317-37,sin_regla,,SAS: asambleas telemáticas con verificación de la presencia y del voto; no fija cómo verificar
+innumerado-tras-317-38,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: acta en treinta días y nula sin las dos firmas
+innumerado-tras-317-39,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: asamblea universal con todo el capital, unanimidad y correos si es digital"
+innumerado-tras-317-40,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: no se computa el voto contra un acuerdo depositado; aclaración en cinco días
+innumerado-tras-317-41,sin_regla,,"SAS: junta directiva opcional, con uno o más miembros según el estatuto"
+innumerado-tras-317-42,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: nombramiento inscrito en treinta días
+innumerado-tras-317-43,sin_regla,,SAS: control formal del nombramiento; una vez inscrito solo lo anula un juez
+innumerado-tras-317-44,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: reemplazo en treinta días o tres salarios por mes
+innumerado-tras-317-45,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: renuncia del representante, quince días sin asamblea y treinta desde la inscripción"
+innumerado-tras-317-46,sin_regla,,SAS sin representante: cualquier accionista pide la convocatoria y las notificaciones siguen yendo al renunciante
+innumerado-tras-317-47,sin_regla,,"SAS: responsabilidad como la de los administradores de la anónima, también para quien actúe como administrador sin serlo"
+innumerado-tras-317-48,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: contratos vedados al representante; los demás, por unanimidad o estatuto"
+innumerado-tras-317-49,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: comisión de vigilancia de tres miembros
+innumerado-tras-317-50,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: quórum y mayoría de los actos societarios; forma del documento
+innumerado-tras-317-51,sin_regla,,"SAS: transformación, fusión, escisión y separación por las normas generales"
+innumerado-tras-317-52,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: transformación con dos tercios del capital y antes de disolverse
+innumerado-tras-317-53,sin_regla,,SAS: los disidentes de la transformación se separan según los Arts. 333 y siguientes
+innumerado-tras-317-54,sin_regla,,SAS: fusión con otra SAS o con otra compañía; cada una decide según sus reglas y el resultado fija las solemnidades
+innumerado-tras-317-55,sin_regla,,"SAS: escisión en sociedades de la misma u otra especie, con las solemnidades de la especie que resulte"
+innumerado-tras-317-56,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: fusión abreviada con más del 90 %; tres notificaciones en tres días hábiles
 innumerado-tras-317-57,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,SAS: disolución de pleno derecho por tres ejercicios sin informar (I-1219)
-innumerado-tras-317-58,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-59,derogado,,derogado; solo queda la nota de Lexis
-innumerado-tras-317-60,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-61,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-62,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-63,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-64,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-65,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-66,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-67,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-58,sin_regla,,SAS: seis causas por las que el Superintendente puede disolver; todas dependen de lo que él constate y ninguna trae cifra
+innumerado-tras-317-59,derogado,,"excepción de la disolución por pérdidas; agregado en 2020 y derogado por la derogatoria tercera de la ley del R.O.-S. 269, 15-III-2023"
+innumerado-tras-317-60,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: la disolución voluntaria no pide resolución previa y la abreviada sí
+innumerado-tras-317-61,sin_regla,,"SAS: liquidación por la Sección XII y sin tributos sobre las adjudicaciones, para todas las especies"
+innumerado-tras-317-62,sin_regla,,"SAS: el acta protocolizada e inscrita sirve de título del inmueble adjudicado, sin escritura"
+innumerado-tras-317-63,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: reactivación antes de cancelar, con informe favorable si la disolución vino de un informe"
+innumerado-tras-317-64,sin_regla,,"SAS: cancelación al terminar la liquidación, sin exigir certificados de otras entidades"
+innumerado-tras-317-65,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: información en el primer cuatrimestre
+innumerado-tras-317-66,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: el administrador puede representar a un accionista si el estatuto no lo prohíbe
+innumerado-tras-317-67,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,"SAS: exclusión con más de la mitad del capital, sin contar al excluido"
 innumerado-tras-317-68,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: reserva legal no obligatoria (I-1209)
 innumerado-tras-317-69,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: anticipos con unanimidad y reposición
-innumerado-tras-317-70,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-71,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-72,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-73,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-74,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-75,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-76,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-77,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-78,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-79,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-80,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-70,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: asistencia financiera solo por estatuto o con todo el capital
+innumerado-tras-317-71,sin_regla,,"SAS: conflictos por mediación, por arbitraje si el estatuto lo prevé o ante el juez civil"
+innumerado-tras-317-72,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: cláusulas de restricción o arbitraje solo con el 100 % del capital
+innumerado-tras-317-73,sin_regla,,"SAS: levantamiento del velo por fraude, según los Arts. 17, 17A y 17B"
+innumerado-tras-317-74,sin_regla,,SAS: voto abusivo es el que busca dañar o una ventaja injustificada; el propósito lo juzga el juez
+innumerado-tras-317-75,sin_regla,,SAS: libros electrónicos con firma electrónica
+innumerado-tras-317-76,sin_regla,,SAS: acceso a los libros según el Art. 15 y deber de reserva del accionista
+innumerado-tras-317-77,sin_regla,,SAS: intervención por las causales generales del Art. 354
+innumerado-tras-317-78,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: orden de las normas supletorias
+innumerado-tras-317-79,sin_regla,,SAS: sujeta al control de la Superintendencia
+innumerado-tras-317-80,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: actos con resolución previa; control posterior caduca en siete años
 318,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,auditoría externa sobre el monto fijado
 319,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
 320,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
