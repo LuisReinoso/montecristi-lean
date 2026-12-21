@@ -1,85 +1,85 @@
 articulo,estado,archivo,nota
-1,sin_regla,,definición o declaración general; sin regla computable
-2,sin_regla,,definición o declaración general; sin regla computable
-3,sin_regla,,definición o declaración general; sin regla computable
-4,sin_regla,,definición o declaración general; sin regla computable
-5,sin_regla,,definición o declaración general; sin regla computable
-6,sin_regla,,definición o declaración general; sin regla computable
-7,sin_regla,,regla de derecho intertemporal o internacional sin cifras; sin regla computable
-8,sin_regla,,definición o declaración general; sin regla computable
-9,sin_regla,,definición o declaración general; sin regla computable
-10,sin_regla,,definición o declaración general; sin regla computable
-11,sin_regla,,definición o declaración general; sin regla computable
-12,sin_regla,,definición o declaración general; sin regla computable
-13,sin_regla,,definición o declaración general; sin regla computable
-14,sin_regla,,regla de derecho intertemporal o internacional sin cifras; sin regla computable
-15,sin_regla,,regla de derecho intertemporal o internacional sin cifras; sin regla computable
-16,sin_regla,,regla de derecho intertemporal o internacional sin cifras; sin regla computable
-17,sin_regla,,regla de derecho intertemporal o internacional sin cifras; sin regla computable
-18,sin_regla,,definición o declaración general; sin regla computable
-19,sin_regla,,definición o declaración general; sin regla computable
-20,sin_regla,,definición o declaración general; sin regla computable
+1,sin_regla,,"define la ley como declaración de la voluntad soberana; describe qué es, no fija un efecto que calcular"
+2,sin_regla,,la costumbre solo es derecho cuando la ley se remite a ella; qué ley remite se busca en cada caso
+3,sin_regla,,solo el legislador interpreta la ley de modo obligatorio y la sentencia obliga en su causa; reparto de potestades sin condición que medir
+4,sin_regla,,el Código Civil es supletorio de las leyes orgánicas o especiales; si una de ellas regula la materia se decide leyendo esa ley
+5,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,la ley obliga desde su promulgación en el Registro Oficial; sin publicación no obliga
+6,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,vigencia desde la promulgación o desde el plazo especial que fije la ley
+7,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,"reglas 11 (condiciones), 14 a 19 (qué ley rige) y 21 (prescripción acortada); las demás califican derechos adquiridos"
+8,sin_regla,,libertad de hacer lo que la ley no prohíbe; principio general sin supuesto propio
+9,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,"nulidad del acto prohibido, salvo que la ley designe otro efecto"
+10,sin_regla,,el juez no puede declarar válido un acto que la ley manda que sea nulo; mandato al juez que repite el efecto del Art. 9
+11,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,renuncia de derechos: solo interés individual y sin prohibición
+12,sin_regla,,dentro de una misma ley prevalece la disposición especial; cuál lo es se decide comparando los textos
+13,sin_regla,,la ley obliga a todos los habitantes y su ignorancia no excusa; no hay caso que quede fuera
+14,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,en qué materias la ley ecuatoriana sigue al ecuatoriano en el exterior
+15,sin_regla,,los bienes situados en el Ecuador se rigen por la ley ecuatoriana; el lugar del bien decide sin más condición
+16,sin_regla,,"la forma del instrumento público sigue la ley del lugar en que se otorgó y su autenticidad, la ley procesal"
+17,sin_regla,,la escritura privada otorgada fuera no suple el instrumento público que exige la ley ecuatoriana; qué actos lo exigen lo dicen otras normas
+18,sin_regla,,siete reglas para interpretar la ley oscura; dirigen el razonamiento del juez y no dan un resultado calculable
+19,sin_regla,,consulta a la Legislatura por falta u oscuridad de ley; trámite sin término ni efecto sobre la causa
+20,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,cuándo una palabra de la ley comprende a los dos sexos
 21,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 22,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
 23,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
-24,sin_regla,,definición o declaración general; sin regla computable
-25,sin_regla,,definición o declaración general; sin regla computable
+24,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,tres medios de establecer la filiación
+25,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,el padre declarado judicialmente sin confesar ni allanarse no tiene derechos frente al hijo
 26,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
 27,formalizado,LeyesEcuador/CodigoCivil/Parentesco.lean,
-28,sin_regla,,definición o declaración general; sin regla computable
-29,sin_regla,,definición o declaración general; sin regla computable
-30,sin_regla,,definición o declaración general; sin regla computable
-31,sin_regla,,definición o declaración general; sin regla computable
-32,sin_regla,,definición o declaración general; sin regla computable
+28,sin_regla,,enumera a los representantes legales de personas naturales y jurídicas y remite al Art. 570
+29,sin_regla,,"define culpa grave, leve, levísima y dolo; el grado que responde cada contrato está formalizado con el Art. 1563"
+30,sin_regla,,define fuerza mayor o caso fortuito como el imprevisto irresistible; si un hecho lo es lo aprecia el juez
+31,sin_regla,,"define la caución y nombra tres especies: fianza, prenda e hipoteca"
+32,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,"la presunción legal admite prueba contraria; la de derecho, no"
 33,formalizado,LeyesEcuador/CodigoCivil/Plazos.lean,
 34,formalizado,LeyesEcuador/CodigoCivil/Plazos.lean,
 35,formalizado,LeyesEcuador/CodigoCivil/Plazos.lean,
-36,sin_regla,,definición o declaración general; sin regla computable
-innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla computable
-37,sin_regla,,definición o declaración general; sin regla computable
-38,sin_regla,,definición o declaración general; sin regla computable
-39,sin_regla,,definición o declaración general; sin regla computable
-40,sin_regla,,definición o declaración general; sin regla computable
-41,sin_regla,,definición o declaración general; sin regla computable
-42,sin_regla,,definición o declaración general; sin regla computable
-43,sin_regla,,definición o declaración general; sin regla computable
-44,sin_regla,,definición o declaración general; sin regla computable
-45,sin_regla,,definición o declaración general; sin regla computable
-46,sin_regla,,definición o declaración general; sin regla computable
-47,sin_regla,,definición o declaración general; sin regla computable
-48,sin_regla,,definición o declaración general; sin regla computable
-49,sin_regla,,definición o declaración general; sin regla computable
-50,sin_regla,,definición o declaración general; sin regla computable
-51,sin_regla,,definición o declaración general; sin regla computable
-52,sin_regla,,definición o declaración general; sin regla computable
-53,sin_regla,,definición o declaración general; sin regla computable
-54,sin_regla,,definición o declaración general; sin regla computable
-55,sin_regla,,definición o declaración general; sin regla computable
-56,sin_regla,,definición o declaración general; sin regla computable
-57,sin_regla,,definición o declaración general; sin regla computable
-58,sin_regla,,definición o declaración general; sin regla computable
-59,sin_regla,,definición o declaración general; sin regla computable
-60,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-61,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+36,sin_regla,,"las medidas se entienden según su definición legal o, si falta, en el sentido popular; no da ninguna equivalencia"
+innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonable y manifiesto; lo irrazonable lo califica el juez
+37,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,derogación expresa o tácita
+38,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,lo que no pugna con la ley nueva sigue vigente tras la derogación tácita
+39,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,la ley general posterior no deroga la especial anterior si no lo dice
+40,sin_regla,,divide las personas en naturales y jurídicas y remite estas al Título final del Libro I
+41,sin_regla,,"son personas todos los individuos de la especie humana, sin importar edad, sexo o condición"
+42,sin_regla,,la calidad de ecuatoriano la declara la Constitución; los demás son extranjeros
+43,sin_regla,,igualdad de ecuatorianos y extranjeros en los derechos civiles del Código
+44,sin_regla,,"divide las personas en domiciliadas y transeúntes, sin decir cuándo se es una u otra"
+45,sin_regla,,define el domicilio por la residencia y el ánimo de permanecer; el ánimo es un hecho que se prueba o presume
+46,sin_regla,,"define el domicilio político, relativo al territorio del Estado, y remite al Derecho Internacional"
+47,sin_regla,,define el domicilio civil como el relativo a una parte del territorio
+48,sin_regla,,el domicilio civil está donde el individuo tiene su asiento o ejerce su oficio; cuál es ese lugar es cuestión de hecho
+49,sin_regla,,habitar un tiempo en un lugar no presume ánimo de permanecer si el hogar está en otra parte; lo accidental se aprecia
+50,sin_regla,,"hechos que presumen el ánimo de avecindarse (abrir tienda, aceptar empleo fijo); la lista queda abierta a circunstancias análogas"
+51,sin_regla,,el domicilio no se muda por residir largo tiempo fuera si se conservan familia y negocios; no dice cuánto es largo tiempo
+52,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,"varios domicilios a la vez, y uno solo para el asunto ligado a una sección"
+53,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,domicilio de la Fuerza Pública en servicio activo
+54,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,la residencia suple al domicilio
+55,sin_regla,,permite pactar un domicilio especial en el contrato; vale el que las partes escriban
+56,sin_regla,,"el domicilio parroquial, cantonal o provincial se rige por las leyes de cada sección y, a falta de ellas, por este Título"
+57,sin_regla,,domicilio originario de los cónyuges en el lugar del matrimonio; cada uno puede cambiarlo por las reglas generales
+58,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,domicilio del hijo bajo patria potestad y del pupilo
+59,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,domicilio de los dependientes que viven en la misma casa
+60,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,principio de la existencia legal y presunción de nacer con vida
+61,sin_regla,,medidas del juez para proteger al que está por nacer; las elige según el peligro y la sanción a la madre se difiere hasta después del parto
 62,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
-63,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-64,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-65,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-66,sin_regla,,definición o declaración general; sin regla computable
+63,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,derechos suspensos del que está por nacer
+64,sin_regla,,la persona termina con la muerte; el efecto en el tiempo lo dan los Arts. 65 a 80
+65,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,comurientes: ninguno sobrevive al otro
+66,sin_regla,,anuncia la presunción de muerte por desaparecimiento; sus condiciones están en los Arts. 67 y 68
 67,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 68,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 69,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
-70,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-71,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-72,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-73,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-74,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-75,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-76,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-77,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-78,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-79,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-80,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+70,sin_regla,,efectos del decreto de posesión provisional: disuelve la sociedad conyugal y abre la sucesión; no agrega condición a la del Art. 67
+71,sin_regla,,define a los herederos presuntivos y el patrimonio según la fecha de la muerte presunta
+72,sin_regla,,los poseedores provisionales hacen o rectifican un inventario solemne; no se fija plazo
+73,sin_regla,,los poseedores provisionales representan a la sucesión frente a terceros
+74,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,venta de bienes del desaparecido: declaración del juez y subasta
+75,sin_regla,,"caución de conservación y restitución de los poseedores provisionales, sin monto, a cambio de los frutos"
+76,sin_regla,,"paso de la posesión provisional a la definitiva, que levanta las restricciones y termina el matrimonio; los plazos están en los Arts. 67 y 68"
+77,sin_regla,,"decretada la posesión definitiva, los derechos subordinados a la muerte se hacen valer como en la muerte verdadera"
+78,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,quién prueba la fecha de la muerte del desaparecido
+79,sin_regla,,"quiénes se benefician de la revocatoria de la posesión definitiva: desaparecido, legitimarios y cónyuge posteriores"
+80,formalizado,LeyesEcuador/CodigoCivil/CivilPreliminar.lean,hasta cuándo se pide la revocatoria de la posesión definitiva
 81,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 82,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 83,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
@@ -90,55 +90,55 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 88,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 89,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 90,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-91,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-92,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-93,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-94,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+91,sin_regla,,el matrimonio celebrado fuera surte efectos en el Ecuador si siguió la ley local o la ecuatoriana; se decide aplicando esas leyes
+92,sin_regla,,el divorcio extranjero que la ley ecuatoriana no habría permitido no habilita para casarse aquí; depende de comparar las causas de ambas leyes
+93,sin_regla,,en el Ecuador el matrimonio extranjero solo se disuelve por las causas ecuatorianas
+94,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,efectos civiles del matrimonio nulo según la buena fe
 95,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 96,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
-97,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-98,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+97,sin_regla,,"permite volver a casarse una vez removida la causa de nulidad, si su naturaleza lo permite"
+98,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,quién puede demandar la nulidad según la causa
 99,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
-100,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
-101,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
-102,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
+100,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,dos testigos en todo matrimonio
+101,sin_regla,,los contrayentes comparecen en persona o por apoderado con poder especial ante notario; la solemnidad se cuenta en el Art. 102
+102,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,cinco solemnidades esenciales del matrimonio
 103,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
-104,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
-105,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
+104,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,a quiénes pueden casar los agentes diplomáticos y consulares
+105,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,cuatro causas de término del matrimonio
 106,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
-107,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
-108,sin_regla,,remite a otra ley o al procedimiento; sin regla computable
+107,sin_regla,,el divorcio por mutuo consentimiento sigue el procedimiento voluntario del COGEP
+108,sin_regla,,el cuidado de los hijos menores o incapaces se rige por el Código de la Niñez y Adolescencia
 109,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 110,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 111,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 112,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
-113,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-114,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-115,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-116,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-117,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-118,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-119,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+113,sin_regla,,derecho a pedir que en el juicio de divorcio se liquide la sociedad y se fije la suma del Art. 112
+114,sin_regla,,"las donaciones al cónyuge que causó el divorcio pueden revocarse, a voluntad del donante y sin plazo"
+115,sin_regla,,la sentencia de divorcio exige acordar la situación de los hijos; las cantidades las fija el juez según las posibilidades de los padres
+116,sin_regla,,"en el divorcio por abandono, lo que el agraviado adquirió con su trabajo exclusivo queda fuera de la sociedad conyugal"
+117,sin_regla,,"juez competente para el divorcio: el del domicilio del demandado o, si está fuera, el último que tuvo en el Ecuador"
+118,sin_regla,,el divorcio contencioso va por procedimiento sumario
+119,sin_regla,,la citación con la demanda de divorcio se hace como manda el COGEP
 120,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 121,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
-122,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-123,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+122,sin_regla,,las causas de nulidad del matrimonio tienen siempre dos instancias y las de divorcio los recursos del trámite; no hay plazo ni condición
+123,sin_regla,,"la acción de nulidad, la de divorcio y la parte de bienes del Art. 112 no se renuncian"
 124,formalizado,LeyesEcuador/CodigoCivil/Matrimonio.lean,
 125,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-126,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-127,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-128,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-129,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-130,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-131,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-132,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-133,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-134,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+126,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,"cónyuge protegido del divorcio, con la excepción de la Corte Constitucional (I-1526)"
+127,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,la muerte de un cónyuge extingue la acción de divorcio
+128,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,la sentencia de divorcio surte efecto desde su inscripción
+129,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,cuándo solo un juez ecuatoriano anula o disuelve el matrimonio
+130,sin_regla,,providencias para asegurar los bienes durante el juicio entre cónyuges; el juez elige las que estime conducentes
+131,sin_regla,,"inventario solemne de los bienes de los hijos antes de volver a casarse, con curador especial; la sanción está en el Art. 134"
+132,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,el curador se nombra aunque los hijos no tengan bienes
+133,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,documentos para autorizar las segundas nupcias
+134,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,pérdida del derecho a suceder al hijo por no hacer el inventario
 135,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-136,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-137,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-138,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-139,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+136,sin_regla,,"deberes de fidelidad, socorro y ayuda entre cónyuges, en igualdad de derechos"
+137,sin_regla,,los cónyuges fijan su residencia de común acuerdo; no dice qué pasa si no lo hay
+138,sin_regla,,los cónyuges contribuyen al hogar según sus facultades; la proporción no está fijada
+139,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,sociedad de bienes por el matrimonio y régimen de los casados en el extranjero
 140,sin_regla,,administración ordinaria por acuerdo y autorización al otro cónyuge; sin cifra
 141,sin_regla,,cada cónyuge dispone de lo suyo sin autorización del otro
 142,sin_regla,,la autorización puede ser general o especial
@@ -223,15 +223,15 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 221,sin_regla,,efectos y terminación de la separación conyugal judicial
 222,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
 223,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
-224,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-225,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-226,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-227,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-228,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-229,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-230,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+224,sin_regla,,el régimen distinto de la sociedad de bienes en la unión de hecho consta por escritura pública
+225,sin_regla,,"los convivientes pueden constituir patrimonio familiar, con las reglas de los Arts. 835 y siguientes"
+226,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,cuatro causas de término de la unión de hecho
+227,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,"el matrimonio entre los convivientes no termina la sociedad, la continúa"
+228,sin_regla,,los convivientes contribuyen al hogar según sus posibilidades; cuánto le toca a cada uno no se dice
+229,sin_regla,,la sociedad de bienes de la unión de hecho se rige por las reglas de la sociedad conyugal
+230,sin_regla,,administra la sociedad de bienes el conviviente autorizado por instrumento público o al inscribir la unión
 231,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
-232,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+232,sin_regla,,beneficios del Seguro Social y subsidio familiar para quienes viven en unión de hecho; los montos están en otras leyes
 233,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
 234,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 235,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
@@ -524,20 +524,20 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 522,sin_regla,,el padrastro no es tutor del entenado
 523,sin_regla,,el cónyuge curador de sus hijos requiere consentimiento del otro
 524,sin_regla,,el hijo no es curador del padre disipador
-525,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-526,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-527,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-528,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-529,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-530,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-531,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+525,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,el cónyuge separado judicialmente no es curador del otro
+526,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,quien disputa el estado civil no es guardador
+527,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,"acreedores, deudores y litigantes no son guardadores únicos"
+528,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,cuándo no se aplica la restricción del Art. 527
+529,sin_regla,,la incapacidad que sobreviene durante la guarda le pone fin; las causas son las de los artículos anteriores
+530,sin_regla,,son nulos los actos del guardador con demencia aunque no esté en interdicción; el estado mental lo prueba el juicio
+531,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,emolumentos que pierde el guardador que ocultó su incapacidad
 532,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
 533,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-534,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+534,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,exoneración de una guarda para tomar la del hijo propio
 535,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-536,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+536,formalizado,LeyesEcuador/CodigoCivil/CivilUniones.lean,no hallar fiadores excusa solo a quien no tiene bienes
 537,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-538,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+538,sin_regla,,las excusas se alegan al conferirse la guarda y también si sobrevienen; los plazos están en el Art. 539
 539,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
 540,sin_regla,,dilación evitable: responsabilidad e inadmisibilidad de excusas
 541,sin_regla,,excusas supervenientes no prescriben
@@ -582,262 +582,262 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 580,sin_regla,,estatutos de las fundaciones de beneficencia
 581,sin_regla,,extiende los Arts. 568 a 579 a las fundaciones
 582,sin_regla,,las fundaciones perecen con sus bienes
-583,pendiente,,
-584,pendiente,,
-585,pendiente,,
-586,pendiente,,
-587,pendiente,,
-588,pendiente,,
-589,pendiente,,
-590,pendiente,,
-591,pendiente,,
-592,pendiente,,
-593,pendiente,,
-594,pendiente,,
-595,pendiente,,
-596,pendiente,,
-597,pendiente,,
-598,pendiente,,
-599,pendiente,,
-600,pendiente,,
-601,pendiente,,
-602,pendiente,,
-603,pendiente,,
-604,pendiente,,
-605,pendiente,,
-606,pendiente,,
-607,pendiente,,
-608,pendiente,,
-609,pendiente,,
-610,pendiente,,
-611,pendiente,,
-612,pendiente,,
-613,pendiente,,
-614,pendiente,,
-615,pendiente,,
-616,pendiente,,
-617,pendiente,,
-618,pendiente,,
-619,pendiente,,
-620,pendiente,,
-621,pendiente,,
-622,pendiente,,
-623,pendiente,,
-624,pendiente,,
-625,pendiente,,
-626,pendiente,,
-627,pendiente,,
-628,pendiente,,
-629,pendiente,,
-630,pendiente,,
-631,pendiente,,
-632,pendiente,,
-633,pendiente,,
-634,pendiente,,
-635,pendiente,,
-636,pendiente,,
-637,pendiente,,
-638,pendiente,,
-639,pendiente,,
-640,pendiente,,
-641,pendiente,,
-642,pendiente,,
-643,pendiente,,
-644,pendiente,,
-645,pendiente,,
-646,pendiente,,
-647,pendiente,,
-648,pendiente,,
-649,pendiente,,
-650,pendiente,,
-651,pendiente,,
-652,pendiente,,
-653,pendiente,,
-654,pendiente,,
-655,pendiente,,
-656,pendiente,,
-657,pendiente,,
-658,pendiente,,
-659,pendiente,,
-660,pendiente,,
-661,pendiente,,
-662,pendiente,,
-663,pendiente,,
-664,pendiente,,
-665,pendiente,,
-666,pendiente,,
-667,pendiente,,
-668,pendiente,,
-669,pendiente,,
-670,pendiente,,
-671,pendiente,,
-672,pendiente,,
-673,pendiente,,
-674,pendiente,,
-675,pendiente,,
-676,pendiente,,
-677,pendiente,,
-678,pendiente,,
-679,pendiente,,
-680,pendiente,,
-681,pendiente,,
-682,pendiente,,
-683,pendiente,,
-684,pendiente,,
-685,pendiente,,
-686,pendiente,,
-687,pendiente,,
-688,pendiente,,
-689,pendiente,,
-690,pendiente,,
-691,pendiente,,
-692,pendiente,,
-693,pendiente,,
-694,pendiente,,
-695,pendiente,,
-696,pendiente,,
-697,pendiente,,
-698,pendiente,,
-699,pendiente,,
-700,pendiente,,
-701,pendiente,,
-702,pendiente,,
-703,pendiente,,
-704,pendiente,,
-705,pendiente,,
-706,pendiente,,
-707,pendiente,,
-708,pendiente,,
-709,pendiente,,
-710,pendiente,,
-711,pendiente,,
-712,pendiente,,
-713,pendiente,,
-714,pendiente,,
-715,pendiente,,
-716,pendiente,,
-717,pendiente,,
-718,pendiente,,
-719,pendiente,,
-720,pendiente,,
-721,pendiente,,
-722,pendiente,,
-723,pendiente,,
-724,pendiente,,
-725,pendiente,,
-726,pendiente,,
-727,pendiente,,
-728,pendiente,,
-729,pendiente,,
-730,pendiente,,
-731,pendiente,,
-732,pendiente,,
-733,pendiente,,
-734,pendiente,,
-735,pendiente,,
-736,pendiente,,
-737,pendiente,,
-738,pendiente,,
-739,pendiente,,
-740,pendiente,,
-741,pendiente,,
-742,pendiente,,
-743,pendiente,,
-744,pendiente,,
-745,pendiente,,
-746,pendiente,,
-747,pendiente,,
-748,pendiente,,
-749,pendiente,,
-750,pendiente,,
-751,pendiente,,
-752,pendiente,,
-753,pendiente,,
-754,pendiente,,
-755,pendiente,,
-756,pendiente,,
-757,pendiente,,
-758,pendiente,,
-759,pendiente,,
-760,pendiente,,
-761,pendiente,,
-762,pendiente,,
-763,pendiente,,
-764,pendiente,,
-765,pendiente,,
-766,pendiente,,
-767,pendiente,,
-768,pendiente,,
-769,pendiente,,
-770,pendiente,,
-771,pendiente,,
-772,pendiente,,
-773,pendiente,,
-774,pendiente,,
-775,pendiente,,
-776,pendiente,,
-777,pendiente,,
-778,pendiente,,
-779,pendiente,,
-780,pendiente,,
-781,pendiente,,
-782,pendiente,,
-783,pendiente,,
-784,pendiente,,
-785,pendiente,,
-786,pendiente,,
-787,pendiente,,
-788,pendiente,,
-789,pendiente,,
-790,pendiente,,
-791,pendiente,,
-792,pendiente,,
-793,pendiente,,
-794,pendiente,,
-795,pendiente,,
-796,pendiente,,
-797,pendiente,,
-798,pendiente,,
-799,pendiente,,
-800,pendiente,,
-801,pendiente,,
-802,pendiente,,
-803,pendiente,,
-804,pendiente,,
-805,pendiente,,
-806,pendiente,,
-807,pendiente,,
-808,pendiente,,
-809,pendiente,,
-810,pendiente,,
-811,pendiente,,
-812,pendiente,,
-813,pendiente,,
-814,pendiente,,
-815,pendiente,,
-816,pendiente,,
-817,pendiente,,
-818,pendiente,,
-819,pendiente,,
-820,pendiente,,
-821,pendiente,,
-822,pendiente,,
-823,pendiente,,
-824,pendiente,,
-825,pendiente,,
-826,pendiente,,
-827,pendiente,,
-828,pendiente,,
-829,pendiente,,
-830,pendiente,,
-831,pendiente,,
-832,pendiente,,
-833,pendiente,,
-834,pendiente,,
-835,pendiente,,
-836,pendiente,,
-837,pendiente,,
-838,pendiente,,
+583,sin_regla,,divide los bienes en corporales e incorporales y da ejemplos; no dice qué cambia según la clase
+584,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cosas corporales: muebles o inmuebles
+585,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,qué cosas son muebles
+586,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,qué cosas son inmuebles
+587,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,plantas arraigadas y plantas en maceta
+588,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cosas destinadas de modo permanente a un inmueble
+589,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,productos del inmueble como muebles a favor de otro
+590,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,adornos fijados y adornos embutidos en la pared
+591,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,separación momentánea o con otro destino
+592,sin_regla,,"interpreta ""bienes muebles"" y ""muebles de una casa""; la lista de exclusiones termina en lo que forme el ajuar, que se aprecia"
+593,sin_regla,,define las cosas fungibles por destruirse con su uso conveniente; si una cosa lo es depende de su naturaleza
+594,sin_regla,,divide las cosas incorporales en derechos reales y personales
+595,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,lista de los derechos reales
+596,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,los créditos dan acciones personales
+597,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,el derecho es mueble o inmueble según la cosa debida
+598,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,los hechos debidos son muebles
+599,sin_regla,,define el dominio y la nuda propiedad
+600,sin_regla,,"reconoce una especie de propiedad sobre los derechos, como la del usufructuario sobre su usufructo"
+601,sin_regla,,remite la propiedad intelectual a leyes especiales
+602,sin_regla,,las cosas comunes a todos los hombres no son susceptibles de dominio; su uso lo regulan otras leyes y el Derecho Internacional
+603,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,seis modos de adquirir el dominio
+604,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,bienes de uso público y fiscales; umbral de 4.500 metros (I-1527)
+605,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,las tierras sin otro dueño son del Estado
+606,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,límite de la plataforma continental (I-1528)
+607,sin_regla,,"el Estado es dueño de las minas y los particulares las buscan y explotan según la ley de minería, que fija los requisitos"
+608,sin_regla,,los puentes y caminos hechos por particulares en su tierra no son bienes nacionales aunque el público los use
+609,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,"mar territorial, zona contigua, zona económica exclusiva"
+610,sin_regla,,"dominio nacional del espacio aéreo sobre el territorio y el mar territorial, sin altura máxima"
+611,sin_regla,,define la playa por el alcance de las olas en las más altas mareas; es un hecho físico sin medida
+612,sin_regla,,"ríos, lagos y vertientes son bienes de uso público y los derechos previos se limitan al uso según la Ley de Aguas"
+613,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,islas nuevas que son del Estado
+614,sin_regla,,"el uso de calles, ríos y playas se sujeta a este Código, a leyes especiales y a ordenanzas"
+615,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,obras en lugares de propiedad nacional solo con permiso
+616,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,las partes de un edificio no ocupan ningún espacio público
+617,sin_regla,,los edificios junto a calles o plazas siguen las ordenanzas municipales
+618,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cuándo termina el goce de la obra hecha con permiso
+619,sin_regla,,los canales de los ríos se sacan según las leyes u ordenanzas respectivas
+620,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cuándo una nave puede acercarse a la playa
+621,sin_regla,,"deja a salvo los derechos adquiridos sobre ríos, lagos e islas según la Ley de Aguas"
+622,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,qué cosas se adquieren por ocupación
+623,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,la caza y la pesca recaen sobre animales bravíos
+624,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,"animales bravíos, domésticos y domesticados"
+625,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,dónde se puede cazar
+626,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,lo cazado sin permiso es del dueño de la tierra
+627,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,quién puede pescar en el mar
+628,sin_regla,,"usos de la playa para la pesca, los necesarios y sin embarazar a los demás; la necesidad se aprecia"
+629,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,franja de ocho metros para los pescadores
+630,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,límite de las cercas en la franja de ocho metros
+631,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,en ríos y lagos no hay franja para el pescador
+632,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,la pesca en propiedad ajena sigue la regla de la caza
+633,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,desde cuándo el animal es del cazador
+634,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,preferencia del cazador que ya perseguía al animal
+635,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,animal bravío que recobra su libertad
+636,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,abejas que huyen de la colmena
+637,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,palomas que cambian de palomar
+638,sin_regla,,"la caza y la pesca respetan los lugares, temporadas y armas que fijan las normas especiales"
+639,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,el animal doméstico fugitivo sigue siendo de su dueño
+640,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,hallazgo de cosas sin dueño o abandonadas
+641,sin_regla,,define el tesoro por la falta de memoria o indicio de su dueño; el reparto está en el Art. 642
+642,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,reparto del tesoro entre dueño del terreno y descubridor
+643,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,cuándo el dueño del suelo debe permitir cavar
+644,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,reparto entre denunciador y dueño del suelo
+645,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,tres avisos con ocho días entre ellos (I-1529)
+646,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,subasta al año y reparto del remanente
+647,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,quien omite las diligencias pierde su mitad
+648,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,lo que paga el dueño que aparece antes de la subasta
+649,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,la subasta ordinaria extingue el derecho del dueño
+650,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,subasta anticipada y derecho del dueño al precio
+651,sin_regla,,deber de denunciar el naufragio y asegurar los efectos; la pena de quien se los apropia está en otra ley
+652,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,restitución de lo salvado pagando expensas y gratificación
+653,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,tres avisos con tres meses entre ellos
+654,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,gratificación de salvamento hasta la mitad del valor
+655,sin_regla,,deja a salvo los tratados y los reglamentos fiscales sobre las especies náufragas
+656,sin_regla,,el Estado se hace dueño de las propiedades tomadas en guerra según leyes especiales
+657,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,las presas de piratas no transfieren dominio
+658,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,presas no reclamadas en un año
+659,sin_regla,,define la accesión y divide los frutos en naturales y civiles
+660,sin_regla,,define los frutos naturales
+661,sin_regla,,"frutos naturales pendientes, percibidos y consumidos; el efecto de cada estado está en los Arts. 795 y 951"
+662,sin_regla,,los frutos naturales son del dueño de la cosa salvo derecho de otro; quién tiene ese derecho lo dicen otras normas
+663,sin_regla,,define los frutos civiles y cuándo están pendientes o percibidos
+664,sin_regla,,los frutos civiles son del dueño con la misma limitación que los naturales
+665,sin_regla,,define el aluvión por el retiro lento e imperceptible de las aguas
+666,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,a quién accede el terreno de aluvión
+667,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,división en mitades del triángulo entre dos heredades
+668,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,un año para reclamar el suelo transportado
+669,sin_regla,,"el dueño de la heredad inundada conserva la propiedad y recupera la posesión al retirarse las aguas, sin plazo"
+670,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,mitades del cauce seco entre las dos riberas
+671,sin_regla,,aplica al río que se divide en dos brazos la regla del Art. 670
+672,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,a quién accede la isla de un río o de un lago
+673,sin_regla,,define la adjunción de dos cosas muebles separables
+674,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,pago por lo accesorio en la adjunción
+675,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cosa principal por su estimación
+676,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cosa accesoria por su uso u ornato
+677,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cosa principal por su volumen (I-1530)
+678,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,dueño de la obra hecha con materia ajena y reparto a prorrata
+679,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,mezcla: prorrata y opción del dueño de la materia superior
+680,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cuándo puede pedirse la separación
+681,sin_regla,,el dueño de la materia puede pedir otro tanto o su valor en vez de la cosa; la elección es libre
+682,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,el dueño que conocía el uso solo cobra el valor
+683,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,sanción de quien usó materia ajena sin error excusable
+684,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,materiales ajenos en suelo propio
+685,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,obra propia en suelo ajeno
+686,sin_regla,,define la tradición y sus elementos; la validez está en los Arts. 688 a 695
+687,sin_regla,,define tradente y adquirente; en la venta forzada el juez representa al dueño
+688,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,voluntad del tradente y ratificación retroactiva
+689,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,consentimiento del adquirente y ratificación retroactiva
+690,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,los mandatarios obran dentro de su mandato
+691,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,título translativo válido
+692,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,"error en la especie, la persona o el nombre"
+693,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,error en el título
+694,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,error del mandatario o representante
+695,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,solemnidades de la enajenación
+696,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,"dominio del comprador aunque no pague, salvo reserva"
+697,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,cuándo se puede pedir la entrega
+698,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de cosa ajena y adquisición posterior
+699,sin_regla,,"la tradición de cosa ajena permite ganarla por prescripción, con los plazos de los Arts. 2408 y 2411"
+700,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,cinco medios de tradición de muebles
+701,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de frutos y piedras por la separación
+702,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de inmuebles por la inscripción
+703,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,cantones en que se inscribe
+704,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,inscripciones para que los herederos dispongan de inmuebles
+705,sin_regla,,la sentencia que reconoce la prescripción sirve de título y se inscribe
+706,sin_regla,,datos que lleva la inscripción de un título; el artículo no dice qué pasa si falta uno
+707,sin_regla,,"datos que lleva la inscripción de testamentos, sentencias y particiones"
+708,sin_regla,,la nueva inscripción menciona la anterior
+709,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,aviso y tres carteles para la finca no inscrita
+710,sin_regla,,las minutas que no están en oficina pública se guardan en el archivo del registrador
+711,sin_regla,,remite a la Ley de Registro los deberes del registrador y la forma de las inscripciones
+712,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,sin inscripción no hay posesión efectiva del derecho
+713,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de la servidumbre
+714,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de los créditos por la entrega del título
+715,sin_regla,,define la posesión y presume dueño al poseedor mientras otro no justifique serlo
+716,sin_regla,,una cosa puede poseerse por varios títulos a la vez
+717,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,requisitos de la posesión regular
+718,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,"títulos constitutivos, translativos y declarativos"
+719,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,títulos que no son justos
+720,sin_regla,,la validación del título nulo se retrotrae a la fecha en que se confirió; las formas de validarlo están en otros títulos
+721,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,el error de derecho presume mala fe sin prueba en contrario
+722,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,la buena fe se presume
+723,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión irregular por falta de un requisito
+724,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión violenta o clandestina
+725,sin_regla,,define la posesión violenta por la fuerza actual o inminente; la inminencia la aprecia el juez
+726,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,quien repele al dueño que vuelve es poseedor violento
+727,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,violencia por agentes o ratificada
+728,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión clandestina
+729,sin_regla,,define la mera tenencia por reconocer dominio ajeno y da ejemplos
+730,sin_regla,,la posesión de cosas incorporales admite las mismas calidades y vicios que la de una corporal
+731,sin_regla,,el tiempo solo no convierte la tenencia en posesión; la excepción de quince años está formalizada con el Art. 2410
+732,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,suma de posesiones con sus calidades y vicios
+733,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión del partícipe tras la división y enajenación que subsiste
+734,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión presumida en el tiempo intermedio
+735,sin_regla,,la posesión puede tomarse por mandatario o representante legal; desde cuándo vale lo dice el Art. 736
+736,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,desde cuándo posee aquel en cuyo nombre se tomó
+737,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión de la herencia desde la delación
+738,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,quién puede adquirir la posesión por su voluntad
+739,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión de lo que se transfiere por inscripción
+740,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,ceder la tenencia no hace perder la posesión
+741,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,se pierde cuando otro se apodera de la cosa
+742,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,mueble de paradero ignorado
+743,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,cese de la posesión inscrita
+744,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,apoderamiento de inmueble no inscrito
+745,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,usurpación del tenedor
+746,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,recuperación legal de la posesión
+747,sin_regla,,enumera cuatro limitaciones del dominio y deja su régimen a los títulos siguientes
+748,sin_regla,,"define propiedad fiduciaria, fideicomiso y restitución"
+749,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,sobre qué se constituye el fideicomiso
+750,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,forma e inscripción del fideicomiso
+751,sin_regla,,una propiedad puede darse en usufructo a uno y en fideicomiso a otro
+752,sin_regla,,el fideicomisario puede no existir todavía si se espera su existencia; el límite de quince años está en el Art. 754
+753,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,condición de existir a la restitución
+754,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,quince años para que se cumpla la condición
+755,sin_regla,,la disposición a día que no equivale a condición no es fideicomiso; se califica con las reglas de las asignaciones a día
+756,sin_regla,,"pueden nombrarse varios fiduciarios y varios fideicomisarios, sin número máximo"
+757,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,sustitutos de varios grados
+758,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,solo sustitutos designados expresamente
+759,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,fideicomisos sucesivos prohibidos
+760,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,"fideicomisarios que se esperan, hasta los quince años"
+761,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,quién goza si falta el fiduciario
+762,sin_regla,,el tenedor fiduciario que reserva los frutos tiene las facultades del curador de bienes
+763,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"acrecer entre fiduciarios, como entre usufructuarios"
+764,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,cuándo no se enajena ni se transmite la propiedad fiduciaria
+765,sin_regla,,"entre varios fiduciarios el juez confía la administración al que dé mejores seguridades, que él compara"
+766,sin_regla,,el fiduciario de una cuota y dueño de otra ejerce derechos de fiduciario sobre ambas mientras no se dividan
+767,sin_regla,,el fiduciario tiene los derechos y cargas del usufructuario con las modificaciones siguientes
+768,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,caución solo por sentencia
+769,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,reembolso de expensas con rebaja de un décimo por año (I-1532)
+770,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,gravámenes que el fideicomisario no reconoce
+771,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,responsabilidad por deterioros culpables
+772,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,compensación de mejoras con la indemnización
+773,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,goce al arbitrio y libre disposición
+774,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,quién pide providencias conservatorias
+775,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,"la expectativa pasa al sustituto, no a los herederos"
+776,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,seis causas de extinción
+777,sin_regla,,remite el fideicomiso mercantil a la Ley del Mercado de Valores
+778,sin_regla,,define el usufructo y lo que se restituye según la cosa sea o no fungible
+779,sin_regla,,describe la coexistencia de nuda propiedad y usufructo y su duración limitada; la duración está en el Art. 784
+780,sin_regla,,"cuatro fuentes del usufructo (ley, testamento, acto entre vivos y prescripción); los requisitos de cada una están en otros artículos"
+781,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructo de inmuebles por instrumento inscrito
+782,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructo bajo condición o plazo suspensivo
+783,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructos sucesivos o alternativos
+784,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,duración; treinta años para corporaciones (I-1531)
+785,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,condición que consolida el usufructo
+786,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"varios usufructuarios, por igual o por cuotas"
+787,sin_regla,,"la nuda propiedad se transfiere y transmite, el usufructo no se hereda; el fin por muerte está en el Art. 820"
+788,sin_regla,,el usufructuario recibe la cosa como esté al deferirse y cobra los deterioros culpables del propietario; se liquidan con prueba
+789,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,quién debe caución e inventario
+790,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,administración del propietario mientras no hay caución
+791,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,líquido que recibe el usufructuario sin caución; el plazo equitativo lo fija el juez
+792,sin_regla,,el propietario cuida el inventario y luego no puede tacharlo de inexacto
+793,sin_regla,,"el propietario no perjudica al usufructuario y repara en un tiempo razonable, que no se mide"
+794,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,acrecer hasta que expire el último usufructuario
+795,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,frutos naturales pendientes al inicio y al fin
+796,sin_regla,,el usufructuario goza de las servidumbres activas y soporta las pasivas de la heredad
+797,sin_regla,,"goce de bosques con cargo de reponer los árboles derribados, sin tasa ni plazo de reposición"
+798,sin_regla,,el usufructuario aprovecha las minas y canteras ya en laboreo si cumple la ordenanza respectiva
+799,sin_regla,,el usufructo se extiende a los aumentos por aluvión y otras accesiones naturales
+800,sin_regla,,el usufructuario no tiene la parte del tesoro que el Art. 642 da al propietario del suelo
+801,sin_regla,,la cosa mueble se restituye en el estado en que esté y se responde solo por dolo o culpa
+802,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,reposición de los animales con el incremento natural
+803,sin_regla,,en cosas fungibles el usufructuario se hace dueño y debe igual cantidad o el valor al terminar; la elección no se atribuye a nadie
+804,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,frutos civiles día por día
+805,sin_regla,,los artículos sobre frutos ceden ante lo que pacten las partes o disponga el constituyente
+806,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,arriendos que el usufructuario respeta
+807,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,pérdida del usufructo por ceder contra la prohibición
+808,sin_regla,,"al fin del usufructo se resuelven los arriendos, con el tiempo que el arrendatario necesite para la próxima cosecha"
+809,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,expensas ordinarias a cargo del usufructuario
+810,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,cargas periódicas e impuestos a cargo del usufructuario
+811,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"obras mayores: propietario, con interés legal del usufructuario"
+812,sin_regla,,define las obras mayores por ocurrir a largos intervalos y servir a la conservación permanente; no dice cuánto es largo
+813,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,nadie repone el edificio caído por vejez o caso fortuito
+814,sin_regla,,el usufructuario retiene la cosa hasta que se le pague lo que el propietario le debe
+815,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,mejoras voluntarias compensadas con deterioros
+816,sin_regla,,"el usufructuario responde también por su negligencia ante hechos ajenos, servidumbres y usurpaciones que no denunció"
+817,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,los acreedores cobran del usufructo hasta su crédito
+818,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructo hasta la edad de otra persona
+819,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,el tiempo sin goce también cuenta
+820,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,fin por la muerte del usufructuario
+821,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,destrucción total o parcial de la cosa
+822,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,heredad inundada
+823,sin_regla,,"el juez extingue el usufructo por faltas graves o fija en su lugar una pensión anual, según la gravedad"
+824,sin_regla,,remite el usufructo legal de los padres y el de la sociedad conyugal a sus títulos
+825,sin_regla,,define los derechos de uso y de habitación
+826,sin_regla,,el uso y la habitación se constituyen y pierden como el usufructo
+827,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,sin caución; quién hace inventario
+828,sin_regla,,"la extensión del uso o habitación la fija su título y, si calla, los artículos siguientes"
+829,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,quiénes son la familia del usuario o habitador
+830,sin_regla,,"las necesidades personales no incluyen las de la industria, salvo que la cosa parezca destinada a ella; se aprecia por su naturaleza"
+831,sin_regla,,el usuario de una heredad toma solo lo común de alimento y combustible; la calidad se aprecia
+832,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"expensas a prorrata del beneficio, salvo caridad"
+833,sin_regla,,"el uso y la habitación no se heredan, ceden, prestan ni arriendan; solo pueden darse los frutos de consumo propio"
+834,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,habitación vitalicia del cónyuge según el avalúo; el límite está en el Art. 843
+835,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,mayoría de edad y escritura pública para el patrimonio familiar
+836,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,intervención de ambos cónyuges si el inmueble es social
+837,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"patrimonio familiar de persona viuda, divorciada o célibe"
+838,sin_regla,,derecho de los beneficiarios a vivir en la casa y aprovechar los frutos; el acto limita el dominio y no lo enajena
 839,pendiente,,
 840,pendiente,,
 841,pendiente,,
@@ -1014,33 +1014,33 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1012,pendiente,,
 1013,pendiente,,
 1014,pendiente,,
-1015,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1016,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1015,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,el testamento posterior al hecho impide alegar la indignidad
+1016,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,la indignidad exige sentencia y obliga a restituir
 1017,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1018,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1018,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,la acción de indignidad no alcanza al tercero de buena fe
 1019,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1020,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1021,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1022,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1020,sin_regla,,el deudor de la sucesión no puede oponer la incapacidad o indignidad de quien le cobra; limita una excepción procesal
+1021,sin_regla,,"la ley suple lo que el testador no dispuso, dispuso mal o no surtió efecto; el reparto está en los Arts. 1028 a 1033"
+1022,sin_regla,,en la sucesión intestada no importa el origen de los bienes
 1023,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1024,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1024,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,sucesión por derecho personal o por representación
 1025,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1026,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1027,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1026,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,la representación cabe solo en la descendencia del difunto o de sus hermanos
+1027,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,"se representa al incapaz, indigno, desheredado y al que repudió"
 1028,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1029,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1030,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1031,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1032,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1033,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1034,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1035,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1036,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1037,sin_regla,,definición o declaración general; sin regla computable
-1038,sin_regla,,definición o declaración general; sin regla computable
-1039,sin_regla,,definición o declaración general; sin regla computable
-1040,sin_regla,,definición o declaración general; sin regla computable
-1041,sin_regla,,definición o declaración general; sin regla computable
+1034,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,imputación de lo testamentario a la porción abintestato
+1035,sin_regla,,los extranjeros suceden abintestato en el Ecuador con las mismas reglas que los ecuatorianos
+1036,sin_regla,,"derechos de los ecuatorianos en la sucesión de un extranjero, adjudicables sobre los bienes que haya en el Ecuador"
+1037,sin_regla,,define el testamento como acto revocable que dispone de los bienes para después de la muerte
+1038,sin_regla,,"la donación que solo se perfecciona por la muerte es testamento, salvo entre cónyuges; hay que calificar la cláusula"
+1039,sin_regla,,toda disposición testamentaria es revocable y las cláusulas que lo niegan se tienen por no escritas
+1040,sin_regla,,los papeles a que se refiere el testamento no forman parte de él ni ganan valor por ello
+1041,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,nulidad del testamento de dos o más personas
 1042,sin_regla,,la facultad de testar es indelegable; prohibición sin cifra
 1043,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
 1044,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
@@ -1194,25 +1194,25 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1192,sin_regla,,sustitutos del fideicomisario son vulgares; no transmiten la expectativa
 1193,sin_regla,,la sustitución no se presume fideicomisaria
 1194,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1195,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1196,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1197,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1198,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1195,sin_regla,,"los alimentarios no devuelven por las deudas, y los alimentos futuros se rebajan si son desproporcionados, a criterio del juez"
+1196,sin_regla,,define la porción conyugal; lo necesario para la congrua sustentación se aprecia y llega como dato al Art. 1201
+1197,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,el derecho a la porción se mira al día del fallecimiento
+1198,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,la pobreza posterior no da derecho a la porción
 1199,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1200,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1200,sin_regla,,el cónyuge elige entre lo suyo y la porción conyugal; la elección es libre
 1201,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1202,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1203,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1204,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1202,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,el sobrante de la porción se imputa a la libre disposición
+1203,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,deudas a cargo del cónyuge a prorrata de su parte
+1204,sin_regla,,define la legítima y dice que los legitimarios son herederos; la cuota está en el Art. 1207
 1205,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1206,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1206,sin_regla,,"los legitimarios concurren y se excluyen según el orden de la sucesión intestada, ya formalizado en los Arts. 1028 a 1031"
 1207,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1208,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1208,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,acervo imaginario
 1209,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1210,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1211,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1210,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,"restitución de donaciones, de la más reciente a la más antigua"
+1211,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,valor computable de una donación con gravamen
 1212,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
-1213,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1213,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,la legítima vacante vuelve a la mitad legitimaria
 1214,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
 1215,sin_regla,,"la legítima rigorosa no admite condición, plazo ni gravamen"
 1216,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
@@ -1463,8 +1463,8 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1461,sin_regla,,"requisitos del acto: capacidad, consentimiento, objeto y causa lícitos"
 1462,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 1463,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
-1464,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1465,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1464,sin_regla,,lo hecho por el representante facultado surte efectos para el representado; si había facultad se busca en el poder o la ley
+1465,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,revocación de la estipulación a favor de tercero antes de su aceptación
 1466,sin_regla,,promesa del hecho de un tercero; perjuicios si no ratifica
 1467,sin_regla,,enumera los vicios del consentimiento
 1468,sin_regla,,el error de derecho no vicia
@@ -1696,24 +1696,24 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1694,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
 1695,sin_regla,,el deudor responde por hecho de sus dependientes
 1696,sin_regla,,responsabilidad atenuada durante el retardo del acreedor
-1697,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1697,sin_regla,,define el acto nulo por falta de requisitos y distingue nulidad absoluta y relativa; la clasificación está en el Art. 1698
 1698,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
 1699,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
-1700,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1701,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1702,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1703,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1704,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1705,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1706,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1707,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1700,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,quién alega la nulidad relativa y cómo se sanea
+1701,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,el incapaz que obró con dolo no alega la nulidad
+1702,sin_regla,,los actos del incapaz hechos con las formalidades se atacan solo por las causas de una persona capaz
+1703,sin_regla,,asimila las entidades públicas a los pupilos en la nulidad de sus actos
+1704,sin_regla,,"restituciones mutuas tras la nulidad; pérdidas, frutos y mejoras se liquidan por las reglas generales de la reivindicación"
+1705,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,el incapaz devuelve solo aquello en que se hizo más rico
+1706,sin_regla,,"la nulidad declarada da acción reivindicatoria contra terceros, salvas las excepciones legales"
+1707,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,la nulidad a favor de uno no aprovecha a los otros
 1708,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
 1709,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
-1710,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1711,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1712,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1713,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1714,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1710,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,ratificación expresa o tácita
+1711,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,la ratificación expresa lleva las solemnidades del acto
+1712,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,la ratificación tácita es la ejecución voluntaria
+1713,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,solo ratifica quien puede alegar la nulidad
+1714,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,el incapaz de contratar no ratifica
 1715,sin_regla,,carga de la prueba; remite al Código Orgánico General de Procesos
 1716,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
 1717,sin_regla,,valor probatorio del instrumento público
@@ -1826,15 +1826,15 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1824,sin_regla,,el derecho de retroventa no puede cederse
 1825,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
 1826,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
-1827,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1828,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1827,sin_regla,,"la venta admite otros pactos accesorios lícitos, regidos por las reglas generales de los contratos"
+1828,sin_regla,,anuncia que la compraventa se rescinde por lesión enorme; los umbrales están en el Art. 1829
 1829,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
 1830,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
 1831,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
 1832,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
 1833,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
-1834,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1835,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+1834,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,deterioros que el vendedor puede cobrar al rescindir
+1835,sin_regla,,el comprador libera la cosa de hipotecas y derechos reales antes de restituirla
 1836,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
 1837,sin_regla,,define la permuta
 1838,sin_regla,,perfección de la permuta; escritura pública para raíces o derechos hereditarios
@@ -2098,25 +2098,25 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2096,sin_regla,,retención por las indemnizaciones
 2097,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
 2098,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
-2099,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2100,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2101,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2102,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2099,sin_regla,,define el mutuo por la entrega de cosas fungibles con cargo de restituir otras tantas
+2100,sin_regla,,"el mutuo se perfecciona por la tradición, que transfiere el dominio"
+2101,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,mutuo de fungibles: igual cantidad o su valor al momento del pago
+2102,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,mutuo de dinero: suma numérica del contrato
 2103,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
-2104,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2105,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2106,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2104,sin_regla,,"pactado el pago cuando sea posible, el juez fija el término según las circunstancias"
+2105,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,mutuo de cosa ajena: interés y exigibilidad según la buena fe
+2106,sin_regla,,perjuicios por vicios ocultos de la cosa prestada; lo grave del vicio lo aprecia el juez
 2107,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
-2108,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2108,sin_regla,,permite estipular intereses en dinero o en cosas fungibles; el límite está en el Art. 2109
 2109,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
 2110,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
 2111,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
-2112,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2112,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,carta de pago por el capital sin reserva de intereses
 2113,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
-2114,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2114,formalizado,LeyesEcuador/CodigoCivil/CivilActosReglas.lean,tope de lo exigible por mora en el préstamo pagadero en especies
 2115,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
 2116,sin_regla,,define el depósito
-2117,sin_regla,,se perfecciona por la entrega
+2117,sin_regla,,el depósito es contrato real: existe desde que el depositante entrega la cosa
 2118,sin_regla,,formas de la entrega
 2119,sin_regla,,depósito propiamente dicho y secuestro
 2120,sin_regla,,define el depósito propiamente dicho
@@ -2287,7 +2287,7 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2285,sin_regla,,extinción por confusión
 2286,sin_regla,,define la prenda
 2287,sin_regla,,prenda bajo condición o plazo
-2288,sin_regla,,se perfecciona por la entrega
+2288,sin_regla,,la prenda es contrato real: existe desde que la cosa se entrega al acreedor
 2289,sin_regla,,empeña quien puede enajenar
 2290,sin_regla,,prenda constituida por un tercero
 2291,sin_regla,,prenda de créditos
@@ -2391,36 +2391,36 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2389,pendiente,,
 2390,pendiente,,
 2391,pendiente,,
-2392,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2393,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2394,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2395,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2396,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2397,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2398,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2399,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2400,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2401,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2402,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2392,sin_regla,,define la prescripción como modo de adquirir y de extinguir acciones; los plazos están en los Arts. 2408 a 2415
+2393,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,"la prescripción se alega, no se declara de oficio"
+2394,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,se renuncia solo después de cumplida
+2395,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,renuncia solo quien puede enajenar
+2396,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,el fiador opone la prescripción que el deudor renunció
+2397,sin_regla,,"la prescripción corre igual a favor y en contra del Estado, las municipalidades y los particulares"
+2398,sin_regla,,"bienes y derechos reales que se ganan por prescripción: los que están en el comercio, salvo excepción constitucional"
+2399,sin_regla,,los actos de mera facultad y la mera tolerancia no dan posesión; si lo son se aprecia en cada caso
+2400,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,suma de la posesión del antecesor a la del sucesor
+2401,sin_regla,,define la posesión no interrumpida; las interrupciones están en los Arts. 2402 y 2403
+2402,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,efecto de las dos especies de interrupción natural
 2403,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
-2404,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2405,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2406,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2407,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2404,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,la interrupción respecto de un comunero alcanza a todos
+2405,sin_regla,,divide la prescripción adquisitiva en ordinaria y extraordinaria
+2406,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,"contra título inscrito, otro título inscrito"
+2407,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,requisitos de la prescripción ordinaria
 2408,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
 2409,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
-2410,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2410,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,la mera tenencia y los quince años de la extraordinaria
 2411,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
 2412,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
-2413,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2413,sin_regla,,la sentencia de prescripción hace de escritura pública y necesita inscripción frente a terceros
 2414,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
 2415,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
-2416,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2417,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2418,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-2419,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2416,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,la acción accesoria prescribe con la principal
+2417,sin_regla,,la acción que reclama un derecho se extingue cuando otro gana ese derecho por prescripción adquisitiva
+2418,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,interrupción de la prescripción extintiva por reconocimiento o citación
+2419,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,la interrupción alcanza a los demás solo si hay solidaridad
 2420,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
 2421,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
 2422,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
 2423,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,
-2424,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2424,sin_regla,,las prescripciones cortas de cada contrato están en sus títulos y corren contra toda persona

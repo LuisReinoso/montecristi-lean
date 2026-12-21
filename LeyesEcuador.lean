@@ -289,3 +289,15 @@ import LeyesEcuador.CodigoCivil.CivilMandato
 import LeyesEcuador.CodigoCivil.CivilDeposito
 import LeyesEcuador.CodigoCivil.CivilCuasicontratos
 import LeyesEcuador.CodigoCivil.CivilFianza
+import LeyesEcuador.CodigoCivil.CivilPreliminar
+import LeyesEcuador.CodigoCivil.CivilUniones
+import LeyesEcuador.CodigoCivil.CivilSucesionReglas
+import LeyesEcuador.CodigoCivil.CivilActosReglas
+import LeyesEcuador.CodigoCivil.CivilPrescripcionReglas
+import LeyesEcuador.CodigoCivil.CivilBienes
+import LeyesEcuador.CodigoCivil.CivilOcupacion
+import LeyesEcuador.CodigoCivil.CivilAccesion
+import LeyesEcuador.CodigoCivil.CivilTradicion
+import LeyesEcuador.CodigoCivil.CivilPosesion
+import LeyesEcuador.CodigoCivil.CivilFideicomiso
+import LeyesEcuador.CodigoCivil.CivilUsufructo
