@@ -5419,6 +5419,43 @@ ComfLimitesCredito.lean,218,comf,12,sí,no,1.0,216,216,sí,posean acciones por u
 ComfLimitesCredito.lean,222,comf,21,sí,no,1.0,216,216,sí,para las entidades del sector financiero popular y solidario solo existirá vinculación en los numerales 3 y 7 del presen
 ComfLimitesCredito.lean,252,comf,53,sí,no,1.0,450,450,sí,el cupo de crédito para las cooperativas de ahorro y crédito del segmento 1 en el caso de grupos no podrá ser superior a
 ComfLimitesCredito.lean,269,comf,20,sí,no,1.0,341,341,sí,no podrá exceder del 30 de sus activos ni del equivalente al 100 del patrimonio técnico de esa entidad financiera
+ComfLiquidacion.lean,23,comf,17,sí,no,1.0,291 303,291,sí,es la entidad del sistema financiero nacional que incurre en una o varias causales de liquidación forzosa
+ComfLiquidacion.lean,33,comf,12,sí,no,1.0,292,292,sí,la suspensión de operaciones la exclusión y transferencia de activos y pasivos
+ComfLiquidacion.lean,39,comf,13,sí,no,1.0,292 304,292,sí,en forma previa a declarar la liquidación forzosa de una entidad financiera inviable
+ComfLiquidacion.lean,40,comf,16,sí,no,1.0,292 304,304,sí,no fuera posible o factible implementar un proceso de exclusión y transferencia de activos y pasivos
+ComfLiquidacion.lean,41,comf,8,sí,no,1.0,292 304,304,sí,la resolución de liquidación forzosa de la entidad
+ComfLiquidacion.lean,54,comf,11,sí,no,1.0,292 308,292,sí,entrará en vigencia a partir de la fecha de su expedición
+ComfLiquidacion.lean,55,comf,22,sí,no,1.0,292 308,308,sí,la resolución de liquidación regirá a partir de la fecha de su expedición sin perjuicio de su publicación en el registro
+ComfLiquidacion.lean,65,comf,24,sí,no,1.0,294,294,sí,se pierden los derechos de sus accionistas o socios y cesan automáticamente en sus funciones los administradores sin lug
+ComfLiquidacion.lean,88,comf,17,sí,no,1.0,296,296,sí,la transferencia de los activos excluidos a otra entidad financiera viable junto con pasivos por igual valor
+ComfLiquidacion.lean,103,comf,9,sí,no,1.0,298,298,sí,así como de sus activos y pasivos no transferidos
+ComfLiquidacion.lean,105,comf,10,sí,no,1.0,298,298,sí,así como de la totalidad de sus activos y pasivos
+ComfLiquidacion.lean,109,comf,19,sí,no,1.0,296 298,296,sí,dentro del plazo de quince días contados a partir de la fecha de la resolución de suspensión de operaciones
+ComfLiquidacion.lean,110,comf,8,sí,no,1.0,296 298,296,sí,el organismo de control dispondrá la liquidación forzosa
+ComfLiquidacion.lean,112,comf,10,sí,no,1.0,296 298,298,sí,se procederá a la liquidación forzosa de la entidad financiera
+ComfLiquidacion.lean,135,comf,19,sí,no,1.0,297 313,313,sí,a causa de las obligaciones contraídas con anterioridad a la fecha en que se resolvió la suspensión de operaciones
+ComfLiquidacion.lean,137,comf,31,sí,no,1.0,297 313,313,sí,excepto las hipotecas constituidas por la institución financiera a favor de terceros en garantía de operaciones hasta po
+ComfLiquidacion.lean,140,comf,7,sí,no,1.0,297 313,297,sí,acciones administrativas o judiciales sobre los activos
+ComfLiquidacion.lean,159,comf,20,sí,no,1.0,297,297,sí,los acreedores de la entidad financiera inviable no tendrán acción o derecho alguno contra los adquirentes de los activo
+ComfLiquidacion.lean,166,comf,22,sí,no,1.0,313,313,sí,de las empresas vinculadas a las personas con propiedad patrimonial con influencia o administradores celebrados con post
+ComfLiquidacion.lean,185,comf,19,sí,no,1.0,300,300,sí,operará de pleno derecho sin necesidad de endosos notificaciones ni inscripciones salvo en el caso de los bienes raíces
+ComfLiquidacion.lean,187,comf,5,sí,no,1.0,300,300,sí,se efectuará mediante escritura pública
+ComfLiquidacion.lean,198,comf,6,sí,no,1.0,301,301,sí,por vencimiento del plazo de duración
+ComfLiquidacion.lean,202,comf,10,sí,no,1.0,301,301,sí,por conclusión de las actividades para las cuales se formaron
+ComfLiquidacion.lean,205,comf,7,sí,no,1.0,301,301,sí,por traslado del domicilio principal al extranjero
+ComfLiquidacion.lean,208,comf,24,sí,no,1.0,364,364,sí,el presidente de la república mediante decreto ejecutivo por razones de interés público podrá disponer el cierre de las
+ComfLiquidacion.lean,215,comf,10,sí,no,1.0,301,301,sí,también se liquidarán por acuerdo de los accionistas o socios
+ComfLiquidacion.lean,216,comf,13,sí,no,1.0,301,301,sí,también por razones de interés público dispuestas por el presidente de la república
+ComfLiquidacion.lean,222,comf,15,sí,no,1.0,302,302,sí,que disponga de los recursos necesarios para atender todas sus obligaciones financieras y no financieras
+ComfLiquidacion.lean,224,comf,5,sí,no,1.0,302,302,sí,se negará la liquidación voluntaria
+ComfLiquidacion.lean,244,comf,25,sí,no,1.0,307,307,sí,será de hasta tres 3 años pudiendo ser prorrogado por dos 2 años previa solicitud debidamente sustentada por el liquidad
+ComfLiquidacion.lean,251,comf,22,sí,no,1.0,312,312,sí,el fiduciario tendrá hasta dos 2 años contados desde la respectiva transferencia al fideicomiso para enajenar los activo
+ComfLiquidacion.lean,266,comf,31,sí,no,1.0,312,312,sí,la corporación financiera nacional b p o la corporación de finanzas populares y solidarias el primero para la banca priv
+ComfLiquidacion.lean,273,comf,31,sí,no,1.0,312,312,sí,adquirir directa o indirectamente los bienes de la entidad financiera en liquidación esta prohibición se extiende al cón
+ComfLiquidacion.lean,287,comf,19,sí,no,1.0,310,310,sí,la interposición de un recurso o acción no suspenderá los efectos del acto de liquidación de una entidad financiera
+ComfLiquidacion.lean,292,comf,21,sí,no,1.0,310,310,sí,todos los actos celebrados por el liquidador en el ejercicio de sus funciones serán válidos excepto que se comprobase ju
+ComfLiquidacion.lean,303,comf,18,sí,no,1.0,314,314,sí,a partir de la fecha de su liquidación forzosa no devengarán intereses frente a la masa de acreedores
+ComfLiquidacion.lean,314,comf,34,sí,no,1.0,314,314,sí,los créditos concedidos por una entidad financiera en proceso de liquidación forzosa mantendrán los plazos y condiciones
 ComfOperacionesBCE.lean,33,comf,8,sí,no,1.0,36.2,36.2,sí,entidades financieras nacionales y entidades del sector público
 ComfOperacionesBCE.lean,35,comf,8,sí,no,1.0,36.2,36.2,sí,entidades participantes del mercado de valores excepto emisores
 ComfOperacionesBCE.lean,36,comf,12,sí,no,1.0,36.2,36.2,sí,el banco central del ecuador no abrirá cuentas corrientes para personas naturales
@@ -5684,6 +5721,38 @@ ComfSolvencia.lean,243,comf,9,sí,no,1.0,405,405,sí,estén constituidas todas l
 ComfSolvencia.lean,244,comf,22,sí,no,1.0,405,405,sí,el cumplimiento de los límites establecidos en las disposiciones relativas a solvencia liquidez patrimonio técnico vincu
 ComfSolvencia.lean,257,comf,19,sí,no,1.0,423,423,sí,se deducirá del patrimonio técnico total de la cabeza de grupo el capital invertido en sus subsidiarias y afiliadas
 ComfSolvencia.lean,269,comf,15,sí,no,1.0,447,447,sí,incluirá a las entidades con un nivel de activos superior a usd 80000 000 00
+ComfSupervision.lean,30,comf,16,sí,no,1.0,387,387,sí,la entidad financiera pública a la que se refiere la ley de economía popular y solidaria
+ComfSupervision.lean,35,comf,6,sí,no,1.0,276,276,sí,entidades no financieras que otorgan crédito
+ComfSupervision.lean,38,comf,9,sí,no,1.0,276,276 476,sí,superintendencia de economía popular y solidaria según el caso
+ComfSupervision.lean,43,comf,19,sí,no,1.0,276 387 425 444,387,sí,con excepción de la entidad financiera pública a la que se refiere la ley de economía popular y solidaria
+ComfSupervision.lean,45,comf,11,sí,no,1.0,276 387 425 444,425,sí,tendrá a su cargo el control de las entidades financieras privadas
+ComfSupervision.lean,46,comf,10,sí,no,1.0,276 387 425 444,332 444,sí,al control de la superintendencia de economía popular y solidaria
+ComfSupervision.lean,54,comf,6,sí,no,1.0,276,276,sí,de los sectores público y privado
+ComfSupervision.lean,55,comf,6,sí,no,1.0,276,276,sí,corresponde a la superintendencia de bancos
+ComfSupervision.lean,56,comf,9,sí,no,1.0,276,276 387,sí,a la superintendencia de la economía popular y solidaria
+ComfSupervision.lean,57,comf,20,sí,no,1.0,276,276,sí,a la superintendencia de compañías valores y seguros y a la superintendencia de economía popular y solidaria según el ca
+ComfSupervision.lean,70,comf,20,sí,no,1.0,276,276,sí,dentro del plazo de treinta días contados desde la recepción de cualquier denuncia puesta en su conocimiento por la junt
+ComfSupervision.lean,90,comf,18,sí,no,1.0,388,388,sí,exclusivamente en el uso de recursos públicos en la gestión administrativa de las entidades del sector financiero públic
+ComfSupervision.lean,91,comf,8,sí,no,1.0,388,388,sí,no tiene alcance ni abarca las actividades financieras
+ComfSupervision.lean,92,comf,15,sí,no,1.0,388,388,sí,fuera del ámbito y competencia de cada organismo de control serán nulos de pleno derecho
+ComfSupervision.lean,116,comf,17,sí,no,1.0,439 476,439 439.6,sí,el control societario de estas compañías está a cargo de la superintendencia de compañías valores y seguros
+ComfSupervision.lean,120,comf,10,sí,no,1.0,439 476,476,sí,serán controlados por la superintendencia de economía popular y solidaria
+ComfSupervision.lean,152,comf,34,sí,no,1.0,283,283,sí,que registren pérdidas en los dos últimos trimestres o cuando la proyección de sus negocios indique que dentro de los do
+ComfSupervision.lean,160,comf,8,sí,no,1.0,281 282 283,281,sí,de muy bajo o bajo perfil de riesgo
+ComfSupervision.lean,161,comf,5,sí,no,1.0,281 282 283,282,sí,de perfil de riesgo medio
+ComfSupervision.lean,162,comf,7,sí,no,1.0,281 282 283,283,sí,de perfil de riesgo alto y crítico
+ComfSupervision.lean,184,comf,23,sí,no,1.0,284,284,sí,en el caso de una subsidiaria el programa de supervisión intensiva deberá ser presentado por la entidad que hace cabeza
+ComfSupervision.lean,186,comf,10,sí,no,1.0,284,284,sí,el organismo de control lo preparará e impondrá su implementación
+ComfSupervision.lean,193,comf,11,sí,no,1.0,284,284,sí,en ningún caso podrá tener un plazo superior a dos años
+ComfSupervision.lean,194,comf,10,sí,no,1.0,284,284,sí,no podrá superar bajo ninguna circunstancia los trescientos sesenta días
+ComfSupervision.lean,205,comf,10,sí,no,1.0,284,284,sí,este hecho constituirá causal de liquidación forzosa de la entidad
+ComfSupervision.lean,209,comf,7,sí,no,1.0,190.1 284,190.1,sí,en un plazo máximo de tres meses
+ComfSupervision.lean,210,comf,19,sí,no,1.0,190.1 284,284,sí,cumplido este plazo y de persistir la deficiencia patrimonial este hecho constituirá causal de liquidación forzosa de la
+ComfSupervision.lean,225,comf,7,sí,no,1.0,286,286,sí,la entidad financiera recobrará su normal funcionamiento
+ComfSupervision.lean,227,comf,11,sí,no,1.0,286,286,sí,podrá terminar de forma anticipada por disposición del organismo de control
+ComfSupervision.lean,236,comf,30,sí,no,1.0,286 287,287,sí,el incumplimiento sustancial del programa de supervisión intensiva será causal para instrumentar una fusión extraordinar
+ComfSupervision.lean,251,comf,8,sí,no,1.0,288,288,sí,serán reservados por el plazo de veinticinco años
+ComfSupervision.lean,252,comf,6,sí,no,1.0,288,288,sí,por el plazo de quince años
 ComfUsuarios.lean,30,comf,9,sí,no,1.0,154 158.2,154,sí,luego de que hayan sido expresa y previamente aceptados
 ComfUsuarios.lean,31,comf,9,sí,no,1.0,154 158.2,158.2,sí,deberán probar por cualquier forma reconocida por la ley
 ComfUsuarios.lean,32,comf,10,sí,no,1.0,154 158.2,158.2,sí,contaban con la aceptación previa y expresa de sus clientes

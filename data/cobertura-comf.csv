@@ -320,48 +320,48 @@ innumerado-tras-6-1,sin_regla,,"Los reguladores procuran acoger estándares inte
 270,sin_regla,,Causas de extinción de las sanciones
 271,sin_regla,,Remite la sanción a la LOSEP y al Código del Trabajo
 272,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de 35 salarios básicos por divulgar información reservada
-273,pendiente,,
-274,pendiente,,
+273,sin_regla,,"Responsabilidad civil de la entidad por el perjuicio a usuarios o al Estado, además de la sanción; el daño y la causa los establece el juez"
+274,sin_regla,,Los organismos de control denuncian a la Fiscalía los delitos que conozcan y la acción penal es independiente de las otras sanciones; no da plazo
 275,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de 500 a 2500 salarios básicos por actividad no autorizada
-276,pendiente,,
+276,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Superintendencia que sanciona a cada sujeto e investigación iniciada en treinta días (I-1447)
 277,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
 278,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
-279,pendiente,,
-280,pendiente,,
-281,pendiente,,
-282,pendiente,,
-283,pendiente,,
-284,pendiente,,
-285,pendiente,,
-286,pendiente,,
-287,pendiente,,
-288,pendiente,,
-289,pendiente,,
-290,pendiente,,
-291,pendiente,,
-292,pendiente,,
-293,pendiente,,
-294,pendiente,,
-295,pendiente,,
-296,pendiente,,
-297,pendiente,,
-298,pendiente,,
-299,pendiente,,
-300,pendiente,,
-301,pendiente,,
-302,pendiente,,
+279,sin_regla,,Encarga a los órganos de control sancionar las violaciones del Art. 255; la gravedad de cada numeral sale de los Arts. 261 y 262
+280,sin_regla,,Principios y contenido del proceso de supervisión; los estándares internacionales a los que remite no están en el texto
+281,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Supervisión preventiva para los perfiles de riesgo muy bajo y bajo
+282,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Supervisión correctiva para el perfil de riesgo medio
+283,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Supervisión intensiva para los perfiles alto y crítico o por dos trimestres de pérdidas (I-1449)
+284,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"Programa de hasta dos años, o 360 días si hay deficiencia patrimonial, y causal de liquidación (I-1448)"
+285,sin_regla,,Verificación del programa en la entidad o a distancia y facultad de ajustarlo; las medidas las elige la superintendencia
+286,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"El programa termina por cumplirse en plazo o antes, si la entidad lo incumple"
+287,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"El incumplimiento sustancial abre la fusión extraordinaria, la exclusión o la liquidación"
+288,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Reserva de 25 años para la supervisión intensiva y de 15 para las otras (I-1450)
+289,sin_regla,,"Trece medidas preventivas y correctivas que el organismo de control puede elegir durante el programa; el numeral 11 remite al Art. 192, derogado"
+290,sin_regla,,"Supervisión del grupo completo dentro y fuera del país mediante convenios; fija el alcance, no un parámetro"
+291,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Es inviable la entidad con una o más causales de liquidación forzosa
+292,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Suspensión y exclusión antes de liquidar; la resolución rige desde su expedición
+293,sin_regla,,"El organismo de control decide qué operaciones exceptúa de la suspensión para conservar activos, cobrar créditos y pagar remuneraciones"
+294,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Desde la suspensión se pierden los derechos de accionistas y cesan los administradores, sin indemnización"
+295,sin_regla,,El administrador temporal asume la administración y la representación legal; define su papel
+296,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Transferencia de activos y pasivos por igual valor, en quince días"
+297,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Sin acciones sobre los activos de la entidad suspendida ni contra quien los adquirió
+298,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Con éxito o sin él, el proceso de exclusión termina en liquidación forzosa"
+299,sin_regla,,Anuncia que la liquidación es voluntaria o forzosa; las causas están en los Arts. 301 y 303
+300,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Transferencia por escritura y de pleno derecho; solo los bienes raíces necesitan inscripción
+301,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Causas de liquidación voluntaria de todas las entidades y las propias de cada sector
+302,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Se niega la liquidación voluntaria si hay causal forzosa o faltan recursos
 303,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,"Causales con número: pérdidas, solvencia, aportes, 72 horas, 30 días, plan en 20 días (I-1411); el numeral 3 remite al Art. 192, derogado"
-304,pendiente,,
-305,pendiente,,
-306,pendiente,,
-307,pendiente,,
-308,pendiente,,
-309,pendiente,,
-310,pendiente,,
-311,pendiente,,
-312,pendiente,,
-313,pendiente,,
-314,pendiente,,
+304,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Liquidación forzosa si hay causal y la exclusión no es factible
+305,sin_regla,,Presume dolosa la liquidación si los administradores participaron en los actos que señala el COIP; esos actos y la prueba en contrario son de la ley penal
+306,sin_regla,,"Denuncia inmediata a la Fiscalía cuando se suspende o liquida una entidad; ""de inmediato"" no tiene medida"
+307,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Plazo de la liquidación: tres años, más dos con prórroga autorizada"
+308,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,La liquidación rige desde su expedición aunque no se haya publicado
+309,sin_regla,,Publicación de la liquidación una sola vez en un periódico del domicilio y en el Registro Oficial; no condiciona la vigencia (Art. 308)
+310,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Impugnar no suspende la liquidación; los actos del liquidador valen salvo dolo comprobado
+311,sin_regla,,"Manda reunir todos los recursos de la entidad para pagar, salvo los restringidos por una medida judicial anterior"
+312,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Fideicomiso de remanentes por dos años, fiduciario por sector y prohibición de comprar al liquidador y sus parientes"
+313,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Sin procesos por deudas anteriores, salvo hipotecas de terceros hasta 200 salarios básicos"
+314,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Los intereses se detienen en la liquidación y los créditos vinculados vencen
 315,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Once lugares de pago; depósitos y proveedores partidos en el monto asegurado, tres meses para reclamar, prorrata del numeral 4 (I-1424, I-1425)"
 316,sin_regla,,Permite usar los valores no reclamados para pagar en el orden del Art. 315; es una facultad y el plazo lo fija cada liquidación
 317,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"No reclamado al final: dinero a la Cuenta Única del Tesoro, otros activos a la gestión inmobiliaria del Estado"
@@ -412,7 +412,7 @@ innumerado-tras-360-1,pendiente,,
 361,pendiente,,
 362,pendiente,,
 363,pendiente,,
-364,pendiente,,
+364,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"El Presidente puede cerrar por decreto una entidad pública, que se liquida de forma voluntaria"
 365,pendiente,,
 366,pendiente,,
 367,pendiente,,
@@ -435,8 +435,8 @@ innumerado-tras-360-1,pendiente,,
 384,pendiente,,
 385,pendiente,,
 386,pendiente,,
-387,pendiente,,
-388,pendiente,,
+387,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"Control de las entidades públicas, con la excepción de la de economía popular y solidaria"
+388,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Nulidad de los actos de control fuera del ámbito de la Contraloría o de las superintendencias
 389,pendiente,,
 390,pendiente,,
 391,pendiente,,
@@ -473,7 +473,7 @@ innumerado-tras-360-1,pendiente,,
 422,pendiente,,
 423,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Deducción del capital invertido en subsidiarias
 424,pendiente,,
-425,pendiente,,
+425,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control de las entidades privadas por la Superintendencia de Bancos
 426,pendiente,,
 427,pendiente,,
 428,pendiente,,
@@ -487,7 +487,7 @@ innumerado-tras-360-1,pendiente,,
 436,pendiente,,
 437,pendiente,,
 438,pendiente,,
-439,pendiente,,
+439,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control societario y control del servicio en las auxiliares del sector privado
 439.1,pendiente,,
 439.2,pendiente,,
 439.3,pendiente,,
@@ -499,7 +499,7 @@ innumerado-tras-360-1,pendiente,,
 441,pendiente,,
 442,pendiente,,
 443,pendiente,,
-444,pendiente,,
+444,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control de las entidades populares y solidarias
 445,pendiente,,
 446,pendiente,,
 446.1,pendiente,,
@@ -532,7 +532,7 @@ innumerado-tras-360-1,pendiente,,
 473,pendiente,,
 474,pendiente,,
 475,pendiente,,
-476,pendiente,,
+476,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control societario y control del servicio en las auxiliares del sector popular y solidario
 477,pendiente,,
 478,sin_regla,,"Define el cheque y nombra a girador, girado y beneficiario"
 479,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Seis menciones; si falta una no vale como cheque
