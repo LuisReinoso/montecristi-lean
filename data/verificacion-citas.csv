@@ -2111,6 +2111,137 @@ COIPCaucionProteccion.lean,205,coip,29,sí,no,1.0,557,557,sí,en caso de que hub
 COIPCaucionProteccion.lean,213,coip,12,sí,sí,1.0,558,558,sí,será remitido dentro de las veinticuatro horas siguientes a la autoridad competente
 COIPCaucionProteccion.lean,216,coip,47,sí,no,1.0,558,558,sí,la o el juzgador fijará simultáneamente una pensión que permita la subsistencia de las personas perjudicadas por la agre
 COIPCaucionProteccion.lean,227,coip,48,sí,no,1.0,558.1,558.1,sí,pago provisional del apoyo de subsistencia para los hijos e hijas menores de veintiún años o en situación de discapacida
+COIPCautelaresAudiencias.lean,27,coip,20,sí,sí,1.0,520,520,sí,las medidas cautelares y de protección podrán ordenarse en delitos en caso de contravenciones se aplicarán únicamente me
+COIPCautelaresAudiencias.lean,30,coip,36,sí,sí,1.0,520,520,sí,en delitos la o el juzgador dispondrá únicamente a solicitud fundamentada de la o el fiscal una o varias medidas cautela
+COIPCautelaresAudiencias.lean,54,coip,10,sí,no,1.0,520,520,sí,se dictará medidas de protección de manera obligatoria e inmediata
+COIPCautelaresAudiencias.lean,56,coip,12,sí,no,1.0,520,520,sí,se dictará medidas cautelares y de protección de manera obligatoria e inmediata
+COIPCautelaresAudiencias.lean,79,coip,28,sí,sí,1.0,522 525,522,sí,la o el juzgador en los casos de los numerales 1 2 y 3 de este artículo podrá ordenar además el uso de un dispositivo de
+COIPCautelaresAudiencias.lean,82,coip,10,sí,sí,1.0,522 525,525,sí,obligatoriamente deberá disponer el uso del dispositivo de vigilancia electrónica
+COIPCautelaresAudiencias.lean,102,coip,22,sí,sí,1.0,526 528,526,sí,cualquier persona podrá aprehender a quien sea sorprendido en delito flagrante de ejercicio público y entregarlo de inme
+COIPCautelaresAudiencias.lean,105,coip,21,sí,sí,1.0,526 528,528,sí,al que fugue del establecimiento de rehabilitación social en el que se halle cumpliendo su condena detenido o con prisió
+COIPCautelaresAudiencias.lean,108,coip,17,sí,sí,1.0,526 528,528,sí,en contra de quien se ha dictado orden de prisión preventiva o al condenado que está prófugo
+COIPCautelaresAudiencias.lean,114,coip,10,sí,sí,1.0,531,531,sí,el lugar y la fecha en que se la expide
+COIPCautelaresAudiencias.lean,115,coip,8,sí,sí,1.0,531,531,sí,la firma de la o el juzgador competente
+COIPCautelaresAudiencias.lean,119,coip,22,sí,sí,1.0,526 528 530 531,528,sí,nadie podrá ser aprehendido sino por los agentes a quienes la ley impone el deber de hacerlo salvo el caso de flagrancia
+COIPCautelaresAudiencias.lean,122,coip,8,sí,sí,1.0,526 528 530 531,526,sí,deberán aprehender a quienes sorprendan en delito flagrante
+COIPCautelaresAudiencias.lean,149,coip,36,sí,no,1.0,529.1,529.1,sí,podrá ser identificada físicamente ante la comunidad y ante los medios de comunicación única y exclusivamente en su cali
+COIPCautelaresAudiencias.lean,164,coip,11,sí,sí,1.0,538 543 544,538,sí,se suspenderá la prisión preventiva cuando la persona procesada rinda caución
+COIPCautelaresAudiencias.lean,166,coip,7,sí,sí,1.0,538 543 544,543,sí,suspenderá los efectos de la prisión preventiva
+COIPCautelaresAudiencias.lean,180,coip,15,sí,sí,1.0,548,548,sí,cuando la persona que actúa como garante lo pida y presente a la persona procesada
+COIPCautelaresAudiencias.lean,185,coip,22,sí,sí,1.0,548,548,sí,cuando quede ejecutoriada la sentencia que imponga una pena no privativa de libertad y se repare de manera integral a la
+COIPCautelaresAudiencias.lean,192,coip,11,sí,sí,1.0,548,548,sí,cancelará la caución y ordenará su devolución en los siguientes casos
+COIPCautelaresAudiencias.lean,204,coip,16,sí,no,1.0,550.1,550.1,sí,cuando tratándose del presunto delito de peculado se hayan evadido los procedimientos pertinentes de contratación públic
+COIPCautelaresAudiencias.lean,206,coip,11,sí,no,1.0,550.1,550.1,sí,previo informe favorable y urgente de la contraloría general del estado
+COIPCautelaresAudiencias.lean,211,coip,19,sí,sí,1.0,552 553,552,sí,verificando si la persona o entidad se encuentra en la lista aquí señalada y ordenará la inmovilización o congelamiento
+COIPCautelaresAudiencias.lean,215,coip,19,sí,no,1.0,552 553,553,sí,cuando la persona o entidad ya no se encuentra designada por el consejo de seguridad de las naciones unidas
+COIPCautelaresAudiencias.lean,218,coip,9,sí,no,1.0,552 553,553,sí,para garantizar los derechos de terceros de buena fe
+COIPCautelaresAudiencias.lean,224,coip,20,sí,no,1.0,553,553,sí,podrá permitir el acceso o uso de los bienes o activos inmovilizados de manera preventiva para gastos básicos o extraord
+COIPCautelaresAudiencias.lean,234,coip,17,sí,sí,1.0,555,555,sí,por una cantidad equivalente al valor de la multa y a la reparación integral de la víctima
+COIPCautelaresAudiencias.lean,255,coip,13,sí,sí,1.0,560,560,sí,los autos definitivos siempre que no se dicten en audiencias y las sentencias
+COIPCautelaresAudiencias.lean,262,coip,6,sí,sí,1.0,560,560,sí,deberán constar o reducir a escrito
+COIPCautelaresAudiencias.lean,277,coip,9,sí,sí,1.0,562,562,sí,las audiencias son públicas en todas las etapas procesales
+COIPCautelaresAudiencias.lean,279,coip,28,sí,sí,1.0,562,562,sí,son reservadas las audiencias sobre delitos contra la integridad sexual y reproductiva violencia contra la mujer o miemb
+COIPCautelaresAudiencias.lean,287,coip,16,sí,sí,1.0,567,567,sí,se expone a daño psicológico a las niñas niños o adolescentes que intervienen en el proceso
+COIPCautelaresAudiencias.lean,290,coip,21,sí,sí,1.0,567,567,sí,se amenaza la imparcialidad o está en peligro la o el juzgador víctimas testigos peritos y otros participantes en el pro
+COIPCautelaresAudiencias.lean,297,coip,19,sí,sí,1.0,566 567,566,sí,la o el juzgador podrá ordenar a petición de parte una o más de las siguientes medidas de restricción
+COIPCautelaresAudiencias.lean,300,coip,17,sí,no,1.0,566 567,567,sí,siempre que no atenten contra los derechos de los sujetos procesales y atendiendo al principio de necesidad
+COIPCentrosDisciplina.lean,23,coip,20,sí,sí,1.0,666,666,sí,en las localidades donde exista un centro de privación de libertad habrá por lo menos un juzgado de garantías penitencia
+COIPCentrosDisciplina.lean,28,coip,26,sí,no,1.0,667.1,667.1,sí,mientras estén pendientes los recursos interpuestos en contra de una sentencia condenatoria se tendrá como pena privativ
+COIPCentrosDisciplina.lean,31,coip,11,sí,no,1.0,667.1,667.1,sí,tiene otra sentencia apremio o medida cautelar vigente por otra causa
+COIPCentrosDisciplina.lean,35,coip,8,sí,no,1.0,667.1,667.1,sí,descontándose el tiempo que previamente permaneció en encarcelamiento
+COIPCentrosDisciplina.lean,55,coip,16,sí,no,1.0,678-A 694,678-A,sí,1 centros de máxima seguridad 2 centros de media seguridad y 3 centros de mínima seguridad
+COIPCentrosDisciplina.lean,58,coip,9,sí,sí,1.0,678-A 694,694,sí,1 máxima seguridad 2 media seguridad 3 mínima seguridad
+COIPCentrosDisciplina.lean,65,coip,10,sí,no,1.0,694-A,694-A,sí,1 riesgo alto 2 riesgo medio y 3 riesgo bajo
+COIPCentrosDisciplina.lean,72,coip,36,sí,no,1.0,668 668.1 678,668,sí,las personas privadas de libertad con medida cautelar de prisión preventiva se ubicarán en centros de privación provisio
+COIPCentrosDisciplina.lean,78,coip,16,sí,no,1.0,668 668.1 678,668.1,sí,a centros de rehabilitación social para el cumplimiento de la pena impuesta por la autoridad competente
+COIPCentrosDisciplina.lean,90,coip,13,sí,no,1.0,678,678,sí,se podrá disponer su internamiento o traslado a un centro de máxima seguridad
+COIPCentrosDisciplina.lean,99,coip,15,sí,no,1.0,691,691,sí,por el padecimiento de enfermedad catastrófica que implique peligro para la vida o incapacidad permanente
+COIPCentrosDisciplina.lean,102,coip,27,sí,no,1.0,691,691,sí,por necesidad de tratamiento psiquiátrico previa evaluación técnica de un perito siempre y cuando no se pueda brindar la
+COIPCentrosDisciplina.lean,108,coip,17,sí,no,1.0,691,691,sí,la autoridad competente podrá disponer el traslado de la persona privada de libertad por las siguientes razones
+COIPCentrosDisciplina.lean,136,coip,16,sí,sí,1.0,682,682,sí,las sentenciadas a penas privativas de libertad de las que tienen medida cautelar o apremio personal
+COIPCentrosDisciplina.lean,139,coip,5,sí,sí,1.0,682,682,sí,las mujeres de los hombres
+COIPCentrosDisciplina.lean,141,coip,14,sí,sí,1.0,682,682,sí,las privadas de libertad por contravenciones de las personas privadas de libertad por delitos
+COIPCentrosDisciplina.lean,165,coip,31,sí,no,1.0,685,685,sí,en circunstancias ordinarias es competencia del cuerpo de seguridad y vigilancia penitenciaria que en circunstancias de
+COIPCentrosDisciplina.lean,169,coip,10,sí,no,1.0,685,685,sí,la seguridad externa o perimetral corresponde a la policía nacional
+COIPCentrosDisciplina.lean,171,coip,22,sí,no,1.0,685,685,sí,procederá previa justificación técnica que visibilice que las capacidades del cuerpo de seguridad y vigilancia penitenci
+COIPCentrosDisciplina.lean,189,coip,25,sí,sí,1.0,704,704,sí,los niveles de educación inicial básica y bachillerato son obligatorios para todas las personas privadas de libertad que
+COIPCentrosDisciplina.lean,199,coip,24,sí,no,1.0,715,715,sí,las visitas podrán realizarse por regla general mediante medios telemáticos o tecnológicos excepcionalmente mediante res
+COIPCentrosDisciplina.lean,210,coip,9,sí,no,1.0,715,715,sí,se garantizará la confidencialidad de conformidad con la ley
+COIPCentrosDisciplina.lean,222,coip,19,sí,no,1.0,722 723 724,722,sí,faltar de palabra a servidores del cuerpo de seguridad y vigilancia penitenciaria o del sistema nacional de rehabilitaci
+COIPCentrosDisciplina.lean,225,coip,9,sí,no,1.0,722 723 724,723,sí,subir a las terrazas de los pabellones y celdas
+COIPCentrosDisciplina.lean,227,coip,25,sí,no,1.0,722 723 724,724,sí,acceder instalar operar o facilitar el uso no autorizado de servicios redes o equipos de telecomunicaciones o conectivid
+COIPCentrosDisciplina.lean,236,coip,23,sí,no,1.0,722,722,sí,desobedecer las órdenes emitidas por los servidores públicos del organismo técnico del cuerpo de seguridad y vigilancia
+COIPCentrosDisciplina.lean,239,coip,23,sí,no,1.0,723,723,sí,desobedecer órdenes y disposiciones de la autoridad del centro que estén encuadradas en la constitución en la ley o en l
+COIPCentrosDisciplina.lean,242,coip,6,sí,no,1.0,723,723,sí,participar en peleas riñas o reyertas
+COIPCentrosDisciplina.lean,244,coip,11,sí,no,1.0,724,724,sí,lastimar o herir de cualquier forma a personas privadas de libertad
+COIPCentrosDisciplina.lean,246,coip,6,sí,sí,1.0,723,723,sí,provocar o instigar desórdenes colectivos amotinamientos
+COIPCentrosDisciplina.lean,248,coip,8,sí,no,1.0,724,724,sí,organizar y o participar en desórdenes colectivos amotinamientos
+COIPCentrosDisciplina.lean,250,coip,12,sí,no,1.0,723,723,sí,negarse a salir a revisiones y atenciones médicas previamente agendadas sin justificación
+COIPCentrosDisciplina.lean,253,coip,12,sí,no,1.0,724,724,sí,negarse a acudir a las diligencias judiciales o fiscales de manera injustificada
+COIPCentrosDisciplina.lean,255,coip,23,sí,no,1.0,723 724,723 724,sí,organizar o implementar tiendas restaurantes o similares para la venta o intercambio de bienes o servicios en el centro
+COIPCentrosDisciplina.lean,283,coip,9,sí,no,1.0,725 725.1,725,sí,restricción del número de la visita familiar y social
+COIPCentrosDisciplina.lean,285,coip,9,sí,no,1.0,725 725.1,725,sí,restricción del tiempo de la visita familiar y social
+COIPCentrosDisciplina.lean,300,coip,20,sí,sí,1.0,728,728,sí,en ningún caso se podrá modificar la duración de la pena privativa de libertad pronunciada por la autoridad judicial ext
+COIPCentrosDisciplina.lean,318,coip,5,sí,no,1.0,731,731,sí,determinada como de riesgo alto
+COIPCentrosDisciplina.lean,318,coip,16,sí,no,1.0,731,731,sí,representen una amenaza grave para la seguridad penitenciaria seguridad pública o el orden interno del centro
+COIPCentrosDisciplina.lean,321,coip,6,sí,no,1.0,731,731,sí,con auto de llamamiento a juicio
+COIPCentrosDisciplina.lean,321,coip,5,sí,sí,1.0,731,12 59 668 731,sí,medida cautelar de prisión preventiva
+COIPCentrosDisciplina.lean,326,coip,18,sí,no,1.0,733,733,sí,a centros de privación de libertad de máxima seguridad o pabellones de máxima seguridad dentro de los centros
+COIPCentrosDisciplina.lean,329,coip,24,sí,no,1.0,733,733,sí,deberá estar debidamente motivada en criterios técnicos de riesgo será excepcional se aplicará por el tiempo estrictamen
+COIPCompetenciaDenuncia.lean,23,coip,9,sí,sí,1.0,400,400,sí,lo hacen en el ejercicio de sus funciones consulares
+COIPCompetenciaDenuncia.lean,27,coip,9,sí,sí,1.0,400,400 401,sí,siempre que no hayan sido juzgados en otro estado
+COIPCompetenciaDenuncia.lean,40,coip,24,sí,sí,1.0,400,400,sí,siempre que oficialmente pongan en conocimiento del ministerio encargado de las relaciones exteriores la nómina de tal c
+COIPCompetenciaDenuncia.lean,48,coip,8,sí,sí,1.0,400,400,sí,están sujetos a la jurisdicción penal del ecuador
+COIPCompetenciaDenuncia.lean,62,coip,14,sí,sí,1.0,401,401,sí,siempre que no hayan sido juzgados en otro estado o por cortes penales internacionales
+COIPCompetenciaDenuncia.lean,87,coip,29,sí,sí,1.0,404,404,sí,cuando la infracción se ha preparado e iniciado en un lugar y consumado en otro el conocimiento de la causa corresponde
+COIPCompetenciaDenuncia.lean,90,coip,10,sí,sí,1.0,404,404,sí,del lugar en que la persona es aprehendida o detenida
+COIPCompetenciaDenuncia.lean,93,coip,12,sí,sí,1.0,404,404,sí,del lugar del domicilio de la persona procesada aunque se encuentre prófuga
+COIPCompetenciaDenuncia.lean,96,coip,12,sí,sí,1.0,404,404,sí,de la capital de la república si no es posible determinar domicilio
+COIPCompetenciaDenuncia.lean,98,coip,25,sí,sí,1.0,404,404,sí,de la circunscripción territorial en la que es aprehendida o detenida o por la o el juzgador de la capital de la repúbli
+COIPCompetenciaDenuncia.lean,101,coip,21,sí,no,1.0,404,404,sí,contravenciones de tránsito que no impliquen pena privativa de libertad será competente la o el juzgador del domicilio d
+COIPCompetenciaDenuncia.lean,134,coip,7,sí,sí,1.0,404,404,sí,esta juzgará a todas las personas procesadas
+COIPCompetenciaDenuncia.lean,137,coip,7,sí,sí,1.0,404,404,sí,será competente la corte nacional de justicia
+COIPCompetenciaDenuncia.lean,140,coip,17,sí,sí,1.0,404,404,sí,en los casos de violencia contra la mujer o miembros del núcleo familiar no se reconocerá fuero
+COIPCompetenciaDenuncia.lean,162,coip,5,sí,sí,1.0,406,406,sí,realizadas con unidad de tiempo
+COIPCompetenciaDenuncia.lean,164,coip,12,sí,sí,1.0,406,406,sí,si se han cometido con el fin de consumar u ocultar otros
+COIPCompetenciaDenuncia.lean,169,coip,15,sí,sí,1.0,406,406,sí,habrá un solo proceso penal ante la jurisdicción donde se consumó la infracción más grave
+COIPCompetenciaDenuncia.lean,187,coip,15,sí,sí,1.0,410,410,sí,el ejercicio público de la acción corresponde a la fiscalía sin necesidad de denuncia previa
+COIPCompetenciaDenuncia.lean,190,coip,14,sí,sí,1.0,410,410,sí,el ejercicio privado de la acción penal corresponde únicamente a la víctima mediante querella
+COIPCompetenciaDenuncia.lean,196,coip,21,sí,sí,1.0,411,411,sí,cuando tenga los elementos de convicción suficientes sobre la existencia de la infracción y de la responsabilidad de la
+COIPCompetenciaDenuncia.lean,199,coip,7,sí,sí,1.0,411,411,sí,se pueda aplicar el principio de oportunidad
+COIPCompetenciaDenuncia.lean,200,coip,10,sí,sí,1.0,411,411,sí,se presente una causal de prejudicialidad procedibilidad o cuestiones previas
+COIPCompetenciaDenuncia.lean,211,coip,18,sí,sí,1.0,414,414,sí,no podrá iniciarse el proceso penal antes de que exista auto o sentencia firme en la cuestión prejudicial
+COIPCompetenciaDenuncia.lean,225,coip,23,sí,sí,1.0,416,416,sí,remisión o renuncia libre y voluntaria de la víctima desistimiento o transacción en los delitos que procede el ejercicio
+COIPCompetenciaDenuncia.lean,238,coip,17,sí,sí,1.0,420,420,sí,la prescripción y su interrupción se aplicará separadamente para cada uno de los partícipes de la infracción
+COIPCompetenciaDenuncia.lean,267,coip,15,sí,sí,1.0,422 422.1,422,sí,conozca de la comisión de un presunto delito contra la eficiencia de la administración pública
+COIPCompetenciaDenuncia.lean,270,coip,9,sí,sí,1.0,422 422.1,422,sí,que conozcan de la comisión de un presunto delito
+COIPCompetenciaDenuncia.lean,272,coip,7,sí,sí,1.0,422 422.1,422,sí,por presuntos delitos cometidos en dichos centros
+COIPCompetenciaDenuncia.lean,275,coip,17,sí,no,1.0,422 422.1,422.1,sí,todo ciudadano que en el desempeño de su actividad conociere de la comisión de un presunto delito
+COIPCompetenciaDenuncia.lean,276,coip,10,sí,no,1.0,422 422.1,422.1,sí,denunciará dichos actos de manera inmediata a las autoridades competentes
+COIPCompetenciaDenuncia.lean,289,coip,25,sí,sí,1.0,424,424,sí,nadie podrá ser obligado a denunciar a su cónyuge pareja en unión estable o parientes hasta el cuarto grado de consangui
+COIPCompetenciaDenuncia.lean,292,coip,16,sí,sí,1.0,424,424,sí,tampoco existirá esta obligación cuando el conocimiento de los hechos esté amparado por el secreto profesional
+COIPCompetenciaDenuncia.lean,318,coip,34,sí,sí,1.0,426 428 429,428,sí,la denuncia escrita será firmada por la o el denunciante si este último no sabe o no puede firmar debe estampar su huell
+COIPCompetenciaDenuncia.lean,321,coip,15,sí,sí,1.0,426 428 429,426,sí,deberá estampar su huella digital y una o un testigo firmará por ella o él
+COIPCompetenciaDenuncia.lean,324,coip,9,sí,sí,1.0,426 428 429,429,sí,se sujetará a lo dispuesto en el artículo anterior
+COIPCompetenciaDenuncia.lean,333,coip,22,sí,sí,1.0,427,427,sí,los escritos anónimos que no suministren evidencias o datos concretos que orienten la investigación se archivarán por la
+COIPCompetenciaDenuncia.lean,350,coip,16,sí,no,1.0,427 430.1,430.1,sí,por razones de seguridad podrá presentarse con reserva de la identidad de la o el denunciante
+COIPCompetenciaDenuncia.lean,353,coip,22,sí,no,1.0,427 430.1,427,sí,las denuncias por delitos contra la administración pública o delincuencia organizada tendrán reserva de identidad del o
+COIPCompetenciaDenuncia.lean,382,coip,12,sí,sí,1.0,432,432,sí,la víctima por sí misma o a través de su representante legal
+COIPCompetenciaDenuncia.lean,384,coip,8,sí,sí,1.0,432,432,sí,podrá acusar por medio de su representante legal
+COIPCompetenciaDenuncia.lean,386,coip,15,sí,sí,1.0,432,432,sí,la o el procurador general del estado para las instituciones que carezcan de personería jurídica
+COIPCompetenciaDenuncia.lean,389,coip,24,sí,sí,1.0,432,432,sí,el nombre y apellido de la persona procesada y acusada y la relación completa de la infracción con la que se le quiere a
+COIPCompetenciaDenuncia.lean,408,coip,36,sí,sí,1.0,441,441,sí,la o el cónyuge o pareja en unión libre incluso en parejas del mismo sexo ascendientes o descendientes dentro del segund
+COIPCompetenciaDenuncia.lean,412,coip,10,sí,sí,1.0,441,441,sí,quienes compartan el hogar de la persona agresora o agredida
+COIPCompetenciaDenuncia.lean,436,coip,21,sí,no,1.0,452,452,sí,en los casos de ausencia de la o el defensor particular de confianza se contará con una o un defensor público
+COIPCompetenciaDenuncia.lean,439,coip,11,sí,no,1.0,452,452,sí,se fijará una nueva audiencia previa notificación a la defensoría pública
+COIPCompetenciaDenuncia.lean,449,coip,31,sí,sí,1.0,454,454,sí,toda prueba o elemento de convicción obtenidos con violación a los derechos establecidos en la constitución en los instr
+COIPCompetenciaDenuncia.lean,454,coip,7,sí,sí,1.0,454,454,sí,en ningún caso serán admitidos como prueba
+COIPCompetenciaDenuncia.lean,458,coip,20,sí,sí,1.0,454 617,454,sí,es anunciada en la etapa de evaluación y preparatoria de juicio y se practica únicamente en la audiencia de juicio
+COIPCompetenciaDenuncia.lean,461,coip,17,sí,sí,1.0,454 617,454,sí,en los casos excepcionales previstos en este código podrá ser prueba el testimonio producido de forma anticipada
+COIPCompetenciaDenuncia.lean,473,coip,40,sí,no,1.0,457,457,sí,en el caso de delito de desaparición involuntaria la acumulación de indicios servirá de nexo causal vinculante siempre y
+COIPCompetenciaDenuncia.lean,499,coip,24,sí,sí,1.0,459,459,sí,se precisa el consentimiento expreso de la persona o la autorización de la o el juzgador sin que la persona pueda ser fí
+COIPCompetenciaDenuncia.lean,502,coip,11,sí,sí,1.0,459,459,sí,lo podrá otorgar un familiar hasta el segundo grado de consanguinidad
+COIPCompetenciaDenuncia.lean,505,coip,10,sí,no,1.0,459,459,sí,la toma indirecta de muestras en prendas u otros objetos
 COIPContravenciones.lean,14,coip,16,sí,sí,1.0,388 389 390 391 392,388,sí,con multa equivalente al cuarenta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,17,coip,16,sí,sí,1.0,388 389 390 391 392,389,sí,con multa equivalente al treinta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,20,coip,16,sí,sí,1.0,388 389 390 391 392,390,sí,con multa equivalente al quince por ciento de un salario básico unificado del trabajador en general
@@ -2366,6 +2497,35 @@ COIPIgualdadIntimidad.lean,122,coip,19,sí,sí,1.0,182,182,sí,no habrá lugar a
 COIPIgualdadIntimidad.lean,126,coip,12,sí,sí,1.0,182,182,sí,no será responsable de calumnias quien probare la veracidad de las imputaciones
 COIPIgualdadIntimidad.lean,138,coip,13,sí,sí,1.0,183,149 163 182 183 184 188 196 200 202 217 239 299 329 330 350 351 363,sí,será sancionada con pena privativa de libertad de seis meses a dos años
 COIPIgualdadIntimidad.lean,142,coip,13,sí,sí,1.0,184,149 163 182 183 184 188 196 200 202 217 239 299 329 330 350 351 363,sí,será sancionada con pena privativa de libertad de seis meses a dos años
+COIPInvestigacionJuicio.lean,24,coip,24,sí,sí,1.0,582,582,sí,se notificará por cualquier medio y ante el incumplimiento de la segunda notificación se ordenará su comparecencia con e
+COIPInvestigacionJuicio.lean,39,coip,37,sí,sí,1.0,584,584,sí,se mantendrán en reserva sin perjuicio del derecho de la víctima y de las personas a las cuales se investiga y de sus ab
+COIPInvestigacionJuicio.lean,48,coip,15,sí,sí,1.0,603,603,sí,la acusación solo podrá referirse a hechos y personas incluidos en la formulación de cargos
+COIPInvestigacionJuicio.lean,54,coip,16,sí,sí,1.0,619,619,sí,la persona procesada no podrá ser declarada culpable por hechos que no consten en la acusación
+COIPInvestigacionJuicio.lean,68,coip,16,sí,sí,1.0,604,604 734,sí,la nulidad se declarará siempre que pueda influir en la decisión del proceso o provoque indefensión
+COIPInvestigacionJuicio.lean,73,coip,15,sí,sí,1.0,604,604,sí,en ningún caso la o el juzgador podrá decretar la práctica de pruebas de oficio
+COIPInvestigacionJuicio.lean,89,coip,21,sí,sí,1.0,600 605,605,sí,cuando la o el fiscal se abstenga de acusar y de ser el caso dicha decisión sea ratificada por el superior
+COIPInvestigacionJuicio.lean,92,coip,26,sí,sí,1.0,600 605,605,sí,cuando concluya que los hechos no constituyen delito o que los elementos en los que la o el fiscal ha sustentado su acus
+COIPInvestigacionJuicio.lean,95,coip,12,sí,sí,1.0,600 605,605,sí,cuando encuentre que se han establecido causas de exclusión de la antijuridicidad
+COIPInvestigacionJuicio.lean,109,coip,39,sí,sí,1.0,607,607,sí,con el sobreseimiento la o el juzgador revocará toda medida cautelar y de protección y en el caso de prisión preventiva
+COIPInvestigacionJuicio.lean,116,coip,11,sí,sí,1.0,607,607,sí,no se podrá iniciar una investigación penal por los mismos hechos
+COIPInvestigacionJuicio.lean,128,coip,15,sí,sí,1.0,606,606,sí,el condenado por temeridad pagará las costas judiciales así como la reparación integral que corresponda
+COIPInvestigacionJuicio.lean,134,coip,6,sí,sí,1.0,271 606,606,sí,podrá iniciar la acción penal respectiva
+COIPInvestigacionJuicio.lean,141,coip,5,sí,sí,1.0,617,612 617 651.1,sí,a petición de las partes
+COIPInvestigacionJuicio.lean,142,coip,12,sí,sí,1.0,617,617,sí,que quien solicite justifique no conocer su existencia sino hasta ese momento
+COIPInvestigacionJuicio.lean,143,coip,9,sí,sí,1.0,617,617,sí,que la prueba solicitada sea relevante para el proceso
+COIPInvestigacionJuicio.lean,166,coip,18,sí,sí,1.0,35 36 76 619,619,sí,el juzgador dispondrá la medida de seguridad apropiada siempre que se ha probado la existencia de la infracción
+COIPInvestigacionJuicio.lean,185,coip,19,sí,sí,1.0,619,619,sí,la orden de libertad procederá inmediatamente incluso si no se ha ejecutoriado la sentencia o se han interpuesto recurso
+COIPInvestigacionJuicio.lean,193,coip,32,sí,sí,1.0,620 623,620 623,sí,el tribunal deberá determinar con precisión el tiempo de la condena de igual modo deberá determinar el cumplimiento de l
+COIPInvestigacionJuicio.lean,196,coip,11,sí,sí,1.0,620 623,620 623,sí,el tribunal deberá determinar con precisión el tiempo de la condena
+COIPInvestigacionJuicio.lean,211,coip,24,sí,sí,1.0,628,628,sí,la obligación de reparar monetariamente a la víctima tendrá prelación frente a la multa comiso y a otras obligaciones de
+COIPInvestigacionJuicio.lean,214,coip,10,sí,sí,1.0,628,628,sí,se abstendrá de aplicar las formas de reparación determinadas judicialmente
+COIPInvestigacionJuicio.lean,238,coip,15,sí,sí,1.0,631,631,sí,no salir del país sin previa autorización de la o el juez de garantías penitenciarias
+COIPInvestigacionJuicio.lean,244,coip,21,sí,sí,1.0,631,631,sí,reparar los daños o pagar una determinada suma a la víctima a título de reparación integral o garantizar debidamente su
+COIPInvestigacionJuicio.lean,249,coip,7,sí,sí,1.0,631,631 651.3,sí,no tener instrucción fiscal por nuevo delito
+COIPInvestigacionJuicio.lean,257,coip,5,sí,sí,1.0,631 632,631,sí,cumplirá con las siguientes condiciones
+COIPInvestigacionJuicio.lean,278,coip,23,sí,no,1.0,638 639,638,sí,son razonables y obran elementos de convicción suficientes dispondrá en la sentencia la aplicación de la pena acordada y
+COIPInvestigacionJuicio.lean,281,coip,13,sí,sí,1.0,638 639,639,sí,lo rechazará y ordenará que el proceso penal se sustancie en trámite ordinario
+COIPInvestigacionJuicio.lean,295,coip,10,sí,sí,1.0,454 639,639,sí,el acuerdo no podrá ser prueba dentro del procedimiento ordinario
 COIPJusticiaAdministracion.lean,25,coip,12,sí,sí,1.0,263,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
 COIPJusticiaAdministracion.lean,29,coip,7,sí,sí,1.0,264 265,264,sí,mínima escala de dos a seis meses
 COIPJusticiaAdministracion.lean,31,coip,8,sí,no,1.0,264 265,264,sí,mediana escala de seis meses a un año
@@ -2485,6 +2645,94 @@ COIPMercadoCulturaTrabajo.lean,104,coip,39,sí,sí,1.0,242,242,sí,no los deposi
 COIPMercadoCulturaTrabajo.lean,116,coip,39,sí,sí,1.0,243,243,sí,con multa de tres a cinco salarios básicos unificados del trabajador en general por cada empleado no afiliado siempre qu
 COIPMercadoCulturaTrabajo.lean,127,coip,24,sí,sí,1.0,244,244,sí,dentro de treinta días contados a partir del primer día de labores será sancionado con pena privativa de libertad de tre
 COIPMercadoCulturaTrabajo.lean,131,coip,27,sí,sí,1.0,244,244,sí,las penas previstas se impondrán siempre que la persona no abone el valor respectivo dentro del término de cuarenta y oc
+COIPParteGeneral.lean,22,coip,31,sí,sí,1.0,10,10,sí,se prohíbe cualquier forma de privación de libertad en instalaciones o lugares no autorizados legalmente así como toda f
+COIPParteGeneral.lean,41,coip,16,sí,sí,1.0,14,14,sí,cuando la infracción produzca efectos en el ecuador o en los lugares sometidos a su jurisdicción
+COIPParteGeneral.lean,45,coip,11,sí,sí,1.0,14,14,sí,no ha sido juzgada en el país donde se la cometió
+COIPParteGeneral.lean,48,coip,19,sí,sí,1.0,14,14,sí,cuando la infracción penal es cometida por las o los servidores públicos mientras desempeñan sus funciones o gestiones o
+COIPParteGeneral.lean,52,coip,11,sí,sí,1.0,14,14,sí,siempre que no se haya iniciado su juzgamiento en otra jurisdicción
+COIPParteGeneral.lean,55,coip,10,sí,sí,1.0,14,14,sí,cuando las infracciones constituyen graves violaciones a los derechos humanos
+COIPParteGeneral.lean,58,coip,7,sí,sí,1.0,14,14,sí,sobre la base del principio de reciprocidad
+COIPParteGeneral.lean,63,coip,7,sí,sí,1.0,14,14,sí,toda infracción cometida dentro del territorio nacional
+COIPParteGeneral.lean,65,coip,17,sí,sí,1.0,14,14,sí,las infracciones cometidas a bordo de naves o aeronaves militares o mercantes de bandera o matrícula ecuatoriana
+COIPParteGeneral.lean,91,coip,11,sí,sí,1.0,17,17,sí,se considerarán exclusivamente como infracciones penales las tipificadas en este código
+COIPParteGeneral.lean,94,coip,14,sí,no,1.0,17,17,sí,salvo en materia de niñez y adolescencia y en materia de usuarios y consumidores
+COIPParteGeneral.lean,102,coip,23,sí,sí,1.0,24,24,sí,no son penalmente relevantes los resultados dañosos o peligrosos resultantes de fuerza física irresistible movimientos r
+COIPParteGeneral.lean,114,coip,50,sí,sí,1.0,28,28,sí,se encuentra en posición de garante la persona que tiene una obligación legal o contractual de cuidado o custodia de la
+COIPParteGeneral.lean,123,coip,15,sí,sí,1.0,23 28,23,sí,no impedir un acontecimiento cuando se tiene la obligación jurídica de impedirlo equivale a ocasionarlo
+COIPParteGeneral.lean,126,coip,15,sí,sí,1.0,23 28,28,sí,deliberadamente prefiere no evitar un resultado material típico cuando se encuentra en posición de garante
+COIPParteGeneral.lean,143,coip,24,sí,no,1.0,27 28.1,28.1,sí,no existe infracción penal cuando por error o ignorancia invencibles debidamente comprobados se desconocen uno o varios
+COIPParteGeneral.lean,146,coip,20,sí,no,1.0,27 28.1,28.1,sí,si el error es vencible la infracción persiste y responde por la modalidad culposa del tipo penal si aquella existe
+COIPParteGeneral.lean,149,coip,11,sí,sí,1.0,27 28.1,27,sí,es punible cuando se encuentra tipificada como infracción en este código
+COIPParteGeneral.lean,164,coip,29,sí,no,1.0,28.1,28.1,sí,el error invencible que recae sobre una circunstancia agravante o sobre un hecho que califique la infracción impide la a
+COIPParteGeneral.lean,181,coip,10,sí,sí,1.0,32,32,sí,que el derecho protegido esté en real y actual peligro
+COIPParteGeneral.lean,185,coip,13,sí,sí,1.0,32,32,sí,que no haya otro medio practicable y menos perjudicial para defender el derecho
+COIPParteGeneral.lean,190,coip,19,sí,sí,1.0,32,32,sí,que el resultado del acto de protección no sea mayor que la lesión o daño que se quiso evitar
+COIPParteGeneral.lean,199,coip,5,sí,sí,1.0,33,30.2 33,sí,necesidad racional de la defensa
+COIPParteGeneral.lean,201,coip,13,sí,sí,1.0,33,33,sí,falta de provocación suficiente por parte de quien actúa en defensa del derecho
+COIPParteGeneral.lean,206,coip,7,sí,sí,1.0,33,33,sí,siempre y cuando concurran los siguientes requisitos
+COIPParteGeneral.lean,211,coip,12,sí,no,1.0,30.1,30.1,sí,que se realice en actos de servicio o como consecuencia del mismo
+COIPParteGeneral.lean,213,coip,31,sí,no,1.0,30.1,30.1,sí,que exista amenaza o peligro inminente de muerte o lesiones graves para sí o para terceros en los casos en los que se re
+COIPParteGeneral.lean,227,coip,9,sí,sí,1.0,30.2,30.1 30.2 32,sí,siempre y cuando se reúnan todos los siguientes requisitos
+COIPParteGeneral.lean,230,coip,14,sí,no,1.0,30.2,30.2,sí,falta de provocación suficiente por parte de quien actúa en defensa de un derecho
+COIPParteGeneral.lean,255,coip,18,sí,sí,1.0,30,30,sí,no existe infracción penal cuando la conducta típica se encuentra justificada por estado de necesidad o legítima defensa
+COIPParteGeneral.lean,258,coip,25,sí,no,1.0,30,30,sí,tampoco existe infracción penal cuando se actúa en cumplimiento de una orden legítima y expresa de autoridad competente
+COIPParteGeneral.lean,266,coip,13,sí,sí,1.0,29,29,sí,amenazar o lesionar sin justa causa un bien jurídico protegido por este código
+COIPParteGeneral.lean,277,coip,13,sí,sí,1.0,34 35,34,sí,deberá ser imputable y actuar con conocimiento de la antijuridicidad de su conducta
+COIPParteGeneral.lean,280,coip,17,sí,no,1.0,34 35,35,sí,no existe responsabilidad penal en los casos de error de prohibición invencible y trastorno mental debidamente comprobad
+COIPParteGeneral.lean,291,coip,14,sí,sí,1.0,18,18,sí,la conducta típica antijurídica y culpable cuya sanción se encuentra prevista en este código
+COIPParteGeneral.lean,304,coip,39,sí,sí,1.0,39 40,40,sí,quedará exenta de responsabilidad penal por la infracción tentada la persona que voluntariamente evita su consumación al
+COIPParteGeneral.lean,317,coip,33,sí,sí,1.0,41,41,sí,las circunstancias o condiciones que limitan o agravan la responsabilidad penal de una autora de un autor o cómplice no
+COIPParteGeneral.lean,331,coip,10,sí,sí,1.0,42,42,sí,quienes cometan la infracción de una manera directa e inmediata
+COIPParteGeneral.lean,334,coip,17,sí,sí,1.0,42,42,sí,quienes no impidan o procuren impedir que se evite su ejecución teniendo el deber jurídico de hacerlo
+COIPParteGeneral.lean,337,coip,10,sí,sí,1.0,42,42,sí,cuando se demuestre que tal acción ha determinado su comisión
+COIPParteGeneral.lean,340,coip,16,sí,sí,1.0,42,42,sí,quienes ordenen la comisión de la infracción valiéndose de otra u otras personas imputables o no
+COIPParteGeneral.lean,343,coip,20,sí,sí,1.0,42,42,sí,obliguen a un tercero a cometer la infracción aunque no pueda calificarse como irresistible la fuerza empleada con dicho
+COIPParteGeneral.lean,346,coip,10,sí,sí,1.0,42,42,sí,quienes ejerzan un poder de mando en la organización delictiva
+COIPParteGeneral.lean,349,coip,11,sí,sí,1.0,42,42,sí,algún acto sin el cual no habría podido perpetrarse la infracción
+COIPPenasMedidas.lean,22,coip,23,sí,sí,1.0,12,12,sí,la persona privada de libertad por medidas cautelares personales tiene derecho al sufragio se suspenderá para aquellas p
+COIPPenasMedidas.lean,26,coip,23,sí,sí,1.0,12,12,sí,salvo en aquellos casos en que el contacto represente un riesgo para la persona privada de libertad o para la o el visit
+COIPPenasMedidas.lean,31,coip,34,sí,sí,1.0,12,12,sí,cuando cumpla la condena reciba amnistía o indulto o se revoque la medida cautelar será liberada inmediatamente siendo n
+COIPPenasMedidas.lean,46,coip,15,sí,sí,1.0,45,45,sí,cometer infracciones penales contra la propiedad sin violencia bajo la influencia de circunstancias económicas apremiant
+COIPPenasMedidas.lean,49,coip,10,sí,sí,1.0,45,45,sí,actuar la persona infractora por temor intenso o bajo violencia
+COIPPenasMedidas.lean,51,coip,27,sí,sí,1.0,45,45,sí,intentar en forma voluntaria anular o disminuir las consecuencias de la infracción o brindar auxilio y ayuda inmediatos
+COIPPenasMedidas.lean,54,coip,12,sí,sí,1.0,45,45,sí,reparar de forma voluntaria el daño o indemnizar integralmente a la víctima
+COIPPenasMedidas.lean,57,coip,18,sí,sí,1.0,45,45,sí,presentarse en forma voluntaria a las autoridades de justicia pudiendo haber eludido su acción por fuga u ocultamiento
+COIPPenasMedidas.lean,60,coip,11,sí,sí,1.0,45,45,sí,colaborar eficazmente con las autoridades en la investigación de la infracción
+COIPPenasMedidas.lean,64,coip,9,sí,no,1.0,45,45,sí,siempre que no haya conocido formalmente sobre su inicio
+COIPPenasMedidas.lean,66,coip,11,sí,no,1.0,45,45,sí,colaborar con la investigación aportando elementos y pruebas nuevas y decisivas
+COIPPenasMedidas.lean,69,coip,16,sí,no,1.0,45,45,sí,reparar integralmente los daños producidos por la comisión del delito antes de la etapa de juicio
+COIPPenasMedidas.lean,72,coip,23,sí,no,1.0,45,45,sí,haber implementado antes de la comisión del delito sistemas de integridad normas programas y o políticas de cumplimiento
+COIPPenasMedidas.lean,77,coip,10,sí,no,1.0,45,45,sí,circunstancias atenuantes de la responsabilidad penal de las personas jurídicas
+COIPPenasMedidas.lean,114,coip,29,sí,sí,1.0,48,48,sí,para las infracciones contra la integridad sexual y reproductiva la integridad y la libertad personal además de las prev
+COIPPenasMedidas.lean,121,coip,12,sí,sí,1.0,48,48,sí,conocer a la víctima con anterioridad a la comisión de la infracción
+COIPPenasMedidas.lean,141,coip,17,sí,sí,1.0,49 50,49,sí,de derecho privado son penalmente responsables por los delitos cometidos para beneficio propio o de sus asociados
+COIPPenasMedidas.lean,145,coip,40,sí,sí,1.0,49 50,49,sí,no hay lugar a la determinación de la responsabilidad penal de la persona jurídica cuando el delito se comete por cualqu
+COIPPenasMedidas.lean,149,coip,26,sí,sí,1.0,49 50,50,sí,porque dichas personas han fallecido o eludido la acción de la justicia porque se extinga la responsabilidad penal de la
+COIPPenasMedidas.lean,180,coip,6,sí,no,1.0,45 49,49,sí,deberán incorporar los siguientes requisitos mínimos
+COIPPenasMedidas.lean,202,coip,15,sí,sí,1.0,71,71,sí,no habrá lugar a ninguna modalidad de recontratación o de reactivación de la persona jurídica
+COIPPenasMedidas.lean,205,coip,9,sí,sí,1.0,71,71 267,sí,clausura temporal o definitiva de sus locales o establecimientos
+COIPPenasMedidas.lean,207,coip,15,sí,sí,1.0,71,71,sí,prohibición de contratar con el estado temporal o definitivamente según la gravedad de la infracción
+COIPPenasMedidas.lean,217,coip,31,sí,sí,1.0,53,53,sí,no se impondrán penas más severas que las determinadas en los tipos penales de este código el tiempo de duración de la p
+COIPPenasMedidas.lean,238,coip,17,sí,sí,1.0,56,56,sí,la sentencia condenatoria lleva consigo la interdicción de la persona privada de libertad mientras dure la pena
+COIPPenasMedidas.lean,241,coip,17,sí,sí,1.0,56,56,sí,de la capacidad de disponer de sus bienes a no ser por sucesión por causa de muerte
+COIPPenasMedidas.lean,289,coip,50,sí,no,1.0,60,60,sí,inhabilitación para contratar con el estado que se aplicará en sentencias condenatorias ejecutoriadas por delitos de pec
+COIPPenasMedidas.lean,300,coip,13,sí,sí,1.0,60,60,sí,pérdida de puntos en la licencia de conducir en las infracciones de tránsito
+COIPPenasMedidas.lean,302,coip,11,sí,sí,1.0,60,60 61,sí,expulsión y prohibición de retorno al territorio ecuatoriano para personas extranjeras
+COIPPenasMedidas.lean,305,coip,12,sí,sí,1.0,60,60,sí,la o el juzgador podrá imponer una o más de estas sanciones
+COIPPenasMedidas.lean,314,coip,12,sí,no,1.0,62,62,sí,en el que la víctima sea una mujer niña niño o adolescente
+COIPPenasMedidas.lean,331,coip,8,sí,sí,1.0,65,65 68,sí,por el tiempo determinado en cada tipo penal
+COIPPenasMedidas.lean,334,coip,39,sí,no,1.0,65,65,sí,por el mismo tiempo de la pena privativa de libertad una vez cumplida esta siempre que el ejercicio de dicha profesión o
+COIPPenasMedidas.lean,338,coip,17,sí,no,1.0,65,65,sí,en el caso de funcionarios públicos la inhabilidad corresponderá al duplo de la pena privativa de libertad
+COIPPenasMedidas.lean,366,coip,26,sí,sí,1.0,73,73,sí,no concederá por delitos cometidos contra la administración pública ni por genocidio tortura desaparición forzada de per
+COIPPenasMedidas.lean,378,coip,21,sí,sí,1.0,73 80,73,sí,la asamblea nacional podrá conceder amnistías por delitos políticos e indultos por motivos humanitarios conforme con la
+COIPPenasMedidas.lean,411,coip,10,sí,sí,1.0,72,72,sí,la pena se extingue por cualquiera de las siguientes causas
+COIPPenasMedidas.lean,413,coip,10,sí,sí,1.0,72,72,sí,cumplimiento integral de la pena en cualquiera de sus formas
+COIPPenasMedidas.lean,415,coip,6,sí,sí,1.0,72,72,sí,recurso de revisión cuando sea favorable
+COIPPenasMedidas.lean,432,coip,9,sí,sí,1.0,76,76,sí,se aplica a la persona inimputable por trastorno mental
+COIPPenasMedidas.lean,433,coip,12,sí,sí,1.0,76,76,sí,previo informe psiquiátrico psicológico y social que acredite su necesidad y duración
+COIPPenasMedidas.lean,437,coip,22,sí,no,1.0,76,76,sí,una vez culminado el tiempo de duración de la medida de internamiento la persona deberá salir inmediatamente sin requeri
+COIPPenasMedidas.lean,449,coip,16,sí,no,1.0,77 78,77,sí,responderán con sus bienes hasta el monto de la reparación integral del estado y la sociedad
+COIPPenasMedidas.lean,453,coip,5,sí,no,1.0,77 78,77,sí,relacionados con actos de corrupción
 COIPPropiedad.lean,20,coip,25,sí,no,1.0,185,185,sí,será sancionada con pena privativa de libertad de tres a cinco años y multa de veinte a veinticuatro salarios básicos un
 COIPPropiedad.lean,23,coip,33,sí,no,1.0,185,185,sí,la sanción será de cinco a siete años de privación de libertad y multa de veinticuatro a cuarenta salarios básicos unifi
 COIPPropiedad.lean,27,coip,25,sí,no,1.0,185,185,sí,la sanción será de siete a diez años de privación de libertad y multa de cuarenta a ochenta salarios básicos unificados
@@ -2564,6 +2812,36 @@ COIPPropiedadSalud.lean,217,coip,12,sí,sí,1.0,217.1,98 133 134 135 136 137 148
 COIPPropiedadSalud.lean,220,coip,25,sí,no,1.0,217.1,217.1,sí,será sancionada con pena privativa de libertad de siete a diez años e inhabilitación para el ejercicio de la profesión u
 COIPPropiedadSalud.lean,223,coip,24,sí,no,1.0,217.1,217.1,sí,si como consecuencia del consumo de estos productos se produce la muerte será sancionada con pena privativa de libertad
 COIPPropiedadSalud.lean,226,coip,18,sí,no,1.0,217.1,217.1,sí,multa de cincuenta a cien salarios básicos unificados del trabajador en general y la extinción de la misma
+COIPRecursosImpugnacion.lean,29,coip,19,sí,sí,1.0,641,641,sí,serán susceptibles de procedimiento expedito el procedimiento se desarrollará en una sola audiencia ante la o el juzgado
+COIPRecursosImpugnacion.lean,36,coip,18,sí,sí,1.0,641,641,sí,podrán llegar a una conciliación salvo el caso de violencia contra la mujer o miembros del núcleo familiar
+COIPRecursosImpugnacion.lean,47,coip,15,sí,sí,1.0,410 647,647,sí,por sí o mediante apoderada o apoderado especial ante la o el juez garantías penales
+COIPRecursosImpugnacion.lean,50,coip,25,sí,no,1.0,410 647,647,sí,cualquier persona podrá presentar una querella en el caso de delitos de acción privada contra animales que forman parte
+COIPRecursosImpugnacion.lean,60,coip,20,sí,sí,1.0,647,647,sí,no se ordenarán medidas cautelares y podrán concluir por abandono desistimiento remisión o cualquier otra forma permitid
+COIPRecursosImpugnacion.lean,70,coip,24,sí,sí,1.0,650,650,sí,no asiste de manera injustificada a la audiencia la o el juzgador de oficio declarará desierta la querella con los mismo
+COIPRecursosImpugnacion.lean,85,coip,15,sí,no,1.0,651.4,651.4,sí,cuando la persona procesada incumpla cualquiera de las condiciones impuestas o transgreda los plazos pactados
+COIPRecursosImpugnacion.lean,86,coip,7,sí,no,1.0,651.4,651.4,sí,a petición del fiscal o la víctima
+COIPRecursosImpugnacion.lean,90,coip,10,sí,no,1.0,651.4,651.4,sí,revocada la suspensión condicional esta no podrá volver a concederse
+COIPRecursosImpugnacion.lean,101,coip,34,sí,sí,1.0,652,652,sí,el recurso interpuesto por una de ellas beneficiará a las demás siempre que la decisión no se funde en motivos exclusiva
+COIPRecursosImpugnacion.lean,112,coip,14,sí,sí,1.0,5 652,652,sí,no empeorará la situación jurídica de la persona sentenciada cuando sea la única recurrente
+COIPRecursosImpugnacion.lean,128,coip,23,sí,sí,1.0,652,652,sí,dará lugar a que se declare el abandono del recurso respecto de los ausentes y continuará la audiencia con relación a lo
+COIPRecursosImpugnacion.lean,131,coip,14,sí,sí,1.0,652,652,sí,en caso de que el recurrente no fundamente el recurso se entenderá su desistimiento
+COIPRecursosImpugnacion.lean,135,coip,20,sí,sí,1.0,652,652,sí,la o el defensor público o privado no podrá desistir de los recursos sin mandato expreso de la persona procesada
+COIPRecursosImpugnacion.lean,142,coip,16,sí,sí,1.0,652,652,sí,la falta de competencia de la o el juzgador cuando no pueda subsanarse con la inhibición
+COIPRecursosImpugnacion.lean,145,coip,11,sí,sí,1.0,652,652,sí,cuando la sentencia no reúna los requisitos establecidos en este código
+COIPRecursosImpugnacion.lean,147,coip,15,sí,sí,1.0,652,652,sí,cuando exista violación de trámite siempre que conlleve una violación al derecho a la defensa
+COIPRecursosImpugnacion.lean,160,coip,21,sí,sí,1.0,652,652,sí,habrá lugar a esta declaratoria de nulidad únicamente si la causa que la provoca tiene influencia en la decisión del pro
+COIPRecursosImpugnacion.lean,186,coip,8,sí,sí,1.0,652 653,653,sí,del auto de sobreseimiento si existió acusación fiscal
+COIPRecursosImpugnacion.lean,188,coip,27,sí,sí,1.0,652 653,653,sí,de la resolución que conceda o niegue la prisión preventiva siempre que esta decisión haya sido dictada en la formulació
+COIPRecursosImpugnacion.lean,191,coip,13,sí,sí,1.0,652 653,652,sí,serán impugnables solo en los casos y formas expresamente determinados en este código
+COIPRecursosImpugnacion.lean,200,coip,31,sí,sí,1.0,638 656,656,sí,procederá contra las sentencias cuando se haya violado la ley ya por contravenir expresamente a su texto ya por haber he
+COIPRecursosImpugnacion.lean,204,coip,23,sí,sí,1.0,638 656,656,sí,no son admisibles los recursos que contengan pedidos de revisión de los hechos del caso concreto ni de nueva valoración
+COIPRecursosImpugnacion.lean,207,coip,7,sí,no,1.0,638 656,638,sí,la sentencia sólo será impugnable por apelación
+COIPRecursosImpugnacion.lean,231,coip,21,sí,sí,1.0,659,659,sí,la persona condenada por cualquier persona o por la o el mismo juzgador si aparece la persona que se creía muerta
+COIPRecursosImpugnacion.lean,234,coip,32,sí,sí,1.0,659,659,sí,en los demás casos solo podrá interponer el recurso la persona condenada y si ha fallecido podrán hacerlo su cónyuge su
+COIPRecursosImpugnacion.lean,243,coip,18,sí,sí,1.0,659 660,659,sí,cuando se haya declarado el abandono del recurso no se podrá admitir uno nuevo por las mismas causas
+COIPRecursosImpugnacion.lean,260,coip,25,sí,sí,1.0,662,662,sí,consentimiento libre y voluntario de la víctima del procesado tanto la víctima como el procesado podrán retirar este con
+COIPRecursosImpugnacion.lean,267,coip,18,sí,sí,1.0,662,662,sí,la participación del procesado no se podrá utilizar como prueba de admisión de culpabilidad en procedimientos jurídicos
+COIPRecursosImpugnacion.lean,270,coip,21,sí,sí,1.0,662,662,sí,el incumplimiento de un acuerdo no podrá ser utilizado como fundamento para una condena o para la agravación de la pena
 COIPRehabilitacionDisciplina.lean,20,coip,38,sí,no,1.0,668.2,668.2,sí,condición de embarazo puerperio o lactancia de la persona privada de libertad por un tiempo de doce meses contados desde
 COIPRehabilitacionDisciplina.lean,24,coip,16,sí,no,1.0,668.2,668.2,sí,padecimiento de enfermedad catastrófica rara o huérfana que implique peligro para su vida o incapacidad permanente
 COIPRehabilitacionDisciplina.lean,27,coip,21,sí,no,1.0,668.2,668.2,sí,necesidad de tratamiento psiquiátrico previa evaluación de un perito siempre y cuando no se pueda brindar la atención de
@@ -2652,6 +2930,47 @@ COIPSeguridadTerrorismo.lean,259,coip,17,sí,no,1.0,369,369,sí,en este caso los
 COIPSeguridadTerrorismo.lean,273,coip,12,sí,sí,1.0,369,369 585,sí,delitos sancionados con pena privativa de libertad de más de cinco años
 COIPSeguridadTerrorismo.lean,277,coip,47,sí,sí,1.0,370,370,sí,cuando dos o más personas se asocien con el fin de cometer delitos sancionados con pena privativa de libertad de menos d
 COIPSeguridadTerrorismo.lean,290,coip,12,sí,sí,1.0,369.1,82 83 84 85 103 115 127 141 163.1 177 199 260 283 367 369 369.1,sí,será sancionada con pena privativa de libertad de veintidós a veintiséis años
+COIPTecnicasTestimonio.lean,29,coip,21,sí,sí,1.0,462,462,sí,la o el fiscal la o el defensor público o privado o la víctima podrán solicitar la realización de una exhumación
+COIPTecnicasTestimonio.lean,32,coip,26,sí,sí,1.0,462,462,sí,la autorización judicial procederá solamente si por la naturaleza y circunstancias de la infracción la exhumación es ind
+COIPTecnicasTestimonio.lean,47,coip,24,sí,sí,1.0,470 471,470,sí,las comunicaciones personales de terceros sin que ellos hayan conocido y autorizado dicha grabación o registro salvo los
+COIPTecnicasTestimonio.lean,50,coip,30,sí,sí,1.0,470 471,471,sí,no requieren autorización judicial las grabaciones de audio imágenes de video o fotografía relacionadas a un hecho const
+COIPTecnicasTestimonio.lean,58,coip,9,sí,sí,1.0,470 471,470,sí,la información obtenida ilegalmente carece de todo valor jurídico
+COIPTecnicasTestimonio.lean,60,coip,18,sí,sí,1.0,470 471,471,sí,se requerirá la preservación de la integralidad del registro de datos para que la grabación tenga valor probatorio
+COIPTecnicasTestimonio.lean,78,coip,15,sí,sí,1.0,472,472,sí,aquella que esté protegida expresamente con una cláusula de reserva previamente establecida en la ley
+COIPTecnicasTestimonio.lean,81,coip,19,sí,sí,1.0,472,472,sí,cuya difusión no haya sido autorizada expresamente por su titular por la ley o por la o el juzgador
+COIPTecnicasTestimonio.lean,84,coip,15,sí,sí,1.0,472,472,sí,la información producida por la o el fiscal en el marco de una investigación previa
+COIPTecnicasTestimonio.lean,87,coip,12,sí,sí,1.0,472,472,sí,la información acerca de niñas niños y adolescentes que viole sus derechos
+COIPTecnicasTestimonio.lean,90,coip,13,sí,sí,1.0,472,472,sí,la información calificada por los organismos que conforman el sistema nacional de inteligencia
+COIPTecnicasTestimonio.lean,96,coip,7,sí,sí,1.0,472,472,sí,no podrá circular libremente la siguiente información
+COIPTecnicasTestimonio.lean,114,coip,17,sí,sí,1.0,475,475,sí,podrá autorizar a la o al fiscal previa solicitud motivada el retener abrir y examinar la correspondencia
+COIPTecnicasTestimonio.lean,117,coip,21,sí,sí,1.0,475,475,sí,se notificará previamente al interesado y con su concurrencia o no se leerá la correspondencia o el documento en forma r
+COIPTecnicasTestimonio.lean,120,coip,19,sí,sí,1.0,475,475,sí,a falta de los sujetos procesales la diligencia se hará ante dos testigos todos los intervinientes jurarán guardar reser
+COIPTecnicasTestimonio.lean,131,coip,10,sí,sí,1.0,477,477,sí,con la intervención de dos peritos que juren guardar reserva
+COIPTecnicasTestimonio.lean,145,coip,8,sí,no,1.0,477.2,477.2,sí,datos de contenido alojados en un sistema informático
+COIPTecnicasTestimonio.lean,148,coip,8,sí,no,1.0,477.2,477.2,sí,el fiscal sin autorización del juez podrá ordenar
+COIPTecnicasTestimonio.lean,148,coip,6,sí,no,1.0,477.2,477.1 477.2,sí,datos de abonado y de tráfico
+COIPTecnicasTestimonio.lean,165,coip,12,sí,no,1.0,477.6,477.6,sí,el contenido digital se refiera a un delito político o delito conexo
+COIPTecnicasTestimonio.lean,166,coip,12,sí,no,1.0,477.6,477.6,sí,atente contra la soberanía seguridad orden público u otros intereses del ecuador
+COIPTecnicasTestimonio.lean,169,coip,27,sí,no,1.0,477.6,477.6,sí,podrá ser denegada si existieren motivos razonables para creer que la ejecución de la solicitud será rechazada por falta
+COIPTecnicasTestimonio.lean,185,coip,13,sí,no,1.0,477.7 477.8 477.10,477.8,sí,las autoridades extranjeras competentes sin previa petición a las autoridades del ecuador podrán
+COIPTecnicasTestimonio.lean,186,coip,13,sí,no,1.0,477.7 477.8 477.10,477.8,sí,con el consentimiento legal y voluntario de la persona legalmente autorizada a revelarlos
+COIPTecnicasTestimonio.lean,189,coip,22,sí,no,1.0,477.7 477.8 477.10,477.7,sí,cuando se trate de una situación en que el registro y o secuestro son admisibles en un caso nacional de características
+COIPTecnicasTestimonio.lean,192,coip,10,sí,no,1.0,477.7 477.8 477.10,477.10,sí,sí así se prevé en acuerdo tratado o convenio internacional
+COIPTecnicasTestimonio.lean,193,coip,19,sí,no,1.0,477.7 477.8 477.10,477.10,sí,en un caso nacional de características similares respetándose el procedimiento y observándose los límites y garantías de
+COIPTecnicasTestimonio.lean,224,coip,27,sí,sí,1.0,480,480,sí,en los casos de los numerales 1 y 5 se requerirá orden motivada de la o el juzgador y en los demás casos no requerirá fo
+COIPTecnicasTestimonio.lean,237,coip,14,sí,sí,1.0,480 482,482,sí,en caso de negativa del agente diplomático o consular el allanamiento no podrá realizarse
+COIPTecnicasTestimonio.lean,254,coip,48,sí,sí,1.0,483,483,sí,el agente encubierto estará exento de responsabilidad penal o civil por aquellos delitos en que deba incurrir o que no h
+COIPTecnicasTestimonio.lean,265,coip,9,sí,sí,1.0,44 492,492,sí,la pena no podrá exceder los términos del acuerdo
+COIPTecnicasTestimonio.lean,268,coip,31,sí,sí,1.0,44 492,492,sí,la reducción de la pena se determinará con posterioridad a la individualización de la sanción penal según las circunstan
+COIPTecnicasTestimonio.lean,287,coip,19,sí,sí,1.0,495,495,sí,no tendrán valor probatorio alguno ni podrán ser consideradas por sí misma fundamento suficiente para la detención de pe
+COIPTecnicasTestimonio.lean,297,coip,34,sí,sí,1.0,504,504,sí,las niñas niños o adolescentes personas con discapacidad y adultos mayores tendrán derecho a que su comparecencia ante l
+COIPTecnicasTestimonio.lean,303,coip,18,sí,sí,1.0,504,504,sí,por una sola vez se incorporará como prueba la grabación de la declaración en la audiencia de juicio
+COIPTecnicasTestimonio.lean,313,coip,10,sí,sí,1.0,507,507,sí,la persona procesada no podrá ser obligada a rendir testimonio
+COIPTecnicasTestimonio.lean,315,coip,13,sí,sí,1.0,507,507,sí,en ningún caso se le requerirá juramento o promesa de decir la verdad
+COIPTecnicasTestimonio.lean,317,coip,16,sí,sí,1.0,507,507,sí,la inobservancia de las reglas establecidas en los numerales 2 y 3 hará nulo el acto
+COIPTecnicasTestimonio.lean,321,coip,26,sí,sí,1.0,509,509,sí,la o el fiscal no quedará liberado de practicar los actos procesales de prueba tendientes a demostrar la existencia del
+COIPTecnicasTestimonio.lean,332,coip,23,sí,sí,1.0,513,513,sí,si a pedido de la o el fiscal no manifiesta el nombre de la o el autor reproductor o responsable de la publicación
+COIPTecnicasTestimonio.lean,335,coip,18,sí,sí,1.0,513,513,sí,igualmente serán responsables cuando la o el autor de la publicación resulte o sea persona supuesta o desconocida
 COIPTransito.lean,28,coip,21,sí,no,1.0,370.1,370.1,sí,incurrirá en prisión de siete a diez años y multa de doscientos a quinientos salarios básicos unificados del trabajador
 COIPTransito.lean,32,coip,19,sí,no,1.0,370.1,370.1,sí,la pena será de diez a trece años y multa de seiscientos salarios básicos unificados del trabajador en general
 COIPTransito.lean,35,coip,11,sí,no,1.0,370.1,370.1,sí,se impondrá el máximo de la pena agravada en un tercio
