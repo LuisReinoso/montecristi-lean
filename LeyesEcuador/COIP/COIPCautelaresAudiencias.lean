@@ -294,7 +294,8 @@ structure CausasDeRestriccion where
   delitoDelNumeral3 : Bool
   deriving Repr, DecidableEq
 
-/-- Art. 566: el juez puede ordenar medidas de restricción "a petición de parte".
+/-- Art. 566: "La o el juzgador podrá ordenar a petición de parte, una o más de las siguientes medidas de
+restricción", entre ellas cerrar la audiencia al público y a la prensa.
 
 Art. 567: y solo de manera excepcional, "siempre que no atenten contra los derechos de los sujetos procesales y
 atendiendo al principio de necesidad", por una de las tres causas. -/
