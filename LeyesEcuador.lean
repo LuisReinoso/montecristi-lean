@@ -289,3 +289,6 @@ import LeyesEcuador.CodigoCivil.CivilMandato
 import LeyesEcuador.CodigoCivil.CivilDeposito
 import LeyesEcuador.CodigoCivil.CivilCuasicontratos
 import LeyesEcuador.CodigoCivil.CivilFianza
+import LeyesEcuador.Coplafip.CoplafipPlanificacion
+import LeyesEcuador.Coplafip.CoplafipTerritorio
+import LeyesEcuador.Coplafip.CoplafipInversion

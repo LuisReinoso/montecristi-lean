@@ -1,85 +1,85 @@
 articulo,estado,archivo,nota
-1,pendiente,,sin leer
-2,pendiente,,sin leer
-3,pendiente,,sin leer
-4,pendiente,,sin leer
-5,pendiente,,sin leer
-6,pendiente,,sin leer
-7,pendiente,,sin leer
-8,pendiente,,sin leer
-innumerado-tras-8-1,pendiente,,sin leer
-9,pendiente,,sin leer
-10,pendiente,,sin leer
-11,pendiente,,sin leer
-12,pendiente,,sin leer
-13,pendiente,,sin leer
-14,pendiente,,sin leer
-15,pendiente,,sin leer
-16,pendiente,,sin leer
-17,pendiente,,sin leer
-18,pendiente,,sin leer
-19,pendiente,,sin leer
-20,pendiente,,sin leer
-21,pendiente,,sin leer
-22,pendiente,,sin leer
-23,pendiente,,sin leer
-24,pendiente,,sin leer
-25,pendiente,,sin leer
-26,pendiente,,sin leer
-27,pendiente,,sin leer
-28,pendiente,,sin leer
-29,pendiente,,sin leer
-30,pendiente,,sin leer
-31,pendiente,,sin leer
-32,pendiente,,sin leer
-33,pendiente,,sin leer
-34,pendiente,,sin leer
-35,pendiente,,sin leer
-36,pendiente,,sin leer
-36.1,pendiente,,sin leer
-36.2,pendiente,,sin leer
-37,pendiente,,sin leer
-38,pendiente,,sin leer
-39,pendiente,,sin leer
-40,pendiente,,sin leer
-40.1,pendiente,,sin leer
-40.2,pendiente,,sin leer
-41,pendiente,,sin leer
-42,pendiente,,sin leer
-43,pendiente,,sin leer
-44,pendiente,,sin leer
-45,pendiente,,sin leer
-46,pendiente,,sin leer
-47,pendiente,,sin leer
-48,pendiente,,sin leer
-49,pendiente,,sin leer
-50,pendiente,,sin leer
-51,pendiente,,sin leer
-52,pendiente,,sin leer
-53,pendiente,,sin leer
-54,pendiente,,sin leer
-55,pendiente,,sin leer
-56,pendiente,,sin leer
-57,pendiente,,sin leer
-58,pendiente,,sin leer
-59,pendiente,,sin leer
-60,pendiente,,sin leer
-innumerado-tras-60-1,pendiente,,sin leer
-61,pendiente,,sin leer
-62,pendiente,,sin leer
-63,pendiente,,sin leer
-64,pendiente,,sin leer
-65,pendiente,,sin leer
-66,pendiente,,sin leer
-67,pendiente,,sin leer
-68,pendiente,,sin leer
-69,pendiente,,sin leer
-70,pendiente,,sin leer
-71,pendiente,,sin leer
-72,pendiente,,sin leer
-73,pendiente,,sin leer
+1,sin_regla,,Objeto: vincula el sistema de planificación con el de finanzas públicas; solo enuncia las materias que regula
+2,sin_regla,,"Siete lineamientos (derechos, participación, equilibrio territorial, naturaleza, entre otros) que orientan la aplicación, sin medida ni consecuencia"
+3,sin_regla,,"Tres objetivos del Código: normar los dos sistemas, articular niveles de gobierno y definir la gestión integrada"
+4,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,"Ámbito: entidades de los Arts. 225, 297 y 315 de la Constitución"
+5,sin_regla,,"Seis principios comunes; la sostenibilidad fiscal se define como capacidad, y sus topes numéricos están en el Título IV del Libro II"
+6,sin_regla,,"Procesos que planificación y finanzas hacen juntas (sostenibilidad, coordinación, inversión, seguimiento); la forma de coordinarse queda al reglamento"
+7,sin_regla,,Los entes rectores acuerdan orientaciones generales obligatorias; el contenido lo deciden ellos
+8,sin_regla,,Cada nivel de gobierno define su procedimiento de presupuesto participativo; la ley no fija ninguno
+innumerado-tras-8-1,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Clasificación del sector público; el Banco Central cuenta en el gobierno central
+9,sin_regla,,"A qué se orienta la planificación del desarrollo y qué enfoques incorpora (equidad, plurinacionalidad, interculturalidad)"
+10,sin_regla,,La planificación nacional compete al Gobierno Central y se ejerce con el Plan; su alcance se remite a los Arts. 261 y 313 de la Constitución
+11,sin_regla,,"La función ejecutiva planifica de forma desconcentrada y crea espacios de coordinación regional a distrital, sin número ni plazo"
+12,sin_regla,,Cada GAD planifica su territorio con planes propios; el cruce de competencias se resuelve en los Arts. 41 y 44
+13,sin_regla,,"Remite los mecanismos de participación en los planes a otras leyes, al reglamento y a las normas de cada GAD"
+14,sin_regla,,"Incorporar enfoques de género, étnicos, generacionales, de discapacidad y movilidad; las propuestas de los Consejos de Igualdad van a agendas que se consensúan"
+15,sin_regla,,Reparte la política pública: la nacional al Ejecutivo y la local a cada GAD en sus competencias; no resuelve conflictos entre ellas
+16,sin_regla,,Coordinación para que las intervenciones de los niveles de gobierno sean coherentes; no dice qué pasa si no lo son
+17,sin_regla,,El ente rector y los GAD elaboran sus propios instructivos metodológicos
+18,sin_regla,,"Define el Sistema Nacional Descentralizado de Planificación Participativa como conjunto de procesos, entidades e instrumentos"
+19,sin_regla,,"Lista de catorce principios del sistema de planificación, de obligatoriedad a control social"
+20,sin_regla,,"Tres objetivos del sistema de planificación, medidos por resultados que el artículo no cuantifica"
+21,sin_regla,,"Enumera las entidades del sistema de planificación; la lista queda abierta a ""otras que se conformen"""
+22,sin_regla,,Naturaleza del Consejo Nacional de Planificación y criterios para su conformación; los miembros los cuenta el Art. 23
+23,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Dieciocho votos y voto dirimente (I-1702)
+24,sin_regla,,"Cinco funciones del Consejo Nacional de Planificación, la última residual"
+25,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Quién dirige la sesión si falta la Presidencia
+26,sin_regla,,"Quince atribuciones de la Secretaría Técnica del sistema de planificación, sin plazos ni umbrales"
+27,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Responsabilidad del delegado del Secretario Nacional; igual regla que el Art. 75
+28,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Integrantes del consejo según el nivel de gobierno (I-1703)
+29,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,La resolución favorable del consejo es requisito para aprobar el plan
+30,sin_regla,,La información para la planificación es oficial y pública; el ente rector fija metodologías y estándares
+31,sin_regla,,"Libre acceso a la información para políticas públicas, salvo los casos que señale otra ley, que no se nombran"
+32,sin_regla,,El Sistema Estadístico y Geográfico es la fuente oficial; el carácter oficial depende de la ley de estadística
+33,sin_regla,,Define el Sistema Nacional de Información y remite su regulación al reglamento
+34,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Observancia del plan igual al Art. 280 de la Constitución; presupuestos de los GAD igual al Art. 293
+35,sin_regla,,"El Plan Nacional incorpora acuerdos de largo plazo, sin decir cuáles ni a cuántos años"
+36,sin_regla,,"Siete contenidos mínimos del Plan Nacional (diagnóstico, visión, metas, plan plurianual y otros); no dice qué pasa si falta uno"
+36.1,sin_regla,,La Estrategia Territorial Nacional es parte del Plan y es vinculante; describe su objeto y las zonas que atiende
+36.2,sin_regla,,"Cinco contenidos mínimos de la Estrategia Territorial Nacional, cuya suficiencia aprecia quien la aprueba"
+37,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,"Período de cuatro años, igual a la programación del Art. 294 de la Constitución"
+38,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Vigencia por mandato de la ley a los noventa días y bloqueo de la proforma (I-1704)
+39,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Diez días para aprobar modificaciones al plan (I-1701)
+40,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,"Lineamientos obligatorios para el gobierno central y los GAD, indicativos para los demás"
+40.1,sin_regla,,"Planes especiales para proyectos estratégicos: facultad del Gobierno Central, vinculantes en su territorio de influencia, que el artículo no delimita"
+40.2,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Contenido mínimo e informe favorable para actualizar un plan sectorial
+41,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,Los demás planes observan el plan cantonal en el uso del suelo
+42,sin_regla,,"Diagnóstico, propuesta y modelo de gestión de los planes de los GAD; el contenido mínimo es descriptivo y no condiciona su aprobación"
+43,derogado,,"Derogado por la Disposición Derogatoria Segunda de la Ley s/n, R.O.-S. 790, 5-VII-2016"
+44,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,Competencia exclusiva municipal y metropolitana sobre el uso del suelo
+45,sin_regla,,Remite a otra ley los procedimientos para armonizar la planificación territorial; su inciso segundo está derogado
+46,sin_regla,,"Los planes de los GAD se formulan con participación ciudadana, según mecanismos de otras normas"
+47,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,"Mayoría absoluta y, en nueva sesión, mayoría simple de los presentes (I-1705)"
+48,sin_regla,,"El plan rige desde el acto normativo que lo expide y se actualiza ""al inicio de cada gestión"", sin fecha límite"
+49,sin_regla,,El plan del GAD es referente obligatorio de sus presupuestos y planes de inversión; el grado de conformidad no se mide
+50,sin_regla,,"Monitoreo ""periódico"" de las metas de los planes de los GAD, sin período definido"
+51,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Reporte anual de metas de los GAD
+52,sin_regla,,Declara instrumentos complementarios a la programación cuatrianual y a los presupuestos
+53,derogado,,"Derogado por la misma Disposición Derogatoria Segunda que el Art. 43 (R.O.-S. 790, 5-VII-2016)"
+54,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,Los GAD no reportan planes institucionales; los plazos del reporte quedan a la norma técnica
+55,sin_regla,,Define inversión pública por su finalidad (mantener o incrementar riqueza y capacidades sociales)
+56,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Viabilidad y estudios de un proyecto
+57,sin_regla,,Define los planes de inversión como expresión técnica y financiera de proyectos priorizados
+58,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Planes cuatrianuales y anuales; quién fija los techos
+59,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Quién formula el plan de inversión
+60,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Quién prioriza y qué proyectos reciben recursos del Presupuesto General
+innumerado-tras-60-1,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Condiciones de un programa de preservación de capital
+61,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Registro en el banco de proyectos
+62,sin_regla,,El ente rector emite normas para coordinar los planes de inversión entre sectores y territorios
+63,sin_regla,,El sistema de planificación puede crear mecanismos para complementar la inversión privada
+64,sin_regla,,"Promueve acciones ambientales en los proyectos y privilegia la producción nacional, sin decir en qué medida"
+65,sin_regla,,Define la cooperación internacional no reembolsable y de dónde proviene
+66,sin_regla,,"Principios de la cooperación internacional: soberanía, igualdad jurídica, autodeterminación y solidaridad, entre otros"
+67,sin_regla,,La política de cooperación se adecua al Plan Nacional y a la política exterior
+68,sin_regla,,La cooperación que gestionan los GAD se orienta por las políticas nacionales y sus planes
+69,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Quién aprueba la cooperación y quién la registra
+70,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Mismo ámbito que el Art. 4
+71,sin_regla,,La Presidencia ejerce la rectoría de las finanzas públicas a través del ministerio; atribución orgánica
+72,sin_regla,,"Ocho objetivos del sistema de finanzas públicas, sin metas numéricas"
+73,sin_regla,,"Principios del sistema de finanzas públicas, de legalidad a transparencia"
 74,pendiente,,sin leer
-75,pendiente,,sin leer
+75,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Delegación por escrito y responsabilidad del delegado
 76,pendiente,,sin leer
 77,pendiente,,sin leer
 innumerado-tras-77-1,pendiente,,sin leer
