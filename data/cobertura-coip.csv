@@ -638,72 +638,72 @@ articulo,estado,archivo,nota
 574,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"audiencias en horario judicial, salvo autorización motivada o cargos en flagrancia"
 575,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,convocatoria con 72 horas de anticipación; 24 tras la detención investigativa
 576,sin_regla,,"copias electrónicas del expediente, y físicas si se justifica la necesidad, a costa de quien las pide"
-577,sin_regla,,regla de trámite o definición sin cifra ni plazo
-578,sin_regla,,regla de trámite o definición sin cifra ni plazo
-579,sin_regla,,regla de trámite o definición sin cifra ni plazo
-580,sin_regla,,regla de trámite o definición sin cifra ni plazo
-581,sin_regla,,regla de trámite o definición sin cifra ni plazo
-581.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-582,sin_regla,,regla de trámite o definición sin cifra ni plazo
-583,sin_regla,,regla de trámite o definición sin cifra ni plazo
-584,sin_regla,,regla de trámite o definición sin cifra ni plazo
+577,sin_regla,,"número único de expediente desde que el fiscal conoce la infracción, igual en todas las instancias"
+578,sin_regla,,expediente físico y electrónico: qué documentos guarda cada uno
+579,sin_regla,,"cómo se registran y archivan las audiencias, y quién custodia el registro en cada etapa"
+580,sin_regla,,la investigación previa reúne elementos de cargo y de descargo para decidir si se imputa; los plazos están en el Art. 585
+581,sin_regla,,"tres vías por las que el fiscal conoce la infracción: denuncia, informes de control y providencias judiciales"
+581.1,sin_regla,,"el informe de la Contraloría abre la investigación, pero no es requisito para ejercer la acción penal"
+582,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,comparecencia con la fuerza pública tras la segunda notificación incumplida
+583,sin_regla,,actos urgentes del fiscal y autorización judicial por cualquier medio; la urgencia la aprecia el fiscal
+584,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,"investigación reservada, con acceso para la víctima, el investigado y sus abogados"
 585,formalizado,LeyesEcuador/COIP/Instruccion.lean,investigación previa: uno o dos años según el corte de cinco años; sin plazo en desapariciones
 586,formalizado,LeyesEcuador/COIP/Instruccion.lean,diez días para pedir el archivo
 587,formalizado,LeyesEcuador/COIP/Instruccion.lean,tres días para pronunciarse sobre el archivo
 588,sin_regla,,reconocimiento psiquiátrico de quien muestra síntomas de trastorno mental; el plazo del informe lo determina el fiscal y sus efectos dependen del dictamen
-589,sin_regla,,regla de trámite o definición sin cifra ni plazo
-590,sin_regla,,regla de trámite o definición sin cifra ni plazo
-591,sin_regla,,regla de trámite o definición sin cifra ni plazo
+589,sin_regla,,"tres etapas del procedimiento ordinario en orden: instrucción, evaluación y preparatoria, juicio"
+590,sin_regla,,la instrucción busca elementos de cargo y descargo para acusar o no
+591,sin_regla,,"la instrucción empieza con la audiencia de cargos si el fiscal tiene elementos ""suficientes""; los plazos son de los Arts. 592 y 594"
 592,formalizado,LeyesEcuador/COIP/Instruccion.lean,"instrucción de 90, 45 o 30 días con topes de 120, 75 o 60 (I-514)"
 593,formalizado,LeyesEcuador/COIP/Instruccion.lean,vinculación: audiencia en cinco días y treinta días más (I-514)
 594,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en 24 horas y audiencia en cinco días
-595,sin_regla,,regla de trámite o definición sin cifra ni plazo
+595,sin_regla,,"contenido de la formulación de cargos: persona, hechos, infracción y elementos; lo que se pida además no puede afectar el debido proceso"
 596,formalizado,LeyesEcuador/COIP/Instruccion.lean,"reformulación: treinta días más, una sola vez"
-597,sin_regla,,regla de trámite o definición sin cifra ni plazo
-598,sin_regla,,regla de trámite o definición sin cifra ni plazo
+597,sin_regla,,"libertad de las partes para buscar elementos durante la instrucción, con orden judicial si hace falta"
+598,sin_regla,,cualquier sujeto procesal puede pedir pericias al fiscal en la instrucción
 599,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,la instrucción concluye al vencer el plazo o antes por decisión fiscal sin petitorios pendientes
 600,formalizado,LeyesEcuador/COIP/Instruccion.lean,"audiencia preparatoria, consulta de la abstención y plazos del sobreseimiento"
-601,sin_regla,,regla de trámite o definición sin cifra ni plazo
+601,sin_regla,,"fines de la etapa preparatoria: validez del proceso, exclusión de pruebas y temas del juicio"
 602,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en cinco días y audiencia en quince
-603,sin_regla,,regla de trámite o definición sin cifra ni plazo
-604,sin_regla,,regla de trámite o definición sin cifra ni plazo
-605,sin_regla,,regla de trámite o definición sin cifra ni plazo
-606,sin_regla,,regla de trámite o definición sin cifra ni plazo
-607,sin_regla,,regla de trámite o definición sin cifra ni plazo
-608,sin_regla,,regla de trámite o definición sin cifra ni plazo
-609,sin_regla,,regla de trámite o definición sin cifra ni plazo
-610,sin_regla,,regla de trámite o definición sin cifra ni plazo
-611,sin_regla,,regla de trámite o definición sin cifra ni plazo
+603,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,la acusación no sale de los hechos y personas de los cargos
+604,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,nulidad si influye o causa indefensión; ninguna prueba de oficio
+605,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,"tres causas de sobreseimiento, con la consulta del Art. 600"
+606,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,temeridad paga costas y reparación; malicia abre la acción penal
+607,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,el sobreseimiento levanta la prisión e impide investigar los mismos hechos
+608,sin_regla,,contenido del auto de llamamiento a juicio; sus declaraciones no obligan al tribunal y solo se le envían el acta y los anticipos de prueba
+609,sin_regla,,el juicio es la etapa principal y se sustancia sobre la acusación fiscal; el límite que eso pone a la condena está en el Art. 619
+610,sin_regla,,"principios del juicio (oralidad, inmediación, contradicción, presencia del procesado) y remisión a la Constitución para el juicio en ausencia"
+611,sin_regla,,"el juez notifica a testigos y peritos, y cada parte se encarga de llevarlos"
 612,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,reanudación en diez días por testigo ausente; acusación particular abandonada por inasistencia
-613,sin_regla,,regla de trámite o definición sin cifra ni plazo
+613,sin_regla,,"si la audiencia fracasa por culpa de jueces, fiscales u otros servidores se avisa a la autoridad que sanciona; no fija la sanción"
 614,sin_regla,,"orden de la palabra en los alegatos de apertura: fiscal, víctima y defensa, antes de la prueba"
-615,sin_regla,,regla de trámite o definición sin cifra ni plazo
-616,sin_regla,,regla de trámite o definición sin cifra ni plazo
+615,sin_regla,,"orden de la práctica de pruebas en juicio, juramento e interrogatorio; la lectura de versiones previas sigue el Art. 454"
+616,sin_regla,,"cómo se exhiben o leen los documentos y objetos, con acreditación de su origen"
 616.1,sin_regla,,"soporte, exhibición y cadena de custodia del contenido digital; lo acredita el testimonio del perito"
-617,sin_regla,,regla de trámite o definición sin cifra ni plazo
-618,sin_regla,,regla de trámite o definición sin cifra ni plazo
-619,sin_regla,,regla de trámite o definición sin cifra ni plazo
-620,sin_regla,,regla de trámite o definición sin cifra ni plazo
+617,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,prueba no anunciada: solo si se desconocía y es relevante
+618,sin_regla,,"orden de los alegatos (fiscal, víctima, defensa, que siempre cierra); el tiempo lo fija el presidente según el caso"
+619,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,"condena dentro de la acusación, libertad inmediata del absuelto y medida de seguridad (I-540)"
+620,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,la condena fija el tiempo de la pena y las penas de propiedad
 621,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"sentencia escrita notificada en diez días, igual que el Art. 563.5"
 622,sin_regla,,"contenido de la sentencia escrita: tribunal, hechos probados, consideraciones, resolución, pena, reparación, comiso y firmas"
-623,sin_regla,,regla de trámite o definición sin cifra ni plazo
+623,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,repite el Art. 620; misma definición
 624,formalizado,LeyesEcuador/COIP/Ejecucion.lean,noventa días después del parto; adultos mayores en establecimientos adaptados (CRE 38.7)
 625,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"dos votos concordantes, mayoría absoluta de tres"
-626,sin_regla,,regla de trámite o definición sin cifra ni plazo
-627,sin_regla,,regla de trámite o definición sin cifra ni plazo
-628,sin_regla,,regla de trámite o definición sin cifra ni plazo
-629,sin_regla,,regla de trámite o definición sin cifra ni plazo
+626,sin_regla,,si aparecen datos de otro delito el tribunal los remite al fiscal para que investigue
+627,sin_regla,,prohíbe al tribunal las calificaciones ofensivas contra el procesado o la víctima
+628,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,la reparación se paga antes que la multa y no se duplica con la constitucional
+629,sin_regla,,qué rubros forman las costas: gastos judiciales y honorarios de quienes no son del sistema de justicia; sin tarifa
 630,formalizado,LeyesEcuador/COIP/Procedimientos.lean,suspensión condicional: pena del tipo hasta cinco años y 72 horas (I-515)
-631,sin_regla,,regla de trámite o definición sin cifra ni plazo
+631,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,diez condiciones de la suspensión de la pena; una incumplida la ejecuta
 632,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,incumplir una condición o el plazo ejecuta la pena suspendida
 633,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"cumplidas las condiciones y el plazo, la condena se extingue"
 633.1,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,suspensión por deportación con la única condición de no retornar en el plazo de la ley de movilidad
-634,sin_regla,,regla de trámite o definición sin cifra ni plazo
+634,sin_regla,,"enumera los cinco procedimientos especiales; cuándo procede cada uno está en los Arts. 635, 640, 641, 647 y 651.1"
 635,formalizado,LeyesEcuador/COIP/Procedimientos.lean,abreviado hasta diez años; la pena no supera la sugerida (I-515)
 636,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"rebaja hasta un tercio del mínimo, igual que dos atenuantes"
 637,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,convocatoria en 24 horas o decisión en la misma audiencia
-638,sin_regla,,regla de trámite o definición sin cifra ni plazo
-639,sin_regla,,regla de trámite o definición sin cifra ni plazo
+638,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,el juez acepta el acuerdo razonable y con elementos suficientes
+639,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,acuerdo rechazado: trámite ordinario y no vale como prueba
 640,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"directo: flagrancia, cinco años o treinta salarios básicos; 20 y 15 días (I-515)"
 641,sin_regla,,regla de trámite o definición sin cifra ni plazo
 642,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"audiencia en diez días, anuncio de pruebas tres días antes y detención de hasta 24 horas para comparecer"

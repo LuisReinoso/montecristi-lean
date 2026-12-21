@@ -2454,6 +2454,35 @@ COIPIgualdadIntimidad.lean,122,coip,19,sí,sí,1.0,182,182,sí,no habrá lugar a
 COIPIgualdadIntimidad.lean,126,coip,12,sí,sí,1.0,182,182,sí,no será responsable de calumnias quien probare la veracidad de las imputaciones
 COIPIgualdadIntimidad.lean,138,coip,13,sí,sí,1.0,183,149 163 182 183 184 188 196 200 202 217 239 299 329 330 350 351 363,sí,será sancionada con pena privativa de libertad de seis meses a dos años
 COIPIgualdadIntimidad.lean,142,coip,13,sí,sí,1.0,184,149 163 182 183 184 188 196 200 202 217 239 299 329 330 350 351 363,sí,será sancionada con pena privativa de libertad de seis meses a dos años
+COIPInvestigacionJuicio.lean,24,coip,24,sí,sí,1.0,582,582,sí,se notificará por cualquier medio y ante el incumplimiento de la segunda notificación se ordenará su comparecencia con e
+COIPInvestigacionJuicio.lean,39,coip,37,sí,sí,1.0,584,584,sí,se mantendrán en reserva sin perjuicio del derecho de la víctima y de las personas a las cuales se investiga y de sus ab
+COIPInvestigacionJuicio.lean,48,coip,15,sí,sí,1.0,603,603,sí,la acusación solo podrá referirse a hechos y personas incluidos en la formulación de cargos
+COIPInvestigacionJuicio.lean,54,coip,16,sí,sí,1.0,619,619,sí,la persona procesada no podrá ser declarada culpable por hechos que no consten en la acusación
+COIPInvestigacionJuicio.lean,68,coip,16,sí,sí,1.0,604,604 734,sí,la nulidad se declarará siempre que pueda influir en la decisión del proceso o provoque indefensión
+COIPInvestigacionJuicio.lean,73,coip,15,sí,sí,1.0,604,604,sí,en ningún caso la o el juzgador podrá decretar la práctica de pruebas de oficio
+COIPInvestigacionJuicio.lean,89,coip,21,sí,sí,1.0,600 605,605,sí,cuando la o el fiscal se abstenga de acusar y de ser el caso dicha decisión sea ratificada por el superior
+COIPInvestigacionJuicio.lean,92,coip,26,sí,sí,1.0,600 605,605,sí,cuando concluya que los hechos no constituyen delito o que los elementos en los que la o el fiscal ha sustentado su acus
+COIPInvestigacionJuicio.lean,95,coip,12,sí,sí,1.0,600 605,605,sí,cuando encuentre que se han establecido causas de exclusión de la antijuridicidad
+COIPInvestigacionJuicio.lean,109,coip,39,sí,sí,1.0,607,607,sí,con el sobreseimiento la o el juzgador revocará toda medida cautelar y de protección y en el caso de prisión preventiva
+COIPInvestigacionJuicio.lean,116,coip,11,sí,sí,1.0,607,607,sí,no se podrá iniciar una investigación penal por los mismos hechos
+COIPInvestigacionJuicio.lean,128,coip,15,sí,sí,1.0,606,606,sí,el condenado por temeridad pagará las costas judiciales así como la reparación integral que corresponda
+COIPInvestigacionJuicio.lean,134,coip,6,sí,sí,1.0,271 606,606,sí,podrá iniciar la acción penal respectiva
+COIPInvestigacionJuicio.lean,141,coip,5,sí,sí,1.0,617,612 617 651.1,sí,a petición de las partes
+COIPInvestigacionJuicio.lean,142,coip,12,sí,sí,1.0,617,617,sí,que quien solicite justifique no conocer su existencia sino hasta ese momento
+COIPInvestigacionJuicio.lean,143,coip,9,sí,sí,1.0,617,617,sí,que la prueba solicitada sea relevante para el proceso
+COIPInvestigacionJuicio.lean,166,coip,18,sí,sí,1.0,35 36 76 619,619,sí,el juzgador dispondrá la medida de seguridad apropiada siempre que se ha probado la existencia de la infracción
+COIPInvestigacionJuicio.lean,185,coip,19,sí,sí,1.0,619,619,sí,la orden de libertad procederá inmediatamente incluso si no se ha ejecutoriado la sentencia o se han interpuesto recurso
+COIPInvestigacionJuicio.lean,193,coip,32,sí,sí,1.0,620 623,620 623,sí,el tribunal deberá determinar con precisión el tiempo de la condena de igual modo deberá determinar el cumplimiento de l
+COIPInvestigacionJuicio.lean,196,coip,11,sí,sí,1.0,620 623,620 623,sí,el tribunal deberá determinar con precisión el tiempo de la condena
+COIPInvestigacionJuicio.lean,211,coip,24,sí,sí,1.0,628,628,sí,la obligación de reparar monetariamente a la víctima tendrá prelación frente a la multa comiso y a otras obligaciones de
+COIPInvestigacionJuicio.lean,214,coip,10,sí,sí,1.0,628,628,sí,se abstendrá de aplicar las formas de reparación determinadas judicialmente
+COIPInvestigacionJuicio.lean,238,coip,15,sí,sí,1.0,631,631,sí,no salir del país sin previa autorización de la o el juez de garantías penitenciarias
+COIPInvestigacionJuicio.lean,244,coip,21,sí,sí,1.0,631,631,sí,reparar los daños o pagar una determinada suma a la víctima a título de reparación integral o garantizar debidamente su
+COIPInvestigacionJuicio.lean,249,coip,7,sí,sí,1.0,631,631 651.3,sí,no tener instrucción fiscal por nuevo delito
+COIPInvestigacionJuicio.lean,257,coip,5,sí,sí,1.0,631 632,631,sí,cumplirá con las siguientes condiciones
+COIPInvestigacionJuicio.lean,278,coip,23,sí,no,1.0,638 639,638,sí,son razonables y obran elementos de convicción suficientes dispondrá en la sentencia la aplicación de la pena acordada y
+COIPInvestigacionJuicio.lean,281,coip,13,sí,sí,1.0,638 639,639,sí,lo rechazará y ordenará que el proceso penal se sustancie en trámite ordinario
+COIPInvestigacionJuicio.lean,295,coip,10,sí,sí,1.0,454 639,639,sí,el acuerdo no podrá ser prueba dentro del procedimiento ordinario
 COIPJusticiaAdministracion.lean,25,coip,12,sí,sí,1.0,263,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
 COIPJusticiaAdministracion.lean,29,coip,7,sí,sí,1.0,264 265,264,sí,mínima escala de dos a seis meses
 COIPJusticiaAdministracion.lean,31,coip,8,sí,no,1.0,264 265,264,sí,mediana escala de seis meses a un año
