@@ -582,262 +582,262 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 580,sin_regla,,estatutos de las fundaciones de beneficencia
 581,sin_regla,,extiende los Arts. 568 a 579 a las fundaciones
 582,sin_regla,,las fundaciones perecen con sus bienes
-583,pendiente,,
-584,pendiente,,
-585,pendiente,,
-586,pendiente,,
-587,pendiente,,
-588,pendiente,,
-589,pendiente,,
-590,pendiente,,
-591,pendiente,,
-592,pendiente,,
-593,pendiente,,
-594,pendiente,,
-595,pendiente,,
-596,pendiente,,
-597,pendiente,,
-598,pendiente,,
-599,pendiente,,
-600,pendiente,,
-601,pendiente,,
-602,pendiente,,
-603,pendiente,,
-604,pendiente,,
-605,pendiente,,
-606,pendiente,,
-607,pendiente,,
-608,pendiente,,
-609,pendiente,,
-610,pendiente,,
-611,pendiente,,
-612,pendiente,,
-613,pendiente,,
-614,pendiente,,
-615,pendiente,,
-616,pendiente,,
-617,pendiente,,
-618,pendiente,,
-619,pendiente,,
-620,pendiente,,
-621,pendiente,,
-622,pendiente,,
-623,pendiente,,
-624,pendiente,,
-625,pendiente,,
-626,pendiente,,
-627,pendiente,,
-628,pendiente,,
-629,pendiente,,
-630,pendiente,,
-631,pendiente,,
-632,pendiente,,
-633,pendiente,,
-634,pendiente,,
-635,pendiente,,
-636,pendiente,,
-637,pendiente,,
-638,pendiente,,
-639,pendiente,,
-640,pendiente,,
-641,pendiente,,
-642,pendiente,,
-643,pendiente,,
-644,pendiente,,
-645,pendiente,,
-646,pendiente,,
-647,pendiente,,
-648,pendiente,,
-649,pendiente,,
-650,pendiente,,
-651,pendiente,,
-652,pendiente,,
-653,pendiente,,
-654,pendiente,,
-655,pendiente,,
-656,pendiente,,
-657,pendiente,,
-658,pendiente,,
-659,pendiente,,
-660,pendiente,,
-661,pendiente,,
-662,pendiente,,
-663,pendiente,,
-664,pendiente,,
-665,pendiente,,
-666,pendiente,,
-667,pendiente,,
-668,pendiente,,
-669,pendiente,,
-670,pendiente,,
-671,pendiente,,
-672,pendiente,,
-673,pendiente,,
-674,pendiente,,
-675,pendiente,,
-676,pendiente,,
-677,pendiente,,
-678,pendiente,,
-679,pendiente,,
-680,pendiente,,
-681,pendiente,,
-682,pendiente,,
-683,pendiente,,
-684,pendiente,,
-685,pendiente,,
-686,pendiente,,
-687,pendiente,,
-688,pendiente,,
-689,pendiente,,
-690,pendiente,,
-691,pendiente,,
-692,pendiente,,
-693,pendiente,,
-694,pendiente,,
-695,pendiente,,
-696,pendiente,,
-697,pendiente,,
-698,pendiente,,
-699,pendiente,,
-700,pendiente,,
-701,pendiente,,
-702,pendiente,,
-703,pendiente,,
-704,pendiente,,
-705,pendiente,,
-706,pendiente,,
-707,pendiente,,
-708,pendiente,,
-709,pendiente,,
-710,pendiente,,
-711,pendiente,,
-712,pendiente,,
-713,pendiente,,
-714,pendiente,,
-715,pendiente,,
-716,pendiente,,
-717,pendiente,,
-718,pendiente,,
-719,pendiente,,
-720,pendiente,,
-721,pendiente,,
-722,pendiente,,
-723,pendiente,,
-724,pendiente,,
-725,pendiente,,
-726,pendiente,,
-727,pendiente,,
-728,pendiente,,
-729,pendiente,,
-730,pendiente,,
-731,pendiente,,
-732,pendiente,,
-733,pendiente,,
-734,pendiente,,
-735,pendiente,,
-736,pendiente,,
-737,pendiente,,
-738,pendiente,,
-739,pendiente,,
-740,pendiente,,
-741,pendiente,,
-742,pendiente,,
-743,pendiente,,
-744,pendiente,,
-745,pendiente,,
-746,pendiente,,
-747,pendiente,,
-748,pendiente,,
-749,pendiente,,
-750,pendiente,,
-751,pendiente,,
-752,pendiente,,
-753,pendiente,,
-754,pendiente,,
-755,pendiente,,
-756,pendiente,,
-757,pendiente,,
-758,pendiente,,
-759,pendiente,,
-760,pendiente,,
-761,pendiente,,
-762,pendiente,,
-763,pendiente,,
-764,pendiente,,
-765,pendiente,,
-766,pendiente,,
-767,pendiente,,
-768,pendiente,,
-769,pendiente,,
-770,pendiente,,
-771,pendiente,,
-772,pendiente,,
-773,pendiente,,
-774,pendiente,,
-775,pendiente,,
-776,pendiente,,
-777,pendiente,,
-778,pendiente,,
-779,pendiente,,
-780,pendiente,,
-781,pendiente,,
-782,pendiente,,
-783,pendiente,,
-784,pendiente,,
-785,pendiente,,
-786,pendiente,,
-787,pendiente,,
-788,pendiente,,
-789,pendiente,,
-790,pendiente,,
-791,pendiente,,
-792,pendiente,,
-793,pendiente,,
-794,pendiente,,
-795,pendiente,,
-796,pendiente,,
-797,pendiente,,
-798,pendiente,,
-799,pendiente,,
-800,pendiente,,
-801,pendiente,,
-802,pendiente,,
-803,pendiente,,
-804,pendiente,,
-805,pendiente,,
-806,pendiente,,
-807,pendiente,,
-808,pendiente,,
-809,pendiente,,
-810,pendiente,,
-811,pendiente,,
-812,pendiente,,
-813,pendiente,,
-814,pendiente,,
-815,pendiente,,
-816,pendiente,,
-817,pendiente,,
-818,pendiente,,
-819,pendiente,,
-820,pendiente,,
-821,pendiente,,
-822,pendiente,,
-823,pendiente,,
-824,pendiente,,
-825,pendiente,,
-826,pendiente,,
-827,pendiente,,
-828,pendiente,,
-829,pendiente,,
-830,pendiente,,
-831,pendiente,,
-832,pendiente,,
-833,pendiente,,
-834,pendiente,,
-835,pendiente,,
-836,pendiente,,
-837,pendiente,,
-838,pendiente,,
+583,sin_regla,,divide los bienes en corporales e incorporales y da ejemplos; no dice qué cambia según la clase
+584,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cosas corporales: muebles o inmuebles
+585,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,qué cosas son muebles
+586,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,qué cosas son inmuebles
+587,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,plantas arraigadas y plantas en maceta
+588,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cosas destinadas de modo permanente a un inmueble
+589,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,productos del inmueble como muebles a favor de otro
+590,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,adornos fijados y adornos embutidos en la pared
+591,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,separación momentánea o con otro destino
+592,sin_regla,,"interpreta ""bienes muebles"" y ""muebles de una casa""; la lista de exclusiones termina en lo que forme el ajuar, que se aprecia"
+593,sin_regla,,define las cosas fungibles por destruirse con su uso conveniente; si una cosa lo es depende de su naturaleza
+594,sin_regla,,divide las cosas incorporales en derechos reales y personales
+595,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,lista de los derechos reales
+596,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,los créditos dan acciones personales
+597,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,el derecho es mueble o inmueble según la cosa debida
+598,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,los hechos debidos son muebles
+599,sin_regla,,define el dominio y la nuda propiedad
+600,sin_regla,,"reconoce una especie de propiedad sobre los derechos, como la del usufructuario sobre su usufructo"
+601,sin_regla,,remite la propiedad intelectual a leyes especiales
+602,sin_regla,,las cosas comunes a todos los hombres no son susceptibles de dominio; su uso lo regulan otras leyes y el Derecho Internacional
+603,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,seis modos de adquirir el dominio
+604,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,bienes de uso público y fiscales; umbral de 4.500 metros (I-1527)
+605,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,las tierras sin otro dueño son del Estado
+606,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,límite de la plataforma continental (I-1528)
+607,sin_regla,,"el Estado es dueño de las minas y los particulares las buscan y explotan según la ley de minería, que fija los requisitos"
+608,sin_regla,,los puentes y caminos hechos por particulares en su tierra no son bienes nacionales aunque el público los use
+609,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,"mar territorial, zona contigua, zona económica exclusiva"
+610,sin_regla,,"dominio nacional del espacio aéreo sobre el territorio y el mar territorial, sin altura máxima"
+611,sin_regla,,define la playa por el alcance de las olas en las más altas mareas; es un hecho físico sin medida
+612,sin_regla,,"ríos, lagos y vertientes son bienes de uso público y los derechos previos se limitan al uso según la Ley de Aguas"
+613,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,islas nuevas que son del Estado
+614,sin_regla,,"el uso de calles, ríos y playas se sujeta a este Código, a leyes especiales y a ordenanzas"
+615,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,obras en lugares de propiedad nacional solo con permiso
+616,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,las partes de un edificio no ocupan ningún espacio público
+617,sin_regla,,los edificios junto a calles o plazas siguen las ordenanzas municipales
+618,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cuándo termina el goce de la obra hecha con permiso
+619,sin_regla,,los canales de los ríos se sacan según las leyes u ordenanzas respectivas
+620,formalizado,LeyesEcuador/CodigoCivil/CivilBienes.lean,cuándo una nave puede acercarse a la playa
+621,sin_regla,,"deja a salvo los derechos adquiridos sobre ríos, lagos e islas según la Ley de Aguas"
+622,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,qué cosas se adquieren por ocupación
+623,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,la caza y la pesca recaen sobre animales bravíos
+624,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,"animales bravíos, domésticos y domesticados"
+625,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,dónde se puede cazar
+626,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,lo cazado sin permiso es del dueño de la tierra
+627,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,quién puede pescar en el mar
+628,sin_regla,,"usos de la playa para la pesca, los necesarios y sin embarazar a los demás; la necesidad se aprecia"
+629,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,franja de ocho metros para los pescadores
+630,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,límite de las cercas en la franja de ocho metros
+631,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,en ríos y lagos no hay franja para el pescador
+632,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,la pesca en propiedad ajena sigue la regla de la caza
+633,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,desde cuándo el animal es del cazador
+634,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,preferencia del cazador que ya perseguía al animal
+635,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,animal bravío que recobra su libertad
+636,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,abejas que huyen de la colmena
+637,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,palomas que cambian de palomar
+638,sin_regla,,"la caza y la pesca respetan los lugares, temporadas y armas que fijan las normas especiales"
+639,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,el animal doméstico fugitivo sigue siendo de su dueño
+640,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,hallazgo de cosas sin dueño o abandonadas
+641,sin_regla,,define el tesoro por la falta de memoria o indicio de su dueño; el reparto está en el Art. 642
+642,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,reparto del tesoro entre dueño del terreno y descubridor
+643,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,cuándo el dueño del suelo debe permitir cavar
+644,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,reparto entre denunciador y dueño del suelo
+645,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,tres avisos con ocho días entre ellos (I-1529)
+646,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,subasta al año y reparto del remanente
+647,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,quien omite las diligencias pierde su mitad
+648,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,lo que paga el dueño que aparece antes de la subasta
+649,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,la subasta ordinaria extingue el derecho del dueño
+650,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,subasta anticipada y derecho del dueño al precio
+651,sin_regla,,deber de denunciar el naufragio y asegurar los efectos; la pena de quien se los apropia está en otra ley
+652,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,restitución de lo salvado pagando expensas y gratificación
+653,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,tres avisos con tres meses entre ellos
+654,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,gratificación de salvamento hasta la mitad del valor
+655,sin_regla,,deja a salvo los tratados y los reglamentos fiscales sobre las especies náufragas
+656,sin_regla,,el Estado se hace dueño de las propiedades tomadas en guerra según leyes especiales
+657,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,las presas de piratas no transfieren dominio
+658,formalizado,LeyesEcuador/CodigoCivil/CivilOcupacion.lean,presas no reclamadas en un año
+659,sin_regla,,define la accesión y divide los frutos en naturales y civiles
+660,sin_regla,,define los frutos naturales
+661,sin_regla,,"frutos naturales pendientes, percibidos y consumidos; el efecto de cada estado está en los Arts. 795 y 952 y siguientes"
+662,sin_regla,,los frutos naturales son del dueño de la cosa salvo derecho de otro; quién tiene ese derecho lo dicen otras normas
+663,sin_regla,,define los frutos civiles y cuándo están pendientes o percibidos
+664,sin_regla,,los frutos civiles son del dueño con la misma limitación que los naturales
+665,sin_regla,,define el aluvión por el retiro lento e imperceptible de las aguas
+666,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,a quién accede el terreno de aluvión
+667,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,división en mitades del triángulo entre dos heredades
+668,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,un año para reclamar el suelo transportado
+669,sin_regla,,"el dueño de la heredad inundada conserva la propiedad y recupera la posesión al retirarse las aguas, sin plazo"
+670,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,mitades del cauce seco entre las dos riberas
+671,sin_regla,,aplica al río que se divide en dos brazos la regla del Art. 670
+672,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,a quién accede la isla de un río o de un lago
+673,sin_regla,,define la adjunción de dos cosas muebles separables
+674,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,pago por lo accesorio en la adjunción
+675,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cosa principal por su estimación
+676,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cosa accesoria por su uso u ornato
+677,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cosa principal por su volumen (I-1530)
+678,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,dueño de la obra hecha con materia ajena y reparto a prorrata
+679,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,mezcla: prorrata y opción del dueño de la materia superior
+680,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,cuándo puede pedirse la separación
+681,sin_regla,,el dueño de la materia puede pedir otro tanto o su valor en vez de la cosa; la elección es libre
+682,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,el dueño que conocía el uso solo cobra el valor
+683,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,sanción de quien usó materia ajena sin error excusable
+684,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,materiales ajenos en suelo propio
+685,formalizado,LeyesEcuador/CodigoCivil/CivilAccesion.lean,obra propia en suelo ajeno
+686,sin_regla,,define la tradición y sus elementos; la validez está en los Arts. 688 a 695
+687,sin_regla,,define tradente y adquirente; en la venta forzada el juez representa al dueño
+688,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,voluntad del tradente y ratificación retroactiva
+689,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,consentimiento del adquirente y ratificación retroactiva
+690,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,los mandatarios obran dentro de su mandato
+691,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,título translativo válido
+692,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,"error en la especie, la persona o el nombre"
+693,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,error en el título
+694,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,error del mandatario o representante
+695,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,solemnidades de la enajenación
+696,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,"dominio del comprador aunque no pague, salvo reserva"
+697,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,cuándo se puede pedir la entrega
+698,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de cosa ajena y adquisición posterior
+699,sin_regla,,"la tradición de cosa ajena permite ganarla por prescripción, con los plazos de los Arts. 2408 y 2411"
+700,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,cinco medios de tradición de muebles
+701,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de frutos y piedras por la separación
+702,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de inmuebles por la inscripción
+703,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,cantones en que se inscribe
+704,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,inscripciones para que los herederos dispongan de inmuebles
+705,sin_regla,,la sentencia que reconoce la prescripción sirve de título y se inscribe
+706,sin_regla,,datos que lleva la inscripción de un título; el artículo no dice qué pasa si falta uno
+707,sin_regla,,"datos que lleva la inscripción de testamentos, sentencias y particiones"
+708,sin_regla,,la nueva inscripción menciona la anterior
+709,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,aviso y tres carteles para la finca no inscrita
+710,sin_regla,,las minutas que no están en oficina pública se guardan en el archivo del registrador
+711,sin_regla,,remite a la Ley de Registro los deberes del registrador y la forma de las inscripciones
+712,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,sin inscripción no hay posesión efectiva del derecho
+713,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de la servidumbre
+714,formalizado,LeyesEcuador/CodigoCivil/CivilTradicion.lean,tradición de los créditos por la entrega del título
+715,sin_regla,,define la posesión y presume dueño al poseedor mientras otro no justifique serlo
+716,sin_regla,,una cosa puede poseerse por varios títulos a la vez
+717,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,requisitos de la posesión regular
+718,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,"títulos constitutivos, translativos y declarativos"
+719,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,títulos que no son justos
+720,sin_regla,,la validación del título nulo se retrotrae a la fecha en que se confirió; las formas de validarlo están en otros títulos
+721,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,el error de derecho presume mala fe sin prueba en contrario
+722,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,la buena fe se presume
+723,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión irregular por falta de un requisito
+724,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión violenta o clandestina
+725,sin_regla,,define la posesión violenta por la fuerza actual o inminente; la inminencia la aprecia el juez
+726,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,quien repele al dueño que vuelve es poseedor violento
+727,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,violencia por agentes o ratificada
+728,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión clandestina
+729,sin_regla,,define la mera tenencia por reconocer dominio ajeno y da ejemplos
+730,sin_regla,,la posesión de cosas incorporales admite las mismas calidades y vicios que la de una corporal
+731,sin_regla,,el tiempo solo no convierte la tenencia en posesión; la excepción de quince años está formalizada con el Art. 2410
+732,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,suma de posesiones con sus calidades y vicios
+733,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión del partícipe tras la división y enajenación que subsiste
+734,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión presumida en el tiempo intermedio
+735,sin_regla,,la posesión puede tomarse por mandatario o representante legal; desde cuándo vale lo dice el Art. 736
+736,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,desde cuándo posee aquel en cuyo nombre se tomó
+737,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión de la herencia desde la delación
+738,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,quién puede adquirir la posesión por su voluntad
+739,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,posesión de lo que se transfiere por inscripción
+740,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,ceder la tenencia no hace perder la posesión
+741,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,se pierde cuando otro se apodera de la cosa
+742,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,mueble de paradero ignorado
+743,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,cese de la posesión inscrita
+744,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,apoderamiento de inmueble no inscrito
+745,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,usurpación del tenedor
+746,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,recuperación legal de la posesión
+747,sin_regla,,enumera cuatro limitaciones del dominio y deja su régimen a los títulos siguientes
+748,sin_regla,,"define propiedad fiduciaria, fideicomiso y restitución"
+749,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,sobre qué se constituye el fideicomiso
+750,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,forma e inscripción del fideicomiso
+751,sin_regla,,una propiedad puede darse en usufructo a uno y en fideicomiso a otro
+752,sin_regla,,el fideicomisario puede no existir todavía si se espera su existencia; el límite de quince años está en el Art. 754
+753,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,condición de existir a la restitución
+754,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,quince años para que se cumpla la condición
+755,sin_regla,,la disposición a día que no equivale a condición no es fideicomiso; se califica con las reglas de las asignaciones a día
+756,sin_regla,,"pueden nombrarse varios fiduciarios y varios fideicomisarios, sin número máximo"
+757,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,sustitutos de varios grados
+758,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,solo sustitutos designados expresamente
+759,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,fideicomisos sucesivos prohibidos
+760,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,"fideicomisarios que se esperan, hasta los quince años"
+761,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,quién goza si falta el fiduciario
+762,sin_regla,,el tenedor fiduciario que reserva los frutos tiene las facultades del curador de bienes
+763,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"acrecer entre fiduciarios, como entre usufructuarios"
+764,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,cuándo no se enajena ni se transmite la propiedad fiduciaria
+765,sin_regla,,"entre varios fiduciarios el juez confía la administración al que dé mejores seguridades, que él compara"
+766,sin_regla,,el fiduciario de una cuota y dueño de otra ejerce derechos de fiduciario sobre ambas mientras no se dividan
+767,sin_regla,,el fiduciario tiene los derechos y cargas del usufructuario con las modificaciones siguientes
+768,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,caución solo por sentencia
+769,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,reembolso de expensas con rebaja de un décimo por año (I-1532)
+770,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,gravámenes que el fideicomisario no reconoce
+771,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,responsabilidad por deterioros culpables
+772,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,compensación de mejoras con la indemnización
+773,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,goce al arbitrio y libre disposición
+774,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,quién pide providencias conservatorias
+775,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,"la expectativa pasa al sustituto, no a los herederos"
+776,formalizado,LeyesEcuador/CodigoCivil/CivilFideicomiso.lean,seis causas de extinción
+777,sin_regla,,remite el fideicomiso mercantil a la Ley del Mercado de Valores
+778,sin_regla,,define el usufructo y lo que se restituye según la cosa sea o no fungible
+779,sin_regla,,describe la coexistencia de nuda propiedad y usufructo y su duración limitada; la duración está en el Art. 784
+780,sin_regla,,"cuatro fuentes del usufructo (ley, testamento, acto entre vivos y prescripción); los requisitos de cada una están en otros artículos"
+781,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructo de inmuebles por instrumento inscrito
+782,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructo bajo condición o plazo suspensivo
+783,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructos sucesivos o alternativos
+784,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,duración; treinta años para corporaciones (I-1531)
+785,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,condición que consolida el usufructo
+786,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"varios usufructuarios, por igual o por cuotas"
+787,sin_regla,,"la nuda propiedad se transfiere y transmite, el usufructo no se hereda; el fin por muerte está en el Art. 820"
+788,sin_regla,,el usufructuario recibe la cosa como esté al deferirse y cobra los deterioros culpables del propietario; se liquidan con prueba
+789,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,quién debe caución e inventario
+790,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,administración del propietario mientras no hay caución
+791,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,líquido que recibe el usufructuario sin caución; el plazo equitativo lo fija el juez
+792,sin_regla,,el propietario cuida el inventario y luego no puede tacharlo de inexacto
+793,sin_regla,,"el propietario no perjudica al usufructuario y repara en un tiempo razonable, que no se mide"
+794,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,acrecer hasta que expire el último usufructuario
+795,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,frutos naturales pendientes al inicio y al fin
+796,sin_regla,,el usufructuario goza de las servidumbres activas y soporta las pasivas de la heredad
+797,sin_regla,,"goce de bosques con cargo de reponer los árboles derribados, sin tasa ni plazo de reposición"
+798,sin_regla,,el usufructuario aprovecha las minas y canteras ya en laboreo si cumple la ordenanza respectiva
+799,sin_regla,,el usufructo se extiende a los aumentos por aluvión y otras accesiones naturales
+800,sin_regla,,el usufructuario no tiene la parte del tesoro que el Art. 642 da al propietario del suelo
+801,sin_regla,,la cosa mueble se restituye en el estado en que esté y se responde solo por dolo o culpa
+802,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,reposición de los animales con el incremento natural
+803,sin_regla,,en cosas fungibles el usufructuario se hace dueño y debe igual cantidad o el valor al terminar; la elección no se atribuye a nadie
+804,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,frutos civiles día por día
+805,sin_regla,,los artículos sobre frutos ceden ante lo que pacten las partes o disponga el constituyente
+806,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,arriendos que el usufructuario respeta
+807,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,pérdida del usufructo por ceder contra la prohibición
+808,sin_regla,,"al fin del usufructo se resuelven los arriendos, con el tiempo que el arrendatario necesite para la próxima cosecha"
+809,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,expensas ordinarias a cargo del usufructuario
+810,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,cargas periódicas e impuestos a cargo del usufructuario
+811,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"obras mayores: propietario, con interés legal del usufructuario"
+812,sin_regla,,define las obras mayores por ocurrir a largos intervalos y servir a la conservación permanente; no dice cuánto es largo
+813,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,nadie repone el edificio caído por vejez o caso fortuito
+814,sin_regla,,el usufructuario retiene la cosa hasta que se le pague lo que el propietario le debe
+815,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,mejoras voluntarias compensadas con deterioros
+816,sin_regla,,"el usufructuario responde también por su negligencia ante hechos ajenos, servidumbres y usurpaciones que no denunció"
+817,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,los acreedores cobran del usufructo hasta su crédito
+818,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,usufructo hasta la edad de otra persona
+819,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,el tiempo sin goce también cuenta
+820,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,fin por la muerte del usufructuario
+821,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,destrucción total o parcial de la cosa
+822,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,heredad inundada
+823,sin_regla,,"el juez extingue el usufructo por faltas graves o fija en su lugar una pensión anual, según la gravedad"
+824,sin_regla,,remite el usufructo legal de los padres y el de la sociedad conyugal a sus títulos
+825,sin_regla,,define los derechos de uso y de habitación
+826,sin_regla,,el uso y la habitación se constituyen y pierden como el usufructo
+827,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,sin caución; quién hace inventario
+828,sin_regla,,"la extensión del uso o habitación la fija su título y, si calla, los artículos siguientes"
+829,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,quiénes son la familia del usuario o habitador
+830,sin_regla,,"las necesidades personales no incluyen las de la industria, salvo que la cosa parezca destinada a ella; se aprecia por su naturaleza"
+831,sin_regla,,el usuario de una heredad toma solo lo común de alimento y combustible; la calidad se aprecia
+832,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"expensas a prorrata del beneficio, salvo caridad"
+833,sin_regla,,"el uso y la habitación no se heredan, ceden, prestan ni arriendan; solo pueden darse los frutos de consumo propio"
+834,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,habitación vitalicia del cónyuge según el avalúo; el límite está en el Art. 843
+835,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,mayoría de edad y escritura pública para el patrimonio familiar
+836,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,intervención de ambos cónyuges si el inmueble es social
+837,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"patrimonio familiar de persona viuda, divorciada o célibe"
+838,sin_regla,,derecho de los beneficiarios a vivir en la casa y aprovechar los frutos; el acto limita el dominio y no lo enajena
 839,pendiente,,
 840,pendiente,,
 841,pendiente,,
@@ -2399,7 +2399,7 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 2397,sin_regla,,"la prescripción corre igual a favor y en contra del Estado, las municipalidades y los particulares"
 2398,sin_regla,,"bienes y derechos reales que se ganan por prescripción: los que están en el comercio, salvo excepción constitucional"
 2399,sin_regla,,los actos de mera facultad y la mera tolerancia no dan posesión; si lo son se aprecia en cada caso
-2400,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
+2400,formalizado,LeyesEcuador/CodigoCivil/CivilPosesion.lean,suma de la posesión del antecesor a la del sucesor
 2401,sin_regla,,define la posesión no interrumpida; las interrupciones están en los Arts. 2402 y 2403
 2402,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,efecto de las dos especies de interrupción natural
 2403,formalizado,LeyesEcuador/CodigoCivil/Prescripcion.lean,

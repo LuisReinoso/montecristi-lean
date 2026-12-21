@@ -383,6 +383,14 @@ Notas sobre el texto:
 - **Arts. 67, 121, 257, 260, 1050, 1618 y 1716.** Lexis escribe el encabezado sin guion ("Art.
   121.Nota:", "Art. 67.1. La presunción"). `scripts/comparar_citas.py` lo corrige solo para esta
   norma.
+- **Art. 126.** La Corte Constitucional (Resolución 37, R.O. 111, 26-XI-2025) declaró inconstitucional
+  aplicarlo cuando quien pide el divorcio por abandono es el cónyuge que el artículo protege. Lexis lo
+  anota sin cambiar el texto. Ver I-1526.
+- **Art. 606.** Lexis escribe "borde exterior del mar continental"; el Art. 76 de la Convención sobre el
+  Derecho del Mar habla del margen continental. No se confirmó en el R.O.-S. 561, 19-X-2021, cuál de las
+  dos palabras publicó. La cifra de 200 millas no cambia.
+- **Arts. 16 y 229.** Remiten al Código de Procedimiento Civil, que el COGEP derogó. El texto no se
+  actualizó.
 - La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
