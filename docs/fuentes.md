@@ -525,6 +525,10 @@ Notas sobre el texto:
 - Los Arts. 423 a 428 (cuentas en participación) los derogó la Disposición Derogatoria Quinta de la
   ley del R.O.-S. 269, 15-III-2023, y la copia no deja sus encabezados. Por eso el comparador
   acepta en esta norma saltos de numeración de hasta siete artículos.
+- El cuarto innumerado tras el Art. 317 (actividades prohibidas a la SAS) aparece en la copia con el
+  texto que le dio la Ley Orgánica de Solidaridad Nacional (R.O.-S. 56, 10-VI-2025), declarada
+  inconstitucional por la sentencia 51-25-IN/25 (R.O. E.C. 96, 3-X-2025). La nota de Lexis trae el
+  texto anterior, que es el que aplica el modelo (I-1242).
 - Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. Desde el 21-XII-2026
   `scripts/articulos_citas.py` reconoce esos encabezados ("Art. 17B.-") y las citas que los nombran.
 - **Arts. 215 y 216.** La Resolución 6 de la Corte Constitucional (R.O.-S. 289, 23-XI-2023)

@@ -120,7 +120,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 109,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,"limitada: 5 % anual hasta el 20 % del capital (I-1206, I-1207)"
 110,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,preferencia en proporción a los aportes salvo pacto
 111,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,cinco únicos casos de reducción del capital
-112,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,amortización hasta el 50 % del capital
+112,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,limitada: amortización hasta el 50 % del capital
 113,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,cesión a terceros con consentimiento unánime
 113.1,sin_regla,,"excluye al socio no administrador que se ausenta, es requerido y no vuelve ni justifica; la justificación se aprecia en cada caso"
 114,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"un voto por participación, beneficios a prorrata de lo pagado y décima parte para pedir junta"
@@ -146,7 +146,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 134,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,remoción prescribe en 3 meses (I-1223)
 135,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,comisión de vigilancia con más de 10 socios
 136,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,existe desde la inscripción y opera desde el RUC
-137,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,duración indefinida si el estatuto calla; el resto es el contenido de la escritura
+137,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,limitada: duración indefinida si el estatuto calla; el resto es el contenido de la escritura
 137.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,causas de separación voluntaria con el 100 % del capital
 137.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,cláusula arbitral con el 100 % del capital
 138,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"treinta días para pedir la inscripción; después, cualquier socio"
@@ -163,7 +163,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 147,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,anónima: suscripción total y pago de una cuarta parte
 148,sin_regla,,"tres formas de constituir la anónima: simultánea, sucesiva o electrónica"
 149,sin_regla,,"fundadores son quienes suscriben y otorgan la escritura; promotores, quienes firman la de promoción"
-150,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,duración indefinida si el estatuto calla; el resto es el contenido de la escritura
+150,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,anónima: duración indefinida si el estatuto calla; el resto es el contenido de la escritura
 151,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,"tres copias, designación y nombramientos para el registro"
 152,derogado,,"derogado por la ley del R.O.-S. 249, 20-V-2014"
 153,sin_regla,,contenido de la escritura de promoción; los plazos que menciona los fijan los promotores
@@ -221,7 +221,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 193,sin_regla,,"la compañía no presta ni anticipa sobre sus propias acciones, salvo el caso del Art. 297"
 194,sin_regla,,en la prenda de acciones el propietario conserva derechos y dividendos salvo pacto
 195,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,dividendos según lo pagado a la fecha del balance
-196,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,amortización hasta el 50 % del capital
+196,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,anónima: amortización de acciones hasta el 50 % del capital
 197,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,tres avisos seguidos y quince días para anular el título
 198,derogado,,"sustituido en 2020 (R.O.-S. 347) y derogado por la ley del R.O.-S. 269, 15-III-2023, derogatoria primera"
 199,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,improcedente si el patrimonio queda negativo; devolución a prorrata (I-1233)
@@ -281,444 +281,444 @@ innumerado-tras-221-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacion
 240,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"reformas: mitad, tercera parte y tercera convocatoria en 60 días"
 241,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: mayoría del capital pagado concurrente (I-1211)
 242,sin_regla,,"los comisarios son convocados especialmente, y su inasistencia no difiere la junta"
-243,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-244,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-245,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-246,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-247,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+243,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,administradores y fiscalizadores no votan sobre su gestión; su voto no se computa y anula solo si cambia el resultado
+244,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,preside el designado por el estatuto salvo presidente ad hoc por mayoría de los presentes (I-1235)
+245,sin_regla,,las resoluciones obligan también al accionista ausente; el derecho de oposición que deja a salvo está en los Arts. 215 y 249
+246,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,acta firmada en quince días
+247,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,siete causas de nulidad; los comisarios solo cuentan si el estatuto los creó
 248,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,información hasta el tercer día; 50 % impide negarla; diferir tres días
-249,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-249.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-249.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-249.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-250,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-251,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-252,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-253,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-254,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-255,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-256,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-257,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-258,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-259,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-260,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-261,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-261.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-261.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-261.3,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-262,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-262.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-262.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-262.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-262.4,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-262.5,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-262.6,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-262.7,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-262.8,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-263,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-264,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-265,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-266,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-267,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-268,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-269,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-269.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-270,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-271,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-271.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-271.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-271.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.4,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-272.5,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-272.6,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-272.7,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-272.8,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.9,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.10,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.11,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-272.12,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-272.13,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-272.14,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-273,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-274,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-275,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-276,derogado,,derogado; solo queda la nota de Lexis
-277,derogado,,derogado; solo queda la nota de Lexis
-278,derogado,,derogado; solo queda la nota de Lexis
-279,derogado,,derogado; solo queda la nota de Lexis
-280,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-281,derogado,,derogado; solo queda la nota de Lexis
-282,derogado,,derogado; solo queda la nota de Lexis
-283,derogado,,derogado; solo queda la nota de Lexis
-284,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-285,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-286,derogado,,derogado; solo queda la nota de Lexis
-287,derogado,,derogado; solo queda la nota de Lexis
-288,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-289,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-290,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-291,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-292,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-293,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-294,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-295,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-296,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+249,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,apelación en treinta días de término; un mes para la acción derivada; multa hasta el 5 % del patrimonio o doce salarios
+249.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,cuándo puede el juez mover la carga de la prueba
+249.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,"acción de opresión: un año, solo minoritarios; condiciones de la suspensión"
+249.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasNulidadYApelacion.lean,procurador común desde dos litigantes de una misma clase
+250,sin_regla,,la sentencia admite los recursos que señale la ley procesal y respeta los derechos de terceros de buena fe
+251,sin_regla,,la estructura administrativa queda al contrato social
+252,sin_regla,,el registrador no inscribe la constitución si el contrato no dice con claridad quién representa a la compañía; la claridad la aprecia el registrador
+253,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,"enajenar o hipotecar bienes pide autorización de la junta, con dos excepciones"
+254,sin_regla,,los administradores solo se nombran de forma temporal y revocable; el tope de cinco años está en el Art. 13
+255,sin_regla,,responsabilidad de los administradores como mandatarios y nulidad de las cláusulas que la quiten; el alcance lo juzga el juez
+256,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,"cinco materias de responsabilidad solidaria; las cuatro primeras, solo por su período"
+257,sin_regla,,"la junta nombra a los administradores, fija su número y puede pedirles garantías cuando el contrato calla"
+258,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,quiénes no pueden ser administradores
+259,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,el administrador vencido sigue hasta que se posesione el sucesor
+260,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,el poder general pide autorización; no responde quien no participó
+261,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,"contratación vedada hasta 4.º y 2.º grado o 51 %, excepciones y autorización con el 75 % (I-1236)"
+261.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,perito externo desde el 10 % de los activos; informe quince días antes
+261.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,acción rescisoria: cuatro años desde la aprobación
+261.3,sin_regla,,deber de revelar a quienes autorizan las condiciones de la operación y de contarla en el informe anual; no fija plazo propio
+262,sin_regla,,diligencia de un ordenado empresario y regla de la discrecionalidad: el juez no revisa el mérito de la decisión informada y de buena fe
+262.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,secreto hasta un año después de dejar el cargo
+262.2,sin_regla,,"siete conductas que el administrador debe evitar por conflicto de interés; cada una depende de calificar la influencia, el provecho o la competencia"
+262.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,dispensa de no competir con el 75 % y sin daño neto; oportunidades rechazadas (I-1236)
+262.4,sin_regla,,el estatuto o un acuerdo de accionistas pueden extender a los accionistas el deber de no competir; se remite al Art. 262.3
+262.5,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,conflicto de interés autorizado por el 75 % del capital sin interés (I-1236)
+262.6,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,el administrador autorizado queda exento si contrató a precio de mercado
+262.7,sin_regla,,nulidad absoluta e indemnización cuando la autorización se obtuvo con dolo o información falsa; ambos hechos los prueba el juicio
+262.8,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,operaciones de grupo: cuatro condiciones; desequilibrio si más de la mitad del pasivo es con la otra entidad
+263,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,entrega de libros en cinco días o multa; nómina de extranjeras en febrero y dividendo suspendido
+264,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,constancia de inconformidad en diez días
+265,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,cuatro formas de extinguir la responsabilidad y sus excepciones
+266,sin_regla,,"si falta el administrador y el contrato no prevé reemplazo, el comisario convoca y la Superintendencia nombra un encargado que solo concluye lo pendiente"
+267,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,"dos administradores conjuntos deciden por unanimidad; tres o más, por mayoría"
+268,sin_regla,,el acto hecho contra el Art. 267 vale frente al tercero de buena fe y los administradores indemnizan a la compañía
+269,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,"renuncia: quince días sin junta, treinta días del administrador único y tres salarios por mes de retardo"
+269.1,sin_regla,,en acefalía cualquier accionista pide a la Superintendencia que convoque a la junta; no hay porcentaje ni plazo
+270,sin_regla,,"la junta puede separar a los administradores en cualquier tiempo, sin causa"
+271,sin_regla,,"la administración confiada a varias personas forma el directorio, con los deberes de los administradores"
+271.1,sin_regla,,el representante legal no puede presidir el directorio
+271.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,"directores independientes: mayoría de la minoría y, en segunda convocatoria, 15 % (I-1237)"
+271.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasDeberesDelAdministrador.lean,el informe detalla las participaciones de los directores desde el 5 %
+272,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,acción social: un mes para que actúe la compañía; directa si se faltó a la lealtad
+272.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,"acción derivada contra el accionista en conflicto, tras un mes"
+272.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,prescripción en cinco años
+272.3,sin_regla,,"legitima al que era accionista al ocurrir los hechos y también al que lo fue después por cualquier título, así que no excluye a ningún accionista"
+272.4,sin_regla,,litispendencia cuando la compañía ya demandó con pretensiones similares; la semejanza la aprecia el juez
+272.5,sin_regla,,los procesos societarios van por procedimiento sumario
+272.6,sin_regla,,"la acción social y las derivadas no impiden las demás acciones, como la de nulidad"
+272.7,sin_regla,,acción individual por el perjuicio directo de un accionista o tercero; exige que no se haya iniciado ya la derivada
+272.8,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,la compañía responde por el administrador de hecho salvo que el tercero lo supiera; un mes para la acción derivada
+272.9,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,multa hasta el 5 % del patrimonio solo por proceso abusivo
+272.10,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,quince días para reembolsar; la compañía lo descuenta de las utilidades
+272.11,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,póliza para accionistas con todo el capital; gastos sin póliza con el 75 %
+272.12,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,reembolso de la defensa menos la parte perdida (I-1238)
+272.13,sin_regla,,"el estatuto puede permitir que se reembolse la defensa al accionista que ganó la acción derivada, y la compañía repite contra los vencidos"
+272.14,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesDeResponsabilidad.lean,exoneración estatutaria: cinco conductas y tres actividades en que no procede
+273,sin_regla,,el agente de una compañía extranjera sin aprobación responde en persona por los contratos que celebre
+274,sin_regla,,"los comisarios son opcionales; si el estatuto los crea, tienen inspección ilimitada"
+275,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,"quiénes no pueden ser comisarios, con parentesco hasta 4.º y 2.º grado"
+276,derogado,,"en la sección de los comisarios; Art. 276 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+277,derogado,,"en la sección de los comisarios; Art. 277 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+278,derogado,,"en la sección de los comisarios; Art. 278 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+279,derogado,,"en la sección de los comisarios; Art. 279 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+280,sin_regla,,"tres prohibiciones del comisario: administrar, delegar el cargo y representar a accionistas; la última ya está en el Art. 211"
+281,derogado,,"en la sección de los comisarios; Art. 281 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+282,derogado,,"en la sección de los comisarios; Art. 282 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+283,derogado,,"en la sección de los comisarios; Art. 283 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+284,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,denuncia al comisario con la quinta parte del capital pagado
+285,sin_regla,,la responsabilidad del comisario se exige y se extingue como la del administrador (Arts. 272 y 265)
+286,derogado,,"en la sección de los comisarios; Art. 286 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+287,derogado,,"en la sección de los comisarios; Art. 287 derogado por la Disposición Derogatoria Única de la ley del R.O.-S. 347, 10-XII-2020"
+288,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,multa al comisario hasta doce salarios básicos
+289,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,balance en tres meses desde el cierre
+290,sin_regla,,contabilidad en castellano y moneda nacional; llevarla en otro lugar del país pide autorización de la Superintendencia
+291,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,informe del comisario en quince días
+292,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,información cinco días antes de la junta; veintiuno si cotiza en bolsa
+293,sin_regla,,la contabilidad sigue las leyes de la materia y los reglamentos de la Superintendencia
+294,sin_regla,,los principios contables los fija el Superintendente por resolución
+295,sin_regla,,la Superintendencia puede reglamentar los balances y dar formularios
+296,sin_regla,,la Superintendencia puede ordenar que se publique el balance aprobado
 297,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,"anónima: reserva del 10 % hasta el 50 %, dividendo mínimo del 50 % y reglas de emisores (I-1206 a I-1208)"
 298,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,entrega en 90 días; prescripción en cinco años (I-1210)
-299,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-300,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-innumerado-tras-300-1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+299,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,el perito se pide dentro del mes desde la entrega del balance
+300,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,"hasta treinta días para rectificar cifras, ampliables"
+innumerado-tras-300-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,anónimas de capital público mayoritario: esta ley solo en lo societario
 301,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,comandita por acciones: décima parte de los comanditados
-302,pendiente,,comandita por acciones: sin leer; la clasificación automática no cuenta como revisión
-303,pendiente,,comandita por acciones: sin leer; la clasificación automática no cuenta como revisión
-304,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
-305,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
-306,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
-307,pendiente,,"comandita por acciones: plazo, cifra o mayoría por formalizar"
-308,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
-309,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
-310,pendiente,,"economía mixta: plazo, cifra o mayoría por formalizar"
-311,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
-312,pendiente,,"economía mixta: plazo, cifra o mayoría por formalizar"
-313,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
-314,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
-315,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
-316,pendiente,,economía mixta: sin leer; la clasificación automática no cuenta como revisión
-317,pendiente,,"economía mixta: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-1,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-2,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-3,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-4,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+302,sin_regla,,la salida de un comanditado no disuelve la compañía salvo pacto expreso
+303,sin_regla,,forma de la razón social de la comandita por acciones y siglas B.I.C.
+304,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,"a falta de pacto, los comanditados que administran reciben la cuarta parte de las utilidades (I-1239)"
+305,sin_regla,,"causas para excluir a un socio; la última, faltar gravemente a sus obligaciones, deja la lista abierta a lo que aprecie el juez"
+306,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,veto de la mitad más uno de los comanditados (I-1240)
+307,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,comanditario extranjero excluible tras dos años sin presentar documentos; en lo demás remite a la anónima
+308,sin_regla,,qué entidades públicas pueden participar con el capital privado en la economía mixta; el mínimo de dos accionistas está en I-1202
+309,sin_regla,,fines de las empresas de economía mixta: fomento agrícola e industrial y servicios públicos
+310,sin_regla,,"formas del aporte público: dinero, bienes, valores o la concesión de un servicio"
+311,sin_regla,,la economía mixta sigue las reglas de la anónima en lo que no se opongan (I-1203)
+312,formalizado,LeyesEcuador/LeyCompanias/CompaniasFiscalizacionYBalances.lean,directorio proporcional al capital; preside el sector público si pasa del 50 % (I-1241)
+313,sin_regla,,el directorio y el gerente de la economía mixta tienen las funciones que la ley da a los de la anónima
+314,sin_regla,,la escritura debe decir cómo se reparten las utilidades entre el capital público y el privado; la proporción la ponen las partes
+315,sin_regla,,exención total de impuestos y derechos para constituir y reformar compañías de economía mixta; las exenciones temporales las decide el Ministerio de Finanzas
+316,sin_regla,,"compra del aporte del Estado por los privados y expropiación del capital privado, ambas al valor que fije un avalúo o balance previo"
+317,sin_regla,,"vencido el plazo de una compañía de servicios públicos, el Estado puede tomar todas las acciones y convertirla en entidad administrativa"
+innumerado-tras-317-1,sin_regla,,"la SAS es siempre mercantil, cualquiera que sea su actividad"
+innumerado-tras-317-2,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: persona jurídica desde la inscripción en el Registro de Sociedades
+innumerado-tras-317-3,sin_regla,,SAS: sus acciones no se inscriben en el Catastro de Mercado de Valores ni se negocian en bolsa
+innumerado-tras-317-4,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: actividades prohibidas; sin sectores estratégicos ni minería tras la sentencia 51-25-IN/25 (I-1242)
 innumerado-tras-317-5,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,SAS por contrato o acto unilateral
-innumerado-tras-317-6,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-7,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-8,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-9,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-10,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-11,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-12,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-6,sin_regla,,SAS: la Superintendencia presume veraces las declaraciones de los fundadores; si son falsas puede archivar el trámite
+innumerado-tras-317-7,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,"SAS: si el documento calla, plazo indefinido y cualquier actividad lícita"
+innumerado-tras-317-8,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: diez días de término para corregir la solicitud
+innumerado-tras-317-9,sin_regla,,SAS: los actos posteriores siguen las solemnidades de la constitución
+innumerado-tras-317-10,sin_regla,,"SAS: remite a la lista de actos con resolución previa, que está en innumerado-tras-317-80"
+innumerado-tras-317-11,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS en formación: responde quien contrató
+innumerado-tras-317-12,sin_regla,,SAS: su existencia se prueba con el certificado de la Superintendencia
 innumerado-tras-317-13,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,SAS: pago libre en 24 meses (I-1204)
-innumerado-tras-317-14,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-14,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: aporte en dinero en 24 meses
 innumerado-tras-317-15,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,"SAS: valor nominal de un dólar, sin capital mínimo"
-innumerado-tras-317-16,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-17,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-18,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-19,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-20,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-21,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-22,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-23,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-24,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-25,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-26,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-27,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-28,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-29,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-30,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-16,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: aporte en especie completo al suscribir; diferencia de avalúo a cargo de fundadores y peritos
+innumerado-tras-317-17,sin_regla,,SAS: las transferencias de bienes al constituir siguen esta ley; solo remite
+innumerado-tras-317-18,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: escritura pública si algún bien aportado la requiere
+innumerado-tras-317-19,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: unanimidad de la clase para quitarle derechos
+innumerado-tras-317-20,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: 24 meses para pagar el aumento
+innumerado-tras-317-21,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: preferencia renunciable en el estatuto y de treinta días si nada se pactó
+innumerado-tras-317-22,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: acciones nuevas a prorrata si se capitalizan cuentas patrimoniales
+innumerado-tras-317-23,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: un voto por acción salvo voto múltiple del estatuto
+innumerado-tras-317-24,sin_regla,,SAS: la cesión vale entre las partes desde la nota y frente a terceros desde el libro de acciones; el trámite es el de la anónima
+innumerado-tras-317-25,sin_regla,,SAS: el estatuto puede prohibir transferir acciones y debe constar en el título; qué efecto tiene violarlo está en innumerado-tras-317-27
+innumerado-tras-317-26,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: acciones libremente transferibles si el estatuto no pide autorización
+innumerado-tras-317-27,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: nulidad relativa de la transferencia contra el estatuto
+innumerado-tras-317-28,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,"SAS: exclusión por cambio de control con la mayoría de las acciones presentes, sin el afectado"
+innumerado-tras-317-29,sin_regla,,SAS: organización libre en el estatuto; el accionista único ejerce las funciones de todos los órganos
+innumerado-tras-317-30,sin_regla,,SAS: la asamblea puede reunirse fuera del domicilio con el quórum y la convocatoria ordinarios
 innumerado-tras-317-31,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: convocatoria con cinco días
-innumerado-tras-317-32,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-32,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: inspección en los cinco días hábiles anteriores o más si el estatuto lo dice
 innumerado-tras-317-33,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: segunda reunión entre 10 y 30 días hábiles
-innumerado-tras-317-34,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
+innumerado-tras-317-34,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: quien asiste sin protestar renuncia a la convocatoria
 innumerado-tras-317-35,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,SAS: quórum de la mitad y mitad más uno de los presentes (I-1212)
-innumerado-tras-317-36,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-37,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-38,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-39,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-40,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-41,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-42,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-43,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-44,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-45,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-46,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-47,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-48,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-49,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-50,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-51,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-52,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-53,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-54,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-55,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-56,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-36,sin_regla,,SAS: preside el representante legal si nada se pactó; el secretario lo elige la asamblea
+innumerado-tras-317-37,sin_regla,,SAS: asambleas telemáticas con verificación de la presencia y del voto; no fija cómo verificar
+innumerado-tras-317-38,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: acta en treinta días y nula sin las dos firmas
+innumerado-tras-317-39,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: asamblea universal con todo el capital, unanimidad y correos si es digital"
+innumerado-tras-317-40,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: no se computa el voto contra un acuerdo depositado; aclaración en cinco días
+innumerado-tras-317-41,sin_regla,,"SAS: junta directiva opcional, con uno o más miembros según el estatuto"
+innumerado-tras-317-42,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: nombramiento inscrito en treinta días
+innumerado-tras-317-43,sin_regla,,SAS: control formal del nombramiento; una vez inscrito solo lo anula un juez
+innumerado-tras-317-44,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: reemplazo en treinta días o tres salarios por mes
+innumerado-tras-317-45,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: renuncia del representante, quince días sin asamblea y treinta desde la inscripción"
+innumerado-tras-317-46,sin_regla,,SAS sin representante: cualquier accionista pide la convocatoria y las notificaciones siguen yendo al renunciante
+innumerado-tras-317-47,sin_regla,,"SAS: responsabilidad como la de los administradores de la anónima, también para quien actúe como administrador sin serlo"
+innumerado-tras-317-48,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: contratos vedados al representante; los demás, por unanimidad o estatuto"
+innumerado-tras-317-49,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: comisión de vigilancia de tres miembros
+innumerado-tras-317-50,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: quórum y mayoría de los actos societarios; forma del documento
+innumerado-tras-317-51,sin_regla,,"SAS: transformación, fusión, escisión y separación por las normas generales"
+innumerado-tras-317-52,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: transformación con dos tercios del capital y antes de disolverse
+innumerado-tras-317-53,sin_regla,,SAS: los disidentes de la transformación se separan según los Arts. 333 y siguientes
+innumerado-tras-317-54,sin_regla,,SAS: fusión con otra SAS o con otra compañía; cada una decide según sus reglas y el resultado fija las solemnidades
+innumerado-tras-317-55,sin_regla,,"SAS: escisión en sociedades de la misma u otra especie, con las solemnidades de la especie que resulte"
+innumerado-tras-317-56,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: fusión abreviada con más del 90 %; tres notificaciones en tres días hábiles
 innumerado-tras-317-57,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,SAS: disolución de pleno derecho por tres ejercicios sin informar (I-1219)
-innumerado-tras-317-58,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-59,derogado,,derogado; solo queda la nota de Lexis
-innumerado-tras-317-60,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-61,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-62,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-63,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-64,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-65,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-66,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-67,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-58,sin_regla,,SAS: seis causas por las que el Superintendente puede disolver; todas dependen de lo que él constate y ninguna trae cifra
+innumerado-tras-317-59,derogado,,"excepción de la disolución por pérdidas; agregado en 2020 y derogado por la derogatoria tercera de la ley del R.O.-S. 269, 15-III-2023"
+innumerado-tras-317-60,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: la disolución voluntaria no pide resolución previa y la abreviada sí
+innumerado-tras-317-61,sin_regla,,"SAS: liquidación por la Sección XII y sin tributos sobre las adjudicaciones, para todas las especies"
+innumerado-tras-317-62,sin_regla,,"SAS: el acta protocolizada e inscrita sirve de título del inmueble adjudicado, sin escritura"
+innumerado-tras-317-63,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,"SAS: reactivación antes de cancelar, con informe favorable si la disolución vino de un informe"
+innumerado-tras-317-64,sin_regla,,"SAS: cancelación al terminar la liquidación, sin exigir certificados de otras entidades"
+innumerado-tras-317-65,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: información en el primer cuatrimestre
+innumerado-tras-317-66,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: el administrador puede representar a un accionista si el estatuto no lo prohíbe
+innumerado-tras-317-67,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,"SAS: exclusión con más de la mitad del capital, sin contar al excluido"
 innumerado-tras-317-68,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: reserva legal no obligatoria (I-1209)
 innumerado-tras-317-69,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,SAS: anticipos con unanimidad y reposición
-innumerado-tras-317-70,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-71,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-72,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-73,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-74,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-75,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-76,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
-innumerado-tras-317-77,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-78,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-79,pendiente,,SAS: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-317-80,pendiente,,"SAS: plazo, cifra o mayoría por formalizar"
+innumerado-tras-317-70,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASCapitalYAcciones.lean,SAS: asistencia financiera solo por estatuto o con todo el capital
+innumerado-tras-317-71,sin_regla,,"SAS: conflictos por mediación, por arbitraje si el estatuto lo prevé o ante el juez civil"
+innumerado-tras-317-72,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: cláusulas de restricción o arbitraje solo con el 100 % del capital
+innumerado-tras-317-73,sin_regla,,"SAS: levantamiento del velo por fraude, según los Arts. 17, 17A y 17B"
+innumerado-tras-317-74,sin_regla,,SAS: voto abusivo es el que busca dañar o una ventaja injustificada; el propósito lo juzga el juez
+innumerado-tras-317-75,sin_regla,,SAS: libros electrónicos con firma electrónica
+innumerado-tras-317-76,sin_regla,,SAS: acceso a los libros según el Art. 15 y deber de reserva del accionista
+innumerado-tras-317-77,sin_regla,,SAS: intervención por las causales generales del Art. 354
+innumerado-tras-317-78,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: orden de las normas supletorias
+innumerado-tras-317-79,sin_regla,,SAS: sujeta al control de la Superintendencia
+innumerado-tras-317-80,formalizado,LeyesEcuador/LeyCompanias/CompaniasSASAsambleaYActos.lean,SAS: actos con resolución previa; control posterior caduca en siete años
 318,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,auditoría externa sobre el monto fijado
-319,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
-320,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
+319,sin_regla,,función de la auditoría externa: dictaminar los estados financieros sin desplazar a los comisarios ni a la Superintendencia
+320,sin_regla,,el auditor se elige del registro de firmas calificadas; lo elige la junta o el apoderado de la sucursal
 321,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,contratar auditores 90 días antes del cierre
-322,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
+322,sin_regla,,el auditor accede a toda la contabilidad en cualquier momento; no fija plazo para que se la entreguen
 323,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,"plazos de 45, 20 y 8 días"
 324,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,10 % del capital pagado llama al auditor; 8 días
-325,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
-326,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
-327,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
-328,pendiente,,"auditoría externa: plazo, cifra o mayoría por formalizar"
-329,pendiente,,auditoría externa: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-1,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-2,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-3,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-4,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-5,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-6,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-7,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-8,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-9,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-10,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-11,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-12,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-13,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-14,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-15,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-16,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-17,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-18,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-19,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-20,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-21,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-329-22,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-23,pendiente,,"sociedades BIC: plazo, cifra o mayoría por formalizar"
-innumerado-tras-329-24,pendiente,,sociedades BIC: sin leer; la clasificación automática no cuenta como revisión
-330,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-331,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-332,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-333,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-333.1,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-334,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-335,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-336,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-337,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-338,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-339,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-340,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-341,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-342,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-343,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-344,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-344.1,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-344.2,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-344.3,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-344.4,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-344.5,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-345,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-345.1,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-345.2,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-345.3,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-345.4,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-345.5,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-345.6,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-345.7,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-345.8,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-346,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-347,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-348,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-349,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-350,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-351,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-352,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-1,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-2,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-3,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-4,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-5,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-6,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-7,pendiente,,"transformación, fusión y escisión: sin leer; la clasificación automática no cuenta como revisión"
-innumerado-tras-352-8,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-innumerado-tras-352-9,pendiente,,"transformación, fusión y escisión: plazo, cifra o mayoría por formalizar"
-353,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
-354,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
-355,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
-356,pendiente,,intervención: sin leer; la clasificación automática no cuenta como revisión
-357,pendiente,,"intervención: plazo, cifra o mayoría por formalizar"
-358,pendiente,,intervención: sin leer; la clasificación automática no cuenta como revisión
+325,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,"sin auditor: multa y, si persiste, intervención"
+326,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,auditor sin otros servicios en el año anterior ni en el siguiente; máximo cinco años seguidos
+327,sin_regla,,los aranceles de los auditores los fija la Superintendencia por resolución
+328,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,"quiénes no pueden auditar: parentesco, 51 % de la firma y cinco años desde la Superintendencia"
+329,sin_regla,,"cuatro prohibiciones del auditor en funciones: administrar, ser socio, delegar y representar a socios en la junta"
+innumerado-tras-329-1,sin_regla,,B.I.C.: expresión o siglas que se agregan a la denominación
+innumerado-tras-329-2,sin_regla,,B.I.C.: definición de la categoría; no cambia la especie de la compañía
+innumerado-tras-329-3,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,B.I.C.: se adopta con dos tercios del capital social
+innumerado-tras-329-4,sin_regla,,B.I.C.: la obligación de crear un impacto positivo entra en el estatuto y se inscribe sin resolución previa
+innumerado-tras-329-5,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,"B.I.C.: tras cinco ejercicios acreditados, 50 % de la contribución y desempate en contratación pública"
+innumerado-tras-329-6,sin_regla,,B.I.C.: qué es un impacto positivo y quién lo certifica; la certificadora privada se acredita ante la Superintendencia
+innumerado-tras-329-7,sin_regla,,B.I.C.: el socio que no votó por la categoría puede separarse según el Art. 333
+innumerado-tras-329-8,sin_regla,,B.I.C.: cinco áreas de impacto de elección libre; la elegida pasa a ser obligatoria
+innumerado-tras-329-9,sin_regla,,B.I.C.: aspectos de gobernanza que los administradores pueden considerar
+innumerado-tras-329-10,sin_regla,,"B.I.C.: medidas opcionales sobre los trabajadores, como equidad salarial, capacitación o teletrabajo"
+innumerado-tras-329-11,sin_regla,,B.I.C.: aspectos opcionales de la relación con la comunidad y los proveedores locales
+innumerado-tras-329-12,sin_regla,,"B.I.C.: aspectos ambientales opcionales, como emisiones, reciclaje y energía renovable"
+innumerado-tras-329-13,sin_regla,,B.I.C.: productos y servicios para los clientes que cuentan como impacto
+innumerado-tras-329-14,sin_regla,,B.I.C.: las listas de áreas de impacto son ejemplos y admiten otras medidas
+innumerado-tras-329-15,sin_regla,,B.I.C.: informe anual de impacto a cargo del representante legal; los días para conocerlo y publicarlo están en los innumerados 18 y 19
+innumerado-tras-329-16,sin_regla,,"B.I.C.: cuatro cualidades del estándar del informe: comprensible, independiente, confiable y transparente"
+innumerado-tras-329-17,sin_regla,,B.I.C.: la administración elige el estándar independiente que crea más apropiado
+innumerado-tras-329-18,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,B.I.C.: informe disponible ocho días antes de la junta
+innumerado-tras-329-19,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,B.I.C.: informe publicado en quince días
+innumerado-tras-329-20,sin_regla,,"B.I.C.: los administradores consideran a socios, trabajadores, clientes, comunidad y ambiente al decidir"
+innumerado-tras-329-21,sin_regla,,B.I.C.: el deber ampliado solo lo exigen los socios; el administrador no responde por la menor utilidad que cause
+innumerado-tras-329-22,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,B.I.C.: se deja con dos tercios del capital concurrente
+innumerado-tras-329-23,formalizado,LeyesEcuador/LeyCompanias/CompaniasAuditoriaYBeneficioColectivo.lean,B.I.C.: seis meses para reformar el estatuto si la Superintendencia quita la categoría
+innumerado-tras-329-24,sin_regla,,B.I.C.: la Superintendencia no evalúa las actividades de impacto; el cumplimiento lo exigen los socios
+330,sin_regla,,la transformación cambia la forma sin disolver la compañía ni su personalidad
+331,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,"transformación: 75 % de los socios o del capital, o dos tercios, según la especie (I-1243)"
+332,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,balance cortado el día anterior a la junta y escritura en treinta días
+333,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,separación en cinco días; impugnación del balance en treinta (I-1244)
+333.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,"oferta de las acciones del que se separa: cinco, quince y cinco días, a prorrata (I-1245)"
+334,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,perito en dos meses y pago en tres; el exceso sobre el nominal sale de otros fondos
+335,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,la responsabilidad ilimitada no alcanza deudas anteriores ni se pierde para ellas
+336,sin_regla,,"la transformación vale desde su inscripción: Registro Mercantil, o Registro de Sociedades si el destino es una SAS"
+337,sin_regla,,dos formas de fusión: unión en una compañía nueva y absorción
+338,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,fusión: acciones proporcionales a la participación anterior
+339,sin_regla,,"en la fusión los activos pueden pasar a valor presente o de mercado, a elección"
+340,sin_regla,,"las juntas de todas las compañías aprueban las bases de la fusión, que vale desde la inscripción"
+341,sin_regla,,la fusión se aprueba con los votos que el estatuto pida para la disolución voluntaria y la absorbente paga las deudas de la absorbida
+342,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,qué especies hacen que la Superintendencia apruebe la fusión
+343,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,escritura de fusión en el mismo ejercicio que las juntas
+344,sin_regla,,lo no previsto para la fusión sigue las reglas de la transformación
+344.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,absorción de la sociedad íntegramente participada sin junta
+344.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,fusión abreviada con más del 90 %; el 1 % puede pedir junta en quince días
+344.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,tres meses para discutir el valor ofrecido a los minoritarios
+344.4,formalizado,LeyesEcuador/LeyCompanias/CompaniasTransformacionYFusion.lean,fusión inversa: cinco años para enajenar; improcedente si recibe todo su capital
+344.5,sin_regla,,las juntas de una fusión deben eliminar las inversiones recíprocas
+345,sin_regla,,la junta puede dividir la compañía en una o más sociedades
+345.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,escisión: misma proporción salvo unanimidad del capital
+345.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,escisión total: extingue la sociedad y sus socios reciben las acciones
+345.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,escisión parcial: los socios reciben las acciones y el capital baja
+345.4,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,segregación: la propia sociedad recibe las acciones
+345.5,sin_regla,,"las bases de la escisión las aprueban las juntas con la mayoría de las reformas de estatutos, que está en el Art. 241 o en el estatuto"
+345.6,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,activo olvidado a prorrata y deuda olvidada solidaria (I-1246)
+345.7,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,consentimiento de cada socio que no recibe de todas las beneficiarias
+345.8,sin_regla,,la inscripción de la escisión transfiere en bloque activos y pasivos; los inmuebles se registran con la escritura
+346,sin_regla,,la escindida conserva su especie y las nuevas pueden tener otra
+347,sin_regla,,"si el capital no alcanza para dividirse, se aumenta antes de la escisión; no dice cuánto es suficiente"
+348,sin_regla,,"contenido de la decisión de escindir: división del patrimonio, estatutos y estados de situación"
+349,sin_regla,,"si la escindida desaparece, la misma resolución cancela su inscripción"
+350,sin_regla,,la escisión también puede hacerse durante la liquidación
+351,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,solidaridad de las beneficiarias hasta los activos netos recibidos
+352,sin_regla,,"a la escisión se aplican las reglas de la fusión, y ninguna de las dos paga impuestos por los traspasos"
+innumerado-tras-352-1,sin_regla,,escisión múltiple: varias sociedades aportan a una nueva y sus juntas deciden quién será socio
+innumerado-tras-352-2,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,sucursal transformada: la matriz responde por lo anterior y el capital es el asignado
+innumerado-tras-352-3,sin_regla,,la transformación de sucursales sigue el trámite de la transformación en lo aplicable
+innumerado-tras-352-4,sin_regla,,"permite transformar, fusionar y escindir en un mismo acto"
+innumerado-tras-352-5,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,qué especies pueden fusionarse con extranjeras
+innumerado-tras-352-6,sin_regla,,a la fusión transfronteriza se aplica supletoriamente la fusión general
+innumerado-tras-352-7,sin_regla,,repite que las normas de la fusión rigen también la transfronteriza por interés público
+innumerado-tras-352-8,sin_regla,,las operaciones combinadas y transfronterizas se formalizan por escritura pública
+innumerado-tras-352-9,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,día de corte del balance: víspera de la junta o de la escritura si es sucursal
+353,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,sin la firma exigida del interventor la operación no vale y responde el administrador
+354,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,lista cerrada de casos de intervención
+355,sin_regla,,"antes de intervenir hay inspección e informe, sin notificación previa a la compañía"
+356,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,denuncia infundada: multa hasta doce salarios
+357,formalizado,LeyesEcuador/LeyCompanias/CompaniasEscisionEIntervencion.lean,cinco días para entregar los libros al interventor
+358,sin_regla,,"reserva de la intervención y avisos a bancos y registradores, que exigen la firma del interventor"
 359,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cuatro causas de disolución
 360,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,causales de pleno derecho; seis meses con más de quince socios (I-1216)
-361,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-362,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-363,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-364,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+361,sin_regla,,"la disolución de pleno derecho opera sola, sin declaratoria, publicación ni inscripción"
+362,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,"sesenta días para los acreedores, por la resolución de liquidación"
+363,sin_regla,,"tras la resolución, el representante solo actúa para liquidar; responde junto con los socios que autoricen otra cosa"
+364,sin_regla,,la Superintendencia puede cambiar en cualquier momento al representante de la compañía disuelta por un liquidador
 365,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance inicial en treinta días (I-1217)
 366,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sesenta días para calificar acreencias (I-1217)
-367,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+367,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,turno de pago; el acreedor tardío cobra al final
 368,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance final en sesenta días; remanente proporcional
-369,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-370,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-371,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-372,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-373,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-374,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-375,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-376,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+369,sin_regla,,terminada la liquidación la compañía se cancela; suple el procedimiento de oficio
+370,sin_regla,,la junta puede acordar la disolución anticipada; la mayoría está en el Art. 241 o en el estatuto
+371,sin_regla,,la disolución voluntaria sigue las solemnidades del Art. 33
+372,sin_regla,,la escritura de disolución voluntaria se inscribe sin resolución previa; desde ella no hay nuevas operaciones
+373,sin_regla,,"la inscripción abre la liquidación voluntaria, a cargo del representante o de un tercero que designen los socios"
+374,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,liquidación voluntaria: sesenta días para los acreedores
+375,sin_regla,,"la Superintendencia puede remover al encargado de la liquidación voluntaria, que no vuelve a serlo en esa compañía"
+376,sin_regla,,la disolución por fusión sigue los Arts. 337 y siguientes
 377,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,disolución por dos años sin informar (I-1219)
-378,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-379,derogado,,derogado; solo queda la nota de Lexis
+378,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,"retiro definitivo del permiso, salvo recurso con efecto suspensivo"
+379,derogado,,"derogado por la Disposición Derogatoria cuarta de la ley del R.O.-S. 269, 15-III-2023"
 380,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sesenta días para los acreedores (I-1217)
-381,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-382,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-382A,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-382B,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-382C,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-382D,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-382E,sin_regla,,"disolución y liquidación: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
+381,sin_regla,,el registrador de la propiedad verifica en el portal el estado de la compañía antes de inscribir
+382,sin_regla,,"hasta que se inscriba el liquidador, los administradores siguen con cuatro facultades y responden por operaciones nuevas"
+382A,sin_regla,,la compañía disuelta no hace operaciones nuevas; lo tributario va por su normativa
+382B,sin_regla,,"el impuesto a la renta de la compañía en disolución sigue la LRTI, que se formaliza aparte"
+382C,sin_regla,,las deudas tributarias de la compañía disuelta se extinguen solo por los modos del Código Tributario
+382D,sin_regla,,las utilidades de la propia liquidación declaran y pagan impuestos según la LRTI
+382E,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,contribución proporcional hasta la resolución y completa si se reactiva (I-1249)
 383,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,RUC en cinco días
-384,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-385,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-386,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-387,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-388,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-389,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-390,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-391,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-392,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+384,sin_regla,,"los bancos exigen la firma del liquidador; si no, devuelven a la compañía el valor pagado"
+385,sin_regla,,la Superintendencia nombra al liquidador y fija los honorarios del externo; el servidor público no cobra aparte
+386,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,liquidador exento de las deudas públicas si respeta la prelación y paga con lo que hay
+387,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,quiénes no pueden ser liquidadores
+388,sin_regla,,"el liquidador responde de los perjuicios por fraude, negligencia o uso arbitrario de los bienes"
+389,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,no se reparte a los socios sin pagar o depositar las deudas
+390,sin_regla,,cinco causas de terminación del liquidador; Lexis las numera del 6 al 10
+391,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,remoción a pedido del 25 % del capital pagado
+392,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,cinco días para entregar bienes y libros al liquidador
 393,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,balance inicial del liquidador en treinta días
 394,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,nuevo balance en sesenta días
-395,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-innumerado-tras-395-1,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-396,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-397,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-398,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-399,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-400,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-401,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-402,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-403,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+395,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,"inmuebles en remate, o directamente con facultad del estatuto o de la junta"
+innumerado-tras-395-1,sin_regla,,la disolución por sentencia sigue el procedimiento de la que ordena la Superintendencia
+396,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,inscripciones exentas salvo la disolución voluntaria; multa de uno a doce salarios
+397,sin_regla,,la disolución o la revocatoria hacen vencer todas las deudas de la compañía
+398,sin_regla,,el litigio sobre las acciones no frena la liquidación; esa parte se deposita ante el juez de la causa
+399,sin_regla,,"por los menores e interdictos con interés en la liquidación actúan sus representantes, con la diligencia legal"
+400,sin_regla,,durante la liquidación las juntas siguen el estatuto; las convoca y preside quien liquida
+401,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,liquidador y parientes no compran bienes sin aceptación de la junta (I-1250)
+402,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,ningún socio cobra antes de extinguir las deudas
+403,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,"acreedores tardíos: tres años, en proporción a la cuota y hasta lo recibido"
 404,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cuotas no reclamadas en noventa días
-405,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-406,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-407,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-408,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-409,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
+405,sin_regla,,"sin patrimonio, un acta reemplaza al balance final, con declaración juramentada; cuándo falta patrimonio está en el Art. 406"
+406,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,carece de patrimonio si no queda remanente
+407,sin_regla,,"al concluir la liquidación, el Superintendente ordena cancelar la inscripción"
+408,sin_regla,,"documentos de la solicitud de cancelación: balance final o acta de carencia, y acta de la junta"
+409,sin_regla,,la cancelación inscrita se anota al margen de la escritura de constitución
 410,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,cancelación tras nueve meses sin terminar
-411,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-412,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-413,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
+411,sin_regla,,responde sin límite quien no concluye la liquidación para defraudar; los reclamos van al juez civil del domicilio
+412,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,"activo sobrevenido: en proporción al aporte, salvo acuerdo"
+413,sin_regla,,la liquidación no se suspende por información que la Superintendencia no crea esencial
+414,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,la deuda con la Superintendencia solo frena la disolución abreviada
 414.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,reactivación antes de la cancelación
-414.2,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.3,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.4,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.5,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.6,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.7,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.8,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.9,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.10,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.11,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.12,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.13,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.14,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.15,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.16,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.17,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.18,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.19,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.20,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.21,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.22,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.23,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.24,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.25,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.26,pendiente,,"disolución y liquidación: plazo, cifra o mayoría por formalizar"
-414.27,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.28,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-414.29,pendiente,,disolución y liquidación: sin leer; la clasificación automática no cuenta como revisión
-415,pendiente,,"compañías extranjeras: plazo, cifra o mayoría por formalizar"
-415.1,pendiente,,compañías extranjeras: sin leer; la clasificación automática no cuenta como revisión
-416,pendiente,,compañías extranjeras: sin leer; la clasificación automática no cuenta como revisión
-417,derogado,,derogado; solo queda la nota de Lexis
-418,pendiente,,compañías extranjeras: sin leer; la clasificación automática no cuenta como revisión
-419,pendiente,,"compañías extranjeras: plazo, cifra o mayoría por formalizar"
-419A,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419B,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419C,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419D,pendiente,,"compañías extranjeras: plazo, cifra o mayoría por formalizar; encabezado con letra que el comparador no reconoce"
-419E,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419F,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419G,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419H,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419I,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
-419J,sin_regla,,"compañías extranjeras: regla cualitativa o remisión, sin plazo ni cifra; encabezado con letra que el comparador no reconoce"
+414.2,sin_regla,,"la reactivación se pide por solicitud, sin escritura, y la aprueba la junta; no fija mayoría"
+414.3,sin_regla,,la Superintendencia ordena la reactivación tras verificar que se superó la causa
+414.4,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,trámite abreviado sin obligaciones con terceros
+414.5,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,trámite abreviado: todo el capital; contabilidad por siete años
+414.6,sin_regla,,"tres ejemplares de la escritura con el acta y el balance, como anexos del trámite abreviado"
+414.7,sin_regla,,la resolución del trámite abreviado se publica en la página web institucional
+414.8,sin_regla,,anotaciones del registrador mercantil y del notario al cerrar por el trámite abreviado
+414.9,sin_regla,,la cancelación registral extingue la persona jurídica
+414.10,sin_regla,,quienes ratificaron que no había deudas responden solidariamente y sin límite por las que aparezcan
+414.11,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,seis causas vigentes para revocar el permiso de la sucursal; el numeral 3 está derogado
+414.12,sin_regla,,revocar el permiso equivale a disolver y abre la liquidación desde la inscripción
+414.13,sin_regla,,la revocatoria se anota al margen de los documentos protocolizados y se publica en la web
+414.14,sin_regla,,la sucursal revocada se liquida como una compañía disuelta de pleno derecho
+414.15,sin_regla,,las compañías extranjeras también pueden usar el trámite abreviado
+414.16,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,pasivos asumidos o renunciados antes del trámite abreviado
+414.17,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,"cesión global: unanimidad, pago que no sea en acciones del cesionario y sin reparto iniciado"
+414.18,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,cancelación expedita: todos los socios y sin deuda con la Superintendencia
+414.19,sin_regla,,cancelación expedita con inmuebles: el acta protocolizada e inscrita es el título del adjudicatario
+414.20,sin_regla,,"cancelación expedita sin exigir libros ni certificados: basta la declaración juramentada, que se presume cierta"
+414.21,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,plan de liquidación con todo el capital
+414.22,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,diez días para notificar el plan y diez de término para oponerse
+414.23,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,"diez días de término para el plan alternativo, o clausura"
+414.24,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,liquidación simplificada: el acreedor tardío cobra del remanente
+414.25,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,"venta por no menos del avalúo, salvo bienes perecederos"
+414.26,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidacionAbreviada.lean,se paga hasta donde alcanza; diez días de término para apelar la cancelación
+414.27,sin_regla,,la cancelación tras la liquidación simplificada no exige certificados de otras entidades
+414.28,sin_regla,,activos y pasivos sobrevenidos tras la liquidación simplificada: remite a las reglas generales
+414.29,sin_regla,,suple a la liquidación simplificada la de pleno derecho en lo que no la contradiga
+415,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,requisitos de la sucursal: representante permanente y capital asignado mínimo
+415.1,sin_regla,,"cinco fuentes para aumentar el capital asignado de la sucursal, sin montos"
+416,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,el representante extranjero debe ser residente
+417,derogado,,"declarado inconstitucional por el fondo (Resolución 38-2007-TC, R.O.-S. 336, 14-V-2008) y derogado por la derogatoria única de la ley del R.O.-S. 347, 10-XII-2020"
+418,sin_regla,,la compañía extranjera se somete a las leyes del Ecuador por los actos que hace o surten efecto aquí
+419,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,"el apoderado que renuncia sigue treinta días, o hasta su reemplazo si la sucursal está demandada"
+419A,sin_regla,,una sociedad extranjera puede traer su domicilio y conservar su personalidad; debe cancelarse en el exterior
+419B,sin_regla,,"contenido de la escritura para domiciliarse aquí; si ya tenía sucursal, se cancela sin liquidarla"
+419C,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,"traslado al extranjero vedado a la intervenida, en liquidación o en concurso"
+419D,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,traslado al extranjero con el 75 % del capital social
+419E,sin_regla,,el socio disidente del traslado se separa con las reglas de la transformación
+419F,sin_regla,,"anexos de la solicitud de traslado, con certificación diplomática de la ley extranjera"
+419G,sin_regla,,"publicación e inscripción del traslado, previo certificado del registro del nuevo domicilio"
+419H,sin_regla,,el traslado surte efecto desde que la sociedad se inscribe en el registro del nuevo domicilio
+419I,sin_regla,,sin el certificado del nuevo registro se presume que la compañía sigue en el Ecuador con todas sus obligaciones; no fija plazo
+419J,sin_regla,,"tras el traslado, los socios que ratificaron que no había deudas responden solidariamente por las que aparezcan"
 420,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,responsabilidad de socios prescribe en cinco años (I-1220)
 421,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,sin esa prescripción en la quiebra
-422,pendiente,,prescripción: sin leer; la clasificación automática no cuenta como revisión
-423,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
-424,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
-425,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
-426,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
-427,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
-428,derogado,,"cuentas en participación; derogado por el R.O.-S. 269, 2023, sin encabezado en la copia"
-429,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.1,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.2,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.3,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.4,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.5,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.6,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.7,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.8,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.9,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.10,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.11,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.12,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.13,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-429.14,pendiente,,"holding y grupos empresariales: plazo, cifra o mayoría por formalizar"
-429.15,pendiente,,holding y grupos empresariales: sin leer; la clasificación automática no cuenta como revisión
-430,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-431,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-432,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-433,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-433-A,derogado,,"derogado por el R.O.-3S. 347, 2020; encabezado con letra"
-434,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-435,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-436,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-437,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-438,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-439,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-440,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-441,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-442,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-443,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-444,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-445,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-446,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-447,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-448,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
+422,formalizado,LeyesEcuador/LeyCompanias/CompaniasLiquidadorYCancelacion.lean,el liquidador que paga con su dinero no reclama más que el acreedor pagado
+423,derogado,,"Art. 423, el primero de las cuentas en participación: derogado por la derogatoria quinta de la ley del R.O.-S. 269, 15-III-2023"
+424,derogado,,"Art. 424, de las cuentas en participación: derogado por la derogatoria quinta de la ley del R.O.-S. 269, 15-III-2023"
+425,derogado,,"Art. 425, de las cuentas en participación: derogado por la derogatoria quinta de la ley del R.O.-S. 269, 15-III-2023"
+426,derogado,,"Art. 426, de las cuentas en participación: derogado por la derogatoria quinta de la ley del R.O.-S. 269, 15-III-2023"
+427,derogado,,"Art. 427, de las cuentas en participación: derogado por la derogatoria quinta de la ley del R.O.-S. 269, 15-III-2023"
+428,derogado,,"Art. 428, de las cuentas en participación: derogado por la derogatoria quinta de la ley del R.O.-S. 269, 15-III-2023"
+429,sin_regla,,qué es una compañía holding; sus estados financieros son individuales y pueden consolidarse. La exención de patente la fija una ley interpretativa de 2018
+429.1,sin_regla,,los grupos empresariales son verticales u horizontales
+429.2,sin_regla,,"grupo vertical: matriz, filial y subsidiaria; los casos en que se presume el control están en el Art. 429.3"
+429.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,presunción de subordinación: más del 50 % de las acciones con voto y otros siete casos
+429.4,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,nula la compra de acciones con voto de la matriz por la subordinada o sus administradores
+429.5,sin_regla,,grupo horizontal: compañías bajo una misma dirección sin jerarquía entre ellas
+429.6,sin_regla,,unidad de propósito y dirección como requisito del grupo; los criterios de vinculación los fija la Superintendencia
+429.7,sin_regla,,conformar un grupo es voluntario para la holding y sus subordinadas
+429.8,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,responsabilidad subsidiaria del grupo por la quiebra que causó la matriz
+429.9,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,treinta días para declarar la situación de control
+429.10,sin_regla,,"contenido del informe especial sobre operaciones entre la matriz y sus controladas, sin plazo propio"
+429.11,sin_regla,,los entes de control pueden comprobar si las operaciones entre vinculadas son reales y de mercado; no fija cuánta diferencia basta
+429.12,sin_regla,,el grupo vertical consolida estados financieros y los aprueba la junta de la matriz
+429.13,sin_regla,,"la cláusula arbitral puede obligar a compañías del grupo que no la firmaron, según su papel en el negocio"
+429.14,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,negocio con un socio de la matriz: 75 % del capital habilitado (I-1251)
+429.15,formalizado,LeyesEcuador/LeyCompanias/CompaniasExtranjerasYGrupos.lean,juez del domicilio de la otra compañía solo con el 100 % de participación
+430,sin_regla,,naturaleza de la Superintendencia: organismo técnico y autónomo
+431,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,especies bajo control; la colectiva y la comandita simple no figuran
+432,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,intervención inmediata si la infracción causa perjuicio
+433,sin_regla,,potestad del Superintendente para dictar regulaciones y resolver dudas
+433-A,derogado,,"agregado en 2014 (R.O.-S. 249) y derogado por el Art. 133 de la ley del R.O.-S. 347, 10-XII-2020"
+434,sin_regla,,el Superintendente actualiza los montos mínimos de capital y pasivos; no dice cuánto
+435,sin_regla,,intendentes y sedes; el de la oficina matriz reemplaza al Superintendente
+436,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,terna en treinta días; el reemplazo completa el período
+437,sin_regla,,el Superintendente puede nombrar delegados en otras ciudades
+438,sin_regla,,"atribuciones del Superintendente, entre ellas cancelar inscripciones ilegales"
+439,sin_regla,,Gaceta Societaria: qué resoluciones y consultas se publican
+440,sin_regla,,objeto de las inspecciones y secreto empresarial; las sanciones reiteradas remiten a otros artículos
+441,sin_regla,,"la inspección puede ser de oficio, a petición calificada o por orden judicial"
+442,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,término de hasta treinta días para descargos
+443,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,informes al accionista público con el 50 % o más de una anónima
+444,sin_regla,,acceso de cualquier interesado a los documentos de los Arts. 20 y 23; sustituido en 2014 tras la derogación de 2010
+445,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,multa residual hasta doce salarios básicos (I-1247)
+446,sin_regla,,los hechos punibles que halle la inspección se comunican al fiscal
+447,sin_regla,,"a pedido de un socio, el Superintendente o su delegado puede concurrir a la junta"
+448,sin_regla,,"el Superintendente y los intendentes no compran acciones ni trabajan en compañías controladas, bajo destitución"
 449,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,contribución hasta el uno por mil (I-1224)
-450,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-451,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-452,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-453,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-454,derogado,,derogado; solo queda la nota de Lexis
-455,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-456,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
+450,sin_regla,,las contribuciones a la Superintendencia son crédito de primera clase; el orden lo fija el Código Civil
+451,sin_regla,,"coactiva para cobrar contribuciones y multas, según el Código Tributario"
+452,sin_regla,,"el presupuesto de la Superintendencia lo aprueba el Presidente en los primeros días de enero, sin día fijo"
+453,sin_regla,,el Superintendente administra los fondos; invertirlos pide autorización del Presidente
+454,derogado,,"derogado por el Código Orgánico Monetario y Financiero (R.O.-S. 332, 12-IX-2014)"
+455,sin_regla,,"la Superintendencia está exenta de impuestos, salvo los que paga la otra parte del contrato"
+456,sin_regla,,el Código Orgánico Monetario y Financiero suple a esta ley
 457,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,multas hasta 12 salarios básicos
-innumerado-tras-457-1,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
-458,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-459,pendiente,,Superintendencia: sin leer; la clasificación automática no cuenta como revisión
-460,pendiente,,"Superintendencia: plazo, cifra o mayoría por formalizar"
+innumerado-tras-457-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,hasta diez salarios a cada socio infractor; sesenta días para restaurar la información
+458,sin_regla,,las compañías entregan el historial crediticio solo al Registro Crediticio
+459,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,reporte crediticio al menos mensual y solo de créditos directos
+460,formalizado,LeyesEcuador/LeyCompanias/CompaniasSuperintendencia.lean,"multas de 50, hasta 20 y 100 salarios; treinta días de término para pronunciarse (I-1248)"
