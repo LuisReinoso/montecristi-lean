@@ -1297,7 +1297,7 @@ Coactiva.lean,243,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura
 Coactiva.lean,247,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
 Coactiva.lean,260,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
 Coactiva.lean,274,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
-Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 145 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
+Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 145 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 222A 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
 Contencioso.lean,25,codigo-tributario,31,sí,no,1.0,279,279,sí,el funcionario ejecutor remitirá al tribunal distrital de lo fiscal dentro del plazo de cinco días copia del proceso coa
 Contencioso.lean,30,codigo-tributario,23,sí,no,1.0,286,286,sí,el ejecutor suspenderá el procedimiento de ejecución y dentro de las 48 horas siguientes remitirá el proceso al tribunal
 Contencioso.lean,35,codigo-tributario,21,sí,no,1.0,301,301,sí,remitirán a las salas de lo contencioso tributario de corte provincial dentro de las 48 horas de contradicha las actuaci
@@ -1847,7 +1847,7 @@ COIPAdministracionTributos.lean,55,coip,21,sí,no,1.0,285 286,285,sí,se aplicar
 COIPAdministracionTributos.lean,58,coip,12,sí,sí,1.0,285 286,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
 COIPAdministracionTributos.lean,61,coip,13,sí,no,1.0,285 286,280 285 320.1,sí,una multa de quinientos a mil salarios básicos unificados del trabajador en general
 COIPAdministracionTributos.lean,68,coip,12,sí,sí,1.0,287,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
-COIPAdministracionTributos.lean,71,coip,13,sí,sí,1.0,287,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPAdministracionTributos.lean,71,coip,13,sí,sí,1.0,287,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPAdministracionTributos.lean,76,coip,12,sí,sí,1.0,288,288,sí,serán sancionados con pena privativa de libertad de uno a tres años
 COIPAdministracionTributos.lean,80,coip,12,sí,sí,1.0,289,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
 COIPAdministracionTributos.lean,83,coip,11,sí,sí,1.0,289,289,sí,será sancionada con la misma pena del delito que se encubre
@@ -1906,7 +1906,7 @@ COIPAduanaEconomia.lean,142,coip,14,sí,no,1.0,317,317,sí,con pena privativa de
 COIPAduanaEconomia.lean,145,coip,19,sí,sí,1.0,317,317,sí,cuando el monto de los activos objeto del delito supere los doscientos salarios básicos unificados del trabajador en gen
 COIPAduanaEconomia.lean,148,coip,31,sí,no,1.0,317,317,sí,el máximo de las penas privativas de libertad previstas en el presente artículo se impondrá cuando para la realización d
 COIPAduanaEconomia.lean,162,coip,20,sí,no,1.0,317,317,sí,el lavado de activos también se sanciona con una multa equivalente al quintuplo del monto de los activos del delito
-COIPAduanaEconomia.lean,183,coip,13,sí,sí,1.0,319,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPAduanaEconomia.lean,183,coip,13,sí,sí,1.0,319,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPAduanaEconomia.lean,187,coip,12,sí,sí,1.0,320,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
 COIPAduanaEconomia.lean,191,coip,25,sí,no,1.0,320.1,320.1,sí,será sancionada con pena privativa de libertad de cinco a siete años y multa de quinientos a mil salarios básicos unific
 COIPAduanaEconomia.lean,195,coip,31,sí,no,1.0,320.1,320.1,sí,si los sujetos señalados en el primer y segundo párrafo ejecutan los actos o no realizan el acto debido serán sancionado
@@ -1944,7 +1944,7 @@ COIPAmbiente.lean,75,coip,12,sí,sí,1.0,248,98 138 145 146 152 166 169 170 172.
 COIPAmbiente.lean,84,coip,12,sí,sí,1.0,249,204 216 241 249 250.2 276,sí,será sancionada con pena privativa de libertad de dos a seis meses
 COIPAmbiente.lean,87,coip,26,sí,no,1.0,249,249,sí,si la conducta se realiza como consecuencia de la crueldad o tortura animal será sancionada con pena privativa de libert
 COIPAmbiente.lean,90,coip,21,sí,no,1.0,249,249,sí,se aplicará el máximo de la pena prevista para este tipo penal si concurre al menos una de las siguientes circunstancias
-COIPAmbiente.lean,96,coip,13,sí,sí,1.0,250,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPAmbiente.lean,96,coip,13,sí,sí,1.0,250,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPAmbiente.lean,99,coip,25,sí,no,1.0,250,250,sí,si como consecuencia de esta conducta se produce la muerte del animal será sancionada con pena privativa de la libertad
 COIPAmbiente.lean,104,coip,27,sí,no,1.0,250.1,250.1,sí,la persona que mate a un animal que forma parte de la fauna urbana será sancionada con pena privativa de libertad de sei
 COIPAmbiente.lean,107,coip,23,sí,no,1.0,250.1,250.1,sí,si la muerte se produce como resultado de actos de crueldad será sancionada con pena privativa de libertad de uno a tres
@@ -1972,7 +1972,7 @@ COIPAmbiente.lean,231,coip,17,sí,no,1.0,260,260,sí,en caso de minería artesan
 COIPAmbiente.lean,234,coip,22,sí,no,1.0,260,260,sí,si producto de este ilícito se ocasionan daños al ambiente será sancionada con pena privativa de libertad de veintidós a
 COIPAmbiente.lean,237,coip,25,sí,no,1.0,260,260,sí,se sancionará con pena privativa de libertad de veintiséis a treinta años y multa de 1000 a 1500 salarios básicos unific
 COIPAmbiente.lean,265,coip,12,sí,sí,1.0,261,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
-COIPAmbiente.lean,269,coip,13,sí,sí,1.0,262,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPAmbiente.lean,269,coip,13,sí,sí,1.0,262,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPContravenciones.lean,14,coip,16,sí,sí,1.0,388 389 390 391 392,388,sí,con multa equivalente al cuarenta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,17,coip,16,sí,sí,1.0,388 389 390 391 392,389,sí,con multa equivalente al treinta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,20,coip,16,sí,sí,1.0,388 389 390 391 392,390,sí,con multa equivalente al quince por ciento de un salario básico unificado del trabajador en general
@@ -2167,10 +2167,10 @@ COIPIgualdadIntimidad.lean,66,coip,12,sí,sí,1.0,177,139 146 149 152 153 154 15
 COIPIgualdadIntimidad.lean,69,coip,28,sí,sí,1.0,177,177,sí,si los actos de violencia provocan heridas a la persona se sancionará con las penas privativas de libertad previstas par
 COIPIgualdadIntimidad.lean,72,coip,23,sí,sí,1.0,177,177,sí,si los actos de violencia producen la muerte de una persona será sancionada con pena privativa de libertad de veintidós
 COIPIgualdadIntimidad.lean,83,coip,12,sí,sí,1.0,178,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
-COIPIgualdadIntimidad.lean,87,coip,13,sí,sí,1.0,179,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPIgualdadIntimidad.lean,87,coip,13,sí,sí,1.0,179,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPIgualdadIntimidad.lean,90,coip,42,sí,no,1.0,179,179,sí,será sancionada con pena privativa de libertad de uno a tres años quien revele o divulgue a terceros contenido digital m
 COIPIgualdadIntimidad.lean,96,coip,20,sí,sí,1.0,180,180,sí,la persona que difunda información de circulación restringida será sancionada con pena privativa de libertad de uno a tr
-COIPIgualdadIntimidad.lean,100,coip,13,sí,sí,1.0,181,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPIgualdadIntimidad.lean,100,coip,13,sí,sí,1.0,181,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPIgualdadIntimidad.lean,103,coip,21,sí,sí,1.0,181,181,sí,si el hecho se ejecuta con violencia o intimidación será sancionada con pena privativa de libertad de uno a tres años
 COIPIgualdadIntimidad.lean,106,coip,12,sí,sí,1.0,181,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
 COIPIgualdadIntimidad.lean,119,coip,13,sí,sí,1.0,182,149 163 182 183 184 188 196 200 202 217 239 299 329 330 350 351 363,sí,será sancionada con pena privativa de libertad de seis meses a dos años
@@ -2194,7 +2194,7 @@ COIPJusticiaAdministracion.lean,81,coip,20,sí,sí,1.0,270,270,sí,si el perjuri
 COIPJusticiaAdministracion.lean,84,coip,21,sí,sí,1.0,270,270,sí,si el falso testimonio se comete en causa penal será sancionada con pena privativa de libertad de cinco a siete años
 COIPJusticiaAdministracion.lean,98,coip,25,sí,no,1.0,270.1,270.1 273,sí,será sancionada con pena privativa de libertad de cinco a siete años y multa de veinticuatro a cuarenta salarios básicos
 COIPJusticiaAdministracion.lean,102,coip,21,sí,no,1.0,270.1,270.1 280 281 286,sí,se aplicará el máximo de la pena prevista cuando se realice aprovechándose de una declaratoria de emergencia o estado de
-COIPJusticiaAdministracion.lean,112,coip,13,sí,sí,1.0,271,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPJusticiaAdministracion.lean,112,coip,13,sí,sí,1.0,271,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPJusticiaAdministracion.lean,116,coip,12,sí,sí,1.0,272,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
 COIPJusticiaAdministracion.lean,120,coip,25,sí,no,1.0,273,270.1 273,sí,será sancionada con pena privativa de libertad de cinco a siete años y multa de veinticuatro a cuarenta salarios básicos
 COIPJusticiaAdministracion.lean,124,coip,24,sí,no,1.0,273,273,sí,la pena privativa de libertad será de siete a diez años y multa de cuarenta a ochenta salarios básicos unificados del tr
@@ -2233,7 +2233,7 @@ COIPJusticiaAdministracion.lean,329,coip,12,sí,sí,1.0,282,139 146 149 152 153 
 COIPJusticiaAdministracion.lean,332,coip,12,sí,sí,1.0,282,160 197 203 224 233 282 343 355 356,sí,será sancionado con pena privativa de libertad de tres a cinco años
 COIPJusticiaAdministracion.lean,335,coip,34,sí,sí,1.0,282,282,sí,se aplicará el máximo de la pena prevista en el inciso segundo de este artículo cuando la o el servidor militar o polici
 COIPLibertadSexual.lean,24,coip,16,sí,sí,1.0,153 156,156,sí,será sancionada con las mismas penas previstas para el delito de lesiones aumentadas en un tercio
-COIPLibertadSexual.lean,33,coip,13,sí,sí,1.0,157,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPLibertadSexual.lean,33,coip,13,sí,sí,1.0,157,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPLibertadSexual.lean,37,coip,12,sí,no,1.0,157,157,sí,la sanción será pena privativa de libertad de uno a tres años
 COIPLibertadSexual.lean,41,coip,33,sí,no,1.0,158,158,sí,será sancionada con el máximo de las penas previstas en los delitos contra la integridad sexual y reproductiva cuando se
 COIPLibertadSexual.lean,47,coip,43,sí,no,1.0,159,159,sí,será sancionada conpena privativa de libertad de quince a treinta días persona que hiera lesione golpee a la mujer o mie
@@ -2279,7 +2279,7 @@ COIPLibertadSexual.lean,259,coip,20,sí,sí,1.0,171.1,171 171.1,sí,si se produc
 COIPMercadoCulturaTrabajo.lean,18,coip,12,sí,sí,1.0,234.1,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
 COIPMercadoCulturaTrabajo.lean,21,coip,6,sí,no,1.0,234.1,234.1,sí,será sancionado con la misma pena
 COIPMercadoCulturaTrabajo.lean,24,coip,50,sí,no,1.0,234.2,234.2,sí,la práctica de los hechos que se describen en los artículos 232 234 y 234 1 será sancionada con pena agravada en un terc
-COIPMercadoCulturaTrabajo.lean,39,coip,13,sí,sí,1.0,235,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPMercadoCulturaTrabajo.lean,39,coip,13,sí,sí,1.0,235,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPMercadoCulturaTrabajo.lean,42,coip,12,sí,sí,1.0,235,235,sí,multa de diez a quince salarios básicos unificados del trabajador en general
 COIPMercadoCulturaTrabajo.lean,48,coip,12,sí,sí,1.0,236,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
 COIPMercadoCulturaTrabajo.lean,51,coip,12,sí,sí,1.0,236,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
@@ -2348,10 +2348,10 @@ COIPPropiedadSalud.lean,52,coip,20,sí,sí,1.0,205,205,sí,clausura definitiva d
 COIPPropiedadSalud.lean,58,coip,12,sí,sí,1.0,206,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
 COIPPropiedadSalud.lean,62,coip,12,sí,sí,1.0,207,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
 COIPPropiedadSalud.lean,66,coip,13,sí,sí,1.0,208,208,sí,será sancionado con pena privativa de libertad de seis meses a dos años
-COIPPropiedadSalud.lean,70,coip,27,sí,no,1.0,208,208,sí,será sancionada con pena privativa de libertad de seis meses a un año comiso y multa de ocho hasta trescientos salarios
-COIPPropiedadSalud.lean,77,coip,16,sí,no,1.0,208,208,sí,cuando la mercadería esté valorada en más de cincuenta salarios básicos unificados del trabajador en general
-COIPPropiedadSalud.lean,82,coip,18,sí,no,1.0,208,208,sí,el juez correrá traslado de la petición al titular de los objetos por el término de cinco días
-COIPPropiedadSalud.lean,86,coip,32,sí,no,1.0,208 663,208,sí,en esta clase de delitos cabe la conciliación en los términos establecidos por este código aún si el monto de la infracc
+COIPPropiedadSalud.lean,70,coip,27,sí,no,1.0,208A 208B,208A 208B,sí,será sancionada con pena privativa de libertad de seis meses a un año comiso y multa de ocho hasta trescientos salarios
+COIPPropiedadSalud.lean,77,coip,16,sí,no,1.0,208C,208C,sí,cuando la mercadería esté valorada en más de cincuenta salarios básicos unificados del trabajador en general
+COIPPropiedadSalud.lean,82,coip,18,sí,no,1.0,208C,208C,sí,el juez correrá traslado de la petición al titular de los objetos por el término de cinco días
+COIPPropiedadSalud.lean,86,coip,32,sí,no,1.0,208C 663,208C,sí,en esta clase de delitos cabe la conciliación en los términos establecidos por este código aún si el monto de la infracc
 COIPPropiedadSalud.lean,100,coip,35,sí,sí,1.0,196 209,209,sí,en caso de que lo hurtado no supere el cincuenta por ciento de un salario básico unificado del trabajador en general la
 COIPPropiedadSalud.lean,107,coip,30,sí,sí,1.0,199 210,210,sí,en caso de que lo sustraído no supere un salario básico unificado del trabajador en general la persona será sancionada c
 COIPPropiedadSalud.lean,128,coip,12,sí,sí,1.0,211,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
@@ -2393,7 +2393,7 @@ COIPSeguridadTerrorismo.lean,80,coip,13,sí,sí,1.0,357,357 358,sí,será sancio
 COIPSeguridadTerrorismo.lean,82,coip,27,sí,sí,1.0,357,357,sí,a la o al desertor se le impondrá el máximo de la pena privativa de libertad si la deserción se comete por complot o en
 COIPSeguridadTerrorismo.lean,86,coip,13,sí,sí,1.0,358,357 358,sí,será sancionado con pena privativa de libertad de tres meses a un año
 COIPSeguridadTerrorismo.lean,89,coip,25,sí,sí,1.0,358,358,sí,se impondrá el máximo de la pena privativa de libertad si la omisión del aviso de deserción se comete por complot o en t
-COIPSeguridadTerrorismo.lean,103,coip,13,sí,sí,1.0,360,157 179 181 208 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPSeguridadTerrorismo.lean,103,coip,13,sí,sí,1.0,360,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
 COIPSeguridadTerrorismo.lean,106,coip,21,sí,sí,1.0,360,360,sí,la persona que porte armas de fuego sin autorización será sancionada con pena privativa de libertad de tres a cinco años
 COIPSeguridadTerrorismo.lean,111,coip,37,sí,no,1.0,360,360,sí,no comete delito de tenencia o porte no autorizado de armas la persona que demuestre que ha presentado la solicitud de r
 COIPSeguridadTerrorismo.lean,115,coip,23,sí,no,1.0,360,360,sí,la aplicación de esta disposición requerirá que la solicitud de renovación haya sido presentada con una anterioridad que
@@ -3877,19 +3877,20 @@ CompaniasJuntasGenerales.lean,131,ley-companias,23,sí,no,1.0,240,240,sí,habrá
 CompaniasJuntasGenerales.lean,133,ley-companias,8,sí,no,1.0,240,240,sí,se constituirá con el número de accionistas presentes
 CompaniasJuntasGenerales.lean,141,ley-companias,46,sí,no,1.0,innumerado-tras-317-35,innumerado-tras-317-35,sí,la asamblea se instalará en primera convocatoria con uno o varios accionistas que representen cuando menos la mitad del
 CompaniasJuntasGenerales.lean,153,ley-companias,5,sí,no,1.0,116 237,237,sí,por lo menos la mitad
-CompaniasJuntasGenerales.lean,176,ley-companias,33,sí,no,1.0,117 241,117,sí,salvo disposición en contrario de la ley o del contrato las resoluciones se tomarán por mayoría absoluta de los socios p
-CompaniasJuntasGenerales.lean,179,ley-companias,26,sí,no,1.0,117 241,241,sí,serán tomadas por mayoría de votos del capital pagado concurrente a la reunión los votos en blanco y las abstenciones se
-CompaniasJuntasGenerales.lean,197,ley-companias,50,sí,no,1.0,innumerado-tras-317-35,innumerado-tras-317-35,sí,las resoluciones se adoptarán con el voto favorable de uno o varios accionistas que representen cuando menos la mitad má
-CompaniasJuntasGenerales.lean,221,ley-companias,18,sí,no,1.0,120 213,213,sí,el o los accionistas que representen por lo menos el diez por ciento del capital social podrán pedir
-CompaniasJuntasGenerales.lean,223,ley-companias,10,sí,no,1.0,120 213,120 133 213 324,sí,por lo menos el diez por ciento del capital social
-CompaniasJuntasGenerales.lean,228,ley-companias,33,sí,no,1.0,212 213,213,sí,si el administrador rehusare hacer la convocatoria o no la hiciere dentro del plazo de quince días contados desde el rec
-CompaniasJuntasGenerales.lean,231,ley-companias,30,sí,no,1.0,212 213,212,sí,si dicha convocatoria no tuviere lugar en el plazo de quince días cualquier accionista podrá pedir a la superintendencia
-CompaniasJuntasGenerales.lean,243,ley-companias,38,sí,no,1.0,235,235,sí,los accionistas minoritarios que sean titulares de por lo menos el cinco por ciento del capital social podrán solicitar
-CompaniasJuntasGenerales.lean,246,ley-companias,16,sí,no,1.0,235,235,sí,dentro del plazo improrrogable de 72 horas desde que se realizó el llamamiento a junta general
-CompaniasJuntasGenerales.lean,247,ley-companias,15,sí,no,1.0,235,235,sí,no se podrá incluir más de cinco puntos adicionales a los convocados por junta general
-CompaniasJuntasGenerales.lean,272,ley-companias,37,sí,no,1.0,248,248,sí,hasta el tercer día anterior al previsto para la celebración de la junta los accionistas podrán solicitar de los adminis
-CompaniasJuntasGenerales.lean,279,ley-companias,21,sí,no,1.0,248,248,sí,no procederá la negación de la información cuando la solicitud esté constituida por lo menos con el 50 del capital pagad
-CompaniasJuntasGenerales.lean,285,ley-companias,13,sí,no,1.0,248,248,sí,podrá pedir que el conocimiento de ellos se difiera por hasta tres días
+CompaniasJuntasGenerales.lean,176,ley-companias,33,sí,no,1.0,114 117 241,117,sí,salvo disposición en contrario de la ley o del contrato las resoluciones se tomarán por mayoría absoluta de los socios p
+CompaniasJuntasGenerales.lean,179,ley-companias,26,sí,no,1.0,114 117 241,241,sí,serán tomadas por mayoría de votos del capital pagado concurrente a la reunión los votos en blanco y las abstenciones se
+CompaniasJuntasGenerales.lean,184,ley-companias,10,sí,no,1.0,114 117 241,114,sí,cada participación dará al socio el derecho a un voto
+CompaniasJuntasGenerales.lean,198,ley-companias,50,sí,no,1.0,innumerado-tras-317-35,innumerado-tras-317-35,sí,las resoluciones se adoptarán con el voto favorable de uno o varios accionistas que representen cuando menos la mitad má
+CompaniasJuntasGenerales.lean,222,ley-companias,18,sí,no,1.0,120 213,213,sí,el o los accionistas que representen por lo menos el diez por ciento del capital social podrán pedir
+CompaniasJuntasGenerales.lean,224,ley-companias,10,sí,no,1.0,120 213,120 133 213 324,sí,por lo menos el diez por ciento del capital social
+CompaniasJuntasGenerales.lean,229,ley-companias,33,sí,no,1.0,212 213,213,sí,si el administrador rehusare hacer la convocatoria o no la hiciere dentro del plazo de quince días contados desde el rec
+CompaniasJuntasGenerales.lean,232,ley-companias,30,sí,no,1.0,212 213,212,sí,si dicha convocatoria no tuviere lugar en el plazo de quince días cualquier accionista podrá pedir a la superintendencia
+CompaniasJuntasGenerales.lean,244,ley-companias,38,sí,no,1.0,235,235,sí,los accionistas minoritarios que sean titulares de por lo menos el cinco por ciento del capital social podrán solicitar
+CompaniasJuntasGenerales.lean,247,ley-companias,16,sí,no,1.0,235,235,sí,dentro del plazo improrrogable de 72 horas desde que se realizó el llamamiento a junta general
+CompaniasJuntasGenerales.lean,248,ley-companias,15,sí,no,1.0,235,235,sí,no se podrá incluir más de cinco puntos adicionales a los convocados por junta general
+CompaniasJuntasGenerales.lean,273,ley-companias,37,sí,no,1.0,248,248,sí,hasta el tercer día anterior al previsto para la celebración de la junta los accionistas podrán solicitar de los adminis
+CompaniasJuntasGenerales.lean,280,ley-companias,21,sí,no,1.0,248,248,sí,no procederá la negación de la información cuando la solicitud esté constituida por lo menos con el 50 del capital pagad
+CompaniasJuntasGenerales.lean,286,ley-companias,13,sí,no,1.0,248,248,sí,podrá pedir que el conocimiento de ellos se difiera por hasta tres días
 CompaniasParticipacionesYAcciones.lean,19,ley-companias,17,sí,no,1.0,113,113,sí,es libremente transferible por acto entre vivos en beneficio de otro u otros socios de la compañía
 CompaniasParticipacionesYAcciones.lean,20,ley-companias,16,sí,no,1.0,113,113,sí,para la cesión de participaciones a terceras personas se requerirá el consentimiento unánime del capital social
 CompaniasParticipacionesYAcciones.lean,41,ley-companias,14,sí,no,1.0,160,160,sí,la compañía podrá aceptar suscripciones y emitir acciones hasta el monto de ese capital
@@ -3962,8 +3963,8 @@ Apremios.lean,182,cogep,19,sí,sí,1.0,138,138,sí,podrán cesar si la o el obli
 Apremios.lean,183,cogep,17,sí,sí,1.0,138,138,sí,los demás apremios e inhabilidades sólo cesarán con la totalidad del pago adeudado y sus respectivos intereses
 COGEPCitacionPruebaYEjecucion.lean,23,cogep,24,sí,sí,1.0,14,14,sí,la o el juzgador requerido contestará cediendo o contradiciendo en forma motivada en el término de tres días contados de
 COGEPCitacionPruebaYEjecucion.lean,27,cogep,16,sí,sí,1.0,14,14,sí,la resolución del conflicto de competencia en ningún caso deberá superar el término de diez días
-COGEPCitacionPruebaYEjecucion.lean,31,cogep,15,sí,no,1.0,14,14,sí,para que en el término de hasta tres días la entidad notificada presente sus argumentos
-COGEPCitacionPruebaYEjecucion.lean,32,cogep,18,sí,no,1.0,14,14,sí,resolverá en mérito de los autos en hasta diez días de recibidos los argumentos de la entidad notificada
+COGEPCitacionPruebaYEjecucion.lean,31,cogep,15,sí,no,1.0,14A,14A,sí,para que en el término de hasta tres días la entidad notificada presente sus argumentos
+COGEPCitacionPruebaYEjecucion.lean,32,cogep,18,sí,no,1.0,14A,14A,sí,resolverá en mérito de los autos en hasta diez días de recibidos los argumentos de la entidad notificada
 COGEPCitacionPruebaYEjecucion.lean,52,cogep,16,sí,no,1.0,55,55,sí,se le citará por medio de tres boletas que se entregarán en días distintos y seguidos
 COGEPCitacionPruebaYEjecucion.lean,53,cogep,21,sí,no,1.0,55,55,sí,la citación telemática se realizará con el envío de tres boletas de citación al demandado en tres días distintos y segui
 COGEPCitacionPruebaYEjecucion.lean,68,cogep,29,sí,sí,1.0,56,56,sí,mensajes que se transmitirán en tres fechas distintas por lo menos tres veces al día en una radiodifusora de la localida

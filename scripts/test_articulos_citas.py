@@ -44,6 +44,16 @@ class ArticleTests(unittest.TestCase):
             {"innumerado-tras-156-2"},
         )
 
+    def test_articulos_con_letra(self):
+        articles = split_labor_articles(
+            "Art. 1.- uno Art. 1B.- dos Art. 1-C.- tres Art. 2.- cuatro"
+        )
+        self.assertEqual(list(articles), ["1", "1B", "1-C", "2"])
+        self.assertEqual(
+            cited_articles("Arts. 1B y 1-C, Art. 2", labor=True),
+            {"1B", "1-C", "2"},
+        )
+
     def test_nota_no_desplaza_el_conteo(self):
         articles = split_labor_articles(
             "Art. 1.- texto Nota: Art. 90.- otro Art. 2.- final"
