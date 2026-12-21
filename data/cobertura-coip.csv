@@ -498,81 +498,81 @@ articulo,estado,archivo,nota
 458,sin_regla,,el servidor que llega a la escena responde de su preservación hasta que llegue el personal especializado
 459,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"muestras corporales: consentimiento propio o de familiar hasta el segundo grado, u orden judicial; con negativa, toma indirecta"
 460,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,ocho horas de cierre; partes en veinticuatro horas; peritaje de vehículos en setenta y dos horas
-461,sin_regla,,regla de trámite o definición sin cifra ni plazo
-462,sin_regla,,regla de trámite o definición sin cifra ni plazo
+461,sin_regla,,"qué dispone el fiscal ante un cadáver: levantamiento, reconocimiento, autopsia y, si hace falta, frenar la cremación"
+462,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la exhumación la piden tres sujetos y solo procede si es indispensable
 463,sin_regla,,reglas de obtención de muestras; sin cifra ni plazo
 464,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,examen en veinticuatro horas; la negativa se presume grado máximo del Art. 385
 465,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,remisión de exámenes en veinticuatro horas
 466,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,fila de reconocimiento de al menos diez personas
-467,sin_regla,,regla de trámite o definición sin cifra ni plazo
-468,sin_regla,,regla de trámite o definición sin cifra ni plazo
+467,sin_regla,,"los objetos reconocidos se devuelven a su dueño con la carga de volver a presentarlos; en flagrancia, en la audiencia de cargos"
+468,sin_regla,,reconstrucción del hecho cuando el fiscal la considere necesaria; el procesado y los testigos concurren si quieren
 469,sin_regla,,peritaje de maquinarias y vehículos en el plazo que fije el fiscal; el artículo no da cifra
-470,sin_regla,,regla de trámite o definición sin cifra ni plazo
-471,sin_regla,,regla de trámite o definición sin cifra ni plazo
-472,sin_regla,,regla de trámite o definición sin cifra ni plazo
-473,sin_regla,,regla de trámite o definición sin cifra ni plazo
+470,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la grabación de terceros sin autorización no tiene valor
+471,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,"grabaciones espontáneas del hecho, válidas sin orden judicial si están íntegras (I-538)"
+472,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,cinco clases de información que no circulan libremente
+473,sin_regla,,"si la pericia destruye el bien se guarda una muestra ""de ser posible""; los hidrocarburos van a la empresa pública y los explosivos se destruyen o reutilizan"
 474,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,destrucción de sustancias en quince días; precursores en sesenta
 474.1,sin_regla,,destino de materiales mineralizados; el plazo del informe lo fija el fiscal
 474.2,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,"pericias de armas en noventa días; el juez en diez, si calla se concede"
 474.3,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,"armas sin sospechoso: treinta días a la Fiscalía y quince al juez, luego ocupación de pleno derecho"
 474.4,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,términos de diez días; armas en custodia por más de cinco años
 474.5,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-475,sin_regla,,regla de trámite o definición sin cifra ni plazo
+475,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,"correspondencia: orden judicial, notificación y dos testigos si faltan los sujetos procesales"
 476,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,interceptación de noventa días más una prórroga; delincuencia organizada seis meses más seis
-477,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,reconocimiento de grabaciones con dos peritos juramentados
 477.1,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,conservación de datos por noventa días prorrogables; notificación en ocho horas
-477.2,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.3,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.4,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.2,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,los datos de contenido piden juez; los de abonado y tráfico los ordena el fiscal
+477.3,sin_regla,,"el juez ""podrá"" ordenar el registro y secuestro de datos informáticos y extenderlo a sistemas conectados; no fija duración ni umbral"
+477.4,sin_regla,,"deber de cooperar con autoridades extranjeras en delitos informáticos, según los tratados"
 477.5,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,preservación pedida desde el extranjero por noventa días prorrogables
-477.6,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.7,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.8,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.6,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,dos motivos que obligan a denegar la solicitud extranjera y uno que lo permite
+477.7,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,registro para una autoridad extranjera solo si cabría en un caso nacional
+477.8,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,acceso extranjero sin petición al contenido público o con consentimiento
 477.9,sin_regla,,punto de contacto disponible todo el tiempo; no fija plazo
-477.10,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.10,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,interceptar para otro Estado pide tratado y que quepa en un caso nacional
 478,sin_regla,,reglas de registro y armas blancas; sin cifra ni plazo
 479,sin_regla,,casos de registro de vehículos sin orden judicial; sin cifra ni plazo
-480,sin_regla,,regla de trámite o definición sin cifra ni plazo
-481,sin_regla,,regla de trámite o definición sin cifra ni plazo
-482,sin_regla,,regla de trámite o definición sin cifra ni plazo
-483,sin_regla,,regla de trámite o definición sin cifra ni plazo
-483.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+480,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,siete casos de allanamiento; dos piden orden motivada
+481,sin_regla,,"qué debe decir la orden de allanamiento (motivos, diligencias, lugar, fecha); la urgencia que permite pedirla verbalmente la valora el juez"
+482,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,sin consentimiento del agente no se allana una misión diplomática
+483,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,el agente encubierto queda exento si el delito fue consecuencia necesaria y proporcional
+483.1,sin_regla,,tareas que el fiscal puede autorizar al agente encubierto informático; la duración de la identidad es la del Art. 484
 484,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,identidad encubierta por dos años prorrogables por dos
-484.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-485,sin_regla,,regla de trámite o definición sin cifra ni plazo
-486,sin_regla,,regla de trámite o definición sin cifra ni plazo
-487,sin_regla,,regla de trámite o definición sin cifra ni plazo
-488,sin_regla,,regla de trámite o definición sin cifra ni plazo
-489,sin_regla,,regla de trámite o definición sin cifra ni plazo
-490,sin_regla,,regla de trámite o definición sin cifra ni plazo
-491,sin_regla,,regla de trámite o definición sin cifra ni plazo
-492,sin_regla,,regla de trámite o definición sin cifra ni plazo
+484.1,sin_regla,,compras controladas por agente encubierto dentro de una investigación; describe la técnica y da legalidad al dinero usado
+485,sin_regla,,entregas vigiladas: qué envíos puede dejar circular el fiscal especializado y con qué propósito
+486,sin_regla,,cuándo se usa la entrega vigilada y cuándo se suspende; el riesgo que lo justifica lo aprecia el fiscal
+487,sin_regla,,secreto de las operaciones encubiertas y protección de quienes participan
+488,sin_regla,,el fiscal pide pruebas directamente a autoridades extranjeras y les entrega las suyas si las solicitan
+489,sin_regla,,la Fiscalía avisa en reserva al juez que un procesado es agente encubierto; no dice en qué plazo
+490,sin_regla,,"reserva judicial de las técnicas de investigación ""durante los plazos determinados en este Código""; remite y no fija ninguno"
+491,sin_regla,,define la cooperación eficaz; el piso de la pena está en el Art. 493
+492,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la pena del cooperador no pasa del acuerdo y se reduce después de individualizarla
 493,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,pena del cooperador no menor del veinte por ciento del mínimo; diez por ciento con la cúpula
-494,sin_regla,,regla de trámite o definición sin cifra ni plazo
-495,sin_regla,,regla de trámite o definición sin cifra ni plazo
-496,sin_regla,,regla de trámite o definición sin cifra ni plazo
-497,sin_regla,,regla de trámite o definición sin cifra ni plazo
-498,sin_regla,,regla de trámite o definición sin cifra ni plazo
-499,sin_regla,,regla de trámite o definición sin cifra ni plazo
-500,sin_regla,,regla de trámite o definición sin cifra ni plazo
-501,sin_regla,,regla de trámite o definición sin cifra ni plazo
+494,sin_regla,,"medidas de protección para el cooperador y su familia, según el riesgo que valore la autoridad"
+495,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la información del informante no prueba ni basta para detener
+496,sin_regla,,permite investigaciones conjuntas con otros países contra la delincuencia transnacional
+497,sin_regla,,asistencia judicial recíproca: qué diligencias se pueden pedir a fiscales y policías extranjeros
+498,sin_regla,,"tres medios de prueba: documento, testimonio y pericia; las condiciones de cada uno van en sus artículos"
+499,sin_regla,,"reglas de la prueba documental: reconocimiento voluntario, copias certificadas y uso limitado al proceso"
+500,sin_regla,,define el contenido digital y las técnicas forenses para recogerlo según el tipo de memoria
+501,sin_regla,,"define el testimonio como medio para conocer lo que declaran procesado, víctima y testigos"
 502,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"no se puede llamar a declarar al cónyuge ni a parientes hasta el cuarto grado (segundo de afinidad), salvo violencia intrafamiliar, sexual y de género"
 503,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,con más de veinte testigos y peritos se fija cuántos comparecen por día
-504,sin_regla,,regla de trámite o definición sin cifra ni plazo
-505,sin_regla,,regla de trámite o definición sin cifra ni plazo
-506,sin_regla,,regla de trámite o definición sin cifra ni plazo
-507,sin_regla,,regla de trámite o definición sin cifra ni plazo
-508,sin_regla,,regla de trámite o definición sin cifra ni plazo
-509,sin_regla,,regla de trámite o definición sin cifra ni plazo
-510,sin_regla,,regla de trámite o definición sin cifra ni plazo
+504,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,"niñas, niños, personas con discapacidad y adultas mayores declaran una sola vez"
+505,sin_regla,,los peritos sustentan oralmente su informe y responden al interrogatorio
+506,sin_regla,,el juez ordena detener al testigo por perjurio o falso testimonio y remite al fiscal; la pena está en el Art. 270
+507,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,es nulo el testimonio del procesado obligado o bajo juramento
+508,sin_regla,,"versión del investigado: aviso del derecho a callar, sin coacción y con defensor; a diferencia del Art. 507 no declara nulidad"
+509,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la confesión no libera al fiscal de probar
+510,sin_regla,,medidas para que la víctima declare sin confrontación visual y acompañada; dependen de su pedido y del criterio del juez
 511,sin_regla,,requisitos y deberes de los peritos y contenido mínimo del informe; el plazo del informe lo señala el fiscal y su inhabilidad la aprecia el juez
-512,sin_regla,,regla de trámite o definición sin cifra ni plazo
-513,sin_regla,,regla de trámite o definición sin cifra ni plazo
+512,sin_regla,,los delitos cometidos por medios de comunicación siguen las reglas generales y las de su capítulo
+513,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,el director del medio responde si no nombra al autor o el autor es supuesto
 514,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"tres días para remitir filmes y grabaciones; si no, el proceso sigue contra el responsable del medio"
-515,sin_regla,,regla de trámite o definición sin cifra ni plazo
-516,sin_regla,,regla de trámite o definición sin cifra ni plazo
+515,sin_regla,,el fiscal pide al medio el nombre del autor antes de ejercer la acción; el plazo de tres días está en el Art. 514
+516,sin_regla,,la transcripción judicial puede suplir la grabación original de radio o televisión
 517,sin_regla,,"tras el peritaje de la grabación, el fiscal pide formular cargos (acción pública) o el afectado presenta querella (acción privada); remite a esos trámites sin fijar plazo"
-518,sin_regla,,regla de trámite o definición sin cifra ni plazo
+518,sin_regla,,en los delitos de acción privada las reglas sobre medios de comunicación las aplica el juez
 519,sin_regla,,regla de trámite o definición sin cifra ni plazo
 520,sin_regla,,regla de trámite o definición sin cifra ni plazo
 521,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,revocatoria al desaparecer las causas o cumplirse el plazo constitucional (caducidad del Art. 541)

@@ -285,6 +285,7 @@ import LeyesEcuador.COIP.COIPRehabilitacionDisciplina
 import LeyesEcuador.COIP.COIPParteGeneral
 import LeyesEcuador.COIP.COIPPenasMedidas
 import LeyesEcuador.COIP.COIPCompetenciaDenuncia
+import LeyesEcuador.COIP.COIPTecnicasTestimonio
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento
