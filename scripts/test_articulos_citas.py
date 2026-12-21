@@ -54,7 +54,7 @@ class ArticleTests(unittest.TestCase):
             {"innumerado-tras-156-2"},
         )
 
-    def test_articulos_con_letra(self):
+    def test_articulos_con_letra_y_guion(self):
         articles = split_labor_articles(
             "Art. 1.- uno Art. 1B.- dos Art. 1-C.- tres Art. 2.- cuatro"
         )
