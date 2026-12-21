@@ -161,126 +161,126 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 146.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,cláusula arbitral de la anónima con el 100 % del capital
 146.2,sin_regla,,permite causales de separación voluntaria en la anónima y remite al procedimiento de la limitada
 147,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,anónima: suscripción total y pago de una cuarta parte
-148,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-149,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-150,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-151,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-152,derogado,,derogado; solo queda la nota de Lexis
-153,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-154,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-155,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-156,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-157,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-158,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-159,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+148,sin_regla,,"tres formas de constituir la anónima: simultánea, sucesiva o electrónica"
+149,sin_regla,,"fundadores son quienes suscriben y otorgan la escritura; promotores, quienes firman la de promoción"
+150,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,duración indefinida si el estatuto calla; el resto es el contenido de la escritura
+151,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,"tres copias, designación y nombramientos para el registro"
+152,derogado,,"derogado por la ley del R.O.-S. 249, 20-V-2014"
+153,sin_regla,,contenido de la escritura de promoción; los plazos que menciona los fijan los promotores
+154,sin_regla,,los suscriptores no pueden cambiar el estatuto ni las condiciones de promoción antes de la escritura definitiva
+155,sin_regla,,"la Superintendencia aprueba la escritura de promoción, que se publica según la Ley de Mercado de Valores"
+156,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,junta constitutiva convocada con ocho a quince días
+157,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,mayoría con la cuarta parte de los concurrentes y del capital suscrito (I-1230)
+158,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,dos términos de treinta días y pena igual al interés sobre el capital (I-1227)
+159,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,nulidad por infringir los artículos que nombra; no se opone a terceros
 160,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,suscripción hasta el capital autorizado
-161,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-162,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-163,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-164,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-165,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-166,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-167,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-168,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-169,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-170,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-170.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-170.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-170.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-170.4,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+161,sin_regla,,aportes en dinero o bienes; que el bien corresponda al género de comercio se aprecia en cada caso
+162,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,"especie integrada al 100 %, mayoría para aceptarla y cinco años de responsabilidad (I-1231)"
+163,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,saldo del capital en 24 meses desde la inscripción
+164,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,emisión nula bajo el nominal o sobre el capital aportado
+165,sin_regla,,define el contrato de suscripción; las condiciones se tienen por no escritas
+166,sin_regla,,ocho datos del boletín de suscripción
+167,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,certificado provisional con plazo de hasta dos años
+168,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,título definitivo solo de acciones liberadas
+169,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,emisión nula sin aporte o antes de la inscripción
+170,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,preferencia nula si es interés o dividendo fijo no acumulativo
+170.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,unanimidad de los preferidos para cambiar sus derechos
+170.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,unanimidad de los preferidos para convertirlas en ordinarias
+170.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,voto de las preferidas en tres materias y fuera del quórum
+170.4,sin_regla,,los privilegios de la acción preferida constan al dorso del título
 171,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,preferidas hasta el 50 % del capital suscrito
-172,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-173,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-174,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+172,sin_regla,,"prohíbe formar o aumentar el capital con aportes recíprocos en acciones propias, aun por interpuesta persona"
+173,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,"títulos en 60 días, o 180 en la constitución sucesiva"
+174,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,cuarta parte de la acción al suscribirla
 175,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,aumento con el 50 % pagado; mora sin preferencia
-176,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-177,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-178,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-179,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-180,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+176,sin_regla,,"ocho menciones del título de acción, en castellano"
+177,sin_regla,,talonarios numerados y anotación de transferencias y gravámenes en el Libro de Acciones y Accionistas
+178,sin_regla,,la acción da la calidad de accionista y los derechos que la ley reconoce en otros artículos
+179,sin_regla,,"la acción es indivisible; los copropietarios nombran un apoderado o lo nombra el juez, y responden solidariamente"
+180,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,usufructuario: ganancias obtenidas y repartidas durante el usufructo
 181,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,"preferencia proporcional, 30 días y 15 días hábiles (I-1225)"
-181.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-181.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-181.3,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-182,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-183,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-183.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-183.2,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+181.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,preferidas en proporción y preferencia por clase
+181.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,capitalización conjunta por mayoría del capital concurrente
+181.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,acrecimiento en proporción si lo prevé el estatuto o la junta
+182,sin_regla,,dos modos de aumentar el capital: nuevas acciones o mayor valor de las emitidas
+183,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,25 % pagado al aumentar; la prima se paga entera y va a reserva facultativa
+183.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,crédito preexistente registrado y consentimiento del acreedor
+183.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,"atribución a prorrata, irrenunciable"
 183.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasDisolucionYLiquidacion.lean,pérdidas sin cubrir impiden repartir utilidades (I-1218)
-184,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-185,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-186,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-187,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-188,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-189,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-190,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-190.1,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-191,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+184,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,"unanimidad de accionistas, unanimidad de la junta o mayoría según el origen"
+185,sin_regla,,contenido del aviso de promoción de la suscripción pública; remite a la Ley de Mercado de Valores
+186,sin_regla,,los estatutos pueden prever acciones preferidas; cambiar el tipo de acción reforma el contrato
+187,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,vale entre las partes desde el contrato y ante terceros desde la inscripción
+188,sin_regla,,formas de la cesión de acciones y reserva de beneficios; el cónyuge administrador necesita autorización del otro
+189,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,inscripción en tres días hábiles; multa del 2 % del nominal
+190,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,administrador común por mayoría de los concurrentes o por el juez
+190.1,sin_regla,,la partición de las acciones heredadas se hace ante notario o juez y se inscribe en el libro
+191,sin_regla,,las acciones se negocian libremente; los pactos entre accionistas valen entre ellos y no obligan a terceros que no los conocían
 192,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,readquisición de acciones propias y 5 años (I-1226)
-192.1,derogado,,derogado; solo queda la nota de Lexis
-193,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-194,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-195,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-196,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-197,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-198,derogado,,derogado; solo queda la nota de Lexis
-199,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-199.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-199.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-199.3,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-200,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-201,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-202,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-203,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+192.1,derogado,,"agregado en 2020 (R.O.-S. 347) y derogado por la ley del R.O.-S. 269, 15-III-2023, derogatoria primera"
+193,sin_regla,,"la compañía no presta ni anticipa sobre sus propias acciones, salvo el caso del Art. 297"
+194,sin_regla,,en la prenda de acciones el propietario conserva derechos y dividendos salvo pacto
+195,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,dividendos según lo pagado a la fecha del balance
+196,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,amortización hasta el 50 % del capital
+197,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,tres avisos seguidos y quince días para anular el título
+198,derogado,,"sustituido en 2020 (R.O.-S. 347) y derogado por la ley del R.O.-S. 269, 15-III-2023, derogatoria primera"
+199,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,improcedente si el patrimonio queda negativo; devolución a prorrata (I-1233)
+199.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,capital pagado por completo salvo cuatro excepciones
+199.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,derecho de reparto proporcional con renuncia expresa (I-1233)
+199.3,sin_regla,,la junta aprueba la forma y el cronograma de la devolución en efectivo; las fechas las fija ella
+200,sin_regla,,la compañía tiene por socio a quien está inscrito en el libro de acciones
+201,sin_regla,,responsabilidad solidaria de fundadores y promotores por los gastos y la verdad de la constitución; sin límite de monto
+202,sin_regla,,"los fundadores entregan a los administradores documentos, bienes y dinero de la constitución"
+203,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,ventajas hasta el 10 % de los beneficios y la tercera parte de la duración (I-1232)
 204,formalizado,LeyesEcuador/LeyCompanias/CompaniasPersonalidadYFormacion.lean,sin ratificación expresa responden fundadores y promotores
-205,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-206,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-207,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+205,formalizado,LeyesEcuador/LeyCompanias/CompaniasConstitucionDeAnonima.lean,junta constitutiva en seis meses desde la promoción
+206,sin_regla,,"opciones de los promotores si el suscriptor no aporta: exigir el pago o tener por no suscritas las acciones, con perjuicios"
+207,sin_regla,,lista de ocho derechos fundamentales del accionista; sus condiciones están en otros artículos
 208,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,utilidades en proporción al valor pagado
-209,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+209,sin_regla,,"acordado el reparto, el dividendo es un crédito del accionista contra la compañía"
 210,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,voto en proporción al valor pagado
-211,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+211,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,quiénes no pueden representar al accionista; un solo representante
 212,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,quince días para convocar si no se conoció el balance
 213,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: 10 % para pedir junta; quince días
-214,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-215,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-215.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216.2,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216.3,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216.4,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216.5,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216.6,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-216.7,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-217,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-218,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-219,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-220,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-221,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-innumerado-tras-221-1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-222,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-223,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-224,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-225,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-226,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-227,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-228,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-229,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-230,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-231,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-232,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-233,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
+214,sin_regla,,"el accionista denuncia irregularidades ante los comisarios, que las mencionan en su informe"
+215,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,"un año para impugnar, cinco si es contrario al orden público; legitimación"
+215.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,cuatro motivos que no bastan salvo que sean relevantes o determinantes
+216,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,suspensión si hay contravención o abuso y la decisión no se ejecutó
+216.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,"término de diez días, o cinco sin sesión; no haber votado a favor"
+216.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,tres días para admitir y tres para corregir (I-1234)
+216.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,cinco días para notificar a la compañía
+216.4,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,cinco días para contestar
+216.5,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,"diez días para conclusiones, tres para descargos y diez para resolver"
+216.6,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,diez días para impugnar en sede judicial
+216.7,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,cuándo se abre la acción de nulidad y quién no puede ejercerla
+217,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,nadie aumenta su aporte sin estatuto; reforma unánime
+218,sin_regla,,el accionista paga lo suscrito en la forma que digan el estatuto o la junta y responde aunque ceda la acción
+219,sin_regla,,tres vías de la compañía contra el accionista moroso; el interés máximo lo fija la autoridad monetaria
+220,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,"pago indebido: responde lo recibido, salvo buena fe, por cinco años"
+221,sin_regla,,nulas las cláusulas que quiten derechos de la minoría o de terceros; cuáles son lo dicen otros artículos
+innumerado-tras-221-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,accionista extranjera: sin voto si no certifica en diciembre; exclusión a los dos años
+222,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,partes beneficiarias: hasta quince años y 10 % de los beneficios
+223,sin_regla,,siete menciones del título de parte beneficiaria
+224,sin_regla,,el extravío de una parte beneficiaria sigue el procedimiento del Art. 197
+225,sin_regla,,"la disolución termina el derecho de las partes beneficiarias, salvo lo devengado y no cobrado"
+226,sin_regla,,los titulares de partes beneficiarias no tienen los derechos del accionista
+227,formalizado,LeyesEcuador/LeyCompanias/CompaniasAccionesYCapital.lean,dos tercios de los tenedores y treinta días para impugnar
+228,sin_regla,,la base de las partes beneficiarias es la declaración del impuesto a la renta
+229,sin_regla,,las partes beneficiarias no entran en las indemnizaciones del Código del Trabajo
+230,sin_regla,,la junta es el órgano supremo y sus resoluciones obligan desde que se adoptan
+231,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,activo esencial si la operación pasa del 25 % de los activos; el resto es la lista de competencias
+232,sin_regla,,la junta constitutiva cumple lo que mandan los Arts. 156 y 157
+233,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,lugar de la junta y quién puede alegar falta de convocatoria
 234,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,junta ordinaria en los tres meses siguientes al ejercicio (I-1214)
 235,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"5 % para incluir puntos, 72 horas, máximo cinco puntos"
 236,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"anónima: cinco días, o veintiuno si cotiza en bolsa (I-1213)"
 237,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: mitad del capital pagado; segunda convocatoria en 30 días
-238,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-238.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-239,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+238,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,junta universal con todo el capital y unanimidad
+238.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasImpugnacionYJuntas.lean,"acuerdo sin sesión: cinco días, conformidad de todos y mayoría del capital pagado"
+239,sin_regla,,el secretario forma la lista de asistentes con sus acciones y votos antes de instalar la junta
 240,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,"reformas: mitad, tercera parte y tercera convocatoria en 60 días"
 241,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,anónima: mayoría del capital pagado concurrente (I-1211)
-242,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+242,sin_regla,,"los comisarios son convocados especialmente, y su inasistencia no difiere la junta"
 243,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 244,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
 245,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión

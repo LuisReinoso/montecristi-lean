@@ -486,6 +486,12 @@ Notas sobre el texto:
   acepta en esta norma saltos de numeración de hasta siete artículos.
 - Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. Desde el 21-XII-2026
   `scripts/articulos_citas.py` reconoce esos encabezados ("Art. 17B.-") y las citas que los nombran.
+- **Arts. 215 y 216.** La Resolución 6 de la Corte Constitucional (R.O.-S. 289, 23-XI-2023)
+  declaró inconstitucional exigir el 25 % del capital social para impugnar. Se refiere al texto
+  vigente hasta el 15-III-2023 y a los procesos pendientes con él. El texto actual, que es el
+  formalizado, no trae ese requisito.
+- **Arts. 14 y 91.** Conservan cifras y remisiones antiguas: la multa del Art. 14 está en sucres
+  (I-1222) y el Art. 91 remite al Art. 364 del Código Penal, que el COIP derogó.
 - Los innumerados tras el Art. 317 son la sección de la sociedad por acciones simplificada, que
   agregó la Ley Orgánica de Emprendimiento e Innovación (R.O.-S. 151, 28-II-2020). Los innumerados
   tras el Art. 329 son las sociedades de beneficio e interés colectivo.

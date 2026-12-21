@@ -167,6 +167,9 @@ import LeyesEcuador.LeyCompanias.CompaniasParticipacionesYAcciones
 import LeyesEcuador.LeyCompanias.CompaniasPersonalidadYFormacion
 import LeyesEcuador.LeyCompanias.CompaniasColectivaYComandita
 import LeyesEcuador.LeyCompanias.CompaniasLimitada
+import LeyesEcuador.LeyCompanias.CompaniasConstitucionDeAnonima
+import LeyesEcuador.LeyCompanias.CompaniasAccionesYCapital
+import LeyesEcuador.LeyCompanias.CompaniasImpugnacionYJuntas
 import LeyesEcuador.COGEP.Terminos
 import LeyesEcuador.COGEP.Recursos
 import LeyesEcuador.COGEP.TiposDeProceso
