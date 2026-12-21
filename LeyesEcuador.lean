@@ -288,6 +288,8 @@ import LeyesEcuador.COIP.COIPCompetenciaDenuncia
 import LeyesEcuador.COIP.COIPTecnicasTestimonio
 import LeyesEcuador.COIP.COIPCautelaresAudiencias
 import LeyesEcuador.COIP.COIPInvestigacionJuicio
+import LeyesEcuador.COIP.COIPRecursosImpugnacion
+import LeyesEcuador.COIP.COIPCentrosDisciplina
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento

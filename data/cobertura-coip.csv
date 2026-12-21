@@ -705,118 +705,118 @@ articulo,estado,archivo,nota
 638,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,el juez acepta el acuerdo razonable y con elementos suficientes
 639,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,acuerdo rechazado: trámite ordinario y no vale como prueba
 640,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"directo: flagrancia, cinco años o treinta salarios básicos; 20 y 15 días (I-515)"
-641,sin_regla,,regla de trámite o definición sin cifra ni plazo
+641,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,contravenciones por expedito en una audiencia; sin conciliación en violencia intrafamiliar
 642,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"audiencia en diez días, anuncio de pruebas tres días antes y detención de hasta 24 horas para comparecer"
 643,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"violencia: audiencia en diez días, un solo diferimiento de hasta quince y parte policial en 24 horas"
 644,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,boleta aceptada si no se impugna en tres días hábiles; pago en diez días; apelable solo con prisión
 645,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,detenido ante el juzgador en 24 horas
-646,sin_regla,,regla de trámite o definición sin cifra ni plazo
-647,sin_regla,,regla de trámite o definición sin cifra ni plazo
+646,sin_regla,,"los GAD o la Comisión de Tránsito ejecutan las sanciones de tránsito no privativas de libertad, según quién tenga la competencia"
+647,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,quién puede querellar y prohibición de medidas cautelares en la acción privada
 648,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,diez días para contestar la querella y seis para la prueba
 649,sin_regla,,"orden de la audiencia de la querella, en la que la conciliación pone fin al proceso; el juicio en ausencia queda condicionado por la sentencia 005-17-SCN-CC"
-650,sin_regla,,regla de trámite o definición sin cifra ni plazo
+650,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,la inasistencia injustificada del querellante deja desierta la querella
 651,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,abandono de la querella a los treinta días sin impulso y solo a petición del querellado
 651.1,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"procedimiento unificado de violencia: tres días para diligencias deprecadas y para el abreviado, cinco para la audiencia; el tribunal conoce el juicio"
-651.2,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651.2,sin_regla,,medidas de protección inmediatas en violencia: trámite informal y deberes de jueces y policías; las medidas son las del Art. 558
 651.3,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,suspensión del proceso: lesión de hasta 30 días o violencia psicológica con pena de hasta un año (I-532)
-651.4,sin_regla,,regla de trámite o definición sin cifra ni plazo
-651.5,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651.4,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,"revocada la suspensión condicional en violencia, no se concede otra vez"
+651.5,sin_regla,,"formas de reparación en violencia; las demás del Art. 78 se aplican ""según criterio"" del juez"
 651.6,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"justicia restaurativa a petición de la víctima, con autorización si es adolescente (I-533); no reduce la pena"
-652,sin_regla,,regla de trámite o definición sin cifra ni plazo
-653,sin_regla,,regla de trámite o definición sin cifra ni plazo
+652,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,"efecto extensivo del recurso, abandono, desistimiento y nulidad solo si influye"
+653,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,qué decisiones se pueden apelar
 654,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"apelación en tres días hábiles y plazos internos de 3, 3, 5 y 3 días"
 655,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,sobreseimiento confirmado si la Sala no resuelve en sesenta días
-656,sin_regla,,regla de trámite o definición sin cifra ni plazo
+656,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,"casación solo contra sentencias que violan la ley, sin revisar hechos ni prueba"
 657,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"casación en cinco días hábiles y plazos internos de 3, 3, 5 y 3 días"
 658,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"tres causas de revisión, con prueba nueva y sin límite de tiempo"
-659,sin_regla,,regla de trámite o definición sin cifra ni plazo
+659,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,quién pide la revisión según la causa
 660,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"revisión: cinco días para señalar audiencia, tres para notificar; una nueva solo por otra causa"
 661,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"recurso de hecho en tres días; si es infundado, se suspende la caducidad"
-662,sin_regla,,regla de trámite o definición sin cifra ni plazo
+662,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,la conciliación exige el consentimiento de los dos; haber conciliado o incumplir no prueba la culpa
 663,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"conciliación: cinco años, tránsito o treinta salarios básicos (I-515)"
-664,sin_regla,,regla de trámite o definición sin cifra ni plazo
+664,sin_regla,,"siete principios de la conciliación (voluntariedad, confidencialidad, neutralidad y otros)"
 665,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,conciliación: 180 días sin prórroga; suspende la prescripción
-666,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+666,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,al menos un juzgado de garantías penitenciarias donde haya un centro
 667,formalizado,LeyesEcuador/COIP/Ejecucion.lean,cinco días para objetar el cómputo
-667.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-668,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-668.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+667.1,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,libertad al cumplir la pena del fallo aunque haya recursos; se descuenta lo cumplido
+668,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,procesados en centros provisionales y condenados en centros de rehabilitación
+668.1,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,la persona condenada pasa del centro provisional al de rehabilitación
 668.2,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,"diez días hábiles para impugnar el traslado, por tres causas; maternidad hasta doce meses"
-669,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+669,sin_regla,,"el juez penitenciario controla la pena con comparecencias, de preferencia telemáticas, y visita a las víctimas"
 670,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,treinta días para que las instituciones públicas cumplan la reparación
-671,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-672,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-673,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-674,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+671,sin_regla,,en la remisión de la persona ofendida el juez penitenciario ordena la libertad; los casos están en el Art. 72
+672,sin_regla,,"define el Sistema Nacional de Rehabilitación Social como conjunto de normas, políticas e instituciones"
+673,sin_regla,,"cinco finalidades del Sistema: derechos, capacidades, rehabilitación, reinserción y las de tratados"
+674,sin_regla,,"naturaleza y atribuciones del Organismo Técnico, cuya máxima autoridad designa el Presidente"
 675,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,Directorio de diez votos con voto dirimente (I-534); una sesión por trimestre
-676,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-677,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-678,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-678-A,sin_regla,,clasificación sin cifra; artículo con letra en el número
-678-B,sin_regla,,clasificación sin cifra; artículo con letra en el número
+676,sin_regla,,custodia estatal y responsabilidad por violar derechos de las personas privadas de libertad; aplica el Art. 11.9 de la Constitución
+677,sin_regla,,funciones del centro que forma al personal penitenciario
+678,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,clases de centros; el procesado de riesgo alto puede ir a máxima seguridad
+678-A,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,tres clases de centros por nivel de seguridad
+678-B,sin_regla,,"crea el Subsistema de Inteligencia Penitenciaria, a cargo del Cuerpo de Seguridad, y fija sus fines"
 679,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,"ingreso con orden; en flagrancia, hasta 24 horas"
-680,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-681,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-682,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-683,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-684,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-685,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-686,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-687,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-688,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-689,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-690,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-691,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-692,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-693,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-694,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-694-A,sin_regla,,clasificación sin cifra; artículo con letra en el número
-695,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-696,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-697,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+680,sin_regla,,la estructura de cada centro se deja al reglamento
+681,sin_regla,,"registro de cada persona interna, con constancia de su muerte"
+682,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,siete criterios para separar a las personas privadas de libertad
+683,sin_regla,,examen médico antes del ingreso y denuncia a la Fiscalía si hay signos de tortura; no fija hora ni sanción
+684,sin_regla,,"los centros deben tener infraestructura ""necesaria"" y pueden construirse con proyectos de inversión"
+685,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"quién da la seguridad interna y perimetral, y cuándo entran las Fuerzas Armadas"
+686,sin_regla,,"uso legítimo de la fuerza en motines, fugas o peligro para la vida; los parámetros están en otra ley"
+687,sin_regla,,la dirección de cada centro la ejerce la autoridad designada
+688,sin_regla,,el Organismo Técnico ejecuta las penas y medidas no privativas de libertad
+689,sin_regla,,la entidad que ejecuta la medida pone los medios; su inobservancia se sanciona según otras normas
+690,sin_regla,,actividades ocupacionales para personas con medida cautelar o apremio
+691,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,cinco razones para el traslado de personas procesadas
+692,sin_regla,,"cuatro fases del régimen: diagnóstico, desarrollo personalizado, inclusión social y apoyo a liberados"
+693,sin_regla,,la pena se cumple en un centro autorizado por el Organismo Técnico
+694,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,tres niveles de seguridad para ubicar a las personas
+694-A,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"clasificación individual en riesgo alto, medio o bajo"
+695,sin_regla,,principio de progresividad hasta el reintegro a la sociedad
+696,sin_regla,,"tres regímenes (cerrado, semiabierto y abierto) y quién pide el cambio; los porcentajes de pena están en los Arts. 698 y 699"
+697,sin_regla,,el régimen cerrado empieza con el ingreso de la persona sentenciada
 698,formalizado,LeyesEcuador/COIP/Ejecucion.lean,semiabierto: 60 % de la pena impuesta (I-516)
 699,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"abierto: 80 % de la pena, sin fuga (I-516)"
 699.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-700,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-701,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-702,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+700,sin_regla,,"asistencia social y psicológica durante y después de la pena, y fomento del empleo"
+701,sin_regla,,"cinco ejes de tratamiento, desarrollados en el reglamento"
+702,sin_regla,,el trabajo no es castigo; contratación y cuentas bancarias quedan para el ente rector y el reglamento
 703,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,"remuneración neta repartida en 10, 35, 25 y 30 por ciento (I-530)"
-704,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-705,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-706,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+704,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,educación hasta el bachillerato obligatoria para quien no la aprobó
+705,sin_regla,,"atención de salud equivalente a la de la población general, a cargo del sistema nacional de salud"
+706,sin_regla,,promueve los vínculos familiares y sociales de la persona privada de libertad
 707,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,apoyo durante el año siguiente a la libertad
-708,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-709,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-710,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+708,sin_regla,,"plan individualizado de cumplimiento de la pena, evaluado ""periódicamente"" según el reglamento"
+709,sin_regla,,los programas se incluyen en el plan individualizado con base en el estudio criminológico
+710,sin_regla,,"programas específicos para adultas mayores, embarazadas, personas con discapacidad o enfermedades catastróficas"
 711,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,informes de progreso cada seis meses
-712,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-713,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-714,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-715,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-716,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+712,sin_regla,,"certificado por cada ciclo de programa, sin mencionar que se obtuvo en privación de libertad"
+713,sin_regla,,garantiza un régimen de visitas para mantener las relaciones familiares
+714,sin_regla,,"la persona privada de libertad entrega, y puede cambiar, una lista de visitas que no quiere recibir"
+715,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,visitas telemáticas en máxima seguridad o riesgo alto; presencial con resolución motivada
+716,sin_regla,,el centro informa las reglas de visita a internos y visitantes
 717,sin_regla,,"las visitas siguen los horarios del reglamento, la defensa entra cualquier día y no hay visitas nocturnas; las horas no están en el Código"
-718,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-719,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-720,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-721,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-722,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-723,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-724,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-725,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+718,sin_regla,,detención de quien ingresa objetos ilegales; la pena es la del Art. 275
+719,sin_regla,,finalidad del régimen disciplinario: seguridad y convivencia en los centros
+720,sin_regla,,componentes de la seguridad penitenciaria y a quién se pide apoyo en un motín; quién puede intervenir está en el Art. 685
+721,sin_regla,,define la falta disciplinaria y sus tres clases; si además parece delito se avisa a la Fiscalía
+722,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,catálogo de diez faltas leves
+723,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,catálogo de veinticinco faltas graves (I-541)
+724,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,catálogo de treinta y una faltas gravísimas (I-541)
+725,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"siete sanciones disciplinarias, enlazadas con las del Art. 725.1"
 725.1,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,sanciones por clase de falta y su duración; nueva falta en 180 días sube de clase
 725.2,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,la potestad sancionadora prescribe en treinta días hábiles
-725.3,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725.3,sin_regla,,la autoridad del centro sanciona la falta leve con informe previo del equipo de diagnóstico
 725.4,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,auto inicial en 72 horas y notificación en 24
 725.5,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,notificación de la sanción en 24 horas o cesación de la autoridad
 725.6,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,tres días para impugnar la sanción
-725.7,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725.7,sin_regla,,qué servidores ejecutan las sanciones disciplinarias
 725.8,sin_regla,,"diez actos prohibidos durante la privación de libertad (aislamiento prolongado, tortura, privación del sueño); califica cada hecho la autoridad"
 726,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-727,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-728,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+727,sin_regla,,permite cumplir afuera las penas ecuatorianas y aquí las extranjeras; los requisitos están en el Art. 729
+728,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,la repatriación no cambia la duración de la pena extranjera
 729,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,seis condiciones del traslado; al menos seis meses de pena por cumplir
 730,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,tres motivos para pedir la exoneración de la multa; diez días para la consulta sobre la reparación
-731,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-732,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-733,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+731,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"régimen especial: riesgo alto, amenaza grave y tres situaciones procesales"
+732,sin_regla,,"criterios de la clasificación especial, ""entre otros"", que el Organismo Técnico pondera con informes de inteligencia"
+733,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"máxima seguridad; sin condena, motivada, temporal y revisada"
 734,sin_regla,,coordinación del Organismo Técnico con otras instituciones en el régimen especial; facultad sin plazo ni condición

@@ -2145,6 +2145,49 @@ COIPCautelaresAudiencias.lean,287,coip,16,sí,sí,1.0,567,567,sí,se expone a da
 COIPCautelaresAudiencias.lean,290,coip,21,sí,sí,1.0,567,567,sí,se amenaza la imparcialidad o está en peligro la o el juzgador víctimas testigos peritos y otros participantes en el pro
 COIPCautelaresAudiencias.lean,297,coip,19,sí,sí,1.0,566 567,566,sí,la o el juzgador podrá ordenar a petición de parte una o más de las siguientes medidas de restricción
 COIPCautelaresAudiencias.lean,300,coip,17,sí,no,1.0,566 567,567,sí,siempre que no atenten contra los derechos de los sujetos procesales y atendiendo al principio de necesidad
+COIPCentrosDisciplina.lean,23,coip,20,sí,sí,1.0,666,666,sí,en las localidades donde exista un centro de privación de libertad habrá por lo menos un juzgado de garantías penitencia
+COIPCentrosDisciplina.lean,28,coip,26,sí,no,1.0,667.1,667.1,sí,mientras estén pendientes los recursos interpuestos en contra de una sentencia condenatoria se tendrá como pena privativ
+COIPCentrosDisciplina.lean,31,coip,11,sí,no,1.0,667.1,667.1,sí,tiene otra sentencia apremio o medida cautelar vigente por otra causa
+COIPCentrosDisciplina.lean,35,coip,8,sí,no,1.0,667.1,667.1,sí,descontándose el tiempo que previamente permaneció en encarcelamiento
+COIPCentrosDisciplina.lean,55,coip,16,sí,no,1.0,678-A 694,678-A,sí,1 centros de máxima seguridad 2 centros de media seguridad y 3 centros de mínima seguridad
+COIPCentrosDisciplina.lean,58,coip,9,sí,sí,1.0,678-A 694,694,sí,1 máxima seguridad 2 media seguridad 3 mínima seguridad
+COIPCentrosDisciplina.lean,65,coip,10,sí,no,1.0,694-A,694-A,sí,1 riesgo alto 2 riesgo medio y 3 riesgo bajo
+COIPCentrosDisciplina.lean,72,coip,36,sí,no,1.0,668 668.1 678,668,sí,las personas privadas de libertad con medida cautelar de prisión preventiva se ubicarán en centros de privación provisio
+COIPCentrosDisciplina.lean,78,coip,16,sí,no,1.0,668 668.1 678,668.1,sí,a centros de rehabilitación social para el cumplimiento de la pena impuesta por la autoridad competente
+COIPCentrosDisciplina.lean,90,coip,13,sí,no,1.0,678,678,sí,se podrá disponer su internamiento o traslado a un centro de máxima seguridad
+COIPCentrosDisciplina.lean,99,coip,15,sí,no,1.0,691,691,sí,por el padecimiento de enfermedad catastrófica que implique peligro para la vida o incapacidad permanente
+COIPCentrosDisciplina.lean,102,coip,27,sí,no,1.0,691,691,sí,por necesidad de tratamiento psiquiátrico previa evaluación técnica de un perito siempre y cuando no se pueda brindar la
+COIPCentrosDisciplina.lean,108,coip,17,sí,no,1.0,691,691,sí,la autoridad competente podrá disponer el traslado de la persona privada de libertad por las siguientes razones
+COIPCentrosDisciplina.lean,136,coip,16,sí,sí,1.0,682,682,sí,las sentenciadas a penas privativas de libertad de las que tienen medida cautelar o apremio personal
+COIPCentrosDisciplina.lean,139,coip,5,sí,sí,1.0,682,682,sí,las mujeres de los hombres
+COIPCentrosDisciplina.lean,141,coip,14,sí,sí,1.0,682,682,sí,las privadas de libertad por contravenciones de las personas privadas de libertad por delitos
+COIPCentrosDisciplina.lean,165,coip,31,sí,no,1.0,685,685,sí,en circunstancias ordinarias es competencia del cuerpo de seguridad y vigilancia penitenciaria que en circunstancias de
+COIPCentrosDisciplina.lean,169,coip,10,sí,no,1.0,685,685,sí,la seguridad externa o perimetral corresponde a la policía nacional
+COIPCentrosDisciplina.lean,171,coip,22,sí,no,1.0,685,685,sí,procederá previa justificación técnica que visibilice que las capacidades del cuerpo de seguridad y vigilancia penitenci
+COIPCentrosDisciplina.lean,189,coip,25,sí,sí,1.0,704,704,sí,los niveles de educación inicial básica y bachillerato son obligatorios para todas las personas privadas de libertad que
+COIPCentrosDisciplina.lean,199,coip,24,sí,no,1.0,715,715,sí,las visitas podrán realizarse por regla general mediante medios telemáticos o tecnológicos excepcionalmente mediante res
+COIPCentrosDisciplina.lean,210,coip,9,sí,no,1.0,715,715,sí,se garantizará la confidencialidad de conformidad con la ley
+COIPCentrosDisciplina.lean,222,coip,19,sí,no,1.0,722 723 724,722,sí,faltar de palabra a servidores del cuerpo de seguridad y vigilancia penitenciaria o del sistema nacional de rehabilitaci
+COIPCentrosDisciplina.lean,225,coip,9,sí,no,1.0,722 723 724,723,sí,subir a las terrazas de los pabellones y celdas
+COIPCentrosDisciplina.lean,227,coip,25,sí,no,1.0,722 723 724,724,sí,acceder instalar operar o facilitar el uso no autorizado de servicios redes o equipos de telecomunicaciones o conectivid
+COIPCentrosDisciplina.lean,236,coip,23,sí,no,1.0,722,722,sí,desobedecer las órdenes emitidas por los servidores públicos del organismo técnico del cuerpo de seguridad y vigilancia
+COIPCentrosDisciplina.lean,239,coip,23,sí,no,1.0,723,723,sí,desobedecer órdenes y disposiciones de la autoridad del centro que estén encuadradas en la constitución en la ley o en l
+COIPCentrosDisciplina.lean,242,coip,6,sí,no,1.0,723,723,sí,participar en peleas riñas o reyertas
+COIPCentrosDisciplina.lean,244,coip,11,sí,no,1.0,724,724,sí,lastimar o herir de cualquier forma a personas privadas de libertad
+COIPCentrosDisciplina.lean,246,coip,6,sí,sí,1.0,723,723,sí,provocar o instigar desórdenes colectivos amotinamientos
+COIPCentrosDisciplina.lean,248,coip,8,sí,no,1.0,724,724,sí,organizar y o participar en desórdenes colectivos amotinamientos
+COIPCentrosDisciplina.lean,250,coip,12,sí,no,1.0,723,723,sí,negarse a salir a revisiones y atenciones médicas previamente agendadas sin justificación
+COIPCentrosDisciplina.lean,253,coip,12,sí,no,1.0,724,724,sí,negarse a acudir a las diligencias judiciales o fiscales de manera injustificada
+COIPCentrosDisciplina.lean,255,coip,23,sí,no,1.0,723 724,723 724,sí,organizar o implementar tiendas restaurantes o similares para la venta o intercambio de bienes o servicios en el centro
+COIPCentrosDisciplina.lean,283,coip,9,sí,no,1.0,725 725.1,725,sí,restricción del número de la visita familiar y social
+COIPCentrosDisciplina.lean,285,coip,9,sí,no,1.0,725 725.1,725,sí,restricción del tiempo de la visita familiar y social
+COIPCentrosDisciplina.lean,300,coip,20,sí,sí,1.0,728,728,sí,en ningún caso se podrá modificar la duración de la pena privativa de libertad pronunciada por la autoridad judicial ext
+COIPCentrosDisciplina.lean,318,coip,5,sí,no,1.0,731,731,sí,determinada como de riesgo alto
+COIPCentrosDisciplina.lean,318,coip,16,sí,no,1.0,731,731,sí,representen una amenaza grave para la seguridad penitenciaria seguridad pública o el orden interno del centro
+COIPCentrosDisciplina.lean,321,coip,6,sí,no,1.0,731,731,sí,con auto de llamamiento a juicio
+COIPCentrosDisciplina.lean,321,coip,5,sí,sí,1.0,731,12 59 668 731,sí,medida cautelar de prisión preventiva
+COIPCentrosDisciplina.lean,326,coip,18,sí,no,1.0,733,733,sí,a centros de privación de libertad de máxima seguridad o pabellones de máxima seguridad dentro de los centros
+COIPCentrosDisciplina.lean,329,coip,24,sí,no,1.0,733,733,sí,deberá estar debidamente motivada en criterios técnicos de riesgo será excepcional se aplicará por el tiempo estrictamen
 COIPCompetenciaDenuncia.lean,23,coip,9,sí,sí,1.0,400,400,sí,lo hacen en el ejercicio de sus funciones consulares
 COIPCompetenciaDenuncia.lean,27,coip,9,sí,sí,1.0,400,400 401,sí,siempre que no hayan sido juzgados en otro estado
 COIPCompetenciaDenuncia.lean,40,coip,24,sí,sí,1.0,400,400,sí,siempre que oficialmente pongan en conocimiento del ministerio encargado de las relaciones exteriores la nómina de tal c
@@ -2769,6 +2812,36 @@ COIPPropiedadSalud.lean,217,coip,12,sí,sí,1.0,217.1,98 133 134 135 136 137 148
 COIPPropiedadSalud.lean,220,coip,25,sí,no,1.0,217.1,217.1,sí,será sancionada con pena privativa de libertad de siete a diez años e inhabilitación para el ejercicio de la profesión u
 COIPPropiedadSalud.lean,223,coip,24,sí,no,1.0,217.1,217.1,sí,si como consecuencia del consumo de estos productos se produce la muerte será sancionada con pena privativa de libertad
 COIPPropiedadSalud.lean,226,coip,18,sí,no,1.0,217.1,217.1,sí,multa de cincuenta a cien salarios básicos unificados del trabajador en general y la extinción de la misma
+COIPRecursosImpugnacion.lean,29,coip,19,sí,sí,1.0,641,641,sí,serán susceptibles de procedimiento expedito el procedimiento se desarrollará en una sola audiencia ante la o el juzgado
+COIPRecursosImpugnacion.lean,36,coip,18,sí,sí,1.0,641,641,sí,podrán llegar a una conciliación salvo el caso de violencia contra la mujer o miembros del núcleo familiar
+COIPRecursosImpugnacion.lean,47,coip,15,sí,sí,1.0,410 647,647,sí,por sí o mediante apoderada o apoderado especial ante la o el juez garantías penales
+COIPRecursosImpugnacion.lean,50,coip,25,sí,no,1.0,410 647,647,sí,cualquier persona podrá presentar una querella en el caso de delitos de acción privada contra animales que forman parte
+COIPRecursosImpugnacion.lean,60,coip,20,sí,sí,1.0,647,647,sí,no se ordenarán medidas cautelares y podrán concluir por abandono desistimiento remisión o cualquier otra forma permitid
+COIPRecursosImpugnacion.lean,70,coip,24,sí,sí,1.0,650,650,sí,no asiste de manera injustificada a la audiencia la o el juzgador de oficio declarará desierta la querella con los mismo
+COIPRecursosImpugnacion.lean,85,coip,15,sí,no,1.0,651.4,651.4,sí,cuando la persona procesada incumpla cualquiera de las condiciones impuestas o transgreda los plazos pactados
+COIPRecursosImpugnacion.lean,86,coip,7,sí,no,1.0,651.4,651.4,sí,a petición del fiscal o la víctima
+COIPRecursosImpugnacion.lean,90,coip,10,sí,no,1.0,651.4,651.4,sí,revocada la suspensión condicional esta no podrá volver a concederse
+COIPRecursosImpugnacion.lean,101,coip,34,sí,sí,1.0,652,652,sí,el recurso interpuesto por una de ellas beneficiará a las demás siempre que la decisión no se funde en motivos exclusiva
+COIPRecursosImpugnacion.lean,112,coip,14,sí,sí,1.0,5 652,652,sí,no empeorará la situación jurídica de la persona sentenciada cuando sea la única recurrente
+COIPRecursosImpugnacion.lean,128,coip,23,sí,sí,1.0,652,652,sí,dará lugar a que se declare el abandono del recurso respecto de los ausentes y continuará la audiencia con relación a lo
+COIPRecursosImpugnacion.lean,131,coip,14,sí,sí,1.0,652,652,sí,en caso de que el recurrente no fundamente el recurso se entenderá su desistimiento
+COIPRecursosImpugnacion.lean,135,coip,20,sí,sí,1.0,652,652,sí,la o el defensor público o privado no podrá desistir de los recursos sin mandato expreso de la persona procesada
+COIPRecursosImpugnacion.lean,142,coip,16,sí,sí,1.0,652,652,sí,la falta de competencia de la o el juzgador cuando no pueda subsanarse con la inhibición
+COIPRecursosImpugnacion.lean,145,coip,11,sí,sí,1.0,652,652,sí,cuando la sentencia no reúna los requisitos establecidos en este código
+COIPRecursosImpugnacion.lean,147,coip,15,sí,sí,1.0,652,652,sí,cuando exista violación de trámite siempre que conlleve una violación al derecho a la defensa
+COIPRecursosImpugnacion.lean,160,coip,21,sí,sí,1.0,652,652,sí,habrá lugar a esta declaratoria de nulidad únicamente si la causa que la provoca tiene influencia en la decisión del pro
+COIPRecursosImpugnacion.lean,186,coip,8,sí,sí,1.0,652 653,653,sí,del auto de sobreseimiento si existió acusación fiscal
+COIPRecursosImpugnacion.lean,188,coip,27,sí,sí,1.0,652 653,653,sí,de la resolución que conceda o niegue la prisión preventiva siempre que esta decisión haya sido dictada en la formulació
+COIPRecursosImpugnacion.lean,191,coip,13,sí,sí,1.0,652 653,652,sí,serán impugnables solo en los casos y formas expresamente determinados en este código
+COIPRecursosImpugnacion.lean,200,coip,31,sí,sí,1.0,638 656,656,sí,procederá contra las sentencias cuando se haya violado la ley ya por contravenir expresamente a su texto ya por haber he
+COIPRecursosImpugnacion.lean,204,coip,23,sí,sí,1.0,638 656,656,sí,no son admisibles los recursos que contengan pedidos de revisión de los hechos del caso concreto ni de nueva valoración
+COIPRecursosImpugnacion.lean,207,coip,7,sí,no,1.0,638 656,638,sí,la sentencia sólo será impugnable por apelación
+COIPRecursosImpugnacion.lean,231,coip,21,sí,sí,1.0,659,659,sí,la persona condenada por cualquier persona o por la o el mismo juzgador si aparece la persona que se creía muerta
+COIPRecursosImpugnacion.lean,234,coip,32,sí,sí,1.0,659,659,sí,en los demás casos solo podrá interponer el recurso la persona condenada y si ha fallecido podrán hacerlo su cónyuge su
+COIPRecursosImpugnacion.lean,243,coip,18,sí,sí,1.0,659 660,659,sí,cuando se haya declarado el abandono del recurso no se podrá admitir uno nuevo por las mismas causas
+COIPRecursosImpugnacion.lean,260,coip,25,sí,sí,1.0,662,662,sí,consentimiento libre y voluntario de la víctima del procesado tanto la víctima como el procesado podrán retirar este con
+COIPRecursosImpugnacion.lean,267,coip,18,sí,sí,1.0,662,662,sí,la participación del procesado no se podrá utilizar como prueba de admisión de culpabilidad en procedimientos jurídicos
+COIPRecursosImpugnacion.lean,270,coip,21,sí,sí,1.0,662,662,sí,el incumplimiento de un acuerdo no podrá ser utilizado como fundamento para una condena o para la agravación de la pena
 COIPRehabilitacionDisciplina.lean,20,coip,38,sí,no,1.0,668.2,668.2,sí,condición de embarazo puerperio o lactancia de la persona privada de libertad por un tiempo de doce meses contados desde
 COIPRehabilitacionDisciplina.lean,24,coip,16,sí,no,1.0,668.2,668.2,sí,padecimiento de enfermedad catastrófica rara o huérfana que implique peligro para su vida o incapacidad permanente
 COIPRehabilitacionDisciplina.lean,27,coip,21,sí,no,1.0,668.2,668.2,sí,necesidad de tratamiento psiquiátrico previa evaluación de un perito siempre y cuando no se pueda brindar la atención de
