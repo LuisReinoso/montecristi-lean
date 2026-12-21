@@ -292,3 +292,6 @@ import LeyesEcuador.CodigoCivil.CivilFianza
 import LeyesEcuador.Coplafip.CoplafipPlanificacion
 import LeyesEcuador.Coplafip.CoplafipTerritorio
 import LeyesEcuador.Coplafip.CoplafipInversion
+import LeyesEcuador.Coplafip.CoplafipRecursos
+import LeyesEcuador.Coplafip.CoplafipProgramacion
+import LeyesEcuador.Coplafip.CoplafipPresupuesto

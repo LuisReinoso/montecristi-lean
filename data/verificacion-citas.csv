@@ -6048,6 +6048,81 @@ CoplafipPlanificacion.lean,295,coplafip,13,sí,no,1.0,39,39,sí,que será conoci
 CoplafipPlanificacion.lean,303,coplafip,25,sí,no,1.0,40.2,40.2,sí,contendrán al menos un diagnóstico del sector la propuesta el modelo de gestión la planificación de los servicios públic
 CoplafipPlanificacion.lean,318,coplafip,27,sí,no,1.0,40.2,40.2,sí,para la actualización de los planes sectoriales del ejecutivo con incidencia en el territorio se requerirá el informe fa
 CoplafipPlanificacion.lean,329,coplafip,19,sí,no,1.0,51,51,sí,reportarán anualmente al ente rector de la planificación nacional el cumplimiento de las metas propuestas en sus respect
+CoplafipPresupuesto.lean,20,coplafip,22,sí,no,1.0,106,106,sí,en caso de reelección presidencial el presidente reelecto enviará la proforma 30 días después de proclamados los resulta
+CoplafipPresupuesto.lean,30,coplafip,28,sí,no,1.0,106,106,sí,cada entidad y organismo que no forma parte del presupuesto general del estado deberá aprobar su presupuesto hasta el úl
+CoplafipPresupuesto.lean,50,coplafip,42,sí,no,1.0,107,107,sí,regirá el presupuesto codificado al 31 de diciembre del año anterior a excepción de los gobiernos autónomos descentraliz
+CoplafipPresupuesto.lean,74,coplafip,31,sí,no,1.0,108,108,sí,todo flujo de recurso público deberá estar contemplado obligatoriamente en el presupuesto general del estado o en los pr
+CoplafipPresupuesto.lean,80,coplafip,25,sí,no,1.0,109,109,sí,serán obligatorios a partir del 1 de enero de cada año con excepción del año en el cual se posesiona el presidente de la
+CoplafipPresupuesto.lean,84,coplafip,22,sí,no,1.0,110,110,sí,el ejercicio presupuestario o año fiscal se inicia el primer día de enero y concluye el 31 de diciembre de cada año
+CoplafipPresupuesto.lean,91,coplafip,6,sí,no,1.0,111,111,sí,no podrán aprobar presupuestos que impliquen
+CoplafipPresupuesto.lean,92,coplafip,18,sí,no,1.0,111,111,sí,transferencias de recursos desde el presupuesto general del estado que no hayan estado previamente consideradas en dicho
+CoplafipPresupuesto.lean,93,coplafip,23,sí,no,1.0,111,111,sí,supuestos diferentes de los que se utilizan para la formulación del presupuesto general del estado y costos e inversione
+CoplafipPresupuesto.lean,103,coplafip,22,sí,no,1.0,112,112,sí,serán enviados con fines informativos al ente rector de las finanzas públicas en el plazo de 30 días posteriores a su ap
+CoplafipPresupuesto.lean,108,coplafip,18,sí,no,1.0,112,112,sí,las empresas públicas nacionales y la banca pública tendrán además la misma obligación respecto a la asamblea nacional
+CoplafipPresupuesto.lean,115,coplafip,23,sí,no,1.0,115 116,115,sí,ninguna entidad u organismo público podrán contraer compromisos celebrar contratos ni autorizar o contraer obligaciones
+CoplafipPresupuesto.lean,118,coplafip,17,sí,no,1.0,115 116,116,sí,en ningún caso se adquirirán compromisos para una finalidad distinta a la prevista en el respectivo presupuesto
+CoplafipPresupuesto.lean,124,coplafip,38,sí,no,1.0,116,116,sí,el compromiso subsistirá hasta que las obras se realicen los bienes se entreguen o los servicios se presten en tanto no
+CoplafipPresupuesto.lean,129,coplafip,5,sí,no,1.0,117,117,sí,deban realizarse pagos sin contraprestación
+CoplafipPresupuesto.lean,130,coplafip,22,sí,no,1.0,117,117,sí,se reciban de terceros obras bienes o servicios adquiridos por autoridad competente mediante acto administrativo válido
+CoplafipPresupuesto.lean,141,coplafip,25,sí,no,1.0,117,117,sí,que tengan una antigüedad igual o superior a cinco años podrán ser dadas de baja mediante informe favorable de la máxima
+CoplafipPresupuesto.lean,142,coplafip,24,sí,no,1.0,117,117,sí,siempre que no existan soportes que justifiquen o permitan comprobar la regularidad de su registro o cuando no se manten
+CoplafipPresupuesto.lean,157,coplafip,22,sí,no,1.0,117,117,sí,en cualquier momento se podrá incluir en la contabilidad pública a requerimiento de parte interesada cualquier obligació
+CoplafipPresupuesto.lean,158,coplafip,7,sí,no,1.0,117,117,sí,cuando esta se hubiere justificado y comprobado
+CoplafipProgramacion.lean,20,coplafip,10,sí,no,1.0,innumerado-tras-86-1,innumerado-tras-86-1,sí,será presentada hasta el 15 de abril de cada año
+CoplafipProgramacion.lean,24,coplafip,9,sí,no,1.0,87,87,sí,hasta el 30 de abril de cada ejercicio fiscal
+CoplafipProgramacion.lean,37,coplafip,12,sí,no,1.0,87,87,sí,será anual y plurianual para un periodo no menor de cuatro años
+CoplafipProgramacion.lean,51,coplafip,32,sí,no,1.0,87,87,sí,servirá como marco obligatorio para la formulación y ejecución del presupuesto general del estado y la programación pres
+CoplafipProgramacion.lean,64,coplafip,14,sí,no,1.0,87,87,sí,regirá la programación fiscal plurianual y anual aprobada y actualizada en el año anterior
+CoplafipProgramacion.lean,72,coplafip,22,sí,no,1.0,innumerado-tras-88-1,innumerado-tras-88-1,sí,se publicará anualmente dentro de los cinco días posteriores a la aprobación y o actualización de la programación fiscal
+CoplafipProgramacion.lean,77,coplafip,14,sí,no,1.0,innumerado-tras-88-1,innumerado-tras-88-1,sí,serán obligatorios para el periodo fiscal siguiente e indicativos para los siguientes tres años
+CoplafipProgramacion.lean,90,coplafip,23,sí,no,1.0,96,96,sí,emitirá lineamientos a todas las entidades del sector público excepto los gobiernos autónomos descentralizados estos lin
+CoplafipProgramacion.lean,96,coplafip,13,sí,no,1.0,97,97,sí,con base en estos límites podrán otorgar certificación y establecer compromisos financieros plurianuales
+CoplafipProgramacion.lean,101,coplafip,29,sí,no,1.0,97,97,sí,si los programas y proyectos superan el plazo de cuatro años el ente rector establecerá los límites máximos previo a la
+CoplafipProgramacion.lean,111,coplafip,24,sí,no,1.0,99,99,sí,en cumplimiento de la constitución de la república solamente las preasignaciones de dicha norma podrán recibir asignació
+CoplafipProgramacion.lean,135,coplafip,63,sí,no,1.0,99,99,sí,deberán constar como anexos los justificativos de ingresos y gastos así como las estimaciones de gasto tributario subsid
+CoplafipProgramacion.lean,145,coplafip,10,sí,no,1.0,innumerado-tras-85-1,innumerado-tras-85-1,sí,se anexará a la proforma del presupuesto general del estado
+CoplafipProgramacion.lean,150,coplafip,29,sí,no,1.0,100,100,sí,únicamente se incluirán los que hubieren sido incorporados en el plan anual de inversión pai o que hubieren obtenido la
+CoplafipProgramacion.lean,152,coplafip,27,sí,no,1.0,100,100,sí,toda planificación de gasto permanente y gasto no permanente de las entidades deberá observar el techo de gasto comunica
+CoplafipProgramacion.lean,163,coplafip,36,sí,no,1.0,102,102,sí,las proformas incluirán todos los ingresos y egresos previstos para el ejercicio fiscal en el que se vayan a ejecutar ni
+CoplafipProgramacion.lean,173,coplafip,25,sí,no,1.0,innumerado-tras-102-1,innumerado-tras-102-1,sí,no podrá ser superior al 3 del gasto total del presupuesto general del estado luego de descontar el porcentaje correspon
+CoplafipProgramacion.lean,175,coplafip,10,sí,no,1.0,innumerado-tras-102-1,innumerado-tras-102-1,sí,siempre y cuando esta asignación no afecte a sectores prioritarios
+CoplafipProgramacion.lean,192,coplafip,37,sí,no,1.0,103,103,sí,en caso de que una entidad u organismo no presente oportunamente su proforma institucional el ente rector de las finanza
+CoplafipProgramacion.lean,198,coplafip,28,sí,no,1.0,104,104,sí,prohíbase a las entidades y organismos del sector público realizar donaciones o asignaciones no reembolsables por cualqu
+CoplafipProgramacion.lean,200,coplafip,6,sí,no,1.0,104,104,sí,siempre que exista la partida presupuestaria
+CoplafipProgramacion.lean,209,coplafip,25,sí,no,1.0,105,105,sí,se incluirán en los presupuestos de éstos para lo cual se realizará la respectiva reducción en los presupuestos de las e
+CoplafipRecursos.lean,30,coplafip,38,sí,no,1.0,74,74,sí,para las modificaciones que impliquen un incremento que supere el 5 respecto de las cifras aprobadas por la asamblea nac
+CoplafipRecursos.lean,41,coplafip,6,sí,no,1.0,74,74,sí,exceptuando a los gobiernos autónomos descentralizados
+CoplafipRecursos.lean,42,coplafip,19,sí,no,1.0,74,74,sí,las leyes a las que hace referencia este numeral serán únicamente las que provengan de la iniciativa del ejecutivo
+CoplafipRecursos.lean,54,coplafip,46,sí,no,1.0,74,74,sí,cualquier decisión de autoridad u órgano colegiado que implique renuncia a ingresos contemplados en el presupuesto gener
+CoplafipRecursos.lean,61,coplafip,35,sí,no,1.0,74,74,sí,no mantengan obligaciones pendientes con el servicio de rentas internas salvo que los mismos soliciten acogerse a lo est
+CoplafipRecursos.lean,73,coplafip,13,sí,no,1.0,76,76,sí,no pierden su calidad de recursos públicos hasta el momento de ser devengados
+CoplafipRecursos.lean,77,coplafip,29,sí,no,1.0,77,77,sí,no se consideran parte del presupuesto general del estado los ingresos y egresos pertenecientes a la seguridad social la
+CoplafipRecursos.lean,89,coplafip,39,sí,no,1.0,innumerado-tras-77-1,innumerado-tras-77-1,sí,no podrán establecerse beneficios adicionales para territorios específicos que impliquen la redistribución de ingresos d
+CoplafipRecursos.lean,96,coplafip,26,sí,no,1.0,innumerado-tras-77-1,innumerado-tras-77-1,sí,perderán vigencia en forma inmediata ante la emisión de un dictamen desfavorable de parte de esta autoridad con excepció
+CoplafipRecursos.lean,121,coplafip,7,sí,no,1.0,78,78,sí,reciben de manera continua periódica y previsible
+CoplafipRecursos.lean,122,coplafip,22,sí,no,1.0,78,78,sí,los ingresos permanentes no pueden provenir de la enajenación degradación o venta de activos públicos de ningún tipo o d
+CoplafipRecursos.lean,128,coplafip,6,sí,no,1.0,79,79,sí,carácter operativo que requieren repetición permanente
+CoplafipRecursos.lean,129,coplafip,5,sí,no,1.0,79,79,sí,que no requiere repetición permanente
+CoplafipRecursos.lean,130,coplafip,13,sí,no,1.0,79,79,sí,incluyen los gastos de mantenimiento realizados exclusivamente para reponer el desgaste del capital
+CoplafipRecursos.lean,158,coplafip,21,sí,no,1.0,80,80,sí,no se consideran parte de los ingresos permanentes y no permanentes del estado central pero sí del presupuesto general d
+CoplafipRecursos.lean,159,coplafip,46,sí,no,1.0,80,80,sí,provenientes del financiamiento donaciones y cooperación no reembolsable autogestión y otras preasignaciones de ingreso
+CoplafipRecursos.lean,182,coplafip,25,sí,no,1.0,80.1,80.1,sí,el valor más alto de entre el presupuesto inicial del año en curso o el codificado del mes anterior a la elaboración de
+CoplafipRecursos.lean,186,coplafip,21,sí,no,1.0,80.1,80.1,sí,el incremento resultante no será inferior al cero punto cinco 0 5 del producto interno bruto nominal estimado para dicha
+CoplafipRecursos.lean,218,coplafip,17,sí,no,1.0,80.2,80.2,sí,las asignaciones de entidades que tengan como único fin la atención en educación inicial básica y bachillerato
+CoplafipRecursos.lean,219,coplafip,39,sí,no,1.0,80.2,80.2,sí,no se podrá incluir a entidades y organismos de educación superior ni otros organismos que no tengan como su objetivo pr
+CoplafipRecursos.lean,226,coplafip,13,sí,no,1.0,80.3,80.3,sí,las asignaciones de entidades que tengan como único fin la atención en salud
+CoplafipRecursos.lean,227,coplafip,18,sí,no,1.0,80.3,80.3,sí,no se podrá incluir entidades del sistema de salud que no formen parte del presupuesto general del estado
+CoplafipRecursos.lean,247,coplafip,32,sí,no,1.0,80.4,80.4,sí,mínimo seis por ciento 6 del producto interno bruto para la educación inicial básica y bachillerato o mínimo cuatro por
+CoplafipRecursos.lean,257,coplafip,9,sí,no,1.0,80.4,80.4,sí,conservar al menos dicho porcentaje en el año siguiente
+CoplafipRecursos.lean,258,coplafip,21,sí,no,1.0,80.4,80.4,sí,sólo podrán reducirse nominalmente si en la proforma del presupuesto general del estado presentada se prevé una caída de
+CoplafipRecursos.lean,287,coplafip,22,sí,no,1.0,90.1,90.1,sí,las empresas públicas nacionales y el banco central del ecuador podrán realizar operaciones de hedging o cobertura sobre
+CoplafipRecursos.lean,293,coplafip,20,sí,no,1.0,90.1,90.1,sí,la no ejecución de una cobertura no supondrá un perjuicio para el estado por el valor pagado para su contratación
+CoplafipRecursos.lean,297,coplafip,24,sí,no,1.0,91,91,sí,una vez descontados los costos inherentes a cada actividad y las inversiones y reinversiones necesarias para el cumplimi
+CoplafipRecursos.lean,303,coplafip,22,sí,no,1.0,innumerado-tras-91-1,innumerado-tras-91-1,sí,como superávit una vez que se encuentren cubiertos todos los costos y gastos de la empresa así como las obligaciones por
+CoplafipRecursos.lean,309,coplafip,22,sí,no,1.0,innumerado-tras-91-1,innumerado-tras-91-1,sí,los excedentes que no hayan sido invertidos o reinvertidos o que no se estime hacerlos se transferirán al presupuesto ge
+CoplafipRecursos.lean,329,coplafip,16,sí,no,1.0,innumerado-tras-91-1,innumerado-tras-91-1,sí,al ente rector de las finanzas públicas hasta el 31 de marzo del año en curso
+CoplafipRecursos.lean,338,coplafip,16,sí,no,1.0,94,94,sí,deja de percibir debido a la deducción exención entre otros mecanismos de tributos directos o indirectos
+CoplafipRecursos.lean,343,coplafip,19,sí,no,1.0,94,94,sí,para la creación de nuevos gastos tributarios se deberá contar con la proyección de la cuantificación de dichos gastos
 CoplafipTerritorio.lean,20,coplafip,25,sí,no,1.0,44,44,sí,corresponde exclusivamente a los gobiernos municipales y metropolitanos la regulación control y sanción respecto del uso
 CoplafipTerritorio.lean,27,coplafip,46,sí,no,1.0,41,41,sí,los planes de desarrollo y ordenamiento territorial regionales provinciales y parroquiales se articularán entre sí debie
 CoplafipTerritorio.lean,51,coplafip,43,sí,no,1.0,47,47,sí,se contará con el voto favorable de la mayoría absoluta de los miembros del órgano legislativo de cada gobierno autónomo

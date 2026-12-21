@@ -78,62 +78,62 @@ innumerado-tras-60-1,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Co
 71,sin_regla,,La Presidencia ejerce la rectoría de las finanzas públicas a través del ministerio; atribución orgánica
 72,sin_regla,,"Ocho objetivos del sistema de finanzas públicas, sin metas numéricas"
 73,sin_regla,,"Principios del sistema de finanzas públicas, de legalidad a transparencia"
-74,pendiente,,sin leer
+74,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,"Numerales 10, 15 y 36: tope del 5 %, dictamen fiscal y pago a deudores del SRI (I-1706)"
 75,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Delegación por escrito y responsabilidad del delegado
-76,pendiente,,sin leer
-77,pendiente,,sin leer
-innumerado-tras-77-1,pendiente,,sin leer
-78,pendiente,,sin leer
-79,pendiente,,sin leer
-80,pendiente,,sin leer
-80.1,pendiente,,sin leer
-80.2,pendiente,,sin leer
-80.3,pendiente,,sin leer
-80.4,pendiente,,sin leer
-81,pendiente,,sin leer
-82,pendiente,,sin leer
-83,pendiente,,sin leer
-84,pendiente,,sin leer
-85,pendiente,,sin leer
-innumerado-tras-85-1,pendiente,,sin leer
-86,pendiente,,sin leer
-innumerado-tras-86-1,pendiente,,sin leer
-87,pendiente,,sin leer
-88,pendiente,,sin leer
-innumerado-tras-88-1,pendiente,,sin leer
-89,pendiente,,sin leer
-90,pendiente,,sin leer
-90.1,pendiente,,sin leer
-91,pendiente,,sin leer
-innumerado-tras-91-1,pendiente,,sin leer
-92,pendiente,,sin leer
-93,pendiente,,sin leer
-94,pendiente,,sin leer
-95,pendiente,,sin leer
-96,pendiente,,sin leer
-97,pendiente,,sin leer
-98,pendiente,,sin leer
-99,pendiente,,sin leer
-100,pendiente,,sin leer
-101,pendiente,,sin leer
-102,pendiente,,sin leer
-innumerado-tras-102-1,pendiente,,sin leer
-103,pendiente,,sin leer
-104,pendiente,,sin leer
-105,pendiente,,sin leer
-105.1,pendiente,,sin leer
-106,pendiente,,sin leer
-107,pendiente,,sin leer
-108,pendiente,,sin leer
-109,pendiente,,sin leer
-110,pendiente,,sin leer
-111,pendiente,,sin leer
-112,pendiente,,sin leer
-113,pendiente,,sin leer
-114,pendiente,,sin leer
-115,pendiente,,sin leer
-116,pendiente,,sin leer
-117,pendiente,,sin leer
+76,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,El anticipo es recurso público hasta devengarse
+77,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Igual al Art. 292 de la Constitución
+innumerado-tras-77-1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Beneficios territoriales mayores al 2 % del PIB
+78,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Ingresos permanentes y no permanentes por su origen
+79,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,El mantenimiento que repone capital es egreso no permanente
+80,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Ingresos fuera de la base de las preasignaciones; remite al Art. 286 de la Constitución
+80.1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,"Base más alta e incremento mínimo de 0,5 % del PIB"
+80.2,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Qué entidades suman en educación
+80.3,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Qué entidades suman en salud
+80.4,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Pisos de 6 % y 4 % del PIB y reducción solo con caída del PIB (I-1707)
+81,derogado,,"Regla fiscal derogada por el Art. 10 de la Ley s/n, R.O.-S. 253, 24-VII-2020"
+82,sin_regla,,"Enumera los seis componentes del sistema de finanzas públicas, sin consecuencia propia"
+83,sin_regla,,Los componentes del sistema de finanzas públicas actúan coordinados
+84,sin_regla,,Contenido del componente de política y programación fiscal: analizar y alertar sobre impactos
+85,sin_regla,,"La política fiscal la dicta la Presidencia y ""propenderá"" a cumplir el Plan Nacional"
+innumerado-tras-85-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,La política de riesgos fiscales es anexo anual de la proforma
+86,sin_regla,,El ente rector participa en la programación macroeconómica; la fecha está en el innumerado siguiente
+innumerado-tras-86-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Programación macroeconómica hasta el 15 de abril
+87,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,"Hasta el 30 de abril, cuatro años o más, y a quién obliga"
+88,sin_regla,,"Siete fases de la programación fiscal en orden, sin duración ni efecto por omitir una"
+innumerado-tras-88-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Publicación en cinco días; metas obligatorias para el primer año e indicativas para tres
+89,sin_regla,,El ente rector elabora estudios fiscales para decidir políticas
+90,sin_regla,,Contenido del componente de ingresos: proyectar y optimizar la recaudación
+90.1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Quién puede contratar coberturas de precio
+91,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Aporte neto de costos e inversiones
+innumerado-tras-91-1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Excedentes transferibles y reporte hasta el 31 de marzo
+92,sin_regla,,"La determinación y el cobro de ingresos se ejecutan de forma delegada según la política fiscal, salvo ingresos propios de los GAD"
+93,sin_regla,,La recaudación se hace por entidades financieras u otros medios que fijen la ley o las normas técnicas
+94,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Gasto tributario y proyección previa a crear uno nuevo
+95,sin_regla,,Contenido del componente de presupuesto: normas y técnicas para prever ingresos y gastos
+96,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,"Lineamientos obligatorios, y referenciales para los GAD"
+97,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean LeyesEcuador/Coplafip/CoplafipInversion.lean,Límites para certificar y proyectos de más de cuatro años; techos como en el Art. 58
+98,sin_regla,,Describe la fase de formulación: proformas con catálogos y clasificadores estandarizados
+99,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Anexos de la proforma; preasignaciones igual al Art. 298 de la Constitución
+100,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Proyectos que entran en la proforma y techo de gasto
+101,sin_regla,,Las proformas siguen las normas técnicas y clasificadores del ente rector
+102,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Universalidad de la proforma; el plazo de envío lo fijan las directrices
+innumerado-tras-102-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Tope del 3 % del gasto total sin la parte de los GAD
+103,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,El ente rector elabora la proforma que no se presentó
+104,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Prohibición de donar a privados y su excepción
+105,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Transferencia de competencias que conserva el total
+105.1,sin_regla,,El Ministro de Economía responde del cumplimiento; el juicio lo rige la Ley Orgánica de la Función Legislativa
+106,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Treinta días para la proforma del reelecto (I-1708) y último día del año previo para las demás entidades
+107,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Qué codificado se prorroga según el sector
+108,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Todo flujo público está en algún presupuesto
+109,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,"Vigencia desde el 1 de enero, salvo el año de posesión"
+110,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,El año fiscal es el año calendario
+111,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Límites a los presupuestos fuera del Presupuesto General
+112,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Treinta días para enviar el presupuesto aprobado
+113,sin_regla,,Describe la fase de ejecución presupuestaria como uso óptimo de los recursos asignados
+114,sin_regla,,"El ente rector dicta las normas de ejecución, modificaciones y pago"
+115,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Sin certificación no hay compromiso
+116,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Finalidad y anulación del compromiso
+117,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Cuándo nace la obligación y baja a los cinco años (I-1709)
 118,pendiente,,sin leer
 innumerado-tras-118-1,pendiente,,sin leer
 innumerado-tras-118-2,pendiente,,sin leer
