@@ -4827,36 +4827,36 @@ ComfBancoCentral.lean,229,comf,30,sí,no,1.0,128,128,sí,las operaciones de rede
 ComfBancoCentral.lean,278,comf,14,sí,no,1.0,56,56,sí,el banco central del ecuador no proporcionará financiamiento directo ni indirecto al gobierno central
 ComfBancoCentral.lean,279,comf,19,sí,no,1.0,56,56,sí,se exceptúa de éstas prohibiciones a las operaciones contingentes necesarias para la actividad de comercio exterior del
 ComfBancoCentral.lean,281,comf,32,sí,no,1.0,56,56,sí,el banco central del ecuador no comprará valores emitidos por el estado por ninguna entidad estatal del sector público s
-ComfGobierno.lean,27,comf,21,sí,no,1.0,13,13,sí,la junta de política y regulación financiera y monetaria estará conformada por cinco miembros que ejercerán sus funcione
-ComfGobierno.lean,31,comf,9,sí,no,1.0,13,13,sí,durarán en su cargo un período de cuatro años
-ComfGobierno.lean,35,comf,9,sí,no,1.0,13,13,sí,los miembros podrán ser reelegidos por una sola vez
-ComfGobierno.lean,39,comf,42,sí,no,1.0,13,13,sí,la asamblea nacional en un término no mayor a quince días a partir de la recepción del listado de candidatos deberá pron
-ComfGobierno.lean,60,comf,25,sí,no,1.0,13,13,sí,en caso de renuncia deberán permanecer en el cargo por el plazo de un mes o hasta que sean legalmente reemplazados lo qu
-ComfGobierno.lean,72,comf,20,sí,no,1.0,13,13,sí,los nuevos miembros durarán en sus funciones el tiempo que resta para completar el período del miembro a quien reemplaza
-ComfGobierno.lean,85,comf,9,sí,no,1.0,13,13,sí,para un periodo de dos años pudiendo ser reelegidos
-ComfGobierno.lean,95,comf,22,sí,no,1.0,14,14,sí,tener experiencia profesional de por lo menos diez años en funciones de dirección o administración en el ámbito monetari
-ComfGobierno.lean,97,comf,24,sí,no,1.0,14,14,sí,hasta cuatro años de los diez exigidos de la experiencia profesional solicitada pueden acreditarse con el ejercicio de l
-ComfGobierno.lean,115,comf,14,sí,no,1.0,14,14,sí,no estar afiliado a movimiento o partido político alguno en los últimos doce meses
-ComfGobierno.lean,122,comf,23,sí,no,1.0,14,14,sí,en un porcentaje igual o mayor al 6 o un monto nominal equivalente a 25 salarios básicos unificados del capital suscrito
-ComfGobierno.lean,137,comf,11,sí,no,1.0,14,14,sí,en los veinticuatro meses anteriores a la designación miembro del directorio
-ComfGobierno.lean,144,comf,9,sí,no,1.0,14,14,sí,declaración de no adeudar más de dos pensiones alimenticias
-ComfGobierno.lean,187,comf,31,sí,no,1.0,15,15,sí,la asamblea nacional a petición del presidente de la república o a solicitud de una tercera parte de sus miembros podrá
-ComfGobierno.lean,202,comf,18,sí,no,1.0,15,15,sí,no asistir sin justificación alguna a tres sesiones consecutivas o a cinco sesiones dentro del mismo ejercicio económico
-ComfGobierno.lean,219,comf,16,sí,no,1.0,22,22,sí,el quórum requerido para la instalación de la junta es de tres de los cinco miembros
-ComfGobierno.lean,223,comf,25,sí,no,1.0,22,22,sí,las resoluciones de la junta de política y regulación financiera y monetaria se tomarán con el voto afirmativo de al men
-ComfGobierno.lean,228,comf,28,sí,no,1.0,22,22,sí,los votos de los miembros de la junta de política y regulación financiera y monetaria se expresarán en forma afirmativa
-ComfGobierno.lean,263,comf,17,sí,no,1.0,22,22,sí,cuando lo convoque su presidente de oficio o a pedido de al menos tres de sus miembros
-ComfGobierno.lean,268,comf,20,sí,no,1.0,25.1,25.1,sí,por iniciativa propia o a solicitud de tres o más de sus miembros o del gerente general del banco central
-ComfGobierno.lean,282,comf,28,sí,no,1.0,50,50,sí,el gerente general será designado por la junta de política y regulación monetaria a propuesta de su presidente para un p
-ComfGobierno.lean,292,comf,16,sí,no,1.0,50,50,sí,deberá cumplir los mismos requisitos que para miembros de la junta de política y regulación monetaria
-ComfGobierno.lean,299,comf,11,sí,no,1.0,68,68,sí,experiencia profesional de por lo menos diez años en áreas relacionadas
-ComfGobierno.lean,306,comf,8,sí,no,1.0,83,83,sí,tendrá un directorio integrado por tres miembros plenos
-ComfGobierno.lean,309,comf,14,sí,no,1.0,86,86,sí,el quórum requerido para la instalación del directorio es con la totalidad sus miembros
-ComfGobierno.lean,315,comf,9,sí,no,1.0,86,86,sí,las decisiones del directorio se tomarán por mayoría simple
-ComfGobierno.lean,334,comf,11,sí,no,1.0,88,88 374 377,sí,experiencia profesional en áreas relacionadas de por lo menos cinco años
-ComfGobierno.lean,349,comf,29,sí,no,1.0,409,409,sí,cada una de las entidades financieras privadas tendrá un directorio conformado por un número impar de miembros con un mí
-ComfGobierno.lean,359,comf,18,sí,no,1.0,409,409,sí,elegidos por un período de hasta dos años por la junta general de accionistas pudiendo ser reelegidos indefinidamente
-ComfGobierno.lean,364,comf,29,sí,no,1.0,409,409,sí,la entidad financiera privada notificará al organismo de control la designación de directores representantes legales y a
+ComfGobierno.lean,28,comf,21,sí,no,1.0,13,13,sí,la junta de política y regulación financiera y monetaria estará conformada por cinco miembros que ejercerán sus funcione
+ComfGobierno.lean,32,comf,9,sí,no,1.0,13,13,sí,durarán en su cargo un período de cuatro años
+ComfGobierno.lean,36,comf,9,sí,no,1.0,13,13,sí,los miembros podrán ser reelegidos por una sola vez
+ComfGobierno.lean,40,comf,42,sí,no,1.0,13,13,sí,la asamblea nacional en un término no mayor a quince días a partir de la recepción del listado de candidatos deberá pron
+ComfGobierno.lean,61,comf,25,sí,no,1.0,13 33,13,sí,en caso de renuncia deberán permanecer en el cargo por el plazo de un mes o hasta que sean legalmente reemplazados lo qu
+ComfGobierno.lean,82,comf,20,sí,no,1.0,13,13,sí,los nuevos miembros durarán en sus funciones el tiempo que resta para completar el período del miembro a quien reemplaza
+ComfGobierno.lean,95,comf,9,sí,no,1.0,13,13,sí,para un periodo de dos años pudiendo ser reelegidos
+ComfGobierno.lean,105,comf,22,sí,no,1.0,14,14,sí,tener experiencia profesional de por lo menos diez años en funciones de dirección o administración en el ámbito monetari
+ComfGobierno.lean,107,comf,24,sí,no,1.0,14,14,sí,hasta cuatro años de los diez exigidos de la experiencia profesional solicitada pueden acreditarse con el ejercicio de l
+ComfGobierno.lean,126,comf,14,sí,no,1.0,14,14,sí,no estar afiliado a movimiento o partido político alguno en los últimos doce meses
+ComfGobierno.lean,133,comf,23,sí,no,1.0,14,14,sí,en un porcentaje igual o mayor al 6 o un monto nominal equivalente a 25 salarios básicos unificados del capital suscrito
+ComfGobierno.lean,148,comf,11,sí,no,1.0,14,14,sí,en los veinticuatro meses anteriores a la designación miembro del directorio
+ComfGobierno.lean,155,comf,9,sí,no,1.0,14,14,sí,declaración de no adeudar más de dos pensiones alimenticias
+ComfGobierno.lean,198,comf,31,sí,no,1.0,15,15,sí,la asamblea nacional a petición del presidente de la república o a solicitud de una tercera parte de sus miembros podrá
+ComfGobierno.lean,213,comf,18,sí,no,1.0,15,15,sí,no asistir sin justificación alguna a tres sesiones consecutivas o a cinco sesiones dentro del mismo ejercicio económico
+ComfGobierno.lean,230,comf,16,sí,no,1.0,22,22,sí,el quórum requerido para la instalación de la junta es de tres de los cinco miembros
+ComfGobierno.lean,234,comf,25,sí,no,1.0,22,22,sí,las resoluciones de la junta de política y regulación financiera y monetaria se tomarán con el voto afirmativo de al men
+ComfGobierno.lean,239,comf,28,sí,no,1.0,22,22,sí,los votos de los miembros de la junta de política y regulación financiera y monetaria se expresarán en forma afirmativa
+ComfGobierno.lean,274,comf,17,sí,no,1.0,22,22,sí,cuando lo convoque su presidente de oficio o a pedido de al menos tres de sus miembros
+ComfGobierno.lean,279,comf,20,sí,no,1.0,25.1,25.1,sí,por iniciativa propia o a solicitud de tres o más de sus miembros o del gerente general del banco central
+ComfGobierno.lean,293,comf,28,sí,no,1.0,50,50,sí,el gerente general será designado por la junta de política y regulación monetaria a propuesta de su presidente para un p
+ComfGobierno.lean,303,comf,16,sí,no,1.0,50,50,sí,deberá cumplir los mismos requisitos que para miembros de la junta de política y regulación monetaria
+ComfGobierno.lean,310,comf,11,sí,no,1.0,68,68,sí,experiencia profesional de por lo menos diez años en áreas relacionadas
+ComfGobierno.lean,317,comf,8,sí,no,1.0,83,83,sí,tendrá un directorio integrado por tres miembros plenos
+ComfGobierno.lean,320,comf,14,sí,no,1.0,86,86,sí,el quórum requerido para la instalación del directorio es con la totalidad sus miembros
+ComfGobierno.lean,326,comf,9,sí,no,1.0,86,86,sí,las decisiones del directorio se tomarán por mayoría simple
+ComfGobierno.lean,345,comf,11,sí,no,1.0,88,88 374 377,sí,experiencia profesional en áreas relacionadas de por lo menos cinco años
+ComfGobierno.lean,360,comf,29,sí,no,1.0,409,409,sí,cada una de las entidades financieras privadas tendrá un directorio conformado por un número impar de miembros con un mí
+ComfGobierno.lean,370,comf,18,sí,no,1.0,409,409,sí,elegidos por un período de hasta dos años por la junta general de accionistas pudiendo ser reelegidos indefinidamente
+ComfGobierno.lean,375,comf,29,sí,no,1.0,409,409,sí,la entidad financiera privada notificará al organismo de control la designación de directores representantes legales y a
 ComfLimitesCredito.lean,40,comf,16,sí,no,1.0,211,211,sí,se exceptúan de los límites determinados en el artículo precedente de este código las siguientes operaciones
 ComfLimitesCredito.lean,50,comf,45,sí,no,1.0,210,210,sí,por una suma que exceda en conjunto el 10 del patrimonio técnico de la entidad este límite se elevará al 20 si lo que ex
 ComfLimitesCredito.lean,54,comf,16,sí,no,1.0,210,210,sí,en ningún caso la garantía adecuada podrá tener un valor inferior al valor total del exceso

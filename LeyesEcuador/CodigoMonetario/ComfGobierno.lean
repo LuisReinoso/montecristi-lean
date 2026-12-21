@@ -1,4 +1,5 @@
 import LeyesEcuador.Basico
+import LeyesEcuador.CodigoCivil.Plazos
 import LeyesEcuador.Constitucion.Asamblea
 
 /-!
@@ -59,15 +60,24 @@ example : designacionTacita 16 false = true := by decide
 
 /-- Art. 13: "En caso de renuncia, deberán permanecer en el cargo por el plazo
 de un mes o hasta que sean legalmente reemplazados, lo que ocurra primero."
-Un mes son treinta días (I-1402). -/
-def sigueTrasRenuncia (diasDesdeLaRenuncia : Nat) (reemplazado : Bool) : Bool :=
-  !reemplazado && decide (diasDesdeLaRenuncia < 30)
+El mes se cuenta de fecha a fecha, con el Art. 33 del Código Civil (I-1402). -/
+def sigueTrasRenuncia (renuncia hoy : CodigoCivil.Fecha) (reemplazado : Bool) : Bool :=
+  !reemplazado && decide (hoy.ordinal ≤ (CodigoCivil.finPlazoMeses renuncia 1).ordinal)
 
-/-- Pasado el mes, nadie sigue por haber renunciado. -/
-theorem renuncia_maximo_un_mes {d : Nat} (h : 30 ≤ d) (r : Bool) :
-    sigueTrasRenuncia d r = false := by
+/-- Pasado el día en que vence el mes, nadie sigue por haber renunciado. -/
+theorem renuncia_maximo_un_mes {r h : CodigoCivil.Fecha}
+    (v : (CodigoCivil.finPlazoMeses r 1).ordinal < h.ordinal) (b : Bool) :
+    sigueTrasRenuncia r h b = false := by
   simp only [sigueTrasRenuncia, Bool.and_eq_false_iff, decide_eq_false_iff_not]
   omega
+
+/-- Quien renuncia el 15 de enero sigue hasta el 15 de febrero: treinta y un
+días, no treinta. -/
+example : sigueTrasRenuncia ⟨2026, 1, 15⟩ ⟨2026, 2, 15⟩ false = true := by decide
+example : sigueTrasRenuncia ⟨2026, 1, 15⟩ ⟨2026, 2, 16⟩ false = false := by decide
+
+/-- Si el reemplazo llega antes, el renunciante deja el cargo. -/
+example : sigueTrasRenuncia ⟨2026, 1, 15⟩ ⟨2026, 1, 20⟩ true = false := by decide
 
 /-- Art. 13: "Los nuevos miembros durarán en sus funciones el tiempo que resta
 para completar el período del miembro a quien reemplaza." Meses de funciones
@@ -96,7 +106,8 @@ theorem dos_presidencias_por_periodo : 2 * mesesPeriodoPresidenteJunta = mesesPe
 años en funciones de dirección o administración en el ámbito monetario y/o
 financiero". "Hasta cuatro años de los diez exigidos de la experiencia
 profesional solicitada pueden acreditarse con el ejercicio de la cátedra
-universitaria en materias afines". Los años de cátedra se suman aparte
+universitaria en materias afines". `aniosCatedra` son los años de cátedra en
+que no hubo a la vez dirección o administración: un año cuenta una sola vez
 (I-1404). -/
 def experienciaJuntaSuficiente (aniosDireccion aniosCatedra : Nat) : Bool :=
   decide (10 ≤ aniosDireccion + min aniosCatedra 4)
