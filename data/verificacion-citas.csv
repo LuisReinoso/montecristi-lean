@@ -3354,6 +3354,29 @@ RemuneracionUnificada.lean,247,losep,14,sí,no,1.0,135,135,sí,no hubiesen concl
 RemuneracionUnificada.lean,259,losep,17,sí,no,1.0,135,135,sí,tendrá derecho a la pensión establecida en este título correspondiente a la del presidente de la república
 RemuneracionUnificada.lean,274,losep,17,sí,no,1.0,136,136,sí,el mismo derecho se reconocerá a favor del cónyuge o conviviente en unión de hecho legalmente reconocido
 RemuneracionUnificada.lean,275,losep,24,sí,no,1.0,136,136,sí,a falta del cónyuge o conviviente se harán acreedores a tal beneficio los hijos menores de edad o mayores de edad con di
+CivilActosReglas.lean,9,codigo-civil,13,sí,no,1.0,1465 1699 1700 1705 1712 2105,1712,sí,art 1712 la ratificación tácita es la ejecución voluntaria de la obligación contratada
+CivilActosReglas.lean,9,codigo-civil,11,sí,no,1.0,1465 1699 1700 1705 1712 2105,1712,sí,la ratificación tácita es la ejecución voluntaria de la obligación contratada
+CivilActosReglas.lean,27,codigo-civil,32,sí,no,1.0,1465,1465,sí,sólo esta tercera persona podrá demandar lo estipulado y mientras no intervenga su aceptación expresa o tácita es revoca
+CivilActosReglas.lean,46,codigo-civil,14,sí,no,1.0,1700,1700,sí,aquellos en cuyo beneficio la han establecido las leyes por sus herederos o cesionarios
+CivilActosReglas.lean,48,codigo-civil,8,sí,no,1.0,1700,1700,sí,el cónyuge cuyo consentimiento era necesario y faltó
+CivilActosReglas.lean,54,codigo-civil,46,sí,no,1.0,1701,1701,sí,si de parte del incapaz ha habido dolo para inducir al acto o contrato ni él ni sus herederos o cesionarios podrán alega
+CivilActosReglas.lean,61,codigo-civil,24,sí,no,1.0,1707,1707,sí,cuando dos o más personas han contratado con un tercero la nulidad declarada a favor de una de ellas no aprovechará a la
+CivilActosReglas.lean,70,codigo-civil,13,sí,no,1.0,1705,1705,sí,sino en cuanto probare haberse hecho más rica con ello la persona incapaz
+CivilActosReglas.lean,72,codigo-civil,5,sí,no,1.0,1705,1705,sí,subsistan y se quisiere retenerlas
+CivilActosReglas.lean,85,codigo-civil,5,sí,no,1.0,1710,1172 1264 1710 2028 2068,sí,puede ser expresa o tácita
+CivilActosReglas.lean,87,codigo-civil,19,sí,no,1.0,1711,1711,sí,deberá hacerse con las solemnidades a que por la ley está sujeto el acto o contrato que se ratifica
+CivilActosReglas.lean,90,codigo-civil,11,sí,no,1.0,1712,1712,sí,la ratificación tácita es la ejecución voluntaria de la obligación contratada
+CivilActosReglas.lean,95,codigo-civil,15,sí,no,1.0,1713 1714,1713,sí,si no emanan de la parte o partes que tienen derecho de alegar la nulidad
+CivilActosReglas.lean,96,codigo-civil,14,sí,no,1.0,1713 1714,1714,sí,no vale la ratificación expresa o tácita del que no es capaz de contratar
+CivilActosReglas.lean,101,codigo-civil,14,sí,no,1.0,1699 1700,1700,sí,podrá sanearse por el transcurso del tiempo o por la ratificación de las partes
+CivilActosReglas.lean,120,codigo-civil,27,sí,no,1.0,1834,1834,sí,el vendedor no podrá pedir cosa alguna en razón de los deterioros que haya sufrido la cosa excepto en cuanto el comprado
+CivilActosReglas.lean,127,codigo-civil,22,sí,no,1.0,2101,2101,sí,igual cantidad de cosas del mismo género y calidad sea que el precio de ellas haya bajado o subido en el intervalo
+CivilActosReglas.lean,128,codigo-civil,15,sí,no,1.0,2101,2101,sí,lo que valgan en el tiempo y lugar en que ha debido hacerse el pago
+CivilActosReglas.lean,133,codigo-civil,15,sí,no,1.0,2102,2102,sí,si se ha prestado dinero sólo se debe la suma numérica enunciada en el contrato
+CivilActosReglas.lean,138,codigo-civil,11,sí,no,1.0,2103 2105,2105,sí,con el máximo de los intereses que la ley permite estipular
+CivilActosReglas.lean,138,codigo-civil,24,sí,no,1.0,2103 2105,2105,sí,pero el mutuario de buena fe sólo estará obligado al pago con los intereses estipulados y después del término concedido
+CivilActosReglas.lean,150,codigo-civil,24,sí,no,1.0,2112,2112,sí,si se han estipulado intereses y el mutuante ha dado carta de pago por el capital sin reservar expresamente los interese
+CivilActosReglas.lean,156,codigo-civil,24,sí,no,1.0,2114,2114,sí,que exigir la cantidad prestada con los intereses respectivos de cuya proporción no podrá exceder su acción ni bajo el c
 CivilAlimentos.lean,8,codigo-civil,23,sí,no,1.0,340 342 354 358,340,sí,art 340 para que la posesión notoria del estado civil se reciba como prueba de tal estado deberá haber durado diez años
 CivilAlimentos.lean,8,codigo-civil,21,sí,no,1.0,340 342 354 358,340,sí,para que la posesión notoria del estado civil se reciba como prueba de tal estado deberá haber durado diez años continuo
 CivilAlimentos.lean,30,codigo-civil,23,sí,no,1.0,342,342,sí,se le atribuirá una edad media entre la mayor y la menor que parecieren compatibles con el desarrollo y aspecto físico d
@@ -3666,6 +3689,71 @@ CivilParticion.lean,108,codigo-civil,18,sí,no,1.0,1384,1384,sí,a la expiració
 CivilParticion.lean,115,codigo-civil,18,sí,no,1.0,1392,1392,sí,no habiendo en la sucesión lo bastante para el pago de todos los legados se rebajarán a prorrata
 CivilParticion.lean,122,codigo-civil,23,sí,no,1.0,1393,1393,sí,no podrán ser demandados ni ejecutados dentro de los ocho días siguientes al de la muerte de la persona a quien hayan su
 CivilParticion.lean,129,codigo-civil,38,sí,no,1.0,1400,1400,sí,las enajenaciones de bienes del difunto hechas por el heredero dentro de los seis meses subsiguientes a la apertura de l
+CivilPreliminar.lean,8,codigo-civil,27,sí,no,1.0,5 6 7 65,6,sí,la ley entrará en vigencia a partir de su promulgación en el registro oficial y por ende será obligatoria y se entenderá
+CivilPreliminar.lean,25,codigo-civil,19,sí,no,1.0,6,6,sí,podrá sin embargo en la misma ley designarse un plazo especial para su vigencia a partir de su promulgación
+CivilPreliminar.lean,30,codigo-civil,16,sí,no,1.0,5,5,sí,la ley no obliga sino en virtud de su promulgación por el presidente de la república
+CivilPreliminar.lean,48,codigo-civil,30,sí,no,1.0,7,7,sí,subsistirán por el tiempo que hubiere señalado la ley precedente a menos que excediere del plazo fijado por la posterior
+CivilPreliminar.lean,57,codigo-civil,27,sí,no,1.0,7,7,sí,podrá ser regida por la primera o segunda a voluntad del prescribiente pero no podrá acogerse a la segunda sino después
+CivilPreliminar.lean,95,codigo-civil,18,sí,no,1.0,7,7,sí,las solemnidades externas de los testamentos se sujetarán a la ley que regía al tiempo de su otorgamiento
+CivilPreliminar.lean,96,codigo-civil,18,sí,no,1.0,7,7,sí,se observarán las reglas que regían al tiempo de la muerte de la persona a quien se suceda
+CivilPreliminar.lean,98,codigo-civil,14,sí,no,1.0,7,7,sí,en todo contrato se entenderán incorporadas las leyes vigentes al tiempo de su celebración
+CivilPreliminar.lean,99,codigo-civil,8,sí,no,1.0,7,7,sí,la ley bajo la cual se hubiere cometido
+CivilPreliminar.lean,100,codigo-civil,20,sí,no,1.0,7,7,sí,la forma en que debe rendirse la prueba estará sujeta a la ley vigente al tiempo en que se rindiere
+CivilPreliminar.lean,115,codigo-civil,28,sí,no,1.0,9,9,sí,los actos que prohíbe la ley son nulos y de ningún valor salvo en cuanto designe expresamente otro efecto que el de nuli
+CivilPreliminar.lean,120,codigo-civil,17,sí,no,1.0,11,11,sí,con tal que sólo miren al interés individual del renunciante y que no esté prohibida su renuncia
+CivilPreliminar.lean,135,codigo-civil,9,sí,no,1.0,14,14,sí,con tal que éstos deban verificarse en el ecuador
+CivilPreliminar.lean,136,codigo-civil,9,sí,no,1.0,14,14,sí,pero sólo respecto de su cónyuge y parientes ecuatorianos
+CivilPreliminar.lean,144,codigo-civil,26,sí,no,1.0,20,20,sí,ambos sexos en las disposiciones de las leyes a menos que por la naturaleza de la disposición o el contexto se limiten m
+CivilPreliminar.lean,147,codigo-civil,16,sí,no,1.0,20,20,sí,no se aplicarán al otro sexo a menos que la ley las extienda a él expresamente
+CivilPreliminar.lean,154,codigo-civil,10,sí,no,1.0,24,24,sí,se establece la filiación y las correspondientes paternidad y maternidad
+CivilPreliminar.lean,165,codigo-civil,28,sí,no,1.0,25,25,sí,los padres tendrán todas las obligaciones de tales pero no podrán exigir ningún derecho ni siquiera el de herencia frent
+CivilPreliminar.lean,168,codigo-civil,15,sí,no,1.0,25,25,sí,cuando el padre o madre confiesan serlo o se allanan a la demanda del hijo
+CivilPreliminar.lean,180,codigo-civil,12,sí,no,1.0,32,32,sí,se permitirá probar la no existencia del hecho que legalmente se presume
+CivilPreliminar.lean,181,codigo-civil,10,sí,no,1.0,32,32,sí,a menos que la ley misma rechace expresamente esta prueba
+CivilPreliminar.lean,182,codigo-civil,8,sí,no,1.0,32,32,sí,se entiende que es inadmisible la prueba contraria
+CivilPreliminar.lean,188,codigo-civil,16,sí,no,1.0,37 39,37,sí,cuando la nueva ley contiene disposiciones que no pueden conciliarse con las de la ley anterior
+CivilPreliminar.lean,189,codigo-civil,15,sí,no,1.0,37 39,39,sí,la ley especial anterior no se deroga por la general posterior si no se expresa
+CivilPreliminar.lean,197,codigo-civil,27,sí,no,1.0,38,38,sí,la derogación tácita deja vigente en las leyes anteriores aunque versen sobre la misma materia todo aquello que no pugna
+CivilPreliminar.lean,219,codigo-civil,11,sí,no,1.0,52 53 54 58 59,53,sí,en servicio activo será el lugar en que se hallaren sirviendo
+CivilPreliminar.lean,220,codigo-civil,28,sí,no,1.0,52 53 54 58 59,58,sí,el que vive bajo patria potestad sigue el domicilio de quien la ejerce y el que se halla bajo tutela o curaduría el de s
+CivilPreliminar.lean,222,codigo-civil,8,sí,no,1.0,52 53 54 58 59,59,sí,que residan en la misma casa que ella
+CivilPreliminar.lean,223,codigo-civil,20,sí,no,1.0,52 53 54 58 59,54,sí,la mera residencia hará las veces de domicilio civil respecto de las personas que no lo tuvieren en otra parte
+CivilPreliminar.lean,225,codigo-civil,8,sí,no,1.0,52 53 54 58 59,52,sí,se entenderá que en todas ellas lo tiene
+CivilPreliminar.lean,237,codigo-civil,21,sí,no,1.0,52,52,sí,que dicen relación especial a una de dichas secciones exclusivamente sólo ésta será para tales casos el domicilio civil
+CivilPreliminar.lean,251,codigo-civil,8,sí,no,1.0,60,60,sí,desde que es separada completamente de su madre
+CivilPreliminar.lean,252,codigo-civil,6,sí,no,1.0,60,60,sí,se reputará no haber existido jamás
+CivilPreliminar.lean,252,codigo-civil,8,sí,no,1.0,60,60,sí,se presume que la criatura nace con vida
+CivilPreliminar.lean,264,codigo-civil,10,sí,no,1.0,63,63,sí,como si hubiese existido al tiempo en que le correspondieron
+CivilPreliminar.lean,265,codigo-civil,14,sí,no,1.0,63,63,sí,pasarán estos derechos a otras personas como si la criatura no hubiese jamás existido
+CivilPreliminar.lean,270,codigo-civil,19,sí,no,1.0,65,65,sí,como si dichas personas hubiesen perecido en un mismo momento y ninguna de ellas hubiese sobrevivido a las otras
+CivilPreliminar.lean,288,codigo-civil,6,sí,no,1.0,74,74,sí,si el juez lo creyere conveniente
+CivilPreliminar.lean,289,codigo-civil,12,sí,no,1.0,74,74,sí,sino por causa necesaria o de utilidad evidente declarada por el juez
+CivilPreliminar.lean,290,codigo-civil,15,sí,no,1.0,74,74,sí,la venta de cualquier parte de los bienes del desaparecido se hará en pública subasta
+CivilPreliminar.lean,296,codigo-civil,13,sí,no,1.0,78,78,sí,no estará obligado a probar que éste ha muerto verdaderamente en esa fecha
+CivilPreliminar.lean,298,codigo-civil,10,sí,no,1.0,78,78,sí,antes o después de esa fecha estará obligado a probarlo
+CivilPreliminar.lean,303,codigo-civil,6,sí,no,1.0,80,80,sí,en cualquier tiempo que se presente
+CivilPreliminar.lean,304,codigo-civil,19,sí,no,1.0,80,80,sí,no podrán pedirla sino dentro de los respectivos plazos de prescripción contados desde la fecha de la verdadera muerte
+CivilPrescripcionReglas.lean,8,codigo-civil,18,sí,no,1.0,2393 2402 2410,2393,sí,art 2393 el que quiera aprovecharse de la prescripción debe alegarla el juez no puede declararla de oficio
+CivilPrescripcionReglas.lean,8,codigo-civil,16,sí,no,1.0,2393 2402 2410,2393,sí,el que quiera aprovecharse de la prescripción debe alegarla el juez no puede declararla de oficio
+CivilPrescripcionReglas.lean,25,codigo-civil,5,sí,no,1.0,2394 2395,2394,sí,pero sólo después de cumplida
+CivilPrescripcionReglas.lean,25,codigo-civil,10,sí,no,1.0,2394 2395,2395,sí,no puede renunciar la prescripción sino el que puede enajenar
+CivilPrescripcionReglas.lean,29,codigo-civil,16,sí,no,1.0,2393,2393,sí,el que quiera aprovecharse de la prescripción debe alegarla el juez no puede declararla de oficio
+CivilPrescripcionReglas.lean,39,codigo-civil,13,sí,no,1.0,2396,2396,sí,el fiador podrá oponer al acreedor la prescripción renunciada por el principal deudor
+CivilPrescripcionReglas.lean,49,codigo-civil,13,sí,no,1.0,2393 2402 2410,2402,sí,cuando se ha perdido la posesión por haber entrado en ella otra persona
+CivilPrescripcionReglas.lean,54,codigo-civil,10,sí,no,1.0,2402,2402,sí,no surte otro efecto que el de descontarse su duración
+CivilPrescripcionReglas.lean,55,codigo-civil,18,sí,no,1.0,2402,2402,sí,hace perder todo el tiempo de la posesión anterior a menos que se haya recobrado legalmente la posesión
+CivilPrescripcionReglas.lean,71,codigo-civil,18,sí,no,1.0,2404,2404,sí,todo lo que interrumpe la prescripción respecto de una de ellas la interrumpe también respecto de las otras
+CivilPrescripcionReglas.lean,75,codigo-civil,17,sí,no,1.0,2406,2406,sí,sino en virtud de otro título inscrito ni empezará a correr sino desde la inscripción del segundo
+CivilPrescripcionReglas.lean,88,codigo-civil,18,sí,no,1.0,2407,2407,sí,para ganar la prescripción ordinaria se necesita posesión regular no interrumpida durante el tiempo que las leyes requie
+CivilPrescripcionReglas.lean,96,codigo-civil,9,sí,no,1.0,2410,2410,sí,no es necesario título alguno basta la posesión material
+CivilPrescripcionReglas.lean,99,codigo-civil,5,sí,no,1.0,2393 2402 2410,2410,sí,sin violencia clandestinidad ni interrupción
+CivilPrescripcionReglas.lean,103,codigo-civil,7,sí,no,1.0,2410,2410,sí,cabe la prescripción extraordinaria contra título inscrito
+CivilPrescripcionReglas.lean,104,codigo-civil,11,sí,no,1.0,2410,2410,sí,hará presumir mala fe y no dará lugar a la prescripción
+CivilPrescripcionReglas.lean,104,codigo-civil,5,sí,no,1.0,2410,2410,sí,en los últimos quince años
+CivilPrescripcionReglas.lean,105,codigo-civil,14,sí,no,1.0,2410,2410,sí,pruebe haber poseído sin violencia clandestinidad ni interrupción por el mismo espacio de tiempo
+CivilPrescripcionReglas.lean,126,codigo-civil,20,sí,no,1.0,2416,2416,sí,la acción hipotecaria y las demás que proceden de una obligación accesoria prescriben junto con la obligación a que acce
+CivilPrescripcionReglas.lean,131,codigo-civil,34,sí,no,1.0,2403 2418,2418,sí,se interrumpe naturalmente por el hecho de reconocer el deudor la obligación ya expresa ya tácitamente se interrumpe civ
+CivilPrescripcionReglas.lean,142,codigo-civil,17,sí,no,1.0,1532 2419,2419,sí,a menos que haya solidaridad y no se haya ésta renunciado en los términos del art 1532
 CivilSociedad.lean,9,codigo-civil,43,sí,no,1.0,468 1363 1957 1958 1972 1999 2018,1972,sí,a falta de estipulación expresa se entenderá que la división de los beneficios debe ser a prorrata de los valores que ca
 CivilSociedad.lean,29,codigo-civil,26,sí,no,1.0,1958,1958,sí,decidirá la mayoría de votos computadas según el contrato y si en éste nada se hubiere estatuido sobre ello decidirá la
 CivilSociedad.lean,31,codigo-civil,19,sí,no,1.0,1958,1958,sí,la unanimidad es necesaria para toda modificación sustancial del contrato salvo en cuanto el mismo contrato estatuya otr
@@ -3708,6 +3796,25 @@ CivilSociedadConyugal.lean,222,codigo-civil,20,sí,no,1.0,203 204,204,sí,el có
 CivilSociedadConyugal.lean,227,codigo-civil,14,sí,no,1.0,204,204,sí,esta acción rescisoria prescribirá en cuatro años contados desde la disolución de la sociedad
 CivilSociedadConyugal.lean,232,codigo-civil,25,sí,no,1.0,207,207,sí,si sólo una parte de los herederos de uno de los cónyuges renuncia las porciones de los que renuncian acrecen a la porci
 CivilSociedadConyugal.lean,241,codigo-civil,27,sí,no,1.0,210,210,sí,ninguno de los esposos podrá hacer donaciones al otro por causa de matrimonio sino hasta el valor de la cuarta parte de
+CivilSucesionReglas.lean,8,codigo-civil,17,sí,no,1.0,1015 1026 1034 1210 1213,1026,sí,art 1026 solamente hay lugar a la representación en la descendencia del difunto o de sus hermanos
+CivilSucesionReglas.lean,8,codigo-civil,15,sí,no,1.0,1015 1026 1034 1210 1213,1026,sí,solamente hay lugar a la representación en la descendencia del difunto o de sus hermanos
+CivilSucesionReglas.lean,25,codigo-civil,27,sí,no,1.0,1015,1015,sí,no podrán alegarse contra disposiciones testamentarias posteriores a los hechos que las producen aún cuando se ofreciere
+CivilSucesionReglas.lean,34,codigo-civil,12,sí,no,1.0,1016 1018,1016,sí,la indignidad no surte efecto alguno si no es declarada en juicio
+CivilSucesionReglas.lean,35,codigo-civil,12,sí,no,1.0,1016 1018,1018,sí,la acción de indignidad no tiene cabida contra terceros de buena fe
+CivilSucesionReglas.lean,61,codigo-civil,10,sí,no,1.0,1024 1026 1027,1024,sí,si éste o ésta no quisiese o no pudiese suceder
+CivilSucesionReglas.lean,62,codigo-civil,15,sí,no,1.0,1024 1026 1027,1026,sí,solamente hay lugar a la representación en la descendencia del difunto o de sus hermanos
+CivilSucesionReglas.lean,63,codigo-civil,18,sí,no,1.0,1024 1026 1027,1027,sí,se puede asimismo representar al incapaz al indigno al desheredado y al que repudió la herencia del difunto
+CivilSucesionReglas.lean,79,codigo-civil,26,sí,no,1.0,1034,1034,sí,imputarán a la porción que les corresponda abintestato lo que recibieren por testamento sin perjuicio de retener toda la
+CivilSucesionReglas.lean,95,codigo-civil,27,sí,no,1.0,1041,1041,sí,el testamento es un acto de una sola persona serán nulas todas las disposiciones contenidas en el testamento otorgado po
+CivilSucesionReglas.lean,102,codigo-civil,13,sí,no,1.0,1197 1198,1197,sí,se entenderá existir al tiempo del fallecimiento del otro cónyuge y no caducará
+CivilSucesionReglas.lean,104,codigo-civil,11,sí,no,1.0,1197 1198,1198,sí,no la adquirirá después por el hecho de caer en pobreza
+CivilSucesionReglas.lean,111,codigo-civil,30,sí,no,1.0,1202,1202,sí,más de lo que le corresponde a título de porción conyugal el sobrante se imputará a la parte de los bienes de que el dif
+CivilSucesionReglas.lean,124,codigo-civil,14,sí,no,1.0,1203,1203,sí,será responsable a prorrata de esa parte como los herederos en sus respectivas cuotas
+CivilSucesionReglas.lean,132,codigo-civil,27,sí,no,1.0,1211,1211,sí,no se tendrá por donación sino lo que quede deducido el gravamen pecuniario a que la asignación estuviere afecta ni se t
+CivilSucesionReglas.lean,138,codigo-civil,34,sí,no,1.0,1199 1208,1208,sí,se acumularán imaginariamente al acervo líquido todas las donaciones revocables o irrevocables hechas en razón de legíti
+CivilSucesionReglas.lean,141,codigo-civil,9,sí,no,1.0,1199 1208,1208,sí,las cuartas antedichas se refieren a este acervo imaginario
+CivilSucesionReglas.lean,151,codigo-civil,31,sí,no,1.0,1210,1210,sí,procediendo contra los donatarios en orden inverso al de las fechas de las donaciones esto es principiando por las más r
+CivilSucesionReglas.lean,174,codigo-civil,24,sí,no,1.0,1213,1213,sí,dicho todo o parte se agregará a la mitad legitimaria y contribuirá a formar las legítimas rigorosas de los otros y la p
 CivilTestamentos.lean,8,codigo-civil,14,sí,no,1.0,21 1043 1059 1102 1147,1059,sí,art 1059 el testamento solemne cerrado debe otorgarse ante un notario y cinco testigos
 CivilTestamentos.lean,8,codigo-civil,12,sí,no,1.0,21 1043 1059 1102 1147,1059,sí,el testamento solemne cerrado debe otorgarse ante un notario y cinco testigos
 CivilTestamentos.lean,28,codigo-civil,11,sí,no,1.0,1043,1043,sí,no son hábiles para testar 1 el menor de dieciocho años
@@ -3782,6 +3889,39 @@ CivilTutelas.lean,168,codigo-civil,5,sí,no,1.0,437,437,sí,hasta el cuarto grad
 CivilTutelas.lean,180,codigo-civil,32,sí,no,1.0,450,450,sí,toda acción del pupilo contra el tutor o curador en razón de la tutela o curaduría prescribirá en cuatro años contados d
 CivilTutelas.lean,182,codigo-civil,19,sí,no,1.0,450,450,sí,si el pupilo falleciere antes de cumplir el cuadrienio prescribirá dicha acción en el tiempo que falte para cumplirlo
 CivilTutelas.lean,199,codigo-civil,18,sí,no,1.0,21 459,459,sí,el menor adulto que careciere de tutor debe pedirlo al juez designando la persona que haya de serlo
+CivilUniones.lean,9,codigo-civil,8,sí,no,1.0,94 100 102 126,102,sí,son solemnidades esenciales para la validez del matrimonio
+CivilUniones.lean,26,codigo-civil,33,sí,no,1.0,94,94,sí,surte los mismos efectos civiles que el válido respecto del cónyuge que de buena fe y con justa causa de error lo contra
+CivilUniones.lean,32,codigo-civil,17,sí,no,1.0,94,94,sí,pero dejará de surtir efectos civiles desde que falte la buena fe por parte de ambos cónyuges
+CivilUniones.lean,44,codigo-civil,6,sí,no,1.0,95 96 98,98,sí,solamente podrá demandar el cónyuge perjudicado
+CivilUniones.lean,55,codigo-civil,17,sí,no,1.0,94 100 102 126,102,sí,la comparecencia de las partes por sí o por medio de apoderado especial ante la autoridad competente
+CivilUniones.lean,66,codigo-civil,8,sí,no,1.0,100,100,sí,siempre se requiere la presencia de dos testigos
+CivilUniones.lean,69,codigo-civil,10,sí,no,1.0,102,102,sí,y la determinación obligatoria de quien administrará la sociedad conyugal
+CivilUniones.lean,71,codigo-civil,6,sí,no,1.0,102,102,sí,la presencia de dos testigos hábiles
+CivilUniones.lean,92,codigo-civil,12,sí,no,1.0,104,104,sí,entre ecuatorianos ecuatorianos y extranjeros y entre extranjeros domiciliados en la república
+CivilUniones.lean,100,codigo-civil,8,sí,no,1.0,105,105 127,sí,por la muerte de uno de los cónyuges
+CivilUniones.lean,101,codigo-civil,13,sí,no,1.0,105,105,sí,por sentencia ejecutoriada que concede la posesión definitiva de los bienes del desaparecido
+CivilUniones.lean,113,codigo-civil,18,sí,no,1.0,105 128,128,sí,la sentencia de divorcio no surtirá efecto mientras no se inscribiere en la oficina de registro civil correspondiente
+CivilUniones.lean,121,codigo-civil,5,sí,no,1.0,126,126,sí,no podrá disolverse por divorcio
+CivilUniones.lean,131,codigo-civil,26,sí,no,1.0,127,127,sí,toda acción de divorcio se extingue por la muerte de uno de los cónyuges aún en el caso de que la demanda se hallare ya
+CivilUniones.lean,136,codigo-civil,22,sí,no,1.0,129,129,sí,cuando uno de los cónyuges fuere ecuatoriano y existieren hijos menores de edad o bajo su dependencia que residan en el
+CivilUniones.lean,145,codigo-civil,22,sí,no,1.0,132 133,133,sí,sin que se le presente certificado auténtico del nombramiento de curador especial para los objetos antedichos o sin que
+CivilUniones.lean,147,codigo-civil,18,sí,no,1.0,132 133,132,sí,aunque los hijos no tengan bienes propios de ninguna clase en poder del padre o de la madre
+CivilUniones.lean,152,codigo-civil,17,sí,no,1.0,134,134,sí,perderá el derecho de suceder como legitimario o como heredero abintestato al hijo cuyos bienes ha administrado
+CivilUniones.lean,166,codigo-civil,8,sí,no,1.0,139,139,sí,se contrae sociedad de bienes entre los cónyuges
+CivilUniones.lean,168,codigo-civil,26,sí,no,1.0,139,139,sí,se mirarán como separados de bienes siempre que en conformidad a las leyes bajo cuyo imperio se casaron no haya habido e
+CivilUniones.lean,178,codigo-civil,21,sí,no,1.0,226,226,sí,por mutuo consentimiento expresado por instrumento público o ante una jueza o un juez de la familia mujer niñez y adoles
+CivilUniones.lean,181,codigo-civil,10,sí,no,1.0,226,226,sí,expresado por escrito ante la jueza o el juez competente
+CivilUniones.lean,188,codigo-civil,12,sí,no,1.0,226 227,226,sí,por el matrimonio de uno de los convivientes con una tercera persona
+CivilUniones.lean,189,codigo-civil,8,sí,no,1.0,226 227,227,sí,la sociedad de bienes continúa como sociedad conyugal
+CivilUniones.lean,228,codigo-civil,10,sí,no,1.0,525 526 527 528,525,sí,el cónyuge separado judicialmente no puede ser curador del otro
+CivilUniones.lean,229,codigo-civil,16,sí,no,1.0,525 526 527 528,526,sí,no podrá ser tutor o curador de una persona el que le dispute su estado civil
+CivilUniones.lean,230,codigo-civil,17,sí,no,1.0,525 526 527 528,527,sí,no pueden ser solos tutores o curadores de una persona los acreedores o deudores de la misma
+CivilUniones.lean,231,codigo-civil,17,sí,no,1.0,525 526 527 528,527,sí,cónyuge y a los ascendientes y descendientes del pupilo no se aplicará la disposición de este artículo
+CivilUniones.lean,232,codigo-civil,13,sí,no,1.0,525 526 527 528,528,sí,si se prueba que el testador tenía conocimiento del crédito deuda o litis
+CivilUniones.lean,233,codigo-civil,9,sí,no,1.0,525 526 527 528,528,sí,que fueren de poca importancia en concepto del juez
+CivilUniones.lean,248,codigo-civil,14,sí,no,1.0,531,531,sí,perderán los emolumentos correspondientes al tiempo en que conociendo la incapacidad ejercieron el cargo
+CivilUniones.lean,256,codigo-civil,40,sí,no,1.0,534,534,sí,dos o más guardas de personas que no son hijos suyos tendrá derecho para pedir que se le exonere de una de ellas a fin d
+CivilUniones.lean,262,codigo-civil,16,sí,no,1.0,536,536,sí,no se admitirá como excusa el no hallar fiadores si el que la alega tiene bienes
 Guardas.lean,8,codigo-civil,24,sí,no,1.0,21 33 520 525 532 533 535 537 539 545,545,sí,el tutor o curador tendrá en general en recompensa de su trabajo la décima parte de los frutos de los bienes pupilares q
 Guardas.lean,26,codigo-civil,13,sí,no,1.0,520,520,sí,no pueden ser tutores o curadores los que no hayan cumplido dieciocho años
 Guardas.lean,32,codigo-civil,9,sí,no,1.0,520,520,sí,se aguardará que los cumpla para conferirle el cargo
