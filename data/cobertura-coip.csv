@@ -1,90 +1,90 @@
 articulo,estado,archivo,nota
-1,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-2,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-3,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-4,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+1,sin_regla,,"enuncia los fines del Código: normar el poder punitivo, tipificar, juzgar, rehabilitar y reparar"
+2,sin_regla,,"remite a los principios de la Constitución y los tratados, y destaca la tutela judicial y la debida diligencia; no fija efecto"
+3,sin_regla,,"mínima intervención: la ley penal es el último recurso; si es ""estrictamente necesaria"" lo valora el legislador o el juez"
+4,sin_regla,,dignidad de quienes intervienen y de las personas presas; prohíbe el hacinamiento sin decir desde qué ocupación lo hay
 5,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,favorabilidad (igual al Art. 76.5 de la Constitución) y prohibición de empeorar la situación
 6,formalizado,LeyesEcuador/COIP/Responsabilidad.lean LeyesEcuador/COIP/MedidasCautelares.lean,audiencia de flagrancia en 24 horas (igual al Art. 77.1 de la Constitución); presunción de minoría de edad (I-511)
 7,sin_regla,,separación de personas privadas de libertad por criterios; sin cifra ni plazo
-8,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-9,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-10,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-11,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-12,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-13,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-14,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-15,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+8,sin_regla,,"criterios para la rehabilitación: necesidades, capacidades y habilidades de la persona presa"
+9,sin_regla,,la participación en los programas del centro es voluntaria; no liga consecuencia a no participar
+10,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,sin privación de libertad en lugar no autorizado ni por disciplina administrativa
+11,sin_regla,,"catálogo de doce derechos de la víctima (acusar o no, reparación, protección, intérprete, información); los plazos y efectos están en los artículos que los desarrollan"
+12,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,sufragio hasta la condena ejecutoriada; visitas que solo se pierden por riesgo; libertad inmediata con la orden
+13,sin_regla,,"reglas de interpretación: conforme a la Constitución, literal y sin analogía; guían la lectura, no dan un resultado"
+14,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,casos en que el Código rige fuera del territorio y en naves ecuatorianas
+15,sin_regla,,rige para nacionales y extranjeros por igual; la nacionalidad no cambia ningún resultado
 16,formalizado,LeyesEcuador/COIP/Prescripcion.lean LeyesEcuador/COIP/Responsabilidad.lean,"ley más benigna; imprescriptibles en la acción y la pena, como los Arts. 80, 233 y 396 de la Constitución"
-17,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-18,sin_regla,,definición o principio de la parte general sin cifra
+17,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"solo son delito los tipos del Código, salvo niñez y adolescencia y consumidores"
+18,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"la infracción pide conducta típica, antijurídica y culpable a la vez"
 19,formalizado,LeyesEcuador/COIP/Penas.lean,delitos y contravenciones
 20,formalizado,LeyesEcuador/COIP/Penas.lean,"concurso real: suma, doble de la más grave y cuarenta años (I-503)"
 21,formalizado,LeyesEcuador/COIP/Penas.lean,concurso ideal: la pena más grave
-22,sin_regla,,definición o principio de la parte general sin cifra
-23,sin_regla,,definición o principio de la parte general sin cifra
-24,sin_regla,,definición o principio de la parte general sin cifra
-25,sin_regla,,definición o principio de la parte general sin cifra
+22,sin_regla,,describe la acción u omisión relevante y prohíbe castigar la identidad o la peligrosidad; si hay peligro o lesión lo aprecia el juez
+23,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,no impedir lo que se debe impedir equivale a causarlo; se usa en la omisión dolosa
+24,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"tres causas que excluyen la conducta, si se comprueban"
+25,sin_regla,,dice qué es un tipo penal: la descripción de los elementos de la conducta
 26,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,preterintencional: dos tercios de la pena
-27,sin_regla,,definición o principio de la parte general sin cifra
-28,sin_regla,,definición o principio de la parte general sin cifra
-28.1,sin_regla,,definición o principio de la parte general sin cifra
-29,sin_regla,,definición o principio de la parte general sin cifra
-30,sin_regla,,definición o principio de la parte general sin cifra
-30.1,sin_regla,,definición o principio de la parte general sin cifra
-30.2,sin_regla,,definición o principio de la parte general sin cifra
+27,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,la culpa solo se castiga si el tipo culposo existe
+28,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,garante es quien tiene el deber y además creó o aumentó el riesgo
+28.1,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"error de tipo invencible sin infracción; vencible, pena de la modalidad culposa si existe; agravante desconocida no cuenta"
+29,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,antijurídica si amenaza o lesiona un bien jurídico sin justa causa
+30,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,cuatro causas de justificación
+30.1,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"deber legal de policías, militares y vigilancia penitenciaria; peligro inminente solo con munición letal"
+30.2,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,deber legal de las entidades complementarias; se prueba que ya sería legítima defensa
 31,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,exceso: mínimo reducido en un tercio
-32,sin_regla,,definición o principio de la parte general sin cifra
-33,sin_regla,,definición o principio de la parte general sin cifra
-34,sin_regla,,definición o principio de la parte general sin cifra
-35,sin_regla,,definición o principio de la parte general sin cifra
+32,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,tres requisitos del estado de necesidad; el daño causado no pasa del evitado
+33,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,tres requisitos de la legítima defensa
+34,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,culpable si es imputable y conocía la ilicitud
+35,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,dos causas de inculpabilidad; se prueba que son los casos sin pena de los Arts. 35.1 y 36
 35.1,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"error de prohibición: invencible sin responsabilidad, vencible con el mínimo reducido"
 36,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,trastorno mental: medida de seguridad o mínimo reducido (I-512)
 37,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"embriaguez: sin responsabilidad, mínimo reducido, sin efecto o agravante"
 38,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,menores de dieciocho años fuera del COIP (I-511)
 39,formalizado,LeyesEcuador/COIP/Penas.lean,tentativa: uno a dos tercios; contravenciones solo consumadas (I-504)
-40,sin_regla,,definición o principio de la parte general sin cifra
-41,sin_regla,,definición o principio de la parte general sin cifra
-42,sin_regla,,definición o principio de la parte general sin cifra
+40,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"quien desiste no responde por la tentativa, pero sí por los actos ya ejecutados"
+41,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,la pena de cada partícipe se calcula con sus propias circunstancias
+42,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"modalidades de autoría; sin acto indispensable, pena de cómplice"
 43,formalizado,LeyesEcuador/COIP/Penas.lean,cómplice: un tercio a la mitad; sin complicidad culposa (I-504)
 44,formalizado,LeyesEcuador/COIP/Penas.lean,"atenuantes y agravantes: mínimo menos un tercio, máximo más un tercio (I-505)"
-45,sin_regla,,definición o principio de la parte general sin cifra
+45,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"seis atenuantes de la persona natural y cuatro de la jurídica, contadas para el Art. 44; numeral 8 sin texto"
 46,formalizado,LeyesEcuador/COIP/Penas.lean,atenuante trascendental: un tercio de la pena
 47,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,lista de agravantes; el numeral 20 inconstitucional y los 25 y 26 derogados no cuentan para el Art. 44
-48,sin_regla,,definición o principio de la parte general sin cifra
-49,sin_regla,,definición o principio de la parte general sin cifra
-50,sin_regla,,definición o principio de la parte general sin cifra
-51,sin_regla,,definición o principio de la parte general sin cifra
-52,sin_regla,,definición o principio de la parte general sin cifra
-53,sin_regla,,definición o principio de la parte general sin cifra
-54,sin_regla,,definición o principio de la parte general sin cifra
+48,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,nueve agravantes específicas que cuentan solo en delitos sexuales y contra la integridad o la libertad personal
+49,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,cuándo responde la persona jurídica y once requisitos del sistema de integridad
+50,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,la responsabilidad de la persona jurídica no depende de la suerte de la natural
+51,sin_regla,,define la pena y exige ley previa y sentencia ejecutoriada; el efecto de la ejecutoria se modela en los Arts. 56 y 72
+52,sin_regla,,"fines de la pena: prevención general, desarrollo de la persona condenada y reparación"
+53,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,ninguna pena sobre el tope legal ni sin tiempo fijo (I-535)
+54,sin_regla,,"criterios para individualizar la pena (circunstancias, víctima, participación); el peso de cada uno lo da el juez dentro del rango"
 55,formalizado,LeyesEcuador/COIP/Penas.lean LeyesEcuador/COIP/Multas.lean,acumulación hasta cuarenta años y multas hasta el doble de la máxima
-56,sin_regla,,definición o principio de la parte general sin cifra
+56,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"interdicción mientras dura la pena, salvo disponer por causa de muerte"
 57,formalizado,LeyesEcuador/COIP/Penas.lean,reincidencia: máximo más un tercio
 58,formalizado,LeyesEcuador/COIP/Penas.lean,tres clases de pena
 59,formalizado,LeyesEcuador/COIP/Penas.lean,cuarenta años; descuento de la prisión preventiva
-60,sin_regla,,definición o principio de la parte general sin cifra
+60,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"catorce penas no privativas; tres dependen del tránsito, la extranjería o la lista de delitos"
 61,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,expulsión y prohibición de retorno por diez años; quince días para resolver; matrimonio de dos años
 61.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-62,sin_regla,,definición o principio de la parte general sin cifra
+62,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,tratamiento obligatorio en delitos sexuales contra mujeres o menores de dieciocho
 63,formalizado,LeyesEcuador/COIP/Multas.lean,"servicio comunitario: 240, 180 y 120 horas; tres horas diarias y quince semanales (I-507)"
-64,sin_regla,,definición o principio de la parte general sin cifra
-65,sin_regla,,definición o principio de la parte general sin cifra
-66,sin_regla,,definición o principio de la parte general sin cifra
-67,sin_regla,,definición o principio de la parte general sin cifra
+64,sin_regla,,quien recibe la prohibición no ejerce patria potestad ni guardas por el tiempo que diga la sentencia; el artículo no fija duración
+65,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"inhabilitación por el tiempo del tipo, por el de la pena o por el doble para funcionarios"
+66,sin_regla,,"obliga a permanecer en el domicilio o lugar señalado, con las condiciones que ponga la sentencia"
+67,sin_regla,,la suspensión de la licencia dura lo que diga cada infracción de tránsito; las cifras están en los Arts. 376 a 392
 68,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,pérdida de derechos de participación desde el fin de la pena; diez a veinticinco años en corrupción
 69,formalizado,LeyesEcuador/COIP/Multas.lean,formas de pago de la multa; servicio comunitario solo con penas de hasta seis meses
 70,formalizado,LeyesEcuador/COIP/Multas.lean,tabla de multas en salarios básicos por rango de pena (I-506)
-71,sin_regla,,definición o principio de la parte general sin cifra
-72,sin_regla,,definición o principio de la parte general sin cifra
+71,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,siete penas de la persona jurídica; la disolución y la prohibición definitiva impiden volver a contratar
+72,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,siete causas de extinción de la pena; numeral 8 sin texto
 72.1,formalizado,LeyesEcuador/COIP/Prescripcion.lean,el tiempo en el Estado requirente no corre
-73,sin_regla,,definición o principio de la parte general sin cifra
+73,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,delitos sin amnistía ni indulto de la Asamblea; se cruza con el Art. 80 de la Constitución
 74,formalizado,LeyesEcuador/COIP/Ejecucion.lean,nueva solicitud de indulto tras un año más de pena y conducta ejemplar
 75,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"pena impuesta más el cincuenta por ciento, cinco años, declaración, imprescriptibles (I-508)"
-76,sin_regla,,definición o principio de la parte general sin cifra
-77,sin_regla,,definición o principio de la parte general sin cifra
-77.1,sin_regla,,definición o principio de la parte general sin cifra
-78,sin_regla,,definición o principio de la parte general sin cifra
-78.1,sin_regla,,definición o principio de la parte general sin cifra
+76,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"internamiento solo para inimputables, con informe y por tiempo fijo; al vencer sale sin orden"
+77,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,los condenados por corrupción responden con sus bienes hasta el monto de la reparación
+77.1,sin_regla,,la reparación transformadora busca un efecto correctivo; su contenido lo decide el juez según la gravedad del caso
+78,sin_regla,,"cinco formas de reparación no excluyentes (restitución, rehabilitación, indemnización, satisfacción, no repetición); el monto lo fija el juez"
+78.1,sin_regla,,"medidas de reparación que el juez ""podrá"" dar en femicidio y violencia de género; la lista no excluye otras"
 79,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,genocidio: 26 a 30 años
 80,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,etnocidio: 16 a 19 años
 81,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,exterminio: 26 a 30 años

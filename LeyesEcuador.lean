@@ -282,6 +282,8 @@ import LeyesEcuador.COIP.COIPCaucionProteccion
 import LeyesEcuador.COIP.COIPAudienciasPlazos
 import LeyesEcuador.COIP.COIPExpeditosRecursos
 import LeyesEcuador.COIP.COIPRehabilitacionDisciplina
+import LeyesEcuador.COIP.COIPParteGeneral
+import LeyesEcuador.COIP.COIPPenasMedidas
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento

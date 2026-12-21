@@ -2485,6 +2485,94 @@ COIPMercadoCulturaTrabajo.lean,104,coip,39,sí,sí,1.0,242,242,sí,no los deposi
 COIPMercadoCulturaTrabajo.lean,116,coip,39,sí,sí,1.0,243,243,sí,con multa de tres a cinco salarios básicos unificados del trabajador en general por cada empleado no afiliado siempre qu
 COIPMercadoCulturaTrabajo.lean,127,coip,24,sí,sí,1.0,244,244,sí,dentro de treinta días contados a partir del primer día de labores será sancionado con pena privativa de libertad de tre
 COIPMercadoCulturaTrabajo.lean,131,coip,27,sí,sí,1.0,244,244,sí,las penas previstas se impondrán siempre que la persona no abone el valor respectivo dentro del término de cuarenta y oc
+COIPParteGeneral.lean,22,coip,31,sí,sí,1.0,10,10,sí,se prohíbe cualquier forma de privación de libertad en instalaciones o lugares no autorizados legalmente así como toda f
+COIPParteGeneral.lean,41,coip,16,sí,sí,1.0,14,14,sí,cuando la infracción produzca efectos en el ecuador o en los lugares sometidos a su jurisdicción
+COIPParteGeneral.lean,45,coip,11,sí,sí,1.0,14,14,sí,no ha sido juzgada en el país donde se la cometió
+COIPParteGeneral.lean,48,coip,19,sí,sí,1.0,14,14,sí,cuando la infracción penal es cometida por las o los servidores públicos mientras desempeñan sus funciones o gestiones o
+COIPParteGeneral.lean,52,coip,11,sí,sí,1.0,14,14,sí,siempre que no se haya iniciado su juzgamiento en otra jurisdicción
+COIPParteGeneral.lean,55,coip,10,sí,sí,1.0,14,14,sí,cuando las infracciones constituyen graves violaciones a los derechos humanos
+COIPParteGeneral.lean,58,coip,7,sí,sí,1.0,14,14,sí,sobre la base del principio de reciprocidad
+COIPParteGeneral.lean,63,coip,7,sí,sí,1.0,14,14,sí,toda infracción cometida dentro del territorio nacional
+COIPParteGeneral.lean,65,coip,17,sí,sí,1.0,14,14,sí,las infracciones cometidas a bordo de naves o aeronaves militares o mercantes de bandera o matrícula ecuatoriana
+COIPParteGeneral.lean,91,coip,11,sí,sí,1.0,17,17,sí,se considerarán exclusivamente como infracciones penales las tipificadas en este código
+COIPParteGeneral.lean,94,coip,14,sí,no,1.0,17,17,sí,salvo en materia de niñez y adolescencia y en materia de usuarios y consumidores
+COIPParteGeneral.lean,102,coip,23,sí,sí,1.0,24,24,sí,no son penalmente relevantes los resultados dañosos o peligrosos resultantes de fuerza física irresistible movimientos r
+COIPParteGeneral.lean,114,coip,50,sí,sí,1.0,28,28,sí,se encuentra en posición de garante la persona que tiene una obligación legal o contractual de cuidado o custodia de la
+COIPParteGeneral.lean,123,coip,15,sí,sí,1.0,23 28,23,sí,no impedir un acontecimiento cuando se tiene la obligación jurídica de impedirlo equivale a ocasionarlo
+COIPParteGeneral.lean,126,coip,15,sí,sí,1.0,23 28,28,sí,deliberadamente prefiere no evitar un resultado material típico cuando se encuentra en posición de garante
+COIPParteGeneral.lean,143,coip,24,sí,no,1.0,27 28.1,28.1,sí,no existe infracción penal cuando por error o ignorancia invencibles debidamente comprobados se desconocen uno o varios
+COIPParteGeneral.lean,146,coip,20,sí,no,1.0,27 28.1,28.1,sí,si el error es vencible la infracción persiste y responde por la modalidad culposa del tipo penal si aquella existe
+COIPParteGeneral.lean,149,coip,11,sí,sí,1.0,27 28.1,27,sí,es punible cuando se encuentra tipificada como infracción en este código
+COIPParteGeneral.lean,164,coip,29,sí,no,1.0,28.1,28.1,sí,el error invencible que recae sobre una circunstancia agravante o sobre un hecho que califique la infracción impide la a
+COIPParteGeneral.lean,181,coip,10,sí,sí,1.0,32,32,sí,que el derecho protegido esté en real y actual peligro
+COIPParteGeneral.lean,185,coip,13,sí,sí,1.0,32,32,sí,que no haya otro medio practicable y menos perjudicial para defender el derecho
+COIPParteGeneral.lean,190,coip,19,sí,sí,1.0,32,32,sí,que el resultado del acto de protección no sea mayor que la lesión o daño que se quiso evitar
+COIPParteGeneral.lean,199,coip,5,sí,sí,1.0,33,30.2 33,sí,necesidad racional de la defensa
+COIPParteGeneral.lean,201,coip,13,sí,sí,1.0,33,33,sí,falta de provocación suficiente por parte de quien actúa en defensa del derecho
+COIPParteGeneral.lean,206,coip,7,sí,sí,1.0,33,33,sí,siempre y cuando concurran los siguientes requisitos
+COIPParteGeneral.lean,211,coip,12,sí,no,1.0,30.1,30.1,sí,que se realice en actos de servicio o como consecuencia del mismo
+COIPParteGeneral.lean,213,coip,31,sí,no,1.0,30.1,30.1,sí,que exista amenaza o peligro inminente de muerte o lesiones graves para sí o para terceros en los casos en los que se re
+COIPParteGeneral.lean,227,coip,9,sí,sí,1.0,30.2,30.1 30.2 32,sí,siempre y cuando se reúnan todos los siguientes requisitos
+COIPParteGeneral.lean,230,coip,14,sí,no,1.0,30.2,30.2,sí,falta de provocación suficiente por parte de quien actúa en defensa de un derecho
+COIPParteGeneral.lean,255,coip,18,sí,sí,1.0,30,30,sí,no existe infracción penal cuando la conducta típica se encuentra justificada por estado de necesidad o legítima defensa
+COIPParteGeneral.lean,258,coip,25,sí,no,1.0,30,30,sí,tampoco existe infracción penal cuando se actúa en cumplimiento de una orden legítima y expresa de autoridad competente
+COIPParteGeneral.lean,266,coip,13,sí,sí,1.0,29,29,sí,amenazar o lesionar sin justa causa un bien jurídico protegido por este código
+COIPParteGeneral.lean,277,coip,13,sí,sí,1.0,34 35,34,sí,deberá ser imputable y actuar con conocimiento de la antijuridicidad de su conducta
+COIPParteGeneral.lean,280,coip,17,sí,no,1.0,34 35,35,sí,no existe responsabilidad penal en los casos de error de prohibición invencible y trastorno mental debidamente comprobad
+COIPParteGeneral.lean,291,coip,14,sí,sí,1.0,18,18,sí,la conducta típica antijurídica y culpable cuya sanción se encuentra prevista en este código
+COIPParteGeneral.lean,304,coip,39,sí,sí,1.0,39 40,40,sí,quedará exenta de responsabilidad penal por la infracción tentada la persona que voluntariamente evita su consumación al
+COIPParteGeneral.lean,317,coip,33,sí,sí,1.0,41,41,sí,las circunstancias o condiciones que limitan o agravan la responsabilidad penal de una autora de un autor o cómplice no
+COIPParteGeneral.lean,331,coip,10,sí,sí,1.0,42,42,sí,quienes cometan la infracción de una manera directa e inmediata
+COIPParteGeneral.lean,334,coip,17,sí,sí,1.0,42,42,sí,quienes no impidan o procuren impedir que se evite su ejecución teniendo el deber jurídico de hacerlo
+COIPParteGeneral.lean,337,coip,10,sí,sí,1.0,42,42,sí,cuando se demuestre que tal acción ha determinado su comisión
+COIPParteGeneral.lean,340,coip,16,sí,sí,1.0,42,42,sí,quienes ordenen la comisión de la infracción valiéndose de otra u otras personas imputables o no
+COIPParteGeneral.lean,343,coip,20,sí,sí,1.0,42,42,sí,obliguen a un tercero a cometer la infracción aunque no pueda calificarse como irresistible la fuerza empleada con dicho
+COIPParteGeneral.lean,346,coip,10,sí,sí,1.0,42,42,sí,quienes ejerzan un poder de mando en la organización delictiva
+COIPParteGeneral.lean,349,coip,11,sí,sí,1.0,42,42,sí,algún acto sin el cual no habría podido perpetrarse la infracción
+COIPPenasMedidas.lean,22,coip,23,sí,sí,1.0,12,12,sí,la persona privada de libertad por medidas cautelares personales tiene derecho al sufragio se suspenderá para aquellas p
+COIPPenasMedidas.lean,26,coip,23,sí,sí,1.0,12,12,sí,salvo en aquellos casos en que el contacto represente un riesgo para la persona privada de libertad o para la o el visit
+COIPPenasMedidas.lean,31,coip,34,sí,sí,1.0,12,12,sí,cuando cumpla la condena reciba amnistía o indulto o se revoque la medida cautelar será liberada inmediatamente siendo n
+COIPPenasMedidas.lean,46,coip,15,sí,sí,1.0,45,45,sí,cometer infracciones penales contra la propiedad sin violencia bajo la influencia de circunstancias económicas apremiant
+COIPPenasMedidas.lean,49,coip,10,sí,sí,1.0,45,45,sí,actuar la persona infractora por temor intenso o bajo violencia
+COIPPenasMedidas.lean,51,coip,27,sí,sí,1.0,45,45,sí,intentar en forma voluntaria anular o disminuir las consecuencias de la infracción o brindar auxilio y ayuda inmediatos
+COIPPenasMedidas.lean,54,coip,12,sí,sí,1.0,45,45,sí,reparar de forma voluntaria el daño o indemnizar integralmente a la víctima
+COIPPenasMedidas.lean,57,coip,18,sí,sí,1.0,45,45,sí,presentarse en forma voluntaria a las autoridades de justicia pudiendo haber eludido su acción por fuga u ocultamiento
+COIPPenasMedidas.lean,60,coip,11,sí,sí,1.0,45,45,sí,colaborar eficazmente con las autoridades en la investigación de la infracción
+COIPPenasMedidas.lean,64,coip,9,sí,no,1.0,45,45,sí,siempre que no haya conocido formalmente sobre su inicio
+COIPPenasMedidas.lean,66,coip,11,sí,no,1.0,45,45,sí,colaborar con la investigación aportando elementos y pruebas nuevas y decisivas
+COIPPenasMedidas.lean,69,coip,16,sí,no,1.0,45,45,sí,reparar integralmente los daños producidos por la comisión del delito antes de la etapa de juicio
+COIPPenasMedidas.lean,72,coip,23,sí,no,1.0,45,45,sí,haber implementado antes de la comisión del delito sistemas de integridad normas programas y o políticas de cumplimiento
+COIPPenasMedidas.lean,77,coip,10,sí,no,1.0,45,45,sí,circunstancias atenuantes de la responsabilidad penal de las personas jurídicas
+COIPPenasMedidas.lean,114,coip,29,sí,sí,1.0,48,48,sí,para las infracciones contra la integridad sexual y reproductiva la integridad y la libertad personal además de las prev
+COIPPenasMedidas.lean,121,coip,12,sí,sí,1.0,48,48,sí,conocer a la víctima con anterioridad a la comisión de la infracción
+COIPPenasMedidas.lean,141,coip,17,sí,sí,1.0,49 50,49,sí,de derecho privado son penalmente responsables por los delitos cometidos para beneficio propio o de sus asociados
+COIPPenasMedidas.lean,145,coip,40,sí,sí,1.0,49 50,49,sí,no hay lugar a la determinación de la responsabilidad penal de la persona jurídica cuando el delito se comete por cualqu
+COIPPenasMedidas.lean,149,coip,26,sí,sí,1.0,49 50,50,sí,porque dichas personas han fallecido o eludido la acción de la justicia porque se extinga la responsabilidad penal de la
+COIPPenasMedidas.lean,180,coip,6,sí,no,1.0,45 49,49,sí,deberán incorporar los siguientes requisitos mínimos
+COIPPenasMedidas.lean,202,coip,15,sí,sí,1.0,71,71,sí,no habrá lugar a ninguna modalidad de recontratación o de reactivación de la persona jurídica
+COIPPenasMedidas.lean,205,coip,9,sí,sí,1.0,71,71 267,sí,clausura temporal o definitiva de sus locales o establecimientos
+COIPPenasMedidas.lean,207,coip,15,sí,sí,1.0,71,71,sí,prohibición de contratar con el estado temporal o definitivamente según la gravedad de la infracción
+COIPPenasMedidas.lean,217,coip,31,sí,sí,1.0,53,53,sí,no se impondrán penas más severas que las determinadas en los tipos penales de este código el tiempo de duración de la p
+COIPPenasMedidas.lean,238,coip,17,sí,sí,1.0,56,56,sí,la sentencia condenatoria lleva consigo la interdicción de la persona privada de libertad mientras dure la pena
+COIPPenasMedidas.lean,241,coip,17,sí,sí,1.0,56,56,sí,de la capacidad de disponer de sus bienes a no ser por sucesión por causa de muerte
+COIPPenasMedidas.lean,289,coip,50,sí,no,1.0,60,60,sí,inhabilitación para contratar con el estado que se aplicará en sentencias condenatorias ejecutoriadas por delitos de pec
+COIPPenasMedidas.lean,300,coip,13,sí,sí,1.0,60,60,sí,pérdida de puntos en la licencia de conducir en las infracciones de tránsito
+COIPPenasMedidas.lean,302,coip,11,sí,sí,1.0,60,60 61,sí,expulsión y prohibición de retorno al territorio ecuatoriano para personas extranjeras
+COIPPenasMedidas.lean,305,coip,12,sí,sí,1.0,60,60,sí,la o el juzgador podrá imponer una o más de estas sanciones
+COIPPenasMedidas.lean,314,coip,12,sí,no,1.0,62,62,sí,en el que la víctima sea una mujer niña niño o adolescente
+COIPPenasMedidas.lean,331,coip,8,sí,sí,1.0,65,65 68,sí,por el tiempo determinado en cada tipo penal
+COIPPenasMedidas.lean,334,coip,39,sí,no,1.0,65,65,sí,por el mismo tiempo de la pena privativa de libertad una vez cumplida esta siempre que el ejercicio de dicha profesión o
+COIPPenasMedidas.lean,338,coip,17,sí,no,1.0,65,65,sí,en el caso de funcionarios públicos la inhabilidad corresponderá al duplo de la pena privativa de libertad
+COIPPenasMedidas.lean,366,coip,26,sí,sí,1.0,73,73,sí,no concederá por delitos cometidos contra la administración pública ni por genocidio tortura desaparición forzada de per
+COIPPenasMedidas.lean,378,coip,21,sí,sí,1.0,73 80,73,sí,la asamblea nacional podrá conceder amnistías por delitos políticos e indultos por motivos humanitarios conforme con la
+COIPPenasMedidas.lean,411,coip,10,sí,sí,1.0,72,72,sí,la pena se extingue por cualquiera de las siguientes causas
+COIPPenasMedidas.lean,413,coip,10,sí,sí,1.0,72,72,sí,cumplimiento integral de la pena en cualquiera de sus formas
+COIPPenasMedidas.lean,415,coip,6,sí,sí,1.0,72,72,sí,recurso de revisión cuando sea favorable
+COIPPenasMedidas.lean,432,coip,9,sí,sí,1.0,76,76,sí,se aplica a la persona inimputable por trastorno mental
+COIPPenasMedidas.lean,433,coip,12,sí,sí,1.0,76,76,sí,previo informe psiquiátrico psicológico y social que acredite su necesidad y duración
+COIPPenasMedidas.lean,437,coip,22,sí,no,1.0,76,76,sí,una vez culminado el tiempo de duración de la medida de internamiento la persona deberá salir inmediatamente sin requeri
+COIPPenasMedidas.lean,449,coip,16,sí,no,1.0,77 78,77,sí,responderán con sus bienes hasta el monto de la reparación integral del estado y la sociedad
+COIPPenasMedidas.lean,453,coip,5,sí,no,1.0,77 78,77,sí,relacionados con actos de corrupción
 COIPPropiedad.lean,20,coip,25,sí,no,1.0,185,185,sí,será sancionada con pena privativa de libertad de tres a cinco años y multa de veinte a veinticuatro salarios básicos un
 COIPPropiedad.lean,23,coip,33,sí,no,1.0,185,185,sí,la sanción será de cinco a siete años de privación de libertad y multa de veinticuatro a cuarenta salarios básicos unifi
 COIPPropiedad.lean,27,coip,25,sí,no,1.0,185,185,sí,la sanción será de siete a diez años de privación de libertad y multa de cuarenta a ochenta salarios básicos unificados
