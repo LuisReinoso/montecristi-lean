@@ -323,3 +323,17 @@ import LeyesEcuador.CodigoCivil.CivilAperturaSucesion
 import LeyesEcuador.CodigoCivil.CivilHipoteca
 import LeyesEcuador.CodigoCivil.CivilTransaccion
 import LeyesEcuador.CodigoCivil.CivilPrelacion
+import LeyesEcuador.Coplafip.CoplafipPlanificacion
+import LeyesEcuador.Coplafip.CoplafipTerritorio
+import LeyesEcuador.Coplafip.CoplafipInversion
+import LeyesEcuador.Coplafip.CoplafipRecursos
+import LeyesEcuador.Coplafip.CoplafipProgramacion
+import LeyesEcuador.Coplafip.CoplafipPresupuesto
+import LeyesEcuador.Coplafip.CoplafipModificaciones
+import LeyesEcuador.Coplafip.CoplafipDeuda
+import LeyesEcuador.Coplafip.CoplafipComiteDeuda
+import LeyesEcuador.Coplafip.CoplafipTesoreria
+import LeyesEcuador.Coplafip.CoplafipReglaDeuda
+import LeyesEcuador.Coplafip.CoplafipReglaGasto
+import LeyesEcuador.Coplafip.CoplafipMetas
+import LeyesEcuador.Coplafip.CoplafipCorrectivas

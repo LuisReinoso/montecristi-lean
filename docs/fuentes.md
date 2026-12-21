@@ -710,6 +710,23 @@ Segundo Suplemento del R.O. 306, 22-X-2010.
 Se bajó el 21 de diciembre de 2026 y se guarda como `coplafip-lexis-2025.pdf`. Las citas se
 comparan con esta copia. No se encontró una reforma posterior al 13-X-2025.
 
+El ledger tiene 234 filas: los Arts. 1 a 180, diez artículos con punto (36.1 a 105.1) y 44
+innumerados, treinta de ellos tras el Art. 177. Coincide con los encabezados del PDF. Las 308 citas
+del código se buscaron también en la copia de Ediciones Legales, y las dos ediciones dicen lo mismo;
+las diferencias son tildes y letras mal reconocidas en esa copia.
+
+Los textos sobre el Banco Central en el innumerado tras el Art. 8 y en los Arts. 90.1, 123 (numeral
+7) y 139 vienen de la Ley Orgánica de Integridad Pública (R.O.-S. 68, 26-VI-2025). La Corte
+Constitucional declaró inconstitucional esa ley por la forma (R.O. Constitucional 96, 3-X-2025), y
+otra ley los volvió a agregar (R.O.-6S. 142, 13-X-2025). El código usa el texto de esta última.
+
+La Ley s/n, R.O.-2S. 195, 23-XI-2022, manda reformar el inciso cuarto del Art. 118 sobre un texto que
+ese inciso no contiene, según la nota de Lexis. No afecta a las citas.
+
+Las disposiciones generales y transitorias no tienen fila en el ledger. Las reglas que cambian un
+artículo sí están en el código: las Transitorias Vigésima Sexta (camino de reducción de la deuda) y
+Vigésima Séptima (inicio del fondo de estabilización).
+
 ## Ley Orgánica de las Personas con Discapacidad
 
 Ley s/n, R.O.-4S. 73, 3-VII-2025, con la fe de erratas del R.O.-4S. 85, 21-VII-2025 (Arts. 82 y
