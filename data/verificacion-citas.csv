@@ -4425,6 +4425,29 @@ ConsumidorServiciosPublicos.lean,208,lodc,31,sí,no,1.0,40,40,sí,queda prohibid
 ConsumidorServiciosPublicos.lean,216,lodc,16,sí,no,1.0,39 40,40,sí,podrá ser emitida por un valor equivalente al promedio mensual de los 6 períodos inmediatamente anteriores
 ConsumidorServiciosPublicos.lean,231,lodc,27,sí,no,1.0,91,91,sí,bajo ningún concepto podrán aplicar mecanismos de redondeo de tarifas la facturación se hará por el tiempo real de uso e
 ConsumidorServiciosPublicos.lean,256,lodc,31,sí,no,1.0,93,93,sí,cuando fuere procedente el cobro de intereses por mora en el pago atrasado de facturas y planillas de servicios el consu
+CompaniasAccionesDeResponsabilidad.lean,19,ley-companias,12,sí,no,1.0,272,272,sí,siempre que no se opusiere a ello ningún accionista de la compañía
+CompaniasAccionesDeResponsabilidad.lean,23,ley-companias,25,sí,no,1.0,272,272,sí,el acuerdo de promover la acción de transigir o de acudir a la mediación de un centro especializado implica la destituci
+CompaniasAccionesDeResponsabilidad.lean,36,ley-companias,23,sí,no,1.0,272,272,sí,no la presentare dentro del plazo de un mes contado desde la fecha en que la junta general acordó ejercer la acción corr
+CompaniasAccionesDeResponsabilidad.lean,37,ley-companias,20,sí,no,1.0,272,272,sí,cuando se fundamente en la infracción del deber de lealtad sin necesidad de someter la decisión de la junta general
+CompaniasAccionesDeResponsabilidad.lean,48,ley-companias,28,sí,no,1.0,272.1,272.1,sí,si el administrador de la compañía no entablare la acción solicitada en el plazo de un mes cualquier accionista podrá en
+CompaniasAccionesDeResponsabilidad.lean,50,ley-companias,10,sí,no,1.0,272.1,272.1,sí,aún después que éste hubiere dejado de ostentar tal calidad
+CompaniasAccionesDeResponsabilidad.lean,56,ley-companias,15,sí,no,1.0,272.2,272.2,sí,prescribirán a los cinco años a contar desde el día en que hubiera podido ejercerse
+CompaniasAccionesDeResponsabilidad.lean,68,ley-companias,26,sí,no,1.0,272.8,272.8,sí,la compañía quedará obligada frente a terceros de buena fe por todos los actos o contratos ejecutados o celebrados por u
+CompaniasAccionesDeResponsabilidad.lean,69,ley-companias,24,sí,no,1.0,272.8,272.8,sí,demuestra que el tercero conocía que el acto o contrato no fue celebrado por un administrador legalmente designado o no
+CompaniasAccionesDeResponsabilidad.lean,74,ley-companias,28,sí,no,1.0,272.8,272.8,sí,si el administrador de la compañía no hubiere entablado la acción en el plazo de un mes contado a partir de la recepción
+CompaniasAccionesDeResponsabilidad.lean,76,ley-companias,6,sí,no,1.0,272.8,272.8,sí,o cuando correspondiere mediante laudo arbitral
+CompaniasAccionesDeResponsabilidad.lean,81,ley-companias,21,sí,no,1.0,249 272.9,249 249.2 272.9,sí,sin una justificación razonable con el propósito de perseguir un fin ilegítimo o de forma abusiva maliciosa temeraria o
+CompaniasAccionesDeResponsabilidad.lean,82,ley-companias,13,sí,no,1.0,249 272.9,249 249.2 272.9,sí,una multa que podrá ascender hasta el 5 del patrimonio de la compañía
+CompaniasAccionesDeResponsabilidad.lean,92,ley-companias,11,sí,no,1.0,272.10,272.10,sí,el demandante contará con quince días para efectuar el pago correspondiente
+CompaniasAccionesDeResponsabilidad.lean,93,ley-companias,17,sí,no,1.0,272.10,272.10,sí,podrá deducir las sumas pagadas de las utilidades o cualquier otra suma que le debiere al accionista
+CompaniasAccionesDeResponsabilidad.lean,111,ley-companias,20,sí,no,1.0,272.11,272.11,sí,la contratación de una póliza en beneficio de los accionistas requerirá de la aprobación de la totalidad del capital soc
+CompaniasAccionesDeResponsabilidad.lean,113,ley-companias,16,sí,no,1.0,272.11,272.11,sí,se requerirá la misma aprobación prevista en el literal h del artículo 261 de esta ley
+CompaniasAccionesDeResponsabilidad.lean,131,ley-companias,20,sí,no,1.0,272.12,272.12,sí,se deducirá porcentualmente del valor reembolsado el monto que corresponda a la pretensión en la que no hubiere resultad
+CompaniasAccionesDeResponsabilidad.lean,133,ley-companias,7,sí,no,1.0,272.12,272.12,sí,de manera dolosa o de mala fe
+CompaniasAccionesDeResponsabilidad.lean,160,ley-companias,15,sí,no,1.0,272.14,272.14,sí,cualquier compañía cuyos valores no estén inscritos en el catastro público de mercado de valores
+CompaniasAccionesDeResponsabilidad.lean,161,ley-companias,9,sí,no,1.0,272.14,272.14 460,sí,operaciones financieras de mercado de valores o de seguros
+CompaniasAccionesDeResponsabilidad.lean,161,ley-companias,9,sí,no,1.0,272.14,272.14,sí,si el administrador hubiere infringido el deber de lealtad
+CompaniasAccionesDeResponsabilidad.lean,168,ley-companias,11,sí,no,1.0,272.14,272.14,sí,alternativamente podrá pactarse un límite cuantitativo respecto de la misma responsabilidad
 CompaniasAccionesYCapital.lean,29,ley-companias,18,sí,no,1.0,170,170,sí,será nula toda preferencia que tienda al pago de intereses o dividendos fijos a excepción de dividendos acumulativos
 CompaniasAccionesYCapital.lean,44,ley-companias,33,sí,no,1.0,170.3,170.3,sí,el contrato social solamente podrá conceder derecho de voto a las acciones preferidas en los casos de cambio de objeto s
 CompaniasAccionesYCapital.lean,55,ley-companias,31,sí,no,1.0,170.3,170.3,sí,en los casos en que las acciones preferidas no confieran derecho a voto las mismas no se computarán para el cálculo del
@@ -4482,6 +4505,21 @@ CompaniasAdministracionYControl.lean,151,ley-companias,38,sí,no,1.0,449,449,sí
 CompaniasAdministracionYControl.lean,174,ley-companias,8,sí,no,1.0,449,449,sí,hasta el treinta de septiembre de cada año
 CompaniasAdministracionYControl.lean,175,ley-companias,35,sí,no,1.0,449,449,sí,las compañías que hubieren pagado por lo menos el cincuenta por ciento de la contribución podrán solicitar al superinten
 CompaniasAdministracionYControl.lean,189,ley-companias,29,sí,no,1.0,457,457,sí,las multas previstas en esta ley podrán imponerse hasta por un monto de doce salarios básicos unificados del trabajador
+CompaniasAuditoriaYBeneficioColectivo.lean,26,ley-companias,14,sí,no,1.0,325 457,325,sí,en caso de persistir el incumplimiento la superintendencia ordenará la intervención de la compañía
+CompaniasAuditoriaYBeneficioColectivo.lean,31,ley-companias,18,sí,no,1.0,326,326,sí,hubiese prestado servicios diferentes a los de auditoría externa a la compañía auditada en el año inmediatamente anterio
+CompaniasAuditoriaYBeneficioColectivo.lean,32,ley-companias,12,sí,no,1.0,326,326,sí,por más de cinco años consecutivos respecto del mismo sujeto de auditoría
+CompaniasAuditoriaYBeneficioColectivo.lean,42,ley-companias,23,sí,no,1.0,326,326,sí,el auditor externo no podrá dentro del año siguiente a la terminación de su contrato prestar ningún otro servicio a la c
+CompaniasAuditoriaYBeneficioColectivo.lean,61,ley-companias,18,sí,no,1.0,328,261 328,sí,el cónyuge conviviente legalmente reconocido o cualquier pariente dentro del cuarto grado de consanguinidad o segundo de
+CompaniasAuditoriaYBeneficioColectivo.lean,63,ley-companias,8,sí,no,1.0,328,261 innumerado-tras-317-48 328,sí,el cincuenta y uno por ciento o más
+CompaniasAuditoriaYBeneficioColectivo.lean,64,ley-companias,8,sí,no,1.0,328,328,sí,durante los siguientes cinco años de su desvinculación
+CompaniasAuditoriaYBeneficioColectivo.lean,82,ley-companias,13,sí,no,1.0,innumerado-tras-329-3,innumerado-tras-329-3,sí,será necesaria una aprobación que represente las dos terceras partes del capital social
+CompaniasAuditoriaYBeneficioColectivo.lean,86,ley-companias,13,sí,no,1.0,innumerado-tras-329-22,innumerado-tras-329-22,sí,las dos terceras partes del capital social que hubiere concurrido a la reunión
+CompaniasAuditoriaYBeneficioColectivo.lean,98,ley-companias,17,sí,no,1.0,innumerado-tras-329-23,innumerado-tras-329-23,sí,dentro del lapso de seis meses en caso de incumplimiento de este plazo podrá ser declarada disuelta
+CompaniasAuditoriaYBeneficioColectivo.lean,106,ley-companias,11,sí,no,1.0,innumerado-tras-329-5,innumerado-tras-329-5,sí,por cinco ejercicios económicos consecutivos la generación de un impacto positivo
+CompaniasAuditoriaYBeneficioColectivo.lean,114,ley-companias,18,sí,no,1.0,innumerado-tras-329-5,innumerado-tras-329-5,sí,una reducción del 50 en el pago de contribuciones societarias a la superintendencia de compañías valores y seguros
+CompaniasAuditoriaYBeneficioColectivo.lean,122,ley-companias,19,sí,no,1.0,innumerado-tras-329-5,innumerado-tras-329-5,sí,tendrán prioridad en procesos de contratación pública cuando exista una paridad de precios con la oferta de otros partic
+CompaniasAuditoriaYBeneficioColectivo.lean,129,ley-companias,15,sí,no,1.0,innumerado-tras-329-18,innumerado-tras-329-18,sí,por lo menos ocho días antes por la junta general que lo conocerá y aprobará
+CompaniasAuditoriaYBeneficioColectivo.lean,133,ley-companias,18,sí,no,1.0,innumerado-tras-329-19,innumerado-tras-329-19,sí,en el transcurso de 15 días contado a partir de su conocimiento y aprobación por la junta general
 CompaniasColectivaYComandita.lean,24,ley-companias,34,sí,no,1.0,39,39,sí,dentro del término de quince días contados a partir de la fecha de celebración de la escritura pública por los socios qu
 CompaniasColectivaYComandita.lean,31,ley-companias,21,sí,no,1.0,39,39,sí,en cuyo caso las expensas de la publicación así como todos los gastos y costas serán de cuenta de los administradores
 CompaniasColectivaYComandita.lean,42,ley-companias,66,sí,no,1.0,44,44,sí,a falta de disposición especial en el contrato se entiende que todos los socios tienen la facultad de administrar la com
@@ -4541,6 +4579,56 @@ CompaniasConstitucionDeAnonima.lean,209,ley-companias,15,sí,no,1.0,173,173,sí,
 CompaniasConstitucionDeAnonima.lean,210,ley-companias,20,sí,no,1.0,173,173,sí,dentro de los ciento ochenta días siguientes a la inscripción en el registro mercantil de la escritura de constitución d
 CompaniasConstitucionDeAnonima.lean,219,ley-companias,24,sí,no,1.0,174,174,sí,si el pago se hiciera a plazos se pagará por lo menos la cuarta parte del valor de la acción al momento de suscribirla
 CompaniasConstitucionDeAnonima.lean,240,ley-companias,45,sí,no,1.0,203,203,sí,cuyo valor en conjunto no exceda del diez por ciento de los beneficios netos según balance y por un tiempo determinado n
+CompaniasDeberesDelAdministrador.lean,22,ley-companias,33,sí,no,1.0,253,253,sí,se necesitará autorización de la junta general para enajenar o hipotecar los bienes sociales salvo el caso en que ello c
+CompaniasDeberesDelAdministrador.lean,39,ley-companias,20,sí,no,1.0,258,258,sí,no pueden ser administradores de la compañía sus banqueros arrendatarios constructores o suministradores de materiales p
+CompaniasDeberesDelAdministrador.lean,40,ley-companias,8,sí,no,1.0,258,258,sí,la capacidad necesaria para el ejercicio del comercio
+CompaniasDeberesDelAdministrador.lean,46,ley-companias,29,sí,no,1.0,260,260,sí,si el poder tiene carácter de general con respecto a dichos actos o para la designación de factores será necesaria la au
+CompaniasDeberesDelAdministrador.lean,51,ley-companias,12,sí,no,1.0,260,260,sí,en las que medie dolo mala fe o violación de sus deberes
+CompaniasDeberesDelAdministrador.lean,52,ley-companias,19,sí,no,1.0,260,260,sí,estarán exentos de responsabilidad aquellos administradores que no hubieren participado en la acción de la que surgiere
+CompaniasDeberesDelAdministrador.lean,53,ley-companias,7,sí,no,1.0,260,260,sí,mientras no actúen estarán exentos de responsabilidad
+CompaniasDeberesDelAdministrador.lean,71,ley-companias,8,sí,no,1.0,256,256,sí,de la existencia real de los dividendos declarados
+CompaniasDeberesDelAdministrador.lean,71,ley-companias,19,sí,no,1.0,256,256,sí,la responsabilidad establecida en los cuatro primeros numerales que preceden se limita a los administradores en sus resp
+CompaniasDeberesDelAdministrador.lean,82,ley-companias,33,sí,no,1.0,264,264,sí,estando exentos de culpa hubieren hecho constar su inconformidad en el plazo de diez días a contarse de la fecha en que
+CompaniasDeberesDelAdministrador.lean,99,ley-companias,11,sí,no,1.0,265,265,sí,la responsabilidad de los administradores frente a la compañía quedará extinguida
+CompaniasDeberesDelAdministrador.lean,100,ley-companias,10,sí,no,1.0,265,265,sí,se lo hubiere aprobado en virtud de datos no verídicos
+CompaniasDeberesDelAdministrador.lean,101,ley-companias,8,sí,no,1.0,265,265,sí,a menos que tales acuerdos fueren notoriamente ilegales
+CompaniasDeberesDelAdministrador.lean,102,ley-companias,12,sí,no,1.0,265,265,sí,constancia de su oposición conforme a lo indicado en el artículo anterior
+CompaniasDeberesDelAdministrador.lean,141,ley-companias,19,sí,no,1.0,261,261,sí,con el cónyuge conviviente legalmente reconocido o cualquier pariente dentro del cuarto grado de consanguinidad o segund
+CompaniasDeberesDelAdministrador.lean,143,ley-companias,18,sí,no,1.0,261,261 innumerado-tras-317-48 328,sí,de manera individual o conjunta fueren propietarios del cincuenta y uno por ciento o más de las participaciones
+CompaniasDeberesDelAdministrador.lean,168,ley-companias,16,sí,no,1.0,261,261,sí,requerirá el voto favorable del 75 de los accionistas concurrentes a la reunión habilitados para votar
+CompaniasDeberesDelAdministrador.lean,169,ley-companias,20,sí,no,1.0,261,261 262.3 262.5,sí,los accionistas que no tuvieren prohibición de votar constituirán el cien por ciento del capital habilitado para tomar l
+CompaniasDeberesDelAdministrador.lean,174,ley-companias,26,sí,no,1.0,261,261,sí,las entregas de dinero hechas por los administradores a favor de las sociedades anónimas que administren a título de mut
+CompaniasDeberesDelAdministrador.lean,176,ley-companias,16,sí,no,1.0,261,261,sí,siempre que se pacten en condiciones normales de mercado y sin beneficios especiales para el administrador
+CompaniasDeberesDelAdministrador.lean,195,ley-companias,20,sí,no,1.0,261,261,sí,celebradas en ejecución del objeto social de la compañía siempre y cuando hubieren sido efectuadas en condiciones normal
+CompaniasDeberesDelAdministrador.lean,196,ley-companias,8,sí,no,1.0,261,261,sí,que reporten ventajas o beneficios a la compañía
+CompaniasDeberesDelAdministrador.lean,220,ley-companias,32,sí,no,1.0,261.1,261.1,sí,la enajenación o gravamen del 10 o más de los activos sociales de las compañías que cotizan sus acciones en bolsa en fav
+CompaniasDeberesDelAdministrador.lean,225,ley-companias,18,sí,no,1.0,261.1,261.1,sí,por lo menos quince días antes de la fecha de reunión de la junta general que deba conocerlo
+CompaniasDeberesDelAdministrador.lean,232,ley-companias,15,sí,no,1.0,261.2,261.2,sí,la acción rescisoria de dichas operaciones prescribirá en cuatro años a partir de su aprobación
+CompaniasDeberesDelAdministrador.lean,237,ley-companias,29,sí,no,1.0,262.1,262.1,sí,incluso cuando haya cesado en él y hasta por un año contado a partir de su desvinculación salvo en los casos en que la l
+CompaniasDeberesDelAdministrador.lean,246,ley-companias,25,sí,no,1.0,262.3,262.3,sí,con el voto favorable del 75 de los accionistas concurrentes a la reunión que carezcan de un interés directo o indirecto
+CompaniasDeberesDelAdministrador.lean,247,ley-companias,23,sí,no,1.0,262.3,262.3,sí,no quepa esperar daño para la sociedad o el que se esperare sea compensado por los beneficios que prevén obtenerse de la
+CompaniasDeberesDelAdministrador.lean,253,ley-companias,33,sí,no,1.0,262.3,262.3,sí,quedarán excluidas del deber de no competencia las oportunidades de negocio que previamente hubieren sido rechazadas por
+CompaniasDeberesDelAdministrador.lean,271,ley-companias,27,sí,no,1.0,262.5 262.6,262.5,sí,mediante acuerdo expreso y separado de la junta general de accionistas con el voto favorable del 75 de los accionistas c
+CompaniasDeberesDelAdministrador.lean,273,ley-companias,9,sí,no,1.0,262.5 262.6,261 262.3 262.5,sí,los accionistas directa o indirectamente relacionados con el administrador
+CompaniasDeberesDelAdministrador.lean,273,ley-companias,33,sí,no,1.0,262.5 262.6,262.6,sí,para efectos de calcular esta mayoría deberán restarse los votos correspondientes a los accionistas que tengan algún int
+CompaniasDeberesDelAdministrador.lean,293,ley-companias,36,sí,no,1.0,262.6,262.6,sí,el administrador quedará exento de responsabilidad si obtiene la autorización de la junta general con los votos del 75 d
+CompaniasDeberesDelAdministrador.lean,310,ley-companias,27,sí,no,1.0,262.8,262.8,sí,luego de efectuada la operación la mayoría del pasivo de una de las entidades esté conformado por obligaciones con la ot
+CompaniasDeberesDelAdministrador.lean,315,ley-companias,10,sí,no,1.0,262.8,262.8,sí,dentro del giro ordinario de los negocios de la sociedad
+CompaniasDeberesDelAdministrador.lean,316,ley-companias,21,sí,no,1.0,262.8,262.8,sí,no pongan en riesgo la capacidad de la sociedad para cumplir de manera oportuna con el pago corriente de sus obligacione
+CompaniasDeberesDelAdministrador.lean,326,ley-companias,21,sí,no,1.0,263,263,sí,o retardaren dicha entrega por más de cinco días desde que fueron notificados por escrito por el nuevo administrador o l
+CompaniasDeberesDelAdministrador.lean,328,ley-companias,9,sí,no,1.0,263,249 249.2 263 272.9 288 356 357,sí,hasta doce salarios básicos unificados del trabajador en general
+CompaniasDeberesDelAdministrador.lean,335,ley-companias,14,sí,no,1.0,131 263,131 263,sí,en el mes de febrero del siguiente ejercicio económico al que corresponda dicha información
+CompaniasDeberesDelAdministrador.lean,336,ley-companias,22,sí,no,1.0,131 263,263,sí,suspender la distribución de dividendos beneficios utilidades rendimientos o similares de los derechos representativos d
+CompaniasDeberesDelAdministrador.lean,346,ley-companias,36,sí,no,1.0,267,267,sí,la oposición de uno de ellos impedirá la consumación de los actos o contratos proyectados por el otro si los administrad
+CompaniasDeberesDelAdministrador.lean,363,ley-companias,27,sí,no,1.0,133 269,269,sí,dentro de los quince días siguientes a la entrega de la renuncia la junta general de accionistas o el órgano que corresp
+CompaniasDeberesDelAdministrador.lean,368,ley-companias,17,sí,no,1.0,269,269 innumerado-tras-317-45,sí,la renuncia surtirá efectos a partir de la fecha de su inscripción siempre que existan otros administradores
+CompaniasDeberesDelAdministrador.lean,369,ley-companias,26,sí,no,1.0,269,269,sí,hasta ser legalmente reemplazado a menos que hubieren transcurrido treinta días desde aquel en que se efectuó la inscrip
+CompaniasDeberesDelAdministrador.lean,377,ley-companias,28,sí,no,1.0,259,259,sí,el administrador continuará en el desempeño de sus funciones aún cuando hubiere concluido el plazo para el que fue desig
+CompaniasDeberesDelAdministrador.lean,382,ley-companias,18,sí,no,1.0,269,269 innumerado-tras-317-44,sí,no podrá tardar por más de 30 días desde que se acordó la referida separación remoción o reemplazo
+CompaniasDeberesDelAdministrador.lean,383,ley-companias,13,sí,no,1.0,269,269,sí,una multa de hasta tres salarios básicos unificados por cada mes de retardo
+CompaniasDeberesDelAdministrador.lean,391,ley-companias,13,sí,no,1.0,271.2,271.2,sí,se requerirá una aprobación de la mayoría de la minoría de los accionistas
+CompaniasDeberesDelAdministrador.lean,392,ley-companias,19,sí,no,1.0,271.2,271.2,sí,una aprobación de la minoría de los accionistas que represente el 15 de los accionistas minoritarios presentes o represe
+CompaniasDeberesDelAdministrador.lean,414,ley-companias,14,sí,no,1.0,271.3,271.3,sí,siempre y cuando representen el 5 o más del capital social de las mismas
 CompaniasDisolucionYLiquidacion.lean,25,ley-companias,32,sí,no,1.0,359,359,sí,las sociedades se disuelven a de pleno derecho b por voluntad de los socios o accionistas c por decisión de la superinte
 CompaniasDisolucionYLiquidacion.lean,50,ley-companias,43,sí,no,1.0,360,360,sí,que en las compañías de responsabilidad limitada el número de socios excediere de quince y que transcurrido el plazo de
 CompaniasDisolucionYLiquidacion.lean,58,ley-companias,71,sí,no,1.0,360,360,sí,son causales de disolución de pleno derecho de las compañías las siguientes 1 el vencimiento del plazo de duración fijad
@@ -4564,6 +4652,67 @@ CompaniasDisolucionYLiquidacion.lean,236,ley-companias,57,sí,no,1.0,410,410,sí
 CompaniasDisolucionYLiquidacion.lean,249,ley-companias,35,sí,no,1.0,414.1,414.1,sí,cualquiera que haya sido la causa de disolución la compañía puede reactivarse hasta antes de que se cancele su inscripci
 CompaniasDisolucionYLiquidacion.lean,261,ley-companias,33,sí,no,1.0,420 421,420,sí,la responsabilidad de los socios o de sus sucesores en derecho en las compañías prescribirá a los cinco años contados de
 CompaniasDisolucionYLiquidacion.lean,264,ley-companias,21,sí,no,1.0,420 421,421,sí,la prescripción de que trata el artículo anterior no tiene lugar en el caso de que la compañía termine por quiebra
+CompaniasEscisionEIntervencion.lean,18,ley-companias,6,sí,no,1.0,345.1,345.1,sí,escisión total escisión parcial o segregación
+CompaniasEscisionEIntervencion.lean,25,ley-companias,16,sí,no,1.0,345.2,345.2,sí,la extinción de una sociedad con división de todo su patrimonio en dos o más partes
+CompaniasEscisionEIntervencion.lean,36,ley-companias,9,sí,no,1.0,345.3 345.4,345.3,sí,reduciendo ésta el capital social en la cuantía necesaria
+CompaniasEscisionEIntervencion.lean,37,ley-companias,14,sí,no,1.0,345.3 345.4,345.4,sí,recibiendo a cambio la sociedad segregada acciones participaciones o cuotas de las sociedades beneficiarias
+CompaniasEscisionEIntervencion.lean,50,ley-companias,24,sí,no,1.0,345.1,345.1,sí,en la misma proporción que tengan en aquélla salvo que por unanimidad del capital social de la compañía escindente se ap
+CompaniasEscisionEIntervencion.lean,60,ley-companias,9,sí,no,1.0,345.7,345.7,sí,será necesario el consentimiento individual de todos los afectados
+CompaniasEscisionEIntervencion.lean,66,ley-companias,22,sí,no,1.0,345.6,345.6,sí,entre todas las compañías beneficiarias de manera proporcional al activo atribuido a cada una de ellas en las bases de l
+CompaniasEscisionEIntervencion.lean,72,ley-companias,21,sí,no,1.0,351,351,sí,la responsabilidad de las compañías beneficiarias se limitará a los activos netos que les hubieren correspondido en el a
+CompaniasEscisionEIntervencion.lean,83,ley-companias,7,sí,no,1.0,345.6 351,345.6,sí,solidariamente de él todas las sociedades beneficiarias
+CompaniasEscisionEIntervencion.lean,89,ley-companias,45,sí,no,1.0,innumerado-tras-352-9,innumerado-tras-352-9,sí,cortado al día anterior a la fecha de celebración de la correspondiente junta general o asamblea salvo en el caso de la
+CompaniasEscisionEIntervencion.lean,103,ley-companias,15,sí,no,1.0,innumerado-tras-352-2,innumerado-tras-352-2,sí,responderá solidariamente por las obligaciones contraídas hasta esa fecha por la sucursal de compañía extranjera
+CompaniasEscisionEIntervencion.lean,104,ley-companias,17,sí,no,1.0,innumerado-tras-352-2,innumerado-tras-352-2,sí,el capital de la sociedad resultante de la transformación será igual al capital asignado a la sucursal
+CompaniasEscisionEIntervencion.lean,110,ley-companias,15,sí,no,1.0,innumerado-tras-352-5,innumerado-tras-352-5,sí,podrán participar en fusiones transfronterizas las sociedades anónimas en comandita por acciones y responsabilidad limit
+CompaniasEscisionEIntervencion.lean,133,ley-companias,5,sí,no,1.0,325 354 432,111 354,sí,solamente en los siguientes casos
+CompaniasEscisionEIntervencion.lean,134,ley-companias,9,sí,no,1.0,325 354 432,354,sí,pudieren generar perjuicios para los socios accionistas o terceros
+CompaniasEscisionEIntervencion.lean,134,ley-companias,20,sí,no,1.0,325 354 432,354,sí,siempre que hubiere motivos para temer que con su renuencia la compañía trate de encubrir una situación económica o fina
+CompaniasEscisionEIntervencion.lean,136,ley-companias,9,sí,no,1.0,325 354 432,354,sí,que sean privativas de las instituciones del sistema financiero
+CompaniasEscisionEIntervencion.lean,147,ley-companias,25,sí,no,1.0,353,353,sí,carecerán de validez para la compañía intervenida pero el o los representantes legales administradores o personeros que
+CompaniasEscisionEIntervencion.lean,156,ley-companias,9,sí,no,1.0,356,249 249.2 263 272.9 288 356 357,sí,hasta doce salarios básicos unificados del trabajador en general
+CompaniasEscisionEIntervencion.lean,162,ley-companias,18,sí,no,1.0,263 357,357,sí,retardaren dicha entrega por más de cinco días desde que fueron notificadas por escrito por el interventor designado
+CompaniasExtranjerasYGrupos.lean,27,ley-companias,16,sí,no,1.0,416,416,sí,si el representante fuere un ciudadano extranjero deberá tener en el ecuador la calidad de residente
+CompaniasExtranjerasYGrupos.lean,30,ley-companias,12,sí,no,1.0,415,415,sí,tener permanentemente en el ecuador cuando menos un representante con amplias facultades
+CompaniasExtranjerasYGrupos.lean,30,ley-companias,14,sí,no,1.0,415,415,sí,no podrá ser menor al fijado por el superintendente de compañías valores y seguros
+CompaniasExtranjerasYGrupos.lean,40,ley-companias,23,sí,no,1.0,419,419,sí,hasta ser legalmente reemplazado a menos que hubieren transcurrido treinta días desde aquel en que se efectuó la anotaci
+CompaniasExtranjerasYGrupos.lean,41,ley-companias,13,sí,no,1.0,419,419,sí,el apoderado renunciante continuará en ejercicio de sus funciones hasta ser legalmente reemplazado
+CompaniasExtranjerasYGrupos.lean,51,ley-companias,21,sí,no,1.0,419C 419D,419C,sí,sólo podrá realizarse si el estado a cuyo territorio se traslada permite el mantenimiento de la personalidad jurídica de
+CompaniasExtranjerasYGrupos.lean,52,ley-companias,14,sí,no,1.0,419C 419D,419C,sí,las sociedades intervenidas en liquidación ni aquellas que se encuentren en concurso de acreedores
+CompaniasExtranjerasYGrupos.lean,52,ley-companias,17,sí,no,1.0,419C 419D,419D,sí,una mayoría que represente al menos el 75 del capital social de la sociedad que pretende emigrar
+CompaniasExtranjerasYGrupos.lean,53,ley-companias,12,sí,no,1.0,419C 419D,419D,sí,la aprobación del balance final de operaciones con el pasivo completamente saneado
+CompaniasExtranjerasYGrupos.lean,80,ley-companias,20,sí,no,1.0,429.3,429.3,sí,se presumirá que una compañía es subordinada de otra cuando se encuentre en uno o más de los siguientes casos
+CompaniasExtranjerasYGrupos.lean,80,ley-companias,24,sí,no,1.0,429.3,429.3,sí,cuando más del cincuenta por ciento 50 del capital pertenezca a la matriz directamente o por intermedio o con el concurs
+CompaniasExtranjerasYGrupos.lean,81,ley-companias,11,sí,no,1.0,429.3,429.3,sí,solamente se computarán a las acciones que otorguen derecho de voto
+CompaniasExtranjerasYGrupos.lean,101,ley-companias,45,sí,no,1.0,429.4,429.4,sí,las compañías subordinadas no podrán adquirir por ninguna vía ni directa ni indirectamente acciones con derecho de voto
+CompaniasExtranjerasYGrupos.lean,110,ley-companias,18,sí,no,1.0,429.8,429.8,sí,hubiera sido producida por actuaciones realizadas por la compañía matriz o sus controlantes en virtud de la subordinació
+CompaniasExtranjerasYGrupos.lean,111,ley-companias,14,sí,no,1.0,429.8,429.8,sí,responderán en forma subsidiaria por los créditos insolutos de la compañía declarada en quiebra
+CompaniasExtranjerasYGrupos.lean,112,ley-companias,10,sí,no,1.0,429.8,429.8,sí,que la correspondiente quiebra fue ocasionada por una causa distinta
+CompaniasExtranjerasYGrupos.lean,120,ley-companias,14,sí,no,1.0,429.9,429.9,sí,dentro de los treinta días siguientes a la configuración de la situación de control
+CompaniasExtranjerasYGrupos.lean,121,ley-companias,6,sí,no,1.0,429.9,429.9,sí,podrá declarar la situación de vinculación
+CompaniasExtranjerasYGrupos.lean,130,ley-companias,13,sí,no,1.0,429.14,429.14,sí,cuando la compañía matriz fuera titular de todas las acciones o participaciones sociales
+CompaniasExtranjerasYGrupos.lean,131,ley-companias,20,sí,no,1.0,429.14,429.14,sí,voto favorable del 75 de los socios o accionistas de la compañía matriz concurrentes a la reunión habilitados para votar
+CompaniasExtranjerasYGrupos.lean,132,ley-companias,12,sí,no,1.0,429.14,261 262.3 262.5 429.14,sí,constituirán el cien por ciento del capital habilitado para tomar la decisión
+CompaniasExtranjerasYGrupos.lean,140,ley-companias,26,sí,no,1.0,429.15,429.15,sí,siempre que la sociedad matriz fuera titular de todas las acciones o participaciones sociales en que se divida el capita
+CompaniasFiscalizacionYBalances.lean,32,ley-companias,9,sí,no,1.0,261 275,275,sí,salvo los accionistas y tenedores de las partes beneficiarias
+CompaniasFiscalizacionYBalances.lean,32,ley-companias,26,sí,no,1.0,261 275,275,sí,los cónyuges de los administradores y quienes estén con respecto a los administradores o directores dentro del cuarto gr
+CompaniasFiscalizacionYBalances.lean,34,ley-companias,10,sí,no,1.0,261 275,275,sí,las personas que no tuvieren su domicilio dentro del país
+CompaniasFiscalizacionYBalances.lean,46,ley-companias,12,sí,no,1.0,284,284,sí,accionistas que representen por lo menos la quinta parte del capital pagado
+CompaniasFiscalizacionYBalances.lean,55,ley-companias,12,sí,no,1.0,288 457,288,sí,con multa de hasta doce salarios básicos unificados del trabajador en general
+CompaniasFiscalizacionYBalances.lean,63,ley-companias,15,sí,no,1.0,289,289,sí,en el plazo máximo de tres meses contados desde el cierre del ejercicio económico anual
+CompaniasFiscalizacionYBalances.lean,67,ley-companias,12,sí,no,1.0,291,291,sí,dentro de los quince días siguientes a la fecha de dicha entrega
+CompaniasFiscalizacionYBalances.lean,70,ley-companias,18,sí,no,1.0,292,292,sí,por lo menos cinco días antes de la fecha de reunión de la junta general que deba conocerlos
+CompaniasFiscalizacionYBalances.lean,71,ley-companias,14,sí,no,1.0,292,292,sí,con por lo menos veintiún días de anticipación a la fecha de la reunión
+CompaniasFiscalizacionYBalances.lean,85,ley-companias,21,sí,no,1.0,299,299,sí,bajo pena de caducidad del derecho dentro del mes contado desde la entrega del balance y más documentos por el administr
+CompaniasFiscalizacionYBalances.lean,89,ley-companias,19,sí,no,1.0,300,300,sí,el plazo de hasta treinta días para que se proceda a las rectificaciones o se formulen los descargos pertinentes
+CompaniasFiscalizacionYBalances.lean,99,ley-companias,15,sí,no,1.0,innumerado-tras-300-1,innumerado-tras-300-1,sí,las sociedades anónimas cuyo capital societario esté integrado única o mayoritariamente con recursos provenientes de
+CompaniasFiscalizacionYBalances.lean,101,ley-companias,19,sí,no,1.0,innumerado-tras-300-1,innumerado-tras-300-1,sí,para los demás efectos dichas empresas se sujetarán a las disposiciones contenidas en la ley orgánica de empresas públic
+CompaniasFiscalizacionYBalances.lean,118,ley-companias,37,sí,no,1.0,304,304,sí,y en caso de no fijarlo a una cuarta parte de las que se distribuyan entre los socios si fueren varios esta participació
+CompaniasFiscalizacionYBalances.lean,139,ley-companias,28,sí,no,1.0,306,306,sí,el socio comanditado si sólo fuere uno o la mitad más uno de ellos si fueren varios tienen derecho de veto sobre las res
+CompaniasFiscalizacionYBalances.lean,146,ley-companias,12,sí,no,1.0,307,307,sí,por dos o más años consecutivos podrá ser excluido de la compañía
+CompaniasFiscalizacionYBalances.lean,147,ley-companias,14,sí,no,1.0,307,307,sí,pero no puede dársele el uso de la firma social ni aún por poder
+CompaniasFiscalizacionYBalances.lean,152,ley-companias,24,sí,no,1.0,312,312,sí,deberán estar representados necesariamente tanto los accionistas del sector público como los del sector privado en propo
+CompaniasFiscalizacionYBalances.lean,166,ley-companias,27,sí,no,1.0,312,312,sí,cuando la aportación del sector público exceda del cincuenta por ciento del capital de la compañía uno de los directores
 CompaniasImpugnacionYJuntas.lean,35,ley-companias,37,sí,no,1.0,211,211,sí,no podrán ser representantes de los accionistas los administradores entendiéndose como tales incluso los miembros princi
 CompaniasImpugnacionYJuntas.lean,38,ley-companias,26,sí,no,1.0,211,211,sí,cuando hubieren intervenido por los principales durante el ejercicio económico cuyas cuentas o informes vayan a ser obje
 CompaniasImpugnacionYJuntas.lean,41,ley-companias,15,sí,no,1.0,211,211,sí,las prohibiciones previstas en este artículo no comprenden a los representantes legales de los accionistas
@@ -4681,6 +4830,78 @@ CompaniasLimitada.lean,406,ley-companias,26,sí,no,1.0,133,133,sí,no se reúna 
 CompaniasLimitada.lean,411,ley-companias,19,sí,no,1.0,133,133,sí,por una mayoría que represente por lo menos las dos terceras partes del capital social concurrente a la sesión
 CompaniasLimitada.lean,416,ley-companias,39,sí,no,1.0,133,133,sí,el socio o socios que representen por lo menos el diez por ciento del capital social podrán libremente solicitar la remo
 CompaniasLimitada.lean,424,ley-companias,27,sí,no,1.0,133,133,sí,para efectos de la prórroga de funciones del respectivo administrador se establecerá un plazo de 30 días bajo apercibimi
+CompaniasLiquidacionAbreviada.lean,28,ley-companias,23,sí,no,1.0,414.16,414.16,sí,siempre y cuando tales obligaciones fueren asumidas previo al inicio de dicho trámite y de manera expresa por sus socios
+CompaniasLiquidacionAbreviada.lean,29,ley-companias,21,sí,no,1.0,414.16,414.16,sí,también podrán renunciar de forma expresa en la respectiva junta general al cobro de las acreencias que mantengan contra
+CompaniasLiquidacionAbreviada.lean,34,ley-companias,24,sí,no,1.0,414 414.4 414.5,414.4,sí,las compañías que no tengan obligaciones con terceros podrán solicitar a la superintendencia que en un solo acto dispong
+CompaniasLiquidacionAbreviada.lean,35,ley-companias,20,sí,no,1.0,414 414.4 414.5,414.5 414.18,sí,la totalidad del capital social de la compañía o sociedad manifieste inequívocamente su voluntad de disolver y liquidar
+CompaniasLiquidacionAbreviada.lean,36,ley-companias,6,sí,no,1.0,414 414.4 414.5,414,sí,salvo el procedimiento de disolución abreviado
+CompaniasLiquidacionAbreviada.lean,46,ley-companias,9,sí,no,1.0,414.5,414.5,sí,durante siete años de conformidad con el código tributario
+CompaniasLiquidacionAbreviada.lean,49,ley-companias,33,sí,no,1.0,414.18,414.18,sí,con la anuencia de todos los socios o accionistas expresada en junta general una vez que demuestre documentadamente que
+CompaniasLiquidacionAbreviada.lean,51,ley-companias,9,sí,no,1.0,414.18,297 414.17 414.18,sí,en proporción a su participación en el capital social
+CompaniasLiquidacionAbreviada.lean,63,ley-companias,10,sí,no,1.0,414.17,414.17,sí,con el consentimiento unánime del capital social en junta general
+CompaniasLiquidacionAbreviada.lean,63,ley-companias,12,sí,no,1.0,414.17,414.17,sí,que no podrá consistir en acciones participaciones o cuotas sociales del cesionario
+CompaniasLiquidacionAbreviada.lean,64,ley-companias,15,sí,no,1.0,414.17,414.17,sí,siempre que no hubiera comenzado la distribución de su patrimonio entre los accionistas o socios
+CompaniasLiquidacionAbreviada.lean,87,ley-companias,8,sí,no,1.0,414.21 414.22 414.23,414.21,sí,el consentimiento unánime de todo el capital social
+CompaniasLiquidacionAbreviada.lean,87,ley-companias,14,sí,no,1.0,414.21 414.22 414.23,414.22,sí,en el término improrrogable de diez días contado a partir de la última publicación
+CompaniasLiquidacionAbreviada.lean,88,ley-companias,14,sí,no,1.0,414.21 414.22 414.23,414.22,sí,de no presentarse objeciones en dicho período de tiempo el plan se entenderá aprobado
+CompaniasLiquidacionAbreviada.lean,89,ley-companias,15,sí,no,1.0,414.21 414.22 414.23,414.23,sí,se concederá un término improrrogable de diez días para la presentación de un plan alternativo
+CompaniasLiquidacionAbreviada.lean,89,ley-companias,5,sí,no,1.0,414.21 414.22 414.23,414.23,sí,ordenará la clausura del procedimiento
+CompaniasLiquidacionAbreviada.lean,108,ley-companias,21,sí,no,1.0,414.22,414.22,sí,en el plazo máximo de diez días contado a partir de su recepción dichas publicaciones serán efectuadas por tres días con
+CompaniasLiquidacionAbreviada.lean,113,ley-companias,23,sí,no,1.0,414.25,414.25,sí,la enajenación se realizará por un valor no inferior al avalúo de los bienes a menos de que se trate de bienes pereceder
+CompaniasLiquidacionAbreviada.lean,121,ley-companias,13,sí,no,1.0,414.26,414.26,sí,en un término de diez días contado a partir de la correspondiente notificación
+CompaniasLiquidacionAbreviada.lean,124,ley-companias,27,sí,no,1.0,414.26,414.26,sí,si los activos disponibles de la compañía deudora resultaren insuficientes para cubrir todas sus obligaciones se efectua
+CompaniasLiquidacionAbreviada.lean,144,ley-companias,7,sí,no,1.0,414.11,414.11,sí,siempre que estuviera facultado expresamente para ello
+CompaniasLiquidacionAbreviada.lean,145,ley-companias,12,sí,no,1.0,414.11,414.11,sí,si la sucursal establecida en el ecuador quedare sin representante debidamente acreditado
+CompaniasLiquidadorYCancelacion.lean,29,ley-companias,59,sí,no,1.0,362 367 374 414.24,367,sí,a los acreedores que hayan probado su calidad en el término conferido para el efecto y a todos los que aparezcan reconoc
+CompaniasLiquidadorYCancelacion.lean,32,ley-companias,17,sí,no,1.0,362 367 374 414.24,414.24,sí,en caso de existir remanente antes de la distribución del acervo social entre los socios o accionistas
+CompaniasLiquidadorYCancelacion.lean,45,ley-companias,25,sí,no,1.0,362 374,362 380,sí,convocar a los acreedores con el fin de que en el término de sesenta días presenten a la compañía los documentos que jus
+CompaniasLiquidadorYCancelacion.lean,46,ley-companias,9,sí,no,1.0,362 374,374,sí,a través de aviso publicado en su portal web
+CompaniasLiquidadorYCancelacion.lean,49,ley-companias,33,sí,no,1.0,389 402,402,sí,ningún socio o accionista podrá exigir la entrega del haber que le corresponda en la división de la masa social mientras
+CompaniasLiquidadorYCancelacion.lean,50,ley-companias,13,sí,no,1.0,389 402,389,sí,hayan sido satisfechos todos los acreedores o depositado el importe de sus créditos
+CompaniasLiquidadorYCancelacion.lean,59,ley-companias,30,sí,no,1.0,378,378,sí,cuando la autorización o permiso estatal que requiere para operar le ha sido retirado definitivamente salvo que dicho ac
+CompaniasLiquidadorYCancelacion.lean,66,ley-companias,17,sí,no,1.0,382E,382E,sí,la contribución se calculará de manera proporcional hasta la fecha de emisión de la resolución de disolución
+CompaniasLiquidadorYCancelacion.lean,67,ley-companias,9,sí,no,1.0,382E,382E,sí,tiempo que permaneció en estado de disolución y liquidación
+CompaniasLiquidadorYCancelacion.lean,77,ley-companias,20,sí,no,1.0,387,387,sí,no podrán ser liquidadores de una compañía quienes no tienen capacidad civil ni sus acreedores deudores o representantes
+CompaniasLiquidadorYCancelacion.lean,81,ley-companias,36,sí,no,1.0,386,386,sí,salvo que en ejercicio de sus funciones no aplique el orden de prelación previsto en el código civil para el pago de las
+CompaniasLiquidadorYCancelacion.lean,83,ley-companias,9,sí,no,1.0,386,386,sí,a los representantes legales a cargo de la liquidación
+CompaniasLiquidadorYCancelacion.lean,89,ley-companias,21,sí,no,1.0,391,391,sí,que representen por lo menos el veinticinco por ciento del capital pagado cuando se hubieren producido hechos que amerit
+CompaniasLiquidadorYCancelacion.lean,96,ley-companias,17,sí,no,1.0,357 392,392,sí,retardaren dicha entrega por más de cinco días desde que fueron notificadas por escrito por el liquidador
+CompaniasLiquidadorYCancelacion.lean,103,ley-companias,40,sí,no,1.0,395,395,sí,la venta de bienes inmuebles o del total del activo y pasivo la efectuará a en remate o b directamente siempre que el es
+CompaniasLiquidadorYCancelacion.lean,108,ley-companias,30,sí,no,1.0,401,401,sí,a menos que la junta general de socios o accionistas lo acepte esta prohibición se extiende al cónyuge y parientes dentr
+CompaniasLiquidadorYCancelacion.lean,118,ley-companias,13,sí,no,1.0,396,396,sí,a excepción de aquellas resoluciones que resulten de una disolución voluntaria y anticipada
+CompaniasLiquidadorYCancelacion.lean,119,ley-companias,12,sí,no,1.0,396,396,sí,multa de uno a doce salarios básicos unificados del trabajador en general
+CompaniasLiquidadorYCancelacion.lean,129,ley-companias,34,sí,no,1.0,403,403,sí,en proporción a la cuota de liquidación percibida y hasta el monto que éstos hubieren recibido hasta dentro de los tres
+CompaniasLiquidadorYCancelacion.lean,146,ley-companias,12,sí,no,1.0,406,406,sí,activos resultarán insuficientes para cubrir las obligaciones de la compañía en liquidación
+CompaniasLiquidadorYCancelacion.lean,146,ley-companias,14,sí,no,1.0,406,406,sí,si realizado el activo y saneado el pasivo se establece que no existe remanente
+CompaniasLiquidadorYCancelacion.lean,155,ley-companias,13,sí,no,1.0,368 412,412,sí,en proporción al aporte de cada socio en el momento de la liquidación
+CompaniasLiquidadorYCancelacion.lean,156,ley-companias,10,sí,no,1.0,368 412,412,sí,los acuerdos a los que lleguen los socios o accionistas
+CompaniasLiquidadorYCancelacion.lean,162,ley-companias,16,sí,no,1.0,422,422,sí,no podrán ejercer contra los socios derechos mayores que los que corresponderían a los acreedores pagados
+CompaniasNulidadYApelacion.lean,33,ley-companias,37,sí,no,1.0,243,243,sí,en la aprobación de los estados financieros y balances requeridos para las modificaciones estructurales de las compañías
+CompaniasNulidadYApelacion.lean,35,ley-companias,6,sí,no,1.0,243,243,sí,las deliberaciones respecto a su responsabilidad
+CompaniasNulidadYApelacion.lean,36,ley-companias,14,sí,no,1.0,243,243,sí,en las operaciones en las que tengan intereses opuestos a los de la compañía
+CompaniasNulidadYApelacion.lean,50,ley-companias,42,sí,no,1.0,243,243,sí,no se aplicará a los casos en que al tiempo de la votación la compañía tuviere un solo accionista ni en los casos en que
+CompaniasNulidadYApelacion.lean,57,ley-companias,40,sí,no,1.0,243,243,sí,los accionistas que no tuvieren prohibición de votar constituirán el cien por ciento del capital pagado concurrente a la
+CompaniasNulidadYApelacion.lean,72,ley-companias,19,sí,no,1.0,243,243,sí,adolecerá de nulidad salvo que incluso sin el voto de ese accionista igual se hubiere obtenido el mismo resultado
+CompaniasNulidadYApelacion.lean,94,ley-companias,31,sí,no,1.0,244,244,sí,la persona designada por el estatuto social sin perjuicio de que los accionistas por mayoría de votos de los presentes d
+CompaniasNulidadYApelacion.lean,107,ley-companias,21,sí,no,1.0,246,246,sí,las actas serán extendidas y firmadas a más tardar dentro de los quince días posteriores a la reunión de la junta
+CompaniasNulidadYApelacion.lean,132,ley-companias,8,sí,no,1.0,212 213 247,247,sí,las resoluciones de la junta general serán nulas
+CompaniasNulidadYApelacion.lean,132,ley-companias,16,sí,no,1.0,212 213 247,247,sí,con infracción de lo dispuesto en los artículos 221 233 236 237 238 240 y 243
+CompaniasNulidadYApelacion.lean,133,ley-companias,10,sí,no,1.0,212 213 247,247,sí,un objeto ilícito imposible o contrario a las buenas costumbres
+CompaniasNulidadYApelacion.lean,134,ley-companias,35,sí,no,1.0,212 213 247,247,sí,cuando se hubiere omitido la convocatoria a los comisarios si es que por disposición estatutaria se hubiere acordado su
+CompaniasNulidadYApelacion.lean,151,ley-companias,19,sí,no,1.0,249,249,sí,dentro del término de treinta días contado a partir de la fecha de la clausura de la junta general
+CompaniasNulidadYApelacion.lean,152,ley-companias,11,sí,no,1.0,249,249,sí,o concurriendo hubieren dado su voto en contra de la decisión
+CompaniasNulidadYApelacion.lean,154,ley-companias,17,sí,no,1.0,249,249,sí,los accionistas no podrán apelar de las resoluciones que establezcan la responsabilidad de los administradores o comisar
+CompaniasNulidadYApelacion.lean,176,ley-companias,25,sí,no,1.0,249 272 272.1 272.8,249,sí,si el administrador no presentare la acción solicitada en el plazo de un mes cualquier accionista podrá entablar de mane
+CompaniasNulidadYApelacion.lean,186,ley-companias,38,sí,no,1.0,249,249 249.2 272.9,sí,una multa que podrá ascender hasta el 5 del patrimonio de la compañía si el patrimonio neto de la compañía es negativo s
+CompaniasNulidadYApelacion.lean,208,ley-companias,22,sí,no,1.0,249.1,249.1,sí,bajo solicitud de parte podrá desplazar la carga de la prueba a la parte que tenga más posibilidad de brindar tal eviden
+CompaniasNulidadYApelacion.lean,209,ley-companias,11,sí,no,1.0,249.1,249.1,sí,en el escrito de demanda o de contestación a la misma
+CompaniasNulidadYApelacion.lean,210,ley-companias,19,sí,no,1.0,249.1,249.1,sí,esta ley ha impuesto la carga probatoria para demostrar o desvirtuar un hecho sobre una parte procesal en concreto
+CompaniasNulidadYApelacion.lean,220,ley-companias,9,sí,no,1.0,249.2,249.2,sí,aquel que no detente el control sobre la compañía
+CompaniasNulidadYApelacion.lean,220,ley-companias,20,sí,no,1.0,249.2,249.2,sí,prescribirá en el plazo de un año desde que se aprobó la resolución opresiva en la junta general de accionistas
+CompaniasNulidadYApelacion.lean,227,ley-companias,24,sí,no,1.0,249.2,216.7 249.2,sí,siempre que dicha suspensión no paralice las actividades de la compañía existan motivos graves que justifiquen dicha sus
+CompaniasNulidadYApelacion.lean,229,ley-companias,17,sí,no,1.0,249.2,216.7 249.2,sí,siempre que la resolución recurrida no se hubiere ejecutado al momento de la recepción de la demanda
+CompaniasNulidadYApelacion.lean,242,ley-companias,40,sí,no,1.0,249.3,249.3,sí,si son dos o más los accionistas demandantes o demandados siempre que pertenezcan a una misma clase de acciones y sus de
+CompaniasNulidadYApelacion.lean,253,ley-companias,26,sí,no,1.0,249.3,249.3,sí,si los accionistas no efectúan dicha designación en el término conferido para el efecto el juzgador designará entre ello
 CompaniasParticipacionesYAcciones.lean,19,ley-companias,17,sí,no,1.0,113,113,sí,es libremente transferible por acto entre vivos en beneficio de otro u otros socios de la compañía
 CompaniasParticipacionesYAcciones.lean,20,ley-companias,16,sí,no,1.0,113,113,sí,para la cesión de participaciones a terceras personas se requerirá el consentimiento unánime del capital social
 CompaniasParticipacionesYAcciones.lean,41,ley-companias,14,sí,no,1.0,160,160,sí,la compañía podrá aceptar suscripciones y emitir acciones hasta el monto de ese capital
@@ -4748,6 +4969,62 @@ CompaniasReservasYDividendos.lean,252,ley-companias,13,sí,no,1.0,298,298,sí,la
 CompaniasReservasYDividendos.lean,262,ley-companias,36,sí,no,1.0,innumerado-tras-317-69,innumerado-tras-317-69,sí,las sociedades por acciones simplificadas previa autorización unánime de los concurrentes a la asamblea de accionistas p
 CompaniasReservasYDividendos.lean,266,ley-companias,29,sí,no,1.0,innumerado-tras-317-69,innumerado-tras-317-69,sí,la sociedad no podrá volver a entregar al accionista anticipos adicionales o repartir dividendo alguno en su favor hasta
 CompaniasReservasYDividendos.lean,273,ley-companias,16,sí,no,1.0,innumerado-tras-317-69,innumerado-tras-317-69,sí,presentare pérdidas o utilidades menores que los anticipos entregados por concepto de utilidades a sus accionistas
+CompaniasSASAsambleaYActos.lean,22,ley-companias,24,sí,no,1.0,innumerado-tras-317-32,innumerado-tras-317-32,sí,podrá ser ejercido durante los cinco 5 días hábiles anteriores a la reunión a menos que en el estatuto se convenga un té
+CompaniasSASAsambleaYActos.lean,30,ley-companias,37,sí,no,1.0,innumerado-tras-317-34,233 innumerado-tras-317-34,sí,se entenderá que los accionistas que asistan a la reunión correspondiente han renunciado al derecho a ser convocados a m
+CompaniasSASAsambleaYActos.lean,38,ley-companias,14,sí,no,1.0,innumerado-tras-317-38,innumerado-tras-317-38,sí,dentro de los 30 días siguientes a aquél en que la asamblea se celebró
+CompaniasSASAsambleaYActos.lean,45,ley-companias,20,sí,no,1.0,innumerado-tras-317-39,innumerado-tras-317-39,sí,siempre que esté presente todo el capital social y los asistentes acepten por unanimidad la celebración de la asamblea u
+CompaniasSASAsambleaYActos.lean,46,ley-companias,17,sí,no,1.0,innumerado-tras-317-39,innumerado-tras-317-39,sí,todos los accionistas cursarán obligatoriamente un correo electrónico dirigido al presidente y al secretario de la asamb
+CompaniasSASAsambleaYActos.lean,55,ley-companias,30,sí,no,1.0,innumerado-tras-317-66,innumerado-tras-317-66,sí,la prohibición contenida en el artículo 211 de esta ley no será aplicable sobre una sociedad por acciones simplificada a
+CompaniasSASAsambleaYActos.lean,65,ley-companias,14,sí,no,1.0,innumerado-tras-317-40,innumerado-tras-317-40,sí,cuando hubieren sido depositados en las oficinas donde funcione la administración de la sociedad
+CompaniasSASAsambleaYActos.lean,66,ley-companias,14,sí,no,1.0,innumerado-tras-317-40,innumerado-tras-317-40,sí,no computará el voto proferido en contravención a un acuerdo de accionistas debidamente depositado
+CompaniasSASAsambleaYActos.lean,72,ley-companias,13,sí,no,1.0,innumerado-tras-317-40,innumerado-tras-317-40,sí,dentro de los cinco 5 días comunes siguientes al recibo de la solicitud
+CompaniasSASAsambleaYActos.lean,78,ley-companias,23,sí,no,1.0,innumerado-tras-317-42,innumerado-tras-317-42,sí,dentro de los treinta días posteriores a su designación la fecha de la inscripción del nombramiento será la del comienzo
+CompaniasSASAsambleaYActos.lean,82,ley-companias,18,sí,no,1.0,innumerado-tras-317-44,269 innumerado-tras-317-44,sí,no podrá tardar por más de 30 días desde que se acordó la referida separación remoción o reemplazo
+CompaniasSASAsambleaYActos.lean,83,ley-companias,13,sí,no,1.0,innumerado-tras-317-44,innumerado-tras-317-44,sí,una multa de hasta 3 salarios básicos unificados por cada mes de retardo
+CompaniasSASAsambleaYActos.lean,90,ley-companias,27,sí,no,1.0,innumerado-tras-317-45,innumerado-tras-317-45,sí,hasta ser legalmente reemplazado a menos que hubieren transcurrido treinta días desde aquel en que se efectuó la inscrip
+CompaniasSASAsambleaYActos.lean,92,ley-companias,8,sí,no,1.0,innumerado-tras-317-45,innumerado-tras-317-45,sí,dentro de quince días siguientes a la entrega
+CompaniasSASAsambleaYActos.lean,98,ley-companias,13,sí,no,1.0,innumerado-tras-317-48,innumerado-tras-317-48,sí,cualquier pariente dentro del cuarto grado de consanguinidad o segundo grado de afinidad
+CompaniasSASAsambleaYActos.lean,99,ley-companias,31,sí,no,1.0,innumerado-tras-317-48,innumerado-tras-317-48,sí,los demás actos o contratos cuya celebración hubiere sido aprobada por la asamblea de accionistas con el consentimiento
+CompaniasSASAsambleaYActos.lean,102,ley-companias,7,sí,no,1.0,innumerado-tras-317-48,innumerado-tras-317-23 innumerado-tras-317-48 innumerado-tras-317-70,sí,salvo disposición en contrario del estatuto social
+CompaniasSASAsambleaYActos.lean,115,ley-companias,12,sí,no,1.0,innumerado-tras-317-49,innumerado-tras-317-49,sí,la comisión de vigilancia estará integrada por tres miembros accionistas o no
+CompaniasSASAsambleaYActos.lean,119,ley-companias,8,sí,no,1.0,innumerado-tras-317-65,innumerado-tras-317-65,sí,dentro del primer cuatrimestre del correspondiente ejercicio económico
+CompaniasSASAsambleaYActos.lean,127,ley-companias,9,sí,no,1.0,innumerado-tras-317-50,innumerado-tras-317-35 innumerado-tras-317-50,sí,la mitad del capital social con derecho a voto
+CompaniasSASAsambleaYActos.lean,128,ley-companias,23,sí,no,1.0,innumerado-tras-317-50,innumerado-tras-317-50,sí,la mitad más uno de las acciones con derecho a voto presentes en la respectiva reunión salvo previsión en contrario del
+CompaniasSASAsambleaYActos.lean,137,ley-companias,22,sí,no,1.0,innumerado-tras-317-50,innumerado-tras-317-50,sí,a menos que la reforma implique la transferencia de bienes mediante escritura pública caso en el cual se regirá por dich
+CompaniasSASAsambleaYActos.lean,141,ley-companias,9,sí,no,1.0,innumerado-tras-317-52,innumerado-tras-317-52,sí,cuando menos las dos terceras partes del capital social
+CompaniasSASAsambleaYActos.lean,148,ley-companias,24,sí,no,1.0,innumerado-tras-317-56,innumerado-tras-317-56,sí,en aquellos casos en que una sociedad por acciones simplificada detente más del 90 de las acciones de otra sociedad de l
+CompaniasSASAsambleaYActos.lean,155,ley-companias,28,sí,no,1.0,innumerado-tras-317-56,innumerado-tras-317-56,sí,por tres días consecutivos en un plazo máximo de tres días hábiles contado a partir de la fecha en que los correspondien
+CompaniasSASAsambleaYActos.lean,185,ley-companias,8,sí,no,1.0,innumerado-tras-317-80,innumerado-tras-317-80 460,sí,disolución liquidación y cancelación abreviada y cancelación expedita
+CompaniasSASAsambleaYActos.lean,186,ley-companias,11,sí,no,1.0,innumerado-tras-317-80,innumerado-tras-317-80,sí,exclusión de accionistas cuando no existiere sentencia ejecutoriada que la ordenare
+CompaniasSASAsambleaYActos.lean,187,ley-companias,11,sí,no,1.0,innumerado-tras-317-80,innumerado-tras-317-80 460,sí,convalidación de actos societarios sujetos a aprobación previa de la superintendencia
+CompaniasSASAsambleaYActos.lean,197,ley-companias,23,sí,no,1.0,innumerado-tras-317-60,innumerado-tras-317-60,sí,solamente el proceso abreviado de disolución liquidación y cancelación requerirá de una resolución aprobatoria previa a
+CompaniasSASAsambleaYActos.lean,202,ley-companias,10,sí,no,1.0,innumerado-tras-317-63,innumerado-tras-317-63 414.1,sí,puede reactivarse hasta antes de que se cancele su inscripción
+CompaniasSASAsambleaYActos.lean,202,ley-companias,12,sí,no,1.0,innumerado-tras-317-63,innumerado-tras-317-63,sí,si la disolución tuvo como antecedente un informe de inspección o control
+CompaniasSASAsambleaYActos.lean,210,ley-companias,21,sí,no,1.0,innumerado-tras-317-80,innumerado-tras-317-80,sí,caducará en el plazo de siete años contado a partir de la inscripción del acto societario en el registro de sociedades
+CompaniasSASAsambleaYActos.lean,226,ley-companias,21,sí,no,1.0,innumerado-tras-317-72,innumerado-tras-317-72,sí,sólo podrán ser incluidas o modificadas mediante la resolución unánime de los titulares del cien por ciento 100 del capi
+CompaniasSASAsambleaYActos.lean,235,ley-companias,27,sí,no,1.0,innumerado-tras-317-78,innumerado-tras-317-78,sí,las disposiciones contenidas en su estatuto social y únicamente cuando no resulten contradictorias con sus cláusulas est
+CompaniasSASCapitalYAcciones.lean,26,ley-companias,24,sí,no,1.0,innumerado-tras-317-2,innumerado-tras-317-2,sí,una vez inscrita en el registro de sociedades de la superintendencia de compañías valores y seguros formará una persona
+CompaniasSASCapitalYAcciones.lean,31,ley-companias,19,sí,no,1.0,innumerado-tras-317-11,innumerado-tras-317-11,sí,a nombre de una sociedad por acciones simplificada no constituida legalmente serán solidaria e ilimitadamente responsabl
+CompaniasSASCapitalYAcciones.lean,50,ley-companias,13,sí,no,1.0,innumerado-tras-317-4,innumerado-tras-317-4,sí,no podrán realizar actividades relacionadas con operaciones financieras de mercado de valores seguros
+CompaniasSASCapitalYAcciones.lean,60,ley-companias,20,sí,no,1.0,innumerado-tras-317-7,innumerado-tras-317-7,sí,si nada se expresa en el acto de constitución se entenderá que la sociedad se ha constituido por plazo indefinido
+CompaniasSASCapitalYAcciones.lean,61,ley-companias,19,sí,no,1.0,innumerado-tras-317-7,innumerado-tras-317-7,sí,si nada se expresa en el acto de constitución se entenderá que la sociedad podrá realizar cualquier actividad lícita
+CompaniasSASCapitalYAcciones.lean,73,ley-companias,12,sí,no,1.0,innumerado-tras-317-8,innumerado-tras-317-8,sí,para que en el término de diez días éstos subsanen su omisión
+CompaniasSASCapitalYAcciones.lean,88,ley-companias,7,sí,no,1.0,innumerado-tras-317-14,innumerado-tras-317-14,sí,en un plazo máximo de 24 meses
+CompaniasSASCapitalYAcciones.lean,91,ley-companias,14,sí,no,1.0,innumerado-tras-317-16,162 innumerado-tras-317-16,sí,los aportes en especie deberán integrarse en un 100 al momento de la suscripción
+CompaniasSASCapitalYAcciones.lean,103,ley-companias,18,sí,no,1.0,innumerado-tras-317-16,162 innumerado-tras-317-16,sí,por la diferencia entre la valoración que hubiesen realizado o aprobado y el valor real de las aportaciones
+CompaniasSASCapitalYAcciones.lean,117,ley-companias,24,sí,no,1.0,innumerado-tras-317-18,innumerado-tras-317-18,sí,cuando los activos aportados a la sociedad comprendan bienes cuya transferencia requiera escritura pública la constituci
+CompaniasSASCapitalYAcciones.lean,128,ley-companias,26,sí,no,1.0,innumerado-tras-317-19,innumerado-tras-317-19,sí,no podrán ser suprimidos ni modificados mediante reforma de los estatutos sin el consentimiento unánime de los accionist
+CompaniasSASCapitalYAcciones.lean,136,ley-companias,20,sí,no,1.0,innumerado-tras-317-23,innumerado-tras-317-23,sí,salvo disposición en contrario del estatuto social cada accionista dispondrá de un voto por cada acción que posea o repr
+CompaniasSASCapitalYAcciones.lean,144,ley-companias,22,sí,no,1.0,innumerado-tras-317-20,innumerado-tras-317-20,sí,en ningún caso el plazo para el pago en numerario de las acciones producto del aumento de capital excederá de 24 meses
+CompaniasSASCapitalYAcciones.lean,148,ley-companias,26,sí,no,1.0,innumerado-tras-317-21,innumerado-tras-317-21,sí,los accionistas tendrán derecho de preferencia en ese aumento en proporción a sus acciones si es que en el estatuto soci
+CompaniasSASCapitalYAcciones.lean,149,ley-companias,18,sí,no,1.0,innumerado-tras-317-21,innumerado-tras-317-21,sí,de no haberlo será de treinta días desde la publicación del respectivo acuerdo de la asamblea de accionistas
+CompaniasSASCapitalYAcciones.lean,162,ley-companias,10,sí,no,1.0,innumerado-tras-317-22,181.2 183.2 innumerado-tras-317-22,sí,en estricta prorrata a su participación en el capital social
+CompaniasSASCapitalYAcciones.lean,177,ley-companias,17,sí,no,1.0,innumerado-tras-317-26,innumerado-tras-317-26,sí,de no haberse pactado dicha estipulación de forma expresa se entenderá que las acciones son libremente transferibles
+CompaniasSASCapitalYAcciones.lean,185,ley-companias,20,sí,no,1.0,innumerado-tras-317-27,innumerado-tras-317-27,sí,toda negociación o transferencia de acciones efectuada en contravención a lo previsto en los artículos anteriores adolec
+CompaniasSASCapitalYAcciones.lean,195,ley-companias,29,sí,no,1.0,innumerado-tras-317-28,innumerado-tras-317-28,sí,cuando menos la mitad más una de las acciones con derecho a voto presentes en la respectiva reunión excluido el voto del
+CompaniasSASCapitalYAcciones.lean,201,ley-companias,38,sí,no,1.0,innumerado-tras-317-67,innumerado-tras-317-67,sí,cuando menos la mitad más uno del capital social con derecho de voto para el cómputo de dicho quórum decisorio no se con
+CompaniasSASCapitalYAcciones.lean,218,ley-companias,12,sí,no,1.0,innumerado-tras-317-67,innumerado-tras-317-67,sí,cuando hubieren incumplido sus obligaciones documentales por al menos dos años consecutivos
+CompaniasSASCapitalYAcciones.lean,224,ley-companias,21,sí,no,1.0,innumerado-tras-317-70,innumerado-tras-317-70,sí,salvo disposición en contrario del estatuto social o de la totalidad de su capital social expresada en la asamblea de ac
 CompaniasSociosYCapital.lean,23,ley-companias,41,sí,no,1.0,2 59,2,sí,hay seis especies de sociedades mercantiles a saber la compañía en nombre colectivo la compañía en comandita simple y di
 CompaniasSociosYCapital.lean,54,ley-companias,9,sí,no,1.0,2,2,sí,estas seis especies de sociedades mercantiles constituyen personas jurídicas
 CompaniasSociosYCapital.lean,63,ley-companias,10,sí,no,1.0,1 36 59 92 143 301 308,1,sí,por contrato entre dos o más personas naturales o jurídicas
@@ -4772,6 +5049,54 @@ CompaniasSociosYCapital.lean,263,ley-companias,18,sí,no,1.0,301,301,sí,la déc
 CompaniasSociosYCapital.lean,265,ley-companias,8,sí,no,1.0,301,59 301,sí,solamente las personas naturales podrán ser socios comanditados
 CompaniasSociosYCapital.lean,276,ley-companias,26,sí,no,1.0,innumerado-tras-317-15,innumerado-tras-317-15,sí,las acciones de una sociedad por acciones simplificada tendrán el valor nominal de un dólar o múltiplos de un dólar de l
 CompaniasSociosYCapital.lean,282,ley-companias,12,sí,no,1.0,innumerado-tras-317-15,innumerado-tras-317-15,sí,la sociedad por acciones simplificada no tendrá un requerimiento de capital mínimo
+CompaniasSuperintendencia.lean,18,ley-companias,15,sí,no,1.0,431,431,sí,de las compañías nacionales anónimas en comandita por acciones y de economía mixta en general
+CompaniasSuperintendencia.lean,18,ley-companias,6,sí,no,1.0,431,27 31 100 199.1 431 460,sí,de las compañías de responsabilidad limitada
+CompaniasSuperintendencia.lean,19,ley-companias,6,sí,no,1.0,431,29 137.2 146.1 191 innumerado-tras-317-8 innumerado-tras-317-9 innumerado-tras-317-13 innumerado-tras-317-48 innumerado-tras-317-54 innumerado-tras-317-55 innumerado-tras-317-56 innumerado-tras-317-57 innumerado-tras-317-58 innumerado-tras-317-60 innumerado-tras-317-61 innumerado-tras-317-63 innumerado-tras-317-64 innumerado-tras-317-65 innumerado-tras-317-77 innumerado-tras-317-80 344.2 414.3 431,sí,de las sociedades por acciones simplificada
+CompaniasSuperintendencia.lean,27,ley-companias,57,sí,no,1.0,17 432,432,sí,que se han violado los derechos de los socios que se ha contravenido el contrato social o la ley o que se ha abusado de
+CompaniasSuperintendencia.lean,42,ley-companias,7,sí,no,1.0,436,436,sí,en el plazo máximo de treinta días
+CompaniasSuperintendencia.lean,42,ley-companias,21,sí,no,1.0,436,436,sí,el tiempo que faltare para completar el período para el cual fue designada la persona en cuyo reemplazo asume el cargo
+CompaniasSuperintendencia.lean,48,ley-companias,14,sí,no,1.0,442,442,sí,un término de hasta treinta días a fin de que pueda formular sus descargos
+CompaniasSuperintendencia.lean,52,ley-companias,9,sí,no,1.0,443,443,sí,tuvieren el 50 o más de su capital social
+CompaniasSuperintendencia.lean,58,ley-companias,9,sí,no,1.0,459,459,sí,en ningún caso podrá ser superior a un mes
+CompaniasSuperintendencia.lean,58,ley-companias,20,sí,no,1.0,459,459,sí,que no se hayan originado en operaciones de crédito directas y que no hayan sido solicitadas expresamente por el cliente
+CompaniasSuperintendencia.lean,66,ley-companias,7,sí,no,1.0,445 457,445,sí,la ley no contuviere una sanción especial
+CompaniasSuperintendencia.lean,66,ley-companias,8,sí,no,1.0,445 457,445,sí,no excederá de doce salarios mínimo vitales generales
+CompaniasSuperintendencia.lean,80,ley-companias,7,sí,no,1.0,457 460,460,sí,una multa de 50 salarios básicos unificados
+CompaniasSuperintendencia.lean,80,ley-companias,10,sí,no,1.0,457 460,460,sí,una multa de hasta 20 remuneraciones básicas unificadas cada vez
+CompaniasSuperintendencia.lean,81,ley-companias,7,sí,no,1.0,457 460,460,sí,una multa de 100 salarios básicos unificados
+CompaniasSuperintendencia.lean,92,ley-companias,13,sí,no,1.0,460,460,sí,en un término de 30 días sobre cualquier infracción puesta en su conocimiento
+CompaniasSuperintendencia.lean,97,ley-companias,9,sí,no,1.0,innumerado-tras-457-1,innumerado-tras-457-1,sí,multa equivalente de hasta diez 10 salarios básicos unificados
+CompaniasSuperintendencia.lean,100,ley-companias,17,sí,no,1.0,innumerado-tras-457-1,innumerado-tras-457-1,sí,en el plazo improrrogable de 60 días contados a partir de la inscripción de la cancelación registral
+CompaniasSuperintendencia.lean,101,ley-companias,10,sí,no,1.0,innumerado-tras-457-1,innumerado-tras-457-1,sí,la sociedad se verá incursa en la causal de disolución
+CompaniasTransformacionYFusion.lean,36,ley-companias,7,sí,no,1.0,331,331,sí,el acuerdo del 75 de los socios
+CompaniasTransformacionYFusion.lean,36,ley-companias,7,sí,no,1.0,331,331,sí,el acuerdo del 75 del capital social
+CompaniasTransformacionYFusion.lean,37,ley-companias,16,sí,no,1.0,331,innumerado-tras-317-52 331,sí,las dos terceras partes de las participaciones acciones cuotas de interés títulos o derechos de propiedad
+CompaniasTransformacionYFusion.lean,56,ley-companias,17,sí,no,1.0,332,332,sí,cortado al día anterior a la fecha de celebración de la junta general que acordó la transformación
+CompaniasTransformacionYFusion.lean,56,ley-companias,17,sí,no,1.0,332,332,sí,la escritura pública deberá otorgarse dentro de los 30 días posteriores a la celebración de la junta
+CompaniasTransformacionYFusion.lean,62,ley-companias,21,sí,no,1.0,333,333,sí,en un plazo máximo de cinco días hábiles contado a partir de la fecha de celebración de la correspondiente junta general
+CompaniasTransformacionYFusion.lean,63,ley-companias,13,sí,no,1.0,333,333,sí,dentro de los cinco días contados desde la fecha de la última notificación
+CompaniasTransformacionYFusion.lean,71,ley-companias,10,sí,no,1.0,333,333,sí,en el plazo de treinta días contados desde su fecha
+CompaniasTransformacionYFusion.lean,85,ley-companias,11,sí,no,1.0,333.1,333.1,sí,dentro de los cinco días siguientes a la notificación del retiro
+CompaniasTransformacionYFusion.lean,86,ley-companias,15,sí,no,1.0,333.1,333.1,sí,dentro de los quince días siguientes a prorrata de su participación en el capital social
+CompaniasTransformacionYFusion.lean,87,ley-companias,6,sí,no,1.0,333.1,238.1 333.1,sí,dentro de los cinco días siguientes
+CompaniasTransformacionYFusion.lean,102,ley-companias,13,sí,no,1.0,333.1,333.1,sí,será válida la renuncia del derecho de separación después del nacimiento del mismo
+CompaniasTransformacionYFusion.lean,106,ley-companias,12,sí,no,1.0,334,334,sí,en el plazo máximo de dos meses a contar desde su designación
+CompaniasTransformacionYFusion.lean,106,ley-companias,9,sí,no,1.0,334,334,sí,en un plazo que no excederá de tres meses
+CompaniasTransformacionYFusion.lean,113,ley-companias,13,sí,no,1.0,334,334,sí,en la medida que represente el valor nominal de las acciones o participaciones
+CompaniasTransformacionYFusion.lean,113,ley-companias,32,sí,no,1.0,334,334,sí,cuando el monto del reembolso fuere superior al valor nominal de las acciones o participaciones el exceso no cubierto po
+CompaniasTransformacionYFusion.lean,127,ley-companias,25,sí,no,1.0,335,335,sí,la responsabilidad ilimitada que asuman los socios o accionistas en virtud de la transformación no se extiende a las obl
+CompaniasTransformacionYFusion.lean,128,ley-companias,40,sí,no,1.0,335,335,sí,no libera a los socios colectivos de responder personal y solidariamente con todos sus bienes de las deudas sociales con
+CompaniasTransformacionYFusion.lean,141,ley-companias,10,sí,no,1.0,338,338,sí,por un valor proporcional a sus respectivas participaciones en aquellas
+CompaniasTransformacionYFusion.lean,150,ley-companias,30,sí,no,1.0,342,342,sí,en todos los casos en que alguna de las compañías que se fusionen o la nueva compañía sea de responsabilidad limitada an
+CompaniasTransformacionYFusion.lean,160,ley-companias,26,sí,no,1.0,26 343,343,sí,la escritura de fusión deberá celebrarse en el mismo ejercicio económico en el que se celebraron las juntas generales qu
+CompaniasTransformacionYFusion.lean,176,ley-companias,13,sí,no,1.0,344.1 344.2,344.1,sí,cuando la sociedad absorbente fuera titular de todas las acciones o participaciones sociales
+CompaniasTransformacionYFusion.lean,177,ley-companias,6,sí,no,1.0,344.1 344.2,344.1,sí,por el mismo socio o accionista
+CompaniasTransformacionYFusion.lean,177,ley-companias,20,sí,no,1.0,344.1 344.2,344.2,sí,en aquellos casos en que una compañía detente más del 90 de las acciones o participaciones sociales de otra sociedad
+CompaniasTransformacionYFusion.lean,179,ley-companias,9,sí,no,1.0,344.1 344.2,344.2,sí,al menos el uno por ciento del capital social
+CompaniasTransformacionYFusion.lean,179,ley-companias,11,sí,no,1.0,344.1 344.2,344.2,sí,dentro de los quince días siguientes a la publicación del aviso
+CompaniasTransformacionYFusion.lean,196,ley-companias,17,sí,no,1.0,344.3,344.3,sí,dentro del plazo de tres meses desde que notificaron su voluntad de enajenar sus acciones o participaciones
+CompaniasTransformacionYFusion.lean,200,ley-companias,15,sí,no,1.0,344.4,344.4,sí,en el plazo máximo de cinco años contados desde su adquisición producto de la fusión
+CompaniasTransformacionYFusion.lean,201,ley-companias,33,sí,no,1.0,344.4,344.4,sí,la fusión inversa será improcedente si la compañía absorbente readquiere a través de la sucesión en bloque del patrimoni
 Apremios.lean,21,cogep,20,sí,sí,1.0,127,127,sí,la o el juzgador en el término de cuarenta y ocho horas convocará audiencia en la que resolverá dicha solicitud
 Apremios.lean,25,cogep,8,sí,sí,1.0,130,130,sí,podrá impugnarse en el término de tres días
 Apremios.lean,28,cogep,42,sí,sí,1.0,133,133,sí,las providencias preventivas si no se propone la demanda en lo principal caducarán en el término de quince días de orden
