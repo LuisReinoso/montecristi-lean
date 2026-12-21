@@ -673,7 +673,11 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   (R.O.-S. 31, 7-VII-2017). Los Arts. 255.1 y 394.2 remiten a los numerales 37 y 26 del Art. 14,
   que hoy trae los requisitos de los miembros de la Junta. Los
   Arts. 284 y 289.11 remiten a los plazos del Art. 192, derogado por la ley del R.O.-S. 443,
-  3-V-2021 (I-1448).
+  3-V-2021 (I-1448). El Art. 441.1 habla de las "prohibiciones determinadas en el artículo 412", que
+  no las tiene (I-1456).
+- El Art. 419 (ley del R.O.-S. 443, 3-V-2021) deja a los bancos invertir en finanzas tecnológicas y
+  el Art. 439.3 (R.O.-S. 215, 22-XII-2022) les prohíbe tener capital de las compañías que prestan esos
+  servicios (I-1457).
 
 
 ## Código Orgánico de Planificación y Finanzas Públicas (COPLAFIP)

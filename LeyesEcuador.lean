@@ -218,6 +218,9 @@ import LeyesEcuador.CodigoMonetario.ComfSupervision
 import LeyesEcuador.CodigoMonetario.ComfLiquidacion
 import LeyesEcuador.CodigoMonetario.ComfSigilo
 import LeyesEcuador.CodigoMonetario.ComfBancaPublica
+import LeyesEcuador.CodigoMonetario.ComfPrivadas
+import LeyesEcuador.CodigoMonetario.ComfAuxiliares
+import LeyesEcuador.CodigoMonetario.ComfPopular
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios

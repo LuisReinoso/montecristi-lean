@@ -5252,6 +5252,21 @@ Rimpe.lean,145,lrti,22,sí,no,1.0,97.9,97.9,sí,efectuadas por negocios populare
 Rimpe.lean,161,lrti,22,sí,no,1.0,97.10,97.10,sí,no estarán sujetos a retención en la fuente del impuesto a la renta los pagos efectuados a contribuyentes categorizados
 Rimpe.lean,163,lrti,12,sí,no,1.0,97.10,63 97.10,sí,en los porcentajes que mediante resolución establezca el servicio de rentas internas
 Rimpe.lean,170,lrti,13,sí,no,1.0,97.10,97.10,sí,el valor de dichas retenciones constituirá crédito tributario para el pago del impuesto
+ComfAuxiliares.lean,19,comf,25,sí,no,1.0,427,427,sí,las entidades de servicios financieros son los almacenes generales de depósito las casas de cambio y las corporaciones d
+ComfAuxiliares.lean,35,comf,27,sí,no,1.0,428,428,sí,no son aplicables a estas entidades las disposiciones de este título relativas a exclusión y transferencia de activos y
+ComfAuxiliares.lean,42,comf,17,sí,no,1.0,443,443,sí,entidades de servicios financieros con excepción de las casas de cambio y en entidades de servicios auxiliares
+ComfAuxiliares.lean,55,comf,9,sí,no,1.0,430,430,sí,por un monto de hasta cincuenta veces su patrimonio
+ComfAuxiliares.lean,70,comf,19,sí,no,1.0,430,430,sí,no podrán expedir certificados de depósito en su propio favor o en el de sus administradores funcionarios o empleados
+ComfAuxiliares.lean,71,comf,14,sí,no,1.0,430,430,sí,a favor del almacén que lo expidió ni de sus administradores funcionarios o empleados
+ComfAuxiliares.lean,83,comf,24,sí,no,1.0,430,430,sí,no podrán ser objeto de embargo secuestro retención o prohibición de enajenar pero el certificado de depósito podrá ser
+ComfAuxiliares.lean,90,comf,16,sí,no,1.0,430,430,sí,prescriben en el plazo de cinco años a partir de la fecha de expedición del certificado
+ComfAuxiliares.lean,98,comf,36,sí,no,1.0,431,431,sí,la venta al martillo de las mercaderías cuando haya transcurrido un año desde la fecha del depósito y no se haya satisfe
+ComfAuxiliares.lean,100,comf,8,sí,no,1.0,431,431,sí,con quince días de anticipación por lo menos
+ComfAuxiliares.lean,114,comf,16,sí,no,1.0,431,431,sí,no serán responsables de las pérdidas mermas o averías provenientes de fuerza mayor o caso fortuito
+ComfAuxiliares.lean,120,comf,10,sí,no,1.0,434,434,sí,que tengan capital de propiedad de entidades del sector financiero
+ComfAuxiliares.lean,121,comf,15,sí,no,1.0,434,434,sí,no tienen acciones o participaciones de propiedad de una entidad financiera privada no requerirán autorización
+ComfAuxiliares.lean,129,comf,6,sí,no,1.0,434,434,sí,como sociedades anónimas o compañías limitadas
+ComfAuxiliares.lean,129,comf,17,sí,no,1.0,434,434,sí,las entidades del sector financiero privado podrán invertir en compañías de responsabilidad limitada únicamente de servi
 ComfBancaPublica.lean,22,comf,8,sí,no,1.0,373,373,sí,un delegado permanente del presidente de la república
 ComfBancaPublica.lean,22,comf,7,sí,no,1.0,373,373,sí,los titulares de tres secretarías de estado
 ComfBancaPublica.lean,23,comf,13,sí,no,1.0,373,373 innumerado-tras-520-7,sí,el titular de la secretaría de estado a cargo de la política económica
@@ -5501,6 +5516,69 @@ ComfOperacionesBCE.lean,249,comf,17,sí,no,1.0,122,122,sí,no reconocerá remune
 ComfOperacionesBCE.lean,250,comf,14,sí,no,1.0,122,122,sí,podrá determinar la remuneración sobre el exceso de depósitos mantenidos por concepto de reservas
 ComfOperacionesBCE.lean,263,comf,16,sí,no,1.0,126,126,sí,podrá emitir valores a corto plazo menores a 360 días denominados títulos del banco central tbc
 ComfOperacionesBCE.lean,276,comf,19,sí,no,1.0,127,127,sí,únicamente a través de operaciones de reporto o compra definitiva de valores emitidos por el banco central del ecuador
+ComfPopular.lean,26,comf,17,sí,no,1.0,445,445,sí,aquellas cuyos socios tienen un vínculo común que los une como profesión relación laboral gremial o familiar
+ComfPopular.lean,31,comf,14,sí,no,1.0,445,445,sí,previa autorización de la superintendencia de economía popular y solidaria con clientes o terceros
+ComfPopular.lean,32,comf,14,sí,no,1.0,445,445,sí,no podrán realizar ningún tipo de actividad de intermediación financiera con clientes o terceros
+ComfPopular.lean,37,comf,11,sí,no,1.0,445,445,sí,podrá disponer su conversión en cooperativa de ahorro y crédito abierta
+ComfPopular.lean,45,comf,44,sí,no,1.0,446,446,sí,con excepción de las que pertenezcan al segmento 1 podrá tener múltiples actividades no financieras siempre y cuando est
+ComfPopular.lean,65,comf,17,sí,no,1.0,448,448,sí,si la capitalización involucra la transferencia de ahorros o depósitos requerirá de la autorización escrita del socio
+ComfPopular.lean,78,comf,20,sí,no,1.0,453,453,sí,con deudas a la cooperativa será permitida solo en caso de retiro del socio siempre dentro del límite del 5
+ComfPopular.lean,84,comf,19,sí,no,1.0,453,453,sí,en caso de fallecimiento del socio la redención del capital será total y no se computará dentro del 5
+ComfPopular.lean,94,comf,22,sí,no,1.0,453,453,sí,por sumas que excedan en su totalidad el 5 del capital social de la cooperativa calculado al cierre del ejercicio económ
+ComfPopular.lean,95,comf,28,sí,no,1.0,453,453,sí,si de ello resultare infracción a la normativa referente al patrimonio técnico y relación de solvencia o si la cooperati
+ComfPopular.lean,125,comf,14,sí,no,1.0,458,458,sí,sin que puedan captar fondos de terceros podrán otorgar créditos únicamente a sus socios
+ComfPopular.lean,136,comf,18,sí,no,1.0,463,463,sí,derecho a voz y a un voto independientemente del número de certificados de aportación que cada uno pague
+ComfPopular.lean,145,comf,22,sí,no,1.0,463,463,sí,ninguna persona natural o jurídica podrá poseer en certificados de aportación directa o indirectamente más del 6 del cap
+ComfPopular.lean,167,comf,20,sí,no,1.0,464,464,sí,no podrá ser inferior a usd 1800 000 00 un millón ochocientos mil dólares de los estados unidos de américa
+ComfPopular.lean,175,comf,28,sí,no,1.0,168 464,464,sí,para formar su reserva legal irrepartible las mutualistas destinarán por lo menos el 10 de sus utilidades anuales hasta
+ComfPopular.lean,191,comf,20,sí,no,1.0,464,464,sí,se distribuirán proporcionalmente entre los socios y la reserva legal irrepartible acumulada a prorrata de su participac
+ComfPopular.lean,197,comf,39,sí,no,1.0,464,464,sí,las mutualistas existentes incrementarán la reserva legal irrepartible con el 10 de las utilidades anuales en la parte c
+ComfPopular.lean,215,comf,34,sí,no,1.0,465,465,sí,no podrán exceder del 100 de su patrimonio técnico en ningún caso un solo proyecto de inversión podrá tener el 100 del c
+ComfPopular.lean,238,comf,21,sí,no,1.0,468,468,sí,se constituyen con por lo menos veinte cooperativas de ahorro y crédito o mutualistas de ahorro y crédito para la vivien
+ComfPopular.lean,245,comf,14,sí,no,1.0,472,472,sí,los cupos de crédito establecidos en el artículo 450 ni los criterios de vinculación
+ComfPrivadas.lean,22,comf,6,sí,no,1.0,389,389,sí,con un mínimo de dos promotores
+ComfPrivadas.lean,29,comf,13,sí,no,1.0,391,391,sí,de por lo menos el 50 del capital mínimo requerido para la constitución
+ComfPrivadas.lean,38,comf,18,sí,no,1.0,391 399,391,sí,serán calificados cuando su aporte a la entidad financiera por constituirse sea del 6 o más del capital
+ComfPrivadas.lean,45,comf,7,sí,no,1.0,393,393,sí,dentro del plazo de ciento ochenta días
+ComfPrivadas.lean,57,comf,18,sí,no,1.0,394,394,sí,podrá negar la constitución de una entidad financiera privada por las siguientes causas si no hubieran sido subsanadas
+ComfPrivadas.lean,73,comf,15,sí,no,1.0,395,395,sí,dispondrá del plazo de seis meses contados desde la fecha de aprobación de la constitución
+ComfPrivadas.lean,75,comf,6,sí,no,1.0,395,395,sí,antes del vencimiento del plazo señalado
+ComfPrivadas.lean,75,comf,8,sí,no,1.0,395,395,sí,por una sola vez hasta por seis meses
+ComfPrivadas.lean,87,comf,10,sí,no,1.0,395,395,sí,la aprobación de constitución quedará sin valor de pleno derecho
+ComfPrivadas.lean,101,comf,9,sí,no,1.0,396,396,sí,el pago del 100 del capital suscrito y pagado
+ComfPrivadas.lean,102,comf,11,sí,no,1.0,396,396,sí,desde la fecha de su notificación a la entidad financiera privada
+ComfPrivadas.lean,103,comf,6,sí,no,1.0,396,396,sí,estar inscrita en el catastro público
+ComfPrivadas.lean,112,comf,13,sí,no,1.0,144 200 397,397,sí,será expedido para cada una de las oficinas operativas que mantenga la entidad
+ComfPrivadas.lean,122,comf,17,sí,no,1.0,401,401,sí,se determinará el valor nominal de las acciones que podrá ser de cien o múltiplo de cien
+ComfPrivadas.lean,132,comf,17,sí,no,1.0,403,403,sí,por capitalización de acreencias por vencer previa valoración hecha por al menos dos compañías calificadoras de riesgo
+ComfPrivadas.lean,137,comf,10,sí,no,1.0,403,403,sí,de reservas especiales siempre que estuvieran destinadas para este fin
+ComfPrivadas.lean,143,comf,13,sí,no,1.0,403,403,sí,los recursos para el pago del capital suscrito y pagado solamente podrán provenir
+ComfPrivadas.lean,144,comf,12,sí,no,1.0,403,403,sí,la capitalización hecha por compensación de créditos y las acreencias por vencer
+ComfPrivadas.lean,145,comf,7,sí,no,1.0,403,403 406,sí,la autorización de la superintendencia de bancos
+ComfPrivadas.lean,174,comf,39,sí,no,1.0,406,406,sí,exceder del 40 de las utilidades acumuladas del ejercicio en curso ni ser superior al 80 del monto de la utilidad neta d
+ComfPrivadas.lean,180,comf,24,sí,no,1.0,406,406,sí,la entidad deberá cumplir previamente con las condiciones exigidas para el reparto de utilidades y contar con la autoriz
+ComfPrivadas.lean,187,comf,6,sí,no,1.0,406,406,sí,el monto de los dividendos repartidos
+ComfPrivadas.lean,200,comf,12,sí,no,1.0,408,408,sí,dentro de los noventa días siguientes al cierre de cada ejercicio anual
+ComfPrivadas.lean,224,comf,30,sí,no,1.0,411,411,sí,cuando no se hubiese completado el quórum requerido en dos convocatorias sucesivas a reuniones de directorio y siempre q
+ComfPrivadas.lean,239,comf,10,sí,no,1.0,412,412,sí,estar incurso en los impedimentos determinados en el artículo 258
+ComfPrivadas.lean,249,comf,17,sí,no,1.0,412 441,412 441,sí,podrán ser removidos en cualquier tiempo por el organismo de control por cualquiera de las siguientes causas
+ComfPrivadas.lean,258,comf,9,sí,no,1.0,412 441,412,sí,en el plazo de tres días convocará a sesión
+ComfPrivadas.lean,259,comf,16,sí,no,1.0,412 441,441,sí,en el plazo de tres días contados a partir de la remoción convocará a asamblea general
+ComfPrivadas.lean,264,comf,9,sí,no,1.0,441,441,sí,se realizará en un plazo máximo de treinta días
+ComfPrivadas.lean,267,comf,21,sí,no,1.0,412 441,412,sí,si transcurrido el plazo de treinta días contados desde la fecha en que el organismo de control dispuso las referidas re
+ComfPrivadas.lean,269,comf,7,sí,no,1.0,412 441,441,sí,si transcurrido el plazo de noventa días
+ComfPrivadas.lean,272,comf,11,sí,no,1.0,412 441,412 441,sí,se dispondrá sin más trámite la liquidación forzosa de la entidad
+ComfPrivadas.lean,285,comf,25,sí,no,1.0,414,414,sí,se remitirá a la superintendencia de bancos dentro del término de un día contado a partir de la fecha en la que concluyó
+ComfPrivadas.lean,291,comf,11,sí,no,1.0,414,414,sí,que sean superiores al 2 del patrimonio técnico de la entidad
+ComfPrivadas.lean,310,comf,32,sí,no,1.0,417,417,sí,conformado por más de una entidad que preste un servicio financiero o realice actividades financieras o sea auxiliar del
+ComfPrivadas.lean,320,comf,21,sí,no,1.0,419,419,sí,relaciones de negocio dependencia de por lo menos el 20 de las operaciones de gestión o de propiedad indirecta u otras
+ComfPrivadas.lean,338,comf,23,sí,no,1.0,418,418,sí,no podrán adquirir ni ser propietarias de acciones del banco que haga cabeza de grupo financiero o de cualquier otra ent
+ComfPrivadas.lean,339,comf,7,sí,no,1.0,418,418,sí,personas jurídicas que sean accionistas de ellas
+ComfPrivadas.lean,340,comf,11,sí,no,1.0,418,418,sí,personas jurídicas mercantiles que operen en un ámbito distinto al financiero
+ComfPrivadas.lean,346,comf,11,sí,no,1.0,419 439.2 439.3,419,sí,hasta el 1 de su patrimonio en entidades de finanzas tecnológicas
+ComfPrivadas.lean,347,comf,13,sí,no,1.0,419 439.2 439.3,439.3,sí,las entidades financieras privadas no podrán participar en el capital de estas compañías
+ComfPrivadas.lean,364,comf,20,sí,no,1.0,420,420,sí,en condiciones de plazo precios tasas montos garantías y comisiones diferentes a las que utilicen en operaciones similar
+ComfPrivadas.lean,372,comf,19,sí,no,1.0,421,421,sí,responderá por las pérdidas patrimoniales de las integrantes del grupo financiero hasta por el valor porcentual de su pa
 ComfProhibiciones.lean,22,comf,20,sí,no,1.0,254,254,sí,captar recursos de terceros o realizar en forma habitual las actividades financieras definidas en el artículo 143 de est
 ComfProhibiciones.lean,24,comf,6,sí,no,1.0,254,254,sí,hacer publicidad o uso de avisos
 ComfProhibiciones.lean,37,comf,13,sí,no,1.0,255 261 262,261,sí,artículo 255 numerales 1 2 3 4 5 6 7 8 y 9
