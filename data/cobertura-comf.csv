@@ -244,68 +244,68 @@ innumerado-tras-6-1,sin_regla,,"Los reguladores procuran acoger estándares inte
 198,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Las ventas a plazo cuentan como crédito para el límite de la Junta y el control
 199,sin_regla,,Faculta suspender operaciones en los casos que diga la ley
 200,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Cada oficina necesita su permiso antes de operar
-201,pendiente,,
-202,pendiente,,
-203,pendiente,,
-204,pendiente,,
-205,pendiente,,
-206,pendiente,,
-207,pendiente,,
-207.1,pendiente,,
-207.2,pendiente,,
-208,pendiente,,
-209,pendiente,,
+201,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Suspender la atención exige avisar a la superintendencia y al público cinco días antes
+202,sin_regla,,En una huelga la autoridad laboral cuida que las oficinas sigan abiertas con un número indispensable de trabajadores; ese número lo fija ella en cada conflicto
+203,sin_regla,,Obliga a cumplir la composición de activos financieros que establezca la Junta; el artículo no da ninguna proporción
+204,sin_regla,,Calificación permanente de activos y contingentes para reflejar su verdadera calidad; las escalas y porcentajes los pone la regulación
+205,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,La provisión cubre la pérdida esperada y el capital solo lo que la excede
+206,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Clases de provisión obligatorias por sector; en el popular y solidario, solo para el segmento 1"
+207,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Castigo con mora de hasta tres años y provisión del 100 %; en liquidación, hasta US$ 50 (I-1433)"
+207.1,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Condonación en la banca pública: categoría D o peor y capital de hasta US$ 10.000 (I-1434)
+207.2,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Condonación de intereses en mora por decreto ejecutivo, salvo en el BIESS"
+208,sin_regla,,"La Junta dicta las relaciones entre operaciones activas, pasivas y contingentes por plazos, tasas y monedas; no hay relación fijada en la ley"
+209,sin_regla,,"Orientación del crédito por la Junta, que no puede elegir al receptor; el período de gracia para mujeres emprendedoras no tiene duración en el texto"
 210,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,10 % o 20 % del patrimonio técnico y 200 % del patrimonio del deudor (I-1412)
 211,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Operaciones exceptuadas de los límites
 212,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Grupo financiero: mismos porcentajes sobre el patrimonio consolidado
 213,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Un solo sujeto desde el 20 % de participación; exposiciones sumadas
-214,pendiente,,
+214,sin_regla,,"Todo crédito debe estar garantizado, pero la calidad y la cobertura mínima de la garantía las establece la Junta por casos"
 215,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Créditos a empleados hasta 25 fracciones básicas exentas
 216,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,"Vinculados por propiedad (1 %, 3 %, 12 %) y por parentesco"
 217,sin_regla,,Presunciones de vinculación con criterios cualitativos
-218,pendiente,,
-219,pendiente,,
-220,pendiente,,
-221,pendiente,,
-222,pendiente,,
-223,pendiente,,
-224,pendiente,,
-225,pendiente,,
-226,pendiente,,
-227,pendiente,,
-228,pendiente,,
-229,pendiente,,
-230,pendiente,,
-231,pendiente,,
-232,pendiente,,
-233,pendiente,,
-234,pendiente,,
-235,pendiente,,
-236,pendiente,,
-237,pendiente,,
-238,pendiente,,
+218,sin_regla,,"Jerarquía de las normas contables: las de la Junta y, de forma supletoria, las de los organismos de control"
+219,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Estados financieros firmados por dos personas, con dos opiniones y aprobados hasta el 31 de marzo"
+220,sin_regla,,"Entrega de estados financieros al organismo de control en los formatos y con la periodicidad que este determine, y acceso sin límite a la contabilidad"
+221,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Publicación de los estados financieros al menos una vez al año
+222,sin_regla,,"Las superintendencias publican información financiera y estadística por sector y por entidad, sin fecha ni frecuencia"
+223,sin_regla,,Denuncia a la Fiscalía si los estados financieros contienen información presuntamente falsa; la presunción la forma la superintendencia
+224,sin_regla,,"Contenido mínimo del informe periódico de las superintendencias al público (activos, patrimonio, indicadores); no dice cada cuánto"
+225,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Archivo físico por diez años y digital por quince desde que concluye la operación
+226,sin_regla,,Atribuye a las superintendencias el control de las actividades financieras según sus competencias
+227,sin_regla,,Toda entidad debe tener un sistema de control interno; la eficacia del sistema no se mide en el artículo
+228,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Auditor interno y externo en toda entidad; en las cooperativas, desde el umbral del Art. 455 (I-1435)"
+229,sin_regla,,"Designación, remoción y reemplazo del auditor interno, persona natural, por la junta general; las causas de remoción las determinan las superintendencias"
+230,sin_regla,,Tareas del auditor interno: verificar normas y control interno y opinar sobre el gobierno corporativo; describe funciones
+231,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Auditor externo por hasta cinco años seguidos y sustitución en 30 días (I-1436)
+232,sin_regla,,Siete contenidos de la auditoría externa y papel de comisario del auditor; son opiniones técnicas que el auditor formula
+233,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Un año de separación entre auditar y prestar otros servicios; un mismo auditor para el grupo
+234,sin_regla,,Facultad de los organismos de control para revisar el proceso y la calidad de las auditorías
+235,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Informes de auditoría reservados al público diez años, con dos excepciones (I-1437)"
+236,sin_regla,,Reenvía el control de las entidades públicas y privadas a las disposiciones de cada sector
+237,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Calificación de riesgo anual y revisión trimestral para los sectores público y privado y el segmento 1
+238,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Alcance de la responsabilidad de accionistas y administradores según el grado de culpa (I-1438)
 239,sin_regla,,Remite los indicadores a la normativa de la Junta
 240,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Encaje sobre depósitos; su falta es infracción muy grave, como en el Art. 261"
-241,pendiente,,
-242,pendiente,,
-243,pendiente,,
-244,pendiente,,
-245,pendiente,,
-246,pendiente,,
-247,pendiente,,
-248,pendiente,,
-249,pendiente,,
-250,pendiente,,
-250.1,pendiente,,
-251,pendiente,,
-252,pendiente,,
-253,pendiente,,
-254,pendiente,,
-255,pendiente,,
-256,pendiente,,
-257,pendiente,,
-258,pendiente,,
-259,pendiente,,
+241,sin_regla,,Encarga a la Junta fijar porcentajes de encaje diferenciados; el requerimiento con ese porcentaje está modelado en el Art. 240
+242,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Quién recibe la información directamente y quién por medio del organismo de control
+243,sin_regla,,Reenvía las infracciones de lavado de activos y financiamiento del terrorismo al COIP y a la ley de la materia
+244,sin_regla,,Deber de tener control interno para prevenir el lavado de activos en todas las operaciones; no fija umbrales de reporte
+245,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Diez informes mínimos para accionistas y socios; si falta uno, infracción leve"
+246,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,Ejemplar físico para quien no señaló correo y certificación gratuita para quien aceptó el envío electrónico
+247,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Cargo válido si fue aceptado, prestado y autorizado; si no, se restituye con intereses (I-1439)"
+248,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Cargo no financiero solo con aceptación que diga servicio, autorización, monto y periodicidad"
+249,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,Desde la notificación de la pérdida los cargos los asume la entidad (I-1440)
+250,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,Póliza propia con cobertura igual o mayor a la ofrecida y sin costo adicional (I-1441)
+250.1,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,La banca pública puede pagar el seguro de microcréditos de hasta US$ 10.000 de capital
+251,sin_regla,,"Servicio de atención al cliente gratuito y con medios adecuados; el reclamo no resuelto pasa al organismo de control, sin plazo en este artículo"
+252,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Cláusulas nulas, aviso de renovación con quince días y canal para terminar el contrato (I-1446)"
+253,sin_regla,,La publicidad debe decir los términos del producto y la entidad responde de cumplirlos; el engaño se aprecia en cada denuncia
+254,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,"Quien no es del sistema no puede captar, hacer actividad financiera habitual ni anunciarse como financiero"
+255,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Veintidós prohibiciones: nueve muy graves y trece graves; siete rigen para las no financieras (I-1443)
+256,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Prohibición de tener el 6 % o más de empresas ajenas a la actividad financiera (I-1444)
+257,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Impedimento de cinco años desde que se cumple la condena por la liquidación
+258,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Diez impedimentos para dirigir una entidad y tope del 40 % de directores compartidos (I-1445)
+259,sin_regla,,"Somete a los servidores de la Junta, el Banco Central, la COSEDE y los organismos de control a las prohibiciones de la LOSEP y al sigilo; la multa por divulgar está en el Art. 272"
 260,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Tres grados de infracción
 261,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Muy graves: reiteración de graves en un año y falta de encaje
 262,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Graves: reiteración de leves en un año

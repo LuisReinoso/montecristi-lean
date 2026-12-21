@@ -667,6 +667,13 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   El Art. 516 todavía dice "juicio verbal sumario" (I-1421). El Art. 78 remite la impugnación al
   Art. 73 y el Art. 114 remite el procedimiento sancionador al Art. 277, los dos derogados por la
   ley del R.O.-S. 31, 7-VII-2017.
+- Otras remisiones desactualizadas del mismo código. El último inciso del Art. 80 somete la
+  impugnación de los actos de la COSEDE al "Estatuto del Régimen Jurídico Administrativo de la
+  Función Ejecutiva" (ERJAFE), aunque el procedimiento administrativo lo regula el COA
+  (R.O.-S. 31, 7-VII-2017). Los Arts. 255.1 y 394.2 remiten a los numerales 37 y 26 del Art. 14,
+  que hoy trae los requisitos de los miembros de la Junta. Los
+  Arts. 284 y 289.11 remiten a los plazos del Art. 192, derogado por la ley del R.O.-S. 443,
+  3-V-2021 (I-1448).
 
 
 ## Código Orgánico de Planificación y Finanzas Públicas (COPLAFIP)

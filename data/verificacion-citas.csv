@@ -5443,6 +5443,79 @@ ComfOperacionesBCE.lean,249,comf,17,sí,no,1.0,122,122,sí,no reconocerá remune
 ComfOperacionesBCE.lean,250,comf,14,sí,no,1.0,122,122,sí,podrá determinar la remuneración sobre el exceso de depósitos mantenidos por concepto de reservas
 ComfOperacionesBCE.lean,263,comf,16,sí,no,1.0,126,126,sí,podrá emitir valores a corto plazo menores a 360 días denominados títulos del banco central tbc
 ComfOperacionesBCE.lean,276,comf,19,sí,no,1.0,127,127,sí,únicamente a través de operaciones de reporto o compra definitiva de valores emitidos por el banco central del ecuador
+ComfProhibiciones.lean,22,comf,20,sí,no,1.0,254,254,sí,captar recursos de terceros o realizar en forma habitual las actividades financieras definidas en el artículo 143 de est
+ComfProhibiciones.lean,24,comf,6,sí,no,1.0,254,254,sí,hacer publicidad o uso de avisos
+ComfProhibiciones.lean,37,comf,13,sí,no,1.0,255 261 262,261,sí,artículo 255 numerales 1 2 3 4 5 6 7 8 y 9
+ComfProhibiciones.lean,38,comf,14,sí,no,1.0,255 261 262,262,sí,numerales 10 11 12 13 14 15 16 17 18 19 20 y 21
+ComfProhibiciones.lean,39,comf,8,sí,no,1.0,255 261 262,60 62 147 152.2 255 280,sí,los derechos de los usuarios y o clientes
+ComfProhibiciones.lean,40,comf,12,sí,no,1.0,255 261 262,262,sí,no observar las disposiciones relacionadas con los derechos de los usuarios financieros
+ComfProhibiciones.lean,52,comf,35,sí,no,1.0,255,255,sí,las entidades no financieras que otorguen crédito por sobre los límites establecidos por la junta están sujetas a las pr
+ComfProhibiciones.lean,64,comf,30,sí,no,1.0,385,385,sí,la inobservancia de las prohibiciones señaladas en los numerales 1 2 y 3 serán sancionadas como infracciones muy graves
+ComfProhibiciones.lean,82,comf,28,sí,no,1.0,424,424,sí,las prohibiciones señaladas en los numerales 1 2 y 3 serán sancionadas como infracciones muy graves y la determinada en
+ComfProhibiciones.lean,92,comf,6,sí,no,1.0,255 265 424,424,sí,lo determinado en el artículo 255
+ComfProhibiciones.lean,110,comf,32,sí,no,1.0,457,457,sí,las prohibiciones señaladas en los numerales 1 5 6 y 7 serán sancionadas como infracciones muy graves y las determinadas
+ComfProhibiciones.lean,120,comf,32,sí,no,1.0,432,432,sí,no podrán captar recursos monetarios del público excepto cuando emitan obligaciones en los términos de la ley de mercado
+ComfProhibiciones.lean,127,comf,6,sí,no,1.0,438 475,438,sí,cuyos accionistas sean entidades financieras privadas
+ComfProhibiciones.lean,128,comf,17,sí,no,1.0,438 475,438 475,sí,no podrán invertir en el capital de otra persona jurídica pertenezca o no al sistema financiero nacional
+ComfProhibiciones.lean,130,comf,8,sí,no,1.0,438 475,438 475,sí,infracción muy grave sin perjuicio de su desinversión
+ComfProhibiciones.lean,144,comf,5,sí,no,1.0,256,7 169 183 216 238 256 294 313 399 innumerado-tras-520-7,sí,con propiedad patrimonial con influencia
+ComfProhibiciones.lean,146,comf,20,sí,no,1.0,256,256,sí,mantengan nexos económicos societarios de negocios y o familiares y en conjunto superen los porcentaje o valores del art
+ComfProhibiciones.lean,150,comf,12,sí,no,1.0,256,256,sí,dicha prohibición no aplicará para accionistas que sean entidades del sector público
+ComfProhibiciones.lean,161,comf,18,sí,no,1.0,256,256,sí,el 6 o más de los títulos representativos del capital de sociedades mercantiles ajenas a la actividad financiera
+ComfProhibiciones.lean,163,comf,7,sí,no,1.0,256,256,sí,por medio de sus cónyuges o convivientes
+ComfProhibiciones.lean,184,comf,29,sí,no,1.0,256,256,sí,una vez descontados los gastos en los que hubiera incurrido el estado y el monto de las sanciones correspondientes serán
+ComfProhibiciones.lean,195,comf,9,sí,no,1.0,257,257,sí,formar parte de una entidad del sistema financiero nacional
+ComfProhibiciones.lean,196,comf,17,sí,no,1.0,257,257,sí,regirá durante cinco años contados a partir de la fecha en que hubieren cumplido su sentencia condenatoria
+ComfProhibiciones.lean,247,comf,5,sí,no,1.0,258,258,sí,por más de sesenta días
+ComfProhibiciones.lean,248,comf,8,sí,no,1.0,258,258,sí,en el transcurso de los últimos cinco años
+ComfProhibiciones.lean,248,comf,12,sí,no,1.0,258,258,sí,en el transcurso de los últimos sesenta días tengan obligaciones en firme
+ComfProhibiciones.lean,250,comf,11,sí,no,1.0,258,258,sí,mientras penda la pena y hasta cinco años después de cumplida
+ComfProhibiciones.lean,251,comf,12,sí,no,1.0,258,53 258,sí,el pariente dentro del cuarto grado de consanguinidad o segundo de afinidad
+ComfProhibiciones.lean,276,comf,24,sí,no,1.0,258,258,sí,las prohibiciones contenidas en los numerales 2 al 9 de este artículo son aplicables a los representantes legales vicepr
+ComfProhibiciones.lean,283,comf,22,sí,no,1.0,258,258,sí,a excepción del numeral 7 también en los casos en los que se trate de hechos supervenientes al ejercicio de las funcione
+ComfProhibiciones.lean,328,comf,34,sí,no,1.0,258,258,sí,no más del 40 de los directores o miembros del consejo de administración de una entidad que controle un grupo financiero
+ComfProhibiciones.lean,340,comf,46,sí,no,1.0,440,440,sí,no podrán ser representantes legales de las entidades que conforman el sector financiero popular y solidario quienes fue
+ComfPrudencia.lean,23,comf,31,sí,no,1.0,201,201,sí,no se podrá suspender o poner término a la atención al público sin previa notificación a la respectiva superintendencia
+ComfPrudencia.lean,37,comf,22,sí,no,1.0,205,205,sí,las pérdidas esperadas de los activos de riesgo se cubrirán con provisiones en tanto que las pérdidas inesperadas se cub
+ComfPrudencia.lean,50,comf,8,sí,no,1.0,206,206,sí,provisiones específicas por desvalorización de activos y contingentes
+ComfPrudencia.lean,57,comf,7,sí,no,1.0,206,206,sí,cualquier otra provisión que determine la junta
+ComfPrudencia.lean,61,comf,11,sí,no,1.0,206,206,sí,las entidades financieras públicas y privadas deberán constituir las siguientes provisiones
+ComfPrudencia.lean,63,comf,14,sí,no,1.0,206,206,sí,siendo obligatorias para el segmento 1 las contempladas en los numerales de este artículo
+ComfPrudencia.lean,82,comf,6,sí,no,1.0,207,207,sí,no podrá superar los tres años
+ComfPrudencia.lean,87,comf,18,sí,no,1.0,207,207,sí,previo al castigo de las obligaciones estas deberán estar provisionadas al 100 de su valor registrado en libros
+ComfPrudencia.lean,89,comf,15,sí,no,1.0,207,207,sí,cuyo monto no supere los cincuenta dólares de los estados unidos de américa usd 50
+ComfPrudencia.lean,113,comf,25,sí,no,1.0,207,207,sí,no la libera de continuar con el cobro de las sumas comprometidas ni tampoco releva al responsable del crédito de su con
+ComfPrudencia.lean,115,comf,26,sí,no,1.0,207,207,sí,libera a la entidad de continuar con el cobro de las sumas comprometidas pero no releva al responsable del crédito de su
+ComfPrudencia.lean,136,comf,5,sí,no,1.0,207.1,207.1,sí,de dudoso recaudo en adelante
+ComfPrudencia.lean,142,comf,32,sí,no,1.0,207.1,207.1,sí,siempre que los montos adeudados no superen los diez mil dólares de los estados unidos de américa usd 10 000 correspondi
+ComfPrudencia.lean,145,comf,12,sí,no,1.0,207.1,207.1,sí,que emita el presidente de la república a través de decreto ejecutivo
+ComfPrudencia.lean,161,comf,39,sí,no,1.0,207.2,207.2,sí,mediante decreto ejecutivo se podrá disponer que las entidades financieras públicas condonen los intereses de operacione
+ComfPrudencia.lean,172,comf,26,sí,no,1.0,219,219,sí,hasta el 31 de marzo de cada año aprobará los estados financieros auditados de las entidades financieras con corte al 31
+ComfPrudencia.lean,178,comf,23,sí,no,1.0,219,219,sí,suscritos por el representante legal y el contador general de la entidad y contarán con la opinión de los auditores inte
+ComfPrudencia.lean,194,comf,28,sí,no,1.0,225,225,sí,por el plazo de diez años contados a partir de la conclusión de la operación correspondiente y por quince años en el for
+ComfPrudencia.lean,211,comf,18,sí,no,1.0,455,455,sí,cuando sus activos superen usd 5000 000 00 cinco millones de dólares de los estados unidos de américa
+ComfPrudencia.lean,213,comf,10,sí,no,1.0,455,455,sí,se ajustará anualmente conforme al índice de precios al consumidor
+ComfPrudencia.lean,217,comf,8,sí,no,1.0,228 426 455,228,sí,tendrán un auditor interno y un auditor externo
+ComfPrudencia.lean,218,comf,7,sí,no,1.0,228 426 455,426,sí,contarán con un auditor interno y externo
+ComfPrudencia.lean,232,comf,14,sí,no,1.0,231,231,sí,podrá ser contratado por las entidades financieras por un periodo de hasta cinco años
+ComfPrudencia.lean,248,comf,8,sí,no,1.0,231,231,sí,a su solo criterio y de forma motivada
+ComfPrudencia.lean,249,comf,22,sí,no,1.0,231,231,sí,la entidad financiera no podrá terminar el contrato con el auditor externo sin contar con la autorización del organismo
+ComfPrudencia.lean,258,comf,8,sí,no,1.0,231,231,sí,en un plazo no mayor a 30 días
+ComfPrudencia.lean,261,comf,29,sí,no,1.0,233,233,sí,no puede ser auditor externo la persona natural o jurídica que hubiese prestado servicios diferentes a los de auditoría
+ComfPrudencia.lean,271,comf,20,sí,no,1.0,233,233,sí,no podrá dentro del año siguiente a la terminación de su contrato prestar ningún otro servicio a la entidad auditada
+ComfPrudencia.lean,285,comf,13,sí,no,1.0,233,233,sí,tendrán obligatoriamente el mismo auditor externo o firmas corresponsales o asociadas con este
+ComfPrudencia.lean,306,comf,14,sí,no,1.0,235,235,sí,los informes de auditoría son reservados al público por el plazo de diez años
+ComfPrudencia.lean,307,comf,19,sí,no,1.0,235,235,sí,en los procesos de investigación a cargo de la fiscalía general del estado o la contraloría general del estado
+ComfPrudencia.lean,308,comf,6,sí,no,1.0,235,235,sí,cuando sean solicitados por la junta
+ComfPrudencia.lean,330,comf,9,sí,no,1.0,238,238,sí,hasta por el monto de sus acciones o participaciones
+ComfPrudencia.lean,332,comf,5,sí,no,1.0,238,238,sí,inclusive con su patrimonio personal
+ComfPrudencia.lean,334,comf,8,sí,no,1.0,238,238,sí,solidariamente y por la totalidad del déficit patrimonial
+ComfPrudencia.lean,339,comf,14,sí,no,1.0,238,238,sí,en caso de que hayan incurrido en culpa grave o dolo y culpa leve
+ComfPrudencia.lean,341,comf,8,sí,no,1.0,238,238,sí,ejerzan la administración de la entidad financiera privada
+ComfPrudencia.lean,392,comf,9,sí,no,1.0,242,242,sí,de manera directa sin restricción trámite o intermediación alguna
+ComfPrudencia.lean,393,comf,7,sí,no,1.0,242,18 242,sí,a través de los organismos de control
+ComfPrudencia.lean,394,comf,13,sí,no,1.0,242,242,sí,serán procesados de acuerdo con las disposiciones de este código y la ley
+ComfPrudencia.lean,395,comf,20,sí,no,1.0,242,242,sí,a través de los organismos de control los que previa determinación sobre su causa y fines la recabarán y entregarán
 ComfSanciones.lean,25,comf,10,sí,no,1.0,260,260,sí,las infracciones se califican como muy graves graves y leves
 ComfSanciones.lean,40,comf,6,sí,no,1.0,261 262,261 262 innumerado-tras-520-7,sí,en el plazo de un año
 ComfSanciones.lean,41,comf,14,sí,no,1.0,261 262,261,sí,la comisión reiterada de la misma infracción grave en el plazo de un año
@@ -5510,6 +5583,31 @@ ComfSeguroDepositos.lean,402,comf,7,sí,no,1.0,343,343,sí,liquidación voluntar
 ComfSeguroDepositos.lean,403,comf,8,sí,no,1.0,343,343,sí,el exceso del aporte en caso de fusiones
 ComfSeguroDepositos.lean,415,comf,11,sí,no,1.0,344,344,sí,que tengan pólizas vigentes con la totalidad de la prima cancelada
 ComfSeguroDepositos.lean,416,comf,23,sí,no,1.0,344,344,sí,cubrirá dentro del monto establecido por la junta el valor de los siniestros pendientes de pago a la fecha de la liquida
+ComfServicios.lean,20,comf,14,sí,no,1.0,245,245,sí,deberán presentar a sus accionistas y socios según corresponda al menos la siguiente información
+ComfServicios.lean,28,comf,13,sí,no,1.0,245 263,263,sí,no proporcionar a los accionistas o socios la información dispuesta en este código
+ComfServicios.lean,39,comf,41,sí,no,1.0,246,246,sí,para quienes no hayan señalado un correo electrónico se deberá remitir un ejemplar del documento físico del contrato del
+ComfServicios.lean,42,comf,9,sí,no,1.0,246,246,sí,cuando la institución financiera requiera la firma del usuario
+ComfServicios.lean,48,comf,10,sí,no,1.0,246,246,sí,la certificación bancaria física que se requiera no tendrá costo
+ComfServicios.lean,58,comf,10,sí,no,1.0,247,247,sí,hayan sido aceptadas de manera previa voluntaria inequívoca y expresa
+ComfServicios.lean,59,comf,9,sí,no,1.0,247,247,sí,servicios que no han sido prestados por la entidad
+ComfServicios.lean,60,comf,12,sí,no,1.0,247,247,sí,que no estén autorizados por la junta de política y regulación financiera
+ComfServicios.lean,65,comf,22,sí,no,1.0,158.1 247,247,sí,cualquier cargo efectuado en contra de esta disposición deberá ser restituido al usuario y o cliente juntamente con los
+ComfServicios.lean,80,comf,7,sí,no,1.0,248,248,sí,los elementos esenciales del servicio no financiero
+ComfServicios.lean,82,comf,6,sí,no,1.0,248,248,sí,la autorización del cargo o cobro
+ComfServicios.lean,86,comf,6,sí,no,1.0,248,248,sí,voluntaria previa expresa clara e inequívoca
+ComfServicios.lean,90,comf,24,sí,no,1.0,248,248,sí,si cumplen con la regulación que la junta de política y regulación financiera expida para el efecto y únicamente si cuen
+ComfServicios.lean,92,comf,8,sí,no,1.0,248,248,sí,deberá referirse al menos a los elementos esenciales
+ComfServicios.lean,108,comf,11,sí,no,1.0,249,249,sí,a partir de la hora en que se notifiquen dichos eventos
+ComfServicios.lean,109,comf,18,sí,no,1.0,249,249,sí,no hayan tomado en cuenta la notificación de pérdida sustracción robo o hurto serán asumidos por la entidad
+ComfServicios.lean,111,comf,11,sí,no,1.0,249,249,sí,fraudes informáticos causados por la debilidad o defectos en sus sistemas
+ComfServicios.lean,112,comf,8,sí,no,1.0,249,249,sí,imputables a éstos serán de su propia responsabilidad
+ComfServicios.lean,134,comf,23,sí,no,1.0,250,250,sí,las condiciones de cobertura deberán ser iguales o mayores a las alternativas ofrecidas sin que por este motivo se pueda
+ComfServicios.lean,141,comf,23,sí,no,1.0,250,250,sí,no podrán exigir ni cobrar a sus usuarios y o clientes por concepto de seguro de desgravamen ningún otro tipo de seguros
+ComfServicios.lean,149,comf,35,sí,no,1.0,250.1,250.1,sí,previa aprobación del directorio asumir los costos relacionados a los seguros obligatorios para operaciones de crédito d
+ComfServicios.lean,167,comf,9,sí,no,1.0,252,252,sí,renuncia o disminución de un derecho del usuario financiero
+ComfServicios.lean,172,comf,5,sí,no,1.0,252,252,sí,serán nulas de pleno derecho
+ComfServicios.lean,182,comf,14,sí,no,1.0,252,252,sí,será notificada con quince 15 días de anticipación a los medios de contacto registrados
+ComfServicios.lean,193,comf,38,sí,no,1.0,252,252,sí,no se podrá obligar al usuario y o cliente a dar por terminado el contrato del servicio de manera presencial o por un ca
 ComfServidores.lean,22,comf,30,sí,no,1.0,7,7,sí,por la titularidad del 1 o más del capital suscrito y pagado de la entidad regulada o controlada o el equivalente a mil
 ComfServidores.lean,32,comf,14,sí,no,1.0,7,7,sí,está obligado a dar a conocer el hecho por escrito a su autoridad nominadora
 ComfServidores.lean,35,comf,14,sí,no,1.0,7,7,sí,deberá desprenderse de los títulos que originen el conflicto de intereses de carácter patrimonial
@@ -5540,17 +5638,23 @@ ComfServidores.lean,241,comf,23,sí,no,1.0,119,119,sí,deberá presentar al meno
 ComfServidores.lean,245,comf,6,sí,no,1.0,139,139,sí,serán transferidos mensualmente a dicha institución
 ComfServidores.lean,248,comf,9,sí,no,1.0,157,157,sí,deberán entregar semestralmente a la superintendencia competente un reporte
 ComfServidores.lean,251,comf,10,sí,no,1.0,342,342,sí,estarán sujetas a la verificación anual de una auditoría externa
-ComfServidores.lean,277,comf,7,sí,no,1.0,17,17 62,sí,durante el primer trimestre de cada año
-ComfServidores.lean,280,comf,12,sí,no,1.0,62,62,sí,durante el primer trimestre de cada año respecto al ejercicio económico anterior
-ComfServidores.lean,283,comf,18,sí,no,1.0,32,32,sí,dentro de los cuatro meses posteriores al cierre de su ejercicio fiscal el banco central del ecuador publicará
-ComfServidores.lean,303,comf,17,sí,no,1.0,186,186,sí,anualmente dentro de los noventa días de finalizado el ejercicio económico o cuando lo solicite la superintendencia
-ComfServidores.lean,310,comf,36,sí,no,1.0,24,24,sí,empezarán a regir desde la fecha de su publicación en el registro oficial salvo aquellas respecto de las cuales la propi
-ComfServidores.lean,318,comf,15,sí,no,1.0,24,24,sí,en el término máximo de dos días desde su expedición excepto aquellas calificadas como reservadas
-ComfServidores.lean,324,comf,29,sí,no,1.0,24,24,sí,únicamente cuando las decisiones impliquen el uso de recursos fiscales afecten financiamiento pre existente otorgado al
-ComfServidores.lean,339,comf,9,sí,no,1.0,71,71,sí,empezarán a regir desde la fecha de su notificación
-ComfServidores.lean,354,comf,20,sí,no,1.0,72 77 93,72 77,sí,perderán su condición de reservados después de un 1 año desde la fecha de la resolución que dispone la liquidación
-ComfServidores.lean,356,comf,18,sí,no,1.0,72 77 93,93,sí,después de ciento ochenta días desde la fecha de la resolución que dispone la liquidación de una entidad
-ComfServidores.lean,370,comf,24,sí,no,1.0,72 77,72 77,sí,no tendrán el carácter de reservados ni gozarán de sigilo bancario ante la asamblea nacional fiscalía general del estado
+ComfServidores.lean,254,comf,14,sí,no,1.0,221,221,sí,al menos una vez año al cierre de cada ejercicio al 31 de diciembre
+ComfServidores.lean,257,comf,9,sí,no,1.0,237,237,sí,será efectuada al 31 de diciembre de cada año
+ComfServidores.lean,260,comf,20,sí,no,1.0,237,237,sí,será revisada al menos trimestralmente para las entidades de los sectores financieros público privado y popular y solida
+ComfServidores.lean,264,comf,10,sí,no,1.0,351,351,sí,estará sujeto a la verificación anual de una auditoría externa
+ComfServidores.lean,268,comf,6,sí,no,1.0,414,414,sí,informar al directorio al menos mensualmente
+ComfServidores.lean,269,comf,11,sí,no,1.0,414,414,sí,que sean superiores al 2 del patrimonio técnico de la entidad
+ComfServidores.lean,296,comf,7,sí,no,1.0,17,17 62,sí,durante el primer trimestre de cada año
+ComfServidores.lean,299,comf,12,sí,no,1.0,62,62,sí,durante el primer trimestre de cada año respecto al ejercicio económico anterior
+ComfServidores.lean,302,comf,18,sí,no,1.0,32,32,sí,dentro de los cuatro meses posteriores al cierre de su ejercicio fiscal el banco central del ecuador publicará
+ComfServidores.lean,322,comf,17,sí,no,1.0,186,186,sí,anualmente dentro de los noventa días de finalizado el ejercicio económico o cuando lo solicite la superintendencia
+ComfServidores.lean,329,comf,36,sí,no,1.0,24,24,sí,empezarán a regir desde la fecha de su publicación en el registro oficial salvo aquellas respecto de las cuales la propi
+ComfServidores.lean,337,comf,15,sí,no,1.0,24,24,sí,en el término máximo de dos días desde su expedición excepto aquellas calificadas como reservadas
+ComfServidores.lean,343,comf,29,sí,no,1.0,24,24,sí,únicamente cuando las decisiones impliquen el uso de recursos fiscales afecten financiamiento pre existente otorgado al
+ComfServidores.lean,358,comf,9,sí,no,1.0,71,71,sí,empezarán a regir desde la fecha de su notificación
+ComfServidores.lean,373,comf,20,sí,no,1.0,72 77 93,72 77,sí,perderán su condición de reservados después de un 1 año desde la fecha de la resolución que dispone la liquidación
+ComfServidores.lean,375,comf,18,sí,no,1.0,72 77 93,93,sí,después de ciento ochenta días desde la fecha de la resolución que dispone la liquidación de una entidad
+ComfServidores.lean,389,comf,24,sí,no,1.0,72 77,72 77,sí,no tendrán el carácter de reservados ni gozarán de sigilo bancario ante la asamblea nacional fiscalía general del estado
 ComfSolvencia.lean,24,comf,15,sí,no,1.0,165,165,sí,el capital suscrito y pagado será al menos el 50 del monto del capital autorizado
 ComfSolvencia.lean,33,comf,18,sí,no,1.0,168,168,sí,constituir un fondo de reserva legal que ascenderá al menos al 50 de su capital suscrito y pagado
 ComfSolvencia.lean,37,comf,18,sí,no,1.0,168,168,sí,para formar esta reserva legal las entidades financieras destinarán por lo menos el 10 de sus utilidades anuales

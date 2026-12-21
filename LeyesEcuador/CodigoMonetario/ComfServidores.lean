@@ -3,7 +3,7 @@ import LeyesEcuador.CodigoMonetario.ComfGobierno
 import LeyesEcuador.CodigoMonetario.ComfLimitesCredito
 
 /-!
-# Conflictos de intereses, auditores, informes y reserva (Código Orgánico Monetario y Financiero, Arts. 7, 8, 17, 24, 32, 36, 49, 53, 57.1, 57.2, 57.3, 62, 71, 72, 77, 84, 85, 93, 119, 139, 157, 186 y 342)
+# Conflictos de intereses, auditores, informes y reserva (Código Orgánico Monetario y Financiero, Arts. 7, 8, 17, 24, 32, 36, 49, 53, 57.1, 57.2, 57.3, 62, 71, 72, 77, 84, 85, 93, 119, 139, 157, 186, 221, 237, 342, 351 y 414)
 
 Autor: Daniel Sánchez
 
@@ -251,15 +251,34 @@ inductive ActoPeriodico where
   /-- Art. 342: las cuentas del Fondo de Liquidez "estarán sujetas a la
   verificación anual de una auditoría externa". -/
   | auditoriaFondoDeLiquidez
+  /-- Art. 221: los estados financieros se publican "al menos una vez año al
+  cierre de cada ejercicio al 31 de diciembre". -/
+  | publicacionDeEstadosFinancieros
+  /-- Art. 237: la calificación de riesgo "será efectuada al 31 de diciembre de
+  cada año". -/
+  | calificacionDeRiesgo
+  /-- Art. 237: la calificación "será revisada al menos trimestralmente para las
+  entidades de los sectores financieros público, privado y popular y solidario
+  segmento 1". -/
+  | revisionDeLaCalificacion
+  /-- Art. 351: el Fondo de Seguros Privados "estará sujeto a la verificación
+  anual de una auditoría externa". -/
+  | auditoriaFondoDeSegurosPrivados
+  /-- Art. 414, numeral 1: el representante legal de una entidad privada debe
+  "Informar al directorio, al menos mensualmente" de las operaciones con una misma
+  persona o grupo "que sean superiores al 2% del patrimonio técnico de la
+  entidad". -/
+  | informeDeConcentracion
   deriving Repr, DecidableEq
 
 /-- Meses que pueden pasar como máximo entre dos actos seguidos. -/
 def mesesEntreActos : ActoPeriodico → Nat
-  | .sesionDeLaJunta | .balancePorSistemas | .rendimientosDelIESS => 1
+  | .sesionDeLaJunta | .balancePorSistemas | .rendimientosDelIESS | .informeDeConcentracion => 1
   | .sesionCOSEDE => 2
-  | .saldoDeCreditos => 3
+  | .saldoDeCreditos | .revisionDeLaCalificacion => 3
   | .actividadesCOSEDE | .informeDeLiquidez | .reporteDeReclamos => 6
   | .informeDeReservas | .gestionDelGerente | .auditoriaExternaBCE | .auditoriaFondoDeLiquidez => 12
+  | .publicacionDeEstadosFinancieros | .calificacionDeRiesgo | .auditoriaFondoDeSegurosPrivados => 12
 
 /-- El acto está al día. -/
 def alDia (a : ActoPeriodico) (mesesDesdeElUltimo : Nat) : Bool :=
