@@ -86,8 +86,11 @@ Ediciones Legales que publica la ESPOL, con última reforma del 18-V-2026
 (<https://www.dspace.espol.edu.ec/bitstreams/803f1a69-34d0-4081-9b76-be66bfdecb23/download>). Lo que
 trae de esa fecha es la Resolución 04-2026 de la Corte Nacional (R.O.-S. 286), un criterio sobre el
 fondo global de la jubilación patronal (Art. 218) que no cambia el texto del código. 14 citas de la
-copia de Lexis no aparecen igual en esa edición. Las siete revisadas difieren en la escritura
-("quince (15) días", "Mas" por "Más") o en el corte del texto. Las citas se siguen comparando con Lexis.
+copia de Lexis no aparecen igual en esa edición. Trece difieren en la escritura ("quince (15) días",
+"Mas" por "Más"), en las tildes o en cómo la edición presenta los cuadros. La otra es el Art. 139: Ediciones
+Legales, con la Ley 2006-39 (R.O. 250, 13-IV-2006), dice "mujeres y adolescentes de quince años" y no
+trae las filas "Varones hasta 16 años 35" y "Mujeres hasta 18 años 20", que Lexis conserva. El límite
+que calcula el modelo desde los 15 años es el mismo con las dos copias, porque aplica el menor. Las citas se siguen comparando con Lexis.
 
 Las tres copias coinciden en los artículos formalizados. No se pudo descartar
 del todo una reforma entre abril y diciembre de 2026.
