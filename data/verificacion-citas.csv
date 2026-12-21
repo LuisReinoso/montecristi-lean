@@ -5995,6 +5995,53 @@ LopdVehiculos.lean,196,lopd,12,sí,no,1.0,94,94,sí,deberá ser conducidos por l
 LopdVehiculos.lean,198,lopd,11,sí,no,1.0,94,94,sí,comprendidos hasta el segundo grado de consanguinidad y primero de afinidad
 LopdVehiculos.lean,199,lopd,29,sí,no,1.0,94,94,sí,siempre que justifique que la persona con discapacidad se encuentra bajo su protección cuidado o relación de dependencia
 LopdVehiculos.lean,202,lopd,8,sí,no,1.0,94,94,sí,debidamente justificadas y comprobables de ser el caso
+CoplafipComiteDeuda.lean,20,coplafip,39,sí,no,1.0,138,138,sí,estará integrado por el presidente a de la república o su delegado quien lo presidirá el ministro a a cargo de las finan
+CoplafipComiteDeuda.lean,35,coplafip,18,sí,no,1.0,139,139,sí,autorizará mediante resolución la contratación o novación de operaciones de endeudamiento público en el presupuesto gene
+CoplafipComiteDeuda.lean,36,coplafip,34,sí,no,1.0,139,139,sí,cada entidad del sector público que tenga la calidad de persona jurídica de derecho público con la autorización previa d
+CoplafipComiteDeuda.lean,40,coplafip,36,sí,no,1.0,139,139,sí,se exceptúan las líneas contingentes contratadas por el banco central del ecuador por cuenta propia para atender necesid
+CoplafipComiteDeuda.lean,53,coplafip,19,sí,no,1.0,140,140,sí,se excluyen los contratos de mutuo de deuda pública interna de los gobiernos autónomos descentralizados y la deuda flota
+CoplafipComiteDeuda.lean,59,coplafip,40,sí,no,1.0,140,140,sí,cuyo monto no supere el 0 15 del presupuesto general del estado que no requiera garantía soberana no deberá contar con e
+CoplafipComiteDeuda.lean,89,coplafip,28,sí,no,1.0,141,141,sí,que con la operación no se exceda el límite de endeudamiento previsto en este código ni el fijado por la asamblea nacion
+CoplafipComiteDeuda.lean,91,coplafip,10,sí,no,1.0,141,141,sí,que el endeudamiento público sea sostenible y conveniente al estado
+CoplafipComiteDeuda.lean,92,coplafip,9,sí,no,1.0,141,141,sí,que el proyecto o programa haya sido declarado prioritario
+CoplafipComiteDeuda.lean,111,coplafip,38,sí,no,1.0,142,142,sí,en el caso de emisiones de títulos valores de la banca pública cuyo monto anual supere el 0 15 del presupuesto general d
+CoplafipComiteDeuda.lean,122,coplafip,52,sí,no,1.0,144,144,sí,toda emisión de bonos en moneda de curso legal o extranjera se negociará en forma universal a través de las bolsas de va
+CoplafipComiteDeuda.lean,132,coplafip,14,sí,no,1.0,145,145,sí,se hará por medio del banco central del ecuador como agente oficial del estado
+CoplafipComiteDeuda.lean,133,coplafip,18,sí,no,1.0,145,145,sí,esta disposición no será aplicable a las obligaciones de emisión propias de las entidades de banca pública competentes
+CoplafipComiteDeuda.lean,148,coplafip,53,sí,no,1.0,146,146,sí,en ningún caso se otorgará garantías por parte del estado o de sus entidades a favor de personas naturales o jurídicas d
+CoplafipComiteDeuda.lean,167,coplafip,24,sí,no,1.0,146,146,sí,proyectos y programas de inversión en infraestructura o para proyectos programas de inversión que generen la rentabilida
+CoplafipComiteDeuda.lean,169,coplafip,10,sí,no,1.0,146,146,sí,que cuentan con capacidad de pago de la deuda respectiva
+CoplafipComiteDeuda.lean,170,coplafip,26,sí,no,1.0,146,146,sí,no se podrán emitir garantías soberanas a las otras entidades organismos y entidades del sector público para operaciones
+CoplafipComiteDeuda.lean,172,coplafip,26,sí,no,1.0,146,146,sí,se deberá establecer e instrumentar los mecanismos necesarios para la restitución de los valores que el estado pudiere l
+CoplafipComiteDeuda.lean,190,coplafip,23,sí,no,1.0,147,147,sí,en pago de valores que hubiere cancelado con los costos financieros que se hubiere pactado en el respectivo convenio de
+CoplafipDeuda.lean,43,coplafip,26,sí,no,1.0,123,123,sí,además constituyen endeudamiento público las obligaciones no pagadas y registradas de los presupuestos clausurados así c
+CoplafipDeuda.lean,45,coplafip,27,sí,no,1.0,123,123,sí,los convenios de pago que contemplen o no costos cuya entrada en vigencia no provoca de forma inmediata una extinción de
+CoplafipDeuda.lean,47,coplafip,13,sí,no,1.0,123,123,sí,derechos contractuales originados o vinculados a operaciones ordinarias que no requieran garantía soberana
+CoplafipDeuda.lean,48,coplafip,16,sí,no,1.0,123,123,sí,las obligaciones pendientes de pago que sean canceladas en el mismo ejercicio fiscal de su devengo
+CoplafipDeuda.lean,49,coplafip,14,sí,no,1.0,123,123,sí,líneas contingentes contratadas por el banco central del ecuador para atender necesidades de liquidez
+CoplafipDeuda.lean,51,coplafip,28,sí,no,1.0,123,123,sí,cualquier título valor o nota del tesoro con un plazo de menos de trescientos sesenta 360 días superado ese plazo todo t
+CoplafipDeuda.lean,79,coplafip,22,sí,no,1.0,123,123,sí,un pasivo contingente solo se constituirá en deuda pública en el monto correspondiente a la parte de la obligación que f
+CoplafipDeuda.lean,99,coplafip,6,sí,no,1.0,126,126,sí,que tengan capacidad financiera de pago
+CoplafipDeuda.lean,99,coplafip,18,sí,no,1.0,126,126,sí,refinanciamiento de deuda pública externa o renegociación de deuda pública interna en condiciones más beneficiosas para
+CoplafipDeuda.lean,102,coplafip,39,sí,no,1.0,126,126,sí,se prohíbe el endeudamiento para gasto permanente con excepción de los que prevé la constitución de la república para sa
+CoplafipDeuda.lean,114,coplafip,20,sí,no,1.0,129,129,sí,igualmente se prohíbe cubrir con recursos originados en el endeudamiento público los gastos de carácter permanente excep
+CoplafipDeuda.lean,120,coplafip,66,sí,no,1.0,129,129,sí,se prohíbe a todas las entidades del sector público excepto a la banca pública y las entidades públicas crediticias la r
+CoplafipDeuda.lean,134,coplafip,19,sí,no,1.0,innumerado-tras-127-1,innumerado-tras-127-1,sí,previa petición y aceptación de las partes podrán ser pagados con títulos de deuda pública y certificados de tesorería
+CoplafipDeuda.lean,135,coplafip,22,sí,no,1.0,innumerado-tras-127-1,innumerado-tras-127-1,sí,este mecanismo de pago podrá utilizarse hasta por un monto máximo equivalente al tres por ciento 3 del producto interno
+CoplafipDeuda.lean,144,coplafip,32,sí,no,1.0,innumerado-tras-127-1,innumerado-tras-127-1,sí,a valor de mercado aún si su valor de mercado se ubique por encima o por debajo de valor par no se podrán negociar estos
+CoplafipDeuda.lean,154,coplafip,16,sí,no,1.0,128,128,sí,todo contrato o convenio de deuda pública celebrado por extranjeros domiciliados o no en el país
+CoplafipDeuda.lean,155,coplafip,19,sí,no,1.0,128,128,sí,lleva implícito la condición de renuncia a toda reclamación por vía diplomática aunque se suscriban fuera del territorio
+CoplafipDeuda.lean,166,coplafip,18,sí,no,1.0,130,130,sí,ningún contrato u operación de endeudamiento público comprometerá rentas activos o bienes de carácter específico del sec
+CoplafipDeuda.lean,167,coplafip,8,sí,no,1.0,130,130,sí,los proyectos que tienen capacidad financiera de pago
+CoplafipDeuda.lean,168,coplafip,13,sí,no,1.0,130,130,sí,que permitan al estado obtener recursos usando sus activos con los sustentos adecuados
+CoplafipDeuda.lean,177,coplafip,6,sí,no,1.0,innumerado-tras-130-1,innumerado-tras-130-1,sí,con entidades del sector financiero público
+CoplafipDeuda.lean,178,coplafip,22,sí,no,1.0,innumerado-tras-130-1,innumerado-tras-130-1,sí,estarán respaldados por la pignoración de rentas de la totalidad de ingresos de la entidad deudora en el banco central d
+CoplafipDeuda.lean,183,coplafip,36,sí,no,1.0,131,131,sí,en ningún caso las entidades del sector público entregarán certificados bonos y otros títulos de deuda pública en pago d
+CoplafipDeuda.lean,185,coplafip,5,sí,no,1.0,131,131 171,sí,por acuerdo de las partes
+CoplafipDeuda.lean,194,coplafip,23,sí,no,1.0,133,133,sí,programas y proyectos de inversión en infraestructura o con capacidad de pago calificados como prioritarios por el ente
+CoplafipDeuda.lean,202,coplafip,13,sí,no,1.0,137,137,sí,sin ser de deuda pública fueren indispensables para coadyuvar a los señalados propósitos
+CoplafipDeuda.lean,203,coplafip,15,sí,no,1.0,137,137,sí,estarán exceptuados del trámite previsto por la ley orgánica del sistema nacional de contratación pública
+CoplafipDeuda.lean,208,coplafip,13,sí,no,1.0,137,137,sí,hasta que culmine la operación respectiva inmediatamente después toda la información será publicada
 CoplafipInversion.lean,27,coplafip,23,sí,no,1.0,56 61,56,sí,los ejecutores de los programas y proyectos de inversión pública deberán disponer de la evaluación de viabilidad y los e
 CoplafipInversion.lean,29,coplafip,19,sí,no,1.0,56 61,61,sí,ningún programa o proyecto podrá recibir financiamiento público si no ha sido debidamente registrado en el banco de proy
 CoplafipInversion.lean,34,coplafip,20,sí,no,1.0,60,60,sí,únicamente los programas y proyectos incluidos en el plan anual de inversiones podrán recibir recursos del presupuesto g
@@ -6014,6 +6061,23 @@ CoplafipInversion.lean,134,coplafip,15,sí,no,1.0,innumerado-tras-60-1,innumerad
 CoplafipInversion.lean,135,coplafip,22,sí,no,1.0,innumerado-tras-60-1,innumerado-tras-60-1,sí,deberá emitirse un informe técnico que sustente que el proyecto es económica y financieramente viable y que genere un im
 CoplafipInversion.lean,159,coplafip,44,sí,no,1.0,69,69,sí,se realizará por el ente rector de la planificación con excepción de aquellos que reciban y ejecuten las universidades e
 CoplafipInversion.lean,167,coplafip,23,sí,no,1.0,69,69,sí,ejecuten acciones programas y proyectos con recursos provenientes de la cooperación internacional no reembolsable tienen
+CoplafipModificaciones.lean,28,coplafip,33,sí,no,1.0,118,118,sí,rebajar el presupuesto general del estado con excepción de los ingresos de la seguridad social las asignaciones para el
+CoplafipModificaciones.lean,47,coplafip,46,sí,no,1.0,118,118,sí,hasta por un total del 5 respecto de las cifras aprobadas por la asamblea nacional no computarán a este límite los incre
+CoplafipModificaciones.lean,82,coplafip,62,sí,no,1.0,118,118,sí,los incrementos de gasto que computen dentro del cinco por ciento 5 no podrán superar los límites establecidos por las r
+CoplafipModificaciones.lean,102,coplafip,30,sí,no,1.0,118,118,sí,el aumento o disminución sólo se podrá realizar en caso de aumento o disminución de los ingresos permanentes o no perman
+CoplafipModificaciones.lean,117,coplafip,18,sí,no,1.0,118,118,sí,serán puestas en conocimiento de la asamblea nacional en el plazo de 60 días de terminado cada semestre
+CoplafipModificaciones.lean,122,coplafip,7,sí,no,1.0,118,118,sí,se hará cuatrimestralmente para los ajustes respectivos
+CoplafipModificaciones.lean,128,coplafip,46,sí,no,1.0,118,118,sí,únicamente en caso de modificaciones en el presupuesto general del estado que impliquen incrementos de los presupuestos
+CoplafipModificaciones.lean,144,coplafip,9,sí,no,1.0,innumerado-tras-118-1,innumerado-tras-118-1,sí,que superen el límite establecido en el artículo anterior
+CoplafipModificaciones.lean,148,coplafip,17,sí,no,1.0,innumerado-tras-118-1,innumerado-tras-118-1,sí,su trámite será el previsto en el artículo 295 de la constitución de la república del ecuador
+CoplafipModificaciones.lean,158,coplafip,36,sí,no,1.0,innumerado-tras-118-1,innumerado-tras-118-1,sí,en todos los casos y sin excepción alguna todo incremento de los presupuestos aprobados deberá contar con el respectivo
+CoplafipModificaciones.lean,167,coplafip,14,sí,no,1.0,innumerado-tras-118-2,innumerado-tras-118-2,sí,para atender únicamente el incremento de gastos por la materialización de los riesgos fiscales
+CoplafipModificaciones.lean,177,coplafip,10,sí,no,1.0,119,119,sí,en el plazo de 45 días de terminado cada trimestre
+CoplafipModificaciones.lean,180,coplafip,23,sí,no,1.0,119,119,sí,presentará semestralmente un informe sobre la ejecución presupuestaria a sus respectivos órganos legislativos en el plaz
+CoplafipModificaciones.lean,200,coplafip,43,sí,no,1.0,121,121,sí,los compromisos del presupuesto anual que al último día de diciembre de cada año no se hayan transformado total o parcia
+CoplafipModificaciones.lean,217,coplafip,24,sí,no,1.0,121,121,sí,después de esa fecha no se podrán contraer compromisos ni obligaciones ni realizar acciones u operaciones de ninguna nat
+CoplafipModificaciones.lean,222,coplafip,8,sí,no,1.0,122,122,sí,hasta el 1 de marzo del año siguiente
+CoplafipModificaciones.lean,222,coplafip,10,sí,no,1.0,122,122,sí,el mismo plazo aplicará para el resto del sector público
 CoplafipPlanificacion.lean,27,coplafip,25,sí,no,1.0,4,4,sí,se someterán a este código todas las entidades instituciones y organismos comprendidos en los artículos 225 297 y 315 de
 CoplafipPlanificacion.lean,34,coplafip,24,sí,no,1.0,70,70,sí,todas las entidades instituciones y organismos comprendidos en los artículos 225 297 y 315 de la constitución de la repú
 CoplafipPlanificacion.lean,78,coplafip,12,sí,no,1.0,innumerado-tras-8-1,innumerado-tras-8-1,sí,comprende todas las entidades cuya actividad principal es monetaria de intermediación financiera
@@ -6128,3 +6192,34 @@ CoplafipTerritorio.lean,27,coplafip,46,sí,no,1.0,41,41,sí,los planes de desarr
 CoplafipTerritorio.lean,51,coplafip,43,sí,no,1.0,47,47,sí,se contará con el voto favorable de la mayoría absoluta de los miembros del órgano legislativo de cada gobierno autónomo
 CoplafipTerritorio.lean,72,coplafip,20,sí,no,1.0,29,29,sí,emitir resolución favorable sobre las prioridades estratégicas de desarrollo como requisito indispensable para su aproba
 CoplafipTerritorio.lean,85,coplafip,26,sí,no,1.0,54,54,sí,las instituciones sujetas al ámbito de este código excluyendo los gobiernos autónomos descentralizados reportarán al ent
+CoplafipTesoreria.lean,19,coplafip,30,sí,no,1.0,152,152,sí,suspenderá la asignación de recursos y o transferencias desde el presupuesto general del estado luego de 60 días de fina
+CoplafipTesoreria.lean,28,coplafip,23,sí,no,1.0,153,153,sí,los hechos económicos se contabilizarán en la fecha que ocurran dentro de cada período mensual no se anticiparán ni post
+CoplafipTesoreria.lean,40,coplafip,15,sí,no,1.0,154,154,sí,las obligaciones derivadas de la recepción de bienes y servicios adquiridos por la autoridad competente
+CoplafipTesoreria.lean,41,coplafip,5,sí,no,1.0,154,154,sí,el principio contable del devengado
+CoplafipTesoreria.lean,46,coplafip,31,sí,no,1.0,154,154,sí,constituirán egresos de caja los pagos que se realicen durante el ejercicio cualquiera sea la fecha en que hubiera nacid
+CoplafipTesoreria.lean,52,coplafip,14,sí,no,1.0,155,155,sí,son aquellas que quedaren pendientes de pago al 31 de diciembre de cada año
+CoplafipTesoreria.lean,70,coplafip,15,sí,no,1.0,innumerado-tras-155-1,innumerado-tras-155-1,sí,el plazo para el vencimiento será de noventa 90 días desde la fecha de devengamiento
+CoplafipTesoreria.lean,74,coplafip,15,sí,no,1.0,innumerado-tras-155-1,innumerado-tras-155-1,sí,en las cuales no se ha efectuado el pago hasta la fecha de su vencimiento
+CoplafipTesoreria.lean,87,coplafip,14,sí,no,1.0,156,156,sí,conservarán durante siete años los registros financieros junto con los documentos de sustento correspondientes
+CoplafipTesoreria.lean,100,coplafip,10,sí,no,1.0,159,159,sí,publicará semestralmente la información consolidada del sector público no financiero
+CoplafipTesoreria.lean,109,coplafip,16,sí,no,1.0,innumerado-tras-160-1,innumerado-tras-160-1,sí,el plan será actualizado dentro de los primeros quince días del año y de forma trimestral
+CoplafipTesoreria.lean,118,coplafip,22,sí,no,1.0,163,163,sí,se efectuará cuando exista obligaciones de pago legalmente exigibles debidamente determinadas por las entidades responsa
+CoplafipTesoreria.lean,124,coplafip,33,sí,no,1.0,163,163,sí,no se aplicará el sigilo bancario a los recursos de las entidades del sector público con excepción de los créditos otorg
+CoplafipTesoreria.lean,130,coplafip,27,sí,no,1.0,163,163,sí,el reintegro inmediato a la cuenta única del tesoro nacional de los recursos de las entidades públicas que violen el art
+CoplafipTesoreria.lean,139,coplafip,17,sí,no,1.0,164,164,sí,se restituirán a esa cuenta en su totalidad salvo las comisiones pertinentes que autorice el ente rector
+CoplafipTesoreria.lean,140,coplafip,10,sí,no,1.0,164,164,sí,están exentas de todo tipo de retención incluidas las tributarias
+CoplafipTesoreria.lean,145,coplafip,12,sí,no,1.0,165,165,sí,la liquidación de estos fondos se efectuará dentro del ejercicio fiscal correspondiente
+CoplafipTesoreria.lean,155,coplafip,36,sí,no,1.0,167,167,sí,todos los excedentes de caja de los presupuestos de las entidades del presupuesto general del estado al finalizar el año
+CoplafipTesoreria.lean,157,coplafip,9,sí,no,1.0,167,167,sí,se constituirán en ingresos caja del siguiente ejercicio fiscal
+CoplafipTesoreria.lean,168,coplafip,21,sí,no,1.0,168,168,sí,cualquier inversión de recursos financieros públicos en el extranjero sólo podrá realizarse previa autorización del ente
+CoplafipTesoreria.lean,170,coplafip,5,sí,no,1.0,168,168,sí,se realizarán sin autorización previa
+CoplafipTesoreria.lean,187,coplafip,19,sí,no,1.0,169,169,sí,es el único organismo que autoriza la emisión y fija el precio de los pasaportes y más especies valoradas
+CoplafipTesoreria.lean,188,coplafip,19,sí,no,1.0,169,169,sí,a excepción de aquellas emitidas por los gobiernos autónomos descentralizados las entidades de seguridad social y las em
+CoplafipTesoreria.lean,194,coplafip,31,sí,no,1.0,169,169,sí,podrá cobrar tarifa alguna por la venta de bienes y servicios sin que medie la comercialización de especies valoradas la
+CoplafipTesoreria.lean,199,coplafip,28,sí,no,1.0,170,170,sí,con cargo a las asignaciones presupuestarias de la respectiva entidad u organismo para lo cual si es necesario se realiz
+CoplafipTesoreria.lean,209,coplafip,24,sí,no,1.0,170,170,sí,los recursos de la cuenta única del tesoro son inembargables y no pueden ser objeto de ningún tipo de apremio medida pre
+CoplafipTesoreria.lean,218,coplafip,14,sí,no,1.0,171,171,sí,no podrá superar al 8 de los gastos totales del presupuesto general del estado
+CoplafipTesoreria.lean,228,coplafip,23,sí,no,1.0,171,171,sí,en ningún caso el plazo para la redención de las notas del tesoro será igual o mayor a los trescientos sesenta 360 días
+CoplafipTesoreria.lean,229,coplafip,18,sí,no,1.0,171,171,sí,se considera las fechas de la colocación inicial y la fecha de vencimiento del último canje o novación
+CoplafipTesoreria.lean,244,coplafip,26,sí,no,1.0,171,171,sí,el banco central no podrá invertir en notas del tesoro o en cualquier título valor emitido por el estado o por las insti
+CoplafipTesoreria.lean,250,coplafip,24,sí,no,1.0,174,174,sí,se exceptúa de esta disposición los planes de negocio las estrategias de negocios y los documentos relacionados para las

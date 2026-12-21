@@ -295,3 +295,7 @@ import LeyesEcuador.Coplafip.CoplafipInversion
 import LeyesEcuador.Coplafip.CoplafipRecursos
 import LeyesEcuador.Coplafip.CoplafipProgramacion
 import LeyesEcuador.Coplafip.CoplafipPresupuesto
+import LeyesEcuador.Coplafip.CoplafipModificaciones
+import LeyesEcuador.Coplafip.CoplafipDeuda
+import LeyesEcuador.Coplafip.CoplafipComiteDeuda
+import LeyesEcuador.Coplafip.CoplafipTesoreria

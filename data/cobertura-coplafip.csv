@@ -134,72 +134,72 @@ innumerado-tras-102-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lea
 115,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Sin certificación no hay compromiso
 116,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Finalidad y anulación del compromiso
 117,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Cuándo nace la obligación y baja a los cinco años (I-1709)
-118,pendiente,,sin leer
-innumerado-tras-118-1,pendiente,,sin leer
-innumerado-tras-118-2,pendiente,,sin leer
-119,pendiente,,sin leer
-120,pendiente,,sin leer
-121,pendiente,,sin leer
-122,pendiente,,sin leer
-123,pendiente,,sin leer
-124,pendiente,,sin leer
-125,pendiente,,sin leer
-126,pendiente,,sin leer
-127,pendiente,,sin leer
-innumerado-tras-127-1,pendiente,,sin leer
-128,pendiente,,sin leer
-129,pendiente,,sin leer
-130,pendiente,,sin leer
-innumerado-tras-130-1,pendiente,,sin leer
-131,pendiente,,sin leer
-132,pendiente,,sin leer
-133,pendiente,,sin leer
-134,pendiente,,sin leer
-135,pendiente,,sin leer
-136,pendiente,,sin leer
-137,pendiente,,sin leer
-138,pendiente,,sin leer
-139,pendiente,,sin leer
-140,pendiente,,sin leer
-141,pendiente,,sin leer
-142,pendiente,,sin leer
-143,pendiente,,sin leer
-144,pendiente,,sin leer
-145,pendiente,,sin leer
-146,pendiente,,sin leer
-147,pendiente,,sin leer
-148,pendiente,,sin leer
-149,pendiente,,sin leer
-150,pendiente,,sin leer
-151,pendiente,,sin leer
-152,pendiente,,sin leer
-153,pendiente,,sin leer
-154,pendiente,,sin leer
-155,pendiente,,sin leer
-innumerado-tras-155-1,pendiente,,sin leer
-156,pendiente,,sin leer
-157,pendiente,,sin leer
-158,pendiente,,sin leer
-159,pendiente,,sin leer
-160,pendiente,,sin leer
-innumerado-tras-160-1,pendiente,,sin leer
-161,pendiente,,sin leer
-162,pendiente,,sin leer
-163,pendiente,,sin leer
-164,pendiente,,sin leer
-165,pendiente,,sin leer
-166,pendiente,,sin leer
-167,pendiente,,sin leer
-168,pendiente,,sin leer
-169,pendiente,,sin leer
-170,pendiente,,sin leer
-171,pendiente,,sin leer
-172,pendiente,,sin leer
-173,pendiente,,sin leer
-174,pendiente,,sin leer
-175,pendiente,,sin leer
-176,pendiente,,sin leer
-177,pendiente,,sin leer
+118,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,"Aumentos hasta el 5 %, rebajas, ajustes a los GAD y plazo de 60 días (I-1706)"
+innumerado-tras-118-1,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Sobre el límite decide la Asamblea con el trámite del Art. 295 de la Constitución
+innumerado-tras-118-2,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,La asignación para contingencias solo cubre riesgos materializados
+119,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Informes en 45 y 90 días
+120,sin_regla,,El ente rector dicta las disposiciones sobre seguimiento y evaluación financiera
+121,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Anulación de lo no devengado al 31 de diciembre
+122,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Liquidación hasta el 1 de marzo
+123,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Qué es endeudamiento público y qué se excluye; límite de 360 días (I-1710)
+124,derogado,,"Límite de endeudamiento derogado por el Art. 32 de la Ley s/n, R.O.-S. 253, 24-VII-2020; la regla vigente es el innumerado 3 tras el Art. 177"
+125,derogado,,"Límites de los GAD derogados por el Art. 33 de la Ley s/n, R.O.-S. 253, 24-VII-2020; rige el innumerado 4 tras el Art. 177"
+126,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Destino igual al Art. 290 de la Constitución y excepción del Art. 286 (I-1711)
+127,sin_regla,,Asigna la ejecución de los proyectos a la entidad contratante o a la que diga la resolución del ente rector
+innumerado-tras-127-1,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Pago con títulos hasta el 3 % del PIB
+128,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Igual al Art. 307 de la Constitución
+129,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Prohibición de prestar a privados y de cubrir gasto permanente
+130,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Prohibición de comprometer rentas específicas y sus excepciones
+innumerado-tras-130-1,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Pignoración de la totalidad de ingresos
+131,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Prohibición de pagar remuneraciones con títulos
+132,sin_regla,,Los títulos de deuda se registran en el ente rector; no fija plazo ni efecto de la falta de registro
+133,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Condiciones del crédito del Estado para una empresa pública
+134,sin_regla,,"Permite pactar la participación de empresas del país prestamista si el crédito es rentable, ventajoso o concesional, calificación que hace quien contrata"
+135,sin_regla,,"Las entidades reportan los títulos de deuda pública que tienen, sin plazo"
+136,sin_regla,,"La modificación sustancial de una deuda sigue el trámite vigente a la fecha en que se concreta; qué es sustancial lo determina el Comité (Art. 140, numeral 5)"
+137,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Exención de contratación pública y reserva hasta que termine la operación
+138,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Tres integrantes; quórum y votación quedan a su reglamento
+139,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,"Autorización del Comité, conforme al Art. 289 de la Constitución, y excepción del Banco Central"
+140,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,"Umbral de 0,15 % del Presupuesto General"
+141,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Límites que se verifican antes de autorizar
+142,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,"Umbral de 0,15 % para la banca pública"
+143,sin_regla,,La emisión de bonos se instrumenta en escritura pública; sus requisitos los fijan las normas técnicas
+144,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Negociación en bolsa salvo entre entidades públicas
+145,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Pago por el Banco Central salvo banca pública
+146,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Condiciones de la garantía: 360 días y 70 % de acciones
+147,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Restitución de lo pagado como garante
+148,sin_regla,,Define la contabilidad gubernamental y su finalidad; las empresas públicas pueden tener sistema propio
+149,sin_regla,,"La contabilidad registra todos los recursos administrados, incluso los de terceros"
+150,sin_regla,,Cada entidad establece su unidad de contabilidad
+151,sin_regla,,Los entes financieros llevan información contable individualizada con el detalle que fije el ente rector
+152,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Suspensión de transferencias a los 60 días
+153,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Registro en la fecha del hecho
+154,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Devengado frente a caja
+155,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Obligaciones pendientes al 31 de diciembre
+innumerado-tras-155-1,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Vencimiento supletorio de 90 días
+156,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Conservación de documentos por siete años (I-1712)
+157,sin_regla,,El ente rector consolida los estados financieros que recibe de cada organismo
+158,sin_regla,,Facultad privativa del ente rector para expedir normas contables
+159,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,"Publicación semestral, como en el Art. 296 de la Constitución"
+160,sin_regla,,Contenido del componente de tesorería y definición de la programación de caja
+innumerado-tras-160-1,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Actualización en quince días y cada trimestre
+161,sin_regla,,Enumera las cuentas del Sistema Único y declara autónomas las de la seguridad social; la operación va al reglamento
+162,sin_regla,,"Los recursos públicos se manejan por la banca pública, y su cobro o pago puede hacerse por otras entidades, ""en lo pertinente"""
+163,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,"Salida de recursos, sigilo bancario y reintegro conforme al Art. 299 de la Constitución"
+164,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Rendimientos netos de comisiones
+165,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Fondos de reposición liquidados en el mismo ejercicio
+166,sin_regla,,El ente rector administra los excedentes de liquidez según sus propias normas técnicas
+167,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,A quién van los excedentes de caja
+168,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,"Autorización para invertir en el extranjero, conforme al Art. 299 de la Constitución"
+169,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Quién necesita autorización para emitir especies valoradas
+170,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Pago de sentencias e inembargabilidad de la Cuenta Única
+171,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Notas del Tesoro: 8 % de los gastos y menos de 360 días (I-1713)
+172,sin_regla,,"El ente rector conmina a las entidades a firmar un convenio de extinción de deudas entre ellas, en el plazo que él determine"
+173,sin_regla,,El Banco Central puede gestionar la liquidez de las cuentas públicas sin afectar su disponibilidad
+174,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Excepción de los planes de negocio
+175,sin_regla,,Contenido mínimo del sistema de información fiscal; la responsabilidad por incumplir se remite a otras normas y el período al reglamento
+176,sin_regla,,"Empresas y banca públicas publican estados financieros auditados, sin fecha ni sanción"
+177,sin_regla,,"Las entidades divulgan su información financiera y de gestión a la ciudadanía ""de conformidad con la ley"""
 innumerado-tras-177-1,pendiente,,sin leer
 innumerado-tras-177-2,pendiente,,sin leer
 innumerado-tras-177-3,pendiente,,sin leer
