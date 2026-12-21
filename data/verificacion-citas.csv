@@ -4882,6 +4882,50 @@ ComfChequesAcciones.lean,191,comf,36,sí,no,1.0,516,516,sí,el cheque no pagado 
 ComfChequesAcciones.lean,194,comf,20,sí,no,1.0,516,516,sí,en los demás casos salvo disposición legal en contrario el pago de un cheque podrá reclamarse en juicio verbal sumario
 ComfChequesAcciones.lean,209,comf,27,sí,no,1.0,518,518,sí,corresponde a este o al girado según tenga uno u otro culpa en la pérdida si ninguno de los dos tuviere culpa la pérdida
 ComfChequesAcciones.lean,211,comf,21,sí,no,1.0,518,518,sí,si el girador no reclamare dentro de los seis meses de presentado por el girado el estado de la cuenta corriente
+ComfEntidades.lean,21,comf,16,sí,no,1.0,62 74,74,sí,tendrá las funciones determinadas en los artículos 71 y 62 excepto los numerales 19 y 28
+ComfEntidades.lean,36,comf,12,sí,no,1.0,78 198,78,sí,efectúen operaciones de crédito por sobre los límites que establezca la junta
+ComfEntidades.lean,38,comf,12,sí,no,1.0,78 198,78,sí,estén bajo el control de la superintendencia de economía popular y solidaria
+ComfEntidades.lean,39,comf,13,sí,no,1.0,78 198,198,sí,para este efecto las ventas a plazo se considerarán como operaciones de crédito
+ComfEntidades.lean,57,comf,15,sí,no,1.0,80,80,sí,a requerimiento del organismo de control y en un plazo no superior a diez días
+ComfEntidades.lean,62,comf,13,sí,no,1.0,80,80,sí,hasta con dos 2 años de gracia y hasta veinte 20 años plazo
+ComfEntidades.lean,67,comf,18,sí,no,1.0,80,80,sí,promedio ponderada de los rendimientos del portafolio del seguro de depósitos más un margen determinado por la cosede
+ComfEntidades.lean,73,comf,27,sí,no,1.0,80,80,sí,si existieren diferencias entre el valor nominal y el valor de mercado la corporación de seguro de depósitos se constitu
+ComfEntidades.lean,80,comf,47,sí,no,1.0,80,80,sí,no ejecutará acciones de cobro sobre aquellas obligaciones de una entidad financiera en liquidación forzosa que en su to
+ComfEntidades.lean,94,comf,21,sí,no,1.0,144 200,144,sí,además de esta autorización y antes del inicio de operaciones deberán obtener del organismo de control el respectivo per
+ComfEntidades.lean,96,comf,16,sí,no,1.0,144 200,144 200 383,sí,antes del inicio de operaciones deberán obtener del organismo de control el respectivo permiso de funcionamiento
+ComfEntidades.lean,108,comf,15,sí,no,1.0,144,144,sí,solamente las personas jurídicas autorizadas por los respectivos organismos de control podrán utilizar las denominacione
+ComfEntidades.lean,110,comf,11,sí,no,1.0,144,144,sí,expresiones que por una semejanza fonética o semántica induzcan a confusión
+ComfEntidades.lean,117,comf,22,sí,no,1.0,145,145,sí,no realizar el mínimo de operaciones determinadas por el organismo de control durante un período de por lo menos seis me
+ComfEntidades.lean,119,comf,14,sí,no,1.0,145,145,sí,haber suministrado información falsa o fraudulenta u omitido información relevante para obtener la autorización
+ComfEntidades.lean,129,comf,48,sí,no,1.0,159,159,sí,en caso de tener como accionistas a personas jurídicas que representen más del 2 del capital social el registro incluirá
+ComfEntidades.lean,149,comf,10,sí,no,1.0,162.1,162.1,sí,tienen operaciones autorizadas en dos o más segmentos de crédito
+ComfEntidades.lean,150,comf,24,sí,no,1.0,162.1,162.1,sí,tienen operaciones autorizadas en un segmento de crédito y que en los demás segmentos sus operaciones no superan los umb
+ComfEntidades.lean,171,comf,11,sí,no,1.0,164 183,164,sí,superior al 50 del capital suscrito y pagado de la compañía
+ComfEntidades.lean,173,comf,26,sí,no,1.0,164 183,164,sí,inferior al 50 y no menor al 20 del capital suscrito y pagado de la compañía o en la que ejerce una influencia en su ges
+ComfEntidades.lean,174,comf,12,sí,no,1.0,164 183,183,sí,la inversión entre el 20 y el 50 le convertirá en afiliada
+ComfEntidades.lean,198,comf,16,sí,no,1.0,183,183,sí,constituidas o por constituirse en paraísos fiscales o jurisdicciones de menor imposición a la del ecuador
+ComfEntidades.lean,199,comf,9,sí,no,1.0,183,183,sí,los estándares de supervisión sean inferiores a los nacionales
+ComfEntidades.lean,204,comf,17,sí,no,1.0,169,169,sí,posean directa o indirectamente el 25 o más del capital suscrito y pagado o del capital social
+ComfEntidades.lean,229,comf,12,sí,no,1.0,170 171,171,sí,entidades financieras que no estuvieren en situación de deficiencia de patrimonio técnico
+ComfEntidades.lean,230,comf,28,sí,no,1.0,170 171,171,sí,la fusión extraordinaria se produce entre una entidad que se encuentre en situación de deficiencia de patrimonio técnico
+ComfEntidades.lean,233,comf,17,sí,no,1.0,170 171,170,sí,la fusión es la unión de dos o más entidades del sistema financiero nacional del mismo sector
+ComfEntidades.lean,250,comf,20,sí,no,1.0,171 176,171,sí,siempre será necesaria la aceptación expresa del representante legal de la entidad que no se encontrare en situación de
+ComfEntidades.lean,253,comf,21,sí,no,1.0,171 176,176,sí,informe previo de la superintendencia de control de poder de mercado cuando supere los límites por sector y o segmento f
+ComfEntidades.lean,255,comf,10,sí,no,1.0,171 176,176,sí,en caso de fusión extraordinaria no serán necesarios estos requisitos
+ComfEntidades.lean,267,comf,20,sí,no,1.0,172,172,sí,estará exenta del pago de tributos igual exención tendrán las cooperativas de ahorro y crédito cuando se fusionen con ot
+ComfEntidades.lean,277,comf,19,sí,no,1.0,174,174,sí,en el caso de fusión por absorción la entidad financiera absorbente se hará cargo del pasivo de la absorbida
+ComfEntidades.lean,284,comf,18,sí,no,1.0,181,181,sí,todos los requerimientos establecidos en los literales precedentes serán obligatorios la no presentación de alguno anula
+ComfEntidades.lean,286,comf,8,sí,no,1.0,181,181,sí,legislación que regule el riesgo de sus operaciones
+ComfEntidades.lean,300,comf,6,sí,no,1.0,184,184,sí,deberá cumplir con las siguientes condiciones
+ComfEntidades.lean,331,comf,34,sí,no,1.0,194,194,sí,numeral 1 literal a numerales 4 7 8 10 y 13 literal b numerales 1 2 3 y 4 literal c numeral 1 y literal d numerales 1 3
+ComfEntidades.lean,357,comf,8,sí,no,1.0,194,194,sí,las mutualistas podrán otorgar préstamos a sus clientes
+ComfEntidades.lean,358,comf,18,sí,no,1.0,194,194,sí,las entidades del segmento 1 del sector financiero popular y solidario podrán emitir u operar tarjetas de crédito
+ComfEntidades.lean,370,comf,32,sí,no,1.0,179,179,sí,solo servirán para actuar como centros de información a sus clientes y para efectuar las operaciones señaladas en el art
+ComfEntidades.lean,386,comf,11,sí,no,1.0,195,195,sí,podrán ser conservados hasta por un año al valor de recepción
+ComfEntidades.lean,389,comf,9,sí,no,1.0,195,195,sí,vencido este plazo deberán ser enajenados en pública subasta
+ComfEntidades.lean,392,comf,8,sí,no,1.0,195,195,sí,serán vendidos por la superintendencia en subasta pública
+ComfEntidades.lean,396,comf,16,sí,no,1.0,195,195,sí,por un período que exceda de un año adicional al plazo de un año originalmente otorgado
+ComfEntidades.lean,404,comf,27,sí,no,1.0,195,195,sí,la entidad financiera deberá constituir provisiones a razón de un doceavo mensual del valor en libros comenzando en el m
 ComfGobierno.lean,28,comf,21,sí,no,1.0,13,13,sí,la junta de política y regulación financiera y monetaria estará conformada por cinco miembros que ejercerán sus funcione
 ComfGobierno.lean,32,comf,9,sí,no,1.0,13,13,sí,durarán en su cargo un período de cuatro años
 ComfGobierno.lean,36,comf,9,sí,no,1.0,13,13,sí,los miembros podrán ser reelegidos por una sola vez
@@ -4928,6 +4972,30 @@ ComfLimitesCredito.lean,218,comf,12,sí,no,1.0,216,216,sí,posean acciones por u
 ComfLimitesCredito.lean,222,comf,21,sí,no,1.0,216,216,sí,para las entidades del sector financiero popular y solidario solo existirá vinculación en los numerales 3 y 7 del presen
 ComfLimitesCredito.lean,252,comf,53,sí,no,1.0,450,450,sí,el cupo de crédito para las cooperativas de ahorro y crédito del segmento 1 en el caso de grupos no podrá ser superior a
 ComfLimitesCredito.lean,269,comf,20,sí,no,1.0,341,341,sí,no podrá exceder del 30 de sus activos ni del equivalente al 100 del patrimonio técnico de esa entidad financiera
+ComfOperacionesBCE.lean,33,comf,8,sí,no,1.0,36.2,36.2,sí,entidades financieras nacionales y entidades del sector público
+ComfOperacionesBCE.lean,35,comf,8,sí,no,1.0,36.2,36.2,sí,entidades participantes del mercado de valores excepto emisores
+ComfOperacionesBCE.lean,36,comf,12,sí,no,1.0,36.2,36.2,sí,el banco central del ecuador no abrirá cuentas corrientes para personas naturales
+ComfOperacionesBCE.lean,49,comf,5,sí,no,1.0,36.2 38 40 41 43 96 100 106 114 120 121 122 126 127 162.5,36 38,sí,a nombre del estado ecuatoriano
+ComfOperacionesBCE.lean,55,comf,9,sí,no,1.0,38,38,sí,con la aprobación del comité de deuda y financiamiento
+ComfOperacionesBCE.lean,56,comf,16,sí,no,1.0,38,38,sí,no serán consideradas como endeudamiento público y no requerirán aprobación del comité de deuda y financiamiento
+ComfOperacionesBCE.lean,58,comf,9,sí,no,1.0,38,38,sí,deberán contar con la aprobación previa de la junta
+ComfOperacionesBCE.lean,82,comf,13,sí,no,1.0,40,40,sí,a través de cuentas recolectoras a nombre de las entidades públicas no financieras
+ComfOperacionesBCE.lean,83,comf,29,sí,no,1.0,40,40,sí,otro tipo de cuentas salvo que cuenten con la autorización otorgada por la junta de política y regulación monetaria prev
+ComfOperacionesBCE.lean,101,comf,55,sí,no,1.0,41,41,sí,con excepción del ente rector de las finanzas públicas las entidades de seguridad social los gobiernos autónomos descent
+ComfOperacionesBCE.lean,126,comf,22,sí,no,1.0,40 41 43,40 41,sí,el banco central del ecuador sancionará la inobservancia o falta de cumplimiento a las disposiciones de este artículo co
+ComfOperacionesBCE.lean,128,comf,20,sí,no,1.0,40 41 43,43,sí,el banco central del ecuador sancionará el incumplimiento de esta disposición como infracción muy grave de acuerdo con e
+ComfOperacionesBCE.lean,135,comf,39,sí,no,1.0,114,114 265,sí,si un mismo hecho fuere constitutivo de dos o más infracciones administrativas se tomará en consideración la más grave s
+ComfOperacionesBCE.lean,152,comf,26,sí,no,1.0,96,96,sí,cuando la demanda por especie monetaria que las entidades del sistema financiero nacional hacen al banco central del ecu
+ComfOperacionesBCE.lean,154,comf,17,sí,no,1.0,96,96,sí,se realizarán con cargo a los activos externos líquidos que las instituciones financieras tengan en el exterior
+ComfOperacionesBCE.lean,170,comf,29,sí,no,1.0,100,100,sí,se cumplirá la obligación entregando la divisa acordada o la moneda determinada en el artículo 94 al cambio vigente en e
+ComfOperacionesBCE.lean,185,comf,46,sí,no,1.0,106,106,sí,ninguna providencia judicial decisión arbitral acto administrativo medida cautelar ni embargo podrá suspender revocar o
+ComfOperacionesBCE.lean,204,comf,17,sí,no,1.0,120 123,120,sí,están obligadas a mantener en el país la proporción de la liquidez total que determine la junta
+ComfOperacionesBCE.lean,223,comf,14,sí,no,1.0,121,121 240,sí,se exceptúa de esta obligación a las sociedades especializadas en depósitos y pagos electrónicos
+ComfOperacionesBCE.lean,229,comf,37,sí,no,1.0,121 162.5,121 162.5,sí,la totalidad de los recursos de los clientes de las sedpes deberán mantenerse depositados en cuentas en el banco central
+ComfOperacionesBCE.lean,249,comf,17,sí,no,1.0,122,122,sí,no reconocerá remuneración alguna sobre la porción de la reserva de liquidez depositada en las cuentas corrientes
+ComfOperacionesBCE.lean,250,comf,14,sí,no,1.0,122,122,sí,podrá determinar la remuneración sobre el exceso de depósitos mantenidos por concepto de reservas
+ComfOperacionesBCE.lean,263,comf,16,sí,no,1.0,126,126,sí,podrá emitir valores a corto plazo menores a 360 días denominados títulos del banco central tbc
+ComfOperacionesBCE.lean,276,comf,19,sí,no,1.0,127,127,sí,únicamente a través de operaciones de reporto o compra definitiva de valores emitidos por el banco central del ecuador
 ComfSanciones.lean,25,comf,10,sí,no,1.0,260,260,sí,las infracciones se califican como muy graves graves y leves
 ComfSanciones.lean,40,comf,6,sí,no,1.0,261 262,261 262 innumerado-tras-520-7,sí,en el plazo de un año
 ComfSanciones.lean,41,comf,14,sí,no,1.0,261 262,261,sí,la comisión reiterada de la misma infracción grave en el plazo de un año
@@ -4995,6 +5063,47 @@ ComfSeguroDepositos.lean,402,comf,7,sí,no,1.0,343,343,sí,liquidación voluntar
 ComfSeguroDepositos.lean,403,comf,8,sí,no,1.0,343,343,sí,el exceso del aporte en caso de fusiones
 ComfSeguroDepositos.lean,415,comf,11,sí,no,1.0,344,344,sí,que tengan pólizas vigentes con la totalidad de la prima cancelada
 ComfSeguroDepositos.lean,416,comf,23,sí,no,1.0,344,344,sí,cubrirá dentro del monto establecido por la junta el valor de los siniestros pendientes de pago a la fecha de la liquida
+ComfServidores.lean,22,comf,30,sí,no,1.0,7,7,sí,por la titularidad del 1 o más del capital suscrito y pagado de la entidad regulada o controlada o el equivalente a mil
+ComfServidores.lean,32,comf,14,sí,no,1.0,7,7,sí,está obligado a dar a conocer el hecho por escrito a su autoridad nominadora
+ComfServidores.lean,35,comf,14,sí,no,1.0,7,7,sí,deberá desprenderse de los títulos que originen el conflicto de intereses de carácter patrimonial
+ComfServidores.lean,70,comf,12,sí,no,1.0,7,7,sí,sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad
+ComfServidores.lean,72,comf,12,sí,no,1.0,7,7,sí,sus parientes hasta el tercer grado de consanguinidad o segundo de afinidad
+ComfServidores.lean,82,comf,9,sí,no,1.0,7,7,sí,su socio o socios de hecho o de derecho
+ComfServidores.lean,87,comf,16,sí,no,1.0,7,7,sí,no existe conflicto de intereses cuando se decidan y voten asuntos con efectos de carácter general
+ComfServidores.lean,117,comf,14,sí,no,1.0,7,7,sí,cuya participación sea mayor al 3 del total de activos del sistema financiero nacional
+ComfServidores.lean,119,comf,10,sí,no,1.0,7,7 215 450 innumerado-tras-520-7,sí,dentro del cuarto grado de consanguinidad y segundo de afinidad
+ComfServidores.lean,145,comf,29,sí,no,1.0,53,53,sí,el pariente dentro del cuarto grado de consanguinidad o segundo de afinidad de un miembro de la junta de política y regu
+ComfServidores.lean,158,comf,9,sí,no,1.0,8 33,8,sí,hasta después de un año de terminadas las funciones
+ComfServidores.lean,160,comf,5,sí,no,1.0,8 33,8,sí,sujetos al código del trabajo
+ComfServidores.lean,169,comf,36,sí,no,1.0,8,8,sí,con excepción de aquellos que estén sometidos al código del trabajo no podrán otorgar garantías ni contratar créditos co
+ComfServidores.lean,178,comf,9,sí,no,1.0,57.1,57.1,sí,tendrá una duración no menor a tres 3 años
+ComfServidores.lean,182,comf,28,sí,no,1.0,57.2,57.2,sí,estará integrado por tres miembros uno 1 de los cuales será uno de los miembros de la junta de política y regulación fin
+ComfServidores.lean,187,comf,14,sí,no,1.0,57.2,57.2,sí,no será menor a la prevista para la escala de nivel jerárquico superior cinco
+ComfServidores.lean,193,comf,14,sí,no,1.0,57.3,57.3,sí,experiencia profesional de no menos de diez 10 años en el ámbito de auditoría
+ComfServidores.lean,197,comf,15,sí,no,1.0,57.3,57.3,sí,por un período de cinco 5 años que podrá ser renovado por una sola vez
+ComfServidores.lean,207,comf,10,sí,no,1.0,84,84,sí,experiencia profesional en áreas relacionadas por lo menos cinco años
+ComfServidores.lean,218,comf,11,sí,no,1.0,8,8,sí,el saldo de los créditos que mantengan vigentes con periodicidad trimestral
+ComfServidores.lean,221,comf,7,sí,no,1.0,22,22,sí,se reunirá de manera ordinaria cada mes
+ComfServidores.lean,226,comf,15,sí,no,1.0,36,36,sí,elaborar un informe técnico anual respecto al nivel de la sostenibilidad de las reservas internacionales
+ComfServidores.lean,229,comf,13,sí,no,1.0,49,49,sí,con una periodicidad anual o cuando sea requerido los resultados de la gestión
+ComfServidores.lean,232,comf,8,sí,no,1.0,57.1,57.1,sí,serán auditados al menos una vez al año
+ComfServidores.lean,235,comf,18,sí,no,1.0,85,85,sí,informar semestralmente o a pedido de la junta de política y regulación monetaria y financiera sobre sus actividades
+ComfServidores.lean,239,comf,8,sí,no,1.0,86,86,sí,se reunirá de manera ordinaria cada dos meses
+ComfServidores.lean,241,comf,23,sí,no,1.0,119,119,sí,deberá presentar al menos semestralmente a la junta de política y regulación monetaria un informe de la liquidez de la e
+ComfServidores.lean,245,comf,6,sí,no,1.0,139,139,sí,serán transferidos mensualmente a dicha institución
+ComfServidores.lean,248,comf,9,sí,no,1.0,157,157,sí,deberán entregar semestralmente a la superintendencia competente un reporte
+ComfServidores.lean,251,comf,10,sí,no,1.0,342,342,sí,estarán sujetas a la verificación anual de una auditoría externa
+ComfServidores.lean,277,comf,7,sí,no,1.0,17,17 62,sí,durante el primer trimestre de cada año
+ComfServidores.lean,280,comf,12,sí,no,1.0,62,62,sí,durante el primer trimestre de cada año respecto al ejercicio económico anterior
+ComfServidores.lean,283,comf,18,sí,no,1.0,32,32,sí,dentro de los cuatro meses posteriores al cierre de su ejercicio fiscal el banco central del ecuador publicará
+ComfServidores.lean,303,comf,17,sí,no,1.0,186,186,sí,anualmente dentro de los noventa días de finalizado el ejercicio económico o cuando lo solicite la superintendencia
+ComfServidores.lean,310,comf,36,sí,no,1.0,24,24,sí,empezarán a regir desde la fecha de su publicación en el registro oficial salvo aquellas respecto de las cuales la propi
+ComfServidores.lean,318,comf,15,sí,no,1.0,24,24,sí,en el término máximo de dos días desde su expedición excepto aquellas calificadas como reservadas
+ComfServidores.lean,324,comf,29,sí,no,1.0,24,24,sí,únicamente cuando las decisiones impliquen el uso de recursos fiscales afecten financiamiento pre existente otorgado al
+ComfServidores.lean,339,comf,9,sí,no,1.0,71,71,sí,empezarán a regir desde la fecha de su notificación
+ComfServidores.lean,354,comf,20,sí,no,1.0,72 77 93,72 77,sí,perderán su condición de reservados después de un 1 año desde la fecha de la resolución que dispone la liquidación
+ComfServidores.lean,356,comf,18,sí,no,1.0,72 77 93,93,sí,después de ciento ochenta días desde la fecha de la resolución que dispone la liquidación de una entidad
+ComfServidores.lean,370,comf,24,sí,no,1.0,72 77,72 77,sí,no tendrán el carácter de reservados ni gozarán de sigilo bancario ante la asamblea nacional fiscalía general del estado
 ComfSolvencia.lean,24,comf,15,sí,no,1.0,165,165,sí,el capital suscrito y pagado será al menos el 50 del monto del capital autorizado
 ComfSolvencia.lean,33,comf,18,sí,no,1.0,168,168,sí,constituir un fondo de reserva legal que ascenderá al menos al 50 de su capital suscrito y pagado
 ComfSolvencia.lean,37,comf,18,sí,no,1.0,168,168,sí,para formar esta reserva legal las entidades financieras destinarán por lo menos el 10 de sus utilidades anuales
@@ -5024,6 +5133,21 @@ ComfSolvencia.lean,243,comf,9,sí,no,1.0,405,405,sí,estén constituidas todas l
 ComfSolvencia.lean,244,comf,22,sí,no,1.0,405,405,sí,el cumplimiento de los límites establecidos en las disposiciones relativas a solvencia liquidez patrimonio técnico vincu
 ComfSolvencia.lean,257,comf,19,sí,no,1.0,423,423,sí,se deducirá del patrimonio técnico total de la cabeza de grupo el capital invertido en sus subsidiarias y afiliadas
 ComfSolvencia.lean,269,comf,15,sí,no,1.0,447,447,sí,incluirá a las entidades con un nivel de activos superior a usd 80000 000 00
+ComfUsuarios.lean,30,comf,9,sí,no,1.0,154 158.2,154,sí,luego de que hayan sido expresa y previamente aceptados
+ComfUsuarios.lean,31,comf,9,sí,no,1.0,154 158.2,158.2,sí,deberán probar por cualquier forma reconocida por la ley
+ComfUsuarios.lean,32,comf,10,sí,no,1.0,154 158.2,158.2,sí,contaban con la aceptación previa y expresa de sus clientes
+ComfUsuarios.lean,43,comf,8,sí,no,1.0,158.5,158.5,sí,no corresponde a un servicio financiero efectivamente prestado
+ComfUsuarios.lean,56,comf,21,sí,no,1.0,158.5,158.5,sí,ordenarán la suspensión del cobro o del cargo realizado por una entidad financiera por servicios o productos financieros
+ComfUsuarios.lean,83,comf,44,sí,no,1.0,158.1,158.1,sí,en el término máximo de quince 15 días tratándose de reclamos originados en el país y en el término máximo de cuarenta 4
+ComfUsuarios.lean,98,comf,53,sí,no,1.0,158.1,158.1,sí,en los casos de reclamos en los que no exista la autorización previa del cliente o usuario para los cargos o cobros así
+ComfUsuarios.lean,111,comf,44,sí,no,1.0,158.1,158.1,sí,más los intereses calculados desde la fecha en la que ocurrieron los cargos y cobros objeto del reclamo hasta la fecha d
+ComfUsuarios.lean,140,comf,12,sí,no,1.0,158.1 158.3,158.1,sí,estas devoluciones deberán realizarse en el término máximo de tres 3 días
+ComfUsuarios.lean,142,comf,11,sí,no,1.0,158.1 158.3,158.1,sí,que en el término de diez 10 días realice la devolución
+ComfUsuarios.lean,143,comf,8,sí,no,1.0,158.1 158.3,158.3,sí,dentro del término máximo de treinta 30 días
+ComfUsuarios.lean,156,comf,12,sí,no,1.0,158.1,158.1,sí,un término de sesenta 60 días contados a partir de dicha respuesta
+ComfUsuarios.lean,162,comf,15,sí,no,1.0,158.3,158.3,sí,deberán restituir de oficio y aunque no exista un reclamo los cargos o cobros realizados
+ComfUsuarios.lean,183,comf,8,sí,no,1.0,158.3,158.3,sí,deberá ser al menos una vez al año
+ComfUsuarios.lean,187,comf,29,sí,no,1.0,158.3,158.3,sí,el prestador del servicio que no entregaré la autorización expresa a la entidad financiera estará obligado a devolverle
 LopdBeneficios.lean,39,lopd,29,sí,no,1.0,81,81,sí,los ingresos de las personas con discapacidad están exonerados hasta por un monto equivalente al doble de la fracción bá
 LopdBeneficios.lean,56,lopd,33,sí,no,1.0,81,81,sí,la persona en calidad de sustituta acreditada como tal podrá beneficiarse hasta por el mismo monto señalado en el párraf
 LopdBeneficios.lean,73,lopd,38,sí,no,1.0,82,82,sí,la base imponible máxima de consumo mensual a la que se aplicará el valor a devolver será de hasta dos salarios básicos

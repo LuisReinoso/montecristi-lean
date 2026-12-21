@@ -201,6 +201,10 @@ import LeyesEcuador.CodigoMonetario.ComfSanciones
 import LeyesEcuador.CodigoMonetario.ComfCheques
 import LeyesEcuador.CodigoMonetario.ComfChequesAcciones
 import LeyesEcuador.CodigoMonetario.ComfSeguroDepositos
+import LeyesEcuador.CodigoMonetario.ComfServidores
+import LeyesEcuador.CodigoMonetario.ComfOperacionesBCE
+import LeyesEcuador.CodigoMonetario.ComfUsuarios
+import LeyesEcuador.CodigoMonetario.ComfEntidades
 import LeyesEcuador.Discapacidades.LopdCalificacion
 import LeyesEcuador.Discapacidades.LopdInclusionLaboral
 import LeyesEcuador.Discapacidades.LopdBeneficios

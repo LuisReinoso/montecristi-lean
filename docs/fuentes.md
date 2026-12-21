@@ -626,7 +626,9 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
 - Remisiones que ya no encajan en el texto vigente. El Art. 315, numeral 4, manda restituir el
   sobrante del seguro "luego de transcurrido el plazo establecido en el artículo 33", pero el
   Art. 33 es la regla de respaldo y no tiene plazo: el modelo calcula la diferencia y no la fecha.
-  El Art. 516 todavía dice "juicio verbal sumario" (I-1421).
+  El Art. 516 todavía dice "juicio verbal sumario" (I-1421). El Art. 78 remite la impugnación al
+  Art. 73 y el Art. 114 remite el procedimiento sancionador al Art. 277, los dos derogados por la
+  ley del R.O.-S. 31, 7-VII-2017.
 
 
 ## Ley Orgánica de las Personas con Discapacidad
