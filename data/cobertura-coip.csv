@@ -432,71 +432,71 @@ articulo,estado,archivo,nota
 395,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,diez a quince días
 396,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,quince a treinta días; lesiones de hasta tres días
 397,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,cincuenta a cien horas y prohibición de ingreso hasta un año; uno a diez días y multa del veinticinco por ciento de un SBU
-398,sin_regla,,regla de trámite o definición sin cifra ni plazo
-399,sin_regla,,regla de trámite o definición sin cifra ni plazo
-400,sin_regla,,regla de trámite o definición sin cifra ni plazo
-401,sin_regla,,regla de trámite o definición sin cifra ni plazo
-402,sin_regla,,regla de trámite o definición sin cifra ni plazo
-403,sin_regla,,regla de trámite o definición sin cifra ni plazo
-404,sin_regla,,regla de trámite o definición sin cifra ni plazo
-405,sin_regla,,regla de trámite o definición sin cifra ni plazo
-406,sin_regla,,regla de trámite o definición sin cifra ni plazo
-407,sin_regla,,regla de trámite o definición sin cifra ni plazo
-408,sin_regla,,regla de trámite o definición sin cifra ni plazo
-409,sin_regla,,regla de trámite o definición sin cifra ni plazo
-410,sin_regla,,regla de trámite o definición sin cifra ni plazo
-411,sin_regla,,regla de trámite o definición sin cifra ni plazo
+398,sin_regla,,"define la jurisdicción penal y la reserva a los jueces que señalan la Constitución, el COFJ y el Código"
+399,sin_regla,,remite al COFJ la estructura y las funciones de los órganos penales
+400,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,quién está sujeto a la jurisdicción penal; la comitiva diplomática es inmune solo si consta en la nómina comunicada
+401,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,los delitos contra la humanidad se juzgan aquí si nadie los juzgó antes
+402,sin_regla,,la competencia penal se reparte según las reglas del COFJ; no trae reglas propias
+403,sin_regla,,la competencia no se prorroga salvo ley expresa; no nombra las excepciones
+404,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"juez competente por lugar, detención, domicilio o capital (I-536) y fuero que atrae a todos los procesados"
+405,sin_regla,,"con jurisdicción universal el juez ""podrá"" escoger la jurisdicción que mejor proteja a la víctima; cuál lo es lo valora el juez"
+406,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,dos casos de conexidad y sede donde se consumó la infracción más grave
+407,sin_regla,,faculta al fiscal a practicar diligencias fuera de su territorio y al juez a deprecar en la acción privada
+408,sin_regla,,"lo actuado por el juez no competente se conserva ""a menos que se encuentren motivos para anularlos""; los motivos no están aquí"
+409,sin_regla,,declara que la acción penal es pública; el Art. 410 la divide en pública y privada
+410,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"la acción pública es de la Fiscalía sin denuncia; la privada, de la víctima por querella"
+411,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,cuándo la Fiscalía puede abstenerse; usa la oportunidad del Art. 412
 412,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,oportunidad: pena de hasta cinco años (I-529) o culposa con daño grave; exclusiones
 413,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,tres días para enviar al fiscal superior y diez para ratificar o revocar
-414,sin_regla,,regla de trámite o definición sin cifra ni plazo
+414,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,sin sentencia civil firme no empieza el proceso que depende de una cuestión prejudicial
 415,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,acción privada; lesiones de hasta treinta días salvo violencia intrafamiliar y tránsito
-416,sin_regla,,regla de trámite o definición sin cifra ni plazo
+416,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,cinco causas de extinción de la acción; la voluntad de la víctima solo cuenta en la acción privada
 417,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"máximo de la pena con piso de cinco años, seis meses, dos años, tres meses y un año (I-508)"
 418,formalizado,LeyesEcuador/COIP/Prescripcion.lean,extinción por pago del máximo de la multa
 419,formalizado,LeyesEcuador/COIP/Prescripcion.lean,interrupción por otro proceso iniciado antes del vencimiento (I-509)
-420,sin_regla,,regla de trámite o definición sin cifra ni plazo
-421,sin_regla,,regla de trámite o definición sin cifra ni plazo
-422,sin_regla,,regla de trámite o definición sin cifra ni plazo
-422.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+420,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,prescripción calculada partícipe por partícipe
+421,sin_regla,,cualquier persona puede denunciar y ante quién; la denuncia es pública con reserva de los datos personales
+422,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"servidores, personal de salud y responsables educativos que deben denunciar"
+422.1,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,deber ciudadano de denunciar los delitos de corrupción y los sexuales
 423,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,remisión de la denuncia en veinticuatro horas
-424,sin_regla,,regla de trámite o definición sin cifra ni plazo
-425,sin_regla,,regla de trámite o definición sin cifra ni plazo
-426,sin_regla,,regla de trámite o definición sin cifra ni plazo
-427,sin_regla,,regla de trámite o definición sin cifra ni plazo
-428,sin_regla,,regla de trámite o definición sin cifra ni plazo
-429,sin_regla,,regla de trámite o definición sin cifra ni plazo
+424,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,nadie denuncia a su pareja ni a parientes hasta el cuarto grado o segundo de afinidad
+425,sin_regla,,el denunciante reconoce la denuncia sin juramento y es advertido de su responsabilidad; no fija plazo ni efecto por omitirlo
+426,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"acta de reconocimiento con firma, o huella y firma de un testigo"
+427,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,se archiva el anónimo sin datos; reserva de identidad en delitos contra la administración
+428,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"denuncia escrita con firma, o huella y firma de un testigo"
+429,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,la denuncia verbal se suscribe con la regla del Art. 428
 430,sin_regla,,contenido de la denuncia; sin cifra ni plazo
-430.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+430.1,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,delitos cuya denuncia admite reserva de identidad
 430.2,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,"compensación del diez al veinte por ciento de lo recuperado, con sentencia ejecutoriada"
-431,sin_regla,,regla de trámite o definición sin cifra ni plazo
-432,sin_regla,,regla de trámite o definición sin cifra ni plazo
+431,sin_regla,,"el denunciante no es parte, pero responde por denuncia maliciosa o temeraria; la calificación es del Art. 606 y la pena del Art. 271"
+432,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"quién puede acusar por la víctima natural, jurídica o pública"
 433,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,tres días para completar la acusación particular
 434,sin_regla,,contenido de la acusación particular; sin cifra ni plazo
 435,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,citación con tres boletas en tres días distintos o una en domicilio judicial
 436,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,procurador común en cuarenta y ocho horas salvo varios afectados
 437,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,desistimiento con consentimiento del acusado; los representantes no desisten
 438,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,renuncia; no cabe para representantes ni en delitos sexuales o violencia intrafamiliar
-439,sin_regla,,regla de trámite o definición sin cifra ni plazo
-440,sin_regla,,regla de trámite o definición sin cifra ni plazo
-441,sin_regla,,regla de trámite o definición sin cifra ni plazo
-442,sin_regla,,regla de trámite o definición sin cifra ni plazo
-443,sin_regla,,regla de trámite o definición sin cifra ni plazo
+439,sin_regla,,"nombra a los cuatro sujetos procesales: persona procesada, víctima, Fiscalía y defensa"
+440,sin_regla,,es procesada la persona natural o jurídica contra la que se formulan cargos; el momento de los cargos está en los Arts. 591 y 595
+441,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,parientes que cuentan como víctimas: segundo grado de consanguinidad o primero de afinidad en línea recta
+442,sin_regla,,la Fiscalía dirige la investigación e informa a la víctima de sus derechos
+443,sin_regla,,"atribuciones de la Fiscalía: sistemas de investigación y de protección, fiscales especializados y extinción de dominio"
 444,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,doce horas de retención; clausura de treinta más treinta días; destino final en tres meses o un año
-445,sin_regla,,regla de trámite o definición sin cifra ni plazo
-446,sin_regla,,regla de trámite o definición sin cifra ni plazo
-447,sin_regla,,regla de trámite o definición sin cifra ni plazo
-448,sin_regla,,regla de trámite o definición sin cifra ni plazo
-449,sin_regla,,regla de trámite o definición sin cifra ni plazo
-450,sin_regla,,regla de trámite o definición sin cifra ni plazo
-451,sin_regla,,regla de trámite o definición sin cifra ni plazo
-452,sin_regla,,regla de trámite o definición sin cifra ni plazo
-453,sin_regla,,regla de trámite o definición sin cifra ni plazo
-454,sin_regla,,regla de trámite o definición sin cifra ni plazo
-455,sin_regla,,regla de trámite o definición sin cifra ni plazo
-456,sin_regla,,regla de trámite o definición sin cifra ni plazo
-457,sin_regla,,regla de trámite o definición sin cifra ni plazo
-458,sin_regla,,regla de trámite o definición sin cifra ni plazo
-459,sin_regla,,regla de trámite o definición sin cifra ni plazo
+445,sin_regla,,"sistema de protección de víctimas y testigos a cargo de la Fiscalía; el ""peligro"" que da acceso lo valora el fiscal"
+446,sin_regla,,las entidades públicas y privadas afines deben coordinar con el sistema de protección; dice quién suple al personal especializado
+447,sin_regla,,manda regular por normativa interna el sistema de protección de víctimas y testigos
+448,sin_regla,,"la Fiscalía organiza el sistema de investigación, medicina legal y ciencias forenses con apoyo de la Policía"
+449,sin_regla,,"doce atribuciones del personal de investigación; pide actuar ""de forma inmediata"" sin fijar horas"
+450,sin_regla,,"sin personal forense intervienen centros de salud acreditados, primero públicos y después privados"
+451,sin_regla,,"la Defensoría Pública defiende a quien no puede pagar; el relevo por defensa ""manifiestamente deficiente"" lo decide el juez"
+452,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"si falta el defensor de confianza, defensor público y nueva audiencia"
+453,sin_regla,,la prueba busca convencer al juez de los hechos y de la responsabilidad
+454,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"la prueba se anuncia y se practica en juicio, salvo testimonio anticipado; se excluye la ilícita"
+455,sin_regla,,el nexo entre infracción y persona se funda en hechos reales y no en presunciones; si lo hay lo valora el juez
+456,sin_regla,,"cadena de custodia: qué registra, dónde empieza, cuándo termina y quién responde de ella"
+457,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,en la desaparición involuntaria los indicios acumulados e inequívocos vinculan (I-537)
+458,sin_regla,,el servidor que llega a la escena responde de su preservación hasta que llegue el personal especializado
+459,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"muestras corporales: consentimiento propio o de familiar hasta el segundo grado, u orden judicial; con negativa, toma indirecta"
 460,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,ocho horas de cierre; partes en veinticuatro horas; peritaje de vehículos en setenta y dos horas
 461,sin_regla,,regla de trámite o definición sin cifra ni plazo
 462,sin_regla,,regla de trámite o definición sin cifra ni plazo

@@ -284,6 +284,7 @@ import LeyesEcuador.COIP.COIPExpeditosRecursos
 import LeyesEcuador.COIP.COIPRehabilitacionDisciplina
 import LeyesEcuador.COIP.COIPParteGeneral
 import LeyesEcuador.COIP.COIPPenasMedidas
+import LeyesEcuador.COIP.COIPCompetenciaDenuncia
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento

@@ -2111,6 +2111,60 @@ COIPCaucionProteccion.lean,205,coip,29,sí,no,1.0,557,557,sí,en caso de que hub
 COIPCaucionProteccion.lean,213,coip,12,sí,sí,1.0,558,558,sí,será remitido dentro de las veinticuatro horas siguientes a la autoridad competente
 COIPCaucionProteccion.lean,216,coip,47,sí,no,1.0,558,558,sí,la o el juzgador fijará simultáneamente una pensión que permita la subsistencia de las personas perjudicadas por la agre
 COIPCaucionProteccion.lean,227,coip,48,sí,no,1.0,558.1,558.1,sí,pago provisional del apoyo de subsistencia para los hijos e hijas menores de veintiún años o en situación de discapacida
+COIPCompetenciaDenuncia.lean,23,coip,9,sí,sí,1.0,400,400,sí,lo hacen en el ejercicio de sus funciones consulares
+COIPCompetenciaDenuncia.lean,27,coip,9,sí,sí,1.0,400,400 401,sí,siempre que no hayan sido juzgados en otro estado
+COIPCompetenciaDenuncia.lean,40,coip,24,sí,sí,1.0,400,400,sí,siempre que oficialmente pongan en conocimiento del ministerio encargado de las relaciones exteriores la nómina de tal c
+COIPCompetenciaDenuncia.lean,48,coip,8,sí,sí,1.0,400,400,sí,están sujetos a la jurisdicción penal del ecuador
+COIPCompetenciaDenuncia.lean,62,coip,14,sí,sí,1.0,401,401,sí,siempre que no hayan sido juzgados en otro estado o por cortes penales internacionales
+COIPCompetenciaDenuncia.lean,87,coip,29,sí,sí,1.0,404,404,sí,cuando la infracción se ha preparado e iniciado en un lugar y consumado en otro el conocimiento de la causa corresponde
+COIPCompetenciaDenuncia.lean,90,coip,10,sí,sí,1.0,404,404,sí,del lugar en que la persona es aprehendida o detenida
+COIPCompetenciaDenuncia.lean,93,coip,12,sí,sí,1.0,404,404,sí,del lugar del domicilio de la persona procesada aunque se encuentre prófuga
+COIPCompetenciaDenuncia.lean,96,coip,12,sí,sí,1.0,404,404,sí,de la capital de la república si no es posible determinar domicilio
+COIPCompetenciaDenuncia.lean,98,coip,25,sí,sí,1.0,404,404,sí,de la circunscripción territorial en la que es aprehendida o detenida o por la o el juzgador de la capital de la repúbli
+COIPCompetenciaDenuncia.lean,101,coip,21,sí,no,1.0,404,404,sí,contravenciones de tránsito que no impliquen pena privativa de libertad será competente la o el juzgador del domicilio d
+COIPCompetenciaDenuncia.lean,134,coip,7,sí,sí,1.0,404,404,sí,esta juzgará a todas las personas procesadas
+COIPCompetenciaDenuncia.lean,137,coip,7,sí,sí,1.0,404,404,sí,será competente la corte nacional de justicia
+COIPCompetenciaDenuncia.lean,140,coip,17,sí,sí,1.0,404,404,sí,en los casos de violencia contra la mujer o miembros del núcleo familiar no se reconocerá fuero
+COIPCompetenciaDenuncia.lean,162,coip,5,sí,sí,1.0,406,406,sí,realizadas con unidad de tiempo
+COIPCompetenciaDenuncia.lean,164,coip,12,sí,sí,1.0,406,406,sí,si se han cometido con el fin de consumar u ocultar otros
+COIPCompetenciaDenuncia.lean,169,coip,15,sí,sí,1.0,406,406,sí,habrá un solo proceso penal ante la jurisdicción donde se consumó la infracción más grave
+COIPCompetenciaDenuncia.lean,187,coip,15,sí,sí,1.0,410,410,sí,el ejercicio público de la acción corresponde a la fiscalía sin necesidad de denuncia previa
+COIPCompetenciaDenuncia.lean,190,coip,14,sí,sí,1.0,410,410,sí,el ejercicio privado de la acción penal corresponde únicamente a la víctima mediante querella
+COIPCompetenciaDenuncia.lean,196,coip,21,sí,sí,1.0,411,411,sí,cuando tenga los elementos de convicción suficientes sobre la existencia de la infracción y de la responsabilidad de la
+COIPCompetenciaDenuncia.lean,199,coip,7,sí,sí,1.0,411,411,sí,se pueda aplicar el principio de oportunidad
+COIPCompetenciaDenuncia.lean,200,coip,10,sí,sí,1.0,411,411,sí,se presente una causal de prejudicialidad procedibilidad o cuestiones previas
+COIPCompetenciaDenuncia.lean,211,coip,18,sí,sí,1.0,414,414,sí,no podrá iniciarse el proceso penal antes de que exista auto o sentencia firme en la cuestión prejudicial
+COIPCompetenciaDenuncia.lean,225,coip,23,sí,sí,1.0,416,416,sí,remisión o renuncia libre y voluntaria de la víctima desistimiento o transacción en los delitos que procede el ejercicio
+COIPCompetenciaDenuncia.lean,238,coip,17,sí,sí,1.0,420,420,sí,la prescripción y su interrupción se aplicará separadamente para cada uno de los partícipes de la infracción
+COIPCompetenciaDenuncia.lean,267,coip,15,sí,sí,1.0,422 422.1,422,sí,conozca de la comisión de un presunto delito contra la eficiencia de la administración pública
+COIPCompetenciaDenuncia.lean,270,coip,9,sí,sí,1.0,422 422.1,422,sí,que conozcan de la comisión de un presunto delito
+COIPCompetenciaDenuncia.lean,272,coip,7,sí,sí,1.0,422 422.1,422,sí,por presuntos delitos cometidos en dichos centros
+COIPCompetenciaDenuncia.lean,275,coip,17,sí,no,1.0,422 422.1,422.1,sí,todo ciudadano que en el desempeño de su actividad conociere de la comisión de un presunto delito
+COIPCompetenciaDenuncia.lean,276,coip,10,sí,no,1.0,422 422.1,422.1,sí,denunciará dichos actos de manera inmediata a las autoridades competentes
+COIPCompetenciaDenuncia.lean,289,coip,25,sí,sí,1.0,424,424,sí,nadie podrá ser obligado a denunciar a su cónyuge pareja en unión estable o parientes hasta el cuarto grado de consangui
+COIPCompetenciaDenuncia.lean,292,coip,16,sí,sí,1.0,424,424,sí,tampoco existirá esta obligación cuando el conocimiento de los hechos esté amparado por el secreto profesional
+COIPCompetenciaDenuncia.lean,318,coip,34,sí,sí,1.0,426 428 429,428,sí,la denuncia escrita será firmada por la o el denunciante si este último no sabe o no puede firmar debe estampar su huell
+COIPCompetenciaDenuncia.lean,321,coip,15,sí,sí,1.0,426 428 429,426,sí,deberá estampar su huella digital y una o un testigo firmará por ella o él
+COIPCompetenciaDenuncia.lean,324,coip,9,sí,sí,1.0,426 428 429,429,sí,se sujetará a lo dispuesto en el artículo anterior
+COIPCompetenciaDenuncia.lean,333,coip,22,sí,sí,1.0,427,427,sí,los escritos anónimos que no suministren evidencias o datos concretos que orienten la investigación se archivarán por la
+COIPCompetenciaDenuncia.lean,350,coip,16,sí,no,1.0,427 430.1,430.1,sí,por razones de seguridad podrá presentarse con reserva de la identidad de la o el denunciante
+COIPCompetenciaDenuncia.lean,353,coip,22,sí,no,1.0,427 430.1,427,sí,las denuncias por delitos contra la administración pública o delincuencia organizada tendrán reserva de identidad del o
+COIPCompetenciaDenuncia.lean,382,coip,12,sí,sí,1.0,432,432,sí,la víctima por sí misma o a través de su representante legal
+COIPCompetenciaDenuncia.lean,384,coip,8,sí,sí,1.0,432,432,sí,podrá acusar por medio de su representante legal
+COIPCompetenciaDenuncia.lean,386,coip,15,sí,sí,1.0,432,432,sí,la o el procurador general del estado para las instituciones que carezcan de personería jurídica
+COIPCompetenciaDenuncia.lean,389,coip,24,sí,sí,1.0,432,432,sí,el nombre y apellido de la persona procesada y acusada y la relación completa de la infracción con la que se le quiere a
+COIPCompetenciaDenuncia.lean,408,coip,36,sí,sí,1.0,441,441,sí,la o el cónyuge o pareja en unión libre incluso en parejas del mismo sexo ascendientes o descendientes dentro del segund
+COIPCompetenciaDenuncia.lean,412,coip,10,sí,sí,1.0,441,441,sí,quienes compartan el hogar de la persona agresora o agredida
+COIPCompetenciaDenuncia.lean,436,coip,21,sí,no,1.0,452,452,sí,en los casos de ausencia de la o el defensor particular de confianza se contará con una o un defensor público
+COIPCompetenciaDenuncia.lean,439,coip,11,sí,no,1.0,452,452,sí,se fijará una nueva audiencia previa notificación a la defensoría pública
+COIPCompetenciaDenuncia.lean,449,coip,31,sí,sí,1.0,454,454,sí,toda prueba o elemento de convicción obtenidos con violación a los derechos establecidos en la constitución en los instr
+COIPCompetenciaDenuncia.lean,454,coip,7,sí,sí,1.0,454,454,sí,en ningún caso serán admitidos como prueba
+COIPCompetenciaDenuncia.lean,458,coip,20,sí,sí,1.0,454 617,454,sí,es anunciada en la etapa de evaluación y preparatoria de juicio y se practica únicamente en la audiencia de juicio
+COIPCompetenciaDenuncia.lean,461,coip,17,sí,sí,1.0,454 617,454,sí,en los casos excepcionales previstos en este código podrá ser prueba el testimonio producido de forma anticipada
+COIPCompetenciaDenuncia.lean,473,coip,40,sí,no,1.0,457,457,sí,en el caso de delito de desaparición involuntaria la acumulación de indicios servirá de nexo causal vinculante siempre y
+COIPCompetenciaDenuncia.lean,499,coip,24,sí,sí,1.0,459,459,sí,se precisa el consentimiento expreso de la persona o la autorización de la o el juzgador sin que la persona pueda ser fí
+COIPCompetenciaDenuncia.lean,502,coip,11,sí,sí,1.0,459,459,sí,lo podrá otorgar un familiar hasta el segundo grado de consanguinidad
+COIPCompetenciaDenuncia.lean,505,coip,10,sí,no,1.0,459,459,sí,la toma indirecta de muestras en prendas u otros objetos
 COIPContravenciones.lean,14,coip,16,sí,sí,1.0,388 389 390 391 392,388,sí,con multa equivalente al cuarenta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,17,coip,16,sí,sí,1.0,388 389 390 391 392,389,sí,con multa equivalente al treinta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,20,coip,16,sí,sí,1.0,388 389 390 391 392,390,sí,con multa equivalente al quince por ciento de un salario básico unificado del trabajador en general
