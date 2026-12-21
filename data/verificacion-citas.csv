@@ -3923,6 +3923,55 @@ CompaniasJuntasGenerales.lean,248,ley-companias,15,sí,no,1.0,235,235,sí,no se 
 CompaniasJuntasGenerales.lean,273,ley-companias,37,sí,no,1.0,248,248,sí,hasta el tercer día anterior al previsto para la celebración de la junta los accionistas podrán solicitar de los adminis
 CompaniasJuntasGenerales.lean,280,ley-companias,21,sí,no,1.0,248,248,sí,no procederá la negación de la información cuando la solicitud esté constituida por lo menos con el 50 del capital pagad
 CompaniasJuntasGenerales.lean,286,ley-companias,13,sí,no,1.0,248,248,sí,podrá pedir que el conocimiento de ellos se difiera por hasta tres días
+CompaniasLimitada.lean,34,ley-companias,12,sí,no,1.0,42,42,sí,las personas jurídicas no podrán asociarse a una compañía en nombre colectivo
+CompaniasLimitada.lean,35,ley-companias,10,sí,no,1.0,42,42,sí,aunque tenga autorización general para comerciar necesita de autorización especial
+CompaniasLimitada.lean,44,ley-companias,20,sí,no,1.0,98 100,98,sí,el menor emancipado autorizado para comerciar no necesitará autorización especial para participar en la formación de est
+CompaniasLimitada.lean,46,ley-companias,23,sí,no,1.0,98 100,100,sí,las personas jurídicas con excepción de los bancos compañías de seguro capitalización y ahorros pueden ser socias de las
+CompaniasLimitada.lean,49,ley-companias,6,sí,no,1.0,98 100,100 145,sí,y de ninguna manera al portador
+CompaniasLimitada.lean,56,ley-companias,35,sí,no,1.0,145,145,sí,las personas jurídicas nacionales pueden ser fundadoras o accionistas en general de las compañías anónimas pero las comp
+CompaniasLimitada.lean,83,ley-companias,9,sí,no,1.0,99,99,sí,entre padres e hijos no emancipados ni entre cónyuges
+CompaniasLimitada.lean,102,ley-companias,25,sí,no,1.0,94,94,sí,toda clase de actos civiles o de comercio y operaciones mercantiles permitidos por la ley excepción hecha de operaciones
+CompaniasLimitada.lean,110,ley-companias,21,sí,no,1.0,96 136 146,96,sí,el principio de existencia de esta especie de compañía es la fecha de inscripción del contrato social en el registro mer
+CompaniasLimitada.lean,112,ley-companias,13,sí,no,1.0,96 136 146,136 146,sí,la compañía existirá y adquirirá personalidad jurídica desde el momento de dicha inscripción
+CompaniasLimitada.lean,119,ley-companias,15,sí,no,1.0,136 146,136 146,sí,la compañía solo podrá operar a partir de la obtención del registro único de contribuyentes
+CompaniasLimitada.lean,134,ley-companias,18,sí,no,1.0,137 360,137 150,sí,si nada se expresa en el estatuto se entenderá que la sociedad se ha constituido por término indefinido
+CompaniasLimitada.lean,140,ley-companias,31,sí,no,1.0,138,138,sí,dentro de los treinta días de otorgada la escritura si éstos no lo hicieren dentro del plazo indicado podrá hacerlo cual
+CompaniasLimitada.lean,162,ley-companias,41,sí,no,1.0,108.1 115,108.1,sí,las prestaciones accesorias consisten en obligaciones de dar bienes que no sean dinero en obligaciones de hacer que cons
+CompaniasLimitada.lean,165,ley-companias,10,sí,no,1.0,108.1 115,108.1,sí,las aportaciones suplementarias consisten exclusivamente en obligaciones de dar dinero
+CompaniasLimitada.lean,175,ley-companias,15,sí,no,1.0,115,115,sí,queda prohibido pactar prestaciones accesorias consistentes en trabajo o en servicio personal de los socios
+CompaniasLimitada.lean,179,ley-companias,23,sí,no,1.0,108.3,108.3,sí,no se limitará al valor de su aporte sino al de éste incrementado en el importe de la obligación adicional que hubiera c
+CompaniasLimitada.lean,181,ley-companias,27,sí,no,1.0,108.3,108.3,sí,las prestaciones accesorias de hacer o de no hacer no alteran la responsabilidad que de acuerdo con las reglas generales
+CompaniasLimitada.lean,196,ley-companias,22,sí,no,1.0,108.2 108.3,108.2,sí,requerirá del consentimiento unánime de los socios a no ser que el estatuto hubiere establecido previamente un quórum di
+CompaniasLimitada.lean,198,ley-companias,23,sí,no,1.0,108.2 108.3,108.3,sí,requerirá del consentimiento unánime del capital social expresado en junta general a no ser que el estatuto estableciere
+CompaniasLimitada.lean,211,ley-companias,9,sí,no,1.0,137.1 137.2 146.1,137.1,sí,será necesario el consentimiento del 100 del capital social
+CompaniasLimitada.lean,213,ley-companias,22,sí,no,1.0,137.1 137.2 146.1,137.2 146.1,sí,sólo podrán ser incluidas modificadas o suprimidas mediante la resolución unánime de los titulares del cien por ciento 1
+CompaniasLimitada.lean,226,ley-companias,32,sí,no,1.0,110,110,sí,si se acordare el aumento del capital social los socios tendrán derecho de preferencia para suscribirlo en proporción a
+CompaniasLimitada.lean,235,ley-companias,22,sí,no,1.0,140,140,sí,durante un plazo no superior a quince días desde la conclusión de la junta general que acordó el aumento de capital soci
+CompaniasLimitada.lean,236,ley-companias,17,sí,no,1.0,140,140 181.3,sí,éstas se adjudicarán en proporción a las que cada uno de ellos ya tuviere en la sociedad
+CompaniasLimitada.lean,238,ley-companias,8,sí,no,1.0,140,140,sí,las participaciones podrán ser asumidas por terceras personas
+CompaniasLimitada.lean,250,ley-companias,5,sí,no,1.0,111,111 354,sí,solamente en los siguientes casos
+CompaniasLimitada.lean,260,ley-companias,78,sí,no,1.0,111 112,111,sí,a por exclusión de uno o más de sus socios situación en la cual la porción reducida será devuelta al socio previa la liq
+CompaniasLimitada.lean,266,ley-companias,15,sí,no,1.0,111 112,112,sí,la amortización de las participaciones no podrá exceder del cincuenta por ciento del capital social
+CompaniasLimitada.lean,280,ley-companias,15,sí,no,1.0,114,114,sí,para efectos de la votación cada participación dará al socio el derecho a un voto
+CompaniasLimitada.lean,284,ley-companias,27,sí,no,1.0,114,114,sí,a prorrata de la participación social pagada siempre que en el contrato social no se hubiere dispuesto otra cosa en cuan
+CompaniasLimitada.lean,293,ley-companias,16,sí,no,1.0,114 120,114,sí,cuando las aportaciones de los solicitantes representen no menos de la décima parte del capital social
+CompaniasLimitada.lean,301,ley-companias,21,sí,no,1.0,114,114,sí,pero si las cantidades percibidas en este concepto no correspondieren a beneficios realmente obtenidos estarán obligados
+CompaniasLimitada.lean,305,ley-companias,15,sí,no,1.0,114,114,sí,no podrá ejercitarla si la junta general aprobó las cuentas de los gerentes o administradores
+CompaniasLimitada.lean,312,ley-companias,8,sí,no,1.0,115,115 innumerado-tras-221-1,sí,durante el mes de diciembre de cada año
+CompaniasLimitada.lean,313,ley-companias,41,sí,no,1.0,115,115,sí,antes de la instalación de la próxima junta general de socios del año siguiente que deberá conocer los estados financier
+CompaniasLimitada.lean,319,ley-companias,22,sí,no,1.0,115,115,sí,la sociedad o persona jurídica extranjera que incumpliere esta obligación por dos o más años consecutivos podrá ser excl
+CompaniasLimitada.lean,324,ley-companias,22,sí,no,1.0,131,131,sí,suspender la distribución de dividendos beneficios utilidades rendimientos o similares de los derechos representativos d
+CompaniasLimitada.lean,338,ley-companias,14,sí,no,1.0,131,131 263,sí,en el mes de febrero del siguiente ejercicio económico al que corresponda dicha información
+CompaniasLimitada.lean,343,ley-companias,17,sí,no,1.0,131,131,sí,por un plazo de 7 años contados a partir de la fecha de generación de la información
+CompaniasLimitada.lean,352,ley-companias,36,sí,no,1.0,118,118,sí,dentro del año siguiente a la fecha en que la junta general acordó la exclusión a este plazo de caducidad no estará suje
+CompaniasLimitada.lean,358,ley-companias,15,sí,no,1.0,118,118,sí,la compañía deberá instrumentar la correspondiente reducción de capital en el plazo de 90 días
+CompaniasLimitada.lean,363,ley-companias,26,sí,no,1.0,118,118,sí,una minoría representativa de por lo menos un veinte por ciento del capital social podrá recurrir al juez para entablar
+CompaniasLimitada.lean,382,ley-companias,15,sí,no,1.0,124,124,sí,en el plazo de sesenta días a contarse de la terminación del respectivo ejercicio económico
+CompaniasLimitada.lean,391,ley-companias,41,sí,no,1.0,129,129,sí,si hubiere más de dos gerentes o administradores las resoluciones de éstos se tomarán por mayoría de votos a no ser que
+CompaniasLimitada.lean,406,ley-companias,26,sí,no,1.0,133,133,sí,no se reúna la junta de socios dentro de 15 días el administrador renunciante podrá presentar una constancia de recepció
+CompaniasLimitada.lean,411,ley-companias,19,sí,no,1.0,133,133,sí,por una mayoría que represente por lo menos las dos terceras partes del capital social concurrente a la sesión
+CompaniasLimitada.lean,416,ley-companias,39,sí,no,1.0,133,133,sí,el socio o socios que representen por lo menos el diez por ciento del capital social podrán libremente solicitar la remo
+CompaniasLimitada.lean,424,ley-companias,27,sí,no,1.0,133,133,sí,para efectos de la prórroga de funciones del respectivo administrador se establecerá un plazo de 30 días bajo apercibimi
 CompaniasParticipacionesYAcciones.lean,19,ley-companias,17,sí,no,1.0,113,113,sí,es libremente transferible por acto entre vivos en beneficio de otro u otros socios de la compañía
 CompaniasParticipacionesYAcciones.lean,20,ley-companias,16,sí,no,1.0,113,113,sí,para la cesión de participaciones a terceras personas se requerirá el consentimiento unánime del capital social
 CompaniasParticipacionesYAcciones.lean,41,ley-companias,14,sí,no,1.0,160,160,sí,la compañía podrá aceptar suscripciones y emitir acciones hasta el monto de ese capital

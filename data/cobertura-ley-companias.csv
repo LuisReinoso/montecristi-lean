@@ -46,7 +46,7 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 39,formalizado,LeyesEcuador/LeyCompanias/CompaniasColectivaYComandita.lean,término de quince días para pedir la publicación; después paga el administrador (I-1227)
 40,sin_regla,,"la nueva colectiva puede conservar la razón social con la palabra ""sucesores""; requisitos de la escritura"
 41,sin_regla,,"prorrogar el plazo o cambiar la razón social exige nueva escritura, extracto e inscripción"
-42,pendiente,,compañía en nombre colectivo: sin leer; la clasificación automática no cuenta como revisión
+42,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,personas jurídicas fuera de la colectiva; el menor necesita autorización especial
 43,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,colectiva: pago del 50 % al constituir
 44,formalizado,LeyesEcuador/LeyCompanias/CompaniasColectivaYComandita.lean,"sin designados administran todos los socios; con designados, solo ellos"
 45,sin_regla,,"facultades de los administradores para los fines sociales, limitables por contrato; llevan contabilidad y actas"
@@ -97,69 +97,69 @@ innumerado-tras-20-1,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministraci
 90,formalizado,LeyesEcuador/LeyCompanias/CompaniasColectivaYComandita.lean,los términos de los Arts. 87 y 88 no se prorrogan ni suspenden
 91,sin_regla,,los nuevos socios responden ante los acreedores anteriores si se incumplen los trámites; remite a la sanción del antiguo Código Penal
 92,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,limitada por contrato o acto unilateral
-93,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-94,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+93,sin_regla,,"la limitada es siempre mercantil, pero sus socios no se vuelven comerciantes"
+94,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"cualquier operación menos banco, seguros, capitalización y ahorro"
 95,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,limitada: máximo quince socios
-96,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-97,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-98,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-99,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-100,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-101,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+96,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,existe desde la inscripción
+97,sin_regla,,las limitadas son sociedades de capital para efectos tributarios; la consecuencia está en la ley tributaria
+98,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,el menor emancipado autorizado para comerciar no necesita autorización especial
+99,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,no entre cónyuges ni entre padres e hijos no emancipados
+100,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,personas jurídicas salvo banca y seguros; extranjeras solo con títulos nominativos
+101,sin_regla,,excluye a las personas del Art. 7 del Código de Comercio; la lista está en ese código
 102,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,limitada: 50 % de cada participación y saldo en doce meses (I-1205)
-103,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-104,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-105,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-106,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-107,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-108,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-108.1,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-108.2,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-108.3,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-108.4,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
+103,sin_regla,,los fundadores juran que depositarán el aporte en dinero; la verificación sigue un reglamento
+104,sin_regla,,"el aporte en especie consta en la escritura con avalúo de los socios o de peritos, y responden solidariamente del valor asignado"
+105,sin_regla,,prohíbe la suscripción pública del capital de la limitada
+106,sin_regla,,"participaciones iguales, acumulativas e indivisibles, sin interés fijo; certificado no negociable"
+107,sin_regla,,"la participación pasa a los herederos, que nombran un representante"
+108,sin_regla,,las prestaciones accesorias y aportaciones suplementarias existen solo si las prevé el contrato social
+108.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"clases de obligación adicional: dinero es suplementaria; bienes, servicios profesionales y no hacer, accesoria (I-1229)"
+108.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"unanimidad para pactarlas, salvo otro quórum estatutario"
+108.3,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,la responsabilidad sube con las obligaciones de dar; unanimidad para modificarlas
+108.4,sin_regla,,el cesionario debe aceptar las obligaciones adicionales; se pueden pactar cláusulas penales
 109,formalizado,LeyesEcuador/LeyCompanias/CompaniasReservasYDividendos.lean,"limitada: 5 % anual hasta el 20 % del capital (I-1206, I-1207)"
-110,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-111,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-112,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+110,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,preferencia en proporción a los aportes salvo pacto
+111,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,cinco únicos casos de reducción del capital
+112,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,amortización hasta el 50 % del capital
 113,formalizado,LeyesEcuador/LeyCompanias/CompaniasParticipacionesYAcciones.lean,cesión a terceros con consentimiento unánime
-113.1,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-114,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-115,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+113.1,sin_regla,,"excluye al socio no administrador que se ausenta, es requerido y no vuelve ni justifica; la justificación se aprecia en cada caso"
+114,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"un voto por participación, beneficios a prorrata de lo pagado y décima parte para pedir junta"
+115,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"socia extranjera: certificación en diciembre, sin voto si no la presenta y exclusión a los dos años; sin trabajo personal (I-1229)"
 116,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: más de la mitad del capital en primera convocatoria (I-1215)
 117,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: mayoría con blancos y abstenciones (I-1211)
-118,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+118,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"un año para apelar la exclusión, 90 días para reducir capital y 20 % para demandar a los administradores"
 119,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: convocatoria con cinco días (I-1213)
 120,formalizado,LeyesEcuador/LeyCompanias/CompaniasJuntasGenerales.lean,limitada: 10 % para pedir junta
-121,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-122,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-123,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-124,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-125,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-126,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-127,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-128,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-129,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-130,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-131,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-132,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-133,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+121,sin_regla,,los socios asisten en persona o por representante con carta especial para cada junta o poder general
+122,sin_regla,,el acta la firman presidente y secretario; contenido del expediente de cada junta
+123,sin_regla,,los administradores siguen el contrato y la junta; a falta de regla representan a la compañía salvo actos extraños o de reforma
+124,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,sesenta días para presentar el balance anual
+125,sin_regla,,diligencia de una administración ordinaria y prudente; la responsabilidad cesa si observaron oportunamente la resolución de la junta
+126,sin_regla,,"cuatro faltas de los administradores con responsabilidad civil: datos inexactos, garantías falsas, balances falsos y ocultar bienes"
+127,sin_regla,,la extinción de la responsabilidad de los administradores remite a los Arts. 264 y 265
+128,sin_regla,,"los administradores responden por dolo, abuso, negligencia grave o dividendos ficticios; los califica el juez"
+129,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"más de dos administradores deciden por mayoría, o por unanimidad si se pactó"
+130,sin_regla,,el administrador no puede ejercer el mismo comercio sin autorización de la junta; remite a la prohibición del Art. 261
+131,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"nómina de socias extranjeras en febrero, dividendos retenidos a la remisa y siete años de archivo"
+132,sin_regla,,aplica a los gerentes los Arts. 129 a 133 del Código de Comercio
+133,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"15 días para la renuncia, remoción con dos tercios, 10 % para pedirla al juez y 30 días de prórroga"
 134,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,remoción prescribe en 3 meses (I-1223)
 135,formalizado,LeyesEcuador/LeyCompanias/CompaniasAdministracionYControl.lean,comisión de vigilancia con más de 10 socios
-136,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-137,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-137.1,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-137.2,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-138,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-139,pendiente,,responsabilidad limitada: sin leer; la clasificación automática no cuenta como revisión
-140,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-141,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
-142,pendiente,,"responsabilidad limitada: plazo, cifra o mayoría por formalizar"
+136,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,existe desde la inscripción y opera desde el RUC
+137,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,duración indefinida si el estatuto calla; el resto es el contenido de la escritura
+137.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,causas de separación voluntaria con el 100 % del capital
+137.2,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,cláusula arbitral con el 100 % del capital
+138,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"treinta días para pedir la inscripción; después, cualquier socio"
+139,sin_regla,,"los administradores se designan en el contrato, socios o no; la remoción surte efecto con su inscripción"
+140,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,"sobrantes del aumento a los socios por quince días, en proporción"
+141,sin_regla,,los fiscalizadores que prevea el contrato se rigen por las reglas de la anónima
+142,sin_regla,,"reglas de la anónima como supletorias de la limitada, si no se oponen a su naturaleza"
 143,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,anónima por contrato o acto unilateral
-144,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-145,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-146,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
-146.1,pendiente,,"compañía anónima: plazo, cifra o mayoría por formalizar"
-146.2,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
+144,sin_regla,,denominación de la anónima y uso de sus siglas; la confusión con otra compañía la aprecia la autoridad y la sanción remite al Art. 445
+145,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,accionistas: nacionales y extranjeras con títulos nominativos
+146,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,la anónima existe desde la inscripción y opera desde el RUC
+146.1,formalizado,LeyesEcuador/LeyCompanias/CompaniasLimitada.lean,cláusula arbitral de la anónima con el 100 % del capital
+146.2,sin_regla,,permite causales de separación voluntaria en la anónima y remite al procedimiento de la limitada
 147,formalizado,LeyesEcuador/LeyCompanias/CompaniasSociosYCapital.lean,anónima: suscripción total y pago de una cuarta parte
 148,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
 149,pendiente,,compañía anónima: sin leer; la clasificación automática no cuenta como revisión
