@@ -182,8 +182,9 @@ for norm, file_name in current_files.items():
         flags=re.DOTALL,
     )
     # En la copia del COIP algunos encabezados no llevan guion ("Art. 19.Clasificación",
-    # "Art. 270.1. Obstrucción").
+    # "Art. 270.1. Obstrucción") o punto ("Art. 678-A- Clasificación").
     if norm == "coip":
+        current = current.replace("Art. 678-A- ", "Art. 678-A.- ")
         current = re.sub(
             r"^(\f?)Art\. (\d+(?:\.\d+)?)\.\s?(?=[^\s\d-])",
             r"\1Art. \2.- ",

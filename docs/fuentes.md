@@ -287,6 +287,17 @@ Notas sobre la copia:
   superior a cinco años, ni". La sentencia 49-21-CN/25 (R.O. E.C. 15, 2-IV-2025) hizo lo mismo con
   el inciso de la reincidencia. Queda la prohibición de sustituir la prisión preventiva en peculado,
   sobreprecios en contratación pública y corrupción en el sector privado.
+- **Art. 529.1.** La sentencia 28-23-IN/26 (R.O. E.C. 257, 15-VI-2026) lo dejó vigente con cuatro
+  condiciones: pedido fundamentado de la Fiscalía, decisión motivada del juez, un fin legítimo concreto y
+  ninguna sugerencia de culpabilidad. El modelo las exige junto con las del texto.
+- **Arts. 45 y 72.** El numeral 8 de los dos artículos aparece en la copia sin texto. El modelo usa los
+  siete numerales anteriores.
+- **Arts. 620 y 623.** Los dos artículos tienen el mismo texto ("Tiempo de la pena"). El ledger les da la
+  misma definición.
+- **Art. 652, numeral 10.** La sentencia 025-17-SEP-CC (R.O. E.C. 2, 5-VI-2017) fijó cómo se interpreta la
+  causa c): el juez nombra la norma procesal inobservada. El modelo lo exige.
+- **Arts. 723 y 724.** "Organizar o implementar tiendas, restaurantes, o similares" consta con el mismo texto
+  como falta grave (numeral 14) y como gravísima (numeral 5). El modelo aplica la grave (I-541).
 - Los Arts. 731 a 734 (régimen penitenciario especial) se agregaron en 2026. Después del Art. 734
   la copia reproduce disposiciones y partes del Código de la Niñez y Adolescencia, que no van en el
   ledger.

@@ -282,6 +282,14 @@ import LeyesEcuador.COIP.COIPCaucionProteccion
 import LeyesEcuador.COIP.COIPAudienciasPlazos
 import LeyesEcuador.COIP.COIPExpeditosRecursos
 import LeyesEcuador.COIP.COIPRehabilitacionDisciplina
+import LeyesEcuador.COIP.COIPParteGeneral
+import LeyesEcuador.COIP.COIPPenasMedidas
+import LeyesEcuador.COIP.COIPCompetenciaDenuncia
+import LeyesEcuador.COIP.COIPTecnicasTestimonio
+import LeyesEcuador.COIP.COIPCautelaresAudiencias
+import LeyesEcuador.COIP.COIPInvestigacionJuicio
+import LeyesEcuador.COIP.COIPRecursosImpugnacion
+import LeyesEcuador.COIP.COIPCentrosDisciplina
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento

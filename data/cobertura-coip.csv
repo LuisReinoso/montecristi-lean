@@ -1,90 +1,90 @@
 articulo,estado,archivo,nota
-1,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-2,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-3,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-4,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+1,sin_regla,,"enuncia los fines del Código: normar el poder punitivo, tipificar, juzgar, rehabilitar y reparar"
+2,sin_regla,,"remite a los principios de la Constitución y los tratados, y destaca la tutela judicial y la debida diligencia; no fija efecto"
+3,sin_regla,,"mínima intervención: la ley penal es el último recurso; si es ""estrictamente necesaria"" lo valora el legislador o el juez"
+4,sin_regla,,dignidad de quienes intervienen y de las personas presas; prohíbe el hacinamiento sin decir desde qué ocupación lo hay
 5,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,favorabilidad (igual al Art. 76.5 de la Constitución) y prohibición de empeorar la situación
 6,formalizado,LeyesEcuador/COIP/Responsabilidad.lean LeyesEcuador/COIP/MedidasCautelares.lean,audiencia de flagrancia en 24 horas (igual al Art. 77.1 de la Constitución); presunción de minoría de edad (I-511)
 7,sin_regla,,separación de personas privadas de libertad por criterios; sin cifra ni plazo
-8,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-9,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-10,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-11,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-12,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-13,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-14,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-15,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
+8,sin_regla,,"criterios para la rehabilitación: necesidades, capacidades y habilidades de la persona presa"
+9,sin_regla,,la participación en los programas del centro es voluntaria; no liga consecuencia a no participar
+10,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,sin privación de libertad en lugar no autorizado ni por disciplina administrativa
+11,sin_regla,,"catálogo de doce derechos de la víctima (acusar o no, reparación, protección, intérprete, información); los plazos y efectos están en los artículos que los desarrollan"
+12,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,sufragio hasta la condena ejecutoriada; visitas que solo se pierden por riesgo; libertad inmediata con la orden
+13,sin_regla,,"reglas de interpretación: conforme a la Constitución, literal y sin analogía; guían la lectura, no dan un resultado"
+14,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,casos en que el Código rige fuera del territorio y en naves ecuatorianas
+15,sin_regla,,rige para nacionales y extranjeros por igual; la nacionalidad no cambia ningún resultado
 16,formalizado,LeyesEcuador/COIP/Prescripcion.lean LeyesEcuador/COIP/Responsabilidad.lean,"ley más benigna; imprescriptibles en la acción y la pena, como los Arts. 80, 233 y 396 de la Constitución"
-17,sin_regla,,"principio, garantía o ámbito sin cifra ni plazo"
-18,sin_regla,,definición o principio de la parte general sin cifra
+17,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"solo son delito los tipos del Código, salvo niñez y adolescencia y consumidores"
+18,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"la infracción pide conducta típica, antijurídica y culpable a la vez"
 19,formalizado,LeyesEcuador/COIP/Penas.lean,delitos y contravenciones
 20,formalizado,LeyesEcuador/COIP/Penas.lean,"concurso real: suma, doble de la más grave y cuarenta años (I-503)"
 21,formalizado,LeyesEcuador/COIP/Penas.lean,concurso ideal: la pena más grave
-22,sin_regla,,definición o principio de la parte general sin cifra
-23,sin_regla,,definición o principio de la parte general sin cifra
-24,sin_regla,,definición o principio de la parte general sin cifra
-25,sin_regla,,definición o principio de la parte general sin cifra
+22,sin_regla,,describe la acción u omisión relevante y prohíbe castigar la identidad o la peligrosidad; si hay peligro o lesión lo aprecia el juez
+23,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,no impedir lo que se debe impedir equivale a causarlo; se usa en la omisión dolosa
+24,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"tres causas que excluyen la conducta, si se comprueban"
+25,sin_regla,,dice qué es un tipo penal: la descripción de los elementos de la conducta
 26,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,preterintencional: dos tercios de la pena
-27,sin_regla,,definición o principio de la parte general sin cifra
-28,sin_regla,,definición o principio de la parte general sin cifra
-28.1,sin_regla,,definición o principio de la parte general sin cifra
-29,sin_regla,,definición o principio de la parte general sin cifra
-30,sin_regla,,definición o principio de la parte general sin cifra
-30.1,sin_regla,,definición o principio de la parte general sin cifra
-30.2,sin_regla,,definición o principio de la parte general sin cifra
+27,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,la culpa solo se castiga si el tipo culposo existe
+28,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,garante es quien tiene el deber y además creó o aumentó el riesgo
+28.1,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"error de tipo invencible sin infracción; vencible, pena de la modalidad culposa si existe; agravante desconocida no cuenta"
+29,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,antijurídica si amenaza o lesiona un bien jurídico sin justa causa
+30,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,cuatro causas de justificación
+30.1,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"deber legal de policías, militares y vigilancia penitenciaria; peligro inminente solo con munición letal"
+30.2,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,deber legal de las entidades complementarias; se prueba que ya sería legítima defensa
 31,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,exceso: mínimo reducido en un tercio
-32,sin_regla,,definición o principio de la parte general sin cifra
-33,sin_regla,,definición o principio de la parte general sin cifra
-34,sin_regla,,definición o principio de la parte general sin cifra
-35,sin_regla,,definición o principio de la parte general sin cifra
+32,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,tres requisitos del estado de necesidad; el daño causado no pasa del evitado
+33,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,tres requisitos de la legítima defensa
+34,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,culpable si es imputable y conocía la ilicitud
+35,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,dos causas de inculpabilidad; se prueba que son los casos sin pena de los Arts. 35.1 y 36
 35.1,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"error de prohibición: invencible sin responsabilidad, vencible con el mínimo reducido"
 36,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,trastorno mental: medida de seguridad o mínimo reducido (I-512)
 37,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,"embriaguez: sin responsabilidad, mínimo reducido, sin efecto o agravante"
 38,formalizado,LeyesEcuador/COIP/Responsabilidad.lean,menores de dieciocho años fuera del COIP (I-511)
 39,formalizado,LeyesEcuador/COIP/Penas.lean,tentativa: uno a dos tercios; contravenciones solo consumadas (I-504)
-40,sin_regla,,definición o principio de la parte general sin cifra
-41,sin_regla,,definición o principio de la parte general sin cifra
-42,sin_regla,,definición o principio de la parte general sin cifra
+40,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"quien desiste no responde por la tentativa, pero sí por los actos ya ejecutados"
+41,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,la pena de cada partícipe se calcula con sus propias circunstancias
+42,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"modalidades de autoría; sin acto indispensable, pena de cómplice"
 43,formalizado,LeyesEcuador/COIP/Penas.lean,cómplice: un tercio a la mitad; sin complicidad culposa (I-504)
 44,formalizado,LeyesEcuador/COIP/Penas.lean,"atenuantes y agravantes: mínimo menos un tercio, máximo más un tercio (I-505)"
-45,sin_regla,,definición o principio de la parte general sin cifra
+45,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"seis atenuantes de la persona natural y cuatro de la jurídica, contadas para el Art. 44; numeral 8 sin texto"
 46,formalizado,LeyesEcuador/COIP/Penas.lean,atenuante trascendental: un tercio de la pena
 47,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,lista de agravantes; el numeral 20 inconstitucional y los 25 y 26 derogados no cuentan para el Art. 44
-48,sin_regla,,definición o principio de la parte general sin cifra
-49,sin_regla,,definición o principio de la parte general sin cifra
-50,sin_regla,,definición o principio de la parte general sin cifra
-51,sin_regla,,definición o principio de la parte general sin cifra
-52,sin_regla,,definición o principio de la parte general sin cifra
-53,sin_regla,,definición o principio de la parte general sin cifra
-54,sin_regla,,definición o principio de la parte general sin cifra
+48,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,nueve agravantes específicas que cuentan solo en delitos sexuales y contra la integridad o la libertad personal
+49,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,cuándo responde la persona jurídica y once requisitos del sistema de integridad
+50,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,la responsabilidad de la persona jurídica no depende de la suerte de la natural
+51,sin_regla,,define la pena y exige ley previa y sentencia ejecutoriada; el efecto de la ejecutoria se modela en los Arts. 56 y 72
+52,sin_regla,,"fines de la pena: prevención general, desarrollo de la persona condenada y reparación"
+53,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,ninguna pena sobre el tope legal ni sin tiempo fijo (I-535)
+54,sin_regla,,"criterios para individualizar la pena (circunstancias, víctima, participación); el peso de cada uno lo da el juez dentro del rango"
 55,formalizado,LeyesEcuador/COIP/Penas.lean LeyesEcuador/COIP/Multas.lean,acumulación hasta cuarenta años y multas hasta el doble de la máxima
-56,sin_regla,,definición o principio de la parte general sin cifra
+56,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"interdicción mientras dura la pena, salvo disponer por causa de muerte"
 57,formalizado,LeyesEcuador/COIP/Penas.lean,reincidencia: máximo más un tercio
 58,formalizado,LeyesEcuador/COIP/Penas.lean,tres clases de pena
 59,formalizado,LeyesEcuador/COIP/Penas.lean,cuarenta años; descuento de la prisión preventiva
-60,sin_regla,,definición o principio de la parte general sin cifra
+60,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"catorce penas no privativas; tres dependen del tránsito, la extranjería o la lista de delitos"
 61,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,expulsión y prohibición de retorno por diez años; quince días para resolver; matrimonio de dos años
 61.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-62,sin_regla,,definición o principio de la parte general sin cifra
+62,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,tratamiento obligatorio en delitos sexuales contra mujeres o menores de dieciocho
 63,formalizado,LeyesEcuador/COIP/Multas.lean,"servicio comunitario: 240, 180 y 120 horas; tres horas diarias y quince semanales (I-507)"
-64,sin_regla,,definición o principio de la parte general sin cifra
-65,sin_regla,,definición o principio de la parte general sin cifra
-66,sin_regla,,definición o principio de la parte general sin cifra
-67,sin_regla,,definición o principio de la parte general sin cifra
+64,sin_regla,,quien recibe la prohibición no ejerce patria potestad ni guardas por el tiempo que diga la sentencia; el artículo no fija duración
+65,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"inhabilitación por el tiempo del tipo, por el de la pena o por el doble para funcionarios"
+66,sin_regla,,"obliga a permanecer en el domicilio o lugar señalado, con las condiciones que ponga la sentencia"
+67,sin_regla,,la suspensión de la licencia dura lo que diga cada infracción de tránsito; las cifras están en los Arts. 376 a 392
 68,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,pérdida de derechos de participación desde el fin de la pena; diez a veinticinco años en corrupción
 69,formalizado,LeyesEcuador/COIP/Multas.lean,formas de pago de la multa; servicio comunitario solo con penas de hasta seis meses
 70,formalizado,LeyesEcuador/COIP/Multas.lean,tabla de multas en salarios básicos por rango de pena (I-506)
-71,sin_regla,,definición o principio de la parte general sin cifra
-72,sin_regla,,definición o principio de la parte general sin cifra
+71,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,siete penas de la persona jurídica; la disolución y la prohibición definitiva impiden volver a contratar
+72,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,siete causas de extinción de la pena; numeral 8 sin texto
 72.1,formalizado,LeyesEcuador/COIP/Prescripcion.lean,el tiempo en el Estado requirente no corre
-73,sin_regla,,definición o principio de la parte general sin cifra
+73,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,delitos sin amnistía ni indulto de la Asamblea; se cruza con el Art. 80 de la Constitución
 74,formalizado,LeyesEcuador/COIP/Ejecucion.lean,nueva solicitud de indulto tras un año más de pena y conducta ejemplar
 75,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"pena impuesta más el cincuenta por ciento, cinco años, declaración, imprescriptibles (I-508)"
-76,sin_regla,,definición o principio de la parte general sin cifra
-77,sin_regla,,definición o principio de la parte general sin cifra
-77.1,sin_regla,,definición o principio de la parte general sin cifra
-78,sin_regla,,definición o principio de la parte general sin cifra
-78.1,sin_regla,,definición o principio de la parte general sin cifra
+76,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"internamiento solo para inimputables, con informe y por tiempo fijo; al vencer sale sin orden"
+77,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,los condenados por corrupción responden con sus bienes hasta el monto de la reparación
+77.1,sin_regla,,la reparación transformadora busca un efecto correctivo; su contenido lo decide el juez según la gravedad del caso
+78,sin_regla,,"cinco formas de reparación no excluyentes (restitución, rehabilitación, indemnización, satisfacción, no repetición); el monto lo fija el juez"
+78.1,sin_regla,,"medidas de reparación que el juez ""podrá"" dar en femicidio y violencia de género; la lista no excluye otras"
 79,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,genocidio: 26 a 30 años
 80,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,etnocidio: 16 a 19 años
 81,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,exterminio: 26 a 30 años
@@ -432,391 +432,391 @@ articulo,estado,archivo,nota
 395,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,diez a quince días
 396,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,quince a treinta días; lesiones de hasta tres días
 397,formalizado,LeyesEcuador/COIP/COIPContravenciones.lean,cincuenta a cien horas y prohibición de ingreso hasta un año; uno a diez días y multa del veinticinco por ciento de un SBU
-398,sin_regla,,regla de trámite o definición sin cifra ni plazo
-399,sin_regla,,regla de trámite o definición sin cifra ni plazo
-400,sin_regla,,regla de trámite o definición sin cifra ni plazo
-401,sin_regla,,regla de trámite o definición sin cifra ni plazo
-402,sin_regla,,regla de trámite o definición sin cifra ni plazo
-403,sin_regla,,regla de trámite o definición sin cifra ni plazo
-404,sin_regla,,regla de trámite o definición sin cifra ni plazo
-405,sin_regla,,regla de trámite o definición sin cifra ni plazo
-406,sin_regla,,regla de trámite o definición sin cifra ni plazo
-407,sin_regla,,regla de trámite o definición sin cifra ni plazo
-408,sin_regla,,regla de trámite o definición sin cifra ni plazo
-409,sin_regla,,regla de trámite o definición sin cifra ni plazo
-410,sin_regla,,regla de trámite o definición sin cifra ni plazo
-411,sin_regla,,regla de trámite o definición sin cifra ni plazo
+398,sin_regla,,"define la jurisdicción penal y la reserva a los jueces que señalan la Constitución, el COFJ y el Código"
+399,sin_regla,,remite al COFJ la estructura y las funciones de los órganos penales
+400,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,quién está sujeto a la jurisdicción penal; la comitiva diplomática es inmune solo si consta en la nómina comunicada
+401,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,los delitos contra la humanidad se juzgan aquí si nadie los juzgó antes
+402,sin_regla,,la competencia penal se reparte según las reglas del COFJ; no trae reglas propias
+403,sin_regla,,la competencia no se prorroga salvo ley expresa; no nombra las excepciones
+404,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"juez competente por lugar, detención, domicilio o capital (I-536) y fuero que atrae a todos los procesados"
+405,sin_regla,,"con jurisdicción universal el juez ""podrá"" escoger la jurisdicción que mejor proteja a la víctima; cuál lo es lo valora el juez"
+406,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,dos casos de conexidad y sede donde se consumó la infracción más grave
+407,sin_regla,,faculta al fiscal a practicar diligencias fuera de su territorio y al juez a deprecar en la acción privada
+408,sin_regla,,"lo actuado por el juez no competente se conserva ""a menos que se encuentren motivos para anularlos""; los motivos no están aquí"
+409,sin_regla,,declara que la acción penal es pública; el Art. 410 la divide en pública y privada
+410,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"la acción pública es de la Fiscalía sin denuncia; la privada, de la víctima por querella"
+411,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,cuándo la Fiscalía puede abstenerse; usa la oportunidad del Art. 412
 412,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,oportunidad: pena de hasta cinco años (I-529) o culposa con daño grave; exclusiones
 413,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,tres días para enviar al fiscal superior y diez para ratificar o revocar
-414,sin_regla,,regla de trámite o definición sin cifra ni plazo
+414,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,sin sentencia civil firme no empieza el proceso que depende de una cuestión prejudicial
 415,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,acción privada; lesiones de hasta treinta días salvo violencia intrafamiliar y tránsito
-416,sin_regla,,regla de trámite o definición sin cifra ni plazo
+416,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,cinco causas de extinción de la acción; la voluntad de la víctima solo cuenta en la acción privada
 417,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"máximo de la pena con piso de cinco años, seis meses, dos años, tres meses y un año (I-508)"
 418,formalizado,LeyesEcuador/COIP/Prescripcion.lean,extinción por pago del máximo de la multa
 419,formalizado,LeyesEcuador/COIP/Prescripcion.lean,interrupción por otro proceso iniciado antes del vencimiento (I-509)
-420,sin_regla,,regla de trámite o definición sin cifra ni plazo
-421,sin_regla,,regla de trámite o definición sin cifra ni plazo
-422,sin_regla,,regla de trámite o definición sin cifra ni plazo
-422.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+420,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,prescripción calculada partícipe por partícipe
+421,sin_regla,,cualquier persona puede denunciar y ante quién; la denuncia es pública con reserva de los datos personales
+422,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"servidores, personal de salud y responsables educativos que deben denunciar"
+422.1,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,deber ciudadano de denunciar los delitos de corrupción y los sexuales
 423,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,remisión de la denuncia en veinticuatro horas
-424,sin_regla,,regla de trámite o definición sin cifra ni plazo
-425,sin_regla,,regla de trámite o definición sin cifra ni plazo
-426,sin_regla,,regla de trámite o definición sin cifra ni plazo
-427,sin_regla,,regla de trámite o definición sin cifra ni plazo
-428,sin_regla,,regla de trámite o definición sin cifra ni plazo
-429,sin_regla,,regla de trámite o definición sin cifra ni plazo
+424,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,nadie denuncia a su pareja ni a parientes hasta el cuarto grado o segundo de afinidad
+425,sin_regla,,el denunciante reconoce la denuncia sin juramento y es advertido de su responsabilidad; no fija plazo ni efecto por omitirlo
+426,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"acta de reconocimiento con firma, o huella y firma de un testigo"
+427,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,se archiva el anónimo sin datos; reserva de identidad en delitos contra la administración
+428,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"denuncia escrita con firma, o huella y firma de un testigo"
+429,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,la denuncia verbal se suscribe con la regla del Art. 428
 430,sin_regla,,contenido de la denuncia; sin cifra ni plazo
-430.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+430.1,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,delitos cuya denuncia admite reserva de identidad
 430.2,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,"compensación del diez al veinte por ciento de lo recuperado, con sentencia ejecutoriada"
-431,sin_regla,,regla de trámite o definición sin cifra ni plazo
-432,sin_regla,,regla de trámite o definición sin cifra ni plazo
+431,sin_regla,,"el denunciante no es parte, pero responde por denuncia maliciosa o temeraria; la calificación es del Art. 606 y la pena del Art. 271"
+432,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"quién puede acusar por la víctima natural, jurídica o pública"
 433,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,tres días para completar la acusación particular
 434,sin_regla,,contenido de la acusación particular; sin cifra ni plazo
 435,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,citación con tres boletas en tres días distintos o una en domicilio judicial
 436,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,procurador común en cuarenta y ocho horas salvo varios afectados
 437,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,desistimiento con consentimiento del acusado; los representantes no desisten
 438,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,renuncia; no cabe para representantes ni en delitos sexuales o violencia intrafamiliar
-439,sin_regla,,regla de trámite o definición sin cifra ni plazo
-440,sin_regla,,regla de trámite o definición sin cifra ni plazo
-441,sin_regla,,regla de trámite o definición sin cifra ni plazo
-442,sin_regla,,regla de trámite o definición sin cifra ni plazo
-443,sin_regla,,regla de trámite o definición sin cifra ni plazo
+439,sin_regla,,"nombra a los cuatro sujetos procesales: persona procesada, víctima, Fiscalía y defensa"
+440,sin_regla,,es procesada la persona natural o jurídica contra la que se formulan cargos; el momento de los cargos está en los Arts. 591 y 595
+441,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,parientes que cuentan como víctimas: segundo grado de consanguinidad o primero de afinidad en línea recta
+442,sin_regla,,la Fiscalía dirige la investigación e informa a la víctima de sus derechos
+443,sin_regla,,"atribuciones de la Fiscalía: sistemas de investigación y de protección, fiscales especializados y extinción de dominio"
 444,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,doce horas de retención; clausura de treinta más treinta días; destino final en tres meses o un año
-445,sin_regla,,regla de trámite o definición sin cifra ni plazo
-446,sin_regla,,regla de trámite o definición sin cifra ni plazo
-447,sin_regla,,regla de trámite o definición sin cifra ni plazo
-448,sin_regla,,regla de trámite o definición sin cifra ni plazo
-449,sin_regla,,regla de trámite o definición sin cifra ni plazo
-450,sin_regla,,regla de trámite o definición sin cifra ni plazo
-451,sin_regla,,regla de trámite o definición sin cifra ni plazo
-452,sin_regla,,regla de trámite o definición sin cifra ni plazo
-453,sin_regla,,regla de trámite o definición sin cifra ni plazo
-454,sin_regla,,regla de trámite o definición sin cifra ni plazo
-455,sin_regla,,regla de trámite o definición sin cifra ni plazo
-456,sin_regla,,regla de trámite o definición sin cifra ni plazo
-457,sin_regla,,regla de trámite o definición sin cifra ni plazo
-458,sin_regla,,regla de trámite o definición sin cifra ni plazo
-459,sin_regla,,regla de trámite o definición sin cifra ni plazo
+445,sin_regla,,"sistema de protección de víctimas y testigos a cargo de la Fiscalía; el ""peligro"" que da acceso lo valora el fiscal"
+446,sin_regla,,las entidades públicas y privadas afines deben coordinar con el sistema de protección; dice quién suple al personal especializado
+447,sin_regla,,manda regular por normativa interna el sistema de protección de víctimas y testigos
+448,sin_regla,,"la Fiscalía organiza el sistema de investigación, medicina legal y ciencias forenses con apoyo de la Policía"
+449,sin_regla,,"doce atribuciones del personal de investigación; pide actuar ""de forma inmediata"" sin fijar horas"
+450,sin_regla,,"sin personal forense intervienen centros de salud acreditados, primero públicos y después privados"
+451,sin_regla,,"la Defensoría Pública defiende a quien no puede pagar; el relevo por defensa ""manifiestamente deficiente"" lo decide el juez"
+452,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"si falta el defensor de confianza, defensor público y nueva audiencia"
+453,sin_regla,,la prueba busca convencer al juez de los hechos y de la responsabilidad
+454,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"la prueba se anuncia y se practica en juicio, salvo testimonio anticipado; se excluye la ilícita"
+455,sin_regla,,el nexo entre infracción y persona se funda en hechos reales y no en presunciones; si lo hay lo valora el juez
+456,sin_regla,,"cadena de custodia: qué registra, dónde empieza, cuándo termina y quién responde de ella"
+457,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,en la desaparición involuntaria los indicios acumulados e inequívocos vinculan (I-537)
+458,sin_regla,,el servidor que llega a la escena responde de su preservación hasta que llegue el personal especializado
+459,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,"muestras corporales: consentimiento propio o de familiar hasta el segundo grado, u orden judicial; con negativa, toma indirecta"
 460,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,ocho horas de cierre; partes en veinticuatro horas; peritaje de vehículos en setenta y dos horas
-461,sin_regla,,regla de trámite o definición sin cifra ni plazo
-462,sin_regla,,regla de trámite o definición sin cifra ni plazo
+461,sin_regla,,"qué dispone el fiscal ante un cadáver: levantamiento, reconocimiento, autopsia y, si hace falta, frenar la cremación"
+462,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la exhumación la piden tres sujetos y solo procede si es indispensable
 463,sin_regla,,reglas de obtención de muestras; sin cifra ni plazo
 464,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,examen en veinticuatro horas; la negativa se presume grado máximo del Art. 385
 465,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,remisión de exámenes en veinticuatro horas
 466,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,fila de reconocimiento de al menos diez personas
-467,sin_regla,,regla de trámite o definición sin cifra ni plazo
-468,sin_regla,,regla de trámite o definición sin cifra ni plazo
+467,sin_regla,,"los objetos reconocidos se devuelven a su dueño con la carga de volver a presentarlos; en flagrancia, en la audiencia de cargos"
+468,sin_regla,,reconstrucción del hecho cuando el fiscal la considere necesaria; el procesado y los testigos concurren si quieren
 469,sin_regla,,peritaje de maquinarias y vehículos en el plazo que fije el fiscal; el artículo no da cifra
-470,sin_regla,,regla de trámite o definición sin cifra ni plazo
-471,sin_regla,,regla de trámite o definición sin cifra ni plazo
-472,sin_regla,,regla de trámite o definición sin cifra ni plazo
-473,sin_regla,,regla de trámite o definición sin cifra ni plazo
+470,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la grabación de terceros sin autorización no tiene valor
+471,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,"grabaciones espontáneas del hecho, válidas sin orden judicial si están íntegras (I-538)"
+472,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,cinco clases de información que no circulan libremente
+473,sin_regla,,"si la pericia destruye el bien se guarda una muestra ""de ser posible""; los hidrocarburos van a la empresa pública y los explosivos se destruyen o reutilizan"
 474,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,destrucción de sustancias en quince días; precursores en sesenta
 474.1,sin_regla,,destino de materiales mineralizados; el plazo del informe lo fija el fiscal
 474.2,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,"pericias de armas en noventa días; el juez en diez, si calla se concede"
 474.3,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,"armas sin sospechoso: treinta días a la Fiscalía y quince al juez, luego ocupación de pleno derecho"
 474.4,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,términos de diez días; armas en custodia por más de cinco años
 474.5,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-475,sin_regla,,regla de trámite o definición sin cifra ni plazo
+475,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,"correspondencia: orden judicial, notificación y dos testigos si faltan los sujetos procesales"
 476,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,interceptación de noventa días más una prórroga; delincuencia organizada seis meses más seis
-477,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,reconocimiento de grabaciones con dos peritos juramentados
 477.1,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,conservación de datos por noventa días prorrogables; notificación en ocho horas
-477.2,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.3,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.4,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.2,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,los datos de contenido piden juez; los de abonado y tráfico los ordena el fiscal
+477.3,sin_regla,,"el juez ""podrá"" ordenar el registro y secuestro de datos informáticos y extenderlo a sistemas conectados; no fija duración ni umbral"
+477.4,sin_regla,,"deber de cooperar con autoridades extranjeras en delitos informáticos, según los tratados"
 477.5,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,preservación pedida desde el extranjero por noventa días prorrogables
-477.6,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.7,sin_regla,,regla de trámite o definición sin cifra ni plazo
-477.8,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.6,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,dos motivos que obligan a denegar la solicitud extranjera y uno que lo permite
+477.7,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,registro para una autoridad extranjera solo si cabría en un caso nacional
+477.8,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,acceso extranjero sin petición al contenido público o con consentimiento
 477.9,sin_regla,,punto de contacto disponible todo el tiempo; no fija plazo
-477.10,sin_regla,,regla de trámite o definición sin cifra ni plazo
+477.10,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,interceptar para otro Estado pide tratado y que quepa en un caso nacional
 478,sin_regla,,reglas de registro y armas blancas; sin cifra ni plazo
 479,sin_regla,,casos de registro de vehículos sin orden judicial; sin cifra ni plazo
-480,sin_regla,,regla de trámite o definición sin cifra ni plazo
-481,sin_regla,,regla de trámite o definición sin cifra ni plazo
-482,sin_regla,,regla de trámite o definición sin cifra ni plazo
-483,sin_regla,,regla de trámite o definición sin cifra ni plazo
-483.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+480,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,siete casos de allanamiento; dos piden orden motivada
+481,sin_regla,,"qué debe decir la orden de allanamiento (motivos, diligencias, lugar, fecha); la urgencia que permite pedirla verbalmente la valora el juez"
+482,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,sin consentimiento del agente no se allana una misión diplomática
+483,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,el agente encubierto queda exento si el delito fue consecuencia necesaria y proporcional
+483.1,sin_regla,,tareas que el fiscal puede autorizar al agente encubierto informático; la duración de la identidad es la del Art. 484
 484,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,identidad encubierta por dos años prorrogables por dos
-484.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-485,sin_regla,,regla de trámite o definición sin cifra ni plazo
-486,sin_regla,,regla de trámite o definición sin cifra ni plazo
-487,sin_regla,,regla de trámite o definición sin cifra ni plazo
-488,sin_regla,,regla de trámite o definición sin cifra ni plazo
-489,sin_regla,,regla de trámite o definición sin cifra ni plazo
-490,sin_regla,,regla de trámite o definición sin cifra ni plazo
-491,sin_regla,,regla de trámite o definición sin cifra ni plazo
-492,sin_regla,,regla de trámite o definición sin cifra ni plazo
+484.1,sin_regla,,compras controladas por agente encubierto dentro de una investigación; describe la técnica y da legalidad al dinero usado
+485,sin_regla,,entregas vigiladas: qué envíos puede dejar circular el fiscal especializado y con qué propósito
+486,sin_regla,,cuándo se usa la entrega vigilada y cuándo se suspende; el riesgo que lo justifica lo aprecia el fiscal
+487,sin_regla,,secreto de las operaciones encubiertas y protección de quienes participan
+488,sin_regla,,el fiscal pide pruebas directamente a autoridades extranjeras y les entrega las suyas si las solicitan
+489,sin_regla,,la Fiscalía avisa en reserva al juez que un procesado es agente encubierto; no dice en qué plazo
+490,sin_regla,,"reserva judicial de las técnicas de investigación ""durante los plazos determinados en este Código""; remite y no fija ninguno"
+491,sin_regla,,define la cooperación eficaz; el piso de la pena está en el Art. 493
+492,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la pena del cooperador no pasa del acuerdo y se reduce después de individualizarla
 493,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,pena del cooperador no menor del veinte por ciento del mínimo; diez por ciento con la cúpula
-494,sin_regla,,regla de trámite o definición sin cifra ni plazo
-495,sin_regla,,regla de trámite o definición sin cifra ni plazo
-496,sin_regla,,regla de trámite o definición sin cifra ni plazo
-497,sin_regla,,regla de trámite o definición sin cifra ni plazo
-498,sin_regla,,regla de trámite o definición sin cifra ni plazo
-499,sin_regla,,regla de trámite o definición sin cifra ni plazo
-500,sin_regla,,regla de trámite o definición sin cifra ni plazo
-501,sin_regla,,regla de trámite o definición sin cifra ni plazo
+494,sin_regla,,"medidas de protección para el cooperador y su familia, según el riesgo que valore la autoridad"
+495,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la información del informante no prueba ni basta para detener
+496,sin_regla,,permite investigaciones conjuntas con otros países contra la delincuencia transnacional
+497,sin_regla,,asistencia judicial recíproca: qué diligencias se pueden pedir a fiscales y policías extranjeros
+498,sin_regla,,"tres medios de prueba: documento, testimonio y pericia; las condiciones de cada uno van en sus artículos"
+499,sin_regla,,"reglas de la prueba documental: reconocimiento voluntario, copias certificadas y uso limitado al proceso"
+500,sin_regla,,define el contenido digital y las técnicas forenses para recogerlo según el tipo de memoria
+501,sin_regla,,"define el testimonio como medio para conocer lo que declaran procesado, víctima y testigos"
 502,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"no se puede llamar a declarar al cónyuge ni a parientes hasta el cuarto grado (segundo de afinidad), salvo violencia intrafamiliar, sexual y de género"
 503,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,con más de veinte testigos y peritos se fija cuántos comparecen por día
-504,sin_regla,,regla de trámite o definición sin cifra ni plazo
-505,sin_regla,,regla de trámite o definición sin cifra ni plazo
-506,sin_regla,,regla de trámite o definición sin cifra ni plazo
-507,sin_regla,,regla de trámite o definición sin cifra ni plazo
-508,sin_regla,,regla de trámite o definición sin cifra ni plazo
-509,sin_regla,,regla de trámite o definición sin cifra ni plazo
-510,sin_regla,,regla de trámite o definición sin cifra ni plazo
+504,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,"niñas, niños, personas con discapacidad y adultas mayores declaran una sola vez"
+505,sin_regla,,los peritos sustentan oralmente su informe y responden al interrogatorio
+506,sin_regla,,el juez ordena detener al testigo por perjurio o falso testimonio y remite al fiscal; la pena está en el Art. 270
+507,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,es nulo el testimonio del procesado obligado o bajo juramento
+508,sin_regla,,"versión del investigado: aviso del derecho a callar, sin coacción y con defensor; a diferencia del Art. 507 no declara nulidad"
+509,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la confesión no libera al fiscal de probar
+510,sin_regla,,medidas para que la víctima declare sin confrontación visual y acompañada; dependen de su pedido y del criterio del juez
 511,sin_regla,,requisitos y deberes de los peritos y contenido mínimo del informe; el plazo del informe lo señala el fiscal y su inhabilidad la aprecia el juez
-512,sin_regla,,regla de trámite o definición sin cifra ni plazo
-513,sin_regla,,regla de trámite o definición sin cifra ni plazo
+512,sin_regla,,los delitos cometidos por medios de comunicación siguen las reglas generales y las de su capítulo
+513,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,el director del medio responde si no nombra al autor o el autor es supuesto
 514,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"tres días para remitir filmes y grabaciones; si no, el proceso sigue contra el responsable del medio"
-515,sin_regla,,regla de trámite o definición sin cifra ni plazo
-516,sin_regla,,regla de trámite o definición sin cifra ni plazo
+515,sin_regla,,el fiscal pide al medio el nombre del autor antes de ejercer la acción; el plazo de tres días está en el Art. 514
+516,sin_regla,,la transcripción judicial puede suplir la grabación original de radio o televisión
 517,sin_regla,,"tras el peritaje de la grabación, el fiscal pide formular cargos (acción pública) o el afectado presenta querella (acción privada); remite a esos trámites sin fijar plazo"
-518,sin_regla,,regla de trámite o definición sin cifra ni plazo
-519,sin_regla,,regla de trámite o definición sin cifra ni plazo
-520,sin_regla,,regla de trámite o definición sin cifra ni plazo
+518,sin_regla,,en los delitos de acción privada las reglas sobre medios de comunicación las aplica el juez
+519,sin_regla,,"cuatro fines de las medidas cautelares y de protección: víctimas, comparecencia, prueba y reparación"
+520,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"cautelares solo en delitos y a pedido del fiscal; obligatorias en femicidio y, las de protección, en delitos sexuales contra menores"
 521,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,revocatoria al desaparecer las causas o cumplirse el plazo constitucional (caducidad del Art. 541)
-522,sin_regla,,regla de trámite o definición sin cifra ni plazo
-523,sin_regla,,regla de trámite o definición sin cifra ni plazo
+522,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,seis medidas personales y en cuáles se puede agregar el dispositivo electrónico (I-539)
+523,sin_regla,,la prohibición de salir del país la dispone el juez a pedido del fiscal y se notifica a las autoridades; no fija duración
 524,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"informe en 48 horas, o inmediato si la persona no se presenta"
-525,sin_regla,,regla de trámite o definición sin cifra ni plazo
-526,sin_regla,,regla de trámite o definición sin cifra ni plazo
+525,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,dispositivo electrónico obligatorio en el arresto domiciliario (I-539)
+526,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,cualquier persona puede aprehender en delito flagrante de acción pública
 527,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,persecución ininterrumpida hasta 48 horas
-528,sin_regla,,regla de trámite o definición sin cifra ni plazo
+528,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"fuera de la flagrancia, un particular solo aprehende a fugados y prófugos"
 529,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"audiencia de calificación en 24 horas, igual al Art. 77.1 de la Constitución"
-529.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-530,sin_regla,,regla de trámite o definición sin cifra ni plazo
-531,sin_regla,,regla de trámite o definición sin cifra ni plazo
+529.1,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,identificación pública del aprehendido con las condiciones de la sentencia 28-23-IN/26
+530,sin_regla,,"el juez ""podrá"" ordenar la detención por escrito y sin audiencia, a pedido motivado; las veinticuatro horas están en el Art. 532"
+531,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,tres requisitos de la boleta de detención
 532,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,detención hasta 24 horas; retención de vehículos hasta 72 horas
-533,sin_regla,,regla de trámite o definición sin cifra ni plazo
-533.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+533,sin_regla,,"derechos que se informan a la persona detenida y aviso ""inmediato"" al consulado si es extranjera; no dice qué pasa si se omite"
+533.1,sin_regla,,zona separada para el servidor detenido por actos en cumplimiento del deber; describe el lugar de custodia
 534,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,requisitos de la prisión preventiva: acción pública y pena superior a un año
 534.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 535,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,tras la caducidad no se ordena de nuevo
 536,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"sustitución excluida solo en peculado, sobreprecios y corrupción privada, tras las sentencias 8-20-CN/21 y 49-21-CN/25"
 537,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"arresto domiciliario: embarazo y 90 o 180 días tras el parto, 65 años (Art. 38.7 de la Constitución, I-513)"
-538,sin_regla,,regla de trámite o definición sin cifra ni plazo
+538,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,la caución admisible y rendida suspende la prisión preventiva
 539,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"improcedencia: acción privada, contravención, pena hasta un año"
-540,sin_regla,,regla de trámite o definición sin cifra ni plazo
+540,sin_regla,,toda decisión sobre la prisión preventiva se toma en audiencia oral y con motivación
 541,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"caducidad en 180 o 365 días, igual al Art. 77.9 de la Constitución; tiempo excluido"
-542,sin_regla,,regla de trámite o definición sin cifra ni plazo
+542,sin_regla,,si se incumple la medida no privativa el fiscal pide una privativa; concederla o no es decisión del juez con los Arts. 534 y 539
 542.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-543,sin_regla,,regla de trámite o definición sin cifra ni plazo
+543,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,la caución suspende los efectos de la prisión; puede darla la persona procesada o un garante
 544,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"cinco causas de inadmisión de la caución; entre ellas, pena mayor a cinco años"
-545,sin_regla,,regla de trámite o definición sin cifra ni plazo
-546,sin_regla,,regla de trámite o definición sin cifra ni plazo
+545,sin_regla,,"trámite de la caución en audiencia; el monto depende de las circunstancias, la infracción y el daño, sin tabla"
+546,sin_regla,,"documentos que acompañan cada forma de caución: hipoteca, prenda, dinero, póliza o garante"
 547,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,hasta diez días para que el garante presente a la persona procesada; el excedente de la reparación se devuelve
-548,sin_regla,,regla de trámite o definición sin cifra ni plazo
-549,sin_regla,,regla de trámite o definición sin cifra ni plazo
-550,sin_regla,,regla de trámite o definición sin cifra ni plazo
-550.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+548,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,seis causas para cancelar y devolver la caución
+549,sin_regla,,"ocho medidas cautelares sobre bienes que el juez puede escoger, sin condición propia para cada una"
+550,sin_regla,,"clausura, suspensión o intervención de la persona jurídica; tienen prelación sobre los trámites administrativos"
+550.1,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"suspensión del contrato público en peculado, con informe favorable de la Contraloría"
 551,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,audiencia en 24 horas para inmovilizar bienes
-552,sin_regla,,regla de trámite o definición sin cifra ni plazo
-552.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-553,sin_regla,,regla de trámite o definición sin cifra ni plazo
-554,sin_regla,,regla de trámite o definición sin cifra ni plazo
-555,sin_regla,,regla de trámite o definición sin cifra ni plazo
-556,sin_regla,,regla de trámite o definición sin cifra ni plazo
+552,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,inmovilización de bienes de quien consta en la lista de la ONU
+552.1,sin_regla,,la Fiscalía pide inmovilizar bienes en el extranjero y la Procuraduría ejecuta el comiso; reparte tareas
+553,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,se levanta la inmovilización al salir de la lista o por terceros de buena fe; acceso para gastos básicos
+554,sin_regla,,"las medidas reales cubren ""valores suficientes"" que el juez fija con equidad, sin fórmula"
+555,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,al ir a juicio se retiene el valor de la multa más la reparación
+556,sin_regla,,"prohibición temporal de mover fondos y bienes, hasta la decisión definitiva; no fija un tope de tiempo"
 557,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"cuenta de bienes comisados: 60, 20 y 20 por ciento (I-530); venta anticipada tras un año de ausencia"
 558,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,parte policial en 24 horas; pensión provisional si no tiene otra
 558.1,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"apoyo de subsistencia a hijos menores de 21 años, con discapacidad o dependientes"
-559,sin_regla,,regla de trámite o definición sin cifra ni plazo
-560,sin_regla,,regla de trámite o definición sin cifra ni plazo
-561,sin_regla,,regla de trámite o definición sin cifra ni plazo
-562,sin_regla,,regla de trámite o definición sin cifra ni plazo
+559,sin_regla,,el juez puede ordenar dispositivos electrónicos para cumplir medidas de protección o en favor de la víctima
+560,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,actos que deben constar por escrito
+561,sin_regla,,las actas son un resumen de lo relevante y el Consejo de la Judicatura archiva las audiencias
+562,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"audiencias públicas, salvo tres materias reservadas"
 563,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,sentencia escrita notificada en diez días; la inasistencia de la defensa suspende la caducidad de la prisión preventiva
-564,sin_regla,,regla de trámite o definición sin cifra ni plazo
-565,sin_regla,,regla de trámite o definición sin cifra ni plazo
-566,sin_regla,,regla de trámite o definición sin cifra ni plazo
-567,sin_regla,,regla de trámite o definición sin cifra ni plazo
+564,sin_regla,,poderes de dirección del juez en la audiencia; las decisiones se toman en ella
+565,sin_regla,,"audiencia telemática por cooperación, seguridad o utilidad procesal, causas que valora el juez, y requisitos técnicos de la conexión"
+566,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,las restricciones a la publicidad se ordenan a petición de parte
+567,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,tres causas para restringir la publicidad de la audiencia
 568,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,reanudación en cinco días; receso de hasta dos horas el mismo día
 569,sin_regla,,"ejemplos de actuaciones que se pueden objetar (prueba ilegal, preguntas capciosas, silencio del procesado); la o el juzgador acepta o niega la objeción"
 570,sin_regla,,"justicia especializada en femicidio y violencia: jueces, fiscales y defensores competentes, investigación inicial como femicidio y consulta a los huérfanos sobre el apellido"
-571,sin_regla,,regla de trámite o definición sin cifra ni plazo
+571,sin_regla,,"la competencia se impugna en cualquier momento y el juez incompetente remite el expediente ""inmediatamente"""
 572,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"excusa por parentesco (cuarto y segundo grado), juicio previo (dos o cinco años) y retardo del triple del tiempo legal"
 573,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"todos los días son hábiles, salvo para interponer y fundamentar recursos (I-531)"
 574,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"audiencias en horario judicial, salvo autorización motivada o cargos en flagrancia"
 575,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,convocatoria con 72 horas de anticipación; 24 tras la detención investigativa
-576,sin_regla,,regla de trámite o definición sin cifra ni plazo
-577,sin_regla,,regla de trámite o definición sin cifra ni plazo
-578,sin_regla,,regla de trámite o definición sin cifra ni plazo
-579,sin_regla,,regla de trámite o definición sin cifra ni plazo
-580,sin_regla,,regla de trámite o definición sin cifra ni plazo
-581,sin_regla,,regla de trámite o definición sin cifra ni plazo
-581.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-582,sin_regla,,regla de trámite o definición sin cifra ni plazo
-583,sin_regla,,regla de trámite o definición sin cifra ni plazo
-584,sin_regla,,regla de trámite o definición sin cifra ni plazo
+576,sin_regla,,"copias electrónicas del expediente, y físicas si se justifica la necesidad, a costa de quien las pide"
+577,sin_regla,,"número único de expediente desde que el fiscal conoce la infracción, igual en todas las instancias"
+578,sin_regla,,expediente físico y electrónico: qué documentos guarda cada uno
+579,sin_regla,,"cómo se registran y archivan las audiencias, y quién custodia el registro en cada etapa"
+580,sin_regla,,la investigación previa reúne elementos de cargo y de descargo para decidir si se imputa; los plazos están en el Art. 585
+581,sin_regla,,"tres vías por las que el fiscal conoce la infracción: denuncia, informes de control y providencias judiciales"
+581.1,sin_regla,,"el informe de la Contraloría abre la investigación, pero no es requisito para ejercer la acción penal"
+582,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,comparecencia con la fuerza pública tras la segunda notificación incumplida
+583,sin_regla,,actos urgentes del fiscal y autorización judicial por cualquier medio; la urgencia la aprecia el fiscal
+584,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,"investigación reservada, con acceso para la víctima, el investigado y sus abogados"
 585,formalizado,LeyesEcuador/COIP/Instruccion.lean,investigación previa: uno o dos años según el corte de cinco años; sin plazo en desapariciones
 586,formalizado,LeyesEcuador/COIP/Instruccion.lean,diez días para pedir el archivo
 587,formalizado,LeyesEcuador/COIP/Instruccion.lean,tres días para pronunciarse sobre el archivo
 588,sin_regla,,reconocimiento psiquiátrico de quien muestra síntomas de trastorno mental; el plazo del informe lo determina el fiscal y sus efectos dependen del dictamen
-589,sin_regla,,regla de trámite o definición sin cifra ni plazo
-590,sin_regla,,regla de trámite o definición sin cifra ni plazo
-591,sin_regla,,regla de trámite o definición sin cifra ni plazo
+589,sin_regla,,"tres etapas del procedimiento ordinario en orden: instrucción, evaluación y preparatoria, juicio"
+590,sin_regla,,la instrucción busca elementos de cargo y descargo para acusar o no
+591,sin_regla,,"la instrucción empieza con la audiencia de cargos si el fiscal tiene elementos ""suficientes""; los plazos son de los Arts. 592 y 594"
 592,formalizado,LeyesEcuador/COIP/Instruccion.lean,"instrucción de 90, 45 o 30 días con topes de 120, 75 o 60 (I-514)"
 593,formalizado,LeyesEcuador/COIP/Instruccion.lean,vinculación: audiencia en cinco días y treinta días más (I-514)
 594,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en 24 horas y audiencia en cinco días
-595,sin_regla,,regla de trámite o definición sin cifra ni plazo
+595,sin_regla,,"contenido de la formulación de cargos: persona, hechos, infracción y elementos; lo que se pida además no puede afectar el debido proceso"
 596,formalizado,LeyesEcuador/COIP/Instruccion.lean,"reformulación: treinta días más, una sola vez"
-597,sin_regla,,regla de trámite o definición sin cifra ni plazo
-598,sin_regla,,regla de trámite o definición sin cifra ni plazo
+597,sin_regla,,"libertad de las partes para buscar elementos durante la instrucción, con orden judicial si hace falta"
+598,sin_regla,,cualquier sujeto procesal puede pedir pericias al fiscal en la instrucción
 599,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,la instrucción concluye al vencer el plazo o antes por decisión fiscal sin petitorios pendientes
 600,formalizado,LeyesEcuador/COIP/Instruccion.lean,"audiencia preparatoria, consulta de la abstención y plazos del sobreseimiento"
-601,sin_regla,,regla de trámite o definición sin cifra ni plazo
+601,sin_regla,,"fines de la etapa preparatoria: validez del proceso, exclusión de pruebas y temas del juicio"
 602,formalizado,LeyesEcuador/COIP/Instruccion.lean,señalamiento en cinco días y audiencia en quince
-603,sin_regla,,regla de trámite o definición sin cifra ni plazo
-604,sin_regla,,regla de trámite o definición sin cifra ni plazo
-605,sin_regla,,regla de trámite o definición sin cifra ni plazo
-606,sin_regla,,regla de trámite o definición sin cifra ni plazo
-607,sin_regla,,regla de trámite o definición sin cifra ni plazo
-608,sin_regla,,regla de trámite o definición sin cifra ni plazo
-609,sin_regla,,regla de trámite o definición sin cifra ni plazo
-610,sin_regla,,regla de trámite o definición sin cifra ni plazo
-611,sin_regla,,regla de trámite o definición sin cifra ni plazo
+603,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,la acusación no sale de los hechos y personas de los cargos
+604,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,nulidad si influye o causa indefensión; ninguna prueba de oficio
+605,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,"tres causas de sobreseimiento, con la consulta del Art. 600"
+606,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,temeridad paga costas y reparación; malicia abre la acción penal
+607,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,el sobreseimiento levanta la prisión e impide investigar los mismos hechos
+608,sin_regla,,contenido del auto de llamamiento a juicio; sus declaraciones no obligan al tribunal y solo se le envían el acta y los anticipos de prueba
+609,sin_regla,,el juicio es la etapa principal y se sustancia sobre la acusación fiscal; el límite que eso pone a la condena está en el Art. 619
+610,sin_regla,,"principios del juicio (oralidad, inmediación, contradicción, presencia del procesado) y remisión a la Constitución para el juicio en ausencia"
+611,sin_regla,,"el juez notifica a testigos y peritos, y cada parte se encarga de llevarlos"
 612,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,reanudación en diez días por testigo ausente; acusación particular abandonada por inasistencia
-613,sin_regla,,regla de trámite o definición sin cifra ni plazo
+613,sin_regla,,"si la audiencia fracasa por culpa de jueces, fiscales u otros servidores se avisa a la autoridad que sanciona; no fija la sanción"
 614,sin_regla,,"orden de la palabra en los alegatos de apertura: fiscal, víctima y defensa, antes de la prueba"
-615,sin_regla,,regla de trámite o definición sin cifra ni plazo
-616,sin_regla,,regla de trámite o definición sin cifra ni plazo
+615,sin_regla,,"orden de la práctica de pruebas en juicio, juramento e interrogatorio; la lectura de versiones previas sigue el Art. 454"
+616,sin_regla,,"cómo se exhiben o leen los documentos y objetos, con acreditación de su origen"
 616.1,sin_regla,,"soporte, exhibición y cadena de custodia del contenido digital; lo acredita el testimonio del perito"
-617,sin_regla,,regla de trámite o definición sin cifra ni plazo
-618,sin_regla,,regla de trámite o definición sin cifra ni plazo
-619,sin_regla,,regla de trámite o definición sin cifra ni plazo
-620,sin_regla,,regla de trámite o definición sin cifra ni plazo
+617,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,prueba no anunciada: solo si se desconocía y es relevante
+618,sin_regla,,"orden de los alegatos (fiscal, víctima, defensa, que siempre cierra); el tiempo lo fija el presidente según el caso"
+619,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,"condena dentro de la acusación, libertad inmediata del absuelto y medida de seguridad (I-540)"
+620,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,la condena fija el tiempo de la pena y las penas de propiedad
 621,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"sentencia escrita notificada en diez días, igual que el Art. 563.5"
 622,sin_regla,,"contenido de la sentencia escrita: tribunal, hechos probados, consideraciones, resolución, pena, reparación, comiso y firmas"
-623,sin_regla,,regla de trámite o definición sin cifra ni plazo
+623,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,repite el Art. 620; misma definición
 624,formalizado,LeyesEcuador/COIP/Ejecucion.lean,noventa días después del parto; adultos mayores en establecimientos adaptados (CRE 38.7)
 625,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"dos votos concordantes, mayoría absoluta de tres"
-626,sin_regla,,regla de trámite o definición sin cifra ni plazo
-627,sin_regla,,regla de trámite o definición sin cifra ni plazo
-628,sin_regla,,regla de trámite o definición sin cifra ni plazo
-629,sin_regla,,regla de trámite o definición sin cifra ni plazo
+626,sin_regla,,si aparecen datos de otro delito el tribunal los remite al fiscal para que investigue
+627,sin_regla,,prohíbe al tribunal las calificaciones ofensivas contra el procesado o la víctima
+628,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,la reparación se paga antes que la multa y no se duplica con la constitucional
+629,sin_regla,,qué rubros forman las costas: gastos judiciales y honorarios de quienes no son del sistema de justicia; sin tarifa
 630,formalizado,LeyesEcuador/COIP/Procedimientos.lean,suspensión condicional: pena del tipo hasta cinco años y 72 horas (I-515)
-631,sin_regla,,regla de trámite o definición sin cifra ni plazo
+631,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,diez condiciones de la suspensión de la pena; una incumplida la ejecuta
 632,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,incumplir una condición o el plazo ejecuta la pena suspendida
 633,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"cumplidas las condiciones y el plazo, la condena se extingue"
 633.1,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,suspensión por deportación con la única condición de no retornar en el plazo de la ley de movilidad
-634,sin_regla,,regla de trámite o definición sin cifra ni plazo
+634,sin_regla,,"enumera los cinco procedimientos especiales; cuándo procede cada uno está en los Arts. 635, 640, 641, 647 y 651.1"
 635,formalizado,LeyesEcuador/COIP/Procedimientos.lean,abreviado hasta diez años; la pena no supera la sugerida (I-515)
 636,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"rebaja hasta un tercio del mínimo, igual que dos atenuantes"
 637,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,convocatoria en 24 horas o decisión en la misma audiencia
-638,sin_regla,,regla de trámite o definición sin cifra ni plazo
-639,sin_regla,,regla de trámite o definición sin cifra ni plazo
+638,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,el juez acepta el acuerdo razonable y con elementos suficientes
+639,formalizado,LeyesEcuador/COIP/COIPInvestigacionJuicio.lean,acuerdo rechazado: trámite ordinario y no vale como prueba
 640,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"directo: flagrancia, cinco años o treinta salarios básicos; 20 y 15 días (I-515)"
-641,sin_regla,,regla de trámite o definición sin cifra ni plazo
+641,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,contravenciones por expedito en una audiencia; sin conciliación en violencia intrafamiliar
 642,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"audiencia en diez días, anuncio de pruebas tres días antes y detención de hasta 24 horas para comparecer"
 643,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"violencia: audiencia en diez días, un solo diferimiento de hasta quince y parte policial en 24 horas"
 644,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,boleta aceptada si no se impugna en tres días hábiles; pago en diez días; apelable solo con prisión
 645,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,detenido ante el juzgador en 24 horas
-646,sin_regla,,regla de trámite o definición sin cifra ni plazo
-647,sin_regla,,regla de trámite o definición sin cifra ni plazo
+646,sin_regla,,"los GAD o la Comisión de Tránsito ejecutan las sanciones de tránsito no privativas de libertad, según quién tenga la competencia"
+647,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,quién puede querellar y prohibición de medidas cautelares en la acción privada
 648,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,diez días para contestar la querella y seis para la prueba
 649,sin_regla,,"orden de la audiencia de la querella, en la que la conciliación pone fin al proceso; el juicio en ausencia queda condicionado por la sentencia 005-17-SCN-CC"
-650,sin_regla,,regla de trámite o definición sin cifra ni plazo
+650,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,la inasistencia injustificada del querellante deja desierta la querella
 651,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,abandono de la querella a los treinta días sin impulso y solo a petición del querellado
 651.1,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"procedimiento unificado de violencia: tres días para diligencias deprecadas y para el abreviado, cinco para la audiencia; el tribunal conoce el juicio"
-651.2,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651.2,sin_regla,,medidas de protección inmediatas en violencia: trámite informal y deberes de jueces y policías; las medidas son las del Art. 558
 651.3,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,suspensión del proceso: lesión de hasta 30 días o violencia psicológica con pena de hasta un año (I-532)
-651.4,sin_regla,,regla de trámite o definición sin cifra ni plazo
-651.5,sin_regla,,regla de trámite o definición sin cifra ni plazo
+651.4,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,"revocada la suspensión condicional en violencia, no se concede otra vez"
+651.5,sin_regla,,"formas de reparación en violencia; las demás del Art. 78 se aplican ""según criterio"" del juez"
 651.6,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"justicia restaurativa a petición de la víctima, con autorización si es adolescente (I-533); no reduce la pena"
-652,sin_regla,,regla de trámite o definición sin cifra ni plazo
-653,sin_regla,,regla de trámite o definición sin cifra ni plazo
+652,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,"efecto extensivo del recurso, abandono, desistimiento y nulidad solo si influye"
+653,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,qué decisiones se pueden apelar
 654,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"apelación en tres días hábiles y plazos internos de 3, 3, 5 y 3 días"
 655,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,sobreseimiento confirmado si la Sala no resuelve en sesenta días
-656,sin_regla,,regla de trámite o definición sin cifra ni plazo
+656,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,"casación solo contra sentencias que violan la ley, sin revisar hechos ni prueba"
 657,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"casación en cinco días hábiles y plazos internos de 3, 3, 5 y 3 días"
 658,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"tres causas de revisión, con prueba nueva y sin límite de tiempo"
-659,sin_regla,,regla de trámite o definición sin cifra ni plazo
+659,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,quién pide la revisión según la causa
 660,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"revisión: cinco días para señalar audiencia, tres para notificar; una nueva solo por otra causa"
 661,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,"recurso de hecho en tres días; si es infundado, se suspende la caducidad"
-662,sin_regla,,regla de trámite o definición sin cifra ni plazo
+662,formalizado,LeyesEcuador/COIP/COIPRecursosImpugnacion.lean,la conciliación exige el consentimiento de los dos; haber conciliado o incumplir no prueba la culpa
 663,formalizado,LeyesEcuador/COIP/Procedimientos.lean,"conciliación: cinco años, tránsito o treinta salarios básicos (I-515)"
-664,sin_regla,,regla de trámite o definición sin cifra ni plazo
+664,sin_regla,,"siete principios de la conciliación (voluntariedad, confidencialidad, neutralidad y otros)"
 665,formalizado,LeyesEcuador/COIP/COIPExpeditosRecursos.lean,conciliación: 180 días sin prórroga; suspende la prescripción
-666,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+666,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,al menos un juzgado de garantías penitenciarias donde haya un centro
 667,formalizado,LeyesEcuador/COIP/Ejecucion.lean,cinco días para objetar el cómputo
-667.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-668,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-668.1,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+667.1,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,libertad al cumplir la pena del fallo aunque haya recursos; se descuenta lo cumplido
+668,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,procesados en centros provisionales y condenados en centros de rehabilitación
+668.1,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,la persona condenada pasa del centro provisional al de rehabilitación
 668.2,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,"diez días hábiles para impugnar el traslado, por tres causas; maternidad hasta doce meses"
-669,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+669,sin_regla,,"el juez penitenciario controla la pena con comparecencias, de preferencia telemáticas, y visita a las víctimas"
 670,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,treinta días para que las instituciones públicas cumplan la reparación
-671,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-672,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-673,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-674,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+671,sin_regla,,en la remisión de la persona ofendida el juez penitenciario ordena la libertad; los casos están en el Art. 72
+672,sin_regla,,"define el Sistema Nacional de Rehabilitación Social como conjunto de normas, políticas e instituciones"
+673,sin_regla,,"cinco finalidades del Sistema: derechos, capacidades, rehabilitación, reinserción y las de tratados"
+674,sin_regla,,"naturaleza y atribuciones del Organismo Técnico, cuya máxima autoridad designa el Presidente"
 675,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,Directorio de diez votos con voto dirimente (I-534); una sesión por trimestre
-676,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-677,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-678,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-678-A,sin_regla,,clasificación sin cifra; artículo con letra en el número
-678-B,sin_regla,,clasificación sin cifra; artículo con letra en el número
+676,sin_regla,,custodia estatal y responsabilidad por violar derechos de las personas privadas de libertad; aplica el Art. 11.9 de la Constitución
+677,sin_regla,,funciones del centro que forma al personal penitenciario
+678,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,clases de centros; el procesado de riesgo alto puede ir a máxima seguridad
+678-A,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,tres clases de centros por nivel de seguridad
+678-B,sin_regla,,"crea el Subsistema de Inteligencia Penitenciaria, a cargo del Cuerpo de Seguridad, y fija sus fines"
 679,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,"ingreso con orden; en flagrancia, hasta 24 horas"
-680,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-681,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-682,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-683,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-684,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-685,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-686,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-687,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-688,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-689,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-690,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-691,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-692,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-693,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-694,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-694-A,sin_regla,,clasificación sin cifra; artículo con letra en el número
-695,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-696,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-697,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+680,sin_regla,,la estructura de cada centro se deja al reglamento
+681,sin_regla,,"registro de cada persona interna, con constancia de su muerte"
+682,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,siete criterios para separar a las personas privadas de libertad
+683,sin_regla,,examen médico antes del ingreso y denuncia a la Fiscalía si hay signos de tortura; no fija hora ni sanción
+684,sin_regla,,"los centros deben tener infraestructura ""necesaria"" y pueden construirse con proyectos de inversión"
+685,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"quién da la seguridad interna y perimetral, y cuándo entran las Fuerzas Armadas"
+686,sin_regla,,"uso legítimo de la fuerza en motines, fugas o peligro para la vida; los parámetros están en otra ley"
+687,sin_regla,,la dirección de cada centro la ejerce la autoridad designada
+688,sin_regla,,el Organismo Técnico ejecuta las penas y medidas no privativas de libertad
+689,sin_regla,,la entidad que ejecuta la medida pone los medios; su inobservancia se sanciona según otras normas
+690,sin_regla,,actividades ocupacionales para personas con medida cautelar o apremio
+691,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,cinco razones para el traslado de personas procesadas
+692,sin_regla,,"cuatro fases del régimen: diagnóstico, desarrollo personalizado, inclusión social y apoyo a liberados"
+693,sin_regla,,la pena se cumple en un centro autorizado por el Organismo Técnico
+694,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,tres niveles de seguridad para ubicar a las personas
+694-A,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"clasificación individual en riesgo alto, medio o bajo"
+695,sin_regla,,principio de progresividad hasta el reintegro a la sociedad
+696,sin_regla,,"tres regímenes (cerrado, semiabierto y abierto) y quién pide el cambio; los porcentajes de pena están en los Arts. 698 y 699"
+697,sin_regla,,el régimen cerrado empieza con el ingreso de la persona sentenciada
 698,formalizado,LeyesEcuador/COIP/Ejecucion.lean,semiabierto: 60 % de la pena impuesta (I-516)
 699,formalizado,LeyesEcuador/COIP/Ejecucion.lean,"abierto: 80 % de la pena, sin fuga (I-516)"
 699.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-700,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-701,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-702,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+700,sin_regla,,"asistencia social y psicológica durante y después de la pena, y fomento del empleo"
+701,sin_regla,,"cinco ejes de tratamiento, desarrollados en el reglamento"
+702,sin_regla,,el trabajo no es castigo; contratación y cuentas bancarias quedan para el ente rector y el reglamento
 703,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,"remuneración neta repartida en 10, 35, 25 y 30 por ciento (I-530)"
-704,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-705,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-706,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+704,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,educación hasta el bachillerato obligatoria para quien no la aprobó
+705,sin_regla,,"atención de salud equivalente a la de la población general, a cargo del sistema nacional de salud"
+706,sin_regla,,promueve los vínculos familiares y sociales de la persona privada de libertad
 707,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,apoyo durante el año siguiente a la libertad
-708,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-709,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-710,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+708,sin_regla,,"plan individualizado de cumplimiento de la pena, evaluado ""periódicamente"" según el reglamento"
+709,sin_regla,,los programas se incluyen en el plan individualizado con base en el estudio criminológico
+710,sin_regla,,"programas específicos para adultas mayores, embarazadas, personas con discapacidad o enfermedades catastróficas"
 711,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,informes de progreso cada seis meses
-712,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-713,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-714,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-715,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-716,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+712,sin_regla,,"certificado por cada ciclo de programa, sin mencionar que se obtuvo en privación de libertad"
+713,sin_regla,,garantiza un régimen de visitas para mantener las relaciones familiares
+714,sin_regla,,"la persona privada de libertad entrega, y puede cambiar, una lista de visitas que no quiere recibir"
+715,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,visitas telemáticas en máxima seguridad o riesgo alto; presencial con resolución motivada
+716,sin_regla,,el centro informa las reglas de visita a internos y visitantes
 717,sin_regla,,"las visitas siguen los horarios del reglamento, la defensa entra cualquier día y no hay visitas nocturnas; las horas no están en el Código"
-718,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-719,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-720,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-721,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-722,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-723,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-724,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-725,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+718,sin_regla,,detención de quien ingresa objetos ilegales; la pena es la del Art. 275
+719,sin_regla,,finalidad del régimen disciplinario: seguridad y convivencia en los centros
+720,sin_regla,,componentes de la seguridad penitenciaria y a quién se pide apoyo en un motín; quién puede intervenir está en el Art. 685
+721,sin_regla,,define la falta disciplinaria y sus tres clases; si además parece delito se avisa a la Fiscalía
+722,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,catálogo de diez faltas leves
+723,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,catálogo de veinticinco faltas graves (I-541)
+724,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,catálogo de treinta y una faltas gravísimas (I-541)
+725,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"siete sanciones disciplinarias, enlazadas con las del Art. 725.1"
 725.1,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,sanciones por clase de falta y su duración; nueva falta en 180 días sube de clase
 725.2,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,la potestad sancionadora prescribe en treinta días hábiles
-725.3,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725.3,sin_regla,,la autoridad del centro sanciona la falta leve con informe previo del equipo de diagnóstico
 725.4,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,auto inicial en 72 horas y notificación en 24
 725.5,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,notificación de la sanción en 24 horas o cesación de la autoridad
 725.6,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,tres días para impugnar la sanción
-725.7,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+725.7,sin_regla,,qué servidores ejecutan las sanciones disciplinarias
 725.8,sin_regla,,"diez actos prohibidos durante la privación de libertad (aislamiento prolongado, tortura, privación del sueño); califica cada hecho la autoridad"
 726,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-727,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-728,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+727,sin_regla,,permite cumplir afuera las penas ecuatorianas y aquí las extranjeras; los requisitos están en el Art. 729
+728,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,la repatriación no cambia la duración de la pena extranjera
 729,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,seis condiciones del traslado; al menos seis meses de pena por cumplir
 730,formalizado,LeyesEcuador/COIP/COIPRehabilitacionDisciplina.lean,tres motivos para pedir la exoneración de la multa; diez días para la consulta sobre la reparación
-731,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-732,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
-733,sin_regla,,organización o régimen de ejecución sin cifra ni plazo
+731,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"régimen especial: riesgo alto, amenaza grave y tres situaciones procesales"
+732,sin_regla,,"criterios de la clasificación especial, ""entre otros"", que el Organismo Técnico pondera con informes de inteligencia"
+733,formalizado,LeyesEcuador/COIP/COIPCentrosDisciplina.lean,"máxima seguridad; sin condena, motivada, temporal y revisada"
 734,sin_regla,,coordinación del Organismo Técnico con otras instituciones en el régimen especial; facultad sin plazo ni condición
