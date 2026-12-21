@@ -1256,6 +1256,94 @@ VistoBueno.lean,28,codigo-trabajo,13,sí,sí,1.0,621,621,sí,dictará su resoluc
 VistoBueno.lean,46,codigo-trabajo,12,sí,sí,1.0,622,622,sí,siempre que consigne el valor de la remuneración equivalente a un mes
 VistoBueno.lean,49,codigo-trabajo,13,sí,sí,1.0,622,622,sí,la misma que será entregada al trabajador si el visto bueno fuere negado
 VistoBueno.lean,60,codigo-trabajo,11,sí,sí,1.0,623,623,sí,dictará su resolución en el término máximo de cuatro días improrrogables
+CTribActosReclamos.lean,31,codigo-tributario,22,sí,no,1.0,83 115,83,sí,son actos administrativos firmes aquellos respecto de los cuales no se hubiere presentado reclamo alguno dentro del plaz
+CTribActosReclamos.lean,40,codigo-tributario,20,sí,no,1.0,84,84,sí,respecto de los cuales no se hubiere interpuesto o no se hubiere previsto recurso ulterior en la misma vía administrativ
+CTribActosReclamos.lean,46,codigo-tributario,11,sí,no,1.0,82,82,sí,serán ejecutivos desde que se encuentren firmes o se hallen ejecutoriados
+CTribActosReclamos.lean,68,codigo-tributario,40,sí,no,1.0,12 89,89,sí,se podrá rectificar los errores de hecho o de cálculo en que se hubiere incurrido dentro del año siguiente a la presenta
+CTribActosReclamos.lean,92,codigo-tributario,36,sí,no,1.0,innumerado-tras-94-1,innumerado-tras-94-1,sí,deberá dar inicio a los procesos de determinación dentro de los treinta 30 días hábiles siguientes a la recepción de la
+CTribActosReclamos.lean,101,codigo-tributario,20,sí,no,1.0,innumerado-tras-94-1,innumerado-tras-94-1,sí,si la caducidad ocurriere en el transcurso de este plazo no se establecerá responsabilidad administrativa para el servid
+CTribActosReclamos.lean,123,codigo-tributario,28,sí,no,1.0,innumerado-tras-94-1,innumerado-tras-94-1,sí,sus familiares hasta el segundo grado de consanguinidad y segundo de afinidad podrán requerir en cualquier momento a la
+CTribActosReclamos.lean,145,codigo-tributario,57,sí,no,1.0,98,98,sí,no podrá requerirse la información a la que se refiere el inciso anterior a los ministros del culto en asuntos relativos
+CTribActosReclamos.lean,167,codigo-tributario,23,sí,no,1.0,114,114,sí,si la notificación fuere recibida en un día u hora inhábil surtirá efectos el primer día hábil o laborable siguiente a l
+CTribActosReclamos.lean,183,codigo-tributario,36,sí,no,1.0,127,127,sí,no interrumpirá el plazo que la autoridad administrativa tiene para resolver el reclamo a menos que aquellos hubieren si
+CTribActosReclamos.lean,206,codigo-tributario,37,sí,no,1.0,134,134,sí,si la resolución expresa admite en su totalidad el reclamo terminará la controversia si lo hace en parte servirá de elem
+CTribActosReclamos.lean,220,codigo-tributario,29,sí,no,1.0,138,138,sí,si los datos proporcionados para la consulta fueren exactos la absolución obligará a la administración a partir de la fe
+CTribActosReclamos.lean,230,codigo-tributario,10,sí,no,1.0,139,139,sí,cuando provengan o hubieren sido expedidos por autoridad manifiestamente incompetente
+CTribActosReclamos.lean,233,codigo-tributario,20,sí,no,1.0,139,139,sí,siempre que se haya obstado el derecho de defensa o que la omisión hubiere influido en la decisión del reclamo
+CTribActosReclamos.lean,244,codigo-tributario,20,sí,no,1.0,142,142,sí,le impondrá una sanción de cuarenta a cuatrocientos dólares de los estados unidos de américa según la gravedad del caso
+CTribActosReclamos.lean,255,codigo-tributario,10,sí,no,1.0,142,142,sí,pudiendo ordenar aun la destitución del cargo de comprobarse reincidencia
+CTribEjecucionRemate.lean,24,codigo-tributario,25,sí,no,1.0,150,150,sí,la falta de alguno de los requisitos establecidos en este artículo excepto el señalado en el numeral 6 causará la nulida
+CTribEjecucionRemate.lean,47,codigo-tributario,51,sí,no,1.0,152,152,sí,no se concederán facilidades de pago sobre los tributos percibidos y retenidos por agentes de percepción y retención pag
+CTribEjecucionRemate.lean,70,codigo-tributario,26,sí,no,1.0,154,154,sí,se suspenderá el procedimiento de ejecución que se hubiere iniciado respecto a la obligación u obligaciones tributarias
+CTribEjecucionRemate.lean,82,codigo-tributario,10,sí,no,1.0,157,157,sí,deberán ser atendidos dentro del término de diez 10 días
+CTribEjecucionRemate.lean,95,codigo-tributario,31,sí,no,1.0,162,162,sí,antes del remate podrá decretarse la acumulación de procesos respecto de los cuales estuviere vencido el plazo para dedu
+CTribEjecucionRemate.lean,121,codigo-tributario,55,sí,no,1.0,166,166,sí,prefiriendo en su orden dinero metales preciosos títulos de acciones y valores fiduciarios joyas y objetos de arte fruto
+CTribEjecucionRemate.lean,148,codigo-tributario,12,sí,no,1.0,172,172,sí,no impedirá el embargo dispuesto por el ejecutor en el procedimiento coactivo
+CTribEjecucionRemate.lean,151,codigo-tributario,26,sí,no,1.0,172,172,sí,no se aplicará lo dispuesto en el inciso primero de este artículo cuando el crédito tributario no tuviere preferencia se
+CTribEjecucionRemate.lean,163,codigo-tributario,24,sí,no,1.0,174,174,sí,no podrán cancelarse por embargos decretados posteriormente por funcionarios ejecutores de otras administraciones tribut
+CTribEjecucionRemate.lean,167,codigo-tributario,12,sí,no,1.0,174,174,sí,hacer valer su prelación luego de satisfecho el crédito del primer ejecutante
+CTribEjecucionRemate.lean,183,codigo-tributario,20,sí,no,1.0,175,175,sí,desde que se hubiere decretado el embargo de bienes hasta antes del remate acompañando el título en que se funde
+CTribEjecucionRemate.lean,188,codigo-tributario,24,sí,no,1.0,175,175,sí,el pago de estos créditos procederá cuando el deudor en escrito presentado al ejecutor consienta expresamente en ello si
+CTribEjecucionRemate.lean,208,codigo-tributario,31,sí,no,1.0,178,178,sí,suspende el procedimiento coactivo hasta que el tribunal distrital de lo fiscal la resuelva previo el trámite que este c
+CTribEjecucionRemate.lean,212,codigo-tributario,26,sí,no,1.0,178,178,sí,no se suspenderá la coactiva pero si llegare a verificarse el remate no surtirá efecto ni podrá decretarse la adjudicaci
+CTribEjecucionRemate.lean,216,codigo-tributario,21,sí,no,1.0,178,178,sí,la tercería excluyente no suspenderá la ejecución sino a partir de que el tribunal de lo contencioso tributario así lo o
+CTribEjecucionRemate.lean,232,codigo-tributario,33,sí,no,1.0,180,180,sí,el avalúo pericial no podrá ser inferior al último avalúo que hubiere practicado la municipalidad del lugar en que se en
+CTribEjecucionRemate.lean,236,codigo-tributario,19,sí,no,1.0,180,180,sí,no podrá ser inferior a las cotizaciones respectivas que hubieren en la bolsa de valores al momento de practicarlo
+CTribEjecucionRemate.lean,252,codigo-tributario,22,sí,no,1.0,187,187,sí,la falta de fijación de domicilio no anulará la postura pero en tal caso no se notificarán al postor las providencias re
+CTribEjecucionRemate.lean,262,codigo-tributario,23,sí,no,1.0,21 193,193,sí,los saldos del valor de las posturas ofrecidas a plazo devengarán el máximo de interés establecido en el artículo 21 de
+CTribEjecucionRemate.lean,273,codigo-tributario,31,sí,no,1.0,194 198,194,sí,responderá de la quiebra del remate o sea del valor de la diferencia existente entre el precio que ofreció pagar y el qu
+CTribEjecucionRemate.lean,277,codigo-tributario,21,sí,no,1.0,194 198,198,sí,la diferencia que exista entre estas posturas se pagará de la suma consignada con la oferta desistida sin opción a recla
+CTribEjecucionRemate.lean,281,codigo-tributario,18,sí,no,1.0,194,194,sí,se pagarán con la cantidad consignada con la postura y si ésta fuere insuficiente con bienes del postor
+CTribEjecucionRemate.lean,301,codigo-tributario,17,sí,no,1.0,200,200,sí,cuando se trate de semovientes y el costo de su mantenimiento resultare oneroso a juicio del depositario
+CTribEjecucionRemate.lean,304,codigo-tributario,17,sí,no,1.0,200,200,sí,cuando se trate de bienes fungibles o de artículos de fácil descomposición o con fecha de expiración
+CTribEjecucionRemate.lean,307,codigo-tributario,12,sí,no,1.0,200,200,sí,cuando se hubieren efectuado dos subastas sin que se presenten posturas admisibles
+CTribEjecucionRemate.lean,310,codigo-tributario,35,sí,no,1.0,200,200,sí,siempre que dicha venta sea por un valor no menor al avalúo pericial efectuado y que el producto de dicha venta se desti
+CTribEjecucionRemate.lean,325,codigo-tributario,25,sí,no,1.0,204,204,sí,habrá lugar a segundo señalamiento para el remate cuando en el primero no se hubieren presentado postores o cuando las p
+CTribEjecucionRemate.lean,336,codigo-tributario,26,sí,no,1.0,205,205,sí,antes de cerrarse el remate o la subasta en su caso el deudor podrá librar sus bienes pagando en el acto la deuda intere
+CTribEjecucionRemate.lean,354,codigo-tributario,26,sí,no,1.0,206,206,sí,a sus cónyuges convivientes con derecho y parientes dentro del cuarto grado de consanguinidad y segundo de afinidad adqu
+CTribEjecucionRemate.lean,358,codigo-tributario,14,sí,no,1.0,206,206,sí,a quienes de cualquier modo hubieren intervenido en dichos procedimientos salvo los terceristas coadyuvantes
+CTribEjecucionRemate.lean,370,codigo-tributario,21,sí,no,1.0,185 208,208,sí,a falta de postura admisible por la base legal señalada o en caso contrario por el valor de la mejor postura
+CTribEjecucionRemate.lean,390,codigo-tributario,6,sí,no,1.0,212,212,sí,sólo podrán oponerse las excepciones siguientes
+CTribEjecucionRemate.lean,422,codigo-tributario,28,sí,no,1.0,212,212,sí,hallarse en trámite la petición de facilidades para el pago o no estar vencido ninguno de los plazos concedidos ni en mo
+CTribEjecucionRemate.lean,430,codigo-tributario,24,sí,no,1.0,216,216,sí,podrá imponer una multa de veinte a cuatrocientos dólares sin perjuicio de ordenar la destitución del cargo del funciona
+CTribEjecucionRemate.lean,442,codigo-tributario,25,sí,no,1.0,297,297,sí,sobre el valor de las obligaciones tributarias pagadas por consignación no habrá lugar al cobro de intereses desde la fe
+CTribInfracciones.lean,41,codigo-tributario,32,sí,no,1.0,306 307,306,sí,cuando se ha realizado el pago conforme a un erróneo acto de determinación o de acuerdo a una acta de fiscalización u ot
+CTribInfracciones.lean,45,codigo-tributario,18,sí,no,1.0,306 307,306,sí,cuando se ha pagado una obligación tributaria inexistente en todo o en parte por cuenta propia o ajena
+CTribInfracciones.lean,48,codigo-tributario,20,sí,no,1.0,306 307,307,sí,cuando el pago se lo ha verificado después de dictada la resolución administrativa en el reclamo que se hubiere presenta
+CTribInfracciones.lean,51,codigo-tributario,26,sí,no,1.0,306 307,307,sí,si el interesado pagó la obligación tributaria después de presentada su demanda de impugnación se estará a lo dispuesto
+CTribInfracciones.lean,72,codigo-tributario,29,sí,no,1.0,311,311,sí,las normas tributarias punitivas sólo regirán para el futuro sin embargo tendrán efecto retroactivo las que supriman inf
+CTribInfracciones.lean,98,codigo-tributario,14,sí,no,1.0,311,311,sí,se aplicarán aun cuando hubiere sentencia condenatoria no ejecutada ni cumplida en su totalidad
+CTribInfracciones.lean,116,codigo-tributario,30,sí,no,1.0,321,321,sí,responderán solidariamente con sus representantes directivos gerentes administradores o mandatarios por las sanciones pe
+CTribInfracciones.lean,121,codigo-tributario,17,sí,no,1.0,321,321,sí,por las sanciones pecuniarias que correspondan a infracciones tributarias de sus dependientes o empleados en igual caso
+CTribInfracciones.lean,142,codigo-tributario,29,sí,no,1.0,innumerado-tras-329-2,innumerado-tras-329-2,sí,por la naturaleza de las actividades económicas de los infractores no pueda aplicarse la sanción de clausura la administ
+CTribInfracciones.lean,151,codigo-tributario,36,sí,no,1.0,innumerado-tras-329-5,innumerado-tras-329-5,sí,podrá rehabilitarlas si hubiere transcurrido un año desde la ejecutoria de la resolución administrativa o sentencia que
+CTribInfracciones.lean,170,codigo-tributario,26,sí,no,1.0,innumerado-tras-329-7,innumerado-tras-329-7,sí,se impondrá al funcionario o empleado que fuere responsable como autor cómplice o encubridor de un delito o en el caso d
+CTribObligacionExtincion.lean,22,codigo-tributario,26,sí,no,1.0,27,27,sí,la responsabilidad establecida en este artículo se limita al valor de los bienes administrados y al de las rentas que se
+CTribObligacionExtincion.lean,38,codigo-tributario,29,sí,no,1.0,27 30.7,30.7,sí,el representante legal de una persona jurídica no será responsable solidario de las obligaciones que se deriven de su ge
+CTribObligacionExtincion.lean,67,codigo-tributario,44,sí,no,1.0,30,30,sí,son los únicos obligados ante éste en la medida en que se haya verificado la retención o percepción de los tributos y es
+CTribObligacionExtincion.lean,86,codigo-tributario,38,sí,no,1.0,30.3,30.3,sí,el cumplimiento de uno o varios los criterios previstos en este artículo la autoridad tributaria aplicará el tratamiento
+CTribObligacionExtincion.lean,96,codigo-tributario,18,sí,no,1.0,30.3,30.3,sí,las modificaciones normativas únicamente aplicarán para contratos celebrados a partir de la entrada en vigor de la modif
+CTribObligacionExtincion.lean,105,codigo-tributario,23,sí,no,1.0,30.5,30.5,sí,los efectos del nuevo pronunciamiento serán aplicados por la autoridad tributaria exclusivamente a los actos y hechos ef
+CTribObligacionExtincion.lean,116,codigo-tributario,18,sí,no,1.0,33,33,sí,la exención sólo comprenderá los tributos que estuvieren vigentes a la fecha de la expedición de la ley
+CTribObligacionExtincion.lean,119,codigo-tributario,18,sí,no,1.0,33,33,sí,no se extenderá a los tributos que se instituyan con posterioridad a ella salvo disposición expresa en contrario
+CTribObligacionExtincion.lean,129,codigo-tributario,19,sí,no,1.0,34,34,sí,podrá ser modificada o derogada por ley posterior sin embargo la concedida por determinado plazo subsistirá hasta su exp
+CTribObligacionExtincion.lean,145,codigo-tributario,18,sí,no,1.0,36,36,sí,la obligación tributaria se causará únicamente en proporción a la parte o partes que no gozan de exención
+CTribObligacionExtincion.lean,163,codigo-tributario,29,sí,no,1.0,41,41,sí,deberá satisfacerse en el tiempo que señale la ley tributaria respectiva o su reglamento y a falta de tal señalamiento e
+CTribObligacionExtincion.lean,167,codigo-tributario,22,sí,no,1.0,41,41,sí,podrá también cumplirse en las fechas que se fijen en los convenios de pago que se celebren de acuerdo con la ley
+CTribObligacionExtincion.lean,184,codigo-tributario,18,sí,no,1.0,43,43,sí,cuando el pago se efectúe mediante cheque no certificado la obligación tributaria se extinguirá únicamente al hacerse ef
+CTribObligacionExtincion.lean,197,codigo-tributario,24,sí,no,1.0,43,43,sí,los títulos valores de que trata esta norma se recibirán al valor de su adquisición en las bolsas de valores más tres pu
+CTribObligacionExtincion.lean,225,codigo-tributario,18,sí,no,1.0,51 52,51,sí,siempre que dichos créditos no se hallen prescritos y los tributos respectivos sean administrados por el mismo organismo
+CTribObligacionExtincion.lean,228,codigo-tributario,20,sí,no,1.0,51 52,52,sí,se compensarán de igual manera con créditos que no se hallen prescritos de un contribuyente contra el mismo sujeto activ
+CTribObligacionExtincion.lean,231,codigo-tributario,27,sí,no,1.0,51 52,52,sí,no se admitirá la compensación de créditos con el producto de tributos recaudados por personas naturales o jurídicas que
+CTribObligacionExtincion.lean,251,codigo-tributario,8,sí,no,1.0,51,51,sí,las deudas tributarias se compensarán total o parcialmente
+CTribObligacionExtincion.lean,259,codigo-tributario,12,sí,no,1.0,56.3,56.3,sí,siempre y cuando hubieren presentado las declaraciones respectivas y realizado algún pago
+CTribObligacionExtincion.lean,262,codigo-tributario,34,sí,no,1.0,56.3,56.3,sí,los sujetos pasivos que no hubieren presentado las declaraciones de impuestos hasta la fecha en que se notifique la orde
+CTribObligacionExtincion.lean,280,codigo-tributario,20,sí,no,1.0,56.8,56.8,sí,valdrá y surtirá efectos si y sólo si se instrumenta en un acta de mediación suscrita por un mediador calificado
+CTribObligacionExtincion.lean,291,codigo-tributario,15,sí,no,1.0,56.10,56.10,sí,en caso de que la transacción fuese parcial se emitirá el respectivo título de crédito
+CTribObligacionExtincion.lean,294,codigo-tributario,19,sí,no,1.0,56.10,56.10,sí,si el acta transaccional se refiere a la totalidad de las obligaciones la misma constituirá título de crédito suficiente
+CTribObligacionExtincion.lean,301,codigo-tributario,13,sí,no,1.0,56.15,56.15,sí,las actas transaccionales podrán ser ejecutadas desde el día siguiente a su suscripción
+CTribObligacionExtincion.lean,317,codigo-tributario,23,sí,no,1.0,60,60,sí,se considerarán domiciliados en el ecuador los extranjeros que aunque residan en el exterior aparezcan percibiendo en el
+CTribObligacionExtincion.lean,321,codigo-tributario,19,sí,no,1.0,60,60,sí,si no fuere posible precisar de este modo el domicilio se tendrá como tal la capital de la república
 CTribReforma2026.lean,35,codigo-tributario,16,sí,no,1.0,11,11,sí,las normas que se refieran a tributos cuya determinación o liquidación deban realizarse por períodos anuales
 CTribReforma2026.lean,36,codigo-tributario,24,sí,no,1.0,11,11,sí,se aplicarán desde el primer día del siguiente año calendario y desde el primer día del mes siguiente cuando se trate de
 CTribReforma2026.lean,63,codigo-tributario,15,sí,no,1.0,104 132,132,sí,120 días hábiles contados desde el día hábil siguiente al de la presentación del reclamo
@@ -1268,35 +1356,36 @@ Caducidad.lean,45,codigo-tributario,17,sí,no,1.0,94,94,sí,la facultad determin
 Caducidad.lean,72,codigo-tributario,47,sí,no,1.0,95,95,sí,se entenderá que la orden de determinación no produce efecto legal alguno cuando los actos de fiscalización no se inicia
 Caducidad.lean,85,codigo-tributario,56,sí,no,1.0,95,95,sí,si al momento de notificarse con la orden de determinación faltare menos de un año para que opere la caducidad según lo
 Caducidad.lean,91,codigo-tributario,46,sí,no,1.0,95,95,sí,si la orden de determinación fuere notificada al sujeto pasivo cuando se encuentra pendiente de discurrir un lapso mayor
-Coactiva.lean,24,codigo-tributario,15,sí,no,1.0,151,151,sí,emitido un título de crédito se notificará al deudor concediéndole ocho días para el pago
-Coactiva.lean,28,codigo-tributario,35,sí,no,1.0,161,161,sí,paguen la deuda o dimitan bienes dentro de veinte días contados desde el siguiente al de la citación de esta providencia
-Coactiva.lean,47,codigo-tributario,23,sí,no,1.0,169,169,sí,será responsable solidariamente del pago de la obligación tributaria del coactivado si dentro de tres días de la notific
-Coactiva.lean,52,codigo-tributario,21,sí,no,1.0,171,171,sí,el alguacil los sellará y los depositará en las oficinas del ejecutor donde será abierto dentro del término de tres días
-Coactiva.lean,56,codigo-tributario,17,sí,no,1.0,176,176,sí,de esta decisión podrá apelarse dentro de tres días para ante el tribunal distrital de lo fiscal
-Coactiva.lean,60,codigo-tributario,17,sí,no,1.0,189,189,sí,dentro de los tres días posteriores al remate el ejecutor examinará la legalidad de las posturas presentadas
-Coactiva.lean,64,codigo-tributario,21,sí,no,1.0,191,191,sí,de esta providencia se concederá recurso para ante el tribunal distrital de lo fiscal si fuere interpuesto dentro de tre
-Coactiva.lean,68,codigo-tributario,11,sí,no,1.0,191,191,sí,el que lo resolverá dentro de diez días sin otra sustanciación
-Coactiva.lean,72,codigo-tributario,20,sí,no,1.0,192,192,sí,el ejecutor dispondrá que el postor declarado preferente consigne dentro de cinco días el saldo del valor ofrecido de co
-Coactiva.lean,76,codigo-tributario,24,sí,no,1.0,192,192,sí,si el primer postor no efectúa esa consignación se declarará la quiebra del remate y se notificará al postor que le siga
-Coactiva.lean,90,codigo-tributario,16,sí,no,1.0,201,201,sí,a fin de que dentro de cinco días manifiesten si les interesa o no la compra
-Coactiva.lean,94,codigo-tributario,16,sí,no,1.0,202,202,sí,el ejecutor dispondrá que el comprador deposite el saldo del precio en veinte y cuatro horas
-Coactiva.lean,98,codigo-tributario,19,sí,no,1.0,209,209,sí,se podrá apelar para ante el tribunal distrital de lo fiscal dentro de tres días contados desde la notificación
-Coactiva.lean,104,codigo-tributario,24,sí,no,1.0,177,177,sí,protestando con juramento hacerlo en un plazo no menor de diez días ni mayor de treinta que el funcionario ejecutor conc
-Coactiva.lean,115,codigo-tributario,17,sí,no,1.0,181,181,sí,con el que se conformará el coactivado o nominará el suyo dentro de dos días de notificado
-Coactiva.lean,119,codigo-tributario,22,sí,no,1.0,181,181,sí,en la misma providencia les concederá un plazo no mayor de cinco días salvo casos especiales para la presentación de sus
-Coactiva.lean,131,codigo-tributario,44,sí,no,1.0,183,183,sí,si el embargo recae en dinero de propiedad del deudor el pago se hará con el dinero aprehendido y concluirá el procedimi
-Coactiva.lean,146,codigo-tributario,24,sí,no,1.0,183,183,sí,de no obtenerse dentro de treinta días la venta de estos valores en la bolsa correspondiente se efectuará el remate en l
-Coactiva.lean,153,codigo-tributario,13,sí,no,1.0,184,184,sí,señalamiento que se publicará por tres veces en días distintos por la prensa
-Coactiva.lean,162,codigo-tributario,15,sí,no,1.0,186,186,sí,las ofertas se presentarán de quince a dieciocho horas ante el secretario de la coactiva
-Coactiva.lean,173,codigo-tributario,26,sí,no,1.0,185,185,sí,la base para las posturas será del 75 del avalúo de los bienes a rematarse en el primer señalamiento y del 50 en el segu
-Coactiva.lean,182,codigo-tributario,33,sí,no,1.0,188,188,sí,no serán admisibles las posturas que no vayan acompañadas de por lo menos el 10 del valor de la oferta en dinero efectiv
-Coactiva.lean,186,codigo-tributario,41,sí,no,1.0,188,188,sí,tampoco las que en el primer señalamiento ofrezcan menos de las dos terceras partes del avalúo de los bienes a rematarse
-Coactiva.lean,212,codigo-tributario,25,sí,no,1.0,197,197,sí,será preciso consignar previamente o en el acto el 20 cuando menos del valor fijado como base inicial para el remate de
-Coactiva.lean,238,codigo-tributario,20,sí,no,1.0,190,190,sí,el ejecutor concederá a los postores concurrentes quince minutos para que puedan mejorar sus ofertas hasta por tres vece
-Coactiva.lean,243,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura se pregonará por tres veces más con intervalos de un minuto
-Coactiva.lean,247,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
-Coactiva.lean,260,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
-Coactiva.lean,274,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
+Coactiva.lean,25,codigo-tributario,15,sí,no,1.0,151,151,sí,emitido un título de crédito se notificará al deudor concediéndole ocho días para el pago
+Coactiva.lean,29,codigo-tributario,35,sí,no,1.0,161,161,sí,paguen la deuda o dimitan bienes dentro de veinte días contados desde el siguiente al de la citación de esta providencia
+Coactiva.lean,34,codigo-tributario,16,sí,no,1.0,157,157,sí,para la ejecución coactiva son hábiles todos los días excepto los feriados señalados en la ley
+Coactiva.lean,71,codigo-tributario,23,sí,no,1.0,169,169,sí,será responsable solidariamente del pago de la obligación tributaria del coactivado si dentro de tres días de la notific
+Coactiva.lean,76,codigo-tributario,21,sí,no,1.0,171,171,sí,el alguacil los sellará y los depositará en las oficinas del ejecutor donde será abierto dentro del término de tres días
+Coactiva.lean,80,codigo-tributario,17,sí,no,1.0,176,176,sí,de esta decisión podrá apelarse dentro de tres días para ante el tribunal distrital de lo fiscal
+Coactiva.lean,84,codigo-tributario,17,sí,no,1.0,189,189,sí,dentro de los tres días posteriores al remate el ejecutor examinará la legalidad de las posturas presentadas
+Coactiva.lean,88,codigo-tributario,21,sí,no,1.0,191,191,sí,de esta providencia se concederá recurso para ante el tribunal distrital de lo fiscal si fuere interpuesto dentro de tre
+Coactiva.lean,92,codigo-tributario,11,sí,no,1.0,191,191,sí,el que lo resolverá dentro de diez días sin otra sustanciación
+Coactiva.lean,96,codigo-tributario,20,sí,no,1.0,192,192,sí,el ejecutor dispondrá que el postor declarado preferente consigne dentro de cinco días el saldo del valor ofrecido de co
+Coactiva.lean,100,codigo-tributario,24,sí,no,1.0,192,192,sí,si el primer postor no efectúa esa consignación se declarará la quiebra del remate y se notificará al postor que le siga
+Coactiva.lean,114,codigo-tributario,16,sí,no,1.0,201,201,sí,a fin de que dentro de cinco días manifiesten si les interesa o no la compra
+Coactiva.lean,118,codigo-tributario,16,sí,no,1.0,202,202,sí,el ejecutor dispondrá que el comprador deposite el saldo del precio en veinte y cuatro horas
+Coactiva.lean,122,codigo-tributario,19,sí,no,1.0,209,209,sí,se podrá apelar para ante el tribunal distrital de lo fiscal dentro de tres días contados desde la notificación
+Coactiva.lean,128,codigo-tributario,24,sí,no,1.0,177,177,sí,protestando con juramento hacerlo en un plazo no menor de diez días ni mayor de treinta que el funcionario ejecutor conc
+Coactiva.lean,139,codigo-tributario,17,sí,no,1.0,181,181,sí,con el que se conformará el coactivado o nominará el suyo dentro de dos días de notificado
+Coactiva.lean,143,codigo-tributario,22,sí,no,1.0,181,181,sí,en la misma providencia les concederá un plazo no mayor de cinco días salvo casos especiales para la presentación de sus
+Coactiva.lean,155,codigo-tributario,44,sí,no,1.0,183,183,sí,si el embargo recae en dinero de propiedad del deudor el pago se hará con el dinero aprehendido y concluirá el procedimi
+Coactiva.lean,170,codigo-tributario,24,sí,no,1.0,183,183,sí,de no obtenerse dentro de treinta días la venta de estos valores en la bolsa correspondiente se efectuará el remate en l
+Coactiva.lean,177,codigo-tributario,13,sí,no,1.0,184,184,sí,señalamiento que se publicará por tres veces en días distintos por la prensa
+Coactiva.lean,186,codigo-tributario,15,sí,no,1.0,186,186,sí,las ofertas se presentarán de quince a dieciocho horas ante el secretario de la coactiva
+Coactiva.lean,197,codigo-tributario,26,sí,no,1.0,185,185,sí,la base para las posturas será del 75 del avalúo de los bienes a rematarse en el primer señalamiento y del 50 en el segu
+Coactiva.lean,206,codigo-tributario,33,sí,no,1.0,188,188,sí,no serán admisibles las posturas que no vayan acompañadas de por lo menos el 10 del valor de la oferta en dinero efectiv
+Coactiva.lean,210,codigo-tributario,41,sí,no,1.0,188,188,sí,tampoco las que en el primer señalamiento ofrezcan menos de las dos terceras partes del avalúo de los bienes a rematarse
+Coactiva.lean,236,codigo-tributario,25,sí,no,1.0,197,197,sí,será preciso consignar previamente o en el acto el 20 cuando menos del valor fijado como base inicial para el remate de
+Coactiva.lean,262,codigo-tributario,20,sí,no,1.0,190,190,sí,el ejecutor concederá a los postores concurrentes quince minutos para que puedan mejorar sus ofertas hasta por tres vece
+Coactiva.lean,267,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura se pregonará por tres veces más con intervalos de un minuto
+Coactiva.lean,271,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
+Coactiva.lean,284,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
+Coactiva.lean,298,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
 Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 145 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 222A 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
 Contencioso.lean,25,codigo-tributario,31,sí,no,1.0,279,279,sí,el funcionario ejecutor remitirá al tribunal distrital de lo fiscal dentro del plazo de cinco días copia del proceso coa
 Contencioso.lean,30,codigo-tributario,23,sí,no,1.0,286,286,sí,el ejecutor suspenderá el procedimiento de ejecución y dentro de las 48 horas siguientes remitirá el proceso al tribunal

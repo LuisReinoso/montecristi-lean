@@ -465,6 +465,14 @@ Notas sobre artículos del consolidado:
   forma (R.O. Edición Constitucional 96, 3-X-2025). No se formaliza hasta saber qué texto rige.
 - **Arts. 229 a 278.** El COGEP los derogó (R.O.-S. 506, 22-V-2015) y el consolidado no deja sus
   encabezados. `scripts/comparar_citas.py` admite ese salto de numeración.
+- **Art. 43.** El consolidado repite el inciso tercero: primero con la redacción anterior a la
+  reforma del R.O.-S. 587 (29-XI-2021) y luego con la reformada, que es la que se cita (tres puntos
+  porcentuales).
+- **Art. 164.** Una nota de Lexis dice que la Corte Constitucional declaró inconstitucional la frase
+  "el arraigo o la prohibición de ausentarse" y agregó texto (R.O.-S. 13, 10-III-2022). El
+  consolidado no trae el texto agregado; no se consultó la sentencia.
+- **Arts. 306 y 307.** Remiten a los Arts. 229 y 221. El primero lo derogó el COGEP y el segundo la
+  reforma de 2026. El modelo no usa esas remisiones.
 
 ## Ley de Compañías
 
