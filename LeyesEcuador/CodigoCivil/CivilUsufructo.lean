@@ -1,5 +1,6 @@
 import LeyesEcuador.CodigoCivil.CivilFideicomiso
 import LeyesEcuador.CodigoCivil.CivilParticion
+import LeyesEcuador.CodigoCivil.CivilPatrimonioFamiliar
 
 /-!
 # Usufructo, uso, habitación y constitución del patrimonio familiar (Código Civil, Arts. 781 a 837)
@@ -324,14 +325,16 @@ structure Vivienda where
 /-- Art. 834: hay derecho real de habitación, vitalicio y gratuito, si el causante deja "un solo inmueble habitable como integrante del
 haber hereditario y que hubiera constituido el hogar conyugal cuya estimación no sobrepase el indicado como límite máximo para constituir
 patrimonio familiar", concurren otros herederos o legatarios y el cónyuge no posee "otros bienes que le permitan satisfacer sus
-necesidades de habitación." El límite del patrimonio familiar (Art. 843) llega como dato. -/
-def habitacionVitalicia (v : Vivienda) (limiteDelPatrimonioFamiliar : Nat) : Bool :=
-  decide (v.inmueblesHabitables = 1) && v.fueHogarConyugal && decide (v.avaluo ≤ limiteDelPatrimonioFamiliar) &&
+necesidades de habitación." El límite es el del Art. 843 según los hijos del causante (I-1533). -/
+def habitacionVitalicia (v : Vivienda) (hijos : Nat) : Bool :=
+  decide (v.inmueblesHabitables = 1) && v.fueHogarConyugal && decide (v.avaluo ≤ PatrimonioFamiliar.limite hijos) &&
     v.concurrenOtrosHerederosOLegatarios && !v.conyugeTieneOtrosBienesParaVivir
 
-example : habitacionVitalicia ⟨1, true, usd 48000, true, false⟩ (usd 48000) = true ∧
-    habitacionVitalicia ⟨1, true, usd 48001, true, false⟩ (usd 48000) = false ∧
-    habitacionVitalicia ⟨2, true, usd 30000, true, false⟩ (usd 48000) = false := by decide
+/-- Una casa de US$ 52.000 pasa del límite sin hijos y cabe con uno. -/
+example : habitacionVitalicia ⟨1, true, usd 48000, true, false⟩ 0 = true ∧
+    habitacionVitalicia ⟨1, true, usd 52000, true, false⟩ 0 = false ∧
+    habitacionVitalicia ⟨1, true, usd 52000, true, false⟩ 1 = true ∧
+    habitacionVitalicia ⟨2, true, usd 30000, true, false⟩ 1 = false := by decide
 
 /-! ## Arts. 835 a 837: quién constituye el patrimonio familiar -/
 

@@ -301,3 +301,12 @@ import LeyesEcuador.CodigoCivil.CivilTradicion
 import LeyesEcuador.CodigoCivil.CivilPosesion
 import LeyesEcuador.CodigoCivil.CivilFideicomiso
 import LeyesEcuador.CodigoCivil.CivilUsufructo
+import LeyesEcuador.CodigoCivil.CivilPatrimonioFamiliar
+import LeyesEcuador.CodigoCivil.CivilServidumbres
+import LeyesEcuador.CodigoCivil.CivilAcueducto
+import LeyesEcuador.CodigoCivil.CivilReivindicacion
+import LeyesEcuador.CodigoCivil.CivilAccionesPosesorias
+import LeyesEcuador.CodigoCivil.CivilAperturaSucesion
+import LeyesEcuador.CodigoCivil.CivilHipoteca
+import LeyesEcuador.CodigoCivil.CivilTransaccion
+import LeyesEcuador.CodigoCivil.CivilPrelacion

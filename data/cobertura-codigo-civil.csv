@@ -833,187 +833,187 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 831,sin_regla,,el usuario de una heredad toma solo lo común de alimento y combustible; la calidad se aprecia
 832,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"expensas a prorrata del beneficio, salvo caridad"
 833,sin_regla,,"el uso y la habitación no se heredan, ceden, prestan ni arriendan; solo pueden darse los frutos de consumo propio"
-834,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,habitación vitalicia del cónyuge según el avalúo; el límite está en el Art. 843
+834,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,habitación vitalicia del cónyuge si la casa no pasa del límite del Art. 843
 835,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,mayoría de edad y escritura pública para el patrimonio familiar
 836,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,intervención de ambos cónyuges si el inmueble es social
 837,formalizado,LeyesEcuador/CodigoCivil/CivilUsufructo.lean,"patrimonio familiar de persona viuda, divorciada o célibe"
 838,sin_regla,,derecho de los beneficiarios a vivir en la casa y aprovechar los frutos; el acto limita el dominio y no lo enajena
-839,pendiente,,
-840,pendiente,,
-841,pendiente,,
-842,pendiente,,
-843,pendiente,,
-844,pendiente,,
-845,pendiente,,
-846,pendiente,,
-847,pendiente,,
-848,pendiente,,
-849,pendiente,,
-850,pendiente,,
-851,pendiente,,
-852,pendiente,,
-853,pendiente,,
-854,pendiente,,
-855,pendiente,,
-856,pendiente,,
-857,pendiente,,
-858,pendiente,,
-859,pendiente,,
-860,pendiente,,
-861,pendiente,,
-862,pendiente,,
-863,pendiente,,
-864,pendiente,,
-865,pendiente,,
-866,pendiente,,
-867,pendiente,,
-868,pendiente,,
-869,pendiente,,
-870,pendiente,,
-871,pendiente,,
-872,pendiente,,
-873,pendiente,,
-874,pendiente,,
-875,pendiente,,
-876,pendiente,,
-877,pendiente,,
-878,pendiente,,
-879,pendiente,,
-880,pendiente,,
-881,pendiente,,
-882,pendiente,,
-883,pendiente,,
-884,pendiente,,
-885,pendiente,,
-886,pendiente,,
-887,pendiente,,
-888,pendiente,,
-889,pendiente,,
-890,pendiente,,
-891,pendiente,,
-892,pendiente,,
-893,pendiente,,
-894,pendiente,,
-895,pendiente,,
-896,pendiente,,
-897,pendiente,,
-898,pendiente,,
-899,pendiente,,
-900,pendiente,,
-901,pendiente,,
-902,pendiente,,
-903,pendiente,,
-904,pendiente,,
-905,pendiente,,
-906,pendiente,,
-907,pendiente,,
-908,pendiente,,
-909,pendiente,,
-910,pendiente,,
-911,pendiente,,
-912,pendiente,,
-913,pendiente,,
-914,pendiente,,
-915,pendiente,,
-916,pendiente,,
-917,pendiente,,
-918,pendiente,,
-919,pendiente,,
-920,pendiente,,
-921,pendiente,,
-922,pendiente,,
-923,pendiente,,
-924,pendiente,,
-925,pendiente,,
-926,pendiente,,
-927,pendiente,,
-928,pendiente,,
-929,pendiente,,
-930,pendiente,,
-931,pendiente,,
-932,pendiente,,
-933,pendiente,,
-934,pendiente,,
-935,pendiente,,
-936,pendiente,,
-937,pendiente,,
-938,pendiente,,
-939,pendiente,,
-940,pendiente,,
-941,pendiente,,
-942,pendiente,,
-943,pendiente,,
-944,pendiente,,
-945,pendiente,,
-946,pendiente,,
-947,pendiente,,
-948,pendiente,,
-949,pendiente,,
-950,pendiente,,
-951,pendiente,,
-952,pendiente,,
-953,pendiente,,
-954,pendiente,,
-955,pendiente,,
-956,pendiente,,
-957,pendiente,,
-958,pendiente,,
-959,pendiente,,
-960,pendiente,,
-961,pendiente,,
-962,pendiente,,
-963,pendiente,,
-964,pendiente,,
-965,pendiente,,
-966,pendiente,,
-967,pendiente,,
-968,pendiente,,
-969,pendiente,,
-970,pendiente,,
-971,pendiente,,
-972,pendiente,,
-973,pendiente,,
-974,pendiente,,
-975,pendiente,,
-976,pendiente,,
-977,pendiente,,
-978,pendiente,,
-979,pendiente,,
-980,pendiente,,
-981,pendiente,,
-982,pendiente,,
-983,pendiente,,
-984,pendiente,,
-985,pendiente,,
-986,pendiente,,
-987,pendiente,,
-988,pendiente,,
-989,pendiente,,
-990,pendiente,,
-991,pendiente,,
-992,pendiente,,
-993,pendiente,,
-994,pendiente,,
-995,pendiente,,
-996,pendiente,,
-997,pendiente,,
-998,pendiente,,
-999,pendiente,,
-1000,pendiente,,
-1001,pendiente,,
-1002,pendiente,,
-1003,pendiente,,
-1004,pendiente,,
-1005,pendiente,,
-1006,pendiente,,
-1007,pendiente,,
-1008,pendiente,,
-1009,pendiente,,
-1010,pendiente,,
-1011,pendiente,,
-1012,pendiente,,
-1013,pendiente,,
-1014,pendiente,,
+839,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,inalienable e inembargable; excepciones de crédito de vivienda y servidumbres
+840,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,"sin división, comodato, sociedad, renta vitalicia ni anticresis"
+841,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,arriendo solo si el juez califica la necesidad o conveniencia
+842,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,"quién administra: cónyuges, el que queda, los beneficiarios o el juez a pedido de la mayoría"
+843,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,límite de US$ 48.000 más US$ 4.000 por hijo
+844,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,autorización judicial e inscripción como requisitos de validez
+845,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,bienes sin cargas y dentro del límite
+846,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,tres días de publicación y diez de carteles
+847,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,la oposición de un acreedor con título frena la autorización
+848,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,ampliación hasta completar el límite
+849,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,"beneficiarios: cónyuges, hijos menores o incapaces y nietos"
+850,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,acción rescisoria de acreedores y alimentarios desde la inscripción
+851,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,cuatro causas de extinción
+852,sin_regla,,el precio de la expropiación se deposita para comprar otro inmueble y los beneficiarios cobran los intereses; el monto lo fija el juicio de expropiación
+853,sin_regla,,manda los litigios y nulidades del patrimonio familiar al trámite del Art. 847; solo remite
+854,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,sin alcabala y con la mitad de los derechos notariales y registrales
+855,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,el impuesto hereditario espera a la extinción
+856,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,exento de impuestos salvo el predial
+857,sin_regla,,"extinguido el patrimonio, los bienes vuelven a quien lo constituyó, a la sociedad conyugal o a los herederos ""según el caso"", sin decir cuál"
+858,formalizado,LeyesEcuador/CodigoCivil/CivilPatrimonioFamiliar.lean,sin valor si no sigue el Título; no comprende el seguro de desgravamen del IESS
+859,sin_regla,,define la servidumbre como gravamen de un predio en utilidad de otro de distinto dueño
+860,sin_regla,,"nombres: predio sirviente y dominante, servidumbre activa y pasiva"
+861,sin_regla,,define servidumbre continua y discontinua con ejemplos; la clase entra como dato en el Art. 926
+862,sin_regla,,define servidumbre positiva y negativa; ninguna otra regla depende de esa división
+863,sin_regla,,define servidumbre aparente e inaparente; si hay señal exterior se ve en el terreno
+864,sin_regla,,la servidumbre no se separa del predio; principio sin caso que decidir
+865,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,"dividido el sirviente, la sufren los lotes donde se ejercía"
+866,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,"dividido el dominante, el gravamen no aumenta"
+867,sin_regla,,quien tiene la servidumbre tiene los medios necesarios para ejercerla; cuáles son necesarios depende de cada servidumbre
+868,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,quién costea las obras y cómo se exonera el sirviente
+869,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,cuándo debe aceptarse la variación
+870,sin_regla,,"clasifica las servidumbres en naturales, legales y voluntarias por su origen"
+871,sin_regla,,deja a salvo las leyes especiales y ordenanzas sobre servidumbres
+872,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,aguas que bajan naturalmente; la acequia pide servidumbre especial
+873,sin_regla,,el uso de las aguas que corren por una heredad queda a la Ley de Aguas
+874,sin_regla,,"permite usar aguas lluvias y ocasionales, con arreglo a la Ley de Aguas, que pone las condiciones"
+875,sin_regla,,divide las servidumbres legales en de uso público y de utilidad particular; el resto lo fijan reglamentos
+876,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,ventas públicas en la ribera: dos permisos
+877,sin_regla,,lista las servidumbres legales entre particulares que tratan los artículos siguientes
+878,sin_regla,,derecho a fijar linderos a expensas comunes; no dice en qué partes se dividen y la línea la fija el juicio
+879,sin_regla,,el que quita un mojón lo repone e indemniza; el daño se prueba en cada caso
+880,sin_regla,,derecho a cerrar el predio respetando las servidumbres; los materiales del cerco son ejemplos
+881,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,servirse del cerramiento ajeno: título o diez años
+882,sin_regla,,"el vecino concurre a la cerca común en el modo que regle el juez, sin gravamen ruinoso; la medida es judicial"
+883,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,tránsito del predio encerrado y lo que paga
+884,sin_regla,,"a falta de acuerdo, peritos fijan la indemnización y el ejercicio del tránsito"
+885,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,exoneración devolviendo el valor del terreno
+886,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,tránsito sin indemnización tras dividir el predio
+887,sin_regla,,define la medianería y anuncia las obligaciones que siguen
+888,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,medianería cuando consta el acuerdo y las expensas comunes
+889,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,presunción de medianería entre edificios y entre campos
+890,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,la mitad del terreno y la mitad del cerramiento
+891,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,maderos hasta un decímetro de la cara opuesta; recorte hasta el medio
+892,sin_regla,,"pozos, hornos y depósitos peligrosos siguen las distancias de las ordenanzas; el Código no da ninguna"
+893,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,costos de elevar la pared y compra de la mitad de lo levantado
+894,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,expensas a prorrata; abandono que no libera al que apoya su edificio
+895,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,gastos comunes en proporción al valor de cada piso
+896,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,derribo de árboles medianeros que dañan
+897,sin_regla,,"las concesiones de aguas respetan los derechos anteriores, según la Ley de Aguas"
+898,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,a favor de quién se impone el acueducto
+899,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,casas y dependencias a salvo del acueducto
+900,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"la casa posterior a la citación no cuenta, salvo demora de un año"
+901,sin_regla,,"el acueducto no debe dejar derrames, agua estancada ni basuras; exigencia técnica sin medida"
+902,sin_regla,,"puentes y canales a cargo del dueño de la acequia, de mampostería salvo acuerdo; las dimensiones dependen del uso"
+903,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,rumbo menos perjudicial; el más corto se presume tal
+904,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"suelo y costados de un metro, más el diez por ciento, más perjuicios"
+905,sin_regla,,entrada de trabajadores e inspectores con aviso previo; la frecuencia la fija el juez
+906,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,sin plantaciones en el espacio lateral
+907,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"paso por el acueducto ajeno a prorrata del agua, sin recargo"
+908,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,más agua por el mismo acueducto: obras nuevas con el pago del Art. 904
+909,sin_regla,,extiende las reglas del acueducto a los canales de desagüe
+910,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"abandonado, el terreno vuelve sin devolver el precio"
+911,sin_regla,,el beneficiario del agua hace los puentes y obras necesarios para no incomunicar a los vecinos; cuáles son se ve en el lugar
+912,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"una sola acequia, o más con informe técnico y sin bajar el valor"
+913,sin_regla,,"derecho a sacar agua de ríos, lagunas y fuentes comunes para ejercer el acueducto; sin límite de caudal"
+914,sin_regla,,"el agua llevada a otra hoya hidrográfica se devuelve a un cauce público, sin decir cuánta ni cuándo"
+915,sin_regla,,las obras para aumentar una vertiente ajena se rigen por la Ley de Aguas
+916,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,más de un año de abandono es renuncia
+917,sin_regla,,"objeto de la servidumbre de luz: iluminar un espacio cerrado y techado, no darle vista"
+918,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,ventanas en pared medianera solo con consentimiento
+919,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,malla de tres centímetros o menos y tres metros desde el suelo
+920,sin_regla,,la servidumbre de luz no impide que el vecino levante una pared que la quite
+921,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,la luz legal cesa si la pared llega a ser medianera
+922,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,vista solo a tres metros de la línea divisoria
+923,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,los techos vierten en lo propio o en la vía
+924,sin_regla,,servidumbres voluntarias libres mientras no dañen el ornato público ni contravengan las leyes; el ornato lo aprecia la autoridad
+925,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,servicio continuo y aparente entre predios del mismo dueño
+926,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,continuas y aparentes por cinco años; las demás solo por título
+927,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,reconocimiento expreso y destinación anterior como título
+928,sin_regla,,el título o la posesión fijan los derechos del dominante; el alcance está en cada título
+929,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,cinco causas de extinción; diez años sin goce
+930,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,el goce de un comunero interrumpe para todos
+931,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,revive si la imposibilidad cesa antes de diez años
+932,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,el modo de ejercerla se adquiere como la servidumbre misma
+933,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,acción del dueño que no posee contra el poseedor
+934,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,cosas corporales; reembolso al que compró en tienda o feria
+935,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,"otros derechos reales, salvo la herencia"
+936,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,cuota proindiviso de cosa singular
+937,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,"propiedad plena, nuda, absoluta o fiduciaria"
+938,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,acción del poseedor regular que perdió la cosa
+939,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,contra el actual poseedor
+940,sin_regla,,el mero tenedor declara a nombre de quién tiene la cosa; deber de informar
+941,sin_regla,,el que finge ser poseedor indemniza el engaño; el perjuicio se prueba
+942,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,lo que debe el que enajenó la cosa
+943,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,prestaciones a prorrata entre los herederos del poseedor
+944,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,contra el que dejó de poseer por su culpa
+945,sin_regla,,secuestro o seguridad si hay motivo de temer que el mueble se pierda; el temor lo aprecia el juez
+946,sin_regla,,el poseedor del inmueble sigue gozándolo hasta la sentencia firme; las providencias contra el deterioro quedan al juez
+947,sin_regla,,permite embargar en manos del tercero lo que aún deba al poseedor que enajenó
+948,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,quién soporta los gastos del secuestro
+949,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,qué se comprende en la restitución
+950,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,deterioros según la buena o mala fe
+951,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,"frutos según la fe y la citación, menos los gastos ordinarios"
+952,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,expensas necesarias reducidas a su valor al restituir
+953,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,mejoras útiles: el reivindicador elige entre dos valores
+954,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,el de mala fe solo se lleva los materiales
+955,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,mejoras voluptuarias no se pagan
+956,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,cuándo la separación causa detrimento
+957,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,la fe se mira al percibir el fruto o hacer la mejora
+958,formalizado,LeyesEcuador/CodigoCivil/CivilReivindicacion.lean,retención mientras haya saldo por expensas y mejoras
+959,sin_regla,,aplica las reglas de la reivindicación al que retiene la cosa a nombre ajeno sin derecho
+960,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,solo bienes raíces y derechos reales en ellos
+961,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,sin acción sobre lo que no se gana por prescripción
+962,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,un año completo de posesión tranquila
+963,sin_regla,,el heredero tiene y soporta las acciones posesorias de su antecesor
+964,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,prescriben en un año; desde cuándo se cuenta
+965,sin_regla,,"qué puede pedir el poseedor: que no se le turbe, indemnización y seguridad"
+966,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,cuándo la sentencia contra el usufructuario obliga al propietario
+967,sin_regla,,"en el juicio posesorio no se mira el dominio; los títulos solo sirven si se prueban sumariamente, lo que aprecia el juez"
+968,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,inscripción de un año cierra la prueba en contrario
+969,sin_regla,,la posesión del suelo se prueba con hechos a que solo el dominio da derecho; la lista es de ejemplos
+970,sin_regla,,el privado injustamente de la posesión pide restitución y perjuicios
+971,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,indemnizan in sólidum el usurpador y el tercero de mala fe
+972,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,"despojo violento: seis meses, sin probar posesión"
+973,sin_regla,,los actos de violencia tienen además pena; la fija la ley penal
+974,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,qué obra nueva se puede denunciar y cuál no
+975,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,"obras contra la servidumbre, apoyadas en lo ajeno o voladizas"
+976,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,"derribar, reparar o dar caución por un edificio en ruina"
+977,sin_regla,,"quien repara el edificio ajeno conserva su forma y dimensiones, salvo lo que exija el peligro"
+978,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,"indemnización por la caída, solo tras la citación"
+979,sin_regla,,extiende las reglas del edificio en ruina a otras construcciones y a árboles mal arraigados
+980,sin_regla,,"se deshacen las obras que tuercen el curso de las aguas y se resarce el perjuicio, por orden de la autoridad"
+981,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,obra ya hecha: hasta que gane servidumbre; nunca si corrompe el aire
+982,sin_regla,,"no responde de los daños quien ataja aguas que no debe recibir, si no tuvo intención; la intención se prueba"
+983,sin_regla,,los usuarios del agua pueden remover el estorbo si el dueño de la heredad no lo hace
+984,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,el doble del perjuicio en caso de reincidencia
+985,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,"árboles a quince decímetros, flores a cinco, máximo cinco metros"
+986,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,ramas: exigir el corte; raíces: cortarlas uno mismo
+987,sin_regla,,"los frutos de las ramas tendidas son del dueño del árbol, que entra con permiso en horas oportunas; la oportunidad no tiene medida"
+988,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,indemnización por igual ante el vecino y a prorrata entre dueños
+989,sin_regla,,estas acciones no caben contra una servidumbre legítimamente constituida
+990,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,recompensa de la décima a la tercera parte y mitad de la multa
+991,sin_regla,,la acción municipal o popular no quita la del interesado directo
+992,formalizado,LeyesEcuador/CodigoCivil/CivilAccionesPosesorias.lean,un año para el daño y la obra nueva; sin plazo mientras haya temor
+993,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,título universal o singular según lo asignado
+994,sin_regla,,"nombres: sucesión testamentaria e intestada, que pueden concurrir; el concurso se calcula en el Art. 1034"
+995,sin_regla,,define asignación por causa de muerte y asignatario
+996,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,heredero o legatario según el título
+997,sin_regla,,"la sucesión se abre al morir, en el último domicilio, y sigue la ley de ese lugar; norma de competencia"
+998,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,"día de la delación, pura o condicional"
+999,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,transmisión del derecho de aceptar o repudiar
+1000,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,comurientes: ninguno hereda al otro
+1001,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,deducciones y acervo líquido
+1002,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,"pensión a prorrata de las cuotas, que no aumenta"
+1003,sin_regla,,el impuesto a la renta de la herencia lo soporta cada beneficiario; la tarifa está en la LRTI
+1004,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,capaz y digno salvo declaración en contrario
+1005,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,existir al abrirse la sucesión; quince años para el que se espera
+1006,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,"establecimientos sin personería, salvo fundación aprobada"
+1007,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,"confesor de la última enfermedad: dos años, tercer grado, porción de ley"
+1008,sin_regla,,nula la disposición a favor de un incapaz aunque se disfrace de contrato o use otra persona; descubrir el disfraz es cuestión de prueba
+1009,sin_regla,,el incapaz adquiere solo cuando prescriben las acciones en su contra; no fija el plazo
+1010,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,cinco causas de indignidad; cuarto grado; sentencia ejecutoriada
+1011,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,no denunciar el homicidio; parientes exceptuados
+1012,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,no pedir guardador durante un año entero
+1013,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,excusarse de la guarda o del albaceazgo
+1014,formalizado,LeyesEcuador/CodigoCivil/CivilAperturaSucesion.lean,prometer pasar bienes a un incapaz
 1015,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,el testamento posterior al hecho impide alegar la indignidad
 1016,formalizado,LeyesEcuador/CodigoCivil/CivilSucesionReglas.lean,la indignidad exige sentencia y obliga a restituir
 1017,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
@@ -2308,89 +2308,89 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 2306,sin_regla,,derecho del comprador de la cosa empeñada
 2307,sin_regla,,indivisibilidad de la prenda
 2308,sin_regla,,extinción del derecho de prenda
-2309,pendiente,,
-2310,pendiente,,
-2311,pendiente,,
-2312,pendiente,,
-2313,pendiente,,
-2314,pendiente,,
-2315,pendiente,,
-2316,pendiente,,
-2317,pendiente,,
-2318,pendiente,,
-2319,pendiente,,
-2320,pendiente,,
-2321,pendiente,,
-2322,pendiente,,
-2323,pendiente,,
-2324,pendiente,,
-2325,pendiente,,
-2326,pendiente,,
-2327,pendiente,,
-2328,pendiente,,
-2329,pendiente,,
-2330,pendiente,,
-2331,pendiente,,
-2332,pendiente,,
-2333,pendiente,,
-2334,pendiente,,
-2335,pendiente,,
-2336,pendiente,,
-2337,pendiente,,
-2338,pendiente,,
-2339,pendiente,,
-2340,pendiente,,
-2341,pendiente,,
-2342,pendiente,,
-2343,pendiente,,
-2344,pendiente,,
-2345,pendiente,,
-2346,pendiente,,
-2347,pendiente,,
-2348,pendiente,,
-2349,pendiente,,
-2350,pendiente,,
-2351,pendiente,,
-2352,pendiente,,
-2353,pendiente,,
-2354,pendiente,,
-2355,pendiente,,
-2356,pendiente,,
-2357,pendiente,,
-2358,pendiente,,
-2359,pendiente,,
-2360,pendiente,,
-2361,pendiente,,
-2362,pendiente,,
-2363,pendiente,,
-2364,pendiente,,
-2365,pendiente,,
-2366,pendiente,,
-2367,pendiente,,
-2368,pendiente,,
-2369,pendiente,,
-2370,pendiente,,
-2371,pendiente,,
-2372,pendiente,,
-2373,pendiente,,
-2374,pendiente,,
-2375,pendiente,,
-2376,pendiente,,
-2377,pendiente,,
-2378,pendiente,,
-2379,pendiente,,
-2380,pendiente,,
-2381,pendiente,,
-2382,pendiente,,
-2383,pendiente,,
-2384,pendiente,,
-2385,pendiente,,
-2386,pendiente,,
-2387,pendiente,,
-2388,pendiente,,
-2389,pendiente,,
-2390,pendiente,,
-2391,pendiente,,
+2309,sin_regla,,define la hipoteca como prenda sobre inmuebles que siguen en poder del deudor
+2310,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,cada finca responde de toda la deuda
+2311,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,escritura pública o mandato de la ley
+2312,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,sin inscripción no vale; la fecha es la de inscripción
+2313,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,contrato extranjero inscrito en el cantón de los bienes
+2314,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,"validada la nulidad relativa, conserva la fecha de inscripción"
+2315,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,"condición o día: retrasa el valor, no la fecha"
+2316,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,capacidad de enajenar; deuda ajena sin acción personal
+2317,sin_regla,,el dueño puede enajenar o volver a hipotecar la finca aunque haya pactado lo contrario
+2318,sin_regla,,quien tiene un derecho limitado o rescindible hipoteca con esos mismos límites; dependen de cada derecho
+2319,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,hipoteca de la cuota tras la división
+2320,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,"solo raíces en propiedad o usufructo, o naves"
+2321,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,bienes futuros: se inscribe a medida que se adquieren
+2322,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,muebles por accesión mientras no sean de terceros
+2323,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,alcanza los aumentos y mejoras
+2324,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,alcanza arriendos devengados e indemnización del seguro
+2325,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,no alcanza frutos percibidos ni minerales separados
+2326,sin_regla,,da al hipotecario los derechos del acreedor prendario sobre la prenda
+2327,sin_regla,,"la acción personal corre aparte de la hipotecaria y no hereda su preferencia, salvo los casos que exceptúe la ley"
+2328,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,recobrar la finca abandonada: obligación más gastos
+2329,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,"finca insuficiente: mejorar, sustituir o pagar ya"
+2330,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,"persecución, salvo subasta judicial con notificación personal"
+2331,sin_regla,,el tercer poseedor no puede exigir que se persiga primero al deudor; si paga se subroga y si pierde la finca se le indemniza
+2332,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,garante de deuda ajena: obligado en persona solo si se pactó
+2333,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,hasta el duplo de la obligación principal
+2334,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,contenido de la inscripción
+2335,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,omisiones que no anulan la inscripción
+2336,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,causas de extinción de la hipoteca
+2337,sin_regla,,define la anticresis como entrega de una finca para pagarse con sus frutos
+2338,sin_regla,,la finca en anticresis puede ser del deudor o de un tercero que consienta
+2339,sin_regla,,la anticresis se perfecciona al entregar el inmueble
+2340,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,cede ante derechos y arriendos anteriores
+2341,sin_regla,,hipoteca y anticresis pueden recaer sobre el mismo inmueble y a favor del mismo acreedor
+2342,sin_regla,,el acreedor anticrético tiene los derechos y deberes de conservación del arrendatario
+2343,sin_regla,,el acreedor anticrético no se queda con la finca por falta de pago ni tiene preferencia propia; el pacto contrario es nulo
+2344,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,frutos primero a los intereses
+2345,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,exceso sobre el interés máximo legal va al capital
+2346,formalizado,LeyesEcuador/CodigoCivil/CivilHipoteca.lean,el deudor recobra la finca solo con la deuda en cero
+2347,sin_regla,,la anticresis judicial o prenda pretoria se rige por la ley procesal
+2348,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,renunciar a lo que no se disputa no es transigir
+2349,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,transige quien puede disponer
+2350,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,mandatario: poder especial que especifique los bienes
+2351,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,cabe sobre la acción civil del delito
+2352,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,nunca sobre el estado civil
+2353,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,alimentos futuros: aprobación judicial
+2354,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,sin valor sobre derechos ajenos o inexistentes
+2355,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,"nula por títulos falsos, dolo o violencia"
+2356,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,"nula por título nulo, salvo que se tratara de ello"
+2357,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,nula si el litigio ya terminó y alguien lo ignoraba
+2358,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,error en la persona: rescindible
+2359,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,error en el objeto: nula
+2360,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,error de cálculo: se rectifica
+2361,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,"títulos descubiertos después, según el alcance y el dolo"
+2362,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,"cosa juzgada, salvo nulidad o rescisión"
+2363,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,"no alcanza a los demás interesados, salvo novación solidaria"
+2364,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,la renuncia general se limita al objeto
+2365,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,pena y cumplimiento a la vez
+2366,formalizado,LeyesEcuador/CodigoCivil/CivilTransaccion.lean,el derecho adquirido después no se pierde
+2367,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,todos los bienes salvo los no embargables
+2368,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,"especies ajenas, usufructo legal, uso y habitación quedan fuera"
+2369,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,nulos los actos posteriores a la cesión o al concurso
+2370,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,"rescisión de actos anteriores: mala fe, perjuicio y un año"
+2371,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,"pago íntegro o a prorrata, con intereses y costos"
+2372,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,solo privilegio e hipoteca dan preferencia
+2373,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,"privilegio en la primera, segunda y cuarta clase"
+2374,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,nueve números de la primera clase; topes de seis y tres meses
+2375,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,orden por número y prorrata dentro de cada uno
+2376,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,"hotelero, transportista y acreedor prendario"
+2377,sin_regla,,"manda la preferencia de créditos comerciales, mineros y otros especiales a sus propias leyes"
+2378,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,la segunda clase cede solo ante el déficit de la primera
+2379,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,hipotecas por fecha y orden de inscripción
+2380,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,déficit de la primera clase entre las fincas; excepción laboral
+2381,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,los hipotecarios restituyen a la masa lo que sobra
+2382,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,hijos de familia y pupilos en la cuarta clase
+2383,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,fecha de la causa: nacimiento o discernimiento
+2384,sin_regla,,sobre qué bienes del hijo o pupilo recae la cuarta clase y con qué documentos se prueba; la fuerza de cada documento la aprecia el juez
+2385,sin_regla,,la confesión del padre o guardador fallido no basta como prueba contra los acreedores
+2386,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,la cuarta clase cobra después de las tres primeras
+2387,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,bienes del heredero afectados según los beneficios
+2388,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,preferencias frente a los créditos públicos
+2389,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,quinta clase a prorrata y sin mirar la fecha
+2390,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,el déficit de los preferentes pasa a la quinta clase
+2391,formalizado,LeyesEcuador/CodigoCivil/CivilPrelacion.lean,los intereses siguen la preferencia del capital
 2392,sin_regla,,define la prescripción como modo de adquirir y de extinguir acciones; los plazos están en los Arts. 2408 a 2415
 2393,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,"la prescripción se alega, no se declara de oficio"
 2394,formalizado,LeyesEcuador/CodigoCivil/CivilPrescripcionReglas.lean,se renuncia solo después de cumplida
