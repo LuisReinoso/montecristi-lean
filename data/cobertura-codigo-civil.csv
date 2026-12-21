@@ -139,88 +139,88 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 137,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 138,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 139,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-140,pendiente,,
-141,pendiente,,
-142,pendiente,,
-143,pendiente,,
-144,pendiente,,
-145,pendiente,,
-146,pendiente,,
-147,pendiente,,
-148,pendiente,,
+140,sin_regla,,administración ordinaria por acuerdo y autorización al otro cónyuge; sin cifra
+141,sin_regla,,cada cónyuge dispone de lo suyo sin autorización del otro
+142,sin_regla,,la autorización puede ser general o especial
+143,sin_regla,,el administrador revoca la autorización sin efecto retroactivo
+144,sin_regla,,ratificación expresa o tácita de los actos no autorizados
+145,sin_regla,,el juez suple la autorización negada sin justo motivo o impedida
+146,sin_regla,,el juez suple el consentimiento del cónyuge en interdicción
+147,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+148,sin_regla,,solo los cónyuges o sus herederos alegan la nulidad por falta de autorización
 149,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-150,pendiente,,
-151,pendiente,,
-152,pendiente,,
-153,pendiente,,
+150,sin_regla,,define las capitulaciones matrimoniales
+151,sin_regla,,forma e inscripción de las capitulaciones
+152,sin_regla,,contenido posible de las capitulaciones
+153,sin_regla,,"a falta de pacto, el matrimonio contrae sociedad conyugal"
 154,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-155,pendiente,,
-156,pendiente,,
-157,pendiente,,
-158,pendiente,,
-159,pendiente,,
-160,pendiente,,
-161,pendiente,,
-162,pendiente,,
-163,pendiente,,
-164,pendiente,,
-165,pendiente,,
-166,pendiente,,
-167,pendiente,,
-168,pendiente,,
-169,pendiente,,
-170,pendiente,,
-171,pendiente,,
-172,pendiente,,
-173,pendiente,,
-174,pendiente,,
-175,pendiente,,
-176,pendiente,,
-177,pendiente,,
-178,pendiente,,
-179,pendiente,,
-180,pendiente,,
-181,pendiente,,
-182,pendiente,,
-183,pendiente,,
-184,pendiente,,
-185,pendiente,,
-186,pendiente,,
-187,pendiente,,
-188,pendiente,,
-189,pendiente,,
-190,pendiente,,
-191,pendiente,,
-192,pendiente,,
-193,pendiente,,
-194,pendiente,,
-195,pendiente,,
-196,pendiente,,
-197,pendiente,,
-198,pendiente,,
-199,pendiente,,
-200,pendiente,,
-201,pendiente,,
-202,pendiente,,
-203,pendiente,,
-204,pendiente,,
-205,pendiente,,
-206,pendiente,,
-207,pendiente,,
-208,pendiente,,
-209,pendiente,,
-210,pendiente,,
-211,pendiente,,
-212,pendiente,,
-213,pendiente,,
-214,pendiente,,
-215,pendiente,,
-216,pendiente,,
-217,pendiente,,
-218,pendiente,,
-219,pendiente,,
-220,pendiente,,
-221,pendiente,,
+155,sin_regla,,las capitulaciones pueden modificarse de común acuerdo
+156,sin_regla,,las alteraciones de las capitulaciones no valen contra terceros sin anotación
+157,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+158,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+159,sin_regla,,"bienes que no entran al haber social: subrogados, comprados con valores propios y aumentos"
+160,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+161,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+162,sin_regla,,el usufructo de las minas denunciadas entra al haber social
+163,sin_regla,,reparto del tesoro entre el cónyuge que lo halla y el dueño del terreno; remite a otra regla
+164,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+165,sin_regla,,requisitos de la subrogación de inmuebles y valores
+166,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+167,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+168,sin_regla,,bienes que debieron adquirirse durante la sociedad se reputan sociales
+169,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+170,sin_regla,,presunción de que los bienes existentes al disolverse son sociales; prueba
+171,sin_regla,,cargas que paga la sociedad; moderación judicial de los alimentos
+172,sin_regla,,la sociedad debe el precio de la cosa propia vendida salvo inversión personal
+173,sin_regla,,el cónyuge debe a la sociedad las donaciones de bienes sociales salvo las de poca monta
+174,sin_regla,,legado de una especie social y su persecución en la sucesión
+175,sin_regla,,imputación de las expensas de educación de los descendientes comunes
+176,sin_regla,,presunción de que la sociedad pagó las expensas de adquisición; recompensas
+177,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+178,sin_regla,,recompensa por erogaciones gratuitas y cuantiosas a terceros
+179,sin_regla,,recompensa por perjuicios dolosos y por multas pagadas por la sociedad
+180,sin_regla,,administra el cónyuge que consta en el acta o las capitulaciones
+181,sin_regla,,"autorización expresa del otro cónyuge para disponer de inmuebles, vehículos y acciones"
+182,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+183,sin_regla,,la renuncia a gananciales no da los frutos de los bienes propios
+184,sin_regla,,acciones del cónyuge contra enajenaciones sin requisitos
+185,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+186,sin_regla,,el administrador extraordinario actúa solo
+187,sin_regla,,los actos del administrador extraordinario obligan a la sociedad y subsidiariamente al beneficiado
+188,sin_regla,,terminada la causa se restablece la administración ordinaria
+189,sin_regla,,causas de disolución de la sociedad conyugal
+190,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+191,sin_regla,,inventario y tasación al disolverse; remite a la sucesión por causa de muerte
+192,sin_regla,,valor del inventario no solemne; inventario solemne con incapaces
+193,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+194,sin_regla,,acumulación imaginaria de las recompensas al haber social
+195,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+196,sin_regla,,pérdidas y aumentos de las especies que se restituyen
+197,sin_regla,,a quién pertenecen los frutos posteriores a la disolución
+198,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+199,sin_regla,,las asignaciones testamentarias al cónyuge no se imputan a sus gananciales salvo orden
+200,sin_regla,,la división se rige por la partición de bienes hereditarios
+201,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+202,sin_regla,,los herederos de cada cónyuge tienen sus mismos derechos
+203,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+204,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+205,sin_regla,,efecto de la renuncia: se confunden los derechos de la sociedad y del otro cónyuge
+206,sin_regla,,el que renuncia conserva las recompensas
+207,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+208,sin_regla,,define las donaciones por causa de matrimonio
+209,sin_regla,,promesas por causa de matrimonio; escritura pública o confesión
+210,formalizado,LeyesEcuador/CodigoCivil/CivilSociedadConyugal.lean,
+211,sin_regla,,las donaciones por causa de matrimonio admiten modalidades y llevan la condición de celebrarse
+212,sin_regla,,revocación de donaciones al cónyuge de mala fe en la nulidad
+213,sin_regla,,no se presume la condición resolutoria de faltar sin sucesión
+214,sin_regla,,revocación de donaciones si el matrimonio se disuelve antes de consumarse
+215,sin_regla,,bienes donados o heredados con exclusión de la administración del otro cónyuge
+216,sin_regla,,separación parcial pactada en capitulaciones
+217,sin_regla,,cualquier cónyuge puede pedir en todo tiempo la disolución de la sociedad
+218,sin_regla,,contratos permitidos entre cónyuges
+219,sin_regla,,acuerdos sobre haberes de la mujer frente a terceros; remite a la prelación de créditos
+220,sin_regla,,contribución a las necesidades de la familia en proporción de las facultades; el juez la regla
+221,sin_regla,,efectos y terminación de la separación conyugal judicial
 222,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
 223,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
 224,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
@@ -241,289 +241,289 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 239,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 240,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 241,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-242,pendiente,,
-243,pendiente,,
-244,pendiente,,
-245,pendiente,,
-246,pendiente,,
-247,pendiente,,
-248,pendiente,,
-249,pendiente,,
-250,pendiente,,
+242,sin_regla,,presunción de paternidad durante el juicio e indemnización a cargo de la madre
+243,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+244,sin_regla,,asignación para la subsistencia de la madre del póstumo
+245,sin_regla,,el juez decide por ADN a qué matrimonio pertenece el hijo
+246,sin_regla,,presunción de paternidad del nacido en matrimonio; impugnación por ADN
+247,sin_regla,,reconocimiento de hijos nacidos fuera de matrimonio y del que está por nacer
+248,sin_regla,,el reconocimiento es libre e irrevocable
+249,sin_regla,,formas del reconocimiento; impugnación en cualquier tiempo por el hijo
+250,sin_regla,,quiénes impugnan el reconocimiento
 251,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-252,pendiente,,
+252,sin_regla,,acción para que el juez declare la filiación
 253,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 254,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-255,pendiente,,
+255,sin_regla,,titulares de la acción de investigación; imprescriptible
 256,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 257,derogado,,"Declarado inconstitucional y derogado por la ley del R.O.-S. 526, 19-VI-2015"
-258,pendiente,,
-259,pendiente,,
+258,sin_regla,,examen de ADN y presunción por negativa del demandado
+259,sin_regla,,investigación de la maternidad y representación del hijo incapaz
 260,derogado,,"Declarado inconstitucional y derogado por la ley del R.O.-S. 526, 19-VI-2015"
 261,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 262,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 263,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 264,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-265,pendiente,,
-266,pendiente,,
-267,pendiente,,
-268,pendiente,,
-269,pendiente,,
-270,pendiente,,
-271,pendiente,,
-272,pendiente,,
-273,pendiente,,
-274,pendiente,,
-275,pendiente,,
-276,pendiente,,
-277,pendiente,,
-278,pendiente,,
-279,pendiente,,
-280,pendiente,,
-281,pendiente,,
-282,pendiente,,
-283,pendiente,,
-284,pendiente,,
-285,pendiente,,
-286,pendiente,,
-287,pendiente,,
-288,pendiente,,
-289,pendiente,,
-290,pendiente,,
-291,pendiente,,
-292,pendiente,,
-293,pendiente,,
-294,pendiente,,
-295,pendiente,,
-296,pendiente,,
-297,pendiente,,
-298,pendiente,,
-299,pendiente,,
-300,pendiente,,
-301,pendiente,,
-302,pendiente,,
-303,pendiente,,
-304,pendiente,,
-305,pendiente,,
-306,pendiente,,
-307,pendiente,,
-308,pendiente,,
-309,pendiente,,
-310,pendiente,,
-311,pendiente,,
-312,pendiente,,
-313,pendiente,,
-314,pendiente,,
-315,pendiente,,
-316,pendiente,,
-317,pendiente,,
-318,pendiente,,
-319,pendiente,,
-320,pendiente,,
-321,pendiente,,
-322,pendiente,,
-323,pendiente,,
-324,pendiente,,
-325,pendiente,,
-326,pendiente,,
-327,pendiente,,
-328,pendiente,,
-329,pendiente,,
-330,pendiente,,
-331,pendiente,,
-332,pendiente,,
-333,pendiente,,
-334,pendiente,,
-335,pendiente,,
-336,pendiente,,
-337,pendiente,,
-338,pendiente,,
-339,pendiente,,
-340,pendiente,,
-341,pendiente,,
-342,pendiente,,
-343,pendiente,,
-344,pendiente,,
-345,pendiente,,
-346,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
-350,pendiente,,
-351,pendiente,,
-352,pendiente,,
-353,pendiente,,
-354,pendiente,,
-355,pendiente,,
-356,pendiente,,
-357,pendiente,,
-358,pendiente,,
-359,pendiente,,
-360,pendiente,,
-361,pendiente,,
-362,pendiente,,
-363,pendiente,,
-364,pendiente,,
-365,pendiente,,
-366,pendiente,,
-367,pendiente,,
-368,pendiente,,
-369,pendiente,,
-370,pendiente,,
-371,pendiente,,
-372,pendiente,,
-373,pendiente,,
-374,pendiente,,
-375,pendiente,,
-376,pendiente,,
-377,pendiente,,
-378,pendiente,,
-379,pendiente,,
-380,pendiente,,
-381,pendiente,,
-382,pendiente,,
-383,pendiente,,
-384,pendiente,,
-385,pendiente,,
-386,pendiente,,
-387,pendiente,,
-388,pendiente,,
-389,pendiente,,
-390,pendiente,,
-391,pendiente,,
-392,pendiente,,
-393,pendiente,,
-394,pendiente,,
-395,pendiente,,
-396,pendiente,,
-397,pendiente,,
-398,pendiente,,
-399,pendiente,,
-400,pendiente,,
-401,pendiente,,
-402,pendiente,,
-403,pendiente,,
-404,pendiente,,
-405,pendiente,,
-406,pendiente,,
-407,pendiente,,
-408,pendiente,,
-409,pendiente,,
-410,pendiente,,
-411,pendiente,,
-412,pendiente,,
-413,pendiente,,
-414,pendiente,,
-415,pendiente,,
-416,pendiente,,
-417,pendiente,,
-418,pendiente,,
-419,pendiente,,
-420,pendiente,,
-421,pendiente,,
-422,pendiente,,
-423,pendiente,,
-424,pendiente,,
-425,pendiente,,
-426,pendiente,,
-427,pendiente,,
-428,pendiente,,
-429,pendiente,,
-430,pendiente,,
-431,pendiente,,
-432,pendiente,,
-433,pendiente,,
-434,pendiente,,
-435,pendiente,,
-436,pendiente,,
-437,pendiente,,
-438,pendiente,,
-439,pendiente,,
-440,pendiente,,
-441,pendiente,,
-442,pendiente,,
-443,pendiente,,
-444,pendiente,,
-445,pendiente,,
-446,pendiente,,
-447,pendiente,,
-448,pendiente,,
-449,pendiente,,
-450,pendiente,,
-451,pendiente,,
-452,pendiente,,
-453,pendiente,,
-454,pendiente,,
-455,pendiente,,
-456,pendiente,,
-457,pendiente,,
-458,pendiente,,
-459,pendiente,,
-460,pendiente,,
-461,pendiente,,
+265,sin_regla,,deber de respeto y obediencia a los padres
+266,sin_regla,,deber del hijo de cuidar a los padres
+267,sin_regla,,socorro a los demás ascendientes
+268,sin_regla,,cuidado personal de los hijos a cargo de los padres
+269,sin_regla,,el juez confía el cuidado a otra persona; preferencia de consanguíneos
+270,sin_regla,,cuidado de los hijos durante el divorcio
+271,sin_regla,,procedimiento breve oyendo a los parientes
+272,sin_regla,,régimen de visitas que fija el juez
+273,sin_regla,,gastos de crianza a cargo de la sociedad conyugal o de ambos padres
+274,sin_regla,,gastos a cargo del padre sobreviviente
+275,sin_regla,,revocación o modificación de las resoluciones del juez
+276,sin_regla,,obligación alimentaria de los abuelos; contribución que regla el juez
+277,sin_regla,,suministraciones a un hijo menor ausente
+278,sin_regla,,dirección de la educación; no se obliga a casarse
+279,sin_regla,,pérdida de las atribuciones por mala conducta
+280,sin_regla,,privación de derechos sobre el hijo abandonado
+281,sin_regla,,privación de derechos por separación del hijo
+282,sin_regla,,devolución judicial del hijo criado por otro y costas
+283,sin_regla,,define la patria potestad e hijos de familia
+284,sin_regla,,la patria potestad no alcanza los actos del cargo público del hijo
+285,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+286,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+287,sin_regla,,los padres usufructuarios no dan caución
+288,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+289,sin_regla,,administración de los bienes del hijo y exclusiones
+290,sin_regla,,condición de no administrar y de no usufructuar
+291,sin_regla,,descripción de bienes en lugar de inventario solemne
+292,sin_regla,,responsabilidad del padre administrador hasta culpa leve
+293,sin_regla,,pérdida de la administración por dolo o negligencia
+294,sin_regla,,curador para los bienes que no administran los padres
+295,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+296,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+297,sin_regla,,autorización judicial para enajenar raíces del hijo
+298,sin_regla,,"donación, arriendo y herencias del hijo con las limitaciones de los tutores"
+299,sin_regla,,venia para demandar a los padres
+300,sin_regla,,representación del hijo como actor
+301,sin_regla,,representación del hijo demandado
+302,sin_regla,,proceso penal contra el hijo
+303,sin_regla,,pérdida o suspensión de la patria potestad remite al Código de la Niñez
+304,sin_regla,,suspensión judicial oyendo a los parientes
+305,sin_regla,,reemplazo del padre cuya patria potestad terminó
+306,sin_regla,,pérdida de la patria potestad por vida disoluta
+307,sin_regla,,patria potestad en el divorcio o separación
+308,sin_regla,,la emancipación termina la patria potestad; clases
+309,sin_regla,,emancipación voluntaria ante notario
+310,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+311,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+312,sin_regla,,donación bajo condición de emancipación
+313,sin_regla,,irrevocabilidad de la emancipación y excepciones
+314,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+315,sin_regla,,apellidos del adoptado
+316,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+317,sin_regla,,el guardador adopta solo con cuentas aprobadas y pagadas
+318,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+319,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+320,sin_regla,,nadie es adoptado por dos personas salvo los cónyuges
+321,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+322,sin_regla,,competencia del juez de la niñez
+323,sin_regla,,inscripción del fallo de adopción
+324,sin_regla,,efectos desde la inscripción
+325,sin_regla,,el adoptado conserva su familia; pasa la patria potestad
+326,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+327,sin_regla,,la adopción no confiere ciertos derechos hereditarios
+328,sin_regla,,suspensión de la patria potestad del adoptante
+329,sin_regla,,revocación por causas graves de desheredamiento
+330,sin_regla,,la adopción no admite modalidades; terminación
+331,sin_regla,,define el estado civil
+332,sin_regla,,prueba del estado civil con actas del Registro Civil
+333,sin_regla,,prueba de la edad y la muerte por partidas
+334,sin_regla,,presunción de autenticidad de las partidas
+335,sin_regla,,impugnación por falta de identidad personal
+336,sin_regla,,"las partidas prueban la declaración, no su veracidad"
+337,sin_regla,,prueba supletoria del estado civil
+338,sin_regla,,define la posesión notoria del estado de matrimonio
+339,sin_regla,,define la posesión notoria del estado de hijo
+340,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+341,sin_regla,,prueba de la posesión notoria por testimonios fidedignos
+342,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+343,sin_regla,,el fallo sobre la calidad de hijo vale respecto de todos
+344,sin_regla,,requisitos para que el fallo valga respecto de todos
+345,sin_regla,,define el legítimo contradictor
+346,sin_regla,,los herederos representan al contradictor fallecido
+347,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+348,sin_regla,,no se opone prescripción ni sentencia ajena al verdadero padre o hijo
+349,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+350,sin_regla,,las reglas generales de alimentos ceden ante las especiales
+351,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+352,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+353,sin_regla,,los incapaces pueden recibir alimentos
+354,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+355,sin_regla,,alimentos provisionales y restitución
+356,sin_regla,,solidaridad por dolo para obtener alimentos
+357,sin_regla,,la tasación considera las facultades del deudor
+358,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+359,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+360,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+361,sin_regla,,el juez regla la forma y cuantía; capital consignado
+362,sin_regla,,el derecho de alimentos es intransmisible e irrenunciable
+363,sin_regla,,no se compensa lo que el alimentario debe
+364,sin_regla,,"pensiones atrasadas renunciables, compensables y transmisibles"
+365,sin_regla,,asignaciones alimenticias voluntarias siguen la voluntad del donante
+366,sin_regla,,imputación de asignaciones alimenticias a la libre disposición
+367,sin_regla,,define tutelas y curadurías
+368,sin_regla,,remite a los títulos especiales
+369,sin_regla,,la tutela se extiende a bienes y personas
+370,formalizado,LeyesEcuador/CodigoCivil/CivilAlimentos.lean,
+371,sin_regla,,los interdictos están sujetos a curaduría general
+372,sin_regla,,define los curadores de bienes
+373,sin_regla,,define los curadores adjuntos
+374,sin_regla,,define el curador especial
+375,sin_regla,,define pupilos
+376,sin_regla,,varios pupilos bajo una guarda si hay indivisión de patrimonios
+377,sin_regla,,"no hay guardador para quien está bajo patria potestad, salvo suspensión"
+378,sin_regla,,"no se da segundo guardador, solo curador adjunto"
+379,sin_regla,,"curador agregado por complicación de los negocios, a juicio del juez"
+380,sin_regla,,administrador designado por el donante o testador
+381,sin_regla,,"clasifica las guardas en testamentarias, legítimas y dativas"
+382,sin_regla,,padres dan tutor por testamento a hijos fuera de patria potestad
+383,sin_regla,,curador testamentario para menores o interdictos
+384,sin_regla,,curador testamentario del hijo que está por nacer
+385,sin_regla,,padre o madre privados de patria potestad no nombran guardador
+386,sin_regla,,guarda nombrada por quien dona o deja bienes no legitimarios
+387,sin_regla,,varios guardadores testamentarios simultáneos
+388,sin_regla,,reparto de pupilos entre varios guardadores testamentarios
+389,sin_regla,,el juez reparte funciones si el testador no lo hizo
+390,sin_regla,,sustitución o sucesión de guardadores testamentarios
+391,sin_regla,,guardas testamentarias admiten condición y plazo
+392,sin_regla,,cuándo tiene lugar la guarda legítima
+393,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+394,sin_regla,,reemplazo del guardador legítimo por otro de la misma especie
+395,sin_regla,,la guarda dativa es supletoria
+396,sin_regla,,guardador interino durante el retardo o impedimento
+397,sin_regla,,el juez oye a los parientes para elegir guardador dativo
+398,sin_regla,,define el discernimiento; excepción del curador ad litem
+399,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+400,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+401,sin_regla,,hipoteca o prenda en lugar de fianza
+402,sin_regla,,nulidad de actos anteriores al discernimiento y su convalidación
+403,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+404,sin_regla,,el testador no exime del inventario
+405,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+406,sin_regla,,forma del inventario según el procedimiento civil
+407,sin_regla,,contenido del inventario
+408,sin_regla,,inventario adicional de bienes nuevos
+409,sin_regla,,el inventario incluye cosas ajenas halladas entre las propias
+410,sin_regla,,la aserción del inventario no prueba dominio
+411,sin_regla,,el error en el inventario no excusa salvo prueba
+412,sin_regla,,no se oye al guardador que inventarió a sabiendas cosas no recibidas
+413,sin_regla,,lo oscuro del inventario se interpreta a favor del pupilo
+414,sin_regla,,el sucesor recibe por el inventario anterior
+415,sin_regla,,el guardador representa al pupilo
+416,sin_regla,,deber de conservación; responde hasta la culpa leve
+417,sin_regla,,el consultor testamentario no exime de responsabilidad
+418,sin_regla,,enajenar raíces del pupilo requiere decisión judicial
+419,sin_regla,,venta en pública subasta
+420,sin_regla,,excepciones a la autorización del Art. 418
+421,sin_regla,,división de bienes del pupilo requiere orden judicial
+422,sin_regla,,repudiar herencia requiere permiso; aceptar con beneficio de inventario
+423,sin_regla,,donaciones o legados con gravamen requieren tasación
+424,sin_regla,,aprobación judicial de la partición
+425,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+426,sin_regla,,destino del dinero para comprar raíces
+427,sin_regla,,prohíbe donar raíces del pupilo; muebles solo por causa grave
+428,sin_regla,,la remisión gratuita sigue las reglas de la donación
+429,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+430,sin_regla,,el pago al guardador libera al deudor
+431,sin_regla,,"prestar el dinero ocioso al interés corriente de plaza, sin tasa fija"
+432,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+433,sin_regla,,deber de cobrar las deudas del pupilo
+434,sin_regla,,deber de interrumpir prescripciones
+435,sin_regla,,reembolso de anticipaciones con autorización
+436,sin_regla,,expresar la representación en la escritura
+437,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+438,sin_regla,,varios guardadores actúan de consuno; el juez dirime
+439,sin_regla,,abono de gastos del cargo
+440,sin_regla,,deber de rendir cuenta; no se puede exonerar
+441,sin_regla,,el juez puede pedir cuentas durante el cargo
+442,sin_regla,,entrega de bienes al expirar el cargo
+443,sin_regla,,cuenta única o por administración separada
+444,sin_regla,,responsabilidad solidaria y subsidiaria de los guardadores
+445,sin_regla,,sin responsabilidad subsidiaria entre cantones distintos
+446,sin_regla,,solidaridad si la división fue por acuerdo privado
+447,sin_regla,,discusión y aprobación judicial de la cuenta
+448,sin_regla,,juramento in litem del pupilo sobre el perjuicio
+449,sin_regla,,intereses corrientes del saldo desde el cierre o la mora
+450,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+451,sin_regla,,guardador putativo: obligaciones y retribución
+452,sin_regla,,quien toma la administración actúa como agente oficioso
+453,sin_regla,,el tutor se conforma a quien cría y educa al pupilo
+454,sin_regla,,el tutor hace cumplir a los encargados de la crianza
+455,sin_regla,,gastos de crianza según la posición social; máximo fijado por el juez
+456,sin_regla,,enajenar bienes si los frutos no alcanzan
+457,sin_regla,,reclamar alimentos a los obligados en caso de indigencia
+458,sin_regla,,la negligencia continuada es causa de remoción
+459,formalizado,LeyesEcuador/CodigoCivil/CivilTutelas.lean,
+460,sin_regla,,"facultades del menor sobre su peculio profesional, como el hijo de familia"
+461,sin_regla,,el tutor puede confiar al menor adulto parte de la administración
 462,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-463,pendiente,,
-464,pendiente,,
-465,pendiente,,
-466,pendiente,,
-467,pendiente,,
-468,pendiente,,
-469,pendiente,,
-470,pendiente,,
-471,pendiente,,
-472,pendiente,,
+463,sin_regla,,curaduría legítima o dativa del disipador
+464,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+465,sin_regla,,el cónsul puede provocar la interdicción del extranjero
+466,sin_regla,,la disipación se prueba con hechos repetidos de dilapidación
+467,sin_regla,,interdicción provisional a juicio del juez
+468,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+469,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+470,sin_regla,,el curador del cónyuge interviene en la sociedad conyugal
+471,sin_regla,,el cónyuge acepta o renuncia la curaduría y puede pedir liquidación
+472,sin_regla,,padres curadores nombran sucesor por testamento
 473,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-474,pendiente,,
-475,pendiente,,
-476,pendiente,,
-477,pendiente,,
-478,pendiente,,
-479,pendiente,,
-480,pendiente,,
-481,pendiente,,
-482,pendiente,,
-483,pendiente,,
-484,pendiente,,
-485,pendiente,,
-486,pendiente,,
-487,pendiente,,
-488,pendiente,,
-489,pendiente,,
-490,pendiente,,
-491,pendiente,,
-492,pendiente,,
-493,pendiente,,
-494,pendiente,,
-495,pendiente,,
-496,pendiente,,
+474,sin_regla,,cantidad para gastos personales señalada por el juez
+475,sin_regla,,rehabilitación del disipador
+476,sin_regla,,formalidades de la rehabilitación
+477,sin_regla,,remite a este Título para ebrios y toxicómanos
+478,sin_regla,,privación de administración aunque haya intervalos lúcidos
+479,sin_regla,,los padres cuidan hasta la mayor edad y luego provocan la interdicción
+480,sin_regla,,el tutor no sigue como curador sin interdicción
+481,sin_regla,,quiénes provocan la interdicción por demencia
+482,sin_regla,,el juez examina personalmente al demandado
+483,sin_regla,,remite a los Arts. 467 y 468
+484,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+485,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+486,sin_regla,,nulidad de actos posteriores a la interdicción
+487,sin_regla,,libertad personal; medidas solo con autorización judicial
+488,sin_regla,,destino de frutos y capitales
+489,sin_regla,,rehabilitación de la persona con demencia
+490,sin_regla,,curaduría de la persona sorda que no puede darse a entender
+491,sin_regla,,"extiende los Arts. 479, 480, 484 y 485 a la persona sorda"
+492,sin_regla,,destino de frutos para la persona sorda
+493,sin_regla,,cese de la curaduría de la persona sorda
+494,sin_regla,,requisitos para nombrar curador de bienes del ausente
+495,sin_regla,,quiénes piden curador de bienes del ausente
+496,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
 497,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-498,pendiente,,
-499,pendiente,,
-500,pendiente,,
-501,pendiente,,
-502,pendiente,,
-503,pendiente,,
-504,pendiente,,
-505,pendiente,,
-506,pendiente,,
-507,pendiente,,
-508,pendiente,,
-509,pendiente,,
-510,pendiente,,
-511,pendiente,,
-512,pendiente,,
-513,pendiente,,
-514,pendiente,,
-515,pendiente,,
-516,pendiente,,
-517,pendiente,,
-518,pendiente,,
-519,pendiente,,
+498,sin_regla,,remite al Título de la Sociedad Conyugal
+499,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+500,sin_regla,,el procurador del ausente queda subordinado al curador
+501,sin_regla,,deber de averiguar el paradero del ausente
+502,sin_regla,,curador dativo de la herencia yacente
+503,sin_regla,,el cónsul propone curador para herederos extranjeros
+504,sin_regla,,discernimiento al curador propuesto por el cónsul
+505,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+506,sin_regla,,curador de los bienes del hijo póstumo
+507,sin_regla,,curador adjunto presunto para los derechos eventuales
+508,sin_regla,,curadores de bienes limitados a custodia y conservación
+509,sin_regla,,prohibiciones especiales a curadores de bienes
+510,sin_regla,,validez con autorización judicial previa
+511,sin_regla,,curadores de bienes ejercen las acciones del representado
+512,sin_regla,,causas de expiración de las curadurías de bienes
+513,sin_regla,,facultades de los curadores adjuntos
+514,sin_regla,,independencia de los curadores adjuntos
+515,sin_regla,,curadurías especiales son dativas
+516,sin_regla,,"el curador especial no hace inventario, solo recibo"
+517,sin_regla,,anuncia incapacidades y excusas
+518,sin_regla,,lista de incapacidades sin cifras
+519,sin_regla,,incapacidad de la Fuerza Pública y cargos fuera del país
 520,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-521,pendiente,,
-522,pendiente,,
-523,pendiente,,
-524,pendiente,,
+521,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+522,sin_regla,,el padrastro no es tutor del entenado
+523,sin_regla,,el cónyuge curador de sus hijos requiere consentimiento del otro
+524,sin_regla,,el hijo no es curador del padre disipador
 525,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 526,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 527,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
@@ -539,49 +539,49 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 537,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
 538,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 539,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-540,pendiente,,
-541,pendiente,,
-542,pendiente,,
+540,sin_regla,,dilación evitable: responsabilidad e inadmisibilidad de excusas
+541,sin_regla,,excusas supervenientes no prescriben
+542,sin_regla,,"plazo judicial para el nombrado ausente, sin cifra legal"
 543,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
-544,pendiente,,
+544,sin_regla,,responsabilidad por el retardo al apelar
 545,formalizado,LeyesEcuador/CodigoCivil/Guardas.lean,
-546,pendiente,,
-547,pendiente,,
-548,pendiente,,
-549,pendiente,,
-550,pendiente,,
-551,pendiente,,
-552,pendiente,,
-553,pendiente,,
-554,pendiente,,
-555,pendiente,,
-556,pendiente,,
-557,pendiente,,
-558,pendiente,,
-559,pendiente,,
-560,pendiente,,
-561,pendiente,,
-562,pendiente,,
-563,pendiente,,
-564,pendiente,,
-565,pendiente,,
-566,pendiente,,
-567,pendiente,,
-568,pendiente,,
-569,pendiente,,
-570,pendiente,,
-571,pendiente,,
-572,pendiente,,
-573,pendiente,,
-574,pendiente,,
-575,pendiente,,
-576,pendiente,,
-577,pendiente,,
-578,pendiente,,
-579,pendiente,,
-580,pendiente,,
-581,pendiente,,
-582,pendiente,,
+546,sin_regla,,vigencia de una nueva distribución de la décima
+547,sin_regla,,los gastos necesarios no se imputan a la décima
+548,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+549,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+550,sin_regla,,incapacidad preexistente quita la asignación
+551,sin_regla,,"décima entre interino y propietario, en parte proporcionada sin pauta"
+552,sin_regla,,pérdida de la décima por fraude o descuido
+553,sin_regla,,cargo gratuito si los frutos son escasos
+554,sin_regla,,la décima se cobra a medida que se realizan los frutos
+555,sin_regla,,frutos pendientes siguen las reglas del usufructo
+556,sin_regla,,qué frutos cuentan para la décima
+557,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+558,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+559,sin_regla,,presunción de descuido habitual
+560,sin_regla,,remoción de las demás guardas por fraude o culpa grave
+561,sin_regla,,quién promueve la remoción
+562,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+563,sin_regla,,indemnización y persecución penal del removido
+564,sin_regla,,define persona jurídica
+565,sin_regla,,personas jurídicas requieren ley o aprobación presidencial
+566,sin_regla,,excluye sociedades industriales y entidades públicas
+567,sin_regla,,aprobación de estatutos por el Presidente
+568,sin_regla,,separación patrimonial de la corporación
+569,formalizado,LeyesEcuador/CodigoCivil/CivilCuradurias.lean,
+570,sin_regla,,representación de las corporaciones
+571,sin_regla,,actos del representante dentro de sus límites
+572,sin_regla,,fuerza obligatoria de los estatutos
+573,sin_regla,,policía correccional según los estatutos
+574,sin_regla,,defraudaciones según estatutos y leyes comunes
+575,sin_regla,,conservación indefinida de bienes raíces
+576,sin_regla,,acción de los acreedores sobre los bienes de la corporación
+577,sin_regla,,disolución con aprobación de la autoridad
+578,sin_regla,,integración o renovación por la autoridad
+579,sin_regla,,destino de los bienes al disolverse
+580,sin_regla,,estatutos de las fundaciones de beneficencia
+581,sin_regla,,extiende los Arts. 568 a 579 a las fundaciones
+582,sin_regla,,las fundaciones perecen con sus bienes
 583,pendiente,,
 584,pendiente,,
 585,pendiente,,
@@ -1041,158 +1041,158 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1039,sin_regla,,definición o declaración general; sin regla computable
 1040,sin_regla,,definición o declaración general; sin regla computable
 1041,sin_regla,,definición o declaración general; sin regla computable
-1042,pendiente,,
-1043,pendiente,,
-1044,pendiente,,
-1045,pendiente,,
-1046,pendiente,,
-1047,pendiente,,
-1048,pendiente,,
-1049,pendiente,,
+1042,sin_regla,,la facultad de testar es indelegable; prohibición sin cifra
+1043,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1044,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1045,sin_regla,,nulidad total del testamento con fuerza; la fuerza la califica el juez
+1046,sin_regla,,"define testamento solemne, menos solemne, abierto y cerrado"
+1047,sin_regla,,competencia del juez del último domicilio para abrir el testamento
+1048,sin_regla,,el juez verifica la muerte antes de abrir; trámite sin plazo
+1049,sin_regla,,el testamento solemne es escrito; requisito de forma sin cifra
 1050,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
-1051,pendiente,,
-1052,pendiente,,
-1053,pendiente,,
-1054,pendiente,,
-1055,pendiente,,
-1056,pendiente,,
-1057,pendiente,,
-1058,pendiente,,
-1059,pendiente,,
-1060,pendiente,,
-1061,pendiente,,
-1062,pendiente,,
-1063,pendiente,,
-1064,pendiente,,
-1065,pendiente,,
-1066,pendiente,,
-1067,pendiente,,
-1068,pendiente,,
-1069,pendiente,,
-1070,pendiente,,
-1071,pendiente,,
-1072,pendiente,,
-1073,pendiente,,
-1074,pendiente,,
-1075,pendiente,,
-1076,pendiente,,
-1077,pendiente,,
-1078,pendiente,,
-1079,pendiente,,
-1080,pendiente,,
-1081,pendiente,,
-1082,pendiente,,
-1083,pendiente,,
-1084,pendiente,,
-1085,pendiente,,
-1086,pendiente,,
-1087,pendiente,,
-1088,pendiente,,
-1089,pendiente,,
-1090,pendiente,,
-1091,pendiente,,
-1092,pendiente,,
-1093,pendiente,,
-1094,pendiente,,
-1095,pendiente,,
-1096,pendiente,,
-1097,pendiente,,
-1098,pendiente,,
-1099,pendiente,,
-1100,pendiente,,
-1101,pendiente,,
-1102,pendiente,,
-1103,pendiente,,
-1104,pendiente,,
-1105,pendiente,,
-1106,pendiente,,
-1107,pendiente,,
-1108,pendiente,,
-1109,pendiente,,
-1110,pendiente,,
-1111,pendiente,,
-1112,pendiente,,
-1113,pendiente,,
-1114,pendiente,,
-1115,pendiente,,
-1116,pendiente,,
-1117,pendiente,,
-1118,pendiente,,
-1119,pendiente,,
-1120,pendiente,,
-1121,pendiente,,
-1122,pendiente,,
-1123,pendiente,,
-1124,pendiente,,
-1125,pendiente,,
-1126,pendiente,,
-1127,pendiente,,
-1128,pendiente,,
-1129,pendiente,,
-1130,pendiente,,
-1131,pendiente,,
-1132,pendiente,,
-1133,pendiente,,
-1134,pendiente,,
-1135,pendiente,,
-1136,pendiente,,
-1137,pendiente,,
-1138,pendiente,,
-1139,pendiente,,
-1140,pendiente,,
-1141,pendiente,,
-1142,pendiente,,
-1143,pendiente,,
-1144,pendiente,,
-1145,pendiente,,
-1146,pendiente,,
-1147,pendiente,,
-1148,pendiente,,
-1149,pendiente,,
-1150,pendiente,,
-1151,pendiente,,
-1152,pendiente,,
-1153,pendiente,,
-1154,pendiente,,
-1155,pendiente,,
-1156,pendiente,,
-1157,pendiente,,
-1158,pendiente,,
-1159,pendiente,,
-1160,pendiente,,
-1161,pendiente,,
-1162,pendiente,,
-1163,pendiente,,
-1164,pendiente,,
-1165,pendiente,,
-1166,pendiente,,
-1167,pendiente,,
-1168,pendiente,,
-1169,pendiente,,
-1170,pendiente,,
-1171,pendiente,,
-1172,pendiente,,
-1173,pendiente,,
-1174,pendiente,,
-1175,pendiente,,
-1176,pendiente,,
-1177,pendiente,,
-1178,pendiente,,
-1179,pendiente,,
-1180,pendiente,,
-1181,pendiente,,
-1182,pendiente,,
-1183,pendiente,,
-1184,pendiente,,
-1185,pendiente,,
-1186,pendiente,,
-1187,pendiente,,
-1188,pendiente,,
-1189,pendiente,,
-1190,pendiente,,
-1191,pendiente,,
-1192,pendiente,,
-1193,pendiente,,
+1051,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1052,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1053,sin_regla,,unidad de acto del testamento abierto; solemnidad sin cifra
+1054,sin_regla,,menciones que debe contener el testamento abierto
+1055,sin_regla,,lectura en alta voz del testamento abierto; solemnidad sin cifra
+1056,sin_regla,,"firmas del testador, testigos y notario; firma a ruego"
+1057,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1058,sin_regla,,publicación del testamento otorgado ante cinco testigos; trámite judicial
+1059,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1060,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1061,sin_regla,,solemnidades del otorgamiento del testamento cerrado
+1062,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1063,sin_regla,,apertura judicial del testamento cerrado y reconocimiento de firmas
+1064,sin_regla,,nulidad por omitir formalidades y salvedad por designaciones; calificación judicial
+1065,sin_regla,,validez del testamento extranjero según la ley del lugar; prueba de autenticidad
+1066,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1067,sin_regla,,visto bueno del jefe de legación y remisión al Ministerio; trámite
+1068,sin_regla,,enumera los testamentos privilegiados
+1069,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1070,sin_regla,,solemnidades comunes de los privilegiados: intención expresa y acto continuo
+1071,sin_regla,,ante qué oficiales se otorga el testamento militar
+1072,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1073,sin_regla,,circunstancias de guerra que habilitan para testar militarmente
+1074,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1075,sin_regla,,visto bueno y remisión del testamento militar al Ministerio de Defensa
+1076,sin_regla,,testamento militar cerrado; remite al Art. 1061
+1077,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1078,sin_regla,,custodia del testamento marítimo y anotación en el diario
+1079,sin_regla,,entrega del ejemplar al agente consular o capitán del puerto
+1080,sin_regla,,quiénes pueden testar a bordo de un buque de guerra
+1081,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1082,sin_regla,,testamento marítimo cerrado; remite al Art. 1061
+1083,sin_regla,,testamento en buques mercantes; remite al Art. 1077
+1084,sin_regla,,el asignatario debe ser persona cierta; destino de asignaciones de beneficencia
+1085,sin_regla,,el error en el nombre del asignatario no vicia si no hay duda
+1086,sin_regla,,asignación motivada por error de hecho se tiene por no escrita
+1087,sin_regla,,nulidad de las disposiciones captatorias
+1088,sin_regla,,no vale la disposición expresada solo por sí o no
+1089,sin_regla,,"incapacidad del notario, testigos y sus parientes para recibir"
+1090,sin_regla,,el acreedor que consta solo por el testamento se trata como legatario
+1091,sin_regla,,la elección del asignatario no depende del arbitrio ajeno
+1092,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1093,sin_regla,,asignación ambigua entre varias personas no vale
+1094,sin_regla,,la asignación debe ser universal o de especies o géneros determinables
+1095,sin_regla,,ejecución de la asignación dejada al arbitrio de un heredero interesado
+1096,sin_regla,,la asignación transferida lleva sus cargas; repudio por gravamen
+1097,sin_regla,,prevalece la voluntad del testador claramente manifestada
+1098,sin_regla,,define asignación condicional y remite a las obligaciones condicionales
+1099,sin_regla,,condición de hecho presente o pasado
+1100,sin_regla,,condición ya cumplida en vida del testador; presunciones sin cifra
+1101,sin_regla,,la condición de no impugnar no alcanza a la nulidad por forma
+1102,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1103,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1104,sin_regla,,pensión o usufructo mientras el asignatario siga soltero o viudo
+1105,sin_regla,,validez de la condición de casarse con persona determinada o de abrazar un estado
+1106,sin_regla,,efectos de la condición suspensiva pendiente y cumplida
+1107,sin_regla,,remite al Título de la propiedad fiduciaria
+1108,sin_regla,,remite al Título de las obligaciones a plazo
+1109,sin_regla,,"clasifica los días ciertos, inciertos, determinados e indeterminados"
+1110,sin_regla,,asignación desde un día anterior a la muerte se debe desde la apertura
+1111,sin_regla,,el día incierto e indeterminado es condición
+1112,sin_regla,,efectos de la asignación desde día cierto y determinado
+1113,sin_regla,,asignación desde día cierto e indeterminado es condicional
+1114,sin_regla,,asignación desde día incierto es condicional
+1115,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1116,sin_regla,,asignación hasta día incierto constituye usufructo
+1117,sin_regla,,define el modo y que no suspende la adquisición
+1118,sin_regla,,define la cláusula resolutoria en las asignaciones modales
+1119,sin_regla,,no se exige caución para adquirir la cosa asignada modalmente
+1120,sin_regla,,el modo en beneficio exclusivo del asignatario no obliga
+1121,sin_regla,,"modo imposible, ilícito o ininteligible; cumplimiento análogo aprobado por el juez"
+1122,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1123,sin_regla,,transmisibilidad del modo a los herederos del asignatario
+1124,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1125,sin_regla,,los asignatarios a título universal son herederos
+1126,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1127,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1128,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1129,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1130,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1131,sin_regla,,salva la acción de reforma de los legitimarios y el cónyuge
+1132,sin_regla,,los asignatarios a título singular son legatarios
+1133,sin_regla,,legados de cosas no apropiables o de uso público
+1134,sin_regla,,legado de especie ajena; se debe el justo precio que fija el juez
+1135,sin_regla,,nulidad del legado de cosa ajena y sus excepciones
+1136,sin_regla,,se debe el legado si la cosa ajena pasó al testador
+1137,sin_regla,,cosa ajena adquirida después de la muerte del testador
+1138,sin_regla,,presunción de legar solo la cuota que tenía el testador
+1139,sin_regla,,especie no hallada en el lugar designado; mediana calidad
+1140,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1141,sin_regla,,vale el legado de cosa futura si llega a existir
+1142,sin_regla,,legado de una especie entre muchas; mediana calidad
+1143,sin_regla,,legado de género; cosa de mediana calidad
+1144,sin_regla,,cosa entre varias que el testador creyó tener
+1145,sin_regla,,"elección de la cosa legada por el deudor, el legatario o un tercero"
+1146,sin_regla,,la especie se debe en el estado en que existía a la muerte
+1147,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1148,sin_regla,,el legado de parte de un predio incluye las servidumbres necesarias
+1149,sin_regla,,qué comprende el legado de una casa con sus muebles o de una finca
+1150,sin_regla,,legado de un rebaño
+1151,sin_regla,,legado de cuotas de una cosa; remite a las reglas de división
+1152,sin_regla,,la especie pasa con sus servidumbres y cargas reales
+1153,sin_regla,,cláusula de no enajenar sin derecho de tercero se tiene por no escrita
+1154,sin_regla,,legado de créditos y de sus intereses devengados
+1155,sin_regla,,legado de la prenda al deudor extingue solo la prenda
+1156,sin_regla,,condonación testamentaria y posterior cobro
+1157,sin_regla,,la condonación indeterminada comprende las deudas a la fecha del testamento
+1158,sin_regla,,legado a un acreedor no se imputa a su crédito salvo expresión
+1159,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1160,sin_regla,,deudas confesadas sin principio de prueba se tienen por legados
+1161,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1162,sin_regla,,"destrucción, enajenación o alteración de la especie legada"
+1163,sin_regla,,define donación revocable e irrevocable
+1164,sin_regla,,solemnidades de la donación revocable y confirmación testamentaria
+1165,sin_regla,,nulidad de donaciones revocables de incapaces; las de cónyuges son revocables
+1166,sin_regla,,remite al Art. 1038 para el otorgamiento
+1167,sin_regla,,el donatario revocable tiene derechos de usufructuario
+1168,sin_regla,,donaciones revocables singulares son legados anticipados; preferencia
+1169,sin_regla,,donación revocable de todos los bienes se mira como institución de heredero
+1170,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1171,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1172,sin_regla,,revocación expresa o tácita de las donaciones
+1173,sin_regla,,remite al Título de las asignaciones forzosas
+1174,sin_regla,,define el derecho de acrecer
+1175,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1176,sin_regla,,acrecimiento entre cláusulas de un mismo instrumento; revocación presunta
+1177,sin_regla,,los coasignatarios conjuntos se reputan una sola persona
+1178,sin_regla,,se puede repudiar la porción que acrece pero no solo la propia
+1179,sin_regla,,la porción que acrece lleva sus gravámenes
+1180,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1181,sin_regla,,"acrecimiento entre coasignatarios de usufructo, uso o pensión"
+1182,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1183,sin_regla,,define la sustitución vulgar y fideicomisaria
+1184,sin_regla,,sustitución hecha para un caso vale para los demás
+1185,sin_regla,,la sustitución puede ser de varios grados
+1186,sin_regla,,se puede sustituir uno a muchos y muchos a uno
+1187,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1188,sin_regla,,el sustituto del sustituto se llama en los mismos casos
+1189,sin_regla,,los descendientes del asignatario no se presumen sustitutos
+1190,formalizado,LeyesEcuador/CodigoCivil/CivilTestamentos.lean,
+1191,sin_regla,,define la sustitución fideicomisaria y remite a la propiedad fiduciaria
+1192,sin_regla,,sustitutos del fideicomisario son vulgares; no transmiten la expectativa
+1193,sin_regla,,la sustitución no se presume fideicomisaria
 1194,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1195,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1196,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
@@ -1213,489 +1213,489 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1211,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1212,formalizado,LeyesEcuador/CodigoCivil/Sucesiones.lean,
 1213,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1214,pendiente,,
-1215,pendiente,,
-1216,pendiente,,
-1217,pendiente,,
-1218,pendiente,,
-1219,pendiente,,
-1220,pendiente,,
-1221,pendiente,,
-1222,pendiente,,
-1223,pendiente,,
-1224,pendiente,,
-1225,pendiente,,
-1226,pendiente,,
-1227,pendiente,,
-1228,pendiente,,
-1229,pendiente,,
-1230,pendiente,,
-1231,pendiente,,
-1232,pendiente,,
-1233,pendiente,,
-1234,pendiente,,
-1235,pendiente,,
-1236,pendiente,,
-1237,pendiente,,
-1238,pendiente,,
-1239,pendiente,,
-1240,pendiente,,
-1241,pendiente,,
-1242,pendiente,,
-1243,pendiente,,
-1244,pendiente,,
-1245,pendiente,,
-1246,pendiente,,
-1247,pendiente,,
-1248,pendiente,,
-1249,pendiente,,
-1250,pendiente,,
-1251,pendiente,,
-1252,pendiente,,
-1253,pendiente,,
-1254,pendiente,,
-1255,pendiente,,
-1256,pendiente,,
-1257,pendiente,,
-1258,pendiente,,
-1259,pendiente,,
-1260,pendiente,,
-1261,pendiente,,
-1262,pendiente,,
-1263,pendiente,,
-1264,pendiente,,
-1265,pendiente,,
-1266,pendiente,,
-1267,pendiente,,
-1268,pendiente,,
-1269,pendiente,,
-1270,pendiente,,
-1271,pendiente,,
-1272,pendiente,,
-1273,pendiente,,
-1274,pendiente,,
-1275,pendiente,,
-1276,pendiente,,
-1277,pendiente,,
-1278,pendiente,,
-1279,pendiente,,
-1280,pendiente,,
-1281,pendiente,,
-1282,pendiente,,
-1283,pendiente,,
-1284,pendiente,,
-1285,pendiente,,
-1286,pendiente,,
-1287,pendiente,,
-1288,pendiente,,
-1289,pendiente,,
-1290,pendiente,,
-1291,pendiente,,
-1292,pendiente,,
-1293,pendiente,,
-1294,pendiente,,
-1295,pendiente,,
-1296,pendiente,,
-1297,pendiente,,
-1298,pendiente,,
-1299,pendiente,,
-1300,pendiente,,
-1301,pendiente,,
-1302,pendiente,,
-1303,pendiente,,
-1304,pendiente,,
-1305,pendiente,,
-1306,pendiente,,
-1307,pendiente,,
-1308,pendiente,,
-1309,pendiente,,
-1310,pendiente,,
-1311,pendiente,,
-1312,pendiente,,
-1313,pendiente,,
-1314,pendiente,,
-1315,pendiente,,
-1316,pendiente,,
-1317,pendiente,,
-1318,pendiente,,
-1319,pendiente,,
-1320,pendiente,,
-1321,pendiente,,
-1322,pendiente,,
-1323,pendiente,,
-1324,pendiente,,
-1325,pendiente,,
-1326,pendiente,,
-1327,pendiente,,
-1328,pendiente,,
-1329,pendiente,,
-1330,pendiente,,
-1331,pendiente,,
-1332,pendiente,,
-1333,pendiente,,
-1334,pendiente,,
-1335,pendiente,,
-1336,pendiente,,
-1337,pendiente,,
-1338,pendiente,,
-1339,pendiente,,
-1340,pendiente,,
-1341,pendiente,,
-1342,pendiente,,
-1343,pendiente,,
-1344,pendiente,,
-1345,pendiente,,
-1346,pendiente,,
-1347,pendiente,,
-1348,pendiente,,
-1349,pendiente,,
-1350,pendiente,,
-1351,pendiente,,
-1352,pendiente,,
-1353,pendiente,,
-1354,pendiente,,
-1355,pendiente,,
-1356,pendiente,,
-1357,pendiente,,
-1358,pendiente,,
-1359,pendiente,,
-1360,pendiente,,
-1361,pendiente,,
-1362,pendiente,,
-1363,pendiente,,
-1364,pendiente,,
-1365,pendiente,,
-1366,pendiente,,
-1367,pendiente,,
-1368,pendiente,,
-1369,pendiente,,
-1370,pendiente,,
-1371,pendiente,,
-1372,pendiente,,
-1373,pendiente,,
-1374,pendiente,,
-1375,pendiente,,
-1376,pendiente,,
-1377,pendiente,,
-1378,pendiente,,
-1379,pendiente,,
-1380,pendiente,,
-1381,pendiente,,
-1382,pendiente,,
-1383,pendiente,,
-1384,pendiente,,
-1385,pendiente,,
-1386,pendiente,,
-1387,pendiente,,
-1388,pendiente,,
-1389,pendiente,,
-1390,pendiente,,
-1391,pendiente,,
-1392,pendiente,,
-1393,pendiente,,
-1394,pendiente,,
-1395,pendiente,,
-1396,pendiente,,
-1397,pendiente,,
-1398,pendiente,,
-1399,pendiente,,
-1400,pendiente,,
-1401,pendiente,,
-1402,pendiente,,
-1403,pendiente,,
-1404,pendiente,,
-1405,pendiente,,
-1406,pendiente,,
-1407,pendiente,,
-1408,pendiente,,
-1409,pendiente,,
-1410,pendiente,,
-1411,pendiente,,
-1412,pendiente,,
-1413,pendiente,,
-1414,pendiente,,
-1415,pendiente,,
-1416,pendiente,,
-1417,pendiente,,
-1418,pendiente,,
-1419,pendiente,,
-1420,pendiente,,
-1421,pendiente,,
-1422,pendiente,,
-1423,pendiente,,
-1424,pendiente,,
-1425,pendiente,,
-1426,pendiente,,
-1427,pendiente,,
-1428,pendiente,,
-1429,pendiente,,
-1430,pendiente,,
-1431,pendiente,,
-1432,pendiente,,
-1433,pendiente,,
-1434,pendiente,,
-1435,pendiente,,
-1436,pendiente,,
-1437,pendiente,,
-1438,pendiente,,
-1439,pendiente,,
-1440,pendiente,,
-1441,pendiente,,
-1442,pendiente,,
-1443,pendiente,,
-1444,pendiente,,
-1445,pendiente,,
-1446,pendiente,,
-1447,pendiente,,
-1448,pendiente,,
-1449,pendiente,,
-1450,pendiente,,
-1451,pendiente,,
-1452,pendiente,,
-1453,pendiente,,
-1454,pendiente,,
-1455,pendiente,,
-1456,pendiente,,
-1457,pendiente,,
-1458,pendiente,,
-1459,pendiente,,
-1460,pendiente,,
-1461,pendiente,,
+1214,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1215,sin_regla,,"la legítima rigorosa no admite condición, plazo ni gravamen"
+1216,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1217,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1218,sin_regla,,libre distribución de la cuarta de mejoras entre los descendientes
+1219,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1220,sin_regla,,el deudor de la legítima señala las especies con que paga
+1221,sin_regla,,qué se imputa a la legítima; gastos de educación y regalos de costumbre excluidos
+1222,sin_regla,,la acumulación no aprovecha a acreedores ni a otros asignatarios
+1223,sin_regla,,resolución de donaciones a quien no es o deja de ser legitimario
+1224,sin_regla,,resolución de donaciones a título de mejora a quien no es descendiente
+1225,sin_regla,,no se imputan a la legítima de uno las donaciones hechas a otro
+1226,sin_regla,,imputación a la legítima de los pagos de deudas del legitimario
+1227,sin_regla,,promesa de no disponer de la cuarta de mejoras; nulidad de otros pactos
+1228,sin_regla,,frutos de las cosas donadas a título de legítima o mejora
+1229,sin_regla,,conservación de especies donadas y pago del saldo
+1230,sin_regla,,define el desheredamiento
+1231,sin_regla,,causas de desheredamiento de descendientes y ascendientes; calificación judicial
+1232,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1233,sin_regla,,alcance del desheredamiento y alimentos necesarios
+1234,sin_regla,,revocación del desheredamiento; no lo revoca la reconciliación
+1235,sin_regla,,el testamento válido solo se invalida por revocación; caducidad de los privilegiados
+1236,sin_regla,,revocación expresa del testamento solemne
+1237,sin_regla,,la revocación del testamento revocatorio no revive el primero
+1238,sin_regla,,subsisten las disposiciones compatibles de testamentos anteriores
+1239,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1240,sin_regla,,lo que se reclama por la acción de reforma
+1241,sin_regla,,el legitimario preterido se entiende instituido en su legítima
+1242,sin_regla,,contribuyen a la legítima los legitimarios del mismo orden y grado
+1243,sin_regla,,reforma por disponer de la cuarta de mejoras a favor de extraños
+1244,sin_regla,,acción de reforma del cónyuge por su porción conyugal
+1245,sin_regla,,guarda de muebles y papeles bajo llave y sello
+1246,sin_regla,,exhortos para la guarda de bienes en otros cantones
+1247,sin_regla,,el costo de sellos e inventarios grava los bienes de la sucesión
+1248,sin_regla,,libertad de aceptar o repudiar; representantes de los incapaces
+1249,sin_regla,,no se acepta antes de deferida la asignación; repudiación intempestiva
+1250,sin_regla,,no se acepta ni repudia bajo condición o plazo
+1251,sin_regla,,no se acepta una parte y se repudia el resto
+1252,sin_regla,,aceptar una asignación y repudiar otra; asignaciones gravadas
+1253,sin_regla,,la transferencia del objeto deferido supone aceptación
+1254,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1255,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1256,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1257,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1258,sin_regla,,la repudiación no se presume salvo en los casos legales
+1259,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1260,sin_regla,,rescisión de la repudiación solo por fuerza o dolo
+1261,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1262,sin_regla,,efecto retroactivo de la aceptación o repudiación
+1263,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1264,sin_regla,,aceptación expresa o tácita
+1265,sin_regla,,qué es tomar el título de heredero
+1266,sin_regla,,actos conservativos no suponen aceptación
+1267,sin_regla,,la enajenación de efectos hereditarios es acto de heredero salvo autorización
+1268,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1269,sin_regla,,la declaración judicial de heredero vale respecto de los demás acreedores
+1270,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1271,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1272,sin_regla,,el testador no puede prohibir el beneficio de inventario
+1273,sin_regla,,herencias del Estado e incapaces se aceptan con beneficio de inventario
+1274,sin_regla,,los herederos fiduciarios aceptan con beneficio de inventario
+1275,sin_regla,,se conserva la facultad de aceptar con beneficio mientras no haya acto de heredero
+1276,sin_regla,,formación del inventario remite a tutores y curadores
+1277,sin_regla,,bienes de la sociedad que continúa con los herederos se inventarían
+1278,sin_regla,,quiénes asisten al inventario y reclaman contra él
+1279,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1280,sin_regla,,el beneficiario responde de los bienes que sobrevengan
+1281,sin_regla,,el beneficiario responde de los créditos como si los hubiera cobrado
+1282,sin_regla,,no hay confusión de deudas y créditos del beneficiario
+1283,sin_regla,,responsabilidad del beneficiario por la conservación de las especies
+1284,sin_regla,,exoneración del beneficiario abandonando los bienes
+1285,sin_regla,,rendición de cuentas al consumirse los bienes
+1286,sin_regla,,prueba de la excepción de bienes consumidos
+1287,sin_regla,,acción de petición de herencia
+1288,sin_regla,,la acción se extiende a los aumentos de la herencia
+1289,sin_regla,,frutos y mejoras remiten a la acción reivindicatoria
+1290,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1291,sin_regla,,acción reivindicatoria del heredero contra terceros
+1292,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1293,sin_regla,,define los albaceas
+1294,sin_regla,,a falta de albacea ejecutan los herederos
+1295,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1296,sin_regla,,la incapacidad sobreviniente termina el albaceazgo
+1297,sin_regla,,plazo razonable que fija el juez para que comparezca el albacea
+1298,sin_regla,,el albacea rechaza libremente; indignidad si no prueba inconveniente grave
+1299,sin_regla,,dimisión con causa priva de una parte proporcionada que no se fija
+1300,sin_regla,,el albaceazgo no se transmite
+1301,sin_regla,,el albaceazgo es indelegable salvo facultad expresa
+1302,sin_regla,,responsabilidad solidaria de los albaceas
+1303,sin_regla,,el juez divide las atribuciones de los albaceas
+1304,sin_regla,,los albaceas obran de consuno; discordias
+1305,sin_regla,,el albacea vela por la seguridad de los bienes e inventario
+1306,sin_regla,,avisos de apertura de la sucesión y citación a acreedores
+1307,sin_regla,,hijuela para pagar las deudas conocidas
+1308,sin_regla,,responsabilidad por omitir avisos e hijuela
+1309,sin_regla,,pago de deudas con intervención de los herederos
+1310,sin_regla,,acción de los acreedores contra los herederos si el albacea está en mora
+1311,sin_regla,,pago de legados por el albacea o los herederos
+1312,sin_regla,,providencias para cumplir legados de beneficencia
+1313,sin_regla,,caución por temor de pérdida de especies legadas
+1314,sin_regla,,venta de muebles e inmuebles para pagar deudas y legados
+1315,sin_regla,,remite a los Arts. 419 y 437
+1316,sin_regla,,el albacea comparece en juicio solo para ciertos fines
+1317,sin_regla,,tenencia de bienes conferida al albacea
+1318,sin_regla,,seguridades exigibles al albacea tenedor
+1319,sin_regla,,el testador no amplía facultades ni exonera obligaciones del albacea
+1320,sin_regla,,el albacea responde hasta de culpa leve
+1321,sin_regla,,remoción del albacea por culpa grave o dolo
+1322,sin_regla,,prohibición de cumplir disposiciones contrarias a la ley
+1323,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1324,sin_regla,,el albaceazgo dura el tiempo que fija el testador
+1325,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1326,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1327,sin_regla,,el plazo no impide la partición
+1328,sin_regla,,terminación del albaceazgo al evacuar el cargo
+1329,sin_regla,,legados pendientes no prolongan el albaceazgo salvo tenencia
+1330,sin_regla,,el albacea rinde cuenta al cesar
+1331,sin_regla,,pago o cobro del saldo de las cuentas del albacea
+1332,sin_regla,,define el albacea fiduciario
+1333,sin_regla,,requisitos de los encargos secretos
+1334,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1335,sin_regla,,juramento del albacea fiduciario
+1336,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1337,sin_regla,,el albacea fiduciario no revela el encargo
+1338,formalizado,LeyesEcuador/CodigoCivil/CivilHerencia.lean,
+1339,sin_regla,,se respeta la partición hecha por el difunto
+1340,sin_regla,,el coasignatario condicional no pide la partición mientras pende la condición
+1341,sin_regla,,el cesionario de una cuota puede pedir la partición
+1342,sin_regla,,herederos del coasignatario forman una sola persona
+1343,sin_regla,,guardadores necesitan autorización judicial para partir
+1344,sin_regla,,competencia del juez del domicilio del causante
+1345,sin_regla,,partición por los coasignatarios capaces
+1346,sin_regla,,partición judicial si hay incapaces
+1347,sin_regla,,controversias sucesorias se deciden antes de partir
+1348,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1349,sin_regla,,"costas comunes a prorrata, sin cuota fija"
+1350,sin_regla,,el juez se sujeta a las reglas del Título salvo acuerdo unánime
+1351,sin_regla,,tasación por peritos salvo acuerdo
+1352,sin_regla,,el juez forma el lote para deudas
+1353,sin_regla,,"reglas de adjudicación: licitación, preferencia del legitimario, continuidad, igualdad"
+1354,sin_regla,,reparto de frutos durante la indivisión según cuotas insolutas
+1355,sin_regla,,frutos pendientes son parte de las especies
+1356,sin_regla,,heredero que asume mayor cuota de deudas
+1357,sin_regla,,separación previa de patrimonios confundidos
+1358,sin_regla,,protocolización e hipoteca legal de la hijuela
+1359,sin_regla,,entrega de títulos; al de mayor parte o por sorteo
+1360,sin_regla,,efecto declarativo de la partición
+1361,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1362,sin_regla,,casos en que no hay saneamiento
+1363,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1364,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1365,sin_regla,,objetos omitidos no rescinden la partición
+1366,sin_regla,,atajar la rescisión con el suplemento en numerario
+1367,sin_regla,,quien enajenó su porción no puede pedir rescisión
+1368,sin_regla,,remite a las reglas generales de prescripción de la rescisión
+1369,sin_regla,,conserva otros recursos de indemnización
+1370,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1371,sin_regla,,la insolvencia de un heredero no grava a los otros
+1372,sin_regla,,deudas entre usufructuarios y propietarios según los Arts. 1384 y 1388
+1373,sin_regla,,confusión parcial del heredero acreedor o deudor
+1374,sin_regla,,división de deudas por el testador y opción de los acreedores
+1375,sin_regla,,división de deudas por partición o convenio
+1376,sin_regla,,cargas testamentarias comunes o particulares
+1377,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1378,sin_regla,,cuándo contribuyen los legatarios
+1379,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1380,sin_regla,,el legatario gravado responde hasta su provecho
+1381,sin_regla,,acción solidaria del acreedor hipotecario sobre los inmuebles
+1382,sin_regla,,subrogación del legatario que pagó una deuda hipotecaria
+1383,sin_regla,,legados con causa onerosa
+1384,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1385,sin_regla,,cargas impuestas por el testamento al usufructuario o propietario
+1386,sin_regla,,cargas sin determinar sobre cosa en usufructo
+1387,sin_regla,,usufructo constituido en la partición sigue el Art. 1384
+1388,sin_regla,,deudas entre fiduciario y fideicomisario
+1389,sin_regla,,acciones de los acreedores testamentarios
+1390,sin_regla,,orden de pago a acreedores y legatarios
+1391,sin_regla,,gastos de entrega son parte del legado
+1392,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1393,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1394,sin_regla,,define el beneficio de separación
+1395,sin_regla,,basta que se deba a día cierto o bajo condición
+1396,sin_regla,,casos en que no tiene lugar la separación
+1397,sin_regla,,los acreedores del heredero no piden separación
+1398,sin_regla,,la separación aprovecha a los demás acreedores
+1399,sin_regla,,acción posterior contra bienes del heredero
+1400,formalizado,LeyesEcuador/CodigoCivil/CivilParticion.lean,
+1401,sin_regla,,inscripción del auto de separación sobre raíces
+1402,sin_regla,,define la donación entre vivos
+1403,sin_regla,,habilidad general para donar
+1404,sin_regla,,inhábiles para donar sin libre administración
+1405,sin_regla,,capacidad general para recibir donaciones
+1406,sin_regla,,el donatario debe existir al donar o al cumplirse la condición
+1407,sin_regla,,extiende las incapacidades del Art. 1006
+1408,sin_regla,,nula la donación al curador antes de rendir cuentas
+1409,sin_regla,,la donación no se presume
+1410,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1411,sin_regla,,comodato y mutuo sin interés no son donación
+1412,sin_regla,,servicios gratuitos no son donación
+1413,sin_regla,,fianza o prenda a favor de tercero no son donación
+1414,sin_regla,,sin aumento de patrimonio no hay donación
+1415,sin_regla,,no interrumpir la prescripción no es donación
+1416,sin_regla,,donación de raíces requiere escritura e inscripción
+1417,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1418,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1419,sin_regla,,donación a plazo o condición requiere escritura
+1420,sin_regla,,donaciones con causa onerosa por escritura pública
+1421,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1422,sin_regla,,donaciones entre esposos en capitulaciones sin insinuación
+1423,sin_regla,,inventario solemne en donaciones a título universal
+1424,sin_regla,,"reserva para la congrua subsistencia, sin cifra"
+1425,sin_regla,,no comprende bienes futuros
+1426,sin_regla,,el Art. 1417 se aplica a las donaciones fideicomisarias
+1427,sin_regla,,quién acepta la donación
+1428,sin_regla,,revocable hasta aceptarse y notificarse
+1429,sin_regla,,irrevocable con la aceptación del fiduciario
+1430,sin_regla,,alteración del fideicomiso por donante y fiduciario
+1431,sin_regla,,no hay derecho de transmisión
+1432,sin_regla,,remite a las reglas de las asignaciones testamentarias y de los contratos
+1433,sin_regla,,beneficio de competencia del donante
+1434,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1435,sin_regla,,los acreedores conservan sus acciones contra el donante
+1436,sin_regla,,gravamen de pagar deudas hasta una cantidad expresada
+1437,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1438,sin_regla,,sin saneamiento en la donación gratuita
+1439,sin_regla,,saneamiento en donaciones con causa onerosa
+1440,sin_regla,,el nacimiento de hijos no resuelve la donación
+1441,sin_regla,,rescindibles en el caso del Art. 1383
+1442,sin_regla,,mora del donatario: cumplimiento o rescisión
+1443,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1444,sin_regla,,revocación por ingratitud
+1445,sin_regla,,el donatario ingrato es poseedor de mala fe
+1446,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1447,sin_regla,,quién ejerce la acción por el donante impedido
+1448,sin_regla,,efectos contra terceros poseedores
+1449,sin_regla,,define las donaciones remuneratorias
+1450,formalizado,LeyesEcuador/CodigoCivil/CivilDonaciones.lean,
+1451,sin_regla,,evicción de la donación remuneratoria
+1452,sin_regla,,remite a las reglas del Título
+1453,sin_regla,,fuentes de las obligaciones
+1454,sin_regla,,define contrato
+1455,sin_regla,,contrato unilateral y bilateral
+1456,sin_regla,,contrato gratuito y oneroso
+1457,sin_regla,,contrato conmutativo y aleatorio
+1458,sin_regla,,contrato principal y accesorio
+1459,sin_regla,,"contrato real, solemne y consensual"
+1460,sin_regla,,"cosas de la esencia, naturaleza y accidentales"
+1461,sin_regla,,"requisitos del acto: capacidad, consentimiento, objeto y causa lícitos"
 1462,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 1463,formalizado,LeyesEcuador/CodigoCivil/Personas.lean,
 1464,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1465,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1466,pendiente,,
-1467,pendiente,,
-1468,pendiente,,
-1469,pendiente,,
-1470,pendiente,,
-1471,pendiente,,
-1472,pendiente,,
-1473,pendiente,,
-1474,pendiente,,
-1475,pendiente,,
-1476,pendiente,,
-1477,pendiente,,
-1478,pendiente,,
-1479,pendiente,,
-1480,pendiente,,
-1481,pendiente,,
-1482,pendiente,,
-1483,pendiente,,
-1484,pendiente,,
-1485,pendiente,,
-1486,pendiente,,
-1487,pendiente,,
-1488,pendiente,,
-1489,pendiente,,
-1490,pendiente,,
-1491,pendiente,,
-1492,pendiente,,
-1493,pendiente,,
-1494,pendiente,,
-1495,pendiente,,
-1496,pendiente,,
-1497,pendiente,,
-1498,pendiente,,
-1499,pendiente,,
-1500,pendiente,,
-1501,pendiente,,
-1502,pendiente,,
-1503,pendiente,,
-1504,pendiente,,
-1505,pendiente,,
-1506,pendiente,,
-1507,pendiente,,
-1508,pendiente,,
-1509,pendiente,,
-1510,pendiente,,
-1511,pendiente,,
-1512,pendiente,,
-1513,pendiente,,
-1514,pendiente,,
-1515,pendiente,,
-1516,pendiente,,
-1517,pendiente,,
-1518,pendiente,,
-1519,pendiente,,
-1520,pendiente,,
-1521,pendiente,,
-1522,pendiente,,
-1523,pendiente,,
-1524,pendiente,,
-1525,pendiente,,
-1526,pendiente,,
-1527,pendiente,,
-1528,pendiente,,
-1529,pendiente,,
-1530,pendiente,,
-1531,pendiente,,
-1532,pendiente,,
-1533,pendiente,,
-1534,pendiente,,
-1535,pendiente,,
-1536,pendiente,,
-1537,pendiente,,
-1538,pendiente,,
-1539,pendiente,,
-1540,pendiente,,
-1541,pendiente,,
-1542,pendiente,,
-1543,pendiente,,
-1544,pendiente,,
-1545,pendiente,,
-1546,pendiente,,
-1547,pendiente,,
-1548,pendiente,,
-1549,pendiente,,
-1550,pendiente,,
-1551,pendiente,,
-1552,pendiente,,
-1553,pendiente,,
-1554,pendiente,,
-1555,pendiente,,
-1556,pendiente,,
-1557,pendiente,,
-1558,pendiente,,
-1559,pendiente,,
-1560,pendiente,,
-1561,pendiente,,
-1562,pendiente,,
-1563,pendiente,,
-1564,pendiente,,
-1565,pendiente,,
-1566,pendiente,,
-1567,pendiente,,
-1568,pendiente,,
-1569,pendiente,,
-1570,pendiente,,
-1571,pendiente,,
-1572,pendiente,,
-1573,pendiente,,
-1574,pendiente,,
-1575,pendiente,,
-1576,pendiente,,
-1577,pendiente,,
-1578,pendiente,,
-1579,pendiente,,
-1580,pendiente,,
-1581,pendiente,,
-1582,pendiente,,
-1583,pendiente,,
-1584,pendiente,,
-1585,pendiente,,
-1586,pendiente,,
-1587,pendiente,,
-1588,pendiente,,
-1589,pendiente,,
-1590,pendiente,,
-1591,pendiente,,
-1592,pendiente,,
-1593,pendiente,,
-1594,pendiente,,
-1595,pendiente,,
-1596,pendiente,,
-1597,pendiente,,
-1598,pendiente,,
-1599,pendiente,,
-1600,pendiente,,
-1601,pendiente,,
-1602,pendiente,,
-1603,pendiente,,
-1604,pendiente,,
-1605,pendiente,,
-1606,pendiente,,
-1607,pendiente,,
-1608,pendiente,,
-1609,pendiente,,
-1610,pendiente,,
-1611,pendiente,,
-1612,pendiente,,
-1613,pendiente,,
-1614,pendiente,,
-1615,pendiente,,
-1616,pendiente,,
+1466,sin_regla,,promesa del hecho de un tercero; perjuicios si no ratifica
+1467,sin_regla,,enumera los vicios del consentimiento
+1468,sin_regla,,el error de derecho no vicia
+1469,sin_regla,,error sobre la especie del acto o la identidad de la cosa
+1470,sin_regla,,error sobre la sustancia o calidad esencial
+1471,sin_regla,,error sobre la persona
+1472,sin_regla,,fuerza que vicia; temor reverencial
+1473,sin_regla,,la fuerza de un tercero también vicia
+1474,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1475,sin_regla,,el dolo no se presume
+1476,sin_regla,,objeto de la declaración de voluntad
+1477,sin_regla,,"cosas futuras, determinadas y posibles"
+1478,sin_regla,,objeto ilícito contra el Derecho Público
+1479,sin_regla,,prohíbe pactos sobre sucesión de persona viva
+1480,sin_regla,,objeto ilícito en ciertas enajenaciones
+1481,sin_regla,,no vale la condonación del dolo futuro
+1482,sin_regla,,objeto ilícito en juegos de azar y ventas prohibidas
+1483,sin_regla,,causa real y lícita
+1484,sin_regla,,no se repite lo dado por causa ilícita a sabiendas
+1485,sin_regla,,la renuncia a la acción de nulidad no vale
+1486,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1487,sin_regla,,la sentencia absolutoria no extingue la obligación natural
+1488,sin_regla,,garantías de terceros sobre obligaciones naturales valen
+1489,sin_regla,,define la obligación condicional
+1490,sin_regla,,condición positiva o negativa
+1491,sin_regla,,la condición positiva debe ser posible
+1492,sin_regla,,condición negativa de cosa imposible
+1493,sin_regla,,"condición potestativa, casual y mixta"
+1494,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1495,sin_regla,,condición suspensiva y resolutoria
+1496,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1497,sin_regla,,condiciones testamentarias que se hacen imposibles
+1498,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1499,sin_regla,,la condición se cumple del modo entendido por las partes
+1500,sin_regla,,cumplimiento literal de las condiciones
+1501,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1502,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1503,sin_regla,,restitución al cumplirse la condición resolutoria
+1504,sin_regla,,frutos intermedios no se deben
+1505,formalizado,LeyesEcuador/CodigoCivil/CivilCondiciones.lean,
+1506,sin_regla,,no hay reivindicación de muebles contra terceros de buena fe
+1507,sin_regla,,enajenación de inmuebles bajo condición inscrita
+1508,sin_regla,,transmisión del derecho condicional a herederos
+1509,sin_regla,,remite a las asignaciones condicionales del Libro III
+1510,sin_regla,,define el plazo expreso y tácito; el juez solo interpreta plazos oscuros
+1511,sin_regla,,lo pagado antes del plazo no se restituye
+1512,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1513,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1514,sin_regla,,remite a las asignaciones testamentarias a día
+1515,sin_regla,,define la obligación alternativa
+1516,sin_regla,,el deudor paga una cosa entera y elige salvo pacto
+1517,sin_regla,,el acreedor demanda bajo la alternativa
+1518,sin_regla,,enajenación o pérdida de una cosa alternativa según quién elige
+1519,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1520,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1521,sin_regla,,define la obligación facultativa
+1522,sin_regla,,en la facultativa solo se pide la cosa debida; pérdida sin culpa
+1523,sin_regla,,en la duda la obligación se tiene por alternativa
+1524,sin_regla,,define la obligación de género
+1525,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1526,sin_regla,,la pérdida de algunas cosas del género no extingue la obligación
+1527,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1528,sin_regla,,la cosa debida solidariamente es una misma aunque se deba de diversos modos
+1529,sin_regla,,pago a cualquiera de los acreedores solidarios; efectos de condonación y novación
+1530,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1531,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1532,sin_regla,,renuncia expresa o tácita de la solidaridad
+1533,sin_regla,,renuncia de la solidaridad en pensiones periódicas
+1534,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1535,sin_regla,,la novación con un deudor solidario libera a los otros
+1536,sin_regla,,excepciones que opone el deudor solidario
+1537,sin_regla,,pérdida de la cosa por culpa de un deudor solidario
+1538,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1539,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1540,sin_regla,,define obligaciones divisibles e indivisibles
+1541,sin_regla,,la solidaridad no hace indivisible la obligación
+1542,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1543,sin_regla,,en la indivisible cada deudor debe y cada acreedor exige el total
+1544,sin_regla,,los herederos de la indivisible deben y exigen el total
+1545,sin_regla,,la interrupción de la prescripción alcanza a todos los deudores de la indivisible
+1546,sin_regla,,plazo para entenderse con los demás deudores de la indivisible
+1547,sin_regla,,el cumplimiento por uno extingue la indivisible para todos
+1548,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1549,sin_regla,,la acción de perjuicios de la indivisible es divisible
+1550,sin_regla,,solo responde el codeudor que rehúsa el hecho común
+1551,sin_regla,,define la cláusula penal
+1552,sin_regla,,nulidad de la principal y de la pena; promesa por otro
+1553,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1554,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1555,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1556,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1557,sin_regla,,la hipoteca persigue toda la pena
+1558,sin_regla,,la pena se exige aunque no haya perjuicio
+1559,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1560,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
+1561,sin_regla,,el contrato es ley para las partes
+1562,sin_regla,,buena fe en la ejecución de los contratos
+1563,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1564,sin_regla,,la obligación de dar contiene la de entregar y conservar
+1565,sin_regla,,deber de custodia con el debido cuidado
+1566,sin_regla,,riesgo del cuerpo cierto a cargo del acreedor salvo mora
+1567,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1568,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1569,sin_regla,,opciones del acreedor en la obligación de hacer
+1570,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1571,sin_regla,,la obligación de no hacer se resuelve en perjuicios
+1572,sin_regla,,la indemnización comprende daño emergente y lucro cesante
+1573,sin_regla,,perjuicios desde la mora o la contravención
+1574,sin_regla,,perjuicios previsibles salvo dolo
+1575,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1576,sin_regla,,regla de interpretación: intención de los contratantes
+1577,sin_regla,,regla de interpretación: materia del contrato
+1578,sin_regla,,regla de interpretación: efecto útil
+1579,sin_regla,,regla de interpretación: naturaleza del contrato
+1580,sin_regla,,regla de interpretación: interpretación sistemática
+1581,sin_regla,,regla de interpretación: el ejemplo no restringe
+1582,sin_regla,,cláusulas ambiguas a favor del deudor o contra quien las redactó
+1583,sin_regla,,lista de modos de extinguir las obligaciones
+1584,sin_regla,,define el pago efectivo
+1585,sin_regla,,el pago se hace según el tenor de la obligación
+1586,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1587,sin_regla,,gastos del pago a cargo del deudor
+1588,sin_regla,,cualquiera puede pagar por el deudor
+1589,sin_regla,,quien paga sin conocimiento del deudor solo tiene reembolso
+1590,sin_regla,,quien paga contra la voluntad del deudor no tiene reembolso
+1591,sin_regla,,validez del pago que transfiere propiedad
+1592,sin_regla,,a quién se paga válidamente
+1593,sin_regla,,ratificación del pago a persona diversa
+1594,sin_regla,,casos de nulidad del pago al acreedor
+1595,sin_regla,,quiénes reciben por otros
+1596,sin_regla,,formas de diputar para recibir el pago
+1597,sin_regla,,el diputado no necesita capacidad
+1598,sin_regla,,el poder para demandar no faculta a recibir
+1599,sin_regla,,la facultad de recibir no se transmite
+1600,sin_regla,,revocación del diputado designado por ambos
+1601,sin_regla,,pago al acreedor o al tercero designado
+1602,sin_regla,,causas de inhabilidad del diputado
+1603,sin_regla,,lugar convenido del pago
+1604,sin_regla,,lugar supletorio del pago
+1605,sin_regla,,mudanza de domicilio no cambia el lugar
+1606,sin_regla,,deterioros del cuerpo cierto y sus efectos
+1607,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1608,sin_regla,,el juez puede ordenar pagar lo no disputado
+1609,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1610,sin_regla,,deudas distintas se pagan por separado
+1611,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1612,sin_regla,,imputación a elección del deudor o en la carta de pago
+1613,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1614,sin_regla,,el pago por consignación vale contra la voluntad del acreedor
+1615,sin_regla,,define la consignación
+1616,sin_regla,,requisitos de la oferta previa a la consignación
 1617,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
 1618,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
-1619,pendiente,,
-1620,pendiente,,
-1621,pendiente,,
-1622,pendiente,,
-1623,pendiente,,
-1624,pendiente,,
-1625,pendiente,,
-1626,pendiente,,
-1627,pendiente,,
-1628,pendiente,,
-1629,pendiente,,
-1630,pendiente,,
-1631,pendiente,,
-1632,pendiente,,
-1633,pendiente,,
-1634,pendiente,,
-1635,pendiente,,
-1636,pendiente,,
-1637,pendiente,,
-1638,pendiente,,
-1639,pendiente,,
-1640,pendiente,,
-1641,pendiente,,
-1642,pendiente,,
-1643,pendiente,,
-1644,pendiente,,
-1645,pendiente,,
-1646,pendiente,,
-1647,pendiente,,
-1648,pendiente,,
-1649,pendiente,,
-1650,pendiente,,
-1651,pendiente,,
-1652,pendiente,,
-1653,pendiente,,
-1654,pendiente,,
-1655,pendiente,,
-1656,pendiente,,
-1657,pendiente,,
-1658,pendiente,,
-1659,pendiente,,
-1660,pendiente,,
-1661,pendiente,,
-1662,pendiente,,
-1663,pendiente,,
-1664,pendiente,,
-1665,pendiente,,
-1666,pendiente,,
-1667,pendiente,,
-1668,pendiente,,
-1669,pendiente,,
-1670,pendiente,,
-1671,pendiente,,
-1672,pendiente,,
-1673,pendiente,,
-1674,pendiente,,
-1675,pendiente,,
-1676,pendiente,,
-1677,pendiente,,
-1678,pendiente,,
-1679,pendiente,,
-1680,pendiente,,
-1681,pendiente,,
-1682,pendiente,,
-1683,pendiente,,
-1684,pendiente,,
-1685,pendiente,,
-1686,pendiente,,
-1687,pendiente,,
-1688,pendiente,,
-1689,pendiente,,
-1690,pendiente,,
-1691,pendiente,,
-1692,pendiente,,
-1693,pendiente,,
-1694,pendiente,,
-1695,pendiente,,
-1696,pendiente,,
+1619,sin_regla,,diligencias si el acreedor está ausente
+1620,sin_regla,,expensas de la consignación a cargo del acreedor
+1621,sin_regla,,efectos de la consignación desde su fecha
+1622,sin_regla,,retiro de la consignación antes de la aceptación
+1623,sin_regla,,retiro tras la extinción: obligación nueva
+1624,sin_regla,,define la subrogación
+1625,sin_regla,,subrogación legal o convencional
+1626,sin_regla,,casos de subrogación legal
+1627,sin_regla,,subrogación convencional en la carta de pago
+1628,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1629,sin_regla,,sin preferencia entre prestamistas subrogados
+1630,sin_regla,,define la cesión de bienes
+1631,sin_regla,,admisión judicial de la cesión
+1632,sin_regla,,prueba de inculpabilidad del deudor
+1633,sin_regla,,casos en que los acreedores pueden rechazar la cesión
+1634,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1635,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1636,sin_regla,,arrepentimiento de la cesión antes de la venta
+1637,sin_regla,,"arreglos con la mayoría de acreedores concurrentes, según el procedimiento"
+1638,sin_regla,,el acuerdo de la mayoría obliga; privilegiados que se abstienen
+1639,sin_regla,,la cesión no aprovecha a codeudores
+1640,sin_regla,,reglas de la cesión se aplican al embargo
+1641,sin_regla,,define el beneficio de competencia
+1642,sin_regla,,a quiénes se debe el beneficio de competencia
+1643,sin_regla,,no se piden alimentos y beneficio de competencia a la vez
+1644,sin_regla,,define la novación
+1645,sin_regla,,el mandatario necesita facultad especial para novar
+1646,sin_regla,,validez de ambas obligaciones para novar
+1647,sin_regla,,tres modos de novación
+1648,sin_regla,,diputación para pagar o recibir no es novación
+1649,sin_regla,,novación y condición suspensiva
+1650,sin_regla,,la intención de novar debe constar
+1651,sin_regla,,el nuevo deudor no nova sin liberar al primitivo
+1652,sin_regla,,delegación contra la voluntad es cesión de acciones
+1653,sin_regla,,sin acción contra el deudor liberado salvo reserva
+1654,sin_regla,,delegado que se creía deudor
+1655,sin_regla,,delegado por quien se creía deudor
+1656,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1657,sin_regla,,la novación extingue los privilegios
+1658,formalizado,LeyesEcuador/CodigoCivil/CivilPago.lean,
+1659,sin_regla,,reserva con nuevo deudor o deudores solidarios
+1660,sin_regla,,renovación de prendas e hipotecas
+1661,sin_regla,,la novación libera a codeudores que no accedieron
+1662,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1663,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1664,sin_regla,,el cambio de lugar del pago deja subsistentes las garantías
+1665,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1666,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1667,sin_regla,,novación condicionada a que accedan los codeudores
+1668,sin_regla,,la remisión exige capacidad de disponer
+1669,sin_regla,,la remisión liberal sigue las reglas de la donación
+1670,sin_regla,,remisión tácita por entrega o destrucción del título
+1671,sin_regla,,define la compensación
+1672,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1673,sin_regla,,la compensación exige deudas recíprocas
+1674,sin_regla,,compensación opuesta por el mandatario
+1675,sin_regla,,compensación frente al cesionario
+1676,sin_regla,,el deudor que no alegó la compensación conserva sus garantías
+1677,sin_regla,,la compensación no perjudica a terceros embargantes
+1678,sin_regla,,deudas que no admiten compensación
+1679,sin_regla,,remite a las reglas de imputación del pago
+1680,sin_regla,,compensación entre deudas pagaderas en lugares distintos
+1681,sin_regla,,define la confusión
+1682,sin_regla,,efectos de la confusión sobre la fianza
+1683,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1684,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1685,sin_regla,,el beneficio de inventario impide la confusión
+1686,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1687,sin_regla,,presunción de culpa si la cosa perece en poder del deudor
+1688,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1689,sin_regla,,se observa lo pactado sobre caso fortuito
+1690,sin_regla,,carga de la prueba del caso fortuito
+1691,sin_regla,,reaparición de la cosa perdida
+1692,sin_regla,,el ladrón no alega caso fortuito
+1693,sin_regla,,cesión de acciones contra el culpable de la pérdida
+1694,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1695,sin_regla,,el deudor responde por hecho de sus dependientes
+1696,sin_regla,,responsabilidad atenuada durante el retardo del acreedor
 1697,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1698,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
 1699,formalizado,LeyesEcuador/CodigoCivil/Nulidad.lean,
@@ -1714,118 +1714,118 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1712,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1713,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1714,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
-1715,pendiente,,
+1715,sin_regla,,carga de la prueba; remite al Código Orgánico General de Procesos
 1716,derogado,,"Derogado por la ley del R.O.-S. 506, 22-V-2015"
-1717,pendiente,,
-1718,pendiente,,
-1719,pendiente,,
-1720,pendiente,,
-1721,pendiente,,
-1722,pendiente,,
-1723,pendiente,,
-1724,pendiente,,
-1725,pendiente,,
-1726,pendiente,,
-1727,pendiente,,
-1728,pendiente,,
-1729,pendiente,,
-1730,pendiente,,
-1731,pendiente,,
-1732,pendiente,,
-1733,pendiente,,
-1734,pendiente,,
-1735,pendiente,,
-1736,pendiente,,
-1737,pendiente,,
-1738,pendiente,,
-1739,pendiente,,
-1740,pendiente,,
-1741,pendiente,,
-1742,pendiente,,
-1743,pendiente,,
-1744,pendiente,,
-1745,pendiente,,
-1746,pendiente,,
-1747,pendiente,,
-1748,pendiente,,
-1749,pendiente,,
-1750,pendiente,,
-1751,pendiente,,
-1752,pendiente,,
-1753,pendiente,,
-1754,pendiente,,
-1755,pendiente,,
-1756,pendiente,,
-1757,pendiente,,
-1758,pendiente,,
-1759,pendiente,,
-1760,pendiente,,
-1761,pendiente,,
-1762,pendiente,,
-1763,pendiente,,
-1764,pendiente,,
-1765,pendiente,,
-1766,pendiente,,
-1767,pendiente,,
-1768,pendiente,,
-1769,pendiente,,
-1770,pendiente,,
-1771,pendiente,,
-1772,pendiente,,
-1773,pendiente,,
-1774,pendiente,,
-1775,pendiente,,
-1776,pendiente,,
-1777,pendiente,,
-1778,pendiente,,
-1779,pendiente,,
-1780,pendiente,,
-1781,pendiente,,
-1782,pendiente,,
-1783,pendiente,,
-1784,pendiente,,
-1785,pendiente,,
-1786,pendiente,,
-1787,pendiente,,
-1788,pendiente,,
-1789,pendiente,,
-1790,pendiente,,
-1791,pendiente,,
-1792,pendiente,,
-1793,pendiente,,
-1794,pendiente,,
-1795,pendiente,,
-1796,pendiente,,
-1797,pendiente,,
-1798,pendiente,,
-1799,pendiente,,
-1800,pendiente,,
-1801,pendiente,,
-1802,pendiente,,
-1803,pendiente,,
-1804,pendiente,,
-1805,pendiente,,
-1806,pendiente,,
-1807,pendiente,,
-1808,pendiente,,
-1809,pendiente,,
-1810,pendiente,,
-1811,pendiente,,
-1812,pendiente,,
-1813,pendiente,,
-1814,pendiente,,
-1815,pendiente,,
-1816,pendiente,,
-1817,pendiente,,
-1818,pendiente,,
-1819,pendiente,,
-1820,pendiente,,
-1821,pendiente,,
-1822,pendiente,,
-1823,pendiente,,
-1824,pendiente,,
-1825,pendiente,,
-1826,pendiente,,
+1717,sin_regla,,valor probatorio del instrumento público
+1718,sin_regla,,la falta de instrumento público no se suple
+1719,sin_regla,,valor del instrumento privado reconocido
+1720,sin_regla,,fecha cierta del instrumento privado frente a terceros
+1721,sin_regla,,valor de los papeles domésticos
+1722,sin_regla,,notas del acreedor al margen de la escritura
+1723,sin_regla,,valor de lo enunciativo del instrumento
+1724,sin_regla,,contraescrituras frente a terceros
+1725,sin_regla,,no se admiten testigos para obligaciones que debieron escribirse
+1726,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1727,formalizado,LeyesEcuador/CodigoCivil/CivilExtincion.lean,
+1728,sin_regla,,excepciones por principio de prueba por escrito
+1729,sin_regla,,presunciones legales y judiciales
+1730,sin_regla,,valor de la confesión judicial
+1731,sin_regla,,remite al Código de Procedimiento Civil sobre juramento e inspección
+1732,sin_regla,,"define la compraventa, el vendedor, el comprador y el precio"
+1733,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1734,sin_regla,,son hábiles para vender quienes la ley no declara inhábiles
+1735,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1736,sin_regla,,prohibición de vender bienes públicos sin autorización
+1737,sin_regla,,"prohibición de comprar a empleados, jueces y abogados en ciertos bienes"
+1738,sin_regla,,tutores y curadores no compran bienes del pupilo salvo las reglas de su título
+1739,sin_regla,,"mandatarios, síndicos y albaceas remiten al Art. 2048"
+1740,sin_regla,,perfección de la venta; escritura pública para raíces y sucesiones
+1741,sin_regla,,retracto mientras no se otorgue la escritura pactada
+1742,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1743,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1744,sin_regla,,arras como parte del precio perfeccionan la venta; presunción de retracto
+1745,sin_regla,,impuestos y costas de la escritura a cargo del vendedor salvo pacto
+1746,sin_regla,,"la venta puede ser pura, condicional, a plazo o alternativa"
+1747,sin_regla,,determinación del precio; precio de plaza del día de la entrega
+1748,sin_regla,,precio fijado por un tercero; no por una de las partes
+1749,sin_regla,,cosas que pueden venderse
+1750,sin_regla,,nulidad de la venta de todos los bienes presentes o futuros
+1751,sin_regla,,cada comunero vende su cuota
+1752,sin_regla,,venta de cosa futura bajo condición de existir
+1753,sin_regla,,venta de cosa que no existe o falta en parte considerable
+1754,sin_regla,,la venta de cosa ajena vale sin perjuicio del dueño
+1755,sin_regla,,la compra de cosa propia no vale
+1756,sin_regla,,los frutos pertenecen al comprador salvo plazo o condición
+1757,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1758,sin_regla,,ratificación del dueño en la venta de cosa ajena
+1759,sin_regla,,el vendedor que adquiere después el dominio
+1760,sin_regla,,riesgos de la especie vendida
+1761,sin_regla,,"riesgos en las ventas a peso, cuenta o medida"
+1762,sin_regla,,inasistencia al peso o medida; desistimiento
+1763,sin_regla,,venta a prueba
+1764,sin_regla,,obligaciones del vendedor: entrega y saneamiento
+1765,sin_regla,,costos de entrega y transporte
+1766,sin_regla,,tiempo de la entrega y retardo del vendedor
+1767,sin_regla,,mora del comprador en recibir
+1768,sin_regla,,el vendedor entrega lo que expresa el contrato
+1769,sin_regla,,la venta de una hembra comprende la cría que no se alimenta sola
+1770,sin_regla,,la venta de una finca comprende sus accesorios inmuebles
+1771,sin_regla,,venta de predio por cabida o como cuerpo cierto
+1772,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1773,sin_regla,,predio vendido como cuerpo cierto o con linderos
+1774,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1775,sin_regla,,las reglas de cabida se aplican a conjuntos de mercaderías
+1776,sin_regla,,remite a la lesión enorme
+1777,sin_regla,,objeto del saneamiento
+1778,sin_regla,,define la evicción
+1779,sin_regla,,el vendedor sanea evicciones de causa anterior
+1780,sin_regla,,indivisibilidad de la acción de saneamiento y división en dinero
+1781,sin_regla,,acción de saneamiento contra el tercero antecesor
+1782,sin_regla,,nulidad del pacto de no sanear con mala fe
+1783,sin_regla,,citación del vendedor al juicio de evicción
+1784,sin_regla,,el vendedor que comparece asume la defensa
+1785,sin_regla,,allanamiento del vendedor al saneamiento
+1786,sin_regla,,casos en que cesa la obligación de sanear
+1787,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1788,sin_regla,,descuento por deterioros de que el comprador sacó provecho
+1789,sin_regla,,"reembolso de mejoras necesarias, útiles y voluptuarias"
+1790,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1791,sin_regla,,en ventas forzadas solo se restituye el precio
+1792,sin_regla,,el pacto de no sanear no exime de restituir el precio; evicción parcial
+1793,sin_regla,,restituciones en la rescisión por evicción parcial
+1794,sin_regla,,saneamiento de la evicción parcial
+1795,sin_regla,,perjuicios si la sentencia niega la evicción
+1796,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1797,sin_regla,,define la acción redhibitoria
+1798,sin_regla,,calidades de los vicios redhibitorios
+1799,sin_regla,,el pacto de no sanear vicios no cubre los conocidos
+1800,sin_regla,,opción entre rescisión y rebaja del precio
+1801,sin_regla,,indemnización si el vendedor conocía los vicios
+1802,sin_regla,,pérdida de la cosa viciosa y rebaja del precio
+1803,sin_regla,,las partes pueden hacer redhibitorios otros vicios
+1804,sin_regla,,acción redhibitoria por la cosa viciosa y no por el conjunto
+1805,sin_regla,,ventas forzadas y acción redhibitoria
+1806,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1807,sin_regla,,prescrita la redhibitoria queda la rebaja del precio
+1808,sin_regla,,vicios menores dan solo rebaja del precio
+1809,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1810,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1811,sin_regla,,obligación de pagar el precio
+1812,sin_regla,,lugar y tiempo del pago; depósito del precio por turbación
+1813,sin_regla,,mora del comprador: precio o resolución; consignación
+1814,sin_regla,,cláusula de no transferir el dominio sino pagado el precio
+1815,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1816,sin_regla,,resolución contra terceros remite a los Arts. 1506 y 1507
+1817,sin_regla,,define el pacto comisorio
+1818,sin_regla,,el pacto comisorio no priva de la elección del Art. 1813
+1819,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1820,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1821,sin_regla,,define el pacto de retroventa
+1822,sin_regla,,retroventa contra terceros remite a los Arts. 1506 y 1507
+1823,sin_regla,,restituciones en la retroventa
+1824,sin_regla,,el derecho de retroventa no puede cederse
+1825,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
+1826,formalizado,LeyesEcuador/CodigoCivil/CivilCompraventa.lean,
 1827,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1828,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1829,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
@@ -1836,268 +1836,268 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 1834,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1835,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 1836,formalizado,LeyesEcuador/CodigoCivil/LesionEnorme.lean,
-1837,pendiente,,
-1838,pendiente,,
-1839,pendiente,,
-1840,pendiente,,
-1841,pendiente,,
-1842,pendiente,,
-1843,pendiente,,
-1844,pendiente,,
-1845,pendiente,,
-1846,pendiente,,
-1847,pendiente,,
-1848,pendiente,,
-1849,pendiente,,
-1850,pendiente,,
-1851,pendiente,,
-1852,pendiente,,
-1853,pendiente,,
-1854,pendiente,,
-1855,pendiente,,
-1856,pendiente,,
-1857,pendiente,,
-1858,pendiente,,
-1859,pendiente,,
-1860,pendiente,,
-1861,pendiente,,
-1862,pendiente,,
-1863,pendiente,,
-1864,pendiente,,
-1865,pendiente,,
-1866,pendiente,,
-1867,pendiente,,
-1868,pendiente,,
-1869,pendiente,,
-1870,pendiente,,
-1871,pendiente,,
-1872,pendiente,,
-1873,pendiente,,
-1874,pendiente,,
-1875,pendiente,,
-1876,pendiente,,
-1877,pendiente,,
-1878,pendiente,,
-1879,pendiente,,
-1880,pendiente,,
-1881,pendiente,,
-1882,pendiente,,
-1883,pendiente,,
-1884,pendiente,,
-1885,pendiente,,
-1886,pendiente,,
-1887,pendiente,,
-1888,pendiente,,
-1889,pendiente,,
-1890,pendiente,,
-1891,pendiente,,
-1892,pendiente,,
-1893,pendiente,,
-1894,pendiente,,
-1895,pendiente,,
-1896,pendiente,,
-1897,pendiente,,
-1898,pendiente,,
-1899,pendiente,,
-1900,pendiente,,
-1901,pendiente,,
-1902,pendiente,,
-1903,pendiente,,
-1904,pendiente,,
-1905,pendiente,,
-1906,pendiente,,
-1907,pendiente,,
-1908,pendiente,,
-1909,pendiente,,
-1910,pendiente,,
-1911,pendiente,,
-1912,pendiente,,
-1913,pendiente,,
-1914,pendiente,,
-1915,pendiente,,
-1916,pendiente,,
-1917,pendiente,,
-1918,pendiente,,
-1919,pendiente,,
-1920,pendiente,,
-1921,pendiente,,
-1922,pendiente,,
-1923,pendiente,,
-1924,pendiente,,
-1925,pendiente,,
-1926,pendiente,,
-1927,pendiente,,
-1928,pendiente,,
-1929,pendiente,,
-1930,pendiente,,
-1931,pendiente,,
-1932,pendiente,,
-1933,pendiente,,
-1934,pendiente,,
-1935,pendiente,,
-1936,pendiente,,
-1937,pendiente,,
-1938,pendiente,,
-1939,pendiente,,
-1940,pendiente,,
-1941,pendiente,,
-1942,pendiente,,
-1943,pendiente,,
-1944,pendiente,,
-1945,pendiente,,
-1946,pendiente,,
-1947,pendiente,,
-1948,pendiente,,
-1949,pendiente,,
-1950,pendiente,,
-1951,pendiente,,
-1952,pendiente,,
-1953,pendiente,,
-1954,pendiente,,
-1955,pendiente,,
-1956,pendiente,,
-1957,pendiente,,
-1958,pendiente,,
-1959,pendiente,,
-1960,pendiente,,
-1961,pendiente,,
-1962,pendiente,,
-1963,pendiente,,
-1964,pendiente,,
-1965,pendiente,,
-1966,pendiente,,
-1967,pendiente,,
-1968,pendiente,,
-1969,pendiente,,
-1970,pendiente,,
-1971,pendiente,,
-1972,pendiente,,
-1973,pendiente,,
-1974,pendiente,,
-1975,pendiente,,
-1976,pendiente,,
-1977,pendiente,,
-1978,pendiente,,
-1979,pendiente,,
-1980,pendiente,,
-1981,pendiente,,
-1982,pendiente,,
-1983,pendiente,,
-1984,pendiente,,
-1985,pendiente,,
-1986,pendiente,,
-1987,pendiente,,
-1988,pendiente,,
-1989,pendiente,,
-1990,pendiente,,
-1991,pendiente,,
-1992,pendiente,,
-1993,pendiente,,
-1994,pendiente,,
-1995,pendiente,,
-1996,pendiente,,
-1997,pendiente,,
-1998,pendiente,,
-1999,pendiente,,
-2000,pendiente,,
-2001,pendiente,,
-2002,pendiente,,
-2003,pendiente,,
-2004,pendiente,,
-2005,pendiente,,
-2006,pendiente,,
-2007,pendiente,,
-2008,pendiente,,
-2009,pendiente,,
-2010,pendiente,,
-2011,pendiente,,
-2012,pendiente,,
-2013,pendiente,,
-2014,pendiente,,
-2015,pendiente,,
-2016,pendiente,,
-2017,pendiente,,
-2018,pendiente,,
-2019,pendiente,,
-2020,pendiente,,
-2021,pendiente,,
-2022,pendiente,,
-2023,pendiente,,
-2024,pendiente,,
-2025,pendiente,,
-2026,pendiente,,
-2027,pendiente,,
-2028,pendiente,,
-2029,pendiente,,
-2030,pendiente,,
-2031,pendiente,,
-2032,pendiente,,
-2033,pendiente,,
-2034,pendiente,,
-2035,pendiente,,
-2036,pendiente,,
-2037,pendiente,,
-2038,pendiente,,
-2039,pendiente,,
-2040,pendiente,,
-2041,pendiente,,
-2042,pendiente,,
-2043,pendiente,,
-2044,pendiente,,
-2045,pendiente,,
-2046,pendiente,,
-2047,pendiente,,
-2048,pendiente,,
-2049,pendiente,,
-2050,pendiente,,
-2051,pendiente,,
-2052,pendiente,,
-2053,pendiente,,
-2054,pendiente,,
-2055,pendiente,,
-2056,pendiente,,
-2057,pendiente,,
-2058,pendiente,,
-2059,pendiente,,
-2060,pendiente,,
-2061,pendiente,,
-2062,pendiente,,
-2063,pendiente,,
-2064,pendiente,,
-2065,pendiente,,
-2066,pendiente,,
-2067,pendiente,,
-2068,pendiente,,
-2069,pendiente,,
-2070,pendiente,,
-2071,pendiente,,
-2072,pendiente,,
-2073,pendiente,,
-2074,pendiente,,
-2075,pendiente,,
-2076,pendiente,,
-2077,pendiente,,
-2078,pendiente,,
-2079,pendiente,,
-2080,pendiente,,
-2081,pendiente,,
-2082,pendiente,,
-2083,pendiente,,
-2084,pendiente,,
-2085,pendiente,,
-2086,pendiente,,
-2087,pendiente,,
-2088,pendiente,,
-2089,pendiente,,
-2090,pendiente,,
-2091,pendiente,,
-2092,pendiente,,
-2093,pendiente,,
-2094,pendiente,,
-2095,pendiente,,
-2096,pendiente,,
-2097,pendiente,,
-2098,pendiente,,
+1837,sin_regla,,define la permuta
+1838,sin_regla,,perfección de la permuta; escritura pública para raíces o derechos hereditarios
+1839,sin_regla,,cosas y personas inhábiles para la permuta remiten a la venta
+1840,sin_regla,,se aplican a la permuta las reglas de la compraventa
+1841,sin_regla,,la cesión surte efecto entre las partes con la entrega del título
+1842,sin_regla,,la cesión vale contra el deudor desde la notificación o aceptación
+1843,sin_regla,,forma de la notificación con exhibición del título
+1844,sin_regla,,"nota de traspaso, anotación marginal y cesión en titularizaciones; trámite notarial"
+1845,sin_regla,,aceptación tácita de la cesión por hechos
+1846,sin_regla,,sin notificación el crédito sigue en manos del cedente frente a terceros
+1847,sin_regla,,"la cesión comprende fianzas, privilegios e hipotecas"
+1848,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1849,sin_regla,,excluye los títulos regidos por el Código de Comercio
+1850,sin_regla,,el cedente de una herencia responde solo de su calidad de heredero
+1851,sin_regla,,reembolsos entre cedente y cesionario de una herencia
+1852,sin_regla,,define el derecho litigioso
+1853,sin_regla,,es indiferente el título de la cesión litigiosa
+1854,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1855,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1856,sin_regla,,define el arrendamiento
+1857,sin_regla,,cosas susceptibles de arrendamiento; arriendo de cosa ajena
+1858,sin_regla,,el precio en dinero o frutos; renta
+1859,sin_regla,,el precio se determina como en la venta
+1860,sin_regla,,define arrendador y arrendatario
+1861,sin_regla,,formas de entrega de la cosa arrendada
+1862,sin_regla,,retracto antes de la escritura pactada o de la entrega
+1863,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1864,sin_regla,,arrendamientos públicos remiten a la contratación pública
+1865,sin_regla,,obligaciones del arrendador
+1866,sin_regla,,desistimiento e indemnización si el arrendador no puede entregar
+1867,sin_regla,,indemnización y desistimiento por mora de entregar
+1868,sin_regla,,reparaciones necesarias a cargo del arrendador; locativas del arrendatario
+1869,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1870,sin_regla,,indemnización por turbación del arrendador
+1871,sin_regla,,turbación por terceros; disminución proporcionada que fija el juez
+1872,sin_regla,,las acciones de terceros se dirigen contra el arrendador
+1873,sin_regla,,terminación por mal estado de la cosa; rebaja que decide el juez
+1874,sin_regla,,indemnización por vicios de la cosa
+1875,sin_regla,,casos sin indemnización por vicios conocidos
+1876,sin_regla,,reembolso de reparaciones indispensables no locativas
+1877,sin_regla,,mejoras útiles y separación de materiales
+1878,sin_regla,,no se expele al arrendatario sin pagarle la indemnización
+1879,sin_regla,,uso de la cosa según el contrato
+1880,sin_regla,,cuidado de buen padre de familia
+1881,sin_regla,,define las reparaciones locativas a cargo del arrendatario
+1882,sin_regla,,el arrendatario responde de la culpa de su familia y dependientes
+1883,sin_regla,,obligación de pagar la renta y derecho de retención
+1884,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1885,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1886,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1887,sin_regla,,prohibición de ceder o subarrendar sin facultad expresa
+1888,sin_regla,,restitución de la cosa en el estado en que se recibió
+1889,sin_regla,,forma de restituir la cosa raíz
+1890,sin_regla,,mora de restituir requiere requerimiento
+1891,sin_regla,,modos de expirar el arrendamiento de cosas
+1892,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1893,sin_regla,,el desahucio no se revoca sin consentimiento
+1894,sin_regla,,tiempo forzoso para una parte y voluntario para la otra
+1895,sin_regla,,con tiempo fijado no se necesita desahucio
+1896,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1897,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1898,sin_regla,,las garantías de terceros no se extienden a la renovación
+1899,sin_regla,,expira el arriendo al extinguirse el derecho del arrendador
+1900,sin_regla,,sin indemnización si el arrendador tenía un derecho resoluble conocido
+1901,sin_regla,,arrendamiento ante expropiación; tiempo para coger frutos
+1902,sin_regla,,indemnización si el derecho del arrendador se extingue por su hecho
+1903,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1904,sin_regla,,perjuicios del subarrendatario y reembolso de pensiones anticipadas
+1905,sin_regla,,pacto de no enajenar la cosa arrendada
+1906,sin_regla,,embargo de la cosa arrendada; los acreedores sustituyen al arrendador
+1907,sin_regla,,cese por reparaciones que impiden el goce; remite al Art. 1866
+1908,sin_regla,,el arrendador no hace cesar el arriendo por necesitar la cosa
+1909,sin_regla,,la insolvencia del arrendatario no termina el arriendo por sí sola
+1910,sin_regla,,duración de los arriendos de guardadores y padres; remite al Art. 432
+1911,sin_regla,,reparaciones locativas del inquilino de casa
+1912,sin_regla,,"obligaciones especiales del inquilino sobre paredes, cristales y cerraduras"
+1913,sin_regla,,aseo del edificio; cese por negligencia grave
+1914,sin_regla,,expulsión del inquilino por uso ilícito o mala conducta
+1915,sin_regla,,los muebles se arriendan por el mismo tiempo que el edificio
+1916,sin_regla,,responsabilidad del arrendador de almacén por mercaderías y estado del edificio
+1917,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1918,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1919,sin_regla,,remite a la Ley de Inquilinato para locales urbanos
+1920,sin_regla,,diferencia de cabida remite a la compraventa
+1921,sin_regla,,goce del fundo como buen padre de familia
+1922,sin_regla,,conservación de árboles y bosques
+1923,sin_regla,,no se derriban árboles para sembrar salvo pacto
+1924,sin_regla,,el colono avisa las usurpaciones
+1925,sin_regla,,sin rebaja por casos fortuitos extraordinarios en la cosecha
+1926,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1927,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1928,sin_regla,,el pago se rige por la costumbre del lugar
+1929,sin_regla,,ámbito de aplicación según las leyes agrarias
+1930,sin_regla,,distingue venta y arrendamiento de obra según quién da la materia
+1931,sin_regla,,"a falta de precio, el ordinario o el de peritos"
+1932,sin_regla,,muerte del tercero que debía fijar el precio
+1933,sin_regla,,el que encargó la obra puede hacerla cesar pagando costos y ganancia
+1934,sin_regla,,la pérdida de la materia recae sobre el dueño; casos en que se paga el precio
+1935,sin_regla,,reconocimiento parcial de la obra
+1936,sin_regla,,peritos y opciones si la obra no se ejecutó debidamente
+1937,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1938,sin_regla,,extiende las reglas 3 a 5 del Art. 1937 a los arquitectos
+1939,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1940,sin_regla,,ámbito frente al Código del Trabajo y leyes especiales
+1941,sin_regla,,obras inmateriales remiten a los Arts. 1931 a 1936
+1942,sin_regla,,cada obra parcial se rige por el artículo anterior
+1943,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1944,sin_regla,,gastos de viaje del que presta el servicio
+1945,sin_regla,,sin desahucio ni gastos si se retira intempestivamente
+1946,sin_regla,,remite a los servicios del Art. 2022
+1947,sin_regla,,servicios de larga serie remiten al Código del Trabajo
+1948,sin_regla,,define el arrendamiento de transporte
+1949,sin_regla,,el empresario responde como acarreador
+1950,sin_regla,,responsabilidad del acarreador por daños a personas y carga
+1951,sin_regla,,entrega en el paraje y tiempo estipulados
+1952,sin_regla,,el precio no aumenta por el parto durante el viaje
+1953,sin_regla,,obligaciones del que contrata el transporte
+1954,formalizado,LeyesEcuador/CodigoCivil/CivilArrendamiento.lean,
+1955,sin_regla,,la muerte del acarreador o del pasajero no termina el contrato
+1956,sin_regla,,remite a ordenanzas y al Código de Comercio
+1957,sin_regla,,define la sociedad; persona jurídica distinta
+1958,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1959,sin_regla,,cada socio aporta y participa en beneficios
+1960,sin_regla,,prohíbe la sociedad a título universal
+1961,sin_regla,,liquidación de la sociedad de hecho
+1962,sin_regla,,la nulidad no perjudica a terceros de buena fe
+1963,sin_regla,,sociedad civil o comercial
+1964,sin_regla,,sociedad civil sujeta a reglas comerciales
+1965,sin_regla,,"sociedad colectiva, en comandita o anónima"
+1966,sin_regla,,prohibiciones al comanditario
+1967,sin_regla,,colectivas con socios comanditarios
+1968,sin_regla,,anónimas civiles siguen las reglas comerciales
+1969,sin_regla,,principio y fin de la sociedad sin plazo expreso
+1970,sin_regla,,libertad para fijar la división de ganancias y pérdidas
+1971,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1972,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1973,sin_regla,,cuota del socio industrial fijada por el juez
+1974,sin_regla,,la división recae sobre el resultado definitivo
+1975,sin_regla,,administración confiada a uno o más socios
+1976,sin_regla,,renuncia y remoción del administrador estatutario
+1977,sin_regla,,continuación tras la renuncia o remoción
+1978,sin_regla,,"administración por acto posterior, revocable por la mayoría"
+1979,sin_regla,,el administrador puede obrar contra el parecer de los otros
+1980,sin_regla,,varios administradores obran por separado
+1981,sin_regla,,el administrador se ciñe al giro ordinario
+1982,sin_regla,,conservación del capital fijo sin gravarlo
+1983,sin_regla,,actos dentro de los límites obligan a la sociedad
+1984,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1985,sin_regla,,administración por todos los socios
+1986,sin_regla,,aportes en propiedad o usufructo
+1987,sin_regla,,retardo en el aporte por culpa leve
+1988,sin_regla,,riesgo de la cosa aportada
+1989,sin_regla,,saneamiento del cuerpo cierto aportado
+1990,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1991,sin_regla,,no se exige aporte mayor que el pactado
+1992,sin_regla,,incorporación de terceros requiere consentimiento
+1993,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1994,sin_regla,,el socio comunica lo recibido de un crédito social
+1995,sin_regla,,productos de las gestiones pertenecen a la sociedad
+1996,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+1997,sin_regla,,responsabilidad del socio por culpa leve
+1998,sin_regla,,socio que contrata a su propio nombre
+1999,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+2000,sin_regla,,acción de los acreedores personales del socio
+2001,sin_regla,,remite al parágrafo 2 sobre comanditarios y accionistas
+2002,sin_regla,,disolución por expiración del plazo; prórroga unánime
+2003,sin_regla,,disolución por finalización del negocio
+2004,sin_regla,,disolución por insolvencia o extinción del objeto
+2005,sin_regla,,disolución por falta de aporte
+2006,sin_regla,,pérdida de la cosa aportada
+2007,sin_regla,,disolución por muerte de un socio
+2008,sin_regla,,continuación con herederos en ciertas sociedades
+2009,sin_regla,,derechos de los herederos del socio difunto
+2010,sin_regla,,disolución por incapacidad o insolvencia de un socio
+2011,sin_regla,,disolución por consentimiento unánime
+2012,sin_regla,,disolución por renuncia de un socio
+2013,sin_regla,,la renuncia requiere notificación
+2014,sin_regla,,no vale la renuncia de mala fe o intempestiva
+2015,sin_regla,,renuncia de mala fe y sus efectos
+2016,sin_regla,,renuncia intempestiva y sus efectos
+2017,sin_regla,,retiro de hecho equivale a renuncia
+2018,formalizado,LeyesEcuador/CodigoCivil/CivilSociedad.lean,
+2019,sin_regla,,división del haber social según las reglas de la partición
+2020,sin_regla,,define el mandato
+2021,sin_regla,,mandato gratuito o remunerado; honorario
+2022,sin_regla,,profesiones liberales sujetas al mandato
+2023,sin_regla,,el mero consejo no obliga salvo malicia
+2024,sin_regla,,cuándo hay verdadero mandato
+2025,sin_regla,,la recomendación no es mandato
+2026,sin_regla,,mandatario de buena fe en mandato nulo es agente oficioso
+2027,sin_regla,,formas del encargo y su prueba
+2028,sin_regla,,perfección por aceptación; retractación
+2029,sin_regla,,silencio del profesional como aceptación
+2030,sin_regla,,uno o más mandantes y mandatarios
+2031,sin_regla,,división de la gestión entre mandatarios
+2032,sin_regla,,mandatario menor de edad
+2033,sin_regla,,"el mandatario responde hasta de la culpa leve, graduada sin cifra"
+2034,sin_regla,,mandato especial y general
+2035,sin_regla,,ceñirse a los términos del mandato
+2036,sin_regla,,el mandato confiere solo actos de administración
+2037,sin_regla,,cláusula de libre administración
+2038,sin_regla,,recta ejecución y medios equivalentes
+2039,sin_regla,,delegación del mandato y responsabilidad
+2040,sin_regla,,delegación no autorizada no obliga al mandante
+2041,sin_regla,,delegación autorizada crea nuevo mandato
+2042,sin_regla,,acciones del mandante contra el delegado
+2043,sin_regla,,gratificaciones ligeras no son donación
+2044,sin_regla,,aceptación de lo debido al mandante
+2045,sin_regla,,transigir no comprende comprometer
+2046,sin_regla,,el poder para vender comprende recibir el precio
+2047,sin_regla,,hipotecar no comprende vender
+2048,sin_regla,,el mandatario no compra lo que debe vender
+2049,sin_regla,,préstamo por el mandatario al interés designado
+2050,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2051,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2052,sin_regla,,interpretación más amplia si no puede consultar
+2053,sin_regla,,abstenerse de ejecuciones perniciosas
+2054,sin_regla,,imposibilidad de seguir instrucciones
+2055,sin_regla,,contratar a nombre propio o del mandante
+2056,sin_regla,,pacto de responsabilidad por la solvencia de los deudores
+2057,sin_regla,,especies metálicas perecen para el mandatario
+2058,sin_regla,,responsabilidad ante terceros por exceso de poder
+2059,sin_regla,,deber de rendir cuenta
+2060,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2061,sin_regla,,responde de lo recibido y de lo no recibido por su culpa
+2062,sin_regla,,obligaciones del mandante
+2063,sin_regla,,el incumplimiento del mandante autoriza a desistir
+2064,sin_regla,,el mandante cumple lo contraído dentro del mandato
+2065,sin_regla,,ejecución parcial
+2066,sin_regla,,derecho de retención del mandatario
+2067,sin_regla,,causas de terminación del mandato
+2068,sin_regla,,revocación expresa o tácita
+2069,sin_regla,,revocación desde que la conoce el mandatario
+2070,sin_regla,,restitución de instrumentos al revocar
+2071,sin_regla,,la renuncia no termina las obligaciones de inmediato
+2072,sin_regla,,muerte del mandante: finalizar la gestión principiada
+2073,sin_regla,,mandatos que no se extinguen por la muerte
+2074,sin_regla,,deber de aviso de los herederos del mandatario
+2075,sin_regla,,falta de uno de los mandatarios conjuntos
+2076,sin_regla,,validez de lo actuado ignorando la expiración
+2077,sin_regla,,define el comodato
+2078,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2079,sin_regla,,el comodante conserva sus derechos
+2080,sin_regla,,uso convenido u ordinario
+2081,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2082,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2083,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2084,sin_regla,,a quién se restituye
+2085,sin_regla,,el comodatario no retiene salvo el Art. 2096
+2086,sin_regla,,"cosa ajena, perdida o hurtada"
+2087,sin_regla,,suspensión de la restitución de armas
+2088,sin_regla,,el comodatario que es dueño no restituye
+2089,sin_regla,,transmisión a los herederos
+2090,sin_regla,,enajenación por los herederos del comodatario
+2091,sin_regla,,reclamo del dueño antes de terminar el comodato
+2092,sin_regla,,solidaridad de varios comodatarios
+2093,sin_regla,,no se extingue por muerte del comodante
+2094,sin_regla,,expensas extraordinarias y urgentes
+2095,sin_regla,,perjuicios por mala calidad de la cosa
+2096,sin_regla,,retención por las indemnizaciones
+2097,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
+2098,formalizado,LeyesEcuador/CodigoCivil/CivilMandato.lean,
 2099,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 2100,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 2101,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
@@ -2115,199 +2115,199 @@ innumerado-tras-36-1,sin_regla,,definición o declaración general; sin regla co
 2113,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
 2114,sin_regla,,calificación jurídica sin plazo ni cifra; sin regla computable
 2115,formalizado,LeyesEcuador/CodigoCivil/Mutuo.lean,
-2116,pendiente,,
-2117,pendiente,,
-2118,pendiente,,
-2119,pendiente,,
-2120,pendiente,,
-2121,pendiente,,
-2122,pendiente,,
-2123,pendiente,,
-2124,pendiente,,
-2125,pendiente,,
-2126,pendiente,,
-2127,pendiente,,
-2128,pendiente,,
-2129,pendiente,,
-2130,pendiente,,
-2131,pendiente,,
-2132,pendiente,,
-2133,pendiente,,
-2134,pendiente,,
-2135,pendiente,,
-2136,pendiente,,
-2137,pendiente,,
-2138,pendiente,,
-2139,pendiente,,
-2140,pendiente,,
-2141,pendiente,,
-2142,pendiente,,
-2143,pendiente,,
-2144,pendiente,,
-2145,pendiente,,
-2146,pendiente,,
-2147,pendiente,,
-2148,pendiente,,
-2149,pendiente,,
-2150,pendiente,,
-2151,pendiente,,
-2152,pendiente,,
-2153,pendiente,,
-2154,pendiente,,
-2155,pendiente,,
-2156,pendiente,,
-2157,pendiente,,
-2158,pendiente,,
-2159,pendiente,,
-2160,pendiente,,
-2161,pendiente,,
-2162,pendiente,,
-2163,pendiente,,
-2164,pendiente,,
-2165,pendiente,,
-2166,pendiente,,
-2167,pendiente,,
-2168,pendiente,,
-2169,pendiente,,
-2170,pendiente,,
-2171,pendiente,,
-2172,pendiente,,
-2173,pendiente,,
-2174,pendiente,,
-2175,pendiente,,
-2176,pendiente,,
-2177,pendiente,,
-2178,pendiente,,
-2179,pendiente,,
-2180,pendiente,,
-2181,pendiente,,
-2182,pendiente,,
-2183,pendiente,,
-2184,pendiente,,
-2185,pendiente,,
-2186,pendiente,,
-2187,pendiente,,
-2188,pendiente,,
-2189,pendiente,,
-2190,pendiente,,
-2191,pendiente,,
-2192,pendiente,,
-2193,pendiente,,
-2194,pendiente,,
-2195,pendiente,,
-2196,pendiente,,
-2197,pendiente,,
-2198,pendiente,,
-2199,pendiente,,
-2200,pendiente,,
-2201,pendiente,,
-2202,pendiente,,
-2203,pendiente,,
-2204,pendiente,,
-2205,pendiente,,
-2206,pendiente,,
-2207,pendiente,,
-2208,pendiente,,
-2209,pendiente,,
-2210,pendiente,,
-2211,pendiente,,
-2212,pendiente,,
-2213,pendiente,,
-2214,pendiente,,
-2215,pendiente,,
-2216,pendiente,,
-2217,pendiente,,
-2218,pendiente,,
-2219,pendiente,,
-2220,pendiente,,
-2221,pendiente,,
-2222,pendiente,,
-2223,pendiente,,
-2224,pendiente,,
-2225,pendiente,,
-2226,pendiente,,
-2227,pendiente,,
-2228,pendiente,,
-2229,pendiente,,
-2230,pendiente,,
-2231,pendiente,,
-2232,pendiente,,
-2233,pendiente,,
-2234,pendiente,,
-2235,pendiente,,
-2236,pendiente,,
-2237,pendiente,,
-2238,pendiente,,
-2239,pendiente,,
-2240,pendiente,,
-2241,pendiente,,
-2242,pendiente,,
-2243,pendiente,,
-2244,pendiente,,
-2245,pendiente,,
-2246,pendiente,,
-2247,pendiente,,
-2248,pendiente,,
-2249,pendiente,,
-2250,pendiente,,
-2251,pendiente,,
-2252,pendiente,,
-2253,pendiente,,
-2254,pendiente,,
-2255,pendiente,,
-2256,pendiente,,
-2257,pendiente,,
-2258,pendiente,,
-2259,pendiente,,
-2260,pendiente,,
-2261,pendiente,,
-2262,pendiente,,
-2263,pendiente,,
-2264,pendiente,,
-2265,pendiente,,
-2266,pendiente,,
-2267,pendiente,,
-2268,pendiente,,
-2269,pendiente,,
-2270,pendiente,,
-2271,pendiente,,
-2272,pendiente,,
-2273,pendiente,,
-2274,pendiente,,
-2275,pendiente,,
-2276,pendiente,,
-2277,pendiente,,
-2278,pendiente,,
-2279,pendiente,,
-2280,pendiente,,
-2281,pendiente,,
-2282,pendiente,,
-2283,pendiente,,
-2284,pendiente,,
-2285,pendiente,,
-2286,pendiente,,
-2287,pendiente,,
-2288,pendiente,,
-2289,pendiente,,
-2290,pendiente,,
-2291,pendiente,,
-2292,pendiente,,
-2293,pendiente,,
-2294,pendiente,,
-2295,pendiente,,
-2296,pendiente,,
-2297,pendiente,,
-2298,pendiente,,
-2299,pendiente,,
-2300,pendiente,,
-2301,pendiente,,
-2302,pendiente,,
-2303,pendiente,,
-2304,pendiente,,
-2305,pendiente,,
-2306,pendiente,,
-2307,pendiente,,
-2308,pendiente,,
+2116,sin_regla,,define el depósito
+2117,sin_regla,,se perfecciona por la entrega
+2118,sin_regla,,formas de la entrega
+2119,sin_regla,,depósito propiamente dicho y secuestro
+2120,sin_regla,,define el depósito propiamente dicho
+2121,sin_regla,,el error no invalida el depósito
+2122,sin_regla,,se cree al depositario si faltó el escrito
+2123,sin_regla,,capacidad de las partes en el depósito
+2124,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2125,sin_regla,,el depositario no usa la cosa sin permiso
+2126,sin_regla,,depósito de dinero sin cierre: se presume permiso de emplearlo
+2127,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2128,sin_regla,,respetar sellos y cerraduras
+2129,sin_regla,,fractura de sellos: se está a la declaración del depositante
+2130,sin_regla,,secreto del depósito de confianza
+2131,sin_regla,,restitución a voluntad del depositante
+2132,sin_regla,,el depositario puede exigir que se disponga de la cosa
+2133,sin_regla,,restitución de la misma cosa
+2134,sin_regla,,restitución con accesiones y frutos
+2135,sin_regla,,caso fortuito sin mora
+2136,sin_regla,,venta por herederos que ignoraban el depósito
+2137,sin_regla,,transporte a cargo del depositante
+2138,sin_regla,,remite a los Arts. 2084 a 2088
+2139,sin_regla,,retención solo por expensas y perjuicios
+2140,sin_regla,,expensas y perjuicios a cargo del depositante
+2141,sin_regla,,define el depósito necesario
+2142,sin_regla,,toda prueba es admisible en el depósito necesario
+2143,sin_regla,,depósito necesario aceptado por un adulto incapaz
+2144,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2145,sin_regla,,remite a las reglas del depósito voluntario
+2146,sin_regla,,efectos introducidos en hoteles
+2147,sin_regla,,responsabilidad del hotelero
+2148,sin_regla,,seguridad de los efectos que conserva el alojado
+2149,sin_regla,,prueba de los efectos desaparecidos
+2150,sin_regla,,aviso de efectos de gran valor
+2151,sin_regla,,negligencia del alojado absuelve
+2152,sin_regla,,exoneración convenida
+2153,sin_regla,,"extiende a fondas, cafés y semejantes"
+2154,sin_regla,,define el secuestro
+2155,sin_regla,,reglas del secuestro
+2156,sin_regla,,secuestro de muebles y raíces
+2157,sin_regla,,secuestro convencional o judicial
+2158,sin_regla,,obligaciones de los depositantes con el secuestre
+2159,sin_regla,,el secuestre reclama la tenencia
+2160,sin_regla,,el secuestre de inmuebles es mandatario
+2161,sin_regla,,el secuestre no se exonera antes de la sentencia
+2162,sin_regla,,restitución al adjudicatario
+2163,sin_regla,,enumera los contratos aleatorios
+2164,sin_regla,,remite al Art. 1482 para juegos de azar
+2165,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2166,sin_regla,,dolo en la apuesta
+2167,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2168,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2169,sin_regla,,define la renta vitalicia
+2170,sin_regla,,renta a favor de varias personas
+2171,sin_regla,,renta durante la vida de varios individuos
+2172,sin_regla,,precio en dinero o cosas; pensión en dinero
+2173,sin_regla,,libertad para fijar la pensión
+2174,sin_regla,,escritura pública y entrega del precio
+2175,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2176,sin_regla,,no hay rescisión por falta de pago
+2177,sin_regla,,acción por pensiones atrasadas y seguridades
+2178,sin_regla,,anulación si no se prestan seguridades
+2179,sin_regla,,transmisión si el tercero sobrevive
+2180,sin_regla,,prueba de la existencia de la persona
+2181,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2182,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2183,sin_regla,,renta gratuita sigue las reglas de donaciones y legados
+2184,sin_regla,,fuentes extracontractuales de las obligaciones
+2185,sin_regla,,enumera los cuasicontratos
+2186,sin_regla,,define la agencia oficiosa
+2187,sin_regla,,obligaciones del gerente como las del mandatario
+2188,formalizado,LeyesEcuador/CodigoCivil/CivilDeposito.lean,
+2189,sin_regla,,deber de continuar la gestión
+2190,sin_regla,,reembolso si el negocio fue bien administrado
+2191,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2192,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2193,sin_regla,,gestión del negocio de persona distinta a la creída
+2194,sin_regla,,el gerente debe rendir cuenta antes de demandar
+2195,sin_regla,,repetición del pago por error
+2196,sin_regla,,no se repite lo pagado por obligación natural
+2197,sin_regla,,repetición por error de derecho
+2198,sin_regla,,carga de la prueba del pago indebido
+2199,sin_regla,,el pago indebido no se presume donación
+2200,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2201,sin_regla,,deterioros en poder del que recibió de buena fe
+2202,sin_regla,,venta de buena fe de la especie recibida
+2203,sin_regla,,acción contra terceros que tienen la especie
+2204,sin_regla,,define el cuasicontrato de comunidad
+2205,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2206,sin_regla,,deudas de la cosa universal como las hereditarias
+2207,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2208,sin_regla,,el comunero debe lo que saca e intereses corrientes; culpa leve
+2209,sin_regla,,contribución a obras y reparaciones según la cuota
+2210,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2211,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2212,sin_regla,,causas de terminación de la comunidad
+2213,sin_regla,,la división sigue las reglas de la partición
+2214,sin_regla,,obligación de indemnizar el daño por delito o cuasidelito
+2215,sin_regla,,quiénes pueden pedir la indemnización
+2216,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2217,sin_regla,,solidaridad de los coautores
+2218,sin_regla,,el ebrio es responsable
+2219,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2220,sin_regla,,responsabilidad por el hecho de los dependientes
+2221,sin_regla,,responsabilidad de los padres por mala educación
+2222,sin_regla,,responsabilidad de empleadores por empleados domésticos
+2223,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2224,sin_regla,,ruina por vicio de construcción remite al Art. 1937
+2225,sin_regla,,repetición contra el dependiente capaz
+2226,sin_regla,,daños causados por animales
+2227,sin_regla,,animal fiero sin utilidad
+2228,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2229,sin_regla,,regla general de reparación y casos especiales
+2230,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2231,sin_regla,,indemnización por imputaciones injuriosas
+2232,sin_regla,,reparación de daños meramente morales a prudencia del juez
+2233,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2234,sin_regla,,independencia de las indemnizaciones por daño moral
+2235,formalizado,LeyesEcuador/CodigoCivil/CivilCuasicontratos.lean,
+2236,sin_regla,,acción popular por daño contingente
+2237,sin_regla,,costas y remuneración del actor popular
+2238,sin_regla,,define la fianza
+2239,sin_regla,,"fianza convencional, legal o judicial"
+2240,sin_regla,,sustitución de la fianza por prenda o hipoteca
+2241,sin_regla,,la obligación afianzada puede ser civil o natural
+2242,sin_regla,,"fianza de obligaciones condicionales, a plazo o futuras"
+2243,sin_regla,,fianza a plazo o bajo condición
+2244,sin_regla,,remuneración del fiador
+2245,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2246,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2247,sin_regla,,se afianza aún sin noticia del deudor
+2248,sin_regla,,fianza a persona jurídica y herencia yacente
+2249,sin_regla,,la fianza comprende los accesorios y ciertas costas
+2250,sin_regla,,deudores obligados a dar fianza
+2251,sin_regla,,nueva fianza si el fiador cae en insolvencia
+2252,sin_regla,,requisitos del fiador y de sus bienes
+2253,sin_regla,,el fiador responde hasta de la culpa leve
+2254,sin_regla,,transmisión a los herederos del fiador
+2255,sin_regla,,el fiador puede pagar antes de ser reconvenido
+2256,sin_regla,,excepciones reales y personales
+2257,sin_regla,,rebaja si el acreedor impidió la subrogación
+2258,sin_regla,,requerimiento del fiador al acreedor
+2259,sin_regla,,define el beneficio de excusión
+2260,sin_regla,,requisitos del beneficio de excusión
+2261,sin_regla,,bienes que no cuentan para la excusión
+2262,sin_regla,,la renuncia del fiador no alcanza al subfiador
+2263,sin_regla,,anticipo de los costos de la excusión
+2264,sin_regla,,excusión de los codeudores solidarios
+2265,sin_regla,,la excusión se opone una sola vez
+2266,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2267,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2268,sin_regla,,excusión del subfiador
+2269,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2270,sin_regla,,división entre fiadores aunque afiancen por separado
+2271,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2272,sin_regla,,reembolso del fiador con intereses y gastos
+2273,sin_regla,,acción contra el tercero que encargó la fianza
+2274,sin_regla,,fiador de varios deudores solidarios
+2275,sin_regla,,el fiador que pagó antes del plazo espera su vencimiento
+2276,sin_regla,,condonación al fiador sin acción contra el deudor
+2277,sin_regla,,casos sin acción de reembolso
+2278,sin_regla,,el deudor que pagó sin avisar al fiador
+2279,sin_regla,,el fiador que pagó sin avisar al deudor
+2280,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2281,sin_regla,,excepciones que no oponen los cofiadores
+2282,sin_regla,,responsabilidad del subfiador frente a los cofiadores
+2283,sin_regla,,modos de extinguirse la fianza
+2284,sin_regla,,dación en pago extingue la fianza
+2285,sin_regla,,extinción por confusión
+2286,sin_regla,,define la prenda
+2287,sin_regla,,prenda bajo condición o plazo
+2288,sin_regla,,se perfecciona por la entrega
+2289,sin_regla,,empeña quien puede enajenar
+2290,sin_regla,,prenda constituida por un tercero
+2291,sin_regla,,prenda de créditos
+2292,sin_regla,,prenda de cosa ajena
+2293,sin_regla,,reemplazo de la prenda reclamada por su dueño
+2294,sin_regla,,no se toma prenda sin voluntad del deudor
+2295,sin_regla,,recuperación de la tenencia de la prenda
+2296,sin_regla,,el acreedor conserva la prenda como buen padre de familia
+2297,sin_regla,,el acreedor no usa la prenda
+2298,sin_regla,,restitución tras el pago total
+2299,sin_regla,,venta en subasta o adjudicación; pacto comisorio prohibido
+2300,sin_regla,,acreedor y deudor pueden licitar
+2301,sin_regla,,el deudor puede pagar antes de la venta
+2302,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2303,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2304,formalizado,LeyesEcuador/CodigoCivil/CivilFianza.lean,
+2305,sin_regla,,restitución con aumentos; frutos imputables
+2306,sin_regla,,derecho del comprador de la cosa empeñada
+2307,sin_regla,,indivisibilidad de la prenda
+2308,sin_regla,,extinción del derecho de prenda
 2309,pendiente,,
 2310,pendiente,,
 2311,pendiente,,
