@@ -2111,6 +2111,39 @@ COIPCaucionProteccion.lean,205,coip,29,sí,no,1.0,557,557,sí,en caso de que hub
 COIPCaucionProteccion.lean,213,coip,12,sí,sí,1.0,558,558,sí,será remitido dentro de las veinticuatro horas siguientes a la autoridad competente
 COIPCaucionProteccion.lean,216,coip,47,sí,no,1.0,558,558,sí,la o el juzgador fijará simultáneamente una pensión que permita la subsistencia de las personas perjudicadas por la agre
 COIPCaucionProteccion.lean,227,coip,48,sí,no,1.0,558.1,558.1,sí,pago provisional del apoyo de subsistencia para los hijos e hijas menores de veintiún años o en situación de discapacida
+COIPCautelaresAudiencias.lean,27,coip,20,sí,sí,1.0,520,520,sí,las medidas cautelares y de protección podrán ordenarse en delitos en caso de contravenciones se aplicarán únicamente me
+COIPCautelaresAudiencias.lean,30,coip,36,sí,sí,1.0,520,520,sí,en delitos la o el juzgador dispondrá únicamente a solicitud fundamentada de la o el fiscal una o varias medidas cautela
+COIPCautelaresAudiencias.lean,54,coip,10,sí,no,1.0,520,520,sí,se dictará medidas de protección de manera obligatoria e inmediata
+COIPCautelaresAudiencias.lean,56,coip,12,sí,no,1.0,520,520,sí,se dictará medidas cautelares y de protección de manera obligatoria e inmediata
+COIPCautelaresAudiencias.lean,79,coip,28,sí,sí,1.0,522 525,522,sí,la o el juzgador en los casos de los numerales 1 2 y 3 de este artículo podrá ordenar además el uso de un dispositivo de
+COIPCautelaresAudiencias.lean,82,coip,10,sí,sí,1.0,522 525,525,sí,obligatoriamente deberá disponer el uso del dispositivo de vigilancia electrónica
+COIPCautelaresAudiencias.lean,102,coip,22,sí,sí,1.0,526 528,526,sí,cualquier persona podrá aprehender a quien sea sorprendido en delito flagrante de ejercicio público y entregarlo de inme
+COIPCautelaresAudiencias.lean,105,coip,21,sí,sí,1.0,526 528,528,sí,al que fugue del establecimiento de rehabilitación social en el que se halle cumpliendo su condena detenido o con prisió
+COIPCautelaresAudiencias.lean,108,coip,17,sí,sí,1.0,526 528,528,sí,en contra de quien se ha dictado orden de prisión preventiva o al condenado que está prófugo
+COIPCautelaresAudiencias.lean,114,coip,10,sí,sí,1.0,531,531,sí,el lugar y la fecha en que se la expide
+COIPCautelaresAudiencias.lean,115,coip,8,sí,sí,1.0,531,531,sí,la firma de la o el juzgador competente
+COIPCautelaresAudiencias.lean,119,coip,22,sí,sí,1.0,526 528 530 531,528,sí,nadie podrá ser aprehendido sino por los agentes a quienes la ley impone el deber de hacerlo salvo el caso de flagrancia
+COIPCautelaresAudiencias.lean,122,coip,8,sí,sí,1.0,526 528 530 531,526,sí,deberán aprehender a quienes sorprendan en delito flagrante
+COIPCautelaresAudiencias.lean,149,coip,36,sí,no,1.0,529.1,529.1,sí,podrá ser identificada físicamente ante la comunidad y ante los medios de comunicación única y exclusivamente en su cali
+COIPCautelaresAudiencias.lean,164,coip,11,sí,sí,1.0,538 543 544,538,sí,se suspenderá la prisión preventiva cuando la persona procesada rinda caución
+COIPCautelaresAudiencias.lean,166,coip,7,sí,sí,1.0,538 543 544,543,sí,suspenderá los efectos de la prisión preventiva
+COIPCautelaresAudiencias.lean,180,coip,15,sí,sí,1.0,548,548,sí,cuando la persona que actúa como garante lo pida y presente a la persona procesada
+COIPCautelaresAudiencias.lean,185,coip,22,sí,sí,1.0,548,548,sí,cuando quede ejecutoriada la sentencia que imponga una pena no privativa de libertad y se repare de manera integral a la
+COIPCautelaresAudiencias.lean,192,coip,11,sí,sí,1.0,548,548,sí,cancelará la caución y ordenará su devolución en los siguientes casos
+COIPCautelaresAudiencias.lean,204,coip,16,sí,no,1.0,550.1,550.1,sí,cuando tratándose del presunto delito de peculado se hayan evadido los procedimientos pertinentes de contratación públic
+COIPCautelaresAudiencias.lean,206,coip,11,sí,no,1.0,550.1,550.1,sí,previo informe favorable y urgente de la contraloría general del estado
+COIPCautelaresAudiencias.lean,211,coip,19,sí,sí,1.0,552 553,552,sí,verificando si la persona o entidad se encuentra en la lista aquí señalada y ordenará la inmovilización o congelamiento
+COIPCautelaresAudiencias.lean,215,coip,19,sí,no,1.0,552 553,553,sí,cuando la persona o entidad ya no se encuentra designada por el consejo de seguridad de las naciones unidas
+COIPCautelaresAudiencias.lean,218,coip,9,sí,no,1.0,552 553,553,sí,para garantizar los derechos de terceros de buena fe
+COIPCautelaresAudiencias.lean,224,coip,20,sí,no,1.0,553,553,sí,podrá permitir el acceso o uso de los bienes o activos inmovilizados de manera preventiva para gastos básicos o extraord
+COIPCautelaresAudiencias.lean,234,coip,17,sí,sí,1.0,555,555,sí,por una cantidad equivalente al valor de la multa y a la reparación integral de la víctima
+COIPCautelaresAudiencias.lean,255,coip,13,sí,sí,1.0,560,560,sí,los autos definitivos siempre que no se dicten en audiencias y las sentencias
+COIPCautelaresAudiencias.lean,262,coip,6,sí,sí,1.0,560,560,sí,deberán constar o reducir a escrito
+COIPCautelaresAudiencias.lean,277,coip,9,sí,sí,1.0,562,562,sí,las audiencias son públicas en todas las etapas procesales
+COIPCautelaresAudiencias.lean,279,coip,28,sí,sí,1.0,562,562,sí,son reservadas las audiencias sobre delitos contra la integridad sexual y reproductiva violencia contra la mujer o miemb
+COIPCautelaresAudiencias.lean,287,coip,16,sí,sí,1.0,567,567,sí,se expone a daño psicológico a las niñas niños o adolescentes que intervienen en el proceso
+COIPCautelaresAudiencias.lean,290,coip,21,sí,sí,1.0,567,567,sí,se amenaza la imparcialidad o está en peligro la o el juzgador víctimas testigos peritos y otros participantes en el pro
+COIPCautelaresAudiencias.lean,299,coip,17,sí,no,1.0,566 567,567,sí,siempre que no atenten contra los derechos de los sujetos procesales y atendiendo al principio de necesidad
 COIPCompetenciaDenuncia.lean,23,coip,9,sí,sí,1.0,400,400,sí,lo hacen en el ejercicio de sus funciones consulares
 COIPCompetenciaDenuncia.lean,27,coip,9,sí,sí,1.0,400,400 401,sí,siempre que no hayan sido juzgados en otro estado
 COIPCompetenciaDenuncia.lean,40,coip,24,sí,sí,1.0,400,400,sí,siempre que oficialmente pongan en conocimiento del ministerio encargado de las relaciones exteriores la nómina de tal c

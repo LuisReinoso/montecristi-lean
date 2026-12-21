@@ -573,71 +573,71 @@ articulo,estado,archivo,nota
 516,sin_regla,,la transcripción judicial puede suplir la grabación original de radio o televisión
 517,sin_regla,,"tras el peritaje de la grabación, el fiscal pide formular cargos (acción pública) o el afectado presenta querella (acción privada); remite a esos trámites sin fijar plazo"
 518,sin_regla,,en los delitos de acción privada las reglas sobre medios de comunicación las aplica el juez
-519,sin_regla,,regla de trámite o definición sin cifra ni plazo
-520,sin_regla,,regla de trámite o definición sin cifra ni plazo
+519,sin_regla,,"cuatro fines de las medidas cautelares y de protección: víctimas, comparecencia, prueba y reparación"
+520,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"cautelares solo en delitos y a pedido del fiscal; obligatorias en femicidio y, las de protección, en delitos sexuales contra menores"
 521,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,revocatoria al desaparecer las causas o cumplirse el plazo constitucional (caducidad del Art. 541)
-522,sin_regla,,regla de trámite o definición sin cifra ni plazo
-523,sin_regla,,regla de trámite o definición sin cifra ni plazo
+522,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,seis medidas personales y en cuáles se puede agregar el dispositivo electrónico (I-539)
+523,sin_regla,,la prohibición de salir del país la dispone el juez a pedido del fiscal y se notifica a las autoridades; no fija duración
 524,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"informe en 48 horas, o inmediato si la persona no se presenta"
-525,sin_regla,,regla de trámite o definición sin cifra ni plazo
-526,sin_regla,,regla de trámite o definición sin cifra ni plazo
+525,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,dispositivo electrónico obligatorio en el arresto domiciliario (I-539)
+526,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,cualquier persona puede aprehender en delito flagrante de acción pública
 527,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,persecución ininterrumpida hasta 48 horas
-528,sin_regla,,regla de trámite o definición sin cifra ni plazo
+528,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"fuera de la flagrancia, un particular solo aprehende a fugados y prófugos"
 529,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"audiencia de calificación en 24 horas, igual al Art. 77.1 de la Constitución"
-529.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-530,sin_regla,,regla de trámite o definición sin cifra ni plazo
-531,sin_regla,,regla de trámite o definición sin cifra ni plazo
+529.1,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,identificación pública del aprehendido con las condiciones de la sentencia 28-23-IN/26
+530,sin_regla,,"el juez ""podrá"" ordenar la detención por escrito y sin audiencia, a pedido motivado; las veinticuatro horas están en el Art. 532"
+531,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,tres requisitos de la boleta de detención
 532,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,detención hasta 24 horas; retención de vehículos hasta 72 horas
-533,sin_regla,,regla de trámite o definición sin cifra ni plazo
-533.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+533,sin_regla,,"derechos que se informan a la persona detenida y aviso ""inmediato"" al consulado si es extranjera; no dice qué pasa si se omite"
+533.1,sin_regla,,zona separada para el servidor detenido por actos en cumplimiento del deber; describe el lugar de custodia
 534,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,requisitos de la prisión preventiva: acción pública y pena superior a un año
 534.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 535,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,tras la caducidad no se ordena de nuevo
 536,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"sustitución excluida solo en peculado, sobreprecios y corrupción privada, tras las sentencias 8-20-CN/21 y 49-21-CN/25"
 537,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"arresto domiciliario: embarazo y 90 o 180 días tras el parto, 65 años (Art. 38.7 de la Constitución, I-513)"
-538,sin_regla,,regla de trámite o definición sin cifra ni plazo
+538,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,la caución admisible y rendida suspende la prisión preventiva
 539,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"improcedencia: acción privada, contravención, pena hasta un año"
-540,sin_regla,,regla de trámite o definición sin cifra ni plazo
+540,sin_regla,,toda decisión sobre la prisión preventiva se toma en audiencia oral y con motivación
 541,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"caducidad en 180 o 365 días, igual al Art. 77.9 de la Constitución; tiempo excluido"
-542,sin_regla,,regla de trámite o definición sin cifra ni plazo
+542,sin_regla,,si se incumple la medida no privativa el fiscal pide una privativa; concederla o no es decisión del juez con los Arts. 534 y 539
 542.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-543,sin_regla,,regla de trámite o definición sin cifra ni plazo
+543,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,la caución suspende los efectos de la prisión; puede darla la persona procesada o un garante
 544,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"cinco causas de inadmisión de la caución; entre ellas, pena mayor a cinco años"
-545,sin_regla,,regla de trámite o definición sin cifra ni plazo
-546,sin_regla,,regla de trámite o definición sin cifra ni plazo
+545,sin_regla,,"trámite de la caución en audiencia; el monto depende de las circunstancias, la infracción y el daño, sin tabla"
+546,sin_regla,,"documentos que acompañan cada forma de caución: hipoteca, prenda, dinero, póliza o garante"
 547,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,hasta diez días para que el garante presente a la persona procesada; el excedente de la reparación se devuelve
-548,sin_regla,,regla de trámite o definición sin cifra ni plazo
-549,sin_regla,,regla de trámite o definición sin cifra ni plazo
-550,sin_regla,,regla de trámite o definición sin cifra ni plazo
-550.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
+548,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,seis causas para cancelar y devolver la caución
+549,sin_regla,,"ocho medidas cautelares sobre bienes que el juez puede escoger, sin condición propia para cada una"
+550,sin_regla,,"clausura, suspensión o intervención de la persona jurídica; tienen prelación sobre los trámites administrativos"
+550.1,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"suspensión del contrato público en peculado, con informe favorable de la Contraloría"
 551,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,audiencia en 24 horas para inmovilizar bienes
-552,sin_regla,,regla de trámite o definición sin cifra ni plazo
-552.1,sin_regla,,regla de trámite o definición sin cifra ni plazo
-553,sin_regla,,regla de trámite o definición sin cifra ni plazo
-554,sin_regla,,regla de trámite o definición sin cifra ni plazo
-555,sin_regla,,regla de trámite o definición sin cifra ni plazo
-556,sin_regla,,regla de trámite o definición sin cifra ni plazo
+552,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,inmovilización de bienes de quien consta en la lista de la ONU
+552.1,sin_regla,,la Fiscalía pide inmovilizar bienes en el extranjero y la Procuraduría ejecuta el comiso; reparte tareas
+553,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,se levanta la inmovilización al salir de la lista o por terceros de buena fe; acceso para gastos básicos
+554,sin_regla,,"las medidas reales cubren ""valores suficientes"" que el juez fija con equidad, sin fórmula"
+555,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,al ir a juicio se retiene el valor de la multa más la reparación
+556,sin_regla,,"prohibición temporal de mover fondos y bienes, hasta la decisión definitiva; no fija un tope de tiempo"
 557,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"cuenta de bienes comisados: 60, 20 y 20 por ciento (I-530); venta anticipada tras un año de ausencia"
 558,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,parte policial en 24 horas; pensión provisional si no tiene otra
 558.1,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"apoyo de subsistencia a hijos menores de 21 años, con discapacidad o dependientes"
-559,sin_regla,,regla de trámite o definición sin cifra ni plazo
-560,sin_regla,,regla de trámite o definición sin cifra ni plazo
-561,sin_regla,,regla de trámite o definición sin cifra ni plazo
-562,sin_regla,,regla de trámite o definición sin cifra ni plazo
+559,sin_regla,,el juez puede ordenar dispositivos electrónicos para cumplir medidas de protección o en favor de la víctima
+560,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,actos que deben constar por escrito
+561,sin_regla,,las actas son un resumen de lo relevante y el Consejo de la Judicatura archiva las audiencias
+562,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,"audiencias públicas, salvo tres materias reservadas"
 563,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,sentencia escrita notificada en diez días; la inasistencia de la defensa suspende la caducidad de la prisión preventiva
-564,sin_regla,,regla de trámite o definición sin cifra ni plazo
-565,sin_regla,,regla de trámite o definición sin cifra ni plazo
-566,sin_regla,,regla de trámite o definición sin cifra ni plazo
-567,sin_regla,,regla de trámite o definición sin cifra ni plazo
+564,sin_regla,,poderes de dirección del juez en la audiencia; las decisiones se toman en ella
+565,sin_regla,,"audiencia telemática por cooperación, seguridad o utilidad procesal, causas que valora el juez, y requisitos técnicos de la conexión"
+566,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,las restricciones a la publicidad se ordenan a petición de parte
+567,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,tres causas para restringir la publicidad de la audiencia
 568,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,reanudación en cinco días; receso de hasta dos horas el mismo día
 569,sin_regla,,"ejemplos de actuaciones que se pueden objetar (prueba ilegal, preguntas capciosas, silencio del procesado); la o el juzgador acepta o niega la objeción"
 570,sin_regla,,"justicia especializada en femicidio y violencia: jueces, fiscales y defensores competentes, investigación inicial como femicidio y consulta a los huérfanos sobre el apellido"
-571,sin_regla,,regla de trámite o definición sin cifra ni plazo
+571,sin_regla,,"la competencia se impugna en cualquier momento y el juez incompetente remite el expediente ""inmediatamente"""
 572,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"excusa por parentesco (cuarto y segundo grado), juicio previo (dos o cinco años) y retardo del triple del tiempo legal"
 573,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"todos los días son hábiles, salvo para interponer y fundamentar recursos (I-531)"
 574,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,"audiencias en horario judicial, salvo autorización motivada o cargos en flagrancia"
 575,formalizado,LeyesEcuador/COIP/COIPAudienciasPlazos.lean,convocatoria con 72 horas de anticipación; 24 tras la detención investigativa
-576,sin_regla,,regla de trámite o definición sin cifra ni plazo
+576,sin_regla,,"copias electrónicas del expediente, y físicas si se justifica la necesidad, a costa de quien las pide"
 577,sin_regla,,regla de trámite o definición sin cifra ni plazo
 578,sin_regla,,regla de trámite o definición sin cifra ni plazo
 579,sin_regla,,regla de trámite o definición sin cifra ni plazo
