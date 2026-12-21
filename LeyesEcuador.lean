@@ -219,6 +219,10 @@ import LeyesEcuador.LeySeguridadSocial.LssPrestacionesYTransicion
 import LeyesEcuador.CodigoDemocracia.CdJuntasYEscrutinio
 import LeyesEcuador.CodigoDemocracia.CdFinanciamientoYContencioso
 import LeyesEcuador.CodigoTributario.CTribReforma2026
+import LeyesEcuador.CodigoTributario.CTribObligacionExtincion
+import LeyesEcuador.CodigoTributario.CTribActosReclamos
+import LeyesEcuador.CodigoTributario.CTribEjecucionRemate
+import LeyesEcuador.CodigoTributario.CTribInfracciones
 import LeyesEcuador.COGEP.COGEPCitacionPruebaYEjecucion
 import LeyesEcuador.COOTAD.CootadAutoridades
 import LeyesEcuador.COOTAD.CootadCompetenciasFinanzas
@@ -251,6 +255,10 @@ import LeyesEcuador.COIP.COIPContravenciones
 import LeyesEcuador.COIP.COIPAgravantesOportunidad
 import LeyesEcuador.COIP.COIPAcusacionDiligencias
 import LeyesEcuador.COIP.COIPEvidenciasCooperacion
+import LeyesEcuador.COIP.COIPCaucionProteccion
+import LeyesEcuador.COIP.COIPAudienciasPlazos
+import LeyesEcuador.COIP.COIPExpeditosRecursos
+import LeyesEcuador.COIP.COIPRehabilitacionDisciplina
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento

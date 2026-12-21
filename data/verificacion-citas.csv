@@ -1256,6 +1256,94 @@ VistoBueno.lean,28,codigo-trabajo,13,sí,sí,1.0,621,621,sí,dictará su resoluc
 VistoBueno.lean,46,codigo-trabajo,12,sí,sí,1.0,622,622,sí,siempre que consigne el valor de la remuneración equivalente a un mes
 VistoBueno.lean,49,codigo-trabajo,13,sí,sí,1.0,622,622,sí,la misma que será entregada al trabajador si el visto bueno fuere negado
 VistoBueno.lean,60,codigo-trabajo,11,sí,sí,1.0,623,623,sí,dictará su resolución en el término máximo de cuatro días improrrogables
+CTribActosReclamos.lean,31,codigo-tributario,22,sí,no,1.0,83 115,83,sí,son actos administrativos firmes aquellos respecto de los cuales no se hubiere presentado reclamo alguno dentro del plaz
+CTribActosReclamos.lean,40,codigo-tributario,20,sí,no,1.0,84,84,sí,respecto de los cuales no se hubiere interpuesto o no se hubiere previsto recurso ulterior en la misma vía administrativ
+CTribActosReclamos.lean,46,codigo-tributario,11,sí,no,1.0,82,82,sí,serán ejecutivos desde que se encuentren firmes o se hallen ejecutoriados
+CTribActosReclamos.lean,68,codigo-tributario,40,sí,no,1.0,12 89,89,sí,se podrá rectificar los errores de hecho o de cálculo en que se hubiere incurrido dentro del año siguiente a la presenta
+CTribActosReclamos.lean,92,codigo-tributario,36,sí,no,1.0,innumerado-tras-94-1,innumerado-tras-94-1,sí,deberá dar inicio a los procesos de determinación dentro de los treinta 30 días hábiles siguientes a la recepción de la
+CTribActosReclamos.lean,101,codigo-tributario,20,sí,no,1.0,innumerado-tras-94-1,innumerado-tras-94-1,sí,si la caducidad ocurriere en el transcurso de este plazo no se establecerá responsabilidad administrativa para el servid
+CTribActosReclamos.lean,123,codigo-tributario,28,sí,no,1.0,innumerado-tras-94-1,innumerado-tras-94-1,sí,sus familiares hasta el segundo grado de consanguinidad y segundo de afinidad podrán requerir en cualquier momento a la
+CTribActosReclamos.lean,145,codigo-tributario,57,sí,no,1.0,98,98,sí,no podrá requerirse la información a la que se refiere el inciso anterior a los ministros del culto en asuntos relativos
+CTribActosReclamos.lean,167,codigo-tributario,23,sí,no,1.0,114,114,sí,si la notificación fuere recibida en un día u hora inhábil surtirá efectos el primer día hábil o laborable siguiente a l
+CTribActosReclamos.lean,183,codigo-tributario,36,sí,no,1.0,127,127,sí,no interrumpirá el plazo que la autoridad administrativa tiene para resolver el reclamo a menos que aquellos hubieren si
+CTribActosReclamos.lean,206,codigo-tributario,37,sí,no,1.0,134,134,sí,si la resolución expresa admite en su totalidad el reclamo terminará la controversia si lo hace en parte servirá de elem
+CTribActosReclamos.lean,220,codigo-tributario,29,sí,no,1.0,138,138,sí,si los datos proporcionados para la consulta fueren exactos la absolución obligará a la administración a partir de la fe
+CTribActosReclamos.lean,230,codigo-tributario,10,sí,no,1.0,139,139,sí,cuando provengan o hubieren sido expedidos por autoridad manifiestamente incompetente
+CTribActosReclamos.lean,233,codigo-tributario,20,sí,no,1.0,139,139,sí,siempre que se haya obstado el derecho de defensa o que la omisión hubiere influido en la decisión del reclamo
+CTribActosReclamos.lean,244,codigo-tributario,20,sí,no,1.0,142,142,sí,le impondrá una sanción de cuarenta a cuatrocientos dólares de los estados unidos de américa según la gravedad del caso
+CTribActosReclamos.lean,255,codigo-tributario,10,sí,no,1.0,142,142,sí,pudiendo ordenar aun la destitución del cargo de comprobarse reincidencia
+CTribEjecucionRemate.lean,24,codigo-tributario,25,sí,no,1.0,150,150,sí,la falta de alguno de los requisitos establecidos en este artículo excepto el señalado en el numeral 6 causará la nulida
+CTribEjecucionRemate.lean,47,codigo-tributario,51,sí,no,1.0,152,152,sí,no se concederán facilidades de pago sobre los tributos percibidos y retenidos por agentes de percepción y retención pag
+CTribEjecucionRemate.lean,70,codigo-tributario,26,sí,no,1.0,154,154,sí,se suspenderá el procedimiento de ejecución que se hubiere iniciado respecto a la obligación u obligaciones tributarias
+CTribEjecucionRemate.lean,82,codigo-tributario,10,sí,no,1.0,157,157,sí,deberán ser atendidos dentro del término de diez 10 días
+CTribEjecucionRemate.lean,95,codigo-tributario,31,sí,no,1.0,162,162,sí,antes del remate podrá decretarse la acumulación de procesos respecto de los cuales estuviere vencido el plazo para dedu
+CTribEjecucionRemate.lean,121,codigo-tributario,55,sí,no,1.0,166,166,sí,prefiriendo en su orden dinero metales preciosos títulos de acciones y valores fiduciarios joyas y objetos de arte fruto
+CTribEjecucionRemate.lean,148,codigo-tributario,12,sí,no,1.0,172,172,sí,no impedirá el embargo dispuesto por el ejecutor en el procedimiento coactivo
+CTribEjecucionRemate.lean,151,codigo-tributario,26,sí,no,1.0,172,172,sí,no se aplicará lo dispuesto en el inciso primero de este artículo cuando el crédito tributario no tuviere preferencia se
+CTribEjecucionRemate.lean,163,codigo-tributario,24,sí,no,1.0,174,174,sí,no podrán cancelarse por embargos decretados posteriormente por funcionarios ejecutores de otras administraciones tribut
+CTribEjecucionRemate.lean,167,codigo-tributario,12,sí,no,1.0,174,174,sí,hacer valer su prelación luego de satisfecho el crédito del primer ejecutante
+CTribEjecucionRemate.lean,183,codigo-tributario,20,sí,no,1.0,175,175,sí,desde que se hubiere decretado el embargo de bienes hasta antes del remate acompañando el título en que se funde
+CTribEjecucionRemate.lean,188,codigo-tributario,24,sí,no,1.0,175,175,sí,el pago de estos créditos procederá cuando el deudor en escrito presentado al ejecutor consienta expresamente en ello si
+CTribEjecucionRemate.lean,208,codigo-tributario,31,sí,no,1.0,178,178,sí,suspende el procedimiento coactivo hasta que el tribunal distrital de lo fiscal la resuelva previo el trámite que este c
+CTribEjecucionRemate.lean,212,codigo-tributario,26,sí,no,1.0,178,178,sí,no se suspenderá la coactiva pero si llegare a verificarse el remate no surtirá efecto ni podrá decretarse la adjudicaci
+CTribEjecucionRemate.lean,216,codigo-tributario,21,sí,no,1.0,178,178,sí,la tercería excluyente no suspenderá la ejecución sino a partir de que el tribunal de lo contencioso tributario así lo o
+CTribEjecucionRemate.lean,232,codigo-tributario,33,sí,no,1.0,180,180,sí,el avalúo pericial no podrá ser inferior al último avalúo que hubiere practicado la municipalidad del lugar en que se en
+CTribEjecucionRemate.lean,236,codigo-tributario,19,sí,no,1.0,180,180,sí,no podrá ser inferior a las cotizaciones respectivas que hubieren en la bolsa de valores al momento de practicarlo
+CTribEjecucionRemate.lean,252,codigo-tributario,22,sí,no,1.0,187,187,sí,la falta de fijación de domicilio no anulará la postura pero en tal caso no se notificarán al postor las providencias re
+CTribEjecucionRemate.lean,262,codigo-tributario,23,sí,no,1.0,21 193,193,sí,los saldos del valor de las posturas ofrecidas a plazo devengarán el máximo de interés establecido en el artículo 21 de
+CTribEjecucionRemate.lean,273,codigo-tributario,31,sí,no,1.0,194 198,194,sí,responderá de la quiebra del remate o sea del valor de la diferencia existente entre el precio que ofreció pagar y el qu
+CTribEjecucionRemate.lean,277,codigo-tributario,21,sí,no,1.0,194 198,198,sí,la diferencia que exista entre estas posturas se pagará de la suma consignada con la oferta desistida sin opción a recla
+CTribEjecucionRemate.lean,281,codigo-tributario,18,sí,no,1.0,194,194,sí,se pagarán con la cantidad consignada con la postura y si ésta fuere insuficiente con bienes del postor
+CTribEjecucionRemate.lean,301,codigo-tributario,17,sí,no,1.0,200,200,sí,cuando se trate de semovientes y el costo de su mantenimiento resultare oneroso a juicio del depositario
+CTribEjecucionRemate.lean,304,codigo-tributario,17,sí,no,1.0,200,200,sí,cuando se trate de bienes fungibles o de artículos de fácil descomposición o con fecha de expiración
+CTribEjecucionRemate.lean,307,codigo-tributario,12,sí,no,1.0,200,200,sí,cuando se hubieren efectuado dos subastas sin que se presenten posturas admisibles
+CTribEjecucionRemate.lean,310,codigo-tributario,35,sí,no,1.0,200,200,sí,siempre que dicha venta sea por un valor no menor al avalúo pericial efectuado y que el producto de dicha venta se desti
+CTribEjecucionRemate.lean,325,codigo-tributario,25,sí,no,1.0,204,204,sí,habrá lugar a segundo señalamiento para el remate cuando en el primero no se hubieren presentado postores o cuando las p
+CTribEjecucionRemate.lean,336,codigo-tributario,26,sí,no,1.0,205,205,sí,antes de cerrarse el remate o la subasta en su caso el deudor podrá librar sus bienes pagando en el acto la deuda intere
+CTribEjecucionRemate.lean,354,codigo-tributario,26,sí,no,1.0,206,206,sí,a sus cónyuges convivientes con derecho y parientes dentro del cuarto grado de consanguinidad y segundo de afinidad adqu
+CTribEjecucionRemate.lean,358,codigo-tributario,14,sí,no,1.0,206,206,sí,a quienes de cualquier modo hubieren intervenido en dichos procedimientos salvo los terceristas coadyuvantes
+CTribEjecucionRemate.lean,370,codigo-tributario,21,sí,no,1.0,185 208,208,sí,a falta de postura admisible por la base legal señalada o en caso contrario por el valor de la mejor postura
+CTribEjecucionRemate.lean,390,codigo-tributario,6,sí,no,1.0,212,212,sí,sólo podrán oponerse las excepciones siguientes
+CTribEjecucionRemate.lean,422,codigo-tributario,28,sí,no,1.0,212,212,sí,hallarse en trámite la petición de facilidades para el pago o no estar vencido ninguno de los plazos concedidos ni en mo
+CTribEjecucionRemate.lean,430,codigo-tributario,24,sí,no,1.0,216,216,sí,podrá imponer una multa de veinte a cuatrocientos dólares sin perjuicio de ordenar la destitución del cargo del funciona
+CTribEjecucionRemate.lean,442,codigo-tributario,25,sí,no,1.0,297,297,sí,sobre el valor de las obligaciones tributarias pagadas por consignación no habrá lugar al cobro de intereses desde la fe
+CTribInfracciones.lean,41,codigo-tributario,32,sí,no,1.0,306 307,306,sí,cuando se ha realizado el pago conforme a un erróneo acto de determinación o de acuerdo a una acta de fiscalización u ot
+CTribInfracciones.lean,45,codigo-tributario,18,sí,no,1.0,306 307,306,sí,cuando se ha pagado una obligación tributaria inexistente en todo o en parte por cuenta propia o ajena
+CTribInfracciones.lean,48,codigo-tributario,20,sí,no,1.0,306 307,307,sí,cuando el pago se lo ha verificado después de dictada la resolución administrativa en el reclamo que se hubiere presenta
+CTribInfracciones.lean,51,codigo-tributario,26,sí,no,1.0,306 307,307,sí,si el interesado pagó la obligación tributaria después de presentada su demanda de impugnación se estará a lo dispuesto
+CTribInfracciones.lean,72,codigo-tributario,29,sí,no,1.0,311,311,sí,las normas tributarias punitivas sólo regirán para el futuro sin embargo tendrán efecto retroactivo las que supriman inf
+CTribInfracciones.lean,98,codigo-tributario,14,sí,no,1.0,311,311,sí,se aplicarán aun cuando hubiere sentencia condenatoria no ejecutada ni cumplida en su totalidad
+CTribInfracciones.lean,116,codigo-tributario,30,sí,no,1.0,321,321,sí,responderán solidariamente con sus representantes directivos gerentes administradores o mandatarios por las sanciones pe
+CTribInfracciones.lean,121,codigo-tributario,17,sí,no,1.0,321,321,sí,por las sanciones pecuniarias que correspondan a infracciones tributarias de sus dependientes o empleados en igual caso
+CTribInfracciones.lean,142,codigo-tributario,29,sí,no,1.0,innumerado-tras-329-2,innumerado-tras-329-2,sí,por la naturaleza de las actividades económicas de los infractores no pueda aplicarse la sanción de clausura la administ
+CTribInfracciones.lean,151,codigo-tributario,36,sí,no,1.0,innumerado-tras-329-5,innumerado-tras-329-5,sí,podrá rehabilitarlas si hubiere transcurrido un año desde la ejecutoria de la resolución administrativa o sentencia que
+CTribInfracciones.lean,170,codigo-tributario,26,sí,no,1.0,innumerado-tras-329-7,innumerado-tras-329-7,sí,se impondrá al funcionario o empleado que fuere responsable como autor cómplice o encubridor de un delito o en el caso d
+CTribObligacionExtincion.lean,22,codigo-tributario,26,sí,no,1.0,27,27,sí,la responsabilidad establecida en este artículo se limita al valor de los bienes administrados y al de las rentas que se
+CTribObligacionExtincion.lean,38,codigo-tributario,29,sí,no,1.0,27 30.7,30.7,sí,el representante legal de una persona jurídica no será responsable solidario de las obligaciones que se deriven de su ge
+CTribObligacionExtincion.lean,67,codigo-tributario,44,sí,no,1.0,30,30,sí,son los únicos obligados ante éste en la medida en que se haya verificado la retención o percepción de los tributos y es
+CTribObligacionExtincion.lean,86,codigo-tributario,38,sí,no,1.0,30.3,30.3,sí,el cumplimiento de uno o varios los criterios previstos en este artículo la autoridad tributaria aplicará el tratamiento
+CTribObligacionExtincion.lean,96,codigo-tributario,18,sí,no,1.0,30.3,30.3,sí,las modificaciones normativas únicamente aplicarán para contratos celebrados a partir de la entrada en vigor de la modif
+CTribObligacionExtincion.lean,105,codigo-tributario,23,sí,no,1.0,30.5,30.5,sí,los efectos del nuevo pronunciamiento serán aplicados por la autoridad tributaria exclusivamente a los actos y hechos ef
+CTribObligacionExtincion.lean,116,codigo-tributario,18,sí,no,1.0,33,33,sí,la exención sólo comprenderá los tributos que estuvieren vigentes a la fecha de la expedición de la ley
+CTribObligacionExtincion.lean,119,codigo-tributario,18,sí,no,1.0,33,33,sí,no se extenderá a los tributos que se instituyan con posterioridad a ella salvo disposición expresa en contrario
+CTribObligacionExtincion.lean,129,codigo-tributario,19,sí,no,1.0,34,34,sí,podrá ser modificada o derogada por ley posterior sin embargo la concedida por determinado plazo subsistirá hasta su exp
+CTribObligacionExtincion.lean,145,codigo-tributario,18,sí,no,1.0,36,36,sí,la obligación tributaria se causará únicamente en proporción a la parte o partes que no gozan de exención
+CTribObligacionExtincion.lean,163,codigo-tributario,29,sí,no,1.0,41,41,sí,deberá satisfacerse en el tiempo que señale la ley tributaria respectiva o su reglamento y a falta de tal señalamiento e
+CTribObligacionExtincion.lean,167,codigo-tributario,22,sí,no,1.0,41,41,sí,podrá también cumplirse en las fechas que se fijen en los convenios de pago que se celebren de acuerdo con la ley
+CTribObligacionExtincion.lean,184,codigo-tributario,18,sí,no,1.0,43,43,sí,cuando el pago se efectúe mediante cheque no certificado la obligación tributaria se extinguirá únicamente al hacerse ef
+CTribObligacionExtincion.lean,197,codigo-tributario,24,sí,no,1.0,43,43,sí,los títulos valores de que trata esta norma se recibirán al valor de su adquisición en las bolsas de valores más tres pu
+CTribObligacionExtincion.lean,225,codigo-tributario,18,sí,no,1.0,51 52,51,sí,siempre que dichos créditos no se hallen prescritos y los tributos respectivos sean administrados por el mismo organismo
+CTribObligacionExtincion.lean,228,codigo-tributario,20,sí,no,1.0,51 52,52,sí,se compensarán de igual manera con créditos que no se hallen prescritos de un contribuyente contra el mismo sujeto activ
+CTribObligacionExtincion.lean,231,codigo-tributario,27,sí,no,1.0,51 52,52,sí,no se admitirá la compensación de créditos con el producto de tributos recaudados por personas naturales o jurídicas que
+CTribObligacionExtincion.lean,251,codigo-tributario,8,sí,no,1.0,51,51,sí,las deudas tributarias se compensarán total o parcialmente
+CTribObligacionExtincion.lean,259,codigo-tributario,12,sí,no,1.0,56.3,56.3,sí,siempre y cuando hubieren presentado las declaraciones respectivas y realizado algún pago
+CTribObligacionExtincion.lean,262,codigo-tributario,34,sí,no,1.0,56.3,56.3,sí,los sujetos pasivos que no hubieren presentado las declaraciones de impuestos hasta la fecha en que se notifique la orde
+CTribObligacionExtincion.lean,280,codigo-tributario,20,sí,no,1.0,56.8,56.8,sí,valdrá y surtirá efectos si y sólo si se instrumenta en un acta de mediación suscrita por un mediador calificado
+CTribObligacionExtincion.lean,291,codigo-tributario,15,sí,no,1.0,56.10,56.10,sí,en caso de que la transacción fuese parcial se emitirá el respectivo título de crédito
+CTribObligacionExtincion.lean,294,codigo-tributario,19,sí,no,1.0,56.10,56.10,sí,si el acta transaccional se refiere a la totalidad de las obligaciones la misma constituirá título de crédito suficiente
+CTribObligacionExtincion.lean,301,codigo-tributario,13,sí,no,1.0,56.15,56.15,sí,las actas transaccionales podrán ser ejecutadas desde el día siguiente a su suscripción
+CTribObligacionExtincion.lean,317,codigo-tributario,23,sí,no,1.0,60,60,sí,se considerarán domiciliados en el ecuador los extranjeros que aunque residan en el exterior aparezcan percibiendo en el
+CTribObligacionExtincion.lean,321,codigo-tributario,19,sí,no,1.0,60,60,sí,si no fuere posible precisar de este modo el domicilio se tendrá como tal la capital de la república
 CTribReforma2026.lean,35,codigo-tributario,16,sí,no,1.0,11,11,sí,las normas que se refieran a tributos cuya determinación o liquidación deban realizarse por períodos anuales
 CTribReforma2026.lean,36,codigo-tributario,24,sí,no,1.0,11,11,sí,se aplicarán desde el primer día del siguiente año calendario y desde el primer día del mes siguiente cuando se trate de
 CTribReforma2026.lean,63,codigo-tributario,15,sí,no,1.0,104 132,132,sí,120 días hábiles contados desde el día hábil siguiente al de la presentación del reclamo
@@ -1268,35 +1356,36 @@ Caducidad.lean,45,codigo-tributario,17,sí,no,1.0,94,94,sí,la facultad determin
 Caducidad.lean,72,codigo-tributario,47,sí,no,1.0,95,95,sí,se entenderá que la orden de determinación no produce efecto legal alguno cuando los actos de fiscalización no se inicia
 Caducidad.lean,85,codigo-tributario,56,sí,no,1.0,95,95,sí,si al momento de notificarse con la orden de determinación faltare menos de un año para que opere la caducidad según lo
 Caducidad.lean,91,codigo-tributario,46,sí,no,1.0,95,95,sí,si la orden de determinación fuere notificada al sujeto pasivo cuando se encuentra pendiente de discurrir un lapso mayor
-Coactiva.lean,24,codigo-tributario,15,sí,no,1.0,151,151,sí,emitido un título de crédito se notificará al deudor concediéndole ocho días para el pago
-Coactiva.lean,28,codigo-tributario,35,sí,no,1.0,161,161,sí,paguen la deuda o dimitan bienes dentro de veinte días contados desde el siguiente al de la citación de esta providencia
-Coactiva.lean,47,codigo-tributario,23,sí,no,1.0,169,169,sí,será responsable solidariamente del pago de la obligación tributaria del coactivado si dentro de tres días de la notific
-Coactiva.lean,52,codigo-tributario,21,sí,no,1.0,171,171,sí,el alguacil los sellará y los depositará en las oficinas del ejecutor donde será abierto dentro del término de tres días
-Coactiva.lean,56,codigo-tributario,17,sí,no,1.0,176,176,sí,de esta decisión podrá apelarse dentro de tres días para ante el tribunal distrital de lo fiscal
-Coactiva.lean,60,codigo-tributario,17,sí,no,1.0,189,189,sí,dentro de los tres días posteriores al remate el ejecutor examinará la legalidad de las posturas presentadas
-Coactiva.lean,64,codigo-tributario,21,sí,no,1.0,191,191,sí,de esta providencia se concederá recurso para ante el tribunal distrital de lo fiscal si fuere interpuesto dentro de tre
-Coactiva.lean,68,codigo-tributario,11,sí,no,1.0,191,191,sí,el que lo resolverá dentro de diez días sin otra sustanciación
-Coactiva.lean,72,codigo-tributario,20,sí,no,1.0,192,192,sí,el ejecutor dispondrá que el postor declarado preferente consigne dentro de cinco días el saldo del valor ofrecido de co
-Coactiva.lean,76,codigo-tributario,24,sí,no,1.0,192,192,sí,si el primer postor no efectúa esa consignación se declarará la quiebra del remate y se notificará al postor que le siga
-Coactiva.lean,90,codigo-tributario,16,sí,no,1.0,201,201,sí,a fin de que dentro de cinco días manifiesten si les interesa o no la compra
-Coactiva.lean,94,codigo-tributario,16,sí,no,1.0,202,202,sí,el ejecutor dispondrá que el comprador deposite el saldo del precio en veinte y cuatro horas
-Coactiva.lean,98,codigo-tributario,19,sí,no,1.0,209,209,sí,se podrá apelar para ante el tribunal distrital de lo fiscal dentro de tres días contados desde la notificación
-Coactiva.lean,104,codigo-tributario,24,sí,no,1.0,177,177,sí,protestando con juramento hacerlo en un plazo no menor de diez días ni mayor de treinta que el funcionario ejecutor conc
-Coactiva.lean,115,codigo-tributario,17,sí,no,1.0,181,181,sí,con el que se conformará el coactivado o nominará el suyo dentro de dos días de notificado
-Coactiva.lean,119,codigo-tributario,22,sí,no,1.0,181,181,sí,en la misma providencia les concederá un plazo no mayor de cinco días salvo casos especiales para la presentación de sus
-Coactiva.lean,131,codigo-tributario,44,sí,no,1.0,183,183,sí,si el embargo recae en dinero de propiedad del deudor el pago se hará con el dinero aprehendido y concluirá el procedimi
-Coactiva.lean,146,codigo-tributario,24,sí,no,1.0,183,183,sí,de no obtenerse dentro de treinta días la venta de estos valores en la bolsa correspondiente se efectuará el remate en l
-Coactiva.lean,153,codigo-tributario,13,sí,no,1.0,184,184,sí,señalamiento que se publicará por tres veces en días distintos por la prensa
-Coactiva.lean,162,codigo-tributario,15,sí,no,1.0,186,186,sí,las ofertas se presentarán de quince a dieciocho horas ante el secretario de la coactiva
-Coactiva.lean,173,codigo-tributario,26,sí,no,1.0,185,185,sí,la base para las posturas será del 75 del avalúo de los bienes a rematarse en el primer señalamiento y del 50 en el segu
-Coactiva.lean,182,codigo-tributario,33,sí,no,1.0,188,188,sí,no serán admisibles las posturas que no vayan acompañadas de por lo menos el 10 del valor de la oferta en dinero efectiv
-Coactiva.lean,186,codigo-tributario,41,sí,no,1.0,188,188,sí,tampoco las que en el primer señalamiento ofrezcan menos de las dos terceras partes del avalúo de los bienes a rematarse
-Coactiva.lean,212,codigo-tributario,25,sí,no,1.0,197,197,sí,será preciso consignar previamente o en el acto el 20 cuando menos del valor fijado como base inicial para el remate de
-Coactiva.lean,238,codigo-tributario,20,sí,no,1.0,190,190,sí,el ejecutor concederá a los postores concurrentes quince minutos para que puedan mejorar sus ofertas hasta por tres vece
-Coactiva.lean,243,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura se pregonará por tres veces más con intervalos de un minuto
-Coactiva.lean,247,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
-Coactiva.lean,260,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
-Coactiva.lean,274,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
+Coactiva.lean,25,codigo-tributario,15,sí,no,1.0,151,151,sí,emitido un título de crédito se notificará al deudor concediéndole ocho días para el pago
+Coactiva.lean,29,codigo-tributario,35,sí,no,1.0,161,161,sí,paguen la deuda o dimitan bienes dentro de veinte días contados desde el siguiente al de la citación de esta providencia
+Coactiva.lean,34,codigo-tributario,16,sí,no,1.0,157,157,sí,para la ejecución coactiva son hábiles todos los días excepto los feriados señalados en la ley
+Coactiva.lean,71,codigo-tributario,23,sí,no,1.0,169,169,sí,será responsable solidariamente del pago de la obligación tributaria del coactivado si dentro de tres días de la notific
+Coactiva.lean,76,codigo-tributario,21,sí,no,1.0,171,171,sí,el alguacil los sellará y los depositará en las oficinas del ejecutor donde será abierto dentro del término de tres días
+Coactiva.lean,80,codigo-tributario,17,sí,no,1.0,176,176,sí,de esta decisión podrá apelarse dentro de tres días para ante el tribunal distrital de lo fiscal
+Coactiva.lean,84,codigo-tributario,17,sí,no,1.0,189,189,sí,dentro de los tres días posteriores al remate el ejecutor examinará la legalidad de las posturas presentadas
+Coactiva.lean,88,codigo-tributario,21,sí,no,1.0,191,191,sí,de esta providencia se concederá recurso para ante el tribunal distrital de lo fiscal si fuere interpuesto dentro de tre
+Coactiva.lean,92,codigo-tributario,11,sí,no,1.0,191,191,sí,el que lo resolverá dentro de diez días sin otra sustanciación
+Coactiva.lean,96,codigo-tributario,20,sí,no,1.0,192,192,sí,el ejecutor dispondrá que el postor declarado preferente consigne dentro de cinco días el saldo del valor ofrecido de co
+Coactiva.lean,100,codigo-tributario,24,sí,no,1.0,192,192,sí,si el primer postor no efectúa esa consignación se declarará la quiebra del remate y se notificará al postor que le siga
+Coactiva.lean,114,codigo-tributario,16,sí,no,1.0,201,201,sí,a fin de que dentro de cinco días manifiesten si les interesa o no la compra
+Coactiva.lean,118,codigo-tributario,16,sí,no,1.0,202,202,sí,el ejecutor dispondrá que el comprador deposite el saldo del precio en veinte y cuatro horas
+Coactiva.lean,122,codigo-tributario,19,sí,no,1.0,209,209,sí,se podrá apelar para ante el tribunal distrital de lo fiscal dentro de tres días contados desde la notificación
+Coactiva.lean,128,codigo-tributario,24,sí,no,1.0,177,177,sí,protestando con juramento hacerlo en un plazo no menor de diez días ni mayor de treinta que el funcionario ejecutor conc
+Coactiva.lean,139,codigo-tributario,17,sí,no,1.0,181,181,sí,con el que se conformará el coactivado o nominará el suyo dentro de dos días de notificado
+Coactiva.lean,143,codigo-tributario,22,sí,no,1.0,181,181,sí,en la misma providencia les concederá un plazo no mayor de cinco días salvo casos especiales para la presentación de sus
+Coactiva.lean,155,codigo-tributario,44,sí,no,1.0,183,183,sí,si el embargo recae en dinero de propiedad del deudor el pago se hará con el dinero aprehendido y concluirá el procedimi
+Coactiva.lean,170,codigo-tributario,24,sí,no,1.0,183,183,sí,de no obtenerse dentro de treinta días la venta de estos valores en la bolsa correspondiente se efectuará el remate en l
+Coactiva.lean,177,codigo-tributario,13,sí,no,1.0,184,184,sí,señalamiento que se publicará por tres veces en días distintos por la prensa
+Coactiva.lean,186,codigo-tributario,15,sí,no,1.0,186,186,sí,las ofertas se presentarán de quince a dieciocho horas ante el secretario de la coactiva
+Coactiva.lean,197,codigo-tributario,26,sí,no,1.0,185,185,sí,la base para las posturas será del 75 del avalúo de los bienes a rematarse en el primer señalamiento y del 50 en el segu
+Coactiva.lean,206,codigo-tributario,33,sí,no,1.0,188,188,sí,no serán admisibles las posturas que no vayan acompañadas de por lo menos el 10 del valor de la oferta en dinero efectiv
+Coactiva.lean,210,codigo-tributario,41,sí,no,1.0,188,188,sí,tampoco las que en el primer señalamiento ofrezcan menos de las dos terceras partes del avalúo de los bienes a rematarse
+Coactiva.lean,236,codigo-tributario,25,sí,no,1.0,197,197,sí,será preciso consignar previamente o en el acto el 20 cuando menos del valor fijado como base inicial para el remate de
+Coactiva.lean,262,codigo-tributario,20,sí,no,1.0,190,190,sí,el ejecutor concederá a los postores concurrentes quince minutos para que puedan mejorar sus ofertas hasta por tres vece
+Coactiva.lean,267,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura se pregonará por tres veces más con intervalos de un minuto
+Coactiva.lean,271,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
+Coactiva.lean,284,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
+Coactiva.lean,298,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
 Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 145 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 222A 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
 Contencioso.lean,25,codigo-tributario,31,sí,no,1.0,279,279,sí,el funcionario ejecutor remitirá al tribunal distrital de lo fiscal dentro del plazo de cinco días copia del proceso coa
 Contencioso.lean,30,codigo-tributario,23,sí,no,1.0,286,286,sí,el ejecutor suspenderá el procedimiento de ejecución y dentro de las 48 horas siguientes remitirá el proceso al tribunal
@@ -1973,6 +2062,55 @@ COIPAmbiente.lean,234,coip,22,sí,no,1.0,260,260,sí,si producto de este ilícit
 COIPAmbiente.lean,237,coip,25,sí,no,1.0,260,260,sí,se sancionará con pena privativa de libertad de veintiséis a treinta años y multa de 1000 a 1500 salarios básicos unific
 COIPAmbiente.lean,265,coip,12,sí,sí,1.0,261,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
 COIPAmbiente.lean,269,coip,13,sí,sí,1.0,262,157 179 181 208A 208B 217 235 249 250 250.1 250.2 262 271 287 319 360 381,sí,será sancionada con pena privativa de libertad de seis meses a un año
+COIPAudienciasPlazos.lean,19,coip,15,sí,sí,1.0,563 621,563,sí,las sentencias se reducirán a escrito y se notificará dentro del plazo de diez días
+COIPAudienciasPlazos.lean,22,coip,24,sí,sí,1.0,563 621,621,sí,el tribunal ordenará se notifique con el contenido de la sentencia dentro del plazo de diez días posteriores a la finali
+COIPAudienciasPlazos.lean,28,coip,30,sí,sí,1.0,541 563,563,sí,dicha inasistencia suspenderá de pleno derecho el decurso de los plazos de la caducidad de la prisión preventiva hasta l
+COIPAudienciasPlazos.lean,41,coip,19,sí,sí,1.0,568 612,568,sí,deberá realizarse en un plazo no mayor a cinco días desde la fecha en que se suspende la audiencia
+COIPAudienciasPlazos.lean,44,coip,11,sí,sí,1.0,568 612,612,sí,de manera inmediata en un plazo no mayor a diez días
+COIPAudienciasPlazos.lean,49,coip,17,sí,sí,1.0,568,568,sí,podrá ordenar un receso de hasta dos horas siempre que la audiencia se reanude el mismo día
+COIPAudienciasPlazos.lean,54,coip,17,sí,sí,1.0,612,612,sí,en caso de no comparecer a la instalación de la audiencia la acusación particular se entenderá abandonada
+COIPAudienciasPlazos.lean,61,coip,29,sí,sí,1.0,572,572,sí,tener juicio con alguna de las partes o haberlo tenido dentro de los dos años precedentes si el juicio es civil y cinco
+COIPAudienciasPlazos.lean,73,coip,24,sí,sí,1.0,572,572,sí,ser cónyuge pareja en unión de hecho o pariente dentro del cuarto grado de consanguinidad o segundo de afinidad de algun
+COIPAudienciasPlazos.lean,78,coip,20,sí,sí,1.0,572,572,sí,solo cuando conste el crédito por documento público o por documento privado reconocido o inscrito con fecha anterior al
+COIPAudienciasPlazos.lean,88,coip,13,sí,sí,1.0,572,572,sí,no sustanciar el proceso en el triple del tiempo señalado por la ley
+COIPAudienciasPlazos.lean,114,coip,34,sí,sí,1.0,573,573,sí,para el trámite de los procesos penales y la práctica de los actos procesales son hábiles todos los días y horas excepto
+COIPAudienciasPlazos.lean,140,coip,17,sí,sí,1.0,574,574,sí,las audiencias se llevarán a cabo dentro del horario judicial establecido por el consejo de la judicatura
+COIPAudienciasPlazos.lean,144,coip,6,sí,sí,1.0,574,574,sí,podrán realizarse fuera del horario judicial
+COIPAudienciasPlazos.lean,159,coip,31,sí,sí,1.0,575,575,sí,deberá notificarse al menos con setenta y dos horas de anticipación a las partes testigos peritos y demás personas que i
+COIPAudienciasPlazos.lean,164,coip,13,sí,no,1.0,575,575,sí,deberá notificarse directamente a la persona con al menos veinticuatro horas de anticipación
+COIPAudienciasPlazos.lean,183,coip,7,sí,sí,1.0,599,599,sí,cumplimiento del plazo determinado en este código
+COIPAudienciasPlazos.lean,186,coip,17,sí,sí,1.0,599,599,sí,aun antes del cumplimiento del plazo siempre y cuando no existan petitorios pendientes de la parte procesada
+COIPAudienciasPlazos.lean,189,coip,13,sí,sí,1.0,599,599,sí,cuando transcurrido el plazo la o el fiscal no ha concluido la instrucción
+COIPAudienciasPlazos.lean,216,coip,32,sí,sí,1.0,632 633,632,sí,cuando la persona sentenciada incumpla cualquiera de las condiciones impuestas o transgreda el plazo pactado la o el juz
+COIPAudienciasPlazos.lean,220,coip,35,sí,sí,1.0,632 633,633,sí,una vez que la persona sentenciada haya cumplido con las condiciones y plazos establecidos en la suspensión condicional
+COIPAudienciasPlazos.lean,235,coip,25,sí,no,1.0,633.1,633.1,sí,quedarán suspendidas ipso iure bajo la única condición de que la persona extranjera no retorne al país en el plazo previ
+COIPAudienciasPlazos.lean,248,coip,24,sí,sí,1.0,637,637,sí,dentro de las veinticuatro horas siguientes a audiencia oral y pública en la que se definirá si se acepta o rechaza el p
+COIPAudienciasPlazos.lean,253,coip,19,sí,sí,1.0,637,637,sí,se podrá adoptar el procedimiento abreviado en la misma audiencia sin que para tal propósito se realice una nueva
+COIPCaucionProteccion.lean,21,coip,43,sí,sí,1.0,502,502,sí,nadie podrá ser llamado a declarar en juicio penal contra su cónyuge pareja o parientes hasta el cuarto grado de consang
+COIPCaucionProteccion.lean,31,coip,21,sí,sí,1.0,502,502,sí,serán admisibles las declaraciones voluntarias de las víctimas de una infracción o de sus parientes con independencia de
+COIPCaucionProteccion.lean,41,coip,23,sí,sí,1.0,503,503,sí,cuando existan más de veinte testigos y peritos la o el juzgador con los sujetos procesales determinarán cuántos y quién
+COIPCaucionProteccion.lean,48,coip,21,sí,sí,1.0,514,514,sí,la o el fiscal concederá el plazo de tres días para la remisión previniéndole de su responsabilidad en caso de incumplim
+COIPCaucionProteccion.lean,49,coip,6,sí,sí,1.0,514,514,sí,el proceso se seguirá contra ellos
+COIPCaucionProteccion.lean,58,coip,39,sí,sí,1.0,521 541,521,sí,si desaparecen las causas que dan origen a las medidas cautelares o de protección o si se cumple el plazo previsto en la
+COIPCaucionProteccion.lean,70,coip,24,sí,sí,1.0,524,524,sí,dentro de las cuarenta y ocho horas siguientes al día previsto para la presentación y de forma inmediata si ésta no se h
+COIPCaucionProteccion.lean,78,coip,17,sí,no,1.0,536,536,sí,en los delitos de peculado sobreprecios en contratación pública o actos de corrupción en el sector privado
+COIPCaucionProteccion.lean,83,coip,15,sí,sí,1.0,536,536,sí,la prisión preventiva podrá ser sustituida por las medidas cautelares establecidas en el presente código
+COIPCaucionProteccion.lean,90,coip,35,sí,no,1.0,536,536,sí,no cabe la sustitución en las infracciones sancionadas con pena privativa de libertad superior a cinco años ni en los de
+COIPCaucionProteccion.lean,94,coip,19,sí,no,1.0,536,536,sí,tampoco se podrá sustituir la prisión preventiva por otra medida cautelar cuando se trate de un caso de reincidencia
+COIPCaucionProteccion.lean,115,coip,21,sí,sí,1.0,544,544,sí,en los delitos en los que las víctimas son niñas niños o adolescentes personas con discapacidad o adultas o adultos mayo
+COIPCaucionProteccion.lean,119,coip,13,sí,sí,1.0,544,544,sí,cuando la persona procesada por cualquier motivo ocasione la ejecución de la caución
+COIPCaucionProteccion.lean,122,coip,31,sí,no,1.0,544,544,sí,en delitos contra la inviolabilidad de la vida secuestro en sus diferentes tipos de violencia contra la mujer o miembros
+COIPCaucionProteccion.lean,126,coip,20,sí,no,1.0,544,544,sí,cuando el presunto infractor haya sido condenado con anterioridad por un delito que atente contra el mismo bien jurídico
+COIPCaucionProteccion.lean,131,coip,14,sí,sí,1.0,544,544,sí,en los delitos cuya pena máxima privativa de libertad sea superior a cinco años
+COIPCaucionProteccion.lean,147,coip,30,sí,sí,1.0,547,547,sí,no podrá ser mayor a diez días bajo apercibimiento de ejecutarse la caución si en el plazo fijado el garante no presenta
+COIPCaucionProteccion.lean,163,coip,20,sí,sí,1.0,547,547,sí,hecha efectiva la caución su monto se destinará a garantizar la reparación integral de haber excedente se devolverá al o
+COIPCaucionProteccion.lean,175,coip,15,sí,sí,1.0,551,551,sí,se resolverán en audiencia oral pública y contradictoria en el plazo perentorio de veinticuatro horas
+COIPCaucionProteccion.lean,186,coip,33,sí,no,1.0,557,557,sí,de los valores de la cuenta especial el sesenta por ciento se abonará a la reparación integral ordenada en sentencia un
+COIPCaucionProteccion.lean,190,coip,14,sí,no,1.0,557,557,sí,un veinte por ciento se destinará a la entidad rectora de la política criminal
+COIPCaucionProteccion.lean,205,coip,29,sí,no,1.0,557,557,sí,en caso de que hubiera transcurrido un año desde la suspensión del proceso por la falta de comparecencia del procesado a
+COIPCaucionProteccion.lean,213,coip,12,sí,sí,1.0,558,558,sí,será remitido dentro de las veinticuatro horas siguientes a la autoridad competente
+COIPCaucionProteccion.lean,216,coip,47,sí,no,1.0,558,558,sí,la o el juzgador fijará simultáneamente una pensión que permita la subsistencia de las personas perjudicadas por la agre
+COIPCaucionProteccion.lean,227,coip,48,sí,no,1.0,558.1,558.1,sí,pago provisional del apoyo de subsistencia para los hijos e hijas menores de veintiún años o en situación de discapacida
 COIPContravenciones.lean,14,coip,16,sí,sí,1.0,388 389 390 391 392,388,sí,con multa equivalente al cuarenta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,17,coip,16,sí,sí,1.0,388 389 390 391 392,389,sí,con multa equivalente al treinta por ciento de un salario básico unificado del trabajador en general
 COIPContravenciones.lean,20,coip,16,sí,sí,1.0,388 389 390 391 392,390,sí,con multa equivalente al quince por ciento de un salario básico unificado del trabajador en general
@@ -2066,6 +2204,56 @@ COIPEvidenciasCooperacion.lean,105,coip,21,sí,no,1.0,477.1 477.5,477.5,sí,podr
 COIPEvidenciasCooperacion.lean,123,coip,24,sí,sí,1.0,484,484,sí,la autorización para utilizar la identidad no podrá extenderse por un período superior a dos años prorrogable por dos añ
 COIPEvidenciasCooperacion.lean,127,coip,33,sí,sí,1.0,493,493,sí,la o el fiscal propondrá a la o al juzgador una pena no menor del veinte por ciento del mínimo de la fijada para la infr
 COIPEvidenciasCooperacion.lean,130,coip,34,sí,sí,1.0,493,493,sí,la o el fiscal solicitará a la o al juzgador una pena no menor al diez por ciento del mínimo de la pena fijada para la i
+COIPExpeditosRecursos.lean,21,coip,9,sí,sí,1.0,642 643,642,sí,deberá realizarse en un plazo máximo de diez días
+COIPExpeditosRecursos.lean,24,coip,17,sí,sí,1.0,642 643,643,sí,tendrá lugar en un plazo máximo de diez días contados a partir de la fecha de notificación
+COIPExpeditosRecursos.lean,28,coip,23,sí,sí,1.0,642,642,sí,hasta tres días antes de la audiencia las partes realizarán el anuncio de pruebas por escrito salvo en el caso de contra
+COIPExpeditosRecursos.lean,37,coip,17,sí,sí,1.0,532 642 643,642,sí,su detención que no excederá de veinticuatro horas con el único fin de que comparezca a ella
+COIPExpeditosRecursos.lean,40,coip,17,sí,sí,1.0,532 642 643,643,sí,la detención no excederá de veinticuatro horas y tendrá como único fin su comparecencia a la audiencia
+COIPExpeditosRecursos.lean,46,coip,40,sí,sí,1.0,643,643,sí,no podrá diferirse la audiencia sino a solicitud expresa y conjunta de ambas partes por una sola vez indicando día y hor
+COIPExpeditosRecursos.lean,53,coip,11,sí,sí,1.0,558 643,643,sí,dentro de las veinte y cuatro horas de producido el incidente
+COIPExpeditosRecursos.lean,67,coip,12,sí,sí,1.0,644,644,sí,dentro del término de tres días contados a partir de la citación
+COIPExpeditosRecursos.lean,70,coip,18,sí,sí,1.0,644,644,sí,las boletas de citación que no sean impugnadas dentro del término de tres días se entenderán aceptadas voluntariamente
+COIPExpeditosRecursos.lean,83,coip,13,sí,sí,1.0,644 645,644,sí,dentro del plazo de diez días siguientes a la emisión de la boleta
+COIPExpeditosRecursos.lean,86,coip,15,sí,sí,1.0,644 645,644,sí,podrá ser apelada ante la corte provincial únicamente si la pena es privativa de libertad
+COIPExpeditosRecursos.lean,90,coip,18,sí,sí,1.0,644 645,645,sí,dentro de las veinticuatro horas siguientes para su juzgamiento en una sola audiencia donde se presentará la prueba
+COIPExpeditosRecursos.lean,103,coip,35,sí,sí,1.0,648,648,sí,citado la o el querellado la contestará en un plazo de diez días una vez contestada la o el juzgador concederá un plazo
+COIPExpeditosRecursos.lean,110,coip,27,sí,sí,1.0,651,651,sí,si la o el querellante deja de impulsarla por treinta días contados desde la última petición o reclamación que se ha pre
+COIPExpeditosRecursos.lean,114,coip,16,sí,sí,1.0,651,651,sí,la o el juzgador declarará abandonada la querella únicamente a petición de la o el querellado
+COIPExpeditosRecursos.lean,125,coip,7,sí,no,1.0,651.1,651.1,sí,en un término máximo de tres días
+COIPExpeditosRecursos.lean,128,coip,24,sí,no,1.0,651.1,651.1,sí,el juez convocará tres días después la audiencia oral y pública en la que se definirá si se acepta o rechaza el procedim
+COIPExpeditosRecursos.lean,132,coip,17,sí,no,1.0,651.1,651.1,sí,tendrá lugar en un plazo máximo de cinco días contados a partir de la solicitud del fiscal
+COIPExpeditosRecursos.lean,147,coip,19,sí,no,1.0,651.1,651.1,sí,hasta la etapa de evaluación y preparatoria de juicio el tribunal de garantías penales conocerá la etapa de juicio
+COIPExpeditosRecursos.lean,160,coip,31,sí,no,1.0,651.3,651.3,sí,cuando la lesión no supere 30 días de incapacidad o enfermedad o delitos de violencia psicológica contra la mujer o miem
+COIPExpeditosRecursos.lean,168,coip,32,sí,no,1.0,651.3,651.3,sí,podrá suspenderse la sustanciación del proceso a petición de la víctima y deberá contar con la autorización de la o el f
+COIPExpeditosRecursos.lean,172,coip,36,sí,no,1.0,651.3,651.3,sí,la persona procesada no debe tener otra sentencia o proceso en curso por delitos de violencia contra la mujer y miembros
+COIPExpeditosRecursos.lean,194,coip,33,sí,no,1.0,651.6,651.6,sí,se realizará únicamente por petición de la víctima y siempre que la parte acusada esté de acuerdo no reemplazará la sanc
+COIPExpeditosRecursos.lean,198,coip,26,sí,no,1.0,651.6,651.6,sí,cuando la víctima sea mayor de 12 años su consentimiento debe ser libre y voluntario y deberá contar con autorización de
+COIPExpeditosRecursos.lean,221,coip,20,sí,sí,1.0,654 657 661,654,sí,se interpondrá ante la o el juzgador o tribunal dentro de los tres días de notificado el auto o sentencia
+COIPExpeditosRecursos.lean,224,coip,15,sí,sí,1.0,654 657 661,657,sí,dentro de los cinco días hábiles contados a partir de la notificación de la sentencia
+COIPExpeditosRecursos.lean,227,coip,13,sí,sí,1.0,654 657 661,661,sí,dentro los tres días posteriores a la notificación del auto que lo niegue
+COIPExpeditosRecursos.lean,245,coip,22,sí,sí,1.0,654,654,sí,la o el juzgador o tribunal resolverá sobre la admisión del recurso en el plazo de tres días contados desde su interposi
+COIPExpeditosRecursos.lean,248,coip,17,sí,sí,1.0,654,654,sí,en el plazo de tres días contados desde que se encuentra ejecutoriada la providencia que lo conceda
+COIPExpeditosRecursos.lean,251,coip,12,sí,sí,1.0,654,654,sí,dentro del plazo de cinco días subsiguientes a la recepción del expediente
+COIPExpeditosRecursos.lean,254,coip,12,sí,sí,1.0,654,654,sí,en el plazo de tres días después de ser anunciada en audiencia
+COIPExpeditosRecursos.lean,258,coip,16,sí,sí,1.0,657,657,sí,en el plazo máximo de tres días hábiles una vez ejecutoriada la providencia que la conceda
+COIPExpeditosRecursos.lean,261,coip,14,sí,sí,1.0,657,657,sí,el tribunal designado por sorteo dentro del plazo de tres días convocará a audiencia
+COIPExpeditosRecursos.lean,264,coip,12,sí,sí,1.0,657,657,sí,se realizará dentro del plazo de cinco días contados desde la convocatoria
+COIPExpeditosRecursos.lean,267,coip,13,sí,sí,1.0,657,657,sí,la sentencia se notifica dentro de los tres días de finalizada la audiencia
+COIPExpeditosRecursos.lean,276,coip,33,sí,sí,1.0,655,655,sí,si la sala respectiva no resuelve la apelación del auto de sobreseimiento en el plazo máximo de sesenta días desde la fe
+COIPExpeditosRecursos.lean,289,coip,12,sí,sí,1.0,658,658,sí,si se comprueba la existencia de la persona que se creía muerta
+COIPExpeditosRecursos.lean,291,coip,25,sí,sí,1.0,658,658,sí,si existen simultáneamente dos sentencias condenatorias sobre una misma infracción contra diversas personas sentenciadas
+COIPExpeditosRecursos.lean,295,coip,20,sí,sí,1.0,658,658,sí,si la sentencia se ha dictado en virtud de documentos o testigos falsos o de informes periciales maliciosos o errados
+COIPExpeditosRecursos.lean,300,coip,21,sí,sí,1.0,658 660,658,sí,el recurso de revisión podrá proponerse en cualquier tiempo ante la corte nacional de justicia después de ejecutoriada l
+COIPExpeditosRecursos.lean,303,coip,20,sí,sí,1.0,658 660,658,sí,la revisión solo podrá declararse en virtud de nuevas pruebas que demuestren el error de hecho de la sentencia impugnada
+COIPExpeditosRecursos.lean,306,coip,17,sí,sí,1.0,658 660,660,sí,el rechazo de la revisión no impedirá que pueda proponerse una nueva fundamentada en una causa diferente
+COIPExpeditosRecursos.lean,317,coip,7,sí,sí,1.0,660,660,sí,en el plazo máximo de cinco días
+COIPExpeditosRecursos.lean,320,coip,16,sí,sí,1.0,660,660,sí,la resolución se anunciará en la misma audiencia debiendo notificarla dentro de los tres días siguientes
+COIPExpeditosRecursos.lean,326,coip,15,sí,sí,1.0,661,661,sí,se suspenderán los plazos de prescripción de la acción y caducidad de la prisión preventiva
+COIPExpeditosRecursos.lean,341,coip,16,sí,sí,1.0,665,665,sí,cumplido el acuerdo la o el juzgador declarará la extinción del ejercicio de la acción penal
+COIPExpeditosRecursos.lean,344,coip,15,sí,sí,1.0,665,665,sí,el plazo máximo para cumplir con los acuerdos de conciliación será de ciento ochenta días
+COIPExpeditosRecursos.lean,347,coip,10,sí,sí,1.0,665,665,sí,no se admitirá prórroga del término para cumplir el acuerdo
+COIPExpeditosRecursos.lean,359,coip,25,sí,sí,1.0,665,665,sí,durante el plazo para el cumplimiento de los acuerdos de conciliación se suspenderá el tiempo imputable a la prescripció
+COIPExpeditosRecursos.lean,362,coip,12,sí,sí,1.0,665,665,sí,revocada el acta o resolución de conciliación no podrá volver a concedérsela
 COIPFinancieroEstado.lean,21,coip,12,sí,sí,1.0,321,209 210 277 296 321 365 396,sí,será sancionada con pena privativa de libertad de quince a treinta días
 COIPFinancieroEstado.lean,25,coip,12,sí,sí,1.0,322,98 133 134 135 136 137 148 152 161 164 186 199 201 204 214 217.1 225 233 238 240 266 270 270.1 273 283 298 306 307 309 320.1 322 323 328 334 336 338 345 349 361,sí,será sancionada con pena privativa de libertad de cinco a siete años
 COIPFinancieroEstado.lean,29,coip,12,sí,sí,1.0,323,98 133 134 135 136 137 148 152 161 164 186 199 201 204 214 217.1 225 233 238 240 266 270 270.1 273 283 298 306 307 309 320.1 322 323 328 334 336 338 345 349 361,sí,será sancionada con pena privativa de libertad de cinco a siete años
@@ -2350,31 +2538,67 @@ COIPPropiedadSalud.lean,62,coip,12,sí,sí,1.0,207,98 138 145 146 152 166 169 17
 COIPPropiedadSalud.lean,66,coip,13,sí,sí,1.0,208,208,sí,será sancionado con pena privativa de libertad de seis meses a dos años
 COIPPropiedadSalud.lean,70,coip,27,sí,no,1.0,208A 208B,208A 208B,sí,será sancionada con pena privativa de libertad de seis meses a un año comiso y multa de ocho hasta trescientos salarios
 COIPPropiedadSalud.lean,77,coip,16,sí,no,1.0,208C,208C,sí,cuando la mercadería esté valorada en más de cincuenta salarios básicos unificados del trabajador en general
-COIPPropiedadSalud.lean,82,coip,18,sí,no,1.0,208C,208C,sí,el juez correrá traslado de la petición al titular de los objetos por el término de cinco días
-COIPPropiedadSalud.lean,86,coip,32,sí,no,1.0,208C 663,208C,sí,en esta clase de delitos cabe la conciliación en los términos establecidos por este código aún si el monto de la infracc
-COIPPropiedadSalud.lean,100,coip,35,sí,sí,1.0,196 209,209,sí,en caso de que lo hurtado no supere el cincuenta por ciento de un salario básico unificado del trabajador en general la
-COIPPropiedadSalud.lean,107,coip,30,sí,sí,1.0,199 210,210,sí,en caso de que lo sustraído no supere un salario básico unificado del trabajador en general la persona será sancionada c
-COIPPropiedadSalud.lean,128,coip,12,sí,sí,1.0,211,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
-COIPPropiedadSalud.lean,131,coip,12,sí,sí,1.0,211,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
-COIPPropiedadSalud.lean,136,coip,12,sí,sí,1.0,212,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
-COIPPropiedadSalud.lean,140,coip,12,sí,sí,1.0,213,95 97 99 102 130 131 132 143 147 151 163.1 164 165 170 174 186 213 214 215 217.1 219 220 240 270 298 309 347 353,sí,será sancionada con pena privativa de libertad de siete a diez años
-COIPPropiedadSalud.lean,143,coip,29,sí,sí,1.0,213,213,sí,si el tráfico de migrantes recae sobre niñas niños o adolescentes o personas en situación de vulnerabilidad se sancionar
-COIPPropiedadSalud.lean,146,coip,25,sí,sí,1.0,213,213,sí,cuando como producto de la infracción se provoque la muerte de la víctima se sancionará con pena privativa de libertad d
-COIPPropiedadSalud.lean,153,coip,12,sí,sí,1.0,214,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
-COIPPropiedadSalud.lean,156,coip,12,sí,sí,1.0,214,98 133 134 135 136 137 148 152 161 164 186 199 201 204 214 217.1 225 233 238 240 266 270 270.1 273 283 298 306 307 309 320.1 322 323 328 334 336 338 345 349 361,sí,será sancionada con pena privativa de libertad de cinco a siete años
-COIPPropiedadSalud.lean,159,coip,20,sí,sí,1.0,214,214,sí,la persona que genere seres humanos por clonación será sancionada con pena privativa de libertad de siete a diez años
-COIPPropiedadSalud.lean,166,coip,12,sí,sí,1.0,215,95 97 99 102 130 131 132 143 147 151 163.1 164 165 170 174 186 213 214 215 217.1 219 220 240 270 298 309 347 353,sí,será sancionada con pena privativa de libertad de siete a diez años
-COIPPropiedadSalud.lean,170,coip,12,sí,sí,1.0,216,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
-COIPPropiedadSalud.lean,173,coip,20,sí,sí,1.0,216,216,sí,la comisión de esta infracción de manera culposa será sancionada con pena privativa de libertad de dos a seis meses
-COIPPropiedadSalud.lean,178,coip,18,sí,no,1.0,217,217,sí,medicamentos o dispositivos médicos caducados será sancionada con pena privativa de libertad de seis meses a dos años
-COIPPropiedadSalud.lean,181,coip,20,sí,no,1.0,217,217,sí,productos de uso o consumo humano caducados será sancionada con pena privativa de libertad de seis meses a un año
-COIPPropiedadSalud.lean,184,coip,35,sí,no,1.0,217,217,sí,será sancionada con pena privativa de libertad de tres a cinco años e inhabilitación para el ejercicio de la profesión e
-COIPPropiedadSalud.lean,188,coip,12,sí,sí,1.0,217,95 104 105 106 107 108 124 125 126 128 129 144 151 163.1 217 217.1 339 360.1 364,sí,será sancionada con pena privativa de libertad de diez a trece años
-COIPPropiedadSalud.lean,191,coip,18,sí,sí,1.0,217,217,sí,multa de treinta a cincuenta salarios básicos unificados del trabajador en general y la extinción de la misma
-COIPPropiedadSalud.lean,211,coip,12,sí,sí,1.0,217.1,98 133 134 135 136 137 148 152 161 164 186 199 201 204 214 217.1 225 233 238 240 266 270 270.1 273 283 298 306 307 309 320.1 322 323 328 334 336 338 345 349 361,sí,será sancionada con pena privativa de libertad de cinco a siete años
-COIPPropiedadSalud.lean,214,coip,25,sí,no,1.0,217.1,217.1,sí,será sancionada con pena privativa de libertad de siete a diez años e inhabilitación para el ejercicio de la profesión u
-COIPPropiedadSalud.lean,217,coip,24,sí,no,1.0,217.1,217.1,sí,si como consecuencia del consumo de estos productos se produce la muerte será sancionada con pena privativa de libertad
-COIPPropiedadSalud.lean,220,coip,18,sí,no,1.0,217.1,217.1,sí,multa de cincuenta a cien salarios básicos unificados del trabajador en general y la extinción de la misma
+COIPPropiedadSalud.lean,82,coip,19,sí,no,1.0,208B 208C,208B,sí,siempre que el perjuicio económico causado al titular sea mayor a cincuenta salarios básicos unificados del trabajador e
+COIPPropiedadSalud.lean,88,coip,18,sí,no,1.0,208C,208C,sí,el juez correrá traslado de la petición al titular de los objetos por el término de cinco días
+COIPPropiedadSalud.lean,92,coip,32,sí,no,1.0,208C 663,208C,sí,en esta clase de delitos cabe la conciliación en los términos establecidos por este código aún si el monto de la infracc
+COIPPropiedadSalud.lean,106,coip,35,sí,sí,1.0,196 209,209,sí,en caso de que lo hurtado no supere el cincuenta por ciento de un salario básico unificado del trabajador en general la
+COIPPropiedadSalud.lean,113,coip,30,sí,sí,1.0,199 210,210,sí,en caso de que lo sustraído no supere un salario básico unificado del trabajador en general la persona será sancionada c
+COIPPropiedadSalud.lean,134,coip,12,sí,sí,1.0,211,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
+COIPPropiedadSalud.lean,137,coip,12,sí,sí,1.0,211,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
+COIPPropiedadSalud.lean,142,coip,12,sí,sí,1.0,212,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
+COIPPropiedadSalud.lean,146,coip,12,sí,sí,1.0,213,95 97 99 102 130 131 132 143 147 151 163.1 164 165 170 174 186 213 214 215 217.1 219 220 240 270 298 309 347 353,sí,será sancionada con pena privativa de libertad de siete a diez años
+COIPPropiedadSalud.lean,149,coip,29,sí,sí,1.0,213,213,sí,si el tráfico de migrantes recae sobre niñas niños o adolescentes o personas en situación de vulnerabilidad se sancionar
+COIPPropiedadSalud.lean,152,coip,25,sí,sí,1.0,213,213,sí,cuando como producto de la infracción se provoque la muerte de la víctima se sancionará con pena privativa de libertad d
+COIPPropiedadSalud.lean,159,coip,12,sí,sí,1.0,214,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
+COIPPropiedadSalud.lean,162,coip,12,sí,sí,1.0,214,98 133 134 135 136 137 148 152 161 164 186 199 201 204 214 217.1 225 233 238 240 266 270 270.1 273 283 298 306 307 309 320.1 322 323 328 334 336 338 345 349 361,sí,será sancionada con pena privativa de libertad de cinco a siete años
+COIPPropiedadSalud.lean,165,coip,20,sí,sí,1.0,214,214,sí,la persona que genere seres humanos por clonación será sancionada con pena privativa de libertad de siete a diez años
+COIPPropiedadSalud.lean,172,coip,12,sí,sí,1.0,215,95 97 99 102 130 131 132 143 147 151 163.1 164 165 170 174 186 213 214 215 217.1 219 220 240 270 298 309 347 353,sí,será sancionada con pena privativa de libertad de siete a diez años
+COIPPropiedadSalud.lean,176,coip,12,sí,sí,1.0,216,98 138 145 146 152 166 169 170 172.1 173 176 181 185 189 199 204 205 207 211 214 216 217 229 230 231 232 234.1 236 240 248 252 254 261 270 286 289 297 298 301 302 305 310 311 313 320 323 324 327 331 340 352 360 378,sí,será sancionada con pena privativa de libertad de tres a cinco años
+COIPPropiedadSalud.lean,179,coip,20,sí,sí,1.0,216,216,sí,la comisión de esta infracción de manera culposa será sancionada con pena privativa de libertad de dos a seis meses
+COIPPropiedadSalud.lean,184,coip,18,sí,no,1.0,217,217,sí,medicamentos o dispositivos médicos caducados será sancionada con pena privativa de libertad de seis meses a dos años
+COIPPropiedadSalud.lean,187,coip,20,sí,no,1.0,217,217,sí,productos de uso o consumo humano caducados será sancionada con pena privativa de libertad de seis meses a un año
+COIPPropiedadSalud.lean,190,coip,35,sí,no,1.0,217,217,sí,será sancionada con pena privativa de libertad de tres a cinco años e inhabilitación para el ejercicio de la profesión e
+COIPPropiedadSalud.lean,194,coip,12,sí,sí,1.0,217,95 104 105 106 107 108 124 125 126 128 129 144 151 163.1 217 217.1 339 360.1 364,sí,será sancionada con pena privativa de libertad de diez a trece años
+COIPPropiedadSalud.lean,197,coip,18,sí,sí,1.0,217,217,sí,multa de treinta a cincuenta salarios básicos unificados del trabajador en general y la extinción de la misma
+COIPPropiedadSalud.lean,217,coip,12,sí,sí,1.0,217.1,98 133 134 135 136 137 148 152 161 164 186 199 201 204 214 217.1 225 233 238 240 266 270 270.1 273 283 298 306 307 309 320.1 322 323 328 334 336 338 345 349 361,sí,será sancionada con pena privativa de libertad de cinco a siete años
+COIPPropiedadSalud.lean,220,coip,25,sí,no,1.0,217.1,217.1,sí,será sancionada con pena privativa de libertad de siete a diez años e inhabilitación para el ejercicio de la profesión u
+COIPPropiedadSalud.lean,223,coip,24,sí,no,1.0,217.1,217.1,sí,si como consecuencia del consumo de estos productos se produce la muerte será sancionada con pena privativa de libertad
+COIPPropiedadSalud.lean,226,coip,18,sí,no,1.0,217.1,217.1,sí,multa de cincuenta a cien salarios básicos unificados del trabajador en general y la extinción de la misma
+COIPRehabilitacionDisciplina.lean,20,coip,38,sí,no,1.0,668.2,668.2,sí,condición de embarazo puerperio o lactancia de la persona privada de libertad por un tiempo de doce meses contados desde
+COIPRehabilitacionDisciplina.lean,24,coip,16,sí,no,1.0,668.2,668.2,sí,padecimiento de enfermedad catastrófica rara o huérfana que implique peligro para su vida o incapacidad permanente
+COIPRehabilitacionDisciplina.lean,27,coip,21,sí,no,1.0,668.2,668.2,sí,necesidad de tratamiento psiquiátrico previa evaluación de un perito siempre y cuando no se pueda brindar la atención de
+COIPRehabilitacionDisciplina.lean,38,coip,27,sí,no,1.0,668.2,668.2,sí,en el término de diez días contados a partir de la ejecución del traslado ante el juez de garantías penitenciarias del l
+COIPRehabilitacionDisciplina.lean,41,coip,14,sí,no,1.0,668.2,668.2,sí,las personas privadas de libertad procesadas no podrán impugnar los traslados por acercamiento familiar
+COIPRehabilitacionDisciplina.lean,51,coip,21,sí,no,1.0,670,670,sí,se ordenará su cumplimiento en un plazo de 30 días y se remitirá el expediente a la fiscalía para su investigación
+COIPRehabilitacionDisciplina.lean,60,coip,7,sí,no,1.0,675,675,sí,que lo presidirá y tendrá voto dirimente
+COIPRehabilitacionDisciplina.lean,65,coip,8,sí,no,1.0,675,675,sí,una o un profesional experto en rehabilitación social
+COIPRehabilitacionDisciplina.lean,86,coip,26,sí,no,1.0,675,675,sí,el directorio establecerá metas periódicas y se reunirá al menos una vez cada trimestre sin perjuicio de sesionar de man
+COIPRehabilitacionDisciplina.lean,97,coip,26,sí,sí,1.0,679,679,sí,en la aprehensión por flagrancia deberán registrarse los hechos y circunstancias que la motivaron la privación de libert
+COIPRehabilitacionDisciplina.lean,100,coip,18,sí,sí,1.0,679,679,sí,una persona detenida solo podrá ingresar en un centro de privación de libertad con orden de autoridad competente
+COIPRehabilitacionDisciplina.lean,119,coip,62,sí,sí,1.0,703,703,sí,diez por ciento para indemnizar los daños y perjuicios causados por la infracción conforme disponga la sentencia treinta
+COIPRehabilitacionDisciplina.lean,143,coip,31,sí,sí,1.0,707 711,707,sí,durante el año siguiente a su libertad se prestará el apoyo necesario a la persona liberada para su reincorporación a la
+COIPRehabilitacionDisciplina.lean,147,coip,11,sí,sí,1.0,707 711,711,sí,se presentarán cada seis meses a la autoridad competente del centro
+COIPRehabilitacionDisciplina.lean,174,coip,8,sí,no,1.0,725.1,725.1,sí,esta sanción se aplica a las faltas leves
+COIPRehabilitacionDisciplina.lean,176,coip,8,sí,no,1.0,725.1,725.1,sí,esta sanción corresponde al cometimiento de faltas leves
+COIPRehabilitacionDisciplina.lean,179,coip,8,sí,no,1.0,725.1,725.1,sí,esta sanción corresponde al cometimiento de faltas graves
+COIPRehabilitacionDisciplina.lean,182,coip,20,sí,no,1.0,725.1,725.1,sí,la sanción de trabajo comunitario se impondrá como sanción adicional frente al cometimiento de faltas graves y de faltas
+COIPRehabilitacionDisciplina.lean,185,coip,9,sí,no,1.0,725.1,725.1,sí,esta sanción corresponde al cometimiento de las faltas gravísimas
+COIPRehabilitacionDisciplina.lean,198,coip,42,sí,no,1.0,725.1,725.1,sí,el cometimiento de una nueva falta leve dentro de los ciento ochenta 180 días posteriores al cometimiento de la primera
+COIPRehabilitacionDisciplina.lean,202,coip,37,sí,no,1.0,725.1,725.1,sí,el cometimiento de una nueva falta grave durante los ciento ochenta 180 días posteriores al cometimiento de la primera f
+COIPRehabilitacionDisciplina.lean,219,coip,17,sí,no,1.0,725.1,725.1,sí,por el plazo de treinta 30 días contados a partir de la fecha de la resolución impuesta
+COIPRehabilitacionDisciplina.lean,222,coip,9,sí,no,1.0,725.1,725.1,sí,durante el mes subsiguiente al de la resolución impuesta
+COIPRehabilitacionDisciplina.lean,225,coip,14,sí,no,1.0,725.1,725.1,sí,hasta por un año contados a partir de la fecha de la resolución impuesta
+COIPRehabilitacionDisciplina.lean,237,coip,13,sí,no,1.0,725.1,725.1,sí,se exceptúa de esta sanción las comunicaciones con los defensores públicos o privados
+COIPRehabilitacionDisciplina.lean,242,coip,24,sí,no,1.0,725.2,725.2,sí,la potestad sancionadora prescribirá en treinta 30 días término que correrá desde la fecha en que la autoridad tuvo cono
+COIPRehabilitacionDisciplina.lean,247,coip,23,sí,no,1.0,725.4 725.5 725.6,725.4,sí,una vez conocido el hecho en el término no mayor a setenta y dos horas la máxima autoridad del centro dictará auto inici
+COIPRehabilitacionDisciplina.lean,250,coip,8,sí,no,1.0,725.4 725.5 725.6,725.4,sí,dentro de las siguientes veinte y cuatro horas
+COIPRehabilitacionDisciplina.lean,252,coip,24,sí,no,1.0,725.4 725.5 725.6,725.5,sí,en el término de 24 horas siguientes de impuesta la sanción la falta de notificación acarreará la cesación de funciones
+COIPRehabilitacionDisciplina.lean,255,coip,13,sí,no,1.0,725.4 725.5 725.6,725.6,sí,en el término de tres días contados desde que se emitió la decisión
+COIPRehabilitacionDisciplina.lean,281,coip,10,sí,no,1.0,729,729,sí,ser nacional del estado en el que cumplirá la pena
+COIPRehabilitacionDisciplina.lean,284,coip,8,sí,sí,1.0,729,729,sí,deben constituir una infracción penal en ambos estados
+COIPRehabilitacionDisciplina.lean,290,coip,27,sí,sí,1.0,729,729,sí,que la duración de la pena que el ciudadano condenado debe cumplir sea de por lo menos seis meses al día de la recepción
+COIPRehabilitacionDisciplina.lean,300,coip,30,sí,no,1.0,730,730,sí,cuando se haya demostrado la imposibilidad de pago o cuando exista grave conmoción interna originada en el ámbito de seg
+COIPRehabilitacionDisciplina.lean,304,coip,16,sí,no,1.0,730,730,sí,el juez de garantías penales atenderá esta petición en el plazo máximo de diez 10 dias
 COIPSeguridadTerrorismo.lean,15,coip,12,sí,sí,1.0,346,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años
 COIPSeguridadTerrorismo.lean,19,coip,12,sí,sí,1.0,347,95 97 99 102 130 131 132 143 147 151 163.1 164 165 170 174 186 213 214 215 217.1 219 220 240 270 298 309 347 353,sí,será sancionada con pena privativa de libertad de siete a diez años
 COIPSeguridadTerrorismo.lean,23,coip,12,sí,sí,1.0,348,139 146 149 152 153 154 154.2 167 168 169 173 176 177 178 179 180 181 187 188 190 191 192 193 194 195 199 200 204 206 211 212 218 222 223 229 236 237 242 245 246 247 250.1 250.2 253 254 255 263 270 272 274 275 282 284 287 298 304 308 316 326 327 333 346 348 362.2 377,sí,será sancionada con pena privativa de libertad de uno a tres años

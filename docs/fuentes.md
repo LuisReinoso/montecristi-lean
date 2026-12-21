@@ -279,7 +279,14 @@ Notas sobre la copia:
 - Algunos encabezados no llevan guion ("Art. 19.Clasificación", "Art. 270.1. Obstrucción");
   `scripts/comparar_citas.py` les agrega el guion solo en esta norma.
 - Seis artículos llevan letra en el número (208A, 208B, 208C, 678-A, 678-B y 694-A). El ledger les
-  da una fila propia; el comparador los cuenta dentro del artículo anterior.
+  da una fila propia y `scripts/articulos_citas.py` los reconoce como artículos aparte desde el
+  21-XII-2026; antes los contaba dentro del artículo anterior.
+- **Art. 536.** La sentencia 8-20-CN/21 (R.O. E.C. 222, 13-X-2021) declaró inconstitucional la frase
+  del inciso primero que la copia marca en negrita. El tipo de letra del PDF (`pdftohtml -xml`,
+  página 209) muestra cuál es: "en las infracciones sancionadas con pena privativa de libertad
+  superior a cinco años, ni". La sentencia 49-21-CN/25 (R.O. E.C. 15, 2-IV-2025) hizo lo mismo con
+  el inciso de la reincidencia. Queda la prohibición de sustituir la prisión preventiva en peculado,
+  sobreprecios en contratación pública y corrupción en el sector privado.
 - Los Arts. 731 a 734 (régimen penitenciario especial) se agregaron en 2026. Después del Art. 734
   la copia reproduce disposiciones y partes del Código de la Niñez y Adolescencia, que no van en el
   ledger.
@@ -476,6 +483,14 @@ Notas sobre artículos del consolidado:
   forma (R.O. Edición Constitucional 96, 3-X-2025). No se formaliza hasta saber qué texto rige.
 - **Arts. 229 a 278.** El COGEP los derogó (R.O.-S. 506, 22-V-2015) y el consolidado no deja sus
   encabezados. `scripts/comparar_citas.py` admite ese salto de numeración.
+- **Art. 43.** El consolidado repite el inciso tercero: primero con la redacción anterior a la
+  reforma del R.O.-S. 587 (29-XI-2021) y luego con la reformada, que es la que se cita (tres puntos
+  porcentuales).
+- **Art. 164.** Una nota de Lexis dice que la Corte Constitucional declaró inconstitucional la frase
+  "el arraigo o la prohibición de ausentarse" y agregó texto (R.O.-S. 13, 10-III-2022). El
+  consolidado no trae el texto agregado; no se consultó la sentencia.
+- **Arts. 306 y 307.** Remiten a los Arts. 229 y 221. El primero lo derogó el COGEP y el segundo la
+  reforma de 2026. El modelo no usa esas remisiones.
 
 ## Ley de Compañías
 

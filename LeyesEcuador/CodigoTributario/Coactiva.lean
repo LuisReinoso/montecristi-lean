@@ -1,7 +1,7 @@
 import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
-# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 161, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
+# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 157, 161, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
 
 Autor: Daniel Sánchez
 
@@ -12,7 +12,8 @@ del 50 % en el segundo (Art. 185); las condiciones de admisión de las posturas
 (Arts. 188 y 197); la subasta entre postores (Arts. 190 y 196); y la
 imputación del 50 % del avalúo cuando nadie compra (Art. 203).
 
-Los plazos de días son hábiles (Art. 12). Los porcentajes que son mínimos se
+Los plazos de días son hábiles (Art. 12), pero el ejecutor puede actuar en
+sábado o domingo (Art. 157, I-416). Los porcentajes que son mínimos se
 comparan sin redondear: una postura cumple si `postura * 100 ≥ avaluo * 75`
 (I-411). Una postura inferior a la base del Art. 185 no es admisible (I-411).
 -/
@@ -30,17 +31,40 @@ desde el siguiente al de la citación de esta providencia, apercibiéndoles que,
 de no hacerlo, se embargarán bienes equivalentes al total de la deuda". -/
 def diasParaPagarODimitir : Nat := 20
 
-/-- Primer día en que puede embargarse: el día hábil siguiente al vencimiento
-de los veinte días desde la citación del auto de pago. -/
-def primerDiaDeEmbargo (feriados : List Fecha) (citacion : Fecha) : Fecha :=
-  vencimientoEnDias feriados citacion (diasParaPagarODimitir + 1)
+/-- Art. 157: "Para la ejecución coactiva son hábiles todos los días, excepto
+los feriados señalados en la ley." El ejecutor puede actuar en sábado o domingo
+(I-416). -/
+def esHabilParaEjecutar (feriados : List Fecha) (f : Fecha) : Bool := !(feriados.contains f)
 
-/-- Si el auto de pago se cita el último día del plazo de pago voluntario, el
-primer embargo cae en el día hábil 29 desde la notificación del título. -/
+/-- Primer día desde `f` en que el ejecutor puede actuar; avanza a lo sumo
+`limite` días. -/
+def primerDiaParaEjecutar (feriados : List Fecha) : Nat → Fecha → Fecha
+  | 0, f => f
+  | limite + 1, f =>
+    if esHabilParaEjecutar feriados f then f
+    else primerDiaParaEjecutar feriados limite (diaSiguiente f)
+
+/-- Primer día en que puede embargarse: el primero que no sea feriado después
+de vencidos los veinte días hábiles desde la citación del auto de pago. Los
+veinte días del coactivado se cuentan con el Art. 12; el embargo es un acto del
+ejecutor y puede caer en sábado o domingo (I-416). -/
+def primerDiaDeEmbargo (feriados : List Fecha) (citacion : Fecha) : Fecha :=
+  primerDiaParaEjecutar feriados limiteDeProrroga
+    (diaSiguiente (vencimientoEnDias feriados citacion diasParaPagarODimitir))
+
+/-- Si el auto de pago se cita el último día del plazo de pago voluntario, los
+dos plazos seguidos vencen el día hábil 28 desde la notificación del título, y
+desde el día siguiente puede embargarse. -/
 theorem del_titulo_al_embargo (fer : List Fecha) (n : Fecha) :
     primerDiaDeEmbargo fer (vencimientoEnDias fer n diasParaPagarElTitulo) =
-      vencimientoEnDias fer n 29 :=
-  plazos_seguidos fer n 8 21
+      primerDiaParaEjecutar fer limiteDeProrroga (diaSiguiente (vencimientoEnDias fer n 28)) := by
+  simp only [primerDiaDeEmbargo, plazos_seguidos, diasParaPagarElTitulo, diasParaPagarODimitir]
+
+set_option maxRecDepth 4000 in
+/-- Citado el auto de pago el viernes 6 de noviembre de 2026, los veinte días
+vencen el viernes 4 de diciembre y el embargo puede practicarse desde el sábado
+5. -/
+example : primerDiaDeEmbargo [] ⟨2026, 11, 6⟩ = ⟨2026, 12, 5⟩ := by decide
 
 /-! ## Arts. 169, 171, 176, 189, 191, 192, 201, 202 y 209: plazos breves -/
 

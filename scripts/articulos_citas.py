@@ -61,7 +61,8 @@ def cited_articles(text: str, *, labor: bool = False) -> set[str] | set[int]:
 
 def article_order(key: str | int) -> tuple[int, ...]:
     """Orden numérico al escribir las listas de coincidencias en el CSV."""
-    return tuple(int(n) for n in re.findall(r"\d+", str(key)))
+    parts = re.findall(r"\d+|[A-Z]$", str(key))
+    return tuple(int(n) if n.isdigit() else ord(n) for n in parts)
 
 
 # Citas de menos de cinco palabras ("durante el día") no identifican un
