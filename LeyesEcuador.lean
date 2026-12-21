@@ -164,6 +164,8 @@ import LeyesEcuador.LeyCompanias.CompaniasJuntasGenerales
 import LeyesEcuador.LeyCompanias.CompaniasDisolucionYLiquidacion
 import LeyesEcuador.LeyCompanias.CompaniasAdministracionYControl
 import LeyesEcuador.LeyCompanias.CompaniasParticipacionesYAcciones
+import LeyesEcuador.LeyCompanias.CompaniasPersonalidadYFormacion
+import LeyesEcuador.LeyCompanias.CompaniasColectivaYComandita
 import LeyesEcuador.COGEP.Terminos
 import LeyesEcuador.COGEP.Recursos
 import LeyesEcuador.COGEP.TiposDeProceso

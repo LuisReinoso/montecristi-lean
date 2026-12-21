@@ -3839,6 +3839,38 @@ CompaniasAdministracionYControl.lean,151,ley-companias,38,sí,no,1.0,449,449,sí
 CompaniasAdministracionYControl.lean,174,ley-companias,8,sí,no,1.0,449,449,sí,hasta el treinta de septiembre de cada año
 CompaniasAdministracionYControl.lean,175,ley-companias,35,sí,no,1.0,449,449,sí,las compañías que hubieren pagado por lo menos el cincuenta por ciento de la contribución podrán solicitar al superinten
 CompaniasAdministracionYControl.lean,189,ley-companias,29,sí,no,1.0,457,457,sí,las multas previstas en esta ley podrán imponerse hasta por un monto de doce salarios básicos unificados del trabajador
+CompaniasColectivaYComandita.lean,24,ley-companias,34,sí,no,1.0,39,39,sí,dentro del término de quince días contados a partir de la fecha de celebración de la escritura pública por los socios qu
+CompaniasColectivaYComandita.lean,31,ley-companias,21,sí,no,1.0,39,39,sí,en cuyo caso las expensas de la publicación así como todos los gastos y costas serán de cuenta de los administradores
+CompaniasColectivaYComandita.lean,42,ley-companias,66,sí,no,1.0,44,44,sí,a falta de disposición especial en el contrato se entiende que todos los socios tienen la facultad de administrar la com
+CompaniasColectivaYComandita.lean,55,ley-companias,26,sí,no,1.0,46,46,sí,salvo estipulación en contrario los administradores podrán gravar o enajenar los bienes inmuebles de la compañía solo co
+CompaniasColectivaYComandita.lean,61,ley-companias,19,sí,no,1.0,47,47,sí,necesitará en todo caso la autorización de la mayoría de socios la delegación deberá recaer en uno de ellos
+CompaniasColectivaYComandita.lean,84,ley-companias,44,sí,no,1.0,50,50,sí,en las compañías en nombre colectivo las resoluciones se tomarán por mayoría de votos a menos que en el contrato social
+CompaniasColectivaYComandita.lean,112,ley-companias,14,sí,no,1.0,48 50,48,sí,por acuerdo entre los socios y salvo pacto en contrario por mayoría de votos
+CompaniasColectivaYComandita.lean,117,ley-companias,29,sí,no,1.0,65,65,sí,salvo pacto en contrario la designación de administradores se hará por mayoría de votos de los socios solidariamente res
+CompaniasColectivaYComandita.lean,130,ley-companias,52,sí,no,1.0,51,51,sí,el acuerdo de la mayoría obliga a la minoría solo cuando recae sobre actos de simple administración o sobre disposicione
+CompaniasColectivaYComandita.lean,140,ley-companias,29,sí,no,1.0,53,53,sí,los administradores están obligados a rendir cuenta de la administración por períodos semestrales si no hubiere pacto en
+CompaniasColectivaYComandita.lean,152,ley-companias,33,sí,no,1.0,66,66,sí,poniéndoles de manifiesto durante un plazo que no será inferior de treinta días contados desde la fecha de la comunicaci
+CompaniasColectivaYComandita.lean,161,ley-companias,26,sí,no,1.0,54,54,sí,se presume el consentimiento si preexistiendo ese interés al celebrarse el contrato era conocido de los otros socios y n
+CompaniasColectivaYComandita.lean,174,ley-companias,12,sí,no,1.0,54,54,sí,el beneficio será para la compañía y el perjuicio para el socio
+CompaniasColectivaYComandita.lean,191,ley-companias,23,sí,no,1.0,56,56,sí,este derecho se extingue por el transcurso de tres meses contados desde el día en que la compañía tuvo noticia de la ope
+CompaniasColectivaYComandita.lean,202,ley-companias,36,sí,no,1.0,74,74,sí,estarán sujetos a responsabilidad solidaria e ilimitada por todos los actos que ejecutaren ellos o cualquiera de ellos b
+CompaniasColectivaYComandita.lean,210,ley-companias,21,sí,no,1.0,72 73,72,sí,los socios comanditarios responden por los actos de la compañía solamente con el capital que pusieron o debieron poner e
+CompaniasColectivaYComandita.lean,213,ley-companias,12,sí,no,1.0,72 73,73,sí,los comanditarios quedarán obligados solidariamente por todas las deudas de la compañía
+CompaniasColectivaYComandita.lean,229,ley-companias,14,sí,no,1.0,83,83,sí,el socio excluido queda sujeto a las pérdidas hasta el día de la exclusión
+CompaniasColectivaYComandita.lean,230,ley-companias,26,sí,no,1.0,83,83,sí,también queda obligado a terceros por las obligaciones que la compañía contraiga hasta el día en que el acto o la senten
+CompaniasColectivaYComandita.lean,248,ley-companias,19,sí,no,1.0,77,77,sí,en estas compañías se prohíbe el reparto de utilidades a los socios a menos que sean líquidas y realizadas
+CompaniasColectivaYComandita.lean,249,ley-companias,20,sí,no,1.0,77,77,sí,si ocurriere disminución del capital social éste debe reintegrarse con las utilidades sucesivas antes de que se hagan ul
+CompaniasColectivaYComandita.lean,264,ley-companias,26,sí,no,1.0,77,77,sí,no estarán sujetas a repetición si de los balances sociales hechos de buena fe según los cuales se acordó el pago result
+CompaniasColectivaYComandita.lean,273,ley-companias,25,sí,no,1.0,63,63,sí,el socio comanditario no podrá ceder ni traspasar a otras personas sus derechos en la compañía ni sus aportaciones sin e
+CompaniasColectivaYComandita.lean,281,ley-companias,30,sí,no,1.0,79,79,sí,el contrato social no podrá modificarse sino con el consentimiento unánime de los socios a menos que se hubiere pactado
+CompaniasColectivaYComandita.lean,288,ley-companias,18,sí,no,1.0,79,79,sí,los socios no conformes con la modificación podrán separarse dentro de los treinta días posteriores a la resolución
+CompaniasColectivaYComandita.lean,298,ley-companias,15,sí,no,1.0,86,86,sí,durante tres días seguidos en uno de los periódicos de mayor circulación en el lugar
+CompaniasColectivaYComandita.lean,309,ley-companias,11,sí,no,1.0,87,87,sí,dentro de seis días contados desde la última publicación del extracto
+CompaniasColectivaYComandita.lean,310,ley-companias,9,sí,no,1.0,87,87,sí,la oposición presentada fuera de término no será admitida
+CompaniasColectivaYComandita.lean,315,ley-companias,7,sí,no,1.0,88 90,88,sí,en el término de dos días improrrogables
+CompaniasColectivaYComandita.lean,316,ley-companias,13,sí,no,1.0,88 90,88,sí,se recibirá la causa a prueba por el término perentorio de cuatro días
+CompaniasColectivaYComandita.lean,317,ley-companias,13,sí,no,1.0,88 90,90,sí,no podrán ser suspendidos ni prorrogados por el juez ni por las partes
+CompaniasColectivaYComandita.lean,325,ley-companias,22,sí,no,1.0,87 89,89,sí,si no se hubiere presentado solicitud alguna de oposición el juez ordenará la inscripción vencido el término fijado en e
 CompaniasDisolucionYLiquidacion.lean,25,ley-companias,32,sí,no,1.0,359,359,sí,las sociedades se disuelven a de pleno derecho b por voluntad de los socios o accionistas c por decisión de la superinte
 CompaniasDisolucionYLiquidacion.lean,50,ley-companias,43,sí,no,1.0,360,360,sí,que en las compañías de responsabilidad limitada el número de socios excediere de quince y que transcurrido el plazo de
 CompaniasDisolucionYLiquidacion.lean,58,ley-companias,71,sí,no,1.0,360,360,sí,son causales de disolución de pleno derecho de las compañías las siguientes 1 el vencimiento del plazo de duración fijad
@@ -3904,6 +3936,43 @@ CompaniasParticipacionesYAcciones.lean,89,ley-companias,6,sí,no,1.0,192,192,sí
 CompaniasParticipacionesYAcciones.lean,115,ley-companias,16,sí,no,1.0,192,192,sí,las acciones deberán ser enajenadas en el plazo máximo de cinco años contado desde su adquisición
 CompaniasParticipacionesYAcciones.lean,121,ley-companias,23,sí,no,1.0,192,192,sí,las acciones que no hubieren sido readquiridas por la compañía conformarán el 100 del capital habilitado para ejercer lo
 CompaniasParticipacionesYAcciones.lean,129,ley-companias,14,sí,no,1.0,210,210,sí,las acciones con derecho a voto lo tendrán en proporción a su valor pagado
+CompaniasPersonalidadYFormacion.lean,22,ley-companias,36,sí,no,1.0,3,3,sí,la compañía quedará obligada frente a terceros de buena fe por todos los actos o contratos ejecutados o celebrados por s
+CompaniasPersonalidadYFormacion.lean,25,ley-companias,32,sí,no,1.0,3,3,sí,como excepción la compañía no quedará obligada por dichos actos o contratos si ella demuestra que el tercero conocía que
+CompaniasPersonalidadYFormacion.lean,52,ley-companias,38,sí,no,1.0,6,6,sí,si las actividades que una compañía extranjera va a ejercer en el ecuador implicaren la ejecución de obras públicas la p
+CompaniasPersonalidadYFormacion.lean,60,ley-companias,24,sí,no,1.0,6,6,sí,pero que no ejercieren ninguna otra actividad empresarial en el país ni habitual ni ocasionalmente no serán consideradas
+CompaniasPersonalidadYFormacion.lean,62,ley-companias,8,sí,no,1.0,6,6,sí,estuvieren representados únicamente por acciones o participaciones nominativas
+CompaniasPersonalidadYFormacion.lean,74,ley-companias,23,sí,no,1.0,6,6,sí,deberán domiciliarse en el ecuador antes de la celebración del contrato correspondiente el incumplimiento de esta obliga
+CompaniasPersonalidadYFormacion.lean,82,ley-companias,17,sí,no,1.0,8,8,sí,si no produjeren esa prueba en el perentorio término de tres días continuará con ellas el juicio
+CompaniasPersonalidadYFormacion.lean,92,ley-companias,11,sí,no,1.0,20 23,23,sí,deberán enviar a ésta en el primer cuatrimestre de cada año
+CompaniasPersonalidadYFormacion.lean,103,ley-companias,61,sí,no,1.0,10,10,sí,si para la transferencia de los bienes fuere necesaria la inscripción en el registro de la propiedad ésta se hará con po
+CompaniasPersonalidadYFormacion.lean,111,ley-companias,27,sí,no,1.0,10,10,sí,el aportante recibirá participaciones o acciones solamente por la diferencia entre el valor del bien aportado y el monto
+CompaniasPersonalidadYFormacion.lean,114,ley-companias,23,sí,no,1.0,10,10,sí,el monto del total de las obligaciones que el aportante tenga con el titular de la hipoteca al momento de realizarse el
+CompaniasPersonalidadYFormacion.lean,133,ley-companias,20,sí,no,1.0,15,15,sí,el derecho de acceso a la información previsto en este inciso será ilimitado y no podrá denegarse bajo ningún concepto
+CompaniasPersonalidadYFormacion.lean,136,ley-companias,35,sí,no,1.0,15,15,sí,esté apoyada por socios o accionistas que representen al menos el cincuenta por ciento del capital social los estatutos
+CompaniasPersonalidadYFormacion.lean,182,ley-companias,36,sí,no,1.0,17,17,sí,el levantamiento del velo societario solamente podrá ser dispuesto mediante sentencia judicial o cuando correspondiere a
+CompaniasPersonalidadYFormacion.lean,185,ley-companias,8,sí,no,1.0,17,17,sí,como una medida cautelar dispuesta por un juez
+CompaniasPersonalidadYFormacion.lean,193,ley-companias,21,sí,no,1.0,17,17,sí,cuando se comprobare que la compañía fue utilizada en fraude a la ley o con fines abusivos en perjuicio de terceros
+CompaniasPersonalidadYFormacion.lean,205,ley-companias,31,sí,no,1.0,17B,17B,sí,la acción de levantamiento del velo societario prescribirá en seis años contados a partir del acto correspondiente si hu
+CompaniasPersonalidadYFormacion.lean,212,ley-companias,26,sí,no,1.0,17B,17B,sí,de carácter subsidiario por lo que su aplicación resultará improcedente si existe alguna otra vía directa para sancionar
+CompaniasPersonalidadYFormacion.lean,214,ley-companias,12,sí,no,1.0,17B,17B,sí,podrá ser interpuesta aun cuando una sociedad mercantil se encontrare en liquidación
+CompaniasPersonalidadYFormacion.lean,229,ley-companias,29,sí,no,1.0,18 457,18,sí,no podrá exceder del monto fijado en el art 457 de esta ley de producirse reincidencia el superintendente podrá solicita
+CompaniasPersonalidadYFormacion.lean,237,ley-companias,13,sí,no,1.0,21,21,sí,dentro de los ocho días posteriores a la inscripción en los libros correspondientes
+CompaniasPersonalidadYFormacion.lean,242,ley-companias,36,sí,no,1.0,25,25,sí,deberán ser entregados dentro de los quince días siguientes al mandato del superintendente salvo que la compañía por raz
+CompaniasPersonalidadYFormacion.lean,263,ley-companias,29,sí,no,1.0,29,29,sí,la compañía será considerada en formación cuando su documento constitutivo se hubiere celebrado o ejecutado de conformid
+CompaniasPersonalidadYFormacion.lean,271,ley-companias,28,sí,no,1.0,29.1,29.1,sí,si dentro de los tres meses posteriores al otorgamiento del documento constitutivo éste no se hubiere inscrito cualquier
+CompaniasPersonalidadYFormacion.lean,277,ley-companias,13,sí,no,1.0,29.1,29.1,sí,la separación surtirá efectos después de los quince días posteriores a la notificación
+CompaniasPersonalidadYFormacion.lean,279,ley-companias,5,sí,no,1.0,29.1,29.1,sí,quedará terminado de pleno derecho
+CompaniasPersonalidadYFormacion.lean,288,ley-companias,27,sí,no,1.0,30,30,sí,la responsabilidad solidaria de quienes contrataren o actuaren a nombre de compañías en formación cesará si tales actos
+CompaniasPersonalidadYFormacion.lean,291,ley-companias,27,sí,no,1.0,30,30,sí,previa resolución de la respectiva junta general o asamblea en su caso dentro del plazo improrrogable de tres meses cont
+CompaniasPersonalidadYFormacion.lean,305,ley-companias,28,sí,no,1.0,204,204,sí,se reputan actos de la compañía y la obligan siempre que ésta los ratifique expresamente en caso contrario responderán p
+CompaniasPersonalidadYFormacion.lean,316,ley-companias,37,sí,no,1.0,30,30,sí,sumado al importe de los gastos indispensables para la inscripción de la compañía o de las obligaciones contraídas debid
+CompaniasPersonalidadYFormacion.lean,341,ley-companias,45,sí,no,1.0,31,31,sí,son susceptibles de embargo las acciones y exclusivamente cuando estén prendadas las participaciones que correspondan al
+CompaniasPersonalidadYFormacion.lean,345,ley-companias,41,sí,no,1.0,31,31,sí,no son embargables las cuotas de interés en que se divide el capital social de la compañía en nombre colectivo en cambio
+CompaniasPersonalidadYFormacion.lean,357,ley-companias,22,sí,no,1.0,31,31,sí,se adjudicarán a dicho consocio tales participaciones o acciones siempre que su postura lucre igual o mejor que la de un
+CompaniasPersonalidadYFormacion.lean,379,ley-companias,23,sí,no,1.0,35,35,sí,no cabe subsanación ni convalidación en los siguientes casos a si la compañía no tiene una causa y un objeto reales y lí
+CompaniasPersonalidadYFormacion.lean,380,ley-companias,13,sí,no,1.0,35,35,sí,b en las compañías que tiendan al monopolio de cualquier clase que fueren
+CompaniasPersonalidadYFormacion.lean,383,ley-companias,22,sí,no,1.0,35,35,sí,d si la compañía se hubiere constituido con un número de socios inferior al mínimo señalado por la ley para cada especie
+CompaniasPersonalidadYFormacion.lean,389,ley-companias,13,sí,no,1.0,34,34,sí,la convalidación se entenderá realizada desde la misma fecha de la escritura convalidada
 CompaniasReservasYDividendos.lean,45,ley-companias,40,sí,no,1.0,109,109,sí,la compañía formará un fondo de reserva hasta que éste alcance por lo menos al veinte por ciento del capital social en c
 CompaniasReservasYDividendos.lean,52,ley-companias,42,sí,no,1.0,297,297,sí,de las utilidades liquidas que resulten de cada ejercicio se tomará un porcentaje no menor de un diez por ciento destina
 CompaniasReservasYDividendos.lean,55,ley-companias,21,sí,no,1.0,297,297,sí,en la misma forma debe ser reintegrado el fondo de reserva si éste después de constituido resultare disminuido por cualq
