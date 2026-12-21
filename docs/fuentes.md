@@ -391,6 +391,12 @@ Notas sobre el texto:
   dos palabras publicó. La cifra de 200 millas no cambia.
 - **Arts. 16 y 229.** Remiten al Código de Procedimiento Civil, que el COGEP derogó. El texto no se
   actualizó.
+- **Arts. 847 y 853.** Mandan resolver la oposición por el "juicio verbal sumario", trámite que el COGEP
+  eliminó. El texto no se actualizó.
+- **Art. 1001.** Lexis escribe "aservo líquido" al final del artículo y "acervo" al principio. La cita sigue
+  la grafía de Lexis.
+- **Art. 2374.** El numeral 8 nombra al Banco Nacional de Fomento, que ya no existe con ese nombre. Ver
+  I-1541.
 - La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
