@@ -502,9 +502,14 @@ Notas sobre el texto:
 - Los Arts. 423 a 428 (cuentas en participación) los derogó la Disposición Derogatoria Quinta de la
   ley del R.O.-S. 269, 15-III-2023, y la copia no deja sus encabezados. Por eso el comparador
   acepta en esta norma saltos de numeración de hasta siete artículos.
-- Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. `scripts/articulos_citas.py`
-  no reconoce esos encabezados y deja su texto dentro del artículo anterior, así que el ledger los
-  lista pero no se pueden marcar como formalizados.
+- Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. Desde el 21-XII-2026
+  `scripts/articulos_citas.py` reconoce esos encabezados ("Art. 17B.-") y las citas que los nombran.
+- **Arts. 215 y 216.** La Resolución 6 de la Corte Constitucional (R.O.-S. 289, 23-XI-2023)
+  declaró inconstitucional exigir el 25 % del capital social para impugnar. Se refiere al texto
+  vigente hasta el 15-III-2023 y a los procesos pendientes con él. El texto actual, que es el
+  formalizado, no trae ese requisito.
+- **Arts. 14 y 91.** Conservan cifras y remisiones antiguas: la multa del Art. 14 está en sucres
+  (I-1222) y el Art. 91 remite al Art. 364 del Código Penal, que el COIP derogó.
 - Los innumerados tras el Art. 317 son la sección de la sociedad por acciones simplificada, que
   agregó la Ley Orgánica de Emprendimiento e Innovación (R.O.-S. 151, 28-II-2020). Los innumerados
   tras el Art. 329 son las sociedades de beneficio e interés colectivo.
@@ -517,9 +522,9 @@ R.O.-S. 506, 22-V-2015 (`data/raw/registro-oficial/cogep.pdf`, 72 páginas).
 | Lexis, publicado por el Cuerpo de Bomberos de Quito | 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/cogep26.pdf> |
 
 Se bajó el 12 de diciembre de 2026 (PDF generado el 13-I-2026, 158 páginas). Las citas se
-comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos según
-`split_labor_articles`: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. Los Arts. 14A y
-370A no tienen la forma "Art. N.-" y quedan dentro de los Arts. 14 y 370.
+comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos sin
+contar los que llevan letra: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. El ledger
+cuenta los Arts. 14A y 370A dentro de los Arts. 14 y 370.
 
 Notas:
 

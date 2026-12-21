@@ -37,8 +37,8 @@ example : duracionDelCargoValida true 10 = true := by decide
 
 /-- Art. 14: la falta de inscripción se sanciona "con multa de diez a doscientos
 sucres por cada día de retardo, sin que la multa pueda exceder del monto fijado
-en el Art. 457 de esta Ley." El sucre dejó de circular en 2000; el modelo solo
-aplica el tope del Art. 457 (I-1222). -/
+en el Art. 457 de esta Ley." El sucre dejó de circular en 2000: la multa diaria
+entra ya en centavos de dólar y el modelo solo aplica el tope (I-1222). -/
 def multaPorFaltaDeInscripcion (multaDiaria diasDeRetardo tope : Nat) : Nat :=
   min (multaDiaria * diasDeRetardo) tope
 

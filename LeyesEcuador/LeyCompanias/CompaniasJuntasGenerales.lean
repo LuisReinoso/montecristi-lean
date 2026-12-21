@@ -180,7 +180,8 @@ Art. 241 (anónima): las decisiones "serán tomadas por mayoría de votos del
 capital pagado concurrente a la reunión. Los votos en blanco y las
 abstenciones se sumarán a la mayoría numérica." Como los blancos y las
 abstenciones van a la mayoría, la resolución se aprueba si los votos a favor
-superan a los votos en contra (I-1211). -/
+superan a los votos en contra (I-1211). En la limitada también se cuenta por
+capital: "cada participación dará al socio el derecho a un voto" (Art. 114). -/
 def resolucionAprobada (aFavor enContra : Nat) : Bool := decide (enContra < aFavor)
 
 /-- Con blancos y abstenciones sumados al lado ganador, ese lado tiene la

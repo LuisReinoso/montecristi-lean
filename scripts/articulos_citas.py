@@ -7,9 +7,10 @@ import csv
 import re
 from pathlib import Path
 
-# El consolidado usa tres grafías para los artículos sin número.
+# El consolidado usa tres grafías para los artículos sin número. Algunos
+# artículos agregados llevan letra ("Art. 17B.-", "Art. 678-A.-").
 heading_pattern = re.compile(
-    r"\bArt\. (?:(\d+(?:\.\d+)?)\.|\(\.\.\.\)\.|\.\.\.(?:\s*\.)?)\s?-"
+    r"\bArt\. (?:(\d+(?:\.\d+)?(?:-?[A-Z])?)\.|\(\.\.\.\)\.|\.\.\.(?:\s*\.)?)\s?-"
 )
 unnumbered_id = re.compile(r"\binnumerado-tras-\d+(?:\.\d+)?-\d+\b")
 
@@ -26,7 +27,7 @@ def split_labor_articles(text: str, max_gap: int = 5) -> dict[str, str]:
     for match in heading_pattern.finditer(text):
         heading = match[1]
         if heading:
-            number = int(heading.partition(".")[0])
+            number = int(re.match(r"\d+", heading)[0])
             if not base <= number <= base + max_gap:
                 # Una referencia de una nota no abre otro artículo.
                 continue
@@ -50,8 +51,9 @@ def cited_articles(text: str, *, labor: bool = False) -> set[str] | set[int]:
     """En la Constitución 77.1 es un numeral. En el Código 152.1 es un artículo."""
     if labor and (explicit := unnumbered_id.findall(text)):
         return set(explicit)
-    listings = re.findall(r"Arts?\.\s*((?:\d+(?:\.\d+)?(?:,\s*|\s+y\s+)?)+)", text)
-    ids = {n for listing in listings for n in re.findall(r"\d+(?:\.\d+)?", listing)}
+    article = r"\d+(?:\.\d+)?(?:-?[A-Z]\b)?" if labor else r"\d+(?:\.\d+)?"
+    listings = re.findall(rf"Arts?\.\s*((?:{article}(?:,\s*|\s+y\s+)?)+)", text)
+    ids = {n for listing in listings for n in re.findall(article, listing)}
     if labor:
         return ids
     return {int(n.partition(".")[0]) for n in ids}
