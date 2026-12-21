@@ -79,6 +79,12 @@ la mercadería esté valorada en más de cincuenta salarios básicos unificados 
 general." Valor y salario básico en centavos. -/
 def escalaComercialImportacion (valor sbu : Nat) : Bool := decide (50 * sbu < valor)
 
+/-- Art. 208B, literal c: reproducir una obra sin autorización es delito "siempre que el perjuicio
+económico causado al titular sea mayor a cincuenta salarios básicos unificados del trabajador en
+general". Es el mismo umbral de la escala comercial del Art. 208C. -/
+def reproduccionDelictiva (sinAutorizacion : Bool) (perjuicio sbu : Nat) : Bool :=
+  sinAutorizacion && escalaComercialImportacion perjuicio sbu
+
 /-- Art. 208C, numeral 4: "El juez correrá traslado de la petición al titular de los objetos por
 el término de cinco días". -/
 def terminoTrasladoDestruccion : Nat := 5

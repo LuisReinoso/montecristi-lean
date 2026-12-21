@@ -261,7 +261,14 @@ Notas sobre la copia:
 - Algunos encabezados no llevan guion ("Art. 19.Clasificación", "Art. 270.1. Obstrucción");
   `scripts/comparar_citas.py` les agrega el guion solo en esta norma.
 - Seis artículos llevan letra en el número (208A, 208B, 208C, 678-A, 678-B y 694-A). El ledger les
-  da una fila propia; el comparador los cuenta dentro del artículo anterior.
+  da una fila propia y `scripts/articulos_citas.py` los reconoce como artículos aparte desde el
+  21-XII-2026; antes los contaba dentro del artículo anterior.
+- **Art. 536.** La sentencia 8-20-CN/21 (R.O. E.C. 222, 13-X-2021) declaró inconstitucional la frase
+  del inciso primero que la copia marca en negrita. El tipo de letra del PDF (`pdftohtml -xml`,
+  página 209) muestra cuál es: "en las infracciones sancionadas con pena privativa de libertad
+  superior a cinco años, ni". La sentencia 49-21-CN/25 (R.O. E.C. 15, 2-IV-2025) hizo lo mismo con
+  el inciso de la reincidencia. Queda la prohibición de sustituir la prisión preventiva en peculado,
+  sobreprecios en contratación pública y corrupción en el sector privado.
 - Los Arts. 731 a 734 (régimen penitenciario especial) se agregaron en 2026. Después del Art. 734
   la copia reproduce disposiciones y partes del Código de la Niñez y Adolescencia, que no van en el
   ledger.
@@ -485,8 +492,7 @@ Notas sobre el texto:
   ley del R.O.-S. 269, 15-III-2023, y la copia no deja sus encabezados. Por eso el comparador
   acepta en esta norma saltos de numeración de hasta siete artículos.
 - Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. `scripts/articulos_citas.py`
-  no reconoce esos encabezados y deja su texto dentro del artículo anterior, así que el ledger los
-  lista pero no se pueden marcar como formalizados.
+  los reconoce como artículos aparte desde el 21-XII-2026.
 - Los innumerados tras el Art. 317 son la sección de la sociedad por acciones simplificada, que
   agregó la Ley Orgánica de Emprendimiento e Innovación (R.O.-S. 151, 28-II-2020). Los innumerados
   tras el Art. 329 son las sociedades de beneficio e interés colectivo.

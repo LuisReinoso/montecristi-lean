@@ -238,6 +238,10 @@ import LeyesEcuador.COIP.COIPContravenciones
 import LeyesEcuador.COIP.COIPAgravantesOportunidad
 import LeyesEcuador.COIP.COIPAcusacionDiligencias
 import LeyesEcuador.COIP.COIPEvidenciasCooperacion
+import LeyesEcuador.COIP.COIPCaucionProteccion
+import LeyesEcuador.COIP.COIPAudienciasPlazos
+import LeyesEcuador.COIP.COIPExpeditosRecursos
+import LeyesEcuador.COIP.COIPRehabilitacionDisciplina
 import LeyesEcuador.CodigoCivil.CivilTestamentos
 import LeyesEcuador.CodigoCivil.CivilSociedadConyugal
 import LeyesEcuador.CodigoCivil.CivilArrendamiento
