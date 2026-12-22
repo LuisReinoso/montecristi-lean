@@ -14,6 +14,10 @@ R.O. 449, 20-X-2008.
 |-------------------|----------------|--------|
 | Lexis, publicado por el CACES | 30-V-2024 | <https://www.caces.gob.ec/wp-content/uploads/2026/08/CRE.pdf> |
 
+El 21-XII-2026 el CACES no respondió con un certificado verificable. La copia de Lexis del Cuerpo de
+Bomberos de Quito (<https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/constitucion26.pdf>, última reforma 30-V-2024) da el mismo resultado en
+todas las citas.
+
 Solo se leyó una copia consolidada. La consulta popular del 16-XI-2025 no
 aprobó ninguna reforma, así que no hay cambios posteriores conocidos.
 
@@ -76,6 +80,17 @@ Codificación 2005-017, R.O.-S. 167, 16-XII-2005.
 | Lexis, publicado por SENADI | 9-IV-2026 | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/22.-C%C3%B3digo-del-Trabajo.pdf> |
 | Ediciones Legales, publicado por Bicade | 14-V-2025 | <https://www.bicade.com.ec/wp-content/uploads/2025/05/CODIGO-DEL-TRABAJO-Actualizado-al-14-de-mayo-de-2025.pdf> |
 | Ediciones Legales, publicado por el Ministerio del Trabajo | 12-V-2023 | <https://www.trabajo.gob.ec/wp-content/uploads/2024/01/CODIGO_DEL_TRABAJO-CT.pdf> |
+
+El 21-XII-2026 el sitio del SENADI respondió 403 y el de Bicade, 404. Se revisó otra edición, la de
+Ediciones Legales que publica la ESPOL, con última reforma del 18-V-2026
+(<https://www.dspace.espol.edu.ec/bitstreams/803f1a69-34d0-4081-9b76-be66bfdecb23/download>). Lo que
+trae de esa fecha es la Resolución 04-2026 de la Corte Nacional (R.O.-S. 286), un criterio sobre el
+fondo global de la jubilación patronal (Art. 218) que no cambia el texto del código. 14 citas de la
+copia de Lexis no aparecen igual en esa edición. Trece difieren en la escritura ("quince (15) días",
+"Mas" por "Más"), en las tildes o en cómo la edición presenta los cuadros. La otra es el Art. 139: Ediciones
+Legales, con la Ley 2006-39 (R.O. 250, 13-IV-2006), dice "mujeres y adolescentes de quince años" y no
+trae las filas "Varones hasta 16 años 35" y "Mujeres hasta 18 años 20", que Lexis conserva. El límite
+que calcula el modelo desde los 15 años es el mismo con las dos copias, porque aplica el menor. Las citas se siguen comparando con Lexis.
 
 Las tres copias coinciden en los artículos formalizados. No se pudo descartar
 del todo una reforma entre abril y diciembre de 2026.
@@ -191,6 +206,9 @@ R.O.-2S. 52, 22-X-2009.
 | Lexis, publicado por SENADI | 7-II-2023 | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/17.-Ley-Org%C3%A1nica-de-Garant%C3%ADas-Jurisdiccionales-y-Control-Constitucional.pdf> |
 | Ediciones Legales, publicado por la Defensoría Pública | 9-V-2024 | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3823/3/Ley%20Org%c3%a1nica%20de%20Garant%c3%adas%20Jurisdiccionales%20y%20Control%20Constitucional.%20%c3%9altima%20reforma.pdf> |
 
+El 21-XII-2026 el sitio del SENADI respondió 403. La copia de Lexis del Cuerpo de Bomberos de Quito
+(<https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/logjcc26.pdf>, misma última reforma) da el mismo resultado en todas las citas.
+
 Las citas se comparan con la copia de Lexis (`logjcc-lexis-2023.pdf`), que tiene 202 artículos.
 
 Notas:
@@ -247,12 +265,39 @@ Las citas se comparan con la copia de Ediciones Legales, la más reciente que se
 sitio del Estado. La copia de Lexis del SERCOP (2026) no respondió desde este entorno. La de la
 Presidencia no trae las reformas de 2024 a 2026.
 
+El 14-XII-2026 se buscó otra vez una copia de Lexis con las reformas de 2025 y 2026 en sitios de
+la Asamblea, la Función Judicial, la Corte Nacional, la Fiscalía, la Corte Constitucional y los
+ministerios. Solo el SERCOP publica copias de Lexis recientes (subidas en noviembre de 2025 y
+agosto de 2026, en `portal.compraspublicas.gob.ec/sercop/wp-content/uploads/`), y su portal cortó
+la conexión desde este entorno. Las demás copias en sitios del Estado (Ministerio de Defensa 2016,
+GAD de Pastaza) son anteriores a 2024. La copia de Ediciones Legales se queda: llega a la reforma del
+2-X-2026, más reciente que la copia de agosto de 2026 del SERCOP, y ya trae marcadas las
+disposiciones que anularon las sentencias 51-25-IN/25 y 52-25-IN/25.
+
 Notas sobre la copia:
 
 - Algunos encabezados no llevan guion ("Art. 19.Clasificación", "Art. 270.1. Obstrucción");
   `scripts/comparar_citas.py` les agrega el guion solo en esta norma.
 - Seis artículos llevan letra en el número (208A, 208B, 208C, 678-A, 678-B y 694-A). El ledger les
-  da una fila propia; el comparador los cuenta dentro del artículo anterior.
+  da una fila propia y `scripts/articulos_citas.py` los reconoce como artículos aparte desde el
+  21-XII-2026; antes los contaba dentro del artículo anterior.
+- **Art. 536.** La sentencia 8-20-CN/21 (R.O. E.C. 222, 13-X-2021) declaró inconstitucional la frase
+  del inciso primero que la copia marca en negrita. El tipo de letra del PDF (`pdftohtml -xml`,
+  página 209) muestra cuál es: "en las infracciones sancionadas con pena privativa de libertad
+  superior a cinco años, ni". La sentencia 49-21-CN/25 (R.O. E.C. 15, 2-IV-2025) hizo lo mismo con
+  el inciso de la reincidencia. Queda la prohibición de sustituir la prisión preventiva en peculado,
+  sobreprecios en contratación pública y corrupción en el sector privado.
+- **Art. 529.1.** La sentencia 28-23-IN/26 (R.O. E.C. 257, 15-VI-2026) lo dejó vigente con cuatro
+  condiciones: pedido fundamentado de la Fiscalía, decisión motivada del juez, un fin legítimo concreto y
+  ninguna sugerencia de culpabilidad. El modelo las exige junto con las del texto.
+- **Arts. 45 y 72.** El numeral 8 de los dos artículos aparece en la copia sin texto. El modelo usa los
+  siete numerales anteriores.
+- **Arts. 620 y 623.** Los dos artículos tienen el mismo texto ("Tiempo de la pena"). El ledger les da la
+  misma definición.
+- **Art. 652, numeral 10.** La sentencia 025-17-SEP-CC (R.O. E.C. 2, 5-VI-2017) fijó cómo se interpreta la
+  causa c): el juez nombra la norma procesal inobservada. El modelo lo exige.
+- **Arts. 723 y 724.** "Organizar o implementar tiendas, restaurantes, o similares" consta con el mismo texto
+  como falta grave (numeral 14) y como gravísima (numeral 5). El modelo aplica la grave (I-541).
 - Los Arts. 731 a 734 (régimen penitenciario especial) se agregaron en 2026. Después del Art. 734
   la copia reproduce disposiciones y partes del Código de la Niñez y Adolescencia, que no van en el
   ledger.
@@ -349,6 +394,20 @@ Notas sobre el texto:
 - **Arts. 67, 121, 257, 260, 1050, 1618 y 1716.** Lexis escribe el encabezado sin guion ("Art.
   121.Nota:", "Art. 67.1. La presunción"). `scripts/comparar_citas.py` lo corrige solo para esta
   norma.
+- **Art. 126.** La Corte Constitucional (Resolución 37, R.O. 111, 26-XI-2025) declaró inconstitucional
+  aplicarlo cuando quien pide el divorcio por abandono es el cónyuge que el artículo protege. Lexis lo
+  anota sin cambiar el texto. Ver I-1526.
+- **Art. 606.** Lexis escribe "borde exterior del mar continental"; el Art. 76 de la Convención sobre el
+  Derecho del Mar habla del margen continental. No se confirmó en el R.O.-S. 561, 19-X-2021, cuál de las
+  dos palabras publicó. La cifra de 200 millas no cambia.
+- **Arts. 16 y 229.** Remiten al Código de Procedimiento Civil, que el COGEP derogó. El texto no se
+  actualizó.
+- **Arts. 847 y 853.** Mandan resolver la oposición por el "juicio verbal sumario", trámite que el COGEP
+  eliminó. El texto no se actualizó.
+- **Art. 1001.** Lexis escribe "aservo líquido" al final del artículo y "acervo" al principio. La cita sigue
+  la grafía de Lexis.
+- **Art. 2374.** El numeral 8 nombra al Banco Nacional de Fomento, que ya no existe con ese nombre. Ver
+  I-1541.
 - La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
@@ -369,7 +428,7 @@ una reforma publicada después del 11-II-2022; en la Asamblea hay proyectos de r
 Reformas que Lexis anota en los artículos:
 
 - **R.O. 356, 14-IX-2006** (Ley 54). Agrega los ocho artículos innumerados sobre tabaco después del
-  Art. 59. La Ley Orgánica para la Regulación y Control del Tabaco (R.O.-S. 497, 22-VII-2011), en su
+  Art. 59. La Ley Orgánica para la Regulación y Control del Tabaco (R.O. 497, 22-VII-2011), en su
   Disposición Derogatoria Primera, deroga la Ley 54. Lexis conserva el texto de los innumerados con
   esa nota (I-1301).
 - **R.O.-S. 555, 13-X-2011** (Ley Orgánica de Regulación y Control del Poder de Mercado). Deroga
@@ -384,7 +443,22 @@ Reformas que Lexis anota en los artículos:
   Financiero Nacional y Evitar Cobros Indebidos y Servicios No Solicitados. Reforma los Arts. 2, 7,
   47, 49 y 55; sustituye los Arts. 41, 45 y 70; agrega el Art. 6.1.
 
-Ninguna de estas ediciones se bajó del Registro Oficial; las citas se apoyan solo en el consolidado.
+El 19-XII-2026 se bajaron del sitio del Registro Oficial dos de estas ediciones
+(`data/ediciones.csv`):
+
+- **R.O. 497, 22-VII-2011** (`lodc-derogatoria-2011-07-22-ro497.pdf`). El sitio la lista como
+  edición ordinaria, no como suplemento. Su Disposición Derogatoria Primera dice: "Derógase la Ley
+  Orgánica Reformatoria de la Ley Orgánica de Defensa del Consumidor (Ley No. 54), publicada en el
+  Registro Oficial No. 356 de 14 de septiembre de 2006". Confirma la derogación de los innumerados
+  tras el Art. 59.
+- **R.O.-S. 1, 11-II-2022** (`lodc-reforma-2022-02-11-s1.pdf`). El texto de la ley está en imagen
+  (páginas 4 a 22) y se leyó con OCR. Su Disposición Reformatoria Primera tiene nueve numerales:
+  reforma el Art. 2 (derecho de devolución, cambio o suspensión), agrega el numeral 5 del Art. 7 y
+  el Art. 6.1, sustituye los Arts. 41 y 45, agrega incisos a los Arts. 47 y 49, agrega los
+  numerales 9 a 13 del Art. 55 y sustituye el texto del Art. 70. Coincide con lo que anota Lexis.
+  El texto del Art. 70 coincide con el consolidado.
+
+Las demás ediciones no se bajaron; esas citas se apoyan solo en el consolidado.
 ## Código Tributario
 
 Codificación 2005-009, R.O.-S. 38, 14-VI-2005.
@@ -434,6 +508,14 @@ Notas sobre artículos del consolidado:
   forma (R.O. Edición Constitucional 96, 3-X-2025). No se formaliza hasta saber qué texto rige.
 - **Arts. 229 a 278.** El COGEP los derogó (R.O.-S. 506, 22-V-2015) y el consolidado no deja sus
   encabezados. `scripts/comparar_citas.py` admite ese salto de numeración.
+- **Art. 43.** El consolidado repite el inciso tercero: primero con la redacción anterior a la
+  reforma del R.O.-S. 587 (29-XI-2021) y luego con la reformada, que es la que se cita (tres puntos
+  porcentuales).
+- **Art. 164.** Una nota de Lexis dice que la Corte Constitucional declaró inconstitucional la frase
+  "el arraigo o la prohibición de ausentarse" y agregó texto (R.O.-S. 13, 10-III-2022). El
+  consolidado no trae el texto agregado; no se consultó la sentencia.
+- **Arts. 306 y 307.** Remiten a los Arts. 229 y 221. El primero lo derogó el COGEP y el segundo la
+  reforma de 2026. El modelo no usa esas remisiones.
 
 ## Ley de Compañías
 
@@ -460,9 +542,18 @@ Notas sobre el texto:
 - Los Arts. 423 a 428 (cuentas en participación) los derogó la Disposición Derogatoria Quinta de la
   ley del R.O.-S. 269, 15-III-2023, y la copia no deja sus encabezados. Por eso el comparador
   acepta en esta norma saltos de numeración de hasta siete artículos.
-- Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. `scripts/articulos_citas.py`
-  no reconoce esos encabezados y deja su texto dentro del artículo anterior, así que el ledger los
-  lista pero no se pueden marcar como formalizados.
+- El cuarto innumerado tras el Art. 317 (actividades prohibidas a la SAS) aparece en la copia con el
+  texto que le dio la Ley Orgánica de Solidaridad Nacional (R.O.-S. 56, 10-VI-2025), declarada
+  inconstitucional por la sentencia 51-25-IN/25 (R.O. E.C. 96, 3-X-2025). La nota de Lexis trae el
+  texto anterior, que es el que aplica el modelo (I-1242).
+- Los Arts. 17A, 17B, 382A a 382E, 419A a 419J y 433-A llevan letra. Desde el 21-XII-2026
+  `scripts/articulos_citas.py` reconoce esos encabezados ("Art. 17B.-") y las citas que los nombran.
+- **Arts. 215 y 216.** La Resolución 6 de la Corte Constitucional (R.O.-S. 289, 23-XI-2023)
+  declaró inconstitucional exigir el 25 % del capital social para impugnar. Se refiere al texto
+  vigente hasta el 15-III-2023 y a los procesos pendientes con él. El texto actual, que es el
+  formalizado, no trae ese requisito.
+- **Arts. 14 y 91.** Conservan cifras y remisiones antiguas: la multa del Art. 14 está en sucres
+  (I-1222) y el Art. 91 remite al Art. 364 del Código Penal, que el COIP derogó.
 - Los innumerados tras el Art. 317 son la sección de la sociedad por acciones simplificada, que
   agregó la Ley Orgánica de Emprendimiento e Innovación (R.O.-S. 151, 28-II-2020). Los innumerados
   tras el Art. 329 son las sociedades de beneficio e interés colectivo.
@@ -475,9 +566,9 @@ R.O.-S. 506, 22-V-2015 (`data/raw/registro-oficial/cogep.pdf`, 72 páginas).
 | Lexis, publicado por el Cuerpo de Bomberos de Quito | 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/cogep26.pdf> |
 
 Se bajó el 12 de diciembre de 2026 (PDF generado el 13-I-2026, 158 páginas). Las citas se
-comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos según
-`split_labor_articles`: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. Los Arts. 14A y
-370A no tienen la forma "Art. N.-" y quedan dentro de los Arts. 14 y 370.
+comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos sin
+contar los que llevan letra: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. El ledger
+cuenta los Arts. 14A y 370A dentro de los Arts. 14 y 370.
 
 Notas:
 
@@ -542,8 +633,15 @@ Codificación 2004-026, R.O.-S. 463, 17-XI-2004 (texto base en `data/raw/registr
 
 El SRI publica copias consolidadas en su biblioteca
 (<https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/12c884d5-c8d9-4171-becc-1513b990b87a/LEY_DE_REGIMEN_TRIBUTARIO_INTERNO_LRTI.pdf>),
-pero el sitio no respondió desde el entorno de trabajo el 12-XII-2026. Se usó la copia de la ESPOL,
-guardada como `data/raw/comparacion/lrti-ediciones-legales-espol-2026.pdf`.
+pero el sitio no respondió desde el entorno de trabajo el 12-XII-2026 ni el 19-XII-2026 (sin
+respuesta en 60 segundos, también la portada). Se usó la copia de la ESPOL, guardada como
+`data/raw/comparacion/lrti-ediciones-legales-espol-2026.pdf`.
+
+El 19-XII-2026 se buscó una copia de Lexis o de otro sitio del Estado con la reforma del 19-X-2026
+(Ley Orgánica Reformatoria al Código Tributario, R.O.-9S. 392). Lexis solo publica la noticia de la
+reforma; gob.ec tiene la ficha de la ley sin el archivo, y las otras copias de la ESPOL son
+anteriores (la más reciente con otra fecha llega al R.O. 236, 4-III-2026). No se encontró una copia
+igual de vigente y oficial, y la fuente no cambió.
 
 Notas:
 
@@ -554,6 +652,11 @@ Notas:
   dentro de los Arts. 39.2, 40 y 107.
 - La Sentencia 010-18-SIN-CC declaró inconstitucional el Art. 153 de la Ley Reformatoria para la
   Equidad Tributaria, que le daba jerarquía de orgánica (ver I-301).
+- La copia trae en el cuerpo del Art. 36, literal d), la exoneración del impuesto a la herencia al
+  primer grado y al cónyuge sin hijos. La Sentencia 110-21-IN/22 (R.O. E.C. 160, 11-I-2023, bajada
+  del sitio del Registro Oficial el 20-XII-2026 y anotada en `data/ediciones.csv`) la declaró inconstitucional con efectos a futuro
+  (decisión 4) y dice que rige el texto previo (párr. 327), que la copia reproduce en nota: tarifas
+  a la mitad para el primer grado. El modelo sigue ese texto (I-306).
 - Las tablas de la base imponible de personas naturales (Art. 36) y otras cifras en dólares las
   actualiza cada año una resolución del SRI. Los módulos reciben esas cifras como parámetro.
 
@@ -587,7 +690,53 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   Monetaria", "Junta de Política y Regulación Financiera"). La nota general de Lexis, con base en
   el artículo 1, numeral 49 de la ley del R.O.-6S. 142, manda entenderlos como la Junta de
   Política y Regulación Financiera y Monetaria.
+- Remisiones que ya no encajan en el texto vigente. El Art. 315, numeral 4, manda restituir el
+  sobrante del seguro "luego de transcurrido el plazo establecido en el artículo 33", pero el
+  Art. 33 es la regla de respaldo y no tiene plazo: el modelo calcula la diferencia y no la fecha.
+  El Art. 516 todavía dice "juicio verbal sumario" (I-1421). El Art. 78 remite la impugnación al
+  Art. 73 y el Art. 114 remite el procedimiento sancionador al Art. 277, los dos derogados por la
+  ley del R.O.-S. 31, 7-VII-2017.
+- Otras remisiones desactualizadas del mismo código. El último inciso del Art. 80 somete la
+  impugnación de los actos de la COSEDE al "Estatuto del Régimen Jurídico Administrativo de la
+  Función Ejecutiva" (ERJAFE), aunque el procedimiento administrativo lo regula el COA
+  (R.O.-S. 31, 7-VII-2017). Los Arts. 255.1 y 394.2 remiten a los numerales 37 y 26 del Art. 14,
+  que hoy trae los requisitos de los miembros de la Junta. Los
+  Arts. 284 y 289.11 remiten a los plazos del Art. 192, derogado por la ley del R.O.-S. 443,
+  3-V-2021 (I-1448). El Art. 441.1 habla de las "prohibiciones determinadas en el artículo 412", que
+  no las tiene (I-1456).
+- El Art. 419 (ley del R.O.-S. 443, 3-V-2021) deja a los bancos invertir en finanzas tecnológicas y
+  el Art. 439.3 (R.O.-S. 215, 22-XII-2022) les prohíbe tener capital de las compañías que prestan esos
+  servicios (I-1457).
 
+
+## Código Orgánico de Planificación y Finanzas Públicas (COPLAFIP)
+
+Segundo Suplemento del R.O. 306, 22-X-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | 13-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/copfp26.pdf> |
+| Ediciones Legales, publicado por la ESPE | 13-X-2025 | <https://usgn.espe.edu.ec/wp-content/uploads/2026/01/S4.-Codigo-Organico-de-Planificacion-y-Finanzas-Publicas.pdf> |
+
+Se bajó el 21 de diciembre de 2026 y se guarda como `coplafip-lexis-2025.pdf`. Las citas se
+comparan con esta copia. No se encontró una reforma posterior al 13-X-2025.
+
+El ledger tiene 234 filas: los Arts. 1 a 180, diez artículos con punto (36.1 a 105.1) y 44
+innumerados, treinta de ellos tras el Art. 177. Coincide con los encabezados del PDF. Las 308 citas
+del código se buscaron también en la copia de Ediciones Legales, y las dos ediciones dicen lo mismo;
+las diferencias son tildes y letras mal reconocidas en esa copia.
+
+Los textos sobre el Banco Central en el innumerado tras el Art. 8 y en los Arts. 90.1, 123 (numeral
+7) y 139 vienen de la Ley Orgánica de Integridad Pública (R.O.-S. 68, 26-VI-2025). La Corte
+Constitucional declaró inconstitucional esa ley por la forma (R.O. Constitucional 96, 3-X-2025), y
+otra ley los volvió a agregar (R.O.-6S. 142, 13-X-2025). El código usa el texto de esta última.
+
+La Ley s/n, R.O.-2S. 195, 23-XI-2022, manda reformar el inciso cuarto del Art. 118 sobre un texto que
+ese inciso no contiene, según la nota de Lexis. No afecta a las citas.
+
+Las disposiciones generales y transitorias no tienen fila en el ledger. Las reglas que cambian un
+artículo sí están en el código: las Transitorias Vigésima Sexta (camino de reducción de la deuda) y
+Vigésima Séptima (inicio del fondo de estabilización).
 
 ## Ley Orgánica de las Personas con Discapacidad
 
@@ -609,5 +758,15 @@ La sentencia 4-23-IN/26 de la Corte Constitucional (27-VIII-2026) trata la const
 discapacidad en la cédula (Art. 110). No se revisó su texto; el Art. 110 no se formaliza.
 
 En el R.O.-4S. 73, el Art. 82 remite a los bienes "del 1 al 8 del artículo 99" y el Art. 93 al
-"artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 corrige el Art. 93 a
-95; su corrección del Art. 82 está en una página sin capa de texto y no se confirmó.
+"artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 (16-VII-2025,
+Secretaría General de la Asamblea) está en imagen, en la página 16 del PDF; se leyó con OCR el
+19-XII-2026. Dice que el penúltimo inciso del Art. 82 "debe decir" "del 1 al 8 del artículo 96" y
+que el numeral 1 del Art. 93 debe decir "artículo 95". Las dos correcciones coinciden con el
+consolidado. Las dos ediciones están en `data/ediciones.csv` (`lopd.pdf` y
+`lopd-fe-de-erratas-2025-07-21-s85.pdf`).
+
+El 19-XII-2026 se buscó otra vez una copia de Lexis en un sitio del Estado (Consejo Nacional para
+la Igualdad de Discapacidades, gob.ec, Ministerio del Trabajo). Lexis solo publica la noticia de la
+ley, gob.ec tiene la ficha sin el archivo y el Ministerio del Trabajo todavía publica la ley de
+2012. No se encontró; la fuente sigue siendo la copia de la ESPOL, que coincide con el Registro
+Oficial más su fe de erratas en los dos artículos corregidos.

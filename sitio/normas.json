@@ -242,6 +242,21 @@
     "referencias": []
   },
   {
+    "clave": "coplafip",
+    "nombre": "Código Orgánico de Planificación y Finanzas Públicas",
+    "corto": "COPLAFIP",
+    "detalle": "Segundo Suplemento del Registro Oficial 306, 22 de octubre de 2010, con sus reformas hasta el 13 de octubre de 2025",
+    "carpeta": "Coplafip",
+    "norma_citas": "coplafip",
+    "prefijos": [
+      "COPLAFIP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-coplafip.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "lopd",
     "nombre": "Ley Orgánica de las Personas con Discapacidad",
     "corto": "Personas con Discapacidad",

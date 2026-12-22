@@ -38,10 +38,30 @@ class ArticleTests(unittest.TestCase):
             },
         )
 
+    def test_articulos_con_letra(self):
+        articles = split_labor_articles(
+            "Art. 2.- base Art. 2A.- uno Art. 2B.- dos Art. 3.- tres Art. 4-A.- cuatro"
+        )
+        self.assertEqual(list(articles), ["2", "2A", "2B", "3", "4-A"])
+        self.assertEqual(
+            cited_articles("Arts. 2A y 4-A. Art. 3", labor=True),
+            {"2A", "4-A", "3"},
+        )
+
     def test_innumerado_no_se_confunde_con_su_ancla(self):
         self.assertEqual(
             cited_articles("`innumerado-tras-156-2` Art. 156", labor=True),
             {"innumerado-tras-156-2"},
+        )
+
+    def test_articulos_con_letra_y_guion(self):
+        articles = split_labor_articles(
+            "Art. 1.- uno Art. 1B.- dos Art. 1-C.- tres Art. 2.- cuatro"
+        )
+        self.assertEqual(list(articles), ["1", "1B", "1-C", "2"])
+        self.assertEqual(
+            cited_articles("Arts. 1B y 1-C, Art. 2", labor=True),
+            {"1B", "1-C", "2"},
         )
 
     def test_nota_no_desplaza_el_conteo(self):

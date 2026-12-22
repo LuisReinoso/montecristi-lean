@@ -64,7 +64,7 @@ articulo,estado,archivo,nota
 63,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,crédito hipotecario del BIESS con la mitad de aportaciones (I-1615)
 64,sin_regla,,accesibilidad al medio físico
 65,sin_regla,,estacionamientos: porcentaje que fijan ordenanzas y reglamento
-66,pendiente,,
+66,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,ingreso de animales de asistencia salvo en establecimientos de salud
 67,sin_regla,,definición de animales de asistencia
 68,sin_regla,,accesibilidad al transporte
 69,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,4 % de unidades accesibles por cooperativa (I-1616)
@@ -86,22 +86,22 @@ articulo,estado,archivo,nota
 85,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"exención de tasas notariales, consulares y de registro civil"
 86,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,50 % en espectáculos (I-1613)
 87,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"50 % en transporte nacional; piso literal en rutas internacionales (I-1613, I-1614)"
-88,pendiente,,
-89,pendiente,,
-90,pendiente,,
+88,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,tope FOB de 60 o 120 salarios básicos
+89,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,"autorización en treinta días, hasta tres años de antigüedad, nueva exención a los cinco años"
+90,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,"compra local: vehículo nuevo, treinta días, cinco años"
 91,sin_regla,,reliquidación por el SRI
-92,pendiente,,
-93,pendiente,,
-94,pendiente,,
-95,pendiente,,
+92,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,prohibición de transferir por cuatro años y tributos proporcionales (I-1618)
+93,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,transferencias excepcionales; imposibilidad económica dentro del primer año
+94,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,"conducen el beneficiario, parientes hasta el segundo grado de consanguinidad y primero de afinidad"
+95,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,tributos proporcionales desde el fallecimiento (I-1618)
 96,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"bienes importados exentos, números 1 a 10"
 97,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"rebaja del 50 % en servicios básicos, una cuenta en el domicilio"
 98,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"50 % para personas jurídicas en agua, luz y telefonía fija"
 99,sin_regla,,control y fiscalización
 100,sin_regla,,seguridad social como derecho
 101,sin_regla,,afiliación voluntaria sin examen médico
-102,pendiente,,
-103,pendiente,,
+102,formalizado,LeyesEcuador/Discapacidades/LopdSeguridadSocial.lean,"pensión sin aportaciones mínimas, frente a las sesenta del Art. 186 de la Ley de Seguridad Social"
+103,formalizado,LeyesEcuador/Discapacidades/LopdSeguridadSocial.lean,"300 aportaciones (240 intelectual), 68,75 % y beneficio del Art. 129 de la LOSEP (I-1621, I-1622)"
 104,sin_regla,,protección y promoción social
 105,sin_regla,,vida independiente
 106,sin_regla,,políticas de inclusión social
@@ -124,22 +124,22 @@ articulo,estado,archivo,nota
 123,sin_regla,,gobiernos autónomos descentralizados
 124,sin_regla,,medidas de protección
 125,sin_regla,,entidades rectoras y ejecutoras
-126,pendiente,,
-127,pendiente,,
-128,pendiente,,
-129,pendiente,,
-130,pendiente,,
+126,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,leves: 1 a 5 salarios básicos; suspensión de ocho días con reincidencia (I-1620)
+127,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,graves: 6 a 10 salarios básicos o quince días de suspensión
+128,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,muy graves: 11 a 15 salarios básicos o treinta días de suspensión
+129,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,"concurrencia: la más grave; si son iguales, el máximo (I-1620)"
+130,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,prescripción en ciento ochenta días (I-1619)
 131,sin_regla,,órgano competente del reclamo
 132,sin_regla,,legitimación activa: cualquier persona
 133,sin_regla,,contenido del reclamo
-134,pendiente,,
+134,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,calificación en veinticuatro horas y audiencia en tres días término
 135,sin_regla,,comparecencia de la persona afectada
-136,pendiente,,
-137,pendiente,,
-138,pendiente,,
+136,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,"una sola suspensión de la audiencia, cinco días término; corte a las 18h00"
+137,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,resolución en dos días hábiles; multa de 1 a 15 salarios básicos
+138,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,"reposición en tres días término, resuelta en cuarenta y ocho horas"
 139,sin_regla,,desistimiento
-140,pendiente,,
-141,pendiente,,
+140,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,duración máxima de treinta días término
+141,formalizado,LeyesEcuador/Discapacidades/LopdSanciones.lean,multa de 1 a 5 salarios básicos y US$ 50 por día de retardo
 142,sin_regla,,destino de las multas
 143,sin_regla,,reparación integral
 144,sin_regla,,remisión al Consejo Nacional para la Igualdad

@@ -1,0 +1,235 @@
+articulo,estado,archivo,nota
+1,sin_regla,,Objeto: vincula el sistema de planificación con el de finanzas públicas; solo enuncia las materias que regula
+2,sin_regla,,"Siete lineamientos (derechos, participación, equilibrio territorial, naturaleza, entre otros) que orientan la aplicación, sin medida ni consecuencia"
+3,sin_regla,,"Tres objetivos del Código: normar los dos sistemas, articular niveles de gobierno y definir la gestión integrada"
+4,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,"Ámbito: entidades de los Arts. 225, 297 y 315 de la Constitución"
+5,sin_regla,,"Seis principios comunes; la sostenibilidad fiscal se define como capacidad, y sus topes numéricos están en el Título IV del Libro II"
+6,sin_regla,,"Procesos que planificación y finanzas hacen juntas (sostenibilidad, coordinación, inversión, seguimiento); la forma de coordinarse queda al reglamento"
+7,sin_regla,,Los entes rectores acuerdan orientaciones generales obligatorias; el contenido lo deciden ellos
+8,sin_regla,,Cada nivel de gobierno define su procedimiento de presupuesto participativo; la ley no fija ninguno
+innumerado-tras-8-1,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Clasificación del sector público; el Banco Central cuenta en el gobierno central
+9,sin_regla,,"A qué se orienta la planificación del desarrollo y qué enfoques incorpora (equidad, plurinacionalidad, interculturalidad)"
+10,sin_regla,,La planificación nacional compete al Gobierno Central y se ejerce con el Plan; su alcance se remite a los Arts. 261 y 313 de la Constitución
+11,sin_regla,,"La función ejecutiva planifica de forma desconcentrada y crea espacios de coordinación regional a distrital, sin número ni plazo"
+12,sin_regla,,Cada GAD planifica su territorio con planes propios; el cruce de competencias se resuelve en los Arts. 41 y 44
+13,sin_regla,,"Remite los mecanismos de participación en los planes a otras leyes, al reglamento y a las normas de cada GAD"
+14,sin_regla,,"Incorporar enfoques de género, étnicos, generacionales, de discapacidad y movilidad; las propuestas de los Consejos de Igualdad van a agendas que se consensúan"
+15,sin_regla,,Reparte la política pública: la nacional al Ejecutivo y la local a cada GAD en sus competencias; no resuelve conflictos entre ellas
+16,sin_regla,,Coordinación para que las intervenciones de los niveles de gobierno sean coherentes; no dice qué pasa si no lo son
+17,sin_regla,,El ente rector y los GAD elaboran sus propios instructivos metodológicos
+18,sin_regla,,"Define el Sistema Nacional Descentralizado de Planificación Participativa como conjunto de procesos, entidades e instrumentos"
+19,sin_regla,,"Lista de catorce principios del sistema de planificación, de obligatoriedad a control social"
+20,sin_regla,,"Tres objetivos del sistema de planificación, medidos por resultados que el artículo no cuantifica"
+21,sin_regla,,"Enumera las entidades del sistema de planificación; la lista queda abierta a ""otras que se conformen"""
+22,sin_regla,,Naturaleza del Consejo Nacional de Planificación y criterios para su conformación; los miembros los cuenta el Art. 23
+23,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Dieciocho votos y voto dirimente (I-1702)
+24,sin_regla,,"Cinco funciones del Consejo Nacional de Planificación, la última residual"
+25,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Quién dirige la sesión si falta la Presidencia
+26,sin_regla,,"Quince atribuciones de la Secretaría Técnica del sistema de planificación, sin plazos ni umbrales"
+27,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Responsabilidad del delegado del Secretario Nacional; igual regla que el Art. 75
+28,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Integrantes del consejo según el nivel de gobierno (I-1703)
+29,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,La resolución favorable del consejo es requisito para aprobar el plan
+30,sin_regla,,La información para la planificación es oficial y pública; el ente rector fija metodologías y estándares
+31,sin_regla,,"Libre acceso a la información para políticas públicas, salvo los casos que señale otra ley, que no se nombran"
+32,sin_regla,,El Sistema Estadístico y Geográfico es la fuente oficial; el carácter oficial depende de la ley de estadística
+33,sin_regla,,Define el Sistema Nacional de Información y remite su regulación al reglamento
+34,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Observancia del plan igual al Art. 280 de la Constitución; presupuestos de los GAD igual al Art. 293
+35,sin_regla,,"El Plan Nacional incorpora acuerdos de largo plazo, sin decir cuáles ni a cuántos años"
+36,sin_regla,,"Siete contenidos mínimos del Plan Nacional (diagnóstico, visión, metas, plan plurianual y otros); no dice qué pasa si falta uno"
+36.1,sin_regla,,La Estrategia Territorial Nacional es parte del Plan y es vinculante; describe su objeto y las zonas que atiende
+36.2,sin_regla,,"Cinco contenidos mínimos de la Estrategia Territorial Nacional, cuya suficiencia aprecia quien la aprueba"
+37,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,"Período de cuatro años, igual a la programación del Art. 294 de la Constitución"
+38,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Vigencia por mandato de la ley a los noventa días y bloqueo de la proforma (I-1704)
+39,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Diez días para aprobar modificaciones al plan (I-1701)
+40,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,"Lineamientos obligatorios para el gobierno central y los GAD, indicativos para los demás"
+40.1,sin_regla,,"Planes especiales para proyectos estratégicos: facultad del Gobierno Central, vinculantes en su territorio de influencia, que el artículo no delimita"
+40.2,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Contenido mínimo e informe favorable para actualizar un plan sectorial
+41,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,Los demás planes observan el plan cantonal en el uso del suelo
+42,sin_regla,,"Diagnóstico, propuesta y modelo de gestión de los planes de los GAD; el contenido mínimo es descriptivo y no condiciona su aprobación"
+43,derogado,,"Derogado por la Disposición Derogatoria Segunda de la Ley s/n, R.O.-S. 790, 5-VII-2016"
+44,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,Competencia exclusiva municipal y metropolitana sobre el uso del suelo
+45,sin_regla,,Remite a otra ley los procedimientos para armonizar la planificación territorial; su inciso segundo está derogado
+46,sin_regla,,"Los planes de los GAD se formulan con participación ciudadana, según mecanismos de otras normas"
+47,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,"Mayoría absoluta y, en nueva sesión, mayoría simple de los presentes (I-1705)"
+48,sin_regla,,"El plan rige desde el acto normativo que lo expide y se actualiza ""al inicio de cada gestión"", sin fecha límite"
+49,sin_regla,,El plan del GAD es referente obligatorio de sus presupuestos y planes de inversión; el grado de conformidad no se mide
+50,sin_regla,,"Monitoreo ""periódico"" de las metas de los planes de los GAD, sin período definido"
+51,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Reporte anual de metas de los GAD
+52,sin_regla,,Declara instrumentos complementarios a la programación cuatrianual y a los presupuestos
+53,derogado,,"Derogado por la misma Disposición Derogatoria Segunda que el Art. 43 (R.O.-S. 790, 5-VII-2016)"
+54,formalizado,LeyesEcuador/Coplafip/CoplafipTerritorio.lean,Los GAD no reportan planes institucionales; los plazos del reporte quedan a la norma técnica
+55,sin_regla,,Define inversión pública por su finalidad (mantener o incrementar riqueza y capacidades sociales)
+56,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Viabilidad y estudios de un proyecto
+57,sin_regla,,Define los planes de inversión como expresión técnica y financiera de proyectos priorizados
+58,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Planes cuatrianuales y anuales; quién fija los techos
+59,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Quién formula el plan de inversión
+60,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Quién prioriza y qué proyectos reciben recursos del Presupuesto General
+innumerado-tras-60-1,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Condiciones de un programa de preservación de capital
+61,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Registro en el banco de proyectos
+62,sin_regla,,El ente rector emite normas para coordinar los planes de inversión entre sectores y territorios
+63,sin_regla,,El sistema de planificación puede crear mecanismos para complementar la inversión privada
+64,sin_regla,,"Promueve acciones ambientales en los proyectos y privilegia la producción nacional, sin decir en qué medida"
+65,sin_regla,,Define la cooperación internacional no reembolsable y de dónde proviene
+66,sin_regla,,"Principios de la cooperación internacional: soberanía, igualdad jurídica, autodeterminación y solidaridad, entre otros"
+67,sin_regla,,La política de cooperación se adecua al Plan Nacional y a la política exterior
+68,sin_regla,,La cooperación que gestionan los GAD se orienta por las políticas nacionales y sus planes
+69,formalizado,LeyesEcuador/Coplafip/CoplafipInversion.lean,Quién aprueba la cooperación y quién la registra
+70,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Mismo ámbito que el Art. 4
+71,sin_regla,,La Presidencia ejerce la rectoría de las finanzas públicas a través del ministerio; atribución orgánica
+72,sin_regla,,"Ocho objetivos del sistema de finanzas públicas, sin metas numéricas"
+73,sin_regla,,"Principios del sistema de finanzas públicas, de legalidad a transparencia"
+74,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,"Numerales 10, 15 y 36: tope del 5 %, dictamen fiscal y pago a deudores del SRI (I-1706)"
+75,formalizado,LeyesEcuador/Coplafip/CoplafipPlanificacion.lean,Delegación por escrito y responsabilidad del delegado
+76,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,El anticipo es recurso público hasta devengarse
+77,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Igual al Art. 292 de la Constitución
+innumerado-tras-77-1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Beneficios territoriales mayores al 2 % del PIB
+78,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Ingresos permanentes y no permanentes por su origen
+79,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,El mantenimiento que repone capital es egreso no permanente
+80,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Ingresos fuera de la base de las preasignaciones; remite al Art. 286 de la Constitución
+80.1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,"Base más alta e incremento mínimo de 0,5 % del PIB"
+80.2,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Qué entidades suman en educación
+80.3,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Qué entidades suman en salud
+80.4,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Pisos de 6 % y 4 % del PIB y reducción solo con caída del PIB (I-1707)
+81,derogado,,"Regla fiscal derogada por el Art. 10 de la Ley s/n, R.O.-S. 253, 24-VII-2020"
+82,sin_regla,,"Enumera los seis componentes del sistema de finanzas públicas, sin consecuencia propia"
+83,sin_regla,,Los componentes del sistema de finanzas públicas actúan coordinados
+84,sin_regla,,Contenido del componente de política y programación fiscal: analizar y alertar sobre impactos
+85,sin_regla,,"La política fiscal la dicta la Presidencia y ""propenderá"" a cumplir el Plan Nacional"
+innumerado-tras-85-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,La política de riesgos fiscales es anexo anual de la proforma
+86,sin_regla,,El ente rector participa en la programación macroeconómica; la fecha está en el innumerado siguiente
+innumerado-tras-86-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Programación macroeconómica hasta el 15 de abril
+87,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,"Hasta el 30 de abril, cuatro años o más, y a quién obliga"
+88,sin_regla,,"Siete fases de la programación fiscal en orden, sin duración ni efecto por omitir una"
+innumerado-tras-88-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Publicación en cinco días; metas obligatorias para el primer año e indicativas para tres
+89,sin_regla,,El ente rector elabora estudios fiscales para decidir políticas
+90,sin_regla,,Contenido del componente de ingresos: proyectar y optimizar la recaudación
+90.1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Quién puede contratar coberturas de precio
+91,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Aporte neto de costos e inversiones
+innumerado-tras-91-1,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Excedentes transferibles y reporte hasta el 31 de marzo
+92,sin_regla,,"La determinación y el cobro de ingresos se ejecutan de forma delegada según la política fiscal, salvo ingresos propios de los GAD"
+93,sin_regla,,La recaudación se hace por entidades financieras u otros medios que fijen la ley o las normas técnicas
+94,formalizado,LeyesEcuador/Coplafip/CoplafipRecursos.lean,Gasto tributario y proyección previa a crear uno nuevo
+95,sin_regla,,Contenido del componente de presupuesto: normas y técnicas para prever ingresos y gastos
+96,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,"Lineamientos obligatorios, y referenciales para los GAD"
+97,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean LeyesEcuador/Coplafip/CoplafipInversion.lean,Límites para certificar y proyectos de más de cuatro años; techos como en el Art. 58
+98,sin_regla,,Describe la fase de formulación: proformas con catálogos y clasificadores estandarizados
+99,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Anexos de la proforma; preasignaciones igual al Art. 298 de la Constitución
+100,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Proyectos que entran en la proforma y techo de gasto
+101,sin_regla,,Las proformas siguen las normas técnicas y clasificadores del ente rector
+102,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Universalidad de la proforma; el plazo de envío lo fijan las directrices
+innumerado-tras-102-1,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Tope del 3 % del gasto total sin la parte de los GAD
+103,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,El ente rector elabora la proforma que no se presentó
+104,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Prohibición de donar a privados y su excepción
+105,formalizado,LeyesEcuador/Coplafip/CoplafipProgramacion.lean,Transferencia de competencias que conserva el total
+105.1,sin_regla,,El Ministro de Economía responde del cumplimiento; el juicio lo rige la Ley Orgánica de la Función Legislativa
+106,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Treinta días para la proforma del reelecto (I-1708) y último día del año previo para las demás entidades
+107,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Qué codificado se prorroga según el sector
+108,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Todo flujo público está en algún presupuesto
+109,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,"Vigencia desde el 1 de enero, salvo el año de posesión"
+110,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,El año fiscal es el año calendario
+111,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Límites a los presupuestos fuera del Presupuesto General
+112,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Treinta días para enviar el presupuesto aprobado
+113,sin_regla,,Describe la fase de ejecución presupuestaria como uso óptimo de los recursos asignados
+114,sin_regla,,"El ente rector dicta las normas de ejecución, modificaciones y pago"
+115,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Sin certificación no hay compromiso
+116,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Finalidad y anulación del compromiso
+117,formalizado,LeyesEcuador/Coplafip/CoplafipPresupuesto.lean,Cuándo nace la obligación y baja a los cinco años (I-1709)
+118,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,"Aumentos hasta el 5 %, rebajas, ajustes a los GAD y plazo de 60 días (I-1706)"
+innumerado-tras-118-1,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Sobre el límite decide la Asamblea con el trámite del Art. 295 de la Constitución
+innumerado-tras-118-2,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,La asignación para contingencias solo cubre riesgos materializados
+119,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Informes en 45 y 90 días
+120,sin_regla,,El ente rector dicta las disposiciones sobre seguimiento y evaluación financiera
+121,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Anulación de lo no devengado al 31 de diciembre
+122,formalizado,LeyesEcuador/Coplafip/CoplafipModificaciones.lean,Liquidación hasta el 1 de marzo
+123,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Qué es endeudamiento público y qué se excluye; límite de 360 días (I-1710)
+124,derogado,,"Límite de endeudamiento derogado por el Art. 32 de la Ley s/n, R.O.-S. 253, 24-VII-2020; la regla vigente es el innumerado 3 tras el Art. 177"
+125,derogado,,"Límites de los GAD derogados por el Art. 33 de la Ley s/n, R.O.-S. 253, 24-VII-2020; rige el innumerado 4 tras el Art. 177"
+126,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Destino igual al Art. 290 de la Constitución y excepción del Art. 286 (I-1711)
+127,sin_regla,,Asigna la ejecución de los proyectos a la entidad contratante o a la que diga la resolución del ente rector
+innumerado-tras-127-1,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Pago con títulos hasta el 3 % del PIB
+128,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Igual al Art. 307 de la Constitución
+129,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Prohibición de prestar a privados y de cubrir gasto permanente
+130,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Prohibición de comprometer rentas específicas y sus excepciones
+innumerado-tras-130-1,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Pignoración de la totalidad de ingresos
+131,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Prohibición de pagar remuneraciones con títulos
+132,sin_regla,,Los títulos de deuda se registran en el ente rector; no fija plazo ni efecto de la falta de registro
+133,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Condiciones del crédito del Estado para una empresa pública
+134,sin_regla,,"Permite pactar la participación de empresas del país prestamista si el crédito es rentable, ventajoso o concesional, calificación que hace quien contrata"
+135,sin_regla,,"Las entidades reportan los títulos de deuda pública que tienen, sin plazo"
+136,sin_regla,,"La modificación sustancial de una deuda sigue el trámite vigente a la fecha en que se concreta; qué es sustancial lo determina el Comité (Art. 140, numeral 5)"
+137,formalizado,LeyesEcuador/Coplafip/CoplafipDeuda.lean,Exención de contratación pública y reserva hasta que termine la operación
+138,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Tres integrantes; quórum y votación quedan a su reglamento
+139,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,"Autorización del Comité, conforme al Art. 289 de la Constitución, y excepción del Banco Central"
+140,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,"Umbral de 0,15 % del Presupuesto General"
+141,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Límites que se verifican antes de autorizar
+142,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,"Umbral de 0,15 % para la banca pública"
+143,sin_regla,,La emisión de bonos se instrumenta en escritura pública; sus requisitos los fijan las normas técnicas
+144,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Negociación en bolsa salvo entre entidades públicas
+145,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Pago por el Banco Central salvo banca pública
+146,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Condiciones de la garantía: 360 días y 70 % de acciones
+147,formalizado,LeyesEcuador/Coplafip/CoplafipComiteDeuda.lean,Restitución de lo pagado como garante
+148,sin_regla,,Define la contabilidad gubernamental y su finalidad; las empresas públicas pueden tener sistema propio
+149,sin_regla,,"La contabilidad registra todos los recursos administrados, incluso los de terceros"
+150,sin_regla,,Cada entidad establece su unidad de contabilidad
+151,sin_regla,,Los entes financieros llevan información contable individualizada con el detalle que fije el ente rector
+152,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Suspensión de transferencias a los 60 días
+153,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Registro en la fecha del hecho
+154,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Devengado frente a caja
+155,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Obligaciones pendientes al 31 de diciembre
+innumerado-tras-155-1,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Vencimiento supletorio de 90 días
+156,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Conservación de documentos por siete años (I-1712)
+157,sin_regla,,El ente rector consolida los estados financieros que recibe de cada organismo
+158,sin_regla,,Facultad privativa del ente rector para expedir normas contables
+159,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,"Publicación semestral, como en el Art. 296 de la Constitución"
+160,sin_regla,,Contenido del componente de tesorería y definición de la programación de caja
+innumerado-tras-160-1,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Actualización en quince días y cada trimestre
+161,sin_regla,,Enumera las cuentas del Sistema Único y declara autónomas las de la seguridad social; la operación va al reglamento
+162,sin_regla,,"Los recursos públicos se manejan por la banca pública, y su cobro o pago puede hacerse por otras entidades, ""en lo pertinente"""
+163,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,"Salida de recursos, sigilo bancario y reintegro conforme al Art. 299 de la Constitución"
+164,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Rendimientos netos de comisiones
+165,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Fondos de reposición liquidados en el mismo ejercicio
+166,sin_regla,,El ente rector administra los excedentes de liquidez según sus propias normas técnicas
+167,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,A quién van los excedentes de caja
+168,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,"Autorización para invertir en el extranjero, conforme al Art. 299 de la Constitución"
+169,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Quién necesita autorización para emitir especies valoradas
+170,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Pago de sentencias e inembargabilidad de la Cuenta Única
+171,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Notas del Tesoro: 8 % de los gastos y menos de 360 días (I-1713)
+172,sin_regla,,"El ente rector conmina a las entidades a firmar un convenio de extinción de deudas entre ellas, en el plazo que él determine"
+173,sin_regla,,El Banco Central puede gestionar la liquidez de las cuentas públicas sin afectar su disponibilidad
+174,formalizado,LeyesEcuador/Coplafip/CoplafipTesoreria.lean,Excepción de los planes de negocio
+175,sin_regla,,Contenido mínimo del sistema de información fiscal; la responsabilidad por incumplir se remite a otras normas y el período al reglamento
+176,sin_regla,,"Empresas y banca públicas publican estados financieros auditados, sin fecha ni sanción"
+177,sin_regla,,"Las entidades divulgan su información financiera y de gestión a la ciudadanía ""de conformidad con la ley"""
+innumerado-tras-177-1,sin_regla,,Ámbito de las reglas fiscales: remite a cada regla y respeta la autonomía de los GAD y la seguridad social; a los bancos públicos los envía a sus normas de liquidez
+innumerado-tras-177-2,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,"Egresos permanentes, igual al Art. 286 de la Constitución; quién califica la excepción (I-1719)"
+innumerado-tras-177-3,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,Límite de 40 % del PIB y camino de la Disposición Transitoria Vigésima Sexta (I-1714)
+innumerado-tras-177-4,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,"Límites de los GAD: 200 % y 25 %, o 300 % y 40 % (I-1715)"
+innumerado-tras-177-5,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,Quién aprueba el plan de una empresa pública y prohibición de darle crédito
+innumerado-tras-177-6,formalizado,LeyesEcuador/Coplafip/CoplafipReglaDeuda.lean,Condiciones para que la seguridad social se endeude
+innumerado-tras-177-7,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Qué metas de resultado primario obligan y a quién
+innumerado-tras-177-8,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Límite de aumento del gasto primario computable (I-1716)
+innumerado-tras-177-9,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,"Misma fórmula para los GAD, sin descontar preasignaciones"
+innumerado-tras-177-10,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,"Espacio contracíclico de hasta 1 % del PIB, con compensación (I-1717)"
+innumerado-tras-177-11,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Descuento del crecimiento de educación y salud
+innumerado-tras-177-12,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Actualización de la tasa de largo plazo cada dos años
+innumerado-tras-177-13,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Crecimiento del gasto permanente
+innumerado-tras-177-14,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Dictamen previo y fuente propia de los beneficios de la seguridad social
+innumerado-tras-177-15,formalizado,LeyesEcuador/Coplafip/CoplafipReglaGasto.lean,Aporte y uso del fondo de estabilización
+innumerado-tras-177-16,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,"Causales, duración y aprobación de la suspensión (I-1718)"
+innumerado-tras-177-17,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,15 de abril y siete días más
+innumerado-tras-177-18,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Calendario del Comité y dos tercios para rechazar (I-1702)
+innumerado-tras-177-19,sin_regla,,"Los objetivos y límites se publican por acuerdo ministerial y se actualizan cada año; no fija fecha, a diferencia de las metas del innumerado 20"
+innumerado-tras-177-20,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Publicación hasta el 30 de abril
+innumerado-tras-177-21,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Once miembros
+innumerado-tras-177-22,sin_regla,,Con qué reportes se comprueba el cumplimiento de las reglas y quién responde del seguimiento
+innumerado-tras-177-23,formalizado,LeyesEcuador/Coplafip/CoplafipMetas.lean,Informes trimestrales
+innumerado-tras-177-24,sin_regla,,Informe anual sobre el cumplimiento del ejercicio anterior; la fecha la pone el calendario del reglamento
+innumerado-tras-177-25,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Bloqueo al pasar del 95 % del límite (I-1720)
+innumerado-tras-177-26,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Un mes para mitigar el riesgo advertido
+innumerado-tras-177-27,sin_regla,,"Constatado el incumplimiento, se comunica a la entidad para que corrija; los plazos están en los innumerados 28 a 30"
+innumerado-tras-177-28,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,"Contenido, quince días para las reformas y vigencia del plan (I-1721)"
+innumerado-tras-177-29,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Un mes para registrar el plan (I-1721)
+innumerado-tras-177-30,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Seguimiento trimestral y treinta días para aplicar las medidas
+178,sin_regla,,La máxima autoridad y los servidores de presupuesto responden por la gestión y las asignaciones; la presunta falta se comunica a las autoridades de control
+179,formalizado,LeyesEcuador/Coplafip/CoplafipCorrectivas.lean,Cinco infracciones; la sanción la fijan otras leyes
+180,sin_regla,,Responsabilidad administrativa por incumplir las reglas fiscales; la determina la Contraloría según su ley

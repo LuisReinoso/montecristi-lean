@@ -110,20 +110,21 @@ LeyesEcuador/
 │   ├── FinanzasPublicas.lean       Arts. 120, 140, 280, 286 a 301, 303, 305, 307 a 309, 311, 312, 339
 │   ├── FuncionJudicial.lean        Arts. 77, 171, 172, 174, 176, 179 a 187, 189, 190, 192, 193, 195, 196, 200, 202, 203, 215, 216
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 327, 328, 332
-├── COGEP/                          COGEP: 9 módulos
-├── COIP/                           COIP: 8 módulos
-├── COOTAD/                         COOTAD: 8 módulos
-├── CodigoCivil/                    Código Civil: 11 módulos
-├── CodigoDemocracia/               Código de la Democracia: 10 módulos
-├── CodigoMonetario/                Código Monetario: 5 módulos
-├── CodigoTributario/               Código Tributario: 11 módulos
-├── DefensaConsumidor/              Defensa del Consumidor: 7 módulos
-├── Discapacidades/                 Personas con Discapacidad: 3 módulos
+├── COGEP/                          COGEP: 10 módulos
+├── COIP/                           COIP: 41 módulos
+├── COOTAD/                         COOTAD: 13 módulos
+├── CodigoCivil/                    Código Civil: 52 módulos
+├── CodigoDemocracia/               Código de la Democracia: 12 módulos
+├── CodigoMonetario/                Código Monetario: 22 módulos
+├── CodigoTributario/               Código Tributario: 16 módulos
+├── Coplafip/                       COPLAFIP: 14 módulos
+├── DefensaConsumidor/              Defensa del Consumidor: 8 módulos
+├── Discapacidades/                 Personas con Discapacidad: 6 módulos
 ├── LOGJCC/                         LOGJCC: 10 módulos
 ├── LOSEP/                          LOSEP: 10 módulos
-├── LeyCompanias/                   Ley de Compañías: 6 módulos
-├── LeySeguridadSocial/             Ley de Seguridad Social: 9 módulos
-├── RegimenTributario/              LRTI: 10 módulos
+├── LeyCompanias/                   Ley de Compañías: 25 módulos
+├── LeySeguridadSocial/             Ley de Seguridad Social: 11 módulos
+├── RegimenTributario/              LRTI: 11 módulos
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026
 └── CodigoTrabajo/
@@ -218,23 +219,24 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 
 | Norma | Artículos | Formalizado | Sin regla | Derogado | Pendiente | Citas |
 |-------|----------:|------------:|----------:|---------:|----------:|------:|
-| Código Civil | 2.425 | 81 | 204 | 41 | 2.099 | 157 |
-| COGEP | 443 | 110 | 311 | 0 | 22 | 198 |
-| COIP | 821 | 58 | 310 | 10 | 443 | 116 |
-| Código Monetario | 578 | 52 | 13 | 30 | 483 | 126 |
-| COOTAD | 632 | 112 | 311 | 93 | 116 | 209 |
-| Código Tributario | 409 | 76 | 199 | 114 | 20 | 116 |
-| Código de la Democracia | 424 | 131 | 203 | 25 | 65 | 264 |
-| Defensa del Consumidor | 104 | 36 | 43 | 13 | 12 | 82 |
+| Código Civil | 2.425 | 818 | 1.566 | 41 | 0 | 1.299 |
+| COGEP | 443 | 140 | 303 | 0 | 0 | 251 |
+| COIP | 821 | 603 | 208 | 10 | 0 | 1.253 |
+| Código Monetario | 578 | 292 | 256 | 30 | 0 | 640 |
+| COPLAFIP | 234 | 133 | 96 | 5 | 0 | 308 |
+| COOTAD | 632 | 162 | 348 | 93 | 29 | 295 |
+| Código Tributario | 409 | 138 | 151 | 114 | 6 | 211 |
+| Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 342 |
+| Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 105 |
 | LOGJCC | 202 | 95 | 107 | 0 | 0 | 194 |
-| Personas con Discapacidad | 144 | 23 | 100 | 0 | 21 | 49 |
+| Personas con Discapacidad | 144 | 44 | 100 | 0 | 0 | 101 |
 | LOSEP | 173 | 89 | 83 | 1 | 0 | 220 |
-| Ley de Compañías | 723 | 74 | 15 | 23 | 611 | 124 |
-| LRTI | 229 | 85 | 105 | 27 | 12 | 235 |
-| Ley de Seguridad Social | 352 | 83 | 174 | 33 | 62 | 165 |
+| Ley de Compañías | 723 | 376 | 324 | 23 | 0 | 672 |
+| LRTI | 229 | 95 | 107 | 27 | 0 | 268 |
+| Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 244 |
 
-Suman 7.659 artículos: 1.105 formalizados, 2.178 sin regla, 410 derogados y 3.966
-pendientes, con 2.255 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 7.893 artículos: 3.341 formalizados, 4.102 sin regla, 415 derogados y 35
+pendientes, con 6.403 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 

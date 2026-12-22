@@ -19,8 +19,8 @@ de la Constitución (adultos mayores).
 Los plazos se cuentan en horas o en días; seis meses de prisión preventiva son 180 días y un año
 365 (I-23).
 
-El Art. 536 (sustitución) no se formaliza: la Corte Constitucional declaró inconstitucional una
-frase que la copia vigente marca en negrita, y el texto extraído no permite saber cuál es.
+El Art. 536 (sustitución) está en `COIPCaucionProteccion.lean`, sin las frases que la Corte
+Constitucional declaró inconstitucionales.
 -/
 
 namespace LeyesEcuador.COIP

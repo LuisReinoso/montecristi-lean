@@ -1,61 +1,61 @@
 articulo,estado,archivo,nota
-1,pendiente,,
-2,pendiente,,
-3,pendiente,,
-4,pendiente,,
-5,pendiente,,
-6,pendiente,,
-innumerado-tras-6-1,pendiente,,
-7,pendiente,,
-8,pendiente,,
-9,pendiente,,
-10,pendiente,,
-11,pendiente,,
-12,pendiente,,
+1,sin_regla,,"Objeto del código: regular los sistemas monetario y financiero, los valores y los seguros"
+2,sin_regla,,"Ámbito del código; delimita materias, no casos"
+3,sin_regla,,"Diez objetivos de política económica, sin meta ni cifra que cumplir"
+4,sin_regla,,"Seis principios rectores, como la prevalencia del ser humano sobre el capital"
+5,sin_regla,,Reserva a la Función Ejecutiva la formulación de la política monetaria y financiera
+6,sin_regla,,"Dice qué entidades integran los sistemas monetario, financiero, de valores y de seguros, en términos generales"
+innumerado-tras-6-1,sin_regla,,"Los reguladores procuran acoger estándares internacionales, sin decir cuáles ni qué pasa si no lo hacen"
+7,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Conflicto patrimonial desde el mayor entre 1 % del capital y mil salarios; parientes por cargo; entidades con más del 3 % de los activos (I-1427)
+8,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,"Un año sin dirigir entidades controladas, créditos solo con autorización y saldo trimestral"
+9,sin_regla,,Deber de coordinar e intercambiar información; el plazo de entrega lo pone quien la pide
+10,sin_regla,,Otorga la jurisdicción coactiva y remite el procedimiento a la ley
+11,sin_regla,,La Fuerza Pública auxilia a las superintendencias cuando lo piden con motivo; sin plazo más que el auxilio inmediato
+12,sin_regla,,Somete a las entidades financieras públicas a veeduría según la legislación vigente
 13,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,"Cinco miembros, cuatro años, una reelección, designación tácita en quince días (I-1401, I-1402)"
 14,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,"Requisitos con número: experiencia, afiliación, tenencias, cargos y pensiones (I-1403, I-1404)"
 15,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,Remoción a pedido de un tercio de la Asamblea; causal por inasistencias
 16,sin_regla,,Remite el procedimiento de remoción a la Ley Orgánica de la Función Legislativa
-17,pendiente,,
-18,pendiente,,
-19,pendiente,,
-20,pendiente,,
-21,pendiente,,
+17,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe de rendición de cuentas de la Junta en el primer trimestre; las otras funciones no tienen cifra
+18,sin_regla,,Veintiséis competencias de la Junta en el ámbito financiero; atribuyen potestades y no fijan ningún valor
+19,sin_regla,,"Veinte competencias de la Junta en el ámbito monetario, entre ellas aprobar el presupuesto y fijar tasas que el artículo no cuantifica"
+20,sin_regla,,La Junta puede calificar información como reservada con motivación; el período de reserva lo pone cada calificación
+21,sin_regla,,Crea el Consejo Consultivo; su integración y requisitos los determina la Junta
 22,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,"Quórum de tres, tres votos afirmativos, sin abstención"
-23,pendiente,,
-24,pendiente,,
-25,pendiente,,
+23,sin_regla,,"Fuero de Corte Nacional para los miembros de la Junta, el Gerente General y los supervisores monetarios"
+24,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,"Vigencia desde la publicación o la expedición, dos días para la web y dictamen de finanzas en tres casos"
+25,sin_regla,,Remite la impugnación de los actos de la Junta al Código Orgánico Administrativo
 25.1,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,Convocatoria a pedido de tres miembros o del Gerente General
-25.2,pendiente,,
-25.3,pendiente,,
-26,pendiente,,
-26.1,pendiente,,
-27,pendiente,,
-27.1,pendiente,,
-28,pendiente,,
+25.2,sin_regla,,Encarga la Secretaría Técnica de la Junta al Banco Central
+25.3,sin_regla,,"Once tareas de la Secretaría Técnica (informes, actas, convocatorias) sin plazo"
+26,sin_regla,,Naturaleza jurídica del Banco Central y normas que lo rigen
+26.1,sin_regla,,Capacidad del Banco Central para contratar lo necesario para su objetivo y administrar sus bienes
+27,sin_regla,,Objetivo del Banco Central: instrumentar la política monetaria y preservar la dolarización
+27.1,sin_regla,,Declara la autonomía institucional del Banco Central y el carácter técnico de sus decisiones
+28,sin_regla,,Enumera las cuentas que forman el patrimonio del Banco Central; el capital mínimo está en el Art. 29
 29,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,"Capital mínimo de US$ 100 millones, plazos de 30 y 60 días, capital no reducible"
 30,sin_regla,,Método contable de los resultados distribuibles
 30.1,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,"Orden de reparto de utilidades, 30 % y tope de 500 % del capital (I-1408)"
 31,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Plazos de presentación y publicación de estados financieros
-32,pendiente,,
+32,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe sobre el estado de la economía dentro de los cuatro meses del cierre fiscal
 33,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Regla de respaldo: cobertura en orden de los tres primeros sistemas
 34,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Presupuesto hasta noviembre y proforma quince días antes (I-1407)
-35,pendiente,,
-36,pendiente,,
-36.1,pendiente,,
-36.2,pendiente,,
-36.3,pendiente,,
-37,pendiente,,
-38,pendiente,,
-39,pendiente,,
-40,pendiente,,
-41,pendiente,,
-42,pendiente,,
-43,pendiente,,
-44,pendiente,,
-45,pendiente,,
-46,pendiente,,
-47,pendiente,,
+35,sin_regla,,Preferencia de los créditos del Banco Central en los términos del código; el lugar en la prelación no lo da este artículo
+36,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe anual de sostenibilidad de las reservas (numeral 7); las otras funciones no tienen cifra
+36.1,sin_regla,,Permite cobrar comisiones o tarifas que fija la Junta y manda publicarlas
+36.2,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Quién puede tener cuenta en el Banco Central: ni personas naturales ni emisores
+36.3,sin_regla,,Exención tributaria del Banco Central igual a la del Gobierno; el alcance lo dan las leyes tributarias
+37,sin_regla,,Remite la contratación del Banco Central al régimen especial de contratación pública
+38,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,"Crédito externo con aprobación del Comité de Deuda; línea contingente propia, con la de la Junta y sin ser deuda pública"
+39,sin_regla,,El Banco Central representa al Estado ante los organismos monetarios internacionales
+40,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,"Cuentas recolectoras permitidas; otras, con autorización e informe favorable; infracción muy grave"
+41,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Quién puede invertir fondos públicos sin autorización; infracción muy grave
+42,sin_regla,,Faculta convenios de corresponsalía para recaudar y pagar recursos públicos
+43,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,No informar la negociación de divisas es infracción muy grave
+44,sin_regla,,Los depósitos en garantía a favor del Estado se hacen en el Banco Central o sus corresponsales; solo designa el lugar
+45,sin_regla,,Cuentas especiales dentro de la Cuenta Única del Tesoro a pedido del ente rector
+46,sin_regla,,"Inembargabilidad de los depósitos públicos y de la COSEDE, y trato recíproco a bancos centrales extranjeros"
+47,sin_regla,,La estructura del Banco Central la fija su estatuto
 47.1,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 142, 13-X-2025"
 47.2,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 142, 13-X-2025"
 47.3,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 142, 13-X-2025"
@@ -65,247 +65,247 @@ innumerado-tras-6-1,pendiente,,
 47.7,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 142, 13-X-2025"
 47.8,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 142, 13-X-2025"
 48,derogado,,"Derogado por el artículo 39.1 de la ley del R.O.-S. 443, 3-V-2021"
-49,pendiente,,
+49,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe anual de gestión del Gerente General (numeral 5); las otras atribuciones no tienen cifra
 50,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,"Gerente General: cuatro años renovables una vez, requisitos de la Junta"
-51,pendiente,,
+51,sin_regla,,"Los servidores del Banco Central se rigen por la LOSEP o el Código del Trabajo, según el caso"
 52,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 142, 13-X-2025"
-53,pendiente,,
-53.1,pendiente,,
+53,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Parientes hasta el cuarto grado o segundo de afinidad de un miembro de la Junta no pueden ser Gerente General
+53.1,sin_regla,,Deber del Banco Central de recopilar estadísticas con la periodicidad que diga la Junta
 54,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
-55,pendiente,,
-55.1,pendiente,,
-55.2,pendiente,,
+55,sin_regla,,Publicación de estadísticas y metodología con la periodicidad que fije la Gerencia
+55.1,sin_regla,,El Banco Central desarrolla investigaciones económicas y de medios de pago
+55.2,sin_regla,,"Secreto de funcionarios y exfuncionarios sobre información no pública, salvo requerimiento de autoridad"
 56,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Prohibición de financiar al sector público y sus dos excepciones
-56.1,pendiente,,
-57,pendiente,,
-57.1,pendiente,,
-57.2,pendiente,,
-57.3,pendiente,,
+56.1,sin_regla,,"Seis actividades cuasifiscales prohibidas sin excepción ni monto, como donar o invertir en empresas"
+57,sin_regla,,Materias en que la Contraloría controla al Banco Central
+57.1,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Auditoría externa al menos anual y auditor por tres años o más
+57.2,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,"Comité de tres miembros, uno de la Junta, con remuneración desde el nivel jerárquico cinco"
+57.3,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,"Director de Auditoría: diez años de experiencia y cinco de período, renovable una vez"
 58,derogado,,"Derogado por el artículo 51 de la ley del R.O.-S. 443, 3-V-2021"
-59,pendiente,,
-60,pendiente,,
-61,pendiente,,
-62,pendiente,,
-63,pendiente,,
-64,pendiente,,
-65,pendiente,,
-66,pendiente,,
-67,pendiente,,
+59,sin_regla,,Naturaleza jurídica de la Superintendencia de Bancos
+60,sin_regla,,"Finalidad de la Superintendencia de Bancos: estabilidad, solvencia y protección de los usuarios"
+61,sin_regla,,El presupuesto de la Superintendencia de Bancos es parte del Presupuesto General del Estado
+62,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe a la Asamblea en el primer trimestre (numeral 32); las otras funciones no tienen cifra
+63,sin_regla,,"Facultad de la Superintendencia de Bancos de pedir información y entrevistar directivos, sin límite"
+64,sin_regla,,Intendencias y estructura de la Superintendencia de Bancos según su estatuto
+65,sin_regla,,Régimen laboral de la Superintendencia de Bancos: LOSEP o Código del Trabajo
+66,sin_regla,,"Fuero de Corte Nacional para intendentes, liquidadores y auditores de la Superintendencia de Bancos"
+67,sin_regla,,La o el Superintendente dirige y representa a la Superintendencia de Bancos
 68,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,Superintendente de Bancos: diez años de experiencia
-69,pendiente,,
-70,pendiente,,
-71,pendiente,,
-72,pendiente,,
+69,sin_regla,,Ocho funciones de dirección y representación del Superintendente de Bancos
+70,sin_regla,,La Superintendencia de Bancos establece mecanismos de rendición de cuentas que el artículo no describe
+71,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,El acto de control rige desde su notificación
+72,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe reservado hasta un año después de la liquidación; no oponible en investigaciones (I-1430)
 73,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
-74,pendiente,,
-75,pendiente,,
-76,pendiente,,
-77,pendiente,,
-78,pendiente,,
-79,pendiente,,
-80,pendiente,,
-81,pendiente,,
-82,pendiente,,
+74,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,La SEPS tiene 34 de los 36 numerales del Art. 62: no el 19 ni el 28
+75,sin_regla,,Régimen laboral de la SEPS: LOSEP o Código del Trabajo
+76,sin_regla,,"Fuero de Corte Nacional para intendentes, liquidadores y auditores de la SEPS"
+77,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informes de la SEPS: misma reserva de un año que los de la Superintendencia de Bancos (I-1430)
+78,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Crédito no financiero sobre el límite de la Junta: control de la Superintendencia de Compañías
+79,sin_regla,,"Naturaleza jurídica de la COSEDE: derecho público, no financiera"
+80,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,"Menor costo en diez días, inversión con dos años de gracia y veinte de plazo, sin cobro hasta US$ 5.000 si no conviene"
+81,sin_regla,,El presupuesto de la COSEDE no se financia con recursos del seguro de depósitos; prohibición sin monto
+82,sin_regla,,La estructura de la COSEDE va en su estatuto
 83,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,Directorio de la COSEDE: tres miembros plenos (I-1406)
-84,pendiente,,
-85,pendiente,,
+84,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,"Delegados al directorio de la COSEDE: cinco años de experiencia, como el Gerente General"
+85,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe semestral del directorio de la COSEDE (numeral 4); las otras funciones no tienen cifra
 86,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,Quórum de la totalidad y mayoría simple (I-1405)
-87,pendiente,,
+87,sin_regla,,El Gerente General dirige y representa a la COSEDE
 88,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,Gerente General de la COSEDE: cinco años de experiencia
-89,pendiente,,
-90,pendiente,,
-91,pendiente,,
-92,pendiente,,
-93,pendiente,,
-94,pendiente,,
-95,pendiente,,
-96,pendiente,,
-97,pendiente,,
-98,pendiente,,
-98.1,pendiente,,
-99,pendiente,,
+89,sin_regla,,"Deberes de prudencia y secreto en la COSEDE; reserva de los informes sobre préstamos del Fondo de Liquidez, sin fecha de término"
+90,sin_regla,,"Extiende a la COSEDE las limitaciones del Art. 8, ya formalizadas allí"
+91,sin_regla,,"Once funciones del Gerente General de la COSEDE, como disponer el pago del seguro"
+92,sin_regla,,Fuero de Corte Nacional para el directorio y el Gerente General de la COSEDE
+93,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Los informes de la COSEDE dejan de ser reservados a los 180 días de la liquidación (I-1430)
+94,sin_regla,,"El dólar es la moneda de las transacciones y registros, y nadie puede ser obligado a recibir otra; sin cálculo"
+95,sin_regla,,"Obliga a satisfacer la demanda de efectivo de forma oportuna, según la regulación de la Junta"
+96,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Demanda de efectivo sobre la meta: la remesa se carga a los activos externos de la entidad
+97,sin_regla,,Canje de moneda a la vista y sin costo por el Banco Central; equivalencia nominal sin fórmula
+98,sin_regla,,"Prohíbe falsificar, fundir o circular moneda no autorizada; la pena la fija el COIP"
+98.1,sin_regla,,"Custodia y destrucción de moneda falsa por orden judicial, con la periodicidad que diga la Junta"
+99,sin_regla,,"Lista abierta de medios de pago electrónicos y cheques, en los términos de la Junta"
 99.1,derogado,,"Sin texto: el Decreto Ley 477 que lo agregó fue declarado inconstitucional (CC, R.O. Edición Constitucional 8, 27-III-2025)"
 99.2,derogado,,"Sin texto: el Decreto Ley 477 que lo agregó fue declarado inconstitucional (CC, R.O. Edición Constitucional 8, 27-III-2025)"
-100,pendiente,,
-101,pendiente,,
-102,pendiente,,
-103,pendiente,,
-104,pendiente,,
-105,pendiente,,
-106,pendiente,,
-107,pendiente,,
-108,pendiente,,
-109,pendiente,,
-109.1,pendiente,,
-110,pendiente,,
+100,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Obligación en divisas: se paga en la divisa o en dólares al cambio del vencimiento
+101,sin_regla,,Quién emite y opera los medios de pago electrónicos y dónde se liquidan
+102,sin_regla,,Solo el Banco Central y las entidades autorizadas contraen depósitos monetarios; reserva de actividad
+103,sin_regla,,"Qué comprende el sistema nacional de pagos y reserva de sus informes de supervisión, sin fecha de término"
+104,sin_regla,,Define el sistema central de pagos; la Junta fija los requisitos de acceso
+105,sin_regla,,Define los sistemas auxiliares de pago
+106,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Un pago aceptado no se revoca: la medida solo alcanza a los posteriores a su notificación
+107,sin_regla,,Los participantes archivan los soportes y responden por solicitudes falsas; sin plazo de archivo
+108,sin_regla,,El Banco Central compensa y liquida; el Fondo de Liquidez cubre las deficiencias con el crédito de los Arts. 338 y 339
+109,sin_regla,,"Vigilancia de los sistemas auxiliares de pago, autorización previa y reserva de la información"
+109.1,sin_regla,,Faculta sancionar a quien opera un sistema auxiliar de pagos sin autorización; la multa está en el Art. 113
+110,sin_regla,,Medidas correctivas a los sistemas auxiliares que incumplan; no dice cuáles
 111,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Infracciones de los sistemas de pago: numerales 1 a 3 graves, 4 a 9 muy graves"
 112,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multas de hasta 300 y de 300 a 1000 salarios básicos
 113,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de hasta US$ 800.000 por operar sin autorización
-114,pendiente,,
-115,pendiente,,
-116,pendiente,,
+114,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,"Concurso de infracciones: misma regla que el Art. 265, probada igual"
+115,sin_regla,,Las sanciones de los sistemas de pago no excluyen la responsabilidad civil ni la penal
+116,sin_regla,,El Banco Central es custodio y depósito centralizado de valores
 117,derogado,,"Derogado por el artículo 68 de la ley del R.O.-S. 443, 3-V-2021"
-118,pendiente,,
-118.1,pendiente,,
-119,pendiente,,
-120,pendiente,,
-121,pendiente,,
-122,pendiente,,
+118,sin_regla,,La Junta autoriza operaciones de liquidez y fija su techo
+118.1,sin_regla,,"Lista los cuatro instrumentos de liquidez; términos, garantías y límites los fija la Junta"
+119,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe de liquidez de la economía al menos semestral
+120,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Proporción de liquidez en el país como parámetro; la deficiencia es la base de la multa del Art. 123
+121,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,"Reservas de liquidez con la proporción de la Junta; exceptuadas las SEDPES, que guardan el total"
+122,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,"Sin remuneración por la reserva requerida; por el exceso, la que fije la Junta"
 123,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa igual a la tasa máxima sobre la deficiencia; reincidencia grave (I-1415)
 124,derogado,,"Derogado por el artículo 75 de la ley del R.O.-S. 443, 3-V-2021"
 125,derogado,,"Derogado por el artículo 75 de la ley del R.O.-S. 443, 3-V-2021"
-126,pendiente,,
-127,pendiente,,
+126,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Títulos del Banco Central a menos de 360 días
+127,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Mercado abierto solo por reporto o compra definitiva de valores del propio Banco Central
 128,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Redescuento solo con la regla de respaldo cumplida (I-1409)
 129,derogado,,"Derogado por el artículo 79 de la ley del R.O.-S. 443, 3-V-2021"
 130,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Tasa máxima como parámetro; anatocismo probado igual al Art. 308 de la Constitución
-131,pendiente,,
+131,sin_regla,,La Junta determina las tasas y tarifas del Banco Central; el artículo no da ninguna
 132,derogado,,"Derogado por el artículo 81 de la ley del R.O.-S. 443, 3-V-2021"
 133,derogado,,"Derogado por el artículo 81 de la ley del R.O.-S. 443, 3-V-2021"
 134,derogado,,"Derogado por el artículo 81 de la ley del R.O.-S. 443, 3-V-2021"
-135,pendiente,,
-136,pendiente,,
+135,sin_regla,,Permite negociar oro y prohíbe usarlo para financiar al ente rector o a entidades públicas
+136,sin_regla,,Inembargabilidad e inmunidad de los activos del Banco Central
 137,sin_regla,,Definición de la reserva internacional y de los activos externos
 138,derogado,,"Derogado por el artículo 84 de la ley del R.O.-S. 443, 3-V-2021"
-139,pendiente,,
-140,pendiente,,
-141,pendiente,,
+139,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Transferencia mensual al IESS de los rendimientos de sus inversiones
+140,sin_regla,,El Banco Central adquiere las divisas para la deuda pública; cuentas en el exterior con autorización de la Junta
+141,sin_regla,,La Junta regula la compra y venta de divisas; lo demás va al mercado libre
 142,derogado,,"Derogado por el artículo 88 de la ley del R.O.-S. 443, 3-V-2021"
-143,pendiente,,
-144,pendiente,,
-145,pendiente,,
-146,pendiente,,
-147,pendiente,,
-148,pendiente,,
-149,pendiente,,
-150,pendiente,,
-151,pendiente,,
-152,pendiente,,
-152.1,pendiente,,
-152.2,pendiente,,
-153,pendiente,,
-154,pendiente,,
-155,pendiente,,
-155.1,pendiente,,
-156,pendiente,,
-157,pendiente,,
-158,pendiente,,
-158.1,pendiente,,
-158.2,pendiente,,
-158.3,pendiente,,
-158.4,pendiente,,
-158.5,pendiente,,
-158.6,pendiente,,
-159,pendiente,,
-160,pendiente,,
-161,pendiente,,
-162,pendiente,,
-162.1,pendiente,,
-162.2,pendiente,,
-162.3,pendiente,,
-162.4,pendiente,,
-162.5,pendiente,,
-163,pendiente,,
-164,pendiente,,
+143,sin_regla,,"Define la actividad financiera, con cláusula abierta a favor de la Junta"
+144,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Autorización y permiso antes de operar; nombres reservados a entidades autorizadas
+145,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Revocatoria por seis meses seguidos bajo el mínimo de operaciones o información falsa
+146,sin_regla,,Remite el procedimiento de revocatoria a una norma del organismo de control; los recursos no la suspenden
+147,sin_regla,,Deber del Estado de facilitar el acceso a las actividades financieras
+148,sin_regla,,Prohíbe el congelamiento arbitrario y generalizado de depósitos; esa calificación es del juez
+149,sin_regla,,Crea el sistema de garantía crediticia y dice a quiénes ayuda; montos y gestión quedan a la regulación
+150,sin_regla,,Sujeta a las entidades financieras a la regulación de la Junta
+151,sin_regla,,La regulación debe reconocer las características de cada sector y puede ser diferenciada
+152,sin_regla,,"Derechos de los usuarios a servicios de calidad, información precisa y libre elección"
+152.1,sin_regla,,Los derechos de los usuarios financieros son irrenunciables; la estipulación contraria no vale
+152.2,sin_regla,,"En la duda, las entidades resuelven a favor de los usuarios; regla de interpretación"
+153,sin_regla,,La Junta regula los estándares de calidad de los servicios financieros
+154,formalizado,LeyesEcuador/CodigoMonetario/ComfUsuarios.lean,El cargo exige aceptación expresa y previa
+155,sin_regla,,Derecho del usuario a la confidencialidad de su información personal
+155.1,sin_regla,,"Nueve supuestos en que el usuario puede pedir protección, con cláusula abierta; no fija qué medida corresponde"
+156,sin_regla,,Encarga a los organismos de control la protección de los usuarios
+157,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Reporte semestral de reclamos a la superintendencia
+158,sin_regla,,"Cada entidad tiene un defensor del cliente independiente, designado según la regulación de la Junta"
+158.1,formalizado,LeyesEcuador/CodigoMonetario/ComfUsuarios.lean,"Respuesta en 15 o 40 días, devolución en 3 o 10 con intereses y 60 días para ir a la superintendencia (I-1420, I-1428)"
+158.2,formalizado,LeyesEcuador/CodigoMonetario/ComfUsuarios.lean,La entidad prueba la aceptación; sin respaldo el cargo no vale
+158.3,formalizado,LeyesEcuador/CodigoMonetario/ComfUsuarios.lean,Restitución de oficio con intereses en 30 días y revisión al menos anual (I-1420)
+158.4,sin_regla,,Notificar cada cargo de forma clara y con un canal para rechazarlo; no fija en cuánto tiempo
+158.5,formalizado,LeyesEcuador/CodigoMonetario/ComfUsuarios.lean,Cinco causas para suspender un cobro
+158.6,sin_regla,,"Prohíbe contratar servicios no financieros en cajeros automáticos, sin excepciones"
+159,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Detalle de accionistas cuando una persona jurídica tiene más del 2 %
+160,sin_regla,,"Dice que el sistema financiero tiene tres sectores: público, privado y popular y solidario"
+161,sin_regla,,Entidades del sector financiero público: bancos y corporaciones de segundo piso
+162,sin_regla,,Cinco tipos de entidad del sector financiero privado; los requisitos los pone la Junta
+162.1,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Banco múltiple con dos o más segmentos; especializado con uno y bajo los umbrales en el resto
+162.2,sin_regla,,"Define entidades de servicios financieros: almacenes de depósito, casas de cambio y corporaciones hipotecarias"
+162.3,sin_regla,,"Define entidades de servicios auxiliares, con lista abierta que completa la Superintendencia de Bancos"
+162.4,sin_regla,,Define las entidades de servicios financieros tecnológicos según el riesgo que determine la Junta
+162.5,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Las SEDPES mantienen depositada la totalidad de los recursos de sus clientes
+163,sin_regla,,"Entidades del sector financiero popular y solidario, con remisión a su ley orgánica"
+164,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,"Subsidiaria sobre el 50 %, afiliada desde el 20 % o por influencia (I-1429)"
 165,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Capital pagado de al menos el 50 % del autorizado
-166,pendiente,,
-167,pendiente,,
+166,sin_regla,,Trámite del aumento de capital autorizado y facultad de dejarlo insubsistente; sin mínimo ni plazo
+167,sin_regla,,Las entidades anuncian solo el capital suscrito y pagado; regla de publicidad
 168,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Reserva legal del 50 % del capital y aporte del 10 % de utilidades (I-1410)
-169,pendiente,,
-170,pendiente,,
-171,pendiente,,
-172,pendiente,,
-173,pendiente,,
-174,pendiente,,
-175,pendiente,,
-176,pendiente,,
-177,pendiente,,
-178,pendiente,,
-179,pendiente,,
-180,pendiente,,
-181,pendiente,,
-182,pendiente,,
-183,pendiente,,
-184,pendiente,,
-185,pendiente,,
-186,pendiente,,
-187,pendiente,,
-188,pendiente,,
-189,pendiente,,
+169,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Propiedad patrimonial con influencia desde el 25 % del capital
+170,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Fusión solo entre entidades del mismo sector
+171,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Fusión ordinaria o extraordinaria según la deficiencia de patrimonio técnico (I-1431)
+172,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Exención de tributos en la fusión extraordinaria y entre cooperativas
+173,sin_regla,,Los traspasos por fusión siguen las normas contables y no piden aceptación de los clientes
+174,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,La absorbente asume el pasivo de la absorbida
+175,sin_regla,,Define la conversión: cambio de objeto dentro del mismo sector sin perder la personalidad jurídica
+176,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Aprobación previa; informe de poder de mercado solo en la ordinaria que supera los límites
+177,sin_regla,,Asociación por convenio autorizado; la duración máxima la determina la Junta
+178,sin_regla,,"Permite la inversión extranjera y hace a la matriz solidaria por su sucursal, sin cálculo"
+179,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,La oficina de representación solo hace dos operaciones activas del Art. 194
+180,sin_regla,,Las entidades extranjeras no usan nombres que confundan e indican su calidad; la confusión se aprecia en cada caso
+181,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,"Siete requisitos obligatorios para abrir sucursal, más supervisión e intercambio de información"
+182,sin_regla,,Permite abrir oficinas en el extranjero con autorización previa
+183,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,"Inversión en el exterior: no en paraísos fiscales; subsidiaria sobre el 50 %, afiliada entre 20 % y 50 % (I-1429)"
+184,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Cuatro condiciones para participar en entidades extranjeras
+185,sin_regla,,"El organismo de control expide la autorización y la entidad notifica los cambios de forma inmediata, sin número de días"
+186,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Documentos de las subsidiarias en noventa días desde el cierre
+187,sin_regla,,"Causas para revocar la autorización de invertir afuera, sujetas al criterio del organismo de control"
+188,sin_regla,,Deber general de cumplir los requerimientos financieros del código y de la Junta
+189,sin_regla,,Parámetros de liquidez que determina y mide la Junta; el artículo no fija el nivel
 190,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,"Solvencia del 9 %, apalancamiento del 4 % y colchones de 0,5-2,5 y 1,0-3,5 puntos"
 190.1,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,"Secundario hasta el 100 % del primario, tres meses y garantía del 140 % por seis meses"
 191,derogado,,"Derogado por el artículo 90 de la ley del R.O.-S. 443, 3-V-2021"
 192,derogado,,"Derogado por el artículo 90 de la ley del R.O.-S. 443, 3-V-2021"
 193,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Solvencia mínima de entidades del exterior con más del 20 % de participación
-194,pendiente,,
-195,pendiente,,
-196,pendiente,,
-197,pendiente,,
-198,pendiente,,
-199,pendiente,,
-200,pendiente,,
-201,pendiente,,
-202,pendiente,,
-203,pendiente,,
-204,pendiente,,
-205,pendiente,,
-206,pendiente,,
-207,pendiente,,
-207.1,pendiente,,
-207.2,pendiente,,
-208,pendiente,,
-209,pendiente,,
+194,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,"Operaciones por sector: 25 del público y privado, 13 compartidas con el popular; tarjetas de crédito desde el segmento 1"
+195,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,"Bienes en pago: un año, un doceavo mensual de provisión y un año más como máximo (I-1432)"
+196,sin_regla,,Permite operaciones necesarias para funcionar dentro de cupos de la Junta; prohíbe seguros y valores no autorizados
+197,sin_regla,,Permite operar en otros medios de pago según las normas de la Junta
+198,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Las ventas a plazo cuentan como crédito para el límite de la Junta y el control
+199,sin_regla,,Faculta suspender operaciones en los casos que diga la ley
+200,formalizado,LeyesEcuador/CodigoMonetario/ComfEntidades.lean,Cada oficina necesita su permiso antes de operar
+201,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Suspender la atención exige avisar a la superintendencia y al público cinco días antes
+202,sin_regla,,En una huelga la autoridad laboral cuida que las oficinas sigan abiertas con un número indispensable de trabajadores; ese número lo fija ella en cada conflicto
+203,sin_regla,,Obliga a cumplir la composición de activos financieros que establezca la Junta; el artículo no da ninguna proporción
+204,sin_regla,,Calificación permanente de activos y contingentes para reflejar su verdadera calidad; las escalas y porcentajes los pone la regulación
+205,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,La provisión cubre la pérdida esperada y el capital solo lo que la excede
+206,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Clases de provisión obligatorias por sector; en el popular y solidario, solo para el segmento 1"
+207,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Castigo con mora de hasta tres años y provisión del 100 %; en liquidación, hasta US$ 50 (I-1433)"
+207.1,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Condonación en la banca pública: categoría D o peor y capital de hasta US$ 10.000 (I-1434)
+207.2,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Condonación de intereses en mora por decreto ejecutivo, salvo en el BIESS"
+208,sin_regla,,"La Junta dicta las relaciones entre operaciones activas, pasivas y contingentes por plazos, tasas y monedas; no hay relación fijada en la ley"
+209,sin_regla,,"Orientación del crédito por la Junta, que no puede elegir al receptor; el período de gracia para mujeres emprendedoras no tiene duración en el texto"
 210,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,10 % o 20 % del patrimonio técnico y 200 % del patrimonio del deudor (I-1412)
 211,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Operaciones exceptuadas de los límites
 212,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Grupo financiero: mismos porcentajes sobre el patrimonio consolidado
 213,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Un solo sujeto desde el 20 % de participación; exposiciones sumadas
-214,pendiente,,
+214,sin_regla,,"Todo crédito debe estar garantizado, pero la calidad y la cobertura mínima de la garantía las establece la Junta por casos"
 215,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Créditos a empleados hasta 25 fracciones básicas exentas
 216,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,"Vinculados por propiedad (1 %, 3 %, 12 %) y por parentesco"
 217,sin_regla,,Presunciones de vinculación con criterios cualitativos
-218,pendiente,,
-219,pendiente,,
-220,pendiente,,
-221,pendiente,,
-222,pendiente,,
-223,pendiente,,
-224,pendiente,,
-225,pendiente,,
-226,pendiente,,
-227,pendiente,,
-228,pendiente,,
-229,pendiente,,
-230,pendiente,,
-231,pendiente,,
-232,pendiente,,
-233,pendiente,,
-234,pendiente,,
-235,pendiente,,
-236,pendiente,,
-237,pendiente,,
-238,pendiente,,
+218,sin_regla,,"Jerarquía de las normas contables: las de la Junta y, de forma supletoria, las de los organismos de control"
+219,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Estados financieros firmados por dos personas, con dos opiniones y aprobados hasta el 31 de marzo"
+220,sin_regla,,"Entrega de estados financieros al organismo de control en los formatos y con la periodicidad que este determine, y acceso sin límite a la contabilidad"
+221,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Publicación de los estados financieros al menos una vez al año
+222,sin_regla,,"Las superintendencias publican información financiera y estadística por sector y por entidad, sin fecha ni frecuencia"
+223,sin_regla,,Denuncia a la Fiscalía si los estados financieros contienen información presuntamente falsa; la presunción la forma la superintendencia
+224,sin_regla,,"Contenido mínimo del informe periódico de las superintendencias al público (activos, patrimonio, indicadores); no dice cada cuánto"
+225,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Archivo físico por diez años y digital por quince desde que concluye la operación
+226,sin_regla,,Atribuye a las superintendencias el control de las actividades financieras según sus competencias
+227,sin_regla,,Toda entidad debe tener un sistema de control interno; la eficacia del sistema no se mide en el artículo
+228,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Auditor interno y externo en toda entidad; en las cooperativas, desde el umbral del Art. 455 (I-1435)"
+229,sin_regla,,"Designación, remoción y reemplazo del auditor interno, persona natural, por la junta general; las causas de remoción las determinan las superintendencias"
+230,sin_regla,,Tareas del auditor interno: verificar normas y control interno y opinar sobre el gobierno corporativo; describe funciones
+231,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Auditor externo por hasta cinco años seguidos y sustitución en 30 días (I-1436)
+232,sin_regla,,Siete contenidos de la auditoría externa y papel de comisario del auditor; son opiniones técnicas que el auditor formula
+233,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Un año de separación entre auditar y prestar otros servicios; un mismo auditor para el grupo
+234,sin_regla,,Facultad de los organismos de control para revisar el proceso y la calidad de las auditorías
+235,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Informes de auditoría reservados al público diez años, con dos excepciones (I-1437)"
+236,sin_regla,,Reenvía el control de las entidades públicas y privadas a las disposiciones de cada sector
+237,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Calificación de riesgo anual y revisión trimestral para los sectores público y privado y el segmento 1
+238,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Alcance de la responsabilidad de accionistas y administradores según el grado de culpa (I-1438)
 239,sin_regla,,Remite los indicadores a la normativa de la Junta
 240,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,"Encaje sobre depósitos; su falta es infracción muy grave, como en el Art. 261"
-241,pendiente,,
-242,pendiente,,
-243,pendiente,,
-244,pendiente,,
-245,pendiente,,
-246,pendiente,,
-247,pendiente,,
-248,pendiente,,
-249,pendiente,,
-250,pendiente,,
-250.1,pendiente,,
-251,pendiente,,
-252,pendiente,,
-253,pendiente,,
-254,pendiente,,
-255,pendiente,,
-256,pendiente,,
-257,pendiente,,
-258,pendiente,,
-259,pendiente,,
+241,sin_regla,,Encarga a la Junta fijar porcentajes de encaje diferenciados; el requerimiento con ese porcentaje está modelado en el Art. 240
+242,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,Quién recibe la información directamente y quién por medio del organismo de control
+243,sin_regla,,Reenvía las infracciones de lavado de activos y financiamiento del terrorismo al COIP y a la ley de la materia
+244,sin_regla,,Deber de tener control interno para prevenir el lavado de activos en todas las operaciones; no fija umbrales de reporte
+245,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Diez informes mínimos para accionistas y socios; si falta uno, infracción leve"
+246,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,Ejemplar físico para quien no señaló correo y certificación gratuita para quien aceptó el envío electrónico
+247,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Cargo válido si fue aceptado, prestado y autorizado; si no, se restituye con intereses (I-1439)"
+248,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Cargo no financiero solo con aceptación que diga servicio, autorización, monto y periodicidad"
+249,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,Desde la notificación de la pérdida los cargos los asume la entidad (I-1440)
+250,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,Póliza propia con cobertura igual o mayor a la ofrecida y sin costo adicional (I-1441)
+250.1,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,La banca pública puede pagar el seguro de microcréditos de hasta US$ 10.000 de capital
+251,sin_regla,,"Servicio de atención al cliente gratuito y con medios adecuados; el reclamo no resuelto pasa al organismo de control, sin plazo en este artículo"
+252,formalizado,LeyesEcuador/CodigoMonetario/ComfServicios.lean,"Cláusulas nulas, aviso de renovación con quince días y canal para terminar el contrato (I-1446)"
+253,sin_regla,,La publicidad debe decir los términos del producto y la entidad responde de cumplirlos; el engaño se aprecia en cada denuncia
+254,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,"Quien no es del sistema no puede captar, hacer actividad financiera habitual ni anunciarse como financiero"
+255,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Veintidós prohibiciones: nueve muy graves y trece graves; siete rigen para las no financieras (I-1443)
+256,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Prohibición de tener el 6 % o más de empresas ajenas a la actividad financiera (I-1444)
+257,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Impedimento de cinco años desde que se cumple la condena por la liquidación
+258,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Diez impedimentos para dirigir una entidad y tope del 40 % de directores compartidos (I-1445)
+259,sin_regla,,"Somete a los servidores de la Junta, el Banco Central, la COSEDE y los organismos de control a las prohibiciones de la LOSEP y al sigilo; la multa por divulgar está en el Art. 272"
 260,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Tres grados de infracción
 261,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Muy graves: reiteración de graves en un año y falta de encaje
 262,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Graves: reiteración de leves en un año
@@ -320,260 +320,260 @@ innumerado-tras-6-1,pendiente,,
 270,sin_regla,,Causas de extinción de las sanciones
 271,sin_regla,,Remite la sanción a la LOSEP y al Código del Trabajo
 272,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de 35 salarios básicos por divulgar información reservada
-273,pendiente,,
-274,pendiente,,
+273,sin_regla,,"Responsabilidad civil de la entidad por el perjuicio a usuarios o al Estado, además de la sanción; el daño y la causa los establece el juez"
+274,sin_regla,,Los organismos de control denuncian a la Fiscalía los delitos que conozcan y la acción penal es independiente de las otras sanciones; no da plazo
 275,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Multa de 500 a 2500 salarios básicos por actividad no autorizada
-276,pendiente,,
+276,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Superintendencia que sanciona a cada sujeto e investigación iniciada en treinta días (I-1447)
 277,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
 278,derogado,,"Derogado por la Disposición Derogatoria Tercera de la ley del R.O.-S. 31, 7-VII-2017"
-279,pendiente,,
-280,pendiente,,
-281,pendiente,,
-282,pendiente,,
-283,pendiente,,
-284,pendiente,,
-285,pendiente,,
-286,pendiente,,
-287,pendiente,,
-288,pendiente,,
-289,pendiente,,
-290,pendiente,,
-291,pendiente,,
-292,pendiente,,
-293,pendiente,,
-294,pendiente,,
-295,pendiente,,
-296,pendiente,,
-297,pendiente,,
-298,pendiente,,
-299,pendiente,,
-300,pendiente,,
-301,pendiente,,
-302,pendiente,,
+279,sin_regla,,Encarga a los órganos de control sancionar las violaciones del Art. 255; la gravedad de cada numeral sale de los Arts. 261 y 262
+280,sin_regla,,Principios y contenido del proceso de supervisión; los estándares internacionales a los que remite no están en el texto
+281,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Supervisión preventiva para los perfiles de riesgo muy bajo y bajo
+282,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Supervisión correctiva para el perfil de riesgo medio
+283,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Supervisión intensiva para los perfiles alto y crítico o por dos trimestres de pérdidas (I-1449)
+284,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"Programa de hasta dos años, o 360 días si hay deficiencia patrimonial, y causal de liquidación (I-1448)"
+285,sin_regla,,Verificación del programa en la entidad o a distancia y facultad de ajustarlo; las medidas las elige la superintendencia
+286,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"El programa termina por cumplirse en plazo o antes, si la entidad lo incumple"
+287,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"El incumplimiento sustancial abre la fusión extraordinaria, la exclusión o la liquidación"
+288,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Reserva de 25 años para la supervisión intensiva y de 15 para las otras (I-1450)
+289,sin_regla,,"Trece medidas preventivas y correctivas que el organismo de control puede elegir durante el programa; el numeral 11 remite al Art. 192, derogado"
+290,sin_regla,,"Supervisión del grupo completo dentro y fuera del país mediante convenios; fija el alcance, no un parámetro"
+291,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Es inviable la entidad con una o más causales de liquidación forzosa
+292,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Suspensión y exclusión antes de liquidar; la resolución rige desde su expedición
+293,sin_regla,,"El organismo de control decide qué operaciones exceptúa de la suspensión para conservar activos, cobrar créditos y pagar remuneraciones"
+294,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Desde la suspensión se pierden los derechos de accionistas y cesan los administradores, sin indemnización"
+295,sin_regla,,El administrador temporal asume la administración y la representación legal; define su papel
+296,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Transferencia de activos y pasivos por igual valor, en quince días"
+297,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Sin acciones sobre los activos de la entidad suspendida ni contra quien los adquirió
+298,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Con éxito o sin él, el proceso de exclusión termina en liquidación forzosa"
+299,sin_regla,,Anuncia que la liquidación es voluntaria o forzosa; las causas están en los Arts. 301 y 303
+300,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Transferencia por escritura y de pleno derecho; solo los bienes raíces necesitan inscripción
+301,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Causas de liquidación voluntaria de todas las entidades y las propias de cada sector
+302,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Se niega la liquidación voluntaria si hay causal forzosa o faltan recursos
 303,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,"Causales con número: pérdidas, solvencia, aportes, 72 horas, 30 días, plan en 20 días (I-1411); el numeral 3 remite al Art. 192, derogado"
-304,pendiente,,
-305,pendiente,,
-306,pendiente,,
-307,pendiente,,
-308,pendiente,,
-309,pendiente,,
-310,pendiente,,
-311,pendiente,,
-312,pendiente,,
-313,pendiente,,
-314,pendiente,,
-315,pendiente,,
-316,pendiente,,
-317,pendiente,,
-318,pendiente,,
-319,pendiente,,
-320,pendiente,,
-321,pendiente,,
-322,pendiente,,
-323,pendiente,,
-324,pendiente,,
-325,pendiente,,
-326,pendiente,,
-327,pendiente,,
-328,pendiente,,
-329,pendiente,,
-330,pendiente,,
-331,pendiente,,
-332,pendiente,,
-333,pendiente,,
-334,pendiente,,
-335,pendiente,,
-336,pendiente,,
-337,pendiente,,
-338,pendiente,,
-339,pendiente,,
-340,pendiente,,
+304,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Liquidación forzosa si hay causal y la exclusión no es factible
+305,sin_regla,,Presume dolosa la liquidación si los administradores participaron en los actos que señala el COIP; esos actos y la prueba en contrario son de la ley penal
+306,sin_regla,,"Denuncia inmediata a la Fiscalía cuando se suspende o liquida una entidad; ""de inmediato"" no tiene medida"
+307,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Plazo de la liquidación: tres años, más dos con prórroga autorizada"
+308,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,La liquidación rige desde su expedición aunque no se haya publicado
+309,sin_regla,,Publicación de la liquidación una sola vez en un periódico del domicilio y en el Registro Oficial; no condiciona la vigencia (Art. 308)
+310,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Impugnar no suspende la liquidación; los actos del liquidador valen salvo dolo comprobado
+311,sin_regla,,"Manda reunir todos los recursos de la entidad para pagar, salvo los restringidos por una medida judicial anterior"
+312,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Fideicomiso de remanentes por dos años, fiduciario por sector y prohibición de comprar al liquidador y sus parientes"
+313,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"Sin procesos por deudas anteriores, salvo hipotecas de terceros hasta 200 salarios básicos"
+314,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,Los intereses se detienen en la liquidación y los créditos vinculados vencen
+315,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Once lugares de pago; depósitos y proveedores partidos en el monto asegurado, tres meses para reclamar, prorrata del numeral 4 (I-1424, I-1425)"
+316,sin_regla,,Permite usar los valores no reclamados para pagar en el orden del Art. 315; es una facultad y el plazo lo fija cada liquidación
+317,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"No reclamado al final: dinero a la Cuenta Única del Tesoro, otros activos a la gestión inmobiliaria del Estado"
+318,sin_regla,,"Actos de cierre de la liquidación (conciliación, balance, informe final y extinción) sin plazo ni cifra"
+319,sin_regla,,Asigna la administración del Seguro de Depósitos a la COSEDE
+320,sin_regla,,Obliga a contribuir al Seguro de Depósitos y al Fondo de Liquidez; los montos los fijan los Arts. 326 y 336 por remisión a la Junta
+321,sin_regla,,Los recursos del seguro van en fideicomisos administrados por el Banco Central; regla de organización
+322,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,El seguro cubre depósitos en entidades autorizadas de los sectores privado y popular y solidario
+323,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Seis exclusiones del seguro: vinculados, administradores populares, exceso, exterior, obligaciones y condiciones incumplidas (I-1423)"
+324,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Un fideicomiso del seguro para el sector privado y otro para el popular y solidario
+325,sin_regla,,"Lista las seis fuentes de recursos del seguro y su naturaleza pública, inembargable y exenta de tributos; no fija cuánto aporta cada una"
+326,sin_regla,,Primas fija y variable del seguro según riesgo; el valor y la periodicidad los determina la Junta
+327,sin_regla,,"Principios de inversión del Seguro de Depósitos (seguridad, liquidez, diversificación y rentabilidad), sin límites numéricos"
+328,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Monto asegurado: dos fracciones básicas con piso de US$ 32.000; tope de otros segmentos y del fideicomiso (I-1423)
+329,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,El seguro es exigible desde la notificación de la liquidación forzosa a la COSEDE
+330,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,La COSEDE toma el lugar del acreedor por el valor pagado; requisitos y procedimiento remitidos a su norma
+331,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,La COSEDE se subroga por lo pagado; la deuda total de la entidad no cambia
+332,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Control de cada fideicomiso del seguro: Superintendencia de Bancos o de Economía Popular y Solidaria
+333,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Crédito del Fondo de Liquidez solo con la solvencia del Art. 190 y liquidez en regla
+334,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Un fideicomiso del Fondo de Liquidez por sector, igual que en el Art. 324"
+335,sin_regla,,"Fuentes del Fondo de Liquidez y su naturaleza privada e inembargable, al revés del seguro del Art. 325; sin montos"
+336,sin_regla,,Aportes al Fondo de Liquidez diferenciados por sector; monto y periodicidad los determina la Junta
+337,sin_regla,,Principios de inversión del Fondo de Liquidez y prohibición de comprar bonos del Ministerio de Finanzas; sin límite numérico
+338,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Crédito ordinario de un día hábil renovable y extraordinario de hasta 365 días
+339,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Ordinario hasta el aporte de la entidad; extraordinario con solvencia mínima
+340,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,Aporte inicial de US$ 50.000 y garantía del 140 % del crédito extraordinario
 341,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Exposición del Fondo de Liquidez: 30 % de activos y 100 % del patrimonio técnico
-342,pendiente,,
-343,pendiente,,
-344,pendiente,,
-345,pendiente,,
-346,pendiente,,
-347,pendiente,,
-348,pendiente,,
-349,pendiente,,
-350,pendiente,,
-351,pendiente,,
-352,pendiente,,
-353,pendiente,,
-354,pendiente,,
-355,pendiente,,
-356,pendiente,,
-357,pendiente,,
-358,pendiente,,
-359,pendiente,,
-360,pendiente,,
-innumerado-tras-360-1,pendiente,,
-361,pendiente,,
-362,pendiente,,
-363,pendiente,,
-364,pendiente,,
-365,pendiente,,
-366,pendiente,,
-367,pendiente,,
-368,pendiente,,
-369,pendiente,,
-370,pendiente,,
-371,pendiente,,
-372,pendiente,,
-373,pendiente,,
-374,pendiente,,
-375,pendiente,,
-376,pendiente,,
-377,pendiente,,
-378,pendiente,,
-379,pendiente,,
-380,pendiente,,
-381,pendiente,,
-382,pendiente,,
-383,pendiente,,
-384,pendiente,,
-385,pendiente,,
-386,pendiente,,
-387,pendiente,,
-388,pendiente,,
-389,pendiente,,
-390,pendiente,,
-391,pendiente,,
+342,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Auditoría externa anual de las cuentas del Fondo de Liquidez
+343,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Devolución de aportes: total en exclusión o liquidación, solo el exceso en la fusión"
+344,formalizado,LeyesEcuador/CodigoMonetario/ComfSeguroDepositos.lean,"Fondo de Seguros Privados: póliza vigente, prima pagada entera y tope de la Junta"
+345,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,Dos exclusiones del seguro privado: condenados por narcotráfico o lavado y pólizas de aseguradoras no constituidas en el Ecuador
+346,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,El monto protegido suma todas las pólizas de una persona en la aseguradora
+347,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,El Fondo se activa con la notificación de la liquidación y la COSEDE se subroga por lo pagado
+348,sin_regla,,"Crea el fideicomiso del Fondo de Seguros Privados, inembargable y exento de impuestos; quienes le prestan no pueden cobrar a los aportantes"
+349,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,"Contribución básica de hasta 0,7 % y variable de hasta 0,8 % y 120 % de la básica"
+350,sin_regla,,Las contribuciones al Fondo son inembargables y la COSEDE puede pedir que se debiten de las cuentas de la aseguradora
+351,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Auditoría externa anual del Fondo de Seguros Privados
+352,sin_regla,,"Protege los datos personales que guardan las entidades y remite los casos de entrega al titular, su autorización o el Código"
+353,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,"Sigilo de los depósitos y reserva de las demás operaciones, según quién pide"
+354,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,Ocho excepciones al sigilo; en los numerales 6 y 7 no se traslada la responsabilidad
+355,sin_regla,,Prohíbe divulgar información sujeta a sigilo o reserva a cualquier persona; la sanción es la del Art. 272
+356,sin_regla,,"Deber de organismos, accionistas y administradores de denunciar ""acto seguido"" los indicios de delito; valorar el indicio no es computable"
+357,sin_regla,,"Define el servicio de referencias crediticias, sus fuentes y quién lo presta; el contenido del registro lo determina la Junta"
+358,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,Información crediticia de hasta cuatro años y reportes de los dos últimos (I-1451)
+359,sin_regla,,La Junta regula los requisitos de las empresas de referencias crediticias; las tarifas se pactan libremente
+360,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,"Terceros autorizados consultan tres años; el titular, sin restricciones (I-1451)"
+innumerado-tras-360-1,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,La gestión de cobro empieza en sesenta días o la cobradora queda inhabilitada
+361,sin_regla,,Siete menciones mínimas del decreto que crea una entidad financiera pública; no dice qué pasa si falta una
+362,sin_regla,,La denominación de una entidad pública debe mostrar su naturaleza pública y distinguirse de las demás
+363,sin_regla,,La organización de las entidades públicas sigue lo que determine la Junta
+364,formalizado,LeyesEcuador/CodigoMonetario/ComfLiquidacion.lean,"El Presidente puede cerrar por decreto una entidad pública, que se liquida de forma voluntaria"
+365,sin_regla,,"Naturaleza de derecho público y autonomía de las entidades financieras públicas, con el orden de normas que las rigen"
+366,sin_regla,,"El objeto, el tipo y los segmentos de cada entidad pública se fijan en su decreto de creación"
+367,sin_regla,,Patrimonio autónomo formado por los bienes que señale el decreto ejecutivo
+368,sin_regla,,"Duración, domicilio y estatuto de las entidades públicas, con aprobación del directorio y de la Superintendencia de Bancos; no fija años"
+369,sin_regla,,"Nueve objetivos del financiamiento público (vivienda, innovación, emprendimiento de mujeres y otros); son fines, no condiciones de un crédito"
+370,sin_regla,,Faculta a las entidades públicas a ser administradores fiduciarios
+371,sin_regla,,"El gobierno de una entidad pública es su directorio y su gerencia general, y sus miembros son administradores"
+372,sin_regla,,Atribuye a la Junta dictar las políticas públicas de las entidades financieras públicas
+373,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,Directorio de cinco miembros con voto dirimente y notificación en ocho días (I-1452)
+374,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,Requisitos de los delegados: tercer nivel y cinco años de experiencia
+375,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,El directorio aprueba o conoce lo que pasa del 2 % del patrimonio técnico; dos funciones pasan a la junta en el banco de los GAD
+376,sin_regla,,"Funciones del presidente del directorio público: convocar, presidir, firmar actas e informar"
+377,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,Requisitos del gerente: cuarto nivel y cinco años de experiencia
+378,sin_regla,,"Funciones del gerente general, incluida la coactiva; son atribuciones sin límite de monto en el artículo"
+379,sin_regla,,La gestión administrativa de las entidades públicas es desconcentrada
+380,sin_regla,,"El personal se rige por la LOSEP o el Código del Trabajo ""según el caso""; el criterio para separarlos está en esas leyes"
+381,sin_regla,,El capital y las reservas de las entidades públicas no pueden ser menores que los que determine la Junta; la cifra no está en la ley
+382,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,El aumento de capital con recursos del Presupuesto necesita dictamen previo de finanzas
+383,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"Operaciones del Art. 194 con permiso del organismo de control; las demás, con el de la Junta"
+384,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"Conservan las inversiones de más del 50 % que tenían al entrar en vigencia el Código, y consolidan"
+385,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Prohibiciones de la banca pública y su gravedad (I-1442)
+386,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"Exenciones, salvo el IVA por servicios, y prescripción en el doble del tiempo (I-1453)"
+387,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,"Control de las entidades públicas, con la excepción de la de economía popular y solidaria"
+388,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Nulidad de los actos de control fuera del ámbito de la Contraloría o de las superintendencias
+389,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Mínimo de dos promotores, igual que los accionistas del Art. 399"
+390,sin_regla,,Reserva y autorización de la razón social y de los nombres comerciales por la Superintendencia de Bancos; que no cause confusión lo aprecia ella
+391,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Depósito del 50 % del capital mínimo y calificación de promotores desde el 6 %
 392,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,"Capital mínimo de un banco: US$ 11 millones, actualizable"
-393,pendiente,,
-394,pendiente,,
-395,pendiente,,
-396,pendiente,,
-397,pendiente,,
-398,pendiente,,
+393,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Trámite de constitución en 180 días
+394,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Cuatro causas para negar la constitución, si no se subsanan"
+395,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Seis meses para iniciar, con una ampliación de hasta seis pedida a tiempo"
+396,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Autorización con el 100 % del capital pagado, desde la notificación e inscrita en el catastro"
+397,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Un permiso de funcionamiento por oficina
+398,sin_regla,,Naturaleza de derecho privado de estas entidades y normas que las rigen
 399,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Dos accionistas como mínimo y calificación desde el 6 %
-400,pendiente,,
-401,pendiente,,
-402,pendiente,,
-403,pendiente,,
+400,sin_regla,,El objeto social debe ser específico del tipo de entidad y solo financiero; se comprueba al aprobar el estatuto
+401,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Valor nominal de las acciones en múltiplos de cien (I-1454)
+402,sin_regla,,Finalidad de las entidades privadas: actividad financiera autorizada que preserve los depósitos
+403,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Cinco orígenes admitidos del capital; las acreencias exigen dos calificadoras y autorización
 404,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Remite al Art. 168; probado igual
 405,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Condiciones para repartir utilidades
-406,pendiente,,
-407,pendiente,,
-408,pendiente,,
+406,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Dividendo anticipado: el menor entre el 40 % de lo acumulado y el 80 % del año anterior
+407,sin_regla,,"Órganos de una entidad privada: junta general, directorio y representante legal; los procuradores judiciales no son administradores"
+408,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Junta general dentro de noventa días desde el cierre (I-1455)
 409,formalizado,LeyesEcuador/CodigoMonetario/ComfGobierno.lean,"Directorio impar de cinco a quince, dos años, notificación en ocho días"
-410,pendiente,,
-411,pendiente,,
-412,pendiente,,
-413,pendiente,,
-414,pendiente,,
-415,pendiente,,
-416,pendiente,,
-417,pendiente,,
-418,pendiente,,
-419,pendiente,,
-420,pendiente,,
-421,pendiente,,
-422,pendiente,,
+410,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"El directorio aprueba o conoce lo que pasa del 2 % del patrimonio técnico, como en el Art. 375"
+411,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Directorio inoperante tras dos convocatorias seguidas sin quórum
+412,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Causas de remoción, convocatoria en tres días y liquidación a los treinta"
+413,sin_regla,,"El representante legal lo designa el órgano que diga el estatuto; le aplica los Arts. 258 y 412 ""en lo que corresponda"""
+414,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Informe mensual de operaciones sobre el 2 % y copia del acta en un día hábil
+415,formalizado,LeyesEcuador/CodigoMonetario/ComfBancaPublica.lean,"Operaciones autorizadas por la Superintendencia de Bancos o, si no están en el Código, por la Junta"
+416,sin_regla,,Permite a las entidades privadas contratar servicios auxiliares de sociedades no financieras
+417,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Grupo financiero: más de una entidad y al menos un banco
+418,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Las subsidiarias y afiliadas no invierten en su grupo, en sus accionistas ni en empresas no financieras"
+419,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Presunción de grupo desde el 20 % de las operaciones y cupo del 1 % en finanzas tecnológicas (I-1457)
+420,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Las operaciones dentro del grupo van en las mismas condiciones que con terceros
+421,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,La cabeza de grupo responde por las pérdidas según su porcentaje de participación
+422,sin_regla,,"Somete a los integrantes del grupo, uno por uno y consolidados, a las normas de solvencia y al control de la Superintendencia de Bancos; los límites están en otros artículos"
 423,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,Deducción del capital invertido en subsidiarias
-424,pendiente,,
-425,pendiente,,
-426,pendiente,,
-427,pendiente,,
-428,pendiente,,
-429,pendiente,,
-430,pendiente,,
-431,pendiente,,
-432,pendiente,,
-433,pendiente,,
-434,pendiente,,
-435,pendiente,,
-436,pendiente,,
-437,pendiente,,
-438,pendiente,,
-439,pendiente,,
-439.1,pendiente,,
-439.2,pendiente,,
-439.3,pendiente,,
-439.4,pendiente,,
-439.5,pendiente,,
-439.6,pendiente,,
-439.7,pendiente,,
-440,pendiente,,
-441,pendiente,,
-442,pendiente,,
-443,pendiente,,
-444,pendiente,,
-445,pendiente,,
-446,pendiente,,
-446.1,pendiente,,
+424,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Prohibiciones de las entidades privadas y su gravedad (I-1443)
+425,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control de las entidades privadas por la Superintendencia de Bancos
+426,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Auditor interno y externo obligatorios en las privadas, como en el Art. 228"
+427,formalizado,LeyesEcuador/CodigoMonetario/ComfAuxiliares.lean,Tres tipos de entidad de servicios financieros
+428,formalizado,LeyesEcuador/CodigoMonetario/ComfAuxiliares.lean,"Exclusión, seguro de depósitos y fondo de liquidez no se aplican a las de servicios financieros"
+429,sin_regla,,Las entidades de servicios financieros hacen solo las operaciones que les autorice la Superintendencia de Bancos; la Junta las define
+430,formalizado,LeyesEcuador/CodigoMonetario/ComfAuxiliares.lean,"Certificados de hasta cincuenta veces el patrimonio, beneficiarios excluidos y prescripción de cinco años"
+431,formalizado,LeyesEcuador/CodigoMonetario/ComfAuxiliares.lean,"Venta al martillo tras un año sin pago o por peligro, con quince días de aviso"
+432,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,"Captar del público es infracción muy grave, salvo emitir obligaciones"
+433,sin_regla,,Lista nueve servicios auxiliares y deja abierta la lista a lo que determine la Superintendencia de Bancos
+434,formalizado,LeyesEcuador/CodigoMonetario/ComfAuxiliares.lean,Qué auxiliares necesitan permiso para servir a terceros
+435,sin_regla,,"Las privadas pueden participar en las auxiliares, que pasan a ser subsidiarias o afiliadas; los porcentajes están en el Art. 164"
+436,sin_regla,,"Calificación previa de las auxiliares y capital en ""directa proporción"" con sus operaciones, sin una razón fijada"
+437,sin_regla,,La Junta define las operaciones de las entidades de servicios auxiliares
+438,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,La auxiliar con accionistas financieros no invierte en otra persona jurídica; infracción muy grave
+439,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control societario y control del servicio en las auxiliares del sector privado
+439.1,sin_regla,,"Define los servicios financieros tecnológicos (crédito digital, intermediación digital, finanzas personales) con lista abierta a la Junta"
+439.2,sin_regla,,"Las compañías de servicios tecnológicos son sociedades anónimas de objeto exclusivo, regidas por la Ley de Compañías"
+439.3,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Un banco no puede tener capital de estas compañías; relación con el cupo del Art. 419 (I-1457)
+439.4,sin_regla,,Calificación de las compañías tecnológicas con criterios diferenciados por riesgo que elaboran expertos del regulador
+439.5,sin_regla,,Reparte entre las juntas financiera y monetaria la regulación de las operaciones tecnológicas
+439.6,sin_regla,,"Control de las compañías tecnológicas de alto riesgo por tres organismos ""según sus competencias""; qué es alto riesgo lo determina la Junta"
+439.7,sin_regla,,Programa de entornos de prueba para servicios tecnológicos y de pagos; no fija duración ni requisitos
+440,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,No representa a la entidad quien es pariente hasta el cuarto y segundo grado de un miembro de los consejos
+441,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Remoción de los consejos: tres días para convocar, treinta para la asamblea y noventa para corregir (I-1456)"
+442,sin_regla,,La Ley Orgánica de la Economía Popular y Solidaria suple lo no previsto para este sector
+443,formalizado,LeyesEcuador/CodigoMonetario/ComfAuxiliares.lean,"Las populares y solidarias participan en servicios financieros, menos en casas de cambio"
+444,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control de las entidades populares y solidarias
+445,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,"La cooperativa cerrada no opera con terceros y, si lo hace, puede ordenarse su conversión"
+446,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,"Actividades no financieras fuera del segmento 1, con contabilidad y fondos separados"
+446.1,sin_regla,,Una cooperativa puede transformarse en sociedad anónima por decisión de su asamblea; los requisitos los establece la Junta
 447,formalizado,LeyesEcuador/CodigoMonetario/ComfSolvencia.lean,"Umbral del segmento 1: activos sobre US$ 80 millones, actualizable"
-448,pendiente,,
+448,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,Capitalizar con ahorros del socio exige su autorización escrita
 449,sin_regla,,Remite los índices de solvencia de las cooperativas a la regulación
 450,formalizado,LeyesEcuador/CodigoMonetario/ComfLimitesCredito.lean,Cupo del segmento 1: 10 % por grupo y 1 % individual (I-1413)
-451,pendiente,,
-452,pendiente,,
-453,pendiente,,
-454,pendiente,,
-455,pendiente,,
-456,pendiente,,
-457,pendiente,,
-458,pendiente,,
+451,sin_regla,,Órdenes de pago entre cooperativas según las normas de la Junta y los convenios que firmen
+452,sin_regla,,"Orden de preferencia de las inversiones de una cooperativa; ""preferentemente"" no fija una proporción"
+453,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,"Redención de certificados hasta el 5 % del capital, sin contar los fallecimientos (I-1458, I-1459)"
+454,sin_regla,,El control de las cooperativas depende de su segmento; el artículo no dice en qué cambia
+455,formalizado,LeyesEcuador/CodigoMonetario/ComfPrudencia.lean,"Auditores obligatorios en cooperativas con activos sobre US$ 5 millones, actualizable (I-1435)"
+456,sin_regla,,Los organismos de integración pueden colaborar como supervisores auxiliares y responden por esa supervisión
+457,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Prohibiciones de las cooperativas: cuatro muy graves y tres graves
+458,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,Las cajas y bancos comunales captan y prestan solo a sus socios
 459,derogado,,"Derogado por el artículo 104 de la ley del R.O.-S. 443, 3-V-2021"
-460,pendiente,,
-461,pendiente,,
-462,pendiente,,
-463,pendiente,,
-464,pendiente,,
-465,pendiente,,
+460,sin_regla,,Naturaleza de las mutualistas y su objetivo: captar para financiar vivienda y construcción
+461,sin_regla,,Normas que rigen a las mutualistas según el asunto: la Ley de Economía Popular y Solidaria para constituirse y el Código para operar y liquidarse
+462,sin_regla,,"Órganos de una mutualista (junta de socios, dos consejos, representante y auditores), sin número de miembros"
+463,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,Un voto por socio y tope del 6 % del capital
+464,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,"Patrimonio mínimo de US$ 1,8 millones, reserva hasta el 100 % del capital y reparto a prorrata (I-1460)"
+465,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,"Inversión en proyectos hasta el 100 % del patrimonio técnico, repartida en más de uno"
 466,sin_regla,,Remite los índices de solvencia de las mutualistas a la regulación
-467,pendiente,,
-468,pendiente,,
-469,pendiente,,
-470,pendiente,,
-471,pendiente,,
-472,pendiente,,
-473,pendiente,,
-474,pendiente,,
-475,pendiente,,
-476,pendiente,,
-477,pendiente,,
-478,pendiente,,
-479,pendiente,,
-480,pendiente,,
-481,pendiente,,
-482,pendiente,,
-483,pendiente,,
-484,pendiente,,
-485,pendiente,,
-486,pendiente,,
-487,pendiente,,
-488,pendiente,,
-489,pendiente,,
-490,pendiente,,
-491,pendiente,,
-492,pendiente,,
-493,pendiente,,
-494,pendiente,,
-495,pendiente,,
-496,pendiente,,
-497,pendiente,,
-498,pendiente,,
-499,pendiente,,
-500,pendiente,,
-501,pendiente,,
-502,pendiente,,
-503,pendiente,,
-504,pendiente,,
-505,pendiente,,
-506,pendiente,,
-507,pendiente,,
-508,pendiente,,
-509,pendiente,,
-510,pendiente,,
-511,pendiente,,
-512,pendiente,,
-513,pendiente,,
-514,pendiente,,
-515,pendiente,,
-516,pendiente,,
-517,pendiente,,
-518,pendiente,,
-519,pendiente,,
-520,pendiente,,
+467,sin_regla,,Remite el acceso de las mutualistas al seguro de depósitos y a los fondos a la sección que los regula
+468,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,Caja central con veinte cooperativas o mutualistas como mínimo
+469,sin_regla,,La constitución y la estructura de las cajas centrales siguen la Ley de Economía Popular y Solidaria y su reglamento
+470,sin_regla,,"Actividades de las cajas centrales: las del Art. 194 y cinco propias, como redes de servicios y cámara de compensación, con autorización previa"
+471,sin_regla,,Las socias de una caja central mantienen los certificados de aportación que exija la Junta; el monto no está en la ley
+472,formalizado,LeyesEcuador/CodigoMonetario/ComfPopular.lean,El cupo del Art. 450 no se aplica a las cajas centrales
+473,sin_regla,,Permite a las populares y solidarias invertir en auxiliares o crear organizaciones que presten esos servicios
+474,sin_regla,,"Calificación previa de las auxiliares del sector ante la Superintendencia de Economía Popular y Solidaria, que puede pedir más capital sin una razón fijada"
+475,formalizado,LeyesEcuador/CodigoMonetario/ComfProhibiciones.lean,Misma prohibición de invertir del Art. 438 para las auxiliares del sector popular
+476,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control societario y control del servicio en las auxiliares del sector popular y solidario
+477,sin_regla,,Habilita a la Junta y a los organismos de control a dictar las normas de aplicación del título
+478,sin_regla,,"Define el cheque y nombra a girador, girado y beneficiario"
+479,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Seis menciones; si falta una no vale como cheque
+480,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,La estipulación de intereses se tiene por inexistente: se paga el importe
+481,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Las firmas inválidas no liberan a los demás firmantes
+482,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Quien firma sin poder o excediéndolo se obliga por sí mismo
+483,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El girador siempre responde; la cláusula que lo exime no vale
+484,sin_regla,,Prohíbe emitir cheques por duplicado sin fijar la consecuencia
+485,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Hasta tres endosos dentro del monto de la Junta; el parcial es nulo y la condición no escrita
+486,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El endoso se escribe en el cheque y lo firma el endosante
+487,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El endoso transmite los derechos; prohibido en blanco o al portador
+488,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El endosante garantiza el pago salvo cláusula en contrario
+489,sin_regla,,Llama tenedor legítimo al beneficiario del cheque; calificación sin efecto propio en el artículo
+490,sin_regla,,"Las excepciones personales no se oponen al tenedor salvo que haya obrado a sabiendas en perjuicio del deudor, y eso lo califica el juez"
+491,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Endoso tras el protesto o el plazo: solo cesión ordinaria; sin fecha se presume anterior
+492,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,"El girado paga o protesta; multa por el valor del cheque si pone una leyenda, con tres excepciones"
+493,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Presentación en 20 días o en 90 si se giró en el exterior (I-1416)
+494,sin_regla,,Equipara la presentación en cámara de compensación a la presentación para el pago
+495,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Revocatoria sin efecto si no hay fondos; retención hasta seis meses tras el plazo de presentación
+496,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,La muerte del girador no invalida el cheque; con quiebra conocida no se paga
+497,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Pago parcial hasta los fondos disponibles; el saldo queda como protestado
+498,sin_regla,,"El girado comprueba la regularidad del endoso y la identidad de quien cobra, no la firma del endosante; deber de verificación sin medida"
+499,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,"Multa del 10 % del cheque protestado, debitada hasta el saldo (I-1419)"
+500,sin_regla,,Permite cruzar cheques según las normas de la Junta
+501,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Cheque no negociable: solo a cuenta del beneficiario o en moneda a este o al cesionario
+502,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Perjuicios del girado hasta el importe del cheque
+503,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El cheque certificado obliga al girado y libera al girador
+504,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Acción si se presentó a tiempo, no se pagó y hay protesto en una de tres formas"
+505,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Presentación tardía: pierde la acción contra el endosante y, si la liquidación consumió los fondos, contra el girador"
+506,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,Solidaridad: a cada obligado se le puede exigir la deuda entera
+507,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Reclamo: importe, intereses a la tasa máxima desde el protesto y gastos (I-1420)"
+508,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Regreso: suma pagada, intereses desde el pago y costas (I-1420)"
+509,sin_regla,,El obligado que paga puede exigir el cheque protestado y un recibo; derecho documental sin cálculo
+510,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,La fuerza mayor prorroga el plazo hasta que cesa; el hecho personal no
+511,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,Texto alterado: cada firmante debe según el texto que firmó
+512,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Prescripción de seis meses desde el fin del plazo de presentación, o desde el pago o la demanda (I-1417)"
+513,sin_regla,,Remite la interrupción de la prescripción del cheque a la ley general
+514,sin_regla,,Lista los asuntos que rige la ley del Estado donde se paga el cheque; el resultado depende de una ley extranjera
+515,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Presentación y protesto en día hábil; prórroga al primer día hábil y feriados intermedios incluidos (I-1416)
+516,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Título ejecutivo si falta de fondos y protesto en plazo, o comprobante de pago parcial (I-1421)"
+517,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,El girado puede pagar hasta trece meses después de la emisión (I-1418)
+518,formalizado,LeyesEcuador/CodigoMonetario/ComfChequesAcciones.lean,"Cheque falsificado: pérdida según numeración, culpa y reclamo en seis meses (I-1422)"
+519,sin_regla,,Atribuye a la Junta y al Banco Central la regulación de los cheques y de sus imágenes digitalizadas
+520,formalizado,LeyesEcuador/CodigoMonetario/ComfCheques.lean,Multas de 1 a 30 salarios básicos por incumplir el capítulo de cheques
