@@ -361,7 +361,7 @@ atribuciones con el mismo criterio que las competencias (261–264 y 267).
 vigente. Estos quince fijan una prohibición, una responsabilidad o una procedencia con una condición
 que se puede comprobar, el mismo criterio de los Arts. 51, 76 y 91. Los otros 174 enuncian
 principios, objetivos o deberes generales, o remiten a la ley. Las lecturas nuevas son I-260 a I-263,
-abiertas.
+decididas el mismo día a pedido del titular, junto con I-422 a I-425 e I-735 a I-740.
 
 **Interpretaciones abiertas nuevas:** I-25 a I-47, todas en estado "Abierta"
 (`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,

@@ -105,8 +105,8 @@ theorem licencia_ordinaria_no_quita_el_cargo (dias : Nat)
 
 /-- La licencia por enfermedad catastrófica se puede prorrogar sin tope, pero el
 límite de noventa días no la exceptúa: cien días concedidos por el concejo
-terminan en ausencia definitiva. El texto no resuelve el choque; el modelo aplica
-las dos reglas (I-737). -/
+terminan en ausencia definitiva. El texto no resuelve el choque; el modelo hace
+prevalecer el límite nuevo (I-737). -/
 example : licenciaCantonalConcedible 0 100 true = true ∧
     ausenciaDefinitiva [.ausente 100] = true := by decide
 
