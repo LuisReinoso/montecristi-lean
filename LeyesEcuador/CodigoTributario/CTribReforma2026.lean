@@ -6,10 +6,8 @@ import LeyesEcuador.CodigoTributario.Reclamos
 Autor: Daniel Sánchez
 
 La Ley Orgánica Reformatoria al Código Tributario (R.O.-9S. 392, 19-X-2026) sustituyó los Arts.
-11, 132 y 214. El consolidado de Lexis con el que se comparan las citas es anterior. El texto nuevo
-se leyó con OCR en dos copias de esa edición (ver `docs/fuentes.md`). Aquí solo se citan entre
-comillas los fragmentos que quedaron iguales en el texto nuevo y en el de Lexis; lo que la reforma
-agregó se describe sin comillas.
+11, 132 y 214. El consolidado de Lexis es anterior; el texto nuevo se cita de
+`data/reformas/codigo-tributario.txt` (ver `docs/fuentes.md`).
 
 - Art. 11: la ley rige desde el día siguiente a su publicación; si el tributo se liquida por
   períodos anuales, desde el primer día del año siguiente, y si se liquida por períodos menores,
@@ -60,17 +58,19 @@ example : inicioDeAplicacion ⟨2026, 12, 5⟩ .menor = ⟨2027, 1, 1⟩ := by d
 
 /-! ## Art. 132: plazo para resolver reclamos -/
 
-/-- Art. 132: "120 días hábiles, contados desde el día hábil siguiente al de la presentación del
-reclamo". Es el plazo del Art. 104 para la aceptación tácita. -/
+/-- Art. 132: "La Administración Tributaria deberá emitir y notificar la resolución correspondiente en
+un plazo máximo de ciento veinte (120) días hábiles, contados desde el día hábil siguiente al de la
+presentación del reclamo." Es el plazo del Art. 104 para la aceptación tácita. -/
 def diasParaResolverReclamo : Nat := 120
 
-/-- Art. 132, numeral 3: "Las reclamaciones aduaneras, en las que la resolución se expedirá en" 30
-"días hábiles por el Gerente Distrital de Aduana respectivo". -/
+/-- Art. 132, numeral 3: "Las reclamaciones aduaneras, en las que la resolución se expedirá en
+treinta (30) días hábiles por el Gerente Distrital de Aduana respectivo." -/
 def diasParaResolverReclamoAduanero : Nat := 30
 
-/-- Art. 132, numeral 1 (texto de 2026): el pedido de aclaraciones o documentos se formula dentro
-de sesenta días desde la presentación del reclamo, la suspensión no llega más allá de noventa días
-desde esa presentación y cabe una sola vez. `pedido` y `finDeLaSuspension` son los días contados
+/-- Art. 132, numeral 1: la administración "deberá formular el requerimiento en un plazo máximo de
+sesenta (60) días contados desde la presentación del reclamo." "En ningún caso el plazo podrá
+suspenderse por más de noventa (90) días contados desde la presentación del reclamo. Tampoco será
+admisible la suspensión del plazo por esta causa más de una vez". `pedido` y `finDeLaSuspension` son los días contados
 desde la presentación. -/
 def suspensionPorPedidoValida (suspensionesPrevias pedido finDeLaSuspension : Nat) : Bool :=
   decide (suspensionesPrevias = 0) && decide (pedido ≤ 60) && decide (pedido ≤ finDeLaSuspension) &&
@@ -98,9 +98,9 @@ theorem aduana_resuelve_antes : diasParaResolverReclamoAduanero < diasParaResolv
 
 /-! ## Art. 214: excepciones a la coactiva -/
 
-/-- Art. 214: la demanda de excepciones se interpondrá "dentro de veinte" "días, contados desde el
-día hábil siguiente al de la notificación del auto de pago." Desde 2026 puede presentarse ante la
-o el juzgador o ante el ejecutor. -/
+/-- Art. 214: la demanda de excepciones "se interpondrá, a elección del coactivado, ante la o el
+juzgador competente, o ante el ejecutor, dentro de veinte (20) días, contados desde el día hábil
+siguiente al de la notificación del auto de pago." -/
 def diasParaExcepcionar : Nat := 20
 
 /-- Las excepciones presentadas el día `presentacion` son oportunas. -/

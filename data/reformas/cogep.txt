@@ -1,0 +1,28 @@
+# Reformas al COGEP hechas por la Ley Orgánica Reformatoria al Código Tributario
+# R.O.-9S. 392, 19-X-2026, disposición reformatoria primera, publicada como imagen.
+# Transcripción: lectura con OCR (Tesseract, 300 ppp) revisada a mano contra las páginas. Las
+# páginas son las del PDF. El texto es del Registro Oficial. Formato en
+# scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 306 | reforma | R.O.-9S. 392, reformatoria primera, cinco, pp. 18 y 19
+En el caso de la acción prevista en el artículo 320 numeral 2 del Código Orgánico General de
+Procesos, el tiempo para presentar la demanda es de tres (3) años contados desde su expedición o
+publicación, según corresponda.
+
+== 319 | reforma | R.O.-9S. 392, reformatoria primera, uno, p. 18
+- quita: Se tramitarán en el procedimiento contencioso tributario | acciones directas y acciones especiales.
+Se tramitarán en el procedimiento contencioso tributario las acciones de impugnación, otras acciones
+y acciones especiales.
+
+== 320 | reforma | R.O.-9S. 392, reformatoria primera, dos, p. 18
+- quita: 8. De las excepciones a la coactiva | número 10 del artículo 316.
+
+== 321 | reforma | R.O.-9S. 392, reformatoria primera, tres, p. 18
+- quita: Se pueden presentar acciones directas por | determinación de obligación tributaria.
+Se pueden presentar otras acciones por pago indebido, pago en exceso o de lo debidamente pagado
+cuando se ha realizado después de ejecutoriada una resolución administrativa que niegue el reclamo
+de un acto de liquidación o determinación de obligación tributaria.
+
+== 322 | reforma | R.O.-9S. 392, reformatoria primera, cuatro, p. 18
+- quita: 1. Las excepciones a la coactiva, con excepción | 10 del Artículo 316.
+1. Las excepciones a la coactiva.

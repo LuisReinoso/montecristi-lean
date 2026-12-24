@@ -1,7 +1,7 @@
 import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
-# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 157, 161, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
+# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 157, 161, 164, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
 
 Autor: Daniel Sánchez
 
@@ -65,6 +65,47 @@ set_option maxRecDepth 4000 in
 vencen el viernes 4 de diciembre y el embargo puede practicarse desde el sábado
 5. -/
 example : primerDiaDeEmbargo [] ⟨2026, 11, 6⟩ = ⟨2026, 12, 5⟩ := by decide
+
+/-! ## Art. 164: medidas precautelatorias -/
+
+/-- Medidas para asegurar el cobro. -/
+inductive MedidaPrecautelatoria where
+  | secuestro
+  | retencion
+  | prohibicionDeEnajenar
+  /-- Arraigo o prohibición de ausentarse del país. -/
+  | arraigo
+  deriving Repr, DecidableEq
+
+/-- Quién dicta una medida. -/
+inductive QuienDictaLaMedida where
+  | ejecutor
+  | tribunal
+  deriving Repr, DecidableEq
+
+/-- Art. 164: "El ejecutor podrá ordenar, en el mismo auto de pago o posteriormente, el secuestro, la
+reteción o la prohibición de enajenar bienes." Y "El arraigo o prohibición de ausentarse del país
+podrá ser solicitada por el funcionario ejecutor ante la autoridad judicial competente".
+
+La segunda frase la puso la Corte Constitucional en la sentencia 8-19-CN/22, que quitó al ejecutor
+la potestad de dictar el arraigo. -/
+def MedidaPrecautelatoria.laDicta : MedidaPrecautelatoria → QuienDictaLaMedida
+  | .arraigo => .tribunal
+  | _ => .ejecutor
+
+/-- La única medida que necesita un juez es la que limita a la persona y no a sus bienes. -/
+theorem solo_el_arraigo_pide_juez (m : MedidaPrecautelatoria) :
+    m.laDicta = .tribunal ↔ m = .arraigo := by
+  cases m <;> decide
+
+/-- Art. 164: el coactivado hace cesar las medidas "garantizando la totalidad del saldo de la
+obligación". -/
+def cesanLasMedidas (saldo garantia : Nat) : Bool := decide (saldo ≤ garantia)
+
+/-- Una garantía parcial no levanta las medidas. -/
+theorem garantia_parcial_no_basta {s g : Nat} (h : g < s) : cesanLasMedidas s g = false := by
+  simp only [cesanLasMedidas, decide_eq_false_iff_not]
+  omega
 
 /-! ## Arts. 169, 171, 176, 189, 191, 192, 201, 202 y 209: plazos breves -/
 

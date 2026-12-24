@@ -1341,6 +1341,9 @@ CTribInfracciones.lean,121,codigo-tributario,17,sí,no,1.0,321,321,sí,por las s
 CTribInfracciones.lean,142,codigo-tributario,29,sí,no,1.0,innumerado-tras-329-2,innumerado-tras-329-2,sí,por la naturaleza de las actividades económicas de los infractores no pueda aplicarse la sanción de clausura la administ
 CTribInfracciones.lean,151,codigo-tributario,36,sí,no,1.0,innumerado-tras-329-5,innumerado-tras-329-5,sí,podrá rehabilitarlas si hubiere transcurrido un año desde la ejecutoria de la resolución administrativa o sentencia que
 CTribInfracciones.lean,170,codigo-tributario,26,sí,no,1.0,innumerado-tras-329-7,innumerado-tras-329-7,sí,se impondrá al funcionario o empleado que fuere responsable como autor cómplice o encubridor de un delito o en el caso d
+CTribNotificacionYCorreccion.lean,35,codigo-tributario,31,sí,no,1.0,107,107,sí,la administración tributaria estará obligada a utilizar prioritariamente dicho medio para todas las actuaciones del proc
+CTribNotificacionYCorreccion.lean,67,codigo-tributario,18,sí,no,1.0,innumerado-tras-86-2,innumerado-tras-86-2,sí,podrá corregir los errores de escritura como de nombres de cálculo o puramente numéricos que contengan sus actos
+CTribNotificacionYCorreccion.lean,73,codigo-tributario,17,sí,no,1.0,innumerado-tras-86-2,innumerado-tras-86-2,sí,en cualquier tiempo dentro de los plazos de prescripción de oficio o a instancia de los interesados
 CTribObligacionExtincion.lean,22,codigo-tributario,26,sí,no,1.0,27,27,sí,la responsabilidad establecida en este artículo se limita al valor de los bienes administrados y al de las rentas que se
 CTribObligacionExtincion.lean,38,codigo-tributario,29,sí,no,1.0,27 30.7,30.7,sí,el representante legal de una persona jurídica no será responsable solidario de las obligaciones que se deriven de su ge
 CTribObligacionExtincion.lean,67,codigo-tributario,44,sí,no,1.0,30,30,sí,son los únicos obligados ante éste en la medida en que se haya verificado la retención o percepción de los tributos y es
@@ -1367,12 +1370,13 @@ CTribObligacionExtincion.lean,294,codigo-tributario,19,sí,no,1.0,56.10,56.10,s�
 CTribObligacionExtincion.lean,301,codigo-tributario,13,sí,no,1.0,56.15,56.15,sí,las actas transaccionales podrán ser ejecutadas desde el día siguiente a su suscripción
 CTribObligacionExtincion.lean,317,codigo-tributario,23,sí,no,1.0,60,60,sí,se considerarán domiciliados en el ecuador los extranjeros que aunque residan en el exterior aparezcan percibiendo en el
 CTribObligacionExtincion.lean,321,codigo-tributario,19,sí,no,1.0,60,60,sí,si no fuere posible precisar de este modo el domicilio se tendrá como tal la capital de la república
-CTribReforma2026.lean,35,codigo-tributario,16,sí,no,1.0,11,11,sí,las normas que se refieran a tributos cuya determinación o liquidación deban realizarse por períodos anuales
-CTribReforma2026.lean,36,codigo-tributario,24,sí,no,1.0,11,11,sí,se aplicarán desde el primer día del siguiente año calendario y desde el primer día del mes siguiente cuando se trate de
-CTribReforma2026.lean,63,codigo-tributario,15,sí,no,1.0,104 132,132,sí,120 días hábiles contados desde el día hábil siguiente al de la presentación del reclamo
-CTribReforma2026.lean,67,codigo-tributario,11,sí,no,1.0,132,132,sí,las reclamaciones aduaneras en las que la resolución se expedirá en
-CTribReforma2026.lean,68,codigo-tributario,9,sí,no,1.0,132,132,sí,días hábiles por el gerente distrital de aduana respectivo
-CTribReforma2026.lean,101,codigo-tributario,15,sí,no,1.0,214,214,sí,días contados desde el día hábil siguiente al de la notificación del auto de pago
+CTribReforma2026.lean,33,codigo-tributario,16,sí,no,1.0,11,11,sí,las normas que se refieran a tributos cuya determinación o liquidación deban realizarse por períodos anuales
+CTribReforma2026.lean,34,codigo-tributario,24,sí,no,1.0,11,11,sí,se aplicarán desde el primer día del siguiente año calendario y desde el primer día del mes siguiente cuando se trate de
+CTribReforma2026.lean,61,codigo-tributario,32,sí,no,1.0,104 132,132,sí,la administración tributaria deberá emitir y notificar la resolución correspondiente en un plazo máximo de ciento veinte
+CTribReforma2026.lean,66,codigo-tributario,22,sí,no,1.0,132,132,sí,las reclamaciones aduaneras en las que la resolución se expedirá en treinta 30 días hábiles por el gerente distrital de
+CTribReforma2026.lean,70,codigo-tributario,18,sí,no,1.0,132,132,sí,deberá formular el requerimiento en un plazo máximo de sesenta 60 días contados desde la presentación del reclamo
+CTribReforma2026.lean,71,codigo-tributario,33,sí,no,1.0,132,132,sí,en ningún caso el plazo podrá suspenderse por más de noventa 90 días contados desde la presentación del reclamo tampoco
+CTribReforma2026.lean,101,codigo-tributario,35,sí,no,1.0,214,214,sí,se interpondrá a elección del coactivado ante la o el juzgador competente o ante el ejecutor dentro de veinte 20 días co
 CTribRevisionYMultas.lean,22,codigo-tributario,64,sí,no,1.0,123,123,sí,si el contribuyente no recibe la devolución dentro del plazo máximo de ciento veinte 120 días de presentada la solicitud
 CTribRevisionYMultas.lean,45,codigo-tributario,47,sí,no,1.0,innumerado-tras-143-1,innumerado-tras-143-1,sí,si el escrito fuere oscuro o no reuniere los requisitos establecidos en el presente artículo la autoridad administrativa
 CTribRevisionYMultas.lean,70,codigo-tributario,33,sí,no,1.0,145,145,sí,cuando desde la fecha en que se notificó el acto o resolución hubiere transcurrido más de un 1 año en los casos de los n
@@ -1394,34 +1398,37 @@ Caducidad.lean,91,codigo-tributario,46,sí,no,1.0,95,95,sí,si la orden de deter
 Coactiva.lean,25,codigo-tributario,15,sí,no,1.0,151,151,sí,emitido un título de crédito se notificará al deudor concediéndole ocho días para el pago
 Coactiva.lean,29,codigo-tributario,35,sí,no,1.0,161,161,sí,paguen la deuda o dimitan bienes dentro de veinte días contados desde el siguiente al de la citación de esta providencia
 Coactiva.lean,34,codigo-tributario,16,sí,no,1.0,157,157,sí,para la ejecución coactiva son hábiles todos los días excepto los feriados señalados en la ley
-Coactiva.lean,71,codigo-tributario,23,sí,no,1.0,169,169,sí,será responsable solidariamente del pago de la obligación tributaria del coactivado si dentro de tres días de la notific
-Coactiva.lean,76,codigo-tributario,21,sí,no,1.0,171,171,sí,el alguacil los sellará y los depositará en las oficinas del ejecutor donde será abierto dentro del término de tres días
-Coactiva.lean,80,codigo-tributario,17,sí,no,1.0,176,176,sí,de esta decisión podrá apelarse dentro de tres días para ante el tribunal distrital de lo fiscal
-Coactiva.lean,84,codigo-tributario,17,sí,no,1.0,189,189,sí,dentro de los tres días posteriores al remate el ejecutor examinará la legalidad de las posturas presentadas
-Coactiva.lean,88,codigo-tributario,21,sí,no,1.0,191,191,sí,de esta providencia se concederá recurso para ante el tribunal distrital de lo fiscal si fuere interpuesto dentro de tre
-Coactiva.lean,92,codigo-tributario,11,sí,no,1.0,191,191,sí,el que lo resolverá dentro de diez días sin otra sustanciación
-Coactiva.lean,96,codigo-tributario,20,sí,no,1.0,192,192,sí,el ejecutor dispondrá que el postor declarado preferente consigne dentro de cinco días el saldo del valor ofrecido de co
-Coactiva.lean,100,codigo-tributario,24,sí,no,1.0,192,192,sí,si el primer postor no efectúa esa consignación se declarará la quiebra del remate y se notificará al postor que le siga
-Coactiva.lean,114,codigo-tributario,16,sí,no,1.0,201,201,sí,a fin de que dentro de cinco días manifiesten si les interesa o no la compra
-Coactiva.lean,118,codigo-tributario,16,sí,no,1.0,202,202,sí,el ejecutor dispondrá que el comprador deposite el saldo del precio en veinte y cuatro horas
-Coactiva.lean,122,codigo-tributario,19,sí,no,1.0,209,209,sí,se podrá apelar para ante el tribunal distrital de lo fiscal dentro de tres días contados desde la notificación
-Coactiva.lean,128,codigo-tributario,24,sí,no,1.0,177,177,sí,protestando con juramento hacerlo en un plazo no menor de diez días ni mayor de treinta que el funcionario ejecutor conc
-Coactiva.lean,139,codigo-tributario,17,sí,no,1.0,181,181,sí,con el que se conformará el coactivado o nominará el suyo dentro de dos días de notificado
-Coactiva.lean,143,codigo-tributario,22,sí,no,1.0,181,181,sí,en la misma providencia les concederá un plazo no mayor de cinco días salvo casos especiales para la presentación de sus
-Coactiva.lean,155,codigo-tributario,44,sí,no,1.0,183,183,sí,si el embargo recae en dinero de propiedad del deudor el pago se hará con el dinero aprehendido y concluirá el procedimi
-Coactiva.lean,170,codigo-tributario,24,sí,no,1.0,183,183,sí,de no obtenerse dentro de treinta días la venta de estos valores en la bolsa correspondiente se efectuará el remate en l
-Coactiva.lean,177,codigo-tributario,13,sí,no,1.0,184,184,sí,señalamiento que se publicará por tres veces en días distintos por la prensa
-Coactiva.lean,186,codigo-tributario,15,sí,no,1.0,186,186,sí,las ofertas se presentarán de quince a dieciocho horas ante el secretario de la coactiva
-Coactiva.lean,197,codigo-tributario,26,sí,no,1.0,185,185,sí,la base para las posturas será del 75 del avalúo de los bienes a rematarse en el primer señalamiento y del 50 en el segu
-Coactiva.lean,206,codigo-tributario,33,sí,no,1.0,188,188,sí,no serán admisibles las posturas que no vayan acompañadas de por lo menos el 10 del valor de la oferta en dinero efectiv
-Coactiva.lean,210,codigo-tributario,41,sí,no,1.0,188,188,sí,tampoco las que en el primer señalamiento ofrezcan menos de las dos terceras partes del avalúo de los bienes a rematarse
-Coactiva.lean,236,codigo-tributario,25,sí,no,1.0,197,197,sí,será preciso consignar previamente o en el acto el 20 cuando menos del valor fijado como base inicial para el remate de
-Coactiva.lean,262,codigo-tributario,20,sí,no,1.0,190,190,sí,el ejecutor concederá a los postores concurrentes quince minutos para que puedan mejorar sus ofertas hasta por tres vece
-Coactiva.lean,267,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura se pregonará por tres veces más con intervalos de un minuto
-Coactiva.lean,271,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
-Coactiva.lean,284,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
-Coactiva.lean,298,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
-Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 222A 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
+Coactiva.lean,86,codigo-tributario,22,sí,no,1.0,164,164,sí,el ejecutor podrá ordenar en el mismo auto de pago o posteriormente el secuestro la reteción o la prohibición de enajena
+Coactiva.lean,87,codigo-tributario,20,sí,no,1.0,164,164,sí,el arraigo o prohibición de ausentarse del país podrá ser solicitada por el funcionario ejecutor ante la autoridad judic
+Coactiva.lean,101,codigo-tributario,8,sí,no,1.0,164,164,sí,garantizando la totalidad del saldo de la obligación
+Coactiva.lean,112,codigo-tributario,23,sí,no,1.0,169,169,sí,será responsable solidariamente del pago de la obligación tributaria del coactivado si dentro de tres días de la notific
+Coactiva.lean,117,codigo-tributario,21,sí,no,1.0,171,171,sí,el alguacil los sellará y los depositará en las oficinas del ejecutor donde será abierto dentro del término de tres días
+Coactiva.lean,121,codigo-tributario,17,sí,no,1.0,176,176,sí,de esta decisión podrá apelarse dentro de tres días para ante el tribunal distrital de lo fiscal
+Coactiva.lean,125,codigo-tributario,17,sí,no,1.0,189,189,sí,dentro de los tres días posteriores al remate el ejecutor examinará la legalidad de las posturas presentadas
+Coactiva.lean,129,codigo-tributario,21,sí,no,1.0,191,191,sí,de esta providencia se concederá recurso para ante el tribunal distrital de lo fiscal si fuere interpuesto dentro de tre
+Coactiva.lean,133,codigo-tributario,11,sí,no,1.0,191,191,sí,el que lo resolverá dentro de diez días sin otra sustanciación
+Coactiva.lean,137,codigo-tributario,20,sí,no,1.0,192,192,sí,el ejecutor dispondrá que el postor declarado preferente consigne dentro de cinco días el saldo del valor ofrecido de co
+Coactiva.lean,141,codigo-tributario,24,sí,no,1.0,192,192,sí,si el primer postor no efectúa esa consignación se declarará la quiebra del remate y se notificará al postor que le siga
+Coactiva.lean,155,codigo-tributario,16,sí,no,1.0,201,201,sí,a fin de que dentro de cinco días manifiesten si les interesa o no la compra
+Coactiva.lean,159,codigo-tributario,16,sí,no,1.0,202,202,sí,el ejecutor dispondrá que el comprador deposite el saldo del precio en veinte y cuatro horas
+Coactiva.lean,163,codigo-tributario,19,sí,no,1.0,209,209,sí,se podrá apelar para ante el tribunal distrital de lo fiscal dentro de tres días contados desde la notificación
+Coactiva.lean,169,codigo-tributario,24,sí,no,1.0,177,177,sí,protestando con juramento hacerlo en un plazo no menor de diez días ni mayor de treinta que el funcionario ejecutor conc
+Coactiva.lean,180,codigo-tributario,17,sí,no,1.0,181,181,sí,con el que se conformará el coactivado o nominará el suyo dentro de dos días de notificado
+Coactiva.lean,184,codigo-tributario,22,sí,no,1.0,181,181,sí,en la misma providencia les concederá un plazo no mayor de cinco días salvo casos especiales para la presentación de sus
+Coactiva.lean,196,codigo-tributario,44,sí,no,1.0,183,183,sí,si el embargo recae en dinero de propiedad del deudor el pago se hará con el dinero aprehendido y concluirá el procedimi
+Coactiva.lean,211,codigo-tributario,24,sí,no,1.0,183,183,sí,de no obtenerse dentro de treinta días la venta de estos valores en la bolsa correspondiente se efectuará el remate en l
+Coactiva.lean,218,codigo-tributario,13,sí,no,1.0,184,184,sí,señalamiento que se publicará por tres veces en días distintos por la prensa
+Coactiva.lean,227,codigo-tributario,15,sí,no,1.0,186,186,sí,las ofertas se presentarán de quince a dieciocho horas ante el secretario de la coactiva
+Coactiva.lean,238,codigo-tributario,26,sí,no,1.0,185,185,sí,la base para las posturas será del 75 del avalúo de los bienes a rematarse en el primer señalamiento y del 50 en el segu
+Coactiva.lean,247,codigo-tributario,33,sí,no,1.0,188,188,sí,no serán admisibles las posturas que no vayan acompañadas de por lo menos el 10 del valor de la oferta en dinero efectiv
+Coactiva.lean,251,codigo-tributario,41,sí,no,1.0,188,188,sí,tampoco las que en el primer señalamiento ofrezcan menos de las dos terceras partes del avalúo de los bienes a rematarse
+Coactiva.lean,277,codigo-tributario,25,sí,no,1.0,197,197,sí,será preciso consignar previamente o en el acto el 20 cuando menos del valor fijado como base inicial para el remate de
+Coactiva.lean,303,codigo-tributario,20,sí,no,1.0,190,190,sí,el ejecutor concederá a los postores concurrentes quince minutos para que puedan mejorar sus ofertas hasta por tres vece
+Coactiva.lean,308,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura se pregonará por tres veces más con intervalos de un minuto
+Coactiva.lean,312,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
+Coactiva.lean,325,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
+Coactiva.lean,339,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
+Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 155 156 176 178 179 191 192 207 209 210 212 216 219 222A 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
 Contencioso.lean,25,codigo-tributario,31,sí,no,1.0,279,279,sí,el funcionario ejecutor remitirá al tribunal distrital de lo fiscal dentro del plazo de cinco días copia del proceso coa
 Contencioso.lean,30,codigo-tributario,23,sí,no,1.0,286,286,sí,el ejecutor suspenderá el procedimiento de ejecución y dentro de las 48 horas siguientes remitirá el proceso al tribunal
 Contencioso.lean,35,codigo-tributario,21,sí,no,1.0,301,301,sí,remitirán a las salas de lo contencioso tributario de corte provincial dentro de las 48 horas de contradicha las actuaci
@@ -5886,6 +5893,10 @@ Apremios.lean,160,cogep,24,sí,no,1.0,137,137,sí,en los casos de reincidencia e
 Apremios.lean,174,cogep,33,sí,sí,1.0,139,139,sí,transcurra el término de treinta días desde la fecha en que se emitió la providencia y no se haya hecho efectiva dejando
 Apremios.lean,182,cogep,19,sí,sí,1.0,138,138,sí,podrán cesar si la o el obligado rinde garantía real o personal estimada suficiente por la o el juzgador
 Apremios.lean,183,cogep,17,sí,sí,1.0,138,138,sí,los demás apremios e inhabilidades sólo cesarán con la totalidad del pago adeudado y sus respectivos intereses
+COGEPAccionesTributarias.lean,30,cogep,7,sí,no,1.0,320 321 322,320,sí,estas acciones se ejercerán en procedimiento ordinario
+COGEPAccionesTributarias.lean,30,cogep,7,sí,no,1.0,320 321 322,321,sí,estas acciones se tramitarán en procedimiento ordinario
+COGEPAccionesTributarias.lean,31,cogep,7,sí,no,1.0,320 321 322,322,sí,estas acciones se tramitarán en procedimiento sumario
+COGEPAccionesTributarias.lean,37,cogep,5,sí,no,1.0,316 322,322,sí,las excepciones a la coactiva
 COGEPCitacionPruebaYEjecucion.lean,23,cogep,24,sí,sí,1.0,14,14,sí,la o el juzgador requerido contestará cediendo o contradiciendo en forma motivada en el término de tres días contados de
 COGEPCitacionPruebaYEjecucion.lean,27,cogep,16,sí,sí,1.0,14,14,sí,la resolución del conflicto de competencia en ningún caso deberá superar el término de diez días
 COGEPCitacionPruebaYEjecucion.lean,31,cogep,15,sí,no,1.0,14A,14A,sí,para que en el término de hasta tres días la entidad notificada presente sus argumentos
@@ -5908,12 +5919,13 @@ COGEPCitacionPruebaYEjecucion.lean,173,cogep,36,sí,no,1.0,204,204,sí,quince d�
 COGEPCitacionPruebaYEjecucion.lean,184,cogep,33,sí,sí,1.0,225,225,sí,el informe pericial será notificado a las partes con el término de por lo menos diez días antes de la audiencia término
 COGEPCitacionPruebaYEjecucion.lean,195,cogep,11,sí,sí,1.0,273,273,sí,dispondrá remitir el proceso dentro del término máximo de treinta días
 COGEPCitacionPruebaYEjecucion.lean,199,cogep,27,sí,no,1.0,283,283,sí,si se admite el recurso de hecho deberá tramitarse la apelación y se dará traslado a la otra parte en el término previst
-COGEPCitacionPruebaYEjecucion.lean,232,cogep,26,sí,sí,1.0,306 320,306,sí,el término para proponer la demanda será de noventa días contados a partir del día siguiente a la fecha en que se notifi
-COGEPCitacionPruebaYEjecucion.lean,233,cogep,23,sí,sí,1.0,306 320,306,sí,el plazo para proponer la demanda será de tres años a partir del día siguiente a la fecha de expedición del acto impugna
-COGEPCitacionPruebaYEjecucion.lean,235,cogep,11,sí,sí,1.0,306 320,306,sí,se podrá proponer la demanda dentro del plazo de cinco años
-COGEPCitacionPruebaYEjecucion.lean,236,cogep,12,sí,sí,1.0,306 320,306,sí,la acción de lesividad podrá interponerse en el término de noventa días
-COGEPCitacionPruebaYEjecucion.lean,236,cogep,22,sí,no,1.0,306 320,306,sí,el término para demandar será de sesenta días a partir del día siguiente al que se notificó con el acto administrativo t
-COGEPCitacionPruebaYEjecucion.lean,238,cogep,18,sí,sí,1.0,306 320,306,sí,se propondrán en el plazo de tres años desde que se produjo el pago o desde la determinación
+COGEPCitacionPruebaYEjecucion.lean,232,cogep,26,sí,no,1.0,306,306,sí,el término para proponer la demanda será de noventa días contados a partir del día siguiente a la fecha en que se notifi
+COGEPCitacionPruebaYEjecucion.lean,233,cogep,23,sí,no,1.0,306,306,sí,el plazo para proponer la demanda será de tres años a partir del día siguiente a la fecha de expedición del acto impugna
+COGEPCitacionPruebaYEjecucion.lean,235,cogep,11,sí,no,1.0,306,306,sí,se podrá proponer la demanda dentro del plazo de cinco años
+COGEPCitacionPruebaYEjecucion.lean,236,cogep,12,sí,no,1.0,306,306,sí,la acción de lesividad podrá interponerse en el término de noventa días
+COGEPCitacionPruebaYEjecucion.lean,236,cogep,22,sí,no,1.0,306,306,sí,el término para demandar será de sesenta días a partir del día siguiente al que se notificó con el acto administrativo t
+COGEPCitacionPruebaYEjecucion.lean,238,cogep,18,sí,no,1.0,306,306,sí,se propondrán en el plazo de tres años desde que se produjo el pago o desde la determinación
+COGEPCitacionPruebaYEjecucion.lean,241,cogep,38,sí,no,1.0,306,306,sí,en el caso de la acción prevista en el artículo 320 numeral 2 del código orgánico general de procesos el tiempo para pre
 COGEPCitacionPruebaYEjecucion.lean,273,cogep,32,sí,no,1.0,317,317,sí,para que el trámite de las excepciones suspenda la ejecución coactiva será necesaria la consignación del diez por ciento
 COGEPCitacionPruebaYEjecucion.lean,282,cogep,21,sí,sí,1.0,317,317,sí,se suspendieren por treinta días o el actor no presenta ningún escrito o petición durante ese término antes de la senten
 COGEPCitacionPruebaYEjecucion.lean,283,cogep,6,sí,sí,1.0,317,317,sí,a favor de la institución acreedora

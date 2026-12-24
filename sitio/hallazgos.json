@@ -176,5 +176,27 @@
       "La Ley de Integridad Pública había bajado a la mitad el interés por pagos en exceso. La Corte Constitucional la dejó sin vigencia en octubre de 2025 y volvió la tasa completa, igual a la de la mora."
     ],
     "teorema": "fisco_y_contribuyente_pagan_igual"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "codigo-tributario",
+    "articulos": "Art. 164",
+    "titulo": "Para prohibir la salida del país hace falta un juez",
+    "citas": [],
+    "texto": [
+      "El funcionario que cobra puede ordenar por sí mismo el secuestro o la retención de bienes. Desde la sentencia 8-19-CN/22 de la Corte Constitucional, la prohibición de ausentarse del país la dicta un tribunal."
+    ],
+    "teorema": "solo_el_arraigo_pide_juez"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "codigo-tributario",
+    "articulos": "Art. 145 e innumerado tras el 86",
+    "titulo": "Una suma mal hecha se corrige aunque ya no quepa la revisión",
+    "citas": [],
+    "texto": [
+      "El recurso de revisión por error evidente se cierra al año. Desde octubre de 2026 los errores de cálculo se corrigen mientras corre la prescripción. A los dos años el recurso ya no procede y la corrección sí."
+    ],
+    "teorema": "corregir_dura_mas_que_revisar"
   }
 ]

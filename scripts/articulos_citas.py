@@ -79,7 +79,7 @@ def to_words(text: str) -> str:
 def read_reforms(path: Path) -> list[dict]:
     """Lee data/reformas/<norma>.txt: artículos de una reforma que el consolidado
     todavía no recoge. Cada bloque empieza con "== id | operación | fuente" y la
-    operación es sustituye, agrega o reforma. En una reforma parcial, cada línea
+    operación es sustituye, agrega, reforma o elimina. En una reforma parcial, cada línea
     "- quita: inicio | fin" marca el tramo del consolidado que dejó de regir."""
     blocks = re.split(r"^== ", path.read_text(encoding="utf-8"), flags=re.MULTILINE)
     reforms = []
@@ -115,7 +115,7 @@ def apply_reforms(
                 raise ValueError(f"Art. {key}: el consolidado ya lo trae")
         elif not old:
             raise ValueError(f"Art. {key}: no está en el consolidado")
-        cuts = [old] if reform["operacion"] == "sustituye" else []
+        cuts = [old] if reform["operacion"] in ("sustituye", "elimina") else []
         for start, end in reform["quita"]:
             begin = old.find(start)
             finish = old.find(end, begin)
@@ -127,6 +127,9 @@ def apply_reforms(
                 raise ValueError(f"Art. {key}: el tramo no está en el texto corrido")
             current = current.replace(cut, "|", 1)
             old = old.replace(cut, "|", 1)
+        if reform["operacion"] == "elimina":
+            del articles[key]
+            continue
         current = f"{current} | {reform['texto']}"
         articles[key] = f"{old} | {reform['texto']}".strip(" |")
     return current, articles

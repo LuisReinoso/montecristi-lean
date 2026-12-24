@@ -114,6 +114,7 @@ innumerado-tras-71-1,sin_regla,,"facultad de transigir antes, durante y hasta la
 85,sin_regla,,a quién se notifica; el acto no notificado no es eficaz para esa persona
 86,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,desde el día hábil siguiente a la notificación
 innumerado-tras-86-1,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,suspensión de plazos por fuerza mayor
+innumerado-tras-86-2,formalizado,LeyesEcuador/CodigoTributario/CTribNotificacionYCorreccion.lean,"errores de escritura y cálculo, corregibles mientras corre la prescripción (R.O.-9S. 392)"
 87,sin_regla,,define la determinación; los inmuebles se toman al valor catastral de la fecha del hecho generador
 88,sin_regla,,"tres sistemas de determinación: por declaración, por la administración o mixto"
 89,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamos.lean,"un año desde la presentación para rectificar, si no se notificó antes el error (I-415)"
@@ -136,7 +137,7 @@ innumerado-tras-94-1,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamo
 104,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,aceptación tácita con el plazo del Art. 132 como dato
 105,sin_regla,,define la notificación
 106,sin_regla,,"el notificador deja constancia de lugar, día, hora y forma, bajo su responsabilidad"
-107,sin_regla,,formas de notificación; el párrafo final (R.O.-9S. 392) obliga a usar primero el medio señalado por el contribuyente
+107,formalizado,LeyesEcuador/CodigoTributario/CTribNotificacionYCorreccion.lean,el medio señalado por el contribuyente es obligatorio salvo imposibilidad técnica justificada (R.O.-9S. 392)
 108,sin_regla,,"notificación personal: lugar, firma y testigo si el notificado se niega"
 109,sin_regla,,boleta dejada en el domicilio cuando no se encuentra al interesado; contenido de la boleta
 110,sin_regla,,correo certificado: la notificación vale desde la constancia de recepción
@@ -144,7 +145,8 @@ innumerado-tras-94-1,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamo
 112,sin_regla,,casilla judicial obligatoria en trámites que requieren abogado
 113,sin_regla,,el empleado postal notifica en persona o por boleta con las formalidades de cada una
 114,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamos.lean,la notificación en día u hora inhábil surte efecto el primer día hábil siguiente
-114.1,sin_regla,,notificación electrónica por buzón y correo señalado; el innumerado agregado (R.O.-9S. 392) le da los efectos de las demás
+114.1,sin_regla,,"notificación electrónica por buzón y correo señalado, facultativa (""podrá"")"
+innumerado-tras-114.1-1,sin_regla,,"repite el Art. 114.1 con ""deberá"" en vez de ""podrá""; los dos textos quedaron vigentes (R.O.-9S. 392)"
 115,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,veinte días para reclamar y 48 horas para remitir; el R.O.-9S. 392 (19-X-2026) reformó otra parte
 116,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,mínimo de ocho o treinta días para legitimar la personería
 117,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,procurador común desde tres reclamantes
@@ -196,7 +198,7 @@ innumerado-tras-147-1,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMu
 161,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,veinte días para pagar o dimitir bienes
 162,formalizado,LeyesEcuador/CodigoTributario/CTribEjecucionRemate.lean,acumulación de coactivas del mismo deudor antes del remate
 163,sin_regla,,citación del auto de pago por las formas de notificación del Código (R.O.-9S. 392); sin plazo
-164,sin_regla,,"secuestro, retención y prohibición de enajenar sin trámite previo; cesan con garantía del saldo total (ver docs/fuentes.md)"
+164,formalizado,LeyesEcuador/CodigoTributario/Coactiva.lean,el ejecutor dicta medidas sobre bienes; el arraigo lo dicta el tribunal (sentencia 8-19-CN/22); cesan con garantía del saldo total
 165,sin_regla,,cinco solemnidades sustanciales de la ejecución
 166,formalizado,LeyesEcuador/CodigoTributario/CTribEjecucionRemate.lean,"orden de los bienes a embargar, en cinco grupos (I-417)"
 167,sin_regla,,bienes inembargables: los del Código Civil con tres ajustes según el uso indispensable

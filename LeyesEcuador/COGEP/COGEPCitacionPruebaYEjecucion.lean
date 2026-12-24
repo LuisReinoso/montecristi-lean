@@ -238,9 +238,9 @@ término para demandar será de sesenta días a partir del día siguiente al que
 acto administrativo tributario". Numeral 6: "se propondrán en el plazo de tres años desde que se
 produjo el pago o desde la determinación".
 
-El inciso que la Ley Orgánica Reformatoria al Código Tributario (R.O.-9S. 392, 19-X-2026) agregó al
-numeral 5 da tres años, desde la expedición o publicación del acto, para la acción del Art. 320,
-numeral 2. La copia de Lexis es anterior; ese inciso se leyó con OCR (ver `docs/fuentes.md`). -/
+Inciso agregado al numeral 5 por el R.O.-9S. 392 (19-X-2026): "En el caso de la acción prevista en
+el artículo 320 numeral 2 del Código Orgánico General de Procesos, el tiempo para presentar la
+demanda es de tres (3) años contados desde su expedición o publicación, según corresponda." -/
 def tiempoParaDemandar : AccionContenciosa → TiempoParaDemandar
   | .subjetiva => .termino 90
   | .objetiva => .plazo 3

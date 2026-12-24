@@ -490,14 +490,16 @@ Confirmación de la reforma de 2026 (14 a 19-XII-2026):
   palabra por palabra con el OCR, salvo "deforma" por "de forma", que es un error del consolidado.
   Esto respalda la calidad del OCR, pero no confirma el articulado del Código Tributario, que el
   consolidado de la LRTI no trae.
-- Los Arts. 11, 132 y 214 se formalizan en `CTribReforma2026.lean` con los fragmentos que quedaron
-  iguales en el texto nuevo y en Lexis; lo nuevo se describe sin comillas.
-- Desde el 24-XII-2026 los Arts. 123, 145, 147 y 349 y los innumerados tras los Arts. 143, 147, 305
-  y 351 están transcritos en `data/reformas/codigo-tributario.txt`: lectura con OCR (Tesseract,
-  300 ppp) revisada contra la imagen de cada página. Se citan en `CTribRevisionYMultas.lean`. Esas
-  citas se apoyan en la transcripción, no en un consolidado. Antes el proyecto no citaba texto leído
-  con OCR. Los demás artículos reformados no tienen regla computable y quedan `sin_regla` con su
-  nota.
+- Desde el 24-XII-2026 todos los artículos que cambió la ley están transcritos en
+  `data/reformas/codigo-tributario.txt`: lectura con OCR (Tesseract, 300 ppp) revisada contra la
+  imagen de cada página. Los eliminados y derogados constan con la operación `elimina`, así que una
+  cita suya falla. Antes el proyecto no citaba texto leído con OCR.
+- La transcripción se comparó el 24-XII-2026, palabra por palabra, con el texto que publica
+  [vigente.ec](https://vigente.ec/norma/ct) (portal privado, actualizado al 19-X-2026): los 25
+  artículos con texto nuevo y el Art. 22 coinciden, salvo que el portal muestra los títulos aparte.
+  Es una segunda lectura independiente, no un consolidado oficial.
+- El innumerado dentro del Art. 114.1 repite ese artículo con "deberá" en vez de "podrá". La ley no
+  eliminó el texto anterior y quedaron los dos.
 - La misma ley reforma el COGEP (Disposición Reformatoria Primera: Arts. 306, numeral 5, 319, 320,
   321 y 322); ver la sección del COGEP.
 
@@ -515,9 +517,11 @@ Notas sobre artículos del consolidado:
 - **Art. 43.** El consolidado repite el inciso tercero: primero con la redacción anterior a la
   reforma del R.O.-S. 587 (29-XI-2021) y luego con la reformada, que es la que se cita (tres puntos
   porcentuales).
-- **Art. 164.** Una nota de Lexis dice que la Corte Constitucional declaró inconstitucional la frase
-  "el arraigo o la prohibición de ausentarse" y agregó texto (R.O.-S. 13, 10-III-2022). El
-  consolidado no trae el texto agregado; no se consultó la sentencia.
+- **Art. 164.** La sentencia
+  [8-19-CN/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidiNzM1NjVkZS0zY2Y3LTQwNGMtYmY4MS1hMzIzZmEzOWY2YzQucGRmJ30=)
+  (27-I-2022; R.O.-S. 13, 10-III-2022) quitó al ejecutor la potestad de dictar el arraigo y agregó
+  el inciso segundo. El consolidado de Lexis sí trae ese inciso, igual al de la sentencia, salvo la
+  errata "reteción" por "retención" en el primero.
 - **Arts. 306 y 307.** Remiten a los Arts. 229 y 221. El primero lo derogó el COGEP y el segundo la
   reforma de 2026. El modelo no usa esas remisiones.
 
@@ -586,8 +590,10 @@ Notas:
   Reformatoria Primera) agrega al numeral 5 del Art. 306 un inciso: la acción del Art. 320,
   numeral 2 se demanda en tres años desde la expedición o publicación del acto. También cambia
   "acciones directas" por "otras acciones" en los Arts. 319 y 321, elimina el numeral 8 del Art. 320
-  y quita una salvedad del numeral 1 del Art. 322. La copia de Lexis del COGEP es anterior y no la
-  trae; la edición está en imágenes y se leyó con OCR (ver la sección del Código Tributario).
+  y quita una salvedad del numeral 1 del Art. 322. La copia de Lexis del COGEP es anterior; el
+  texto nuevo está transcrito en `data/reformas/cogep.txt` y se cita en
+  `COGEPAccionesTributarias.lean` y `COGEPCitacionPruebaYEjecucion.lean`. No se encontró otra copia
+  con la que compararlo.
 - No se pudo descartar otra reforma entre septiembre y diciembre de 2026.
 - El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
   efecto de la citación sobre la prescripción (Arts. 64 y 358).

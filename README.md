@@ -111,13 +111,13 @@ LeyesEcuador/
 │   ├── FinanzasPublicas.lean       Arts. 120, 140, 280, 286 a 301, 303, 305, 307 a 309, 311, 312, 339
 │   ├── FuncionJudicial.lean        Arts. 77, 168, 171, 172, 174, 176, 179 a 187, 189, 190, 192, 193, 195, 196, 200, 202, 203, 215, 216
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 327, 328, 332
-├── COGEP/                          COGEP: 10 módulos
+├── COGEP/                          COGEP: 11 módulos
 ├── COIP/                           COIP: 41 módulos
-├── COOTAD/                         COOTAD: 16 módulos
+├── COOTAD/                         COOTAD: 17 módulos
 ├── CodigoCivil/                    Código Civil: 52 módulos
 ├── CodigoDemocracia/               Código de la Democracia: 12 módulos
 ├── CodigoMonetario/                Código Monetario: 22 módulos
-├── CodigoTributario/               Código Tributario: 17 módulos
+├── CodigoTributario/               Código Tributario: 18 módulos
 ├── Coplafip/                       COPLAFIP: 14 módulos
 ├── DefensaConsumidor/              Defensa del Consumidor: 8 módulos
 ├── Discapacidades/                 Personas con Discapacidad: 6 módulos
@@ -222,12 +222,12 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Norma | Artículos | Formalizado | Sin regla | Derogado | Pendiente | Citas |
 |-------|----------:|------------:|----------:|---------:|----------:|------:|
 | Código Civil | 2.425 | 818 | 1.566 | 41 | 0 | 1.299 |
-| COGEP | 443 | 140 | 303 | 0 | 0 | 251 |
+| COGEP | 443 | 143 | 300 | 0 | 0 | 256 |
 | COIP | 821 | 603 | 208 | 10 | 0 | 1.253 |
 | Código Monetario | 578 | 292 | 256 | 30 | 0 | 640 |
 | COPLAFIP | 234 | 133 | 96 | 5 | 0 | 308 |
 | COOTAD | 649 | 196 | 360 | 93 | 0 | 380 |
-| Código Tributario | 412 | 147 | 151 | 114 | 0 | 224 |
+| Código Tributario | 414 | 150 | 150 | 114 | 0 | 231 |
 | Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 342 |
 | Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 105 |
 | LOGJCC | 202 | 95 | 107 | 0 | 0 | 194 |
@@ -237,8 +237,8 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | LRTI | 229 | 95 | 107 | 27 | 0 | 268 |
 | Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 244 |
 
-Suman 7.913 artículos: 3.384 formalizados, 4.114 sin regla, 415 derogados y 0
-pendientes, con 6.501 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 7.915 artículos: 3.390 formalizados, 4.110 sin regla, 415 derogados y 0
+pendientes, con 6.513 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 

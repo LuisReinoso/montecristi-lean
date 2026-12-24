@@ -48,6 +48,15 @@ class ReformTests(unittest.TestCase):
         self.assertEqual(articles["2"], "texto nuevo del artículo dos")
         self.assertEqual(articles["2.1"], "artículo agregado")
 
+    def test_lo_eliminado_ya_no_se_puede_citar(self):
+        reforms = self.leer("== 2 | elimina | R.O. 1, p. 1\n")
+        current, articles = apply_reforms(
+            "uno dos tres cuatro", {"1": "uno dos", "2": "tres cuatro"}, reforms
+        )
+        self.assertNotIn("tres cuatro", current)
+        self.assertNotIn("2", articles)
+        self.assertEqual(articles["1"], "uno dos")
+
     def test_avisa_si_el_consolidado_ya_cambio(self):
         with self.assertRaises(ValueError):
             apply_reforms("", {"1": "en ciento veinte días"}, self.leer(REFORMA))
