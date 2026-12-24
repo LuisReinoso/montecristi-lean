@@ -21,7 +21,7 @@ articulo,estado,archivo,nota
 19,formalizado,LeyesEcuador/CodigoTributario/PlazosTributarios.lean,exigibilidad a falta de fecha legal (I-403)
 20,sin_regla,,las estipulaciones con terceros no modifican la obligación; sin plazo ni monto
 21,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,"interés por mora con la tasa del BCE como dato y 1,3 veces tras determinación (I-404)"
-22,pendiente,,"interés del 50 % de la tasa activa puesto por la Ley Orgánica de Integridad Pública, declarada inconstitucional por la forma (R.O. Edición Constitucional 96, 3-X-2025); falta saber si rige el texto anterior"
+22,formalizado,LeyesEcuador/CodigoTributario/Intereses.lean,interés a cargo del fisco: rige el texto anterior a la Ley de Integridad Pública (I-424)
 23,sin_regla,,define al sujeto activo como el ente público acreedor
 24,sin_regla,,define al sujeto pasivo e incluye herencias yacentes y comunidades de bienes si la ley lo dice
 25,sin_regla,,define al contribuyente; trasladar el tributo no le quita esa condición
@@ -153,7 +153,7 @@ innumerado-tras-94-1,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamo
 120,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,diez días para aclarar o completar el reclamo
 121,sin_regla,,fe de presentación: fecha y número de trámite en original y copia
 122,sin_regla,,"define pago indebido: sin ley, con exención, sin hecho generador o fuera de la medida legal"
-123,pendiente,,pago en exceso: 120 días para devolver y 20 días hábiles para reclamar (R.O.-9S. 392); el consolidado de Lexis aún dice seis meses y no hay copia con capa de texto para citar las cifras
+123,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,120 días para devolver y 20 días hábiles para reclamar (I-422)
 124,sin_regla,,impulso de oficio y diligencias simultáneas; delegación de la sustanciación
 125,sin_regla,,"solo el reclamante y su abogado ven el expediente, que no sale de la oficina"
 126,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,cinco días para enviar informes
@@ -173,11 +173,13 @@ innumerado-tras-94-1,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamo
 140,sin_regla,,deja solo el recurso de revisión ante la máxima autoridad; el numeral 2 está derogado
 141,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,queja: tres días de traslado y cinco para resolver
 142,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamos.lean,sanción de 40 a 400 dólares y destitución posible por reincidencia
-143,sin_regla,,"causales del recurso de revisión (R.O.-9S. 392); los 10 días para completar están en el innumerado agregado, que el ledger no tiene"
+143,sin_regla,,causales del recurso de revisión (R.O.-9S. 392)
+innumerado-tras-143-1,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,diez días para completar la revisión
 144,formalizado,LeyesEcuador/CodigoTributario/Reclamos.lean,sumario de cinco a veinte días
-145,pendiente,,"improcedencia de la revisión: un año, treinta días y cinco años (R.O.-9S. 392); el consolidado de Lexis aún dice tres años y no hay copia con capa de texto para citar las cifras"
+145,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,"improcedencia de la revisión: un año, treinta días y cinco años (I-423)"
 146,derogado,,"Eliminado por la ley del R.O.-9S. 392, 19-X-2026"
-147,pendiente,,180 días para resolver la revisión (R.O.-9S. 392); el consolidado de Lexis trae otro texto y no hay copia con capa de texto para citar la cifra
+147,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,180 días para resolver la revisión
+innumerado-tras-147-1,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,el silencio ratifica el acto
 148,sin_regla,,lo resuelto en revisión no tiene otro recurso administrativo y sí acción judicial
 149,sin_regla,,cuándo se emite título de crédito: sentencia que cambia la base o acuerdo de mediación incumplido
 150,formalizado,LeyesEcuador/CodigoTributario/CTribEjecucionRemate.lean,"falta de cualquiera de siete requisitos, menos el sexto, anula el título"
@@ -336,6 +338,7 @@ innumerado-tras-94-1,formalizado,LeyesEcuador/CodigoTributario/CTribActosReclamo
 303,sin_regla,,requisitos del escrito de queja
 304,formalizado,LeyesEcuador/CodigoTributario/SancionesTributarias.lean,multa de 40 a 400 dólares por queja infundada
 305,formalizado,LeyesEcuador/CodigoTributario/PrescripcionTributaria.lean,tres años desde el pago; interrupción por el reclamo
+innumerado-tras-305-1,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,devolución en el mismo acto si no pasaron tres años
 306,formalizado,LeyesEcuador/CodigoTributario/CTribInfracciones.lean,reclamo administrativo si se pagó sin reclamo previo o una obligación inexistente
 307,formalizado,LeyesEcuador/CodigoTributario/CTribInfracciones.lean,acción directa si se pagó después de resuelto el reclamo
 308,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,reembolso en sesenta días desde la ejecutoria
@@ -388,10 +391,10 @@ innumerado-tras-330-1,derogado,,"Derogado por la disposición derogatoria décim
 346,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"
 347,derogado,,"Lexis lo marca derogado (Fe de Erratas, R.O. 126, 17-X-2005)"
 348,sin_regla,,define contravención tributaria; la multa está en el Art. 349
-349,pendiente,,multa por contravención del 6 % de una remuneración básica a tres remuneraciones (R.O.-9S. 392); el consolidado de Lexis aún trae los montos en dólares y no hay copia con capa de texto para citar las cifras
+349,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,multa por contravención del 6 % de una remuneración básica a tres
 350,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 351,sin_regla,,define falta reglamentaria; la multa está en el innumerado que sigue
-innumerado-tras-351-1,pendiente,,multa por falta reglamentaria del 6 % de una remuneración básica a dos remuneraciones (R.O.-9S. 392); el consolidado de Lexis aún trae los montos en dólares y no hay copia con capa de texto para citar las cifras
+innumerado-tras-351-1,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMultas.lean,multa por falta reglamentaria del 6 % de una remuneración básica a dos
 352,sin_regla,,el pago de la multa no exime de cumplir el deber omitido
 353,derogado,,"Derogado por el Decreto Legislativo del R.O.-S. 242, 29-XII-2007"
 354,derogado,,"Derogado por la disposición derogatoria décimo novena del COIP, R.O.-S. 180, 10-II-2014"

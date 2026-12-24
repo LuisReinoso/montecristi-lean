@@ -120,7 +120,9 @@ theorem guayaquil_aparte_suma_uno_o_dos (guayaquil resto : Nat)
   unfold asambleistasProvinciales
   split <;> split <;> omega
 
-/-- Con la cifra que publicó la prensa citando al INEC (2.746.403), serían 25. -/
+/-- Con 2.746.403 habitantes serían 25. Es la población cantonal más alta del Censo 2022 en el
+Cuaderno de Trabajo 20 del INEC (junio de 2025, Apéndice C), que no nombra el cantón; El Universo,
+citando al INEC, da la misma cifra para Guayaquil. -/
 example : asambleistasProvinciales 2746403 + asambleistasProvinciales (4391923 - 2746403) = 25 := by
   decide
 

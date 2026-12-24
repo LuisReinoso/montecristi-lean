@@ -1373,6 +1373,18 @@ CTribReforma2026.lean,63,codigo-tributario,15,sí,no,1.0,104 132,132,sí,120 dí
 CTribReforma2026.lean,67,codigo-tributario,11,sí,no,1.0,132,132,sí,las reclamaciones aduaneras en las que la resolución se expedirá en
 CTribReforma2026.lean,68,codigo-tributario,9,sí,no,1.0,132,132,sí,días hábiles por el gerente distrital de aduana respectivo
 CTribReforma2026.lean,101,codigo-tributario,15,sí,no,1.0,214,214,sí,días contados desde el día hábil siguiente al de la notificación del auto de pago
+CTribRevisionYMultas.lean,22,codigo-tributario,64,sí,no,1.0,123,123,sí,si el contribuyente no recibe la devolución dentro del plazo máximo de ciento veinte 120 días de presentada la solicitud
+CTribRevisionYMultas.lean,45,codigo-tributario,47,sí,no,1.0,innumerado-tras-143-1,innumerado-tras-143-1,sí,si el escrito fuere oscuro o no reuniere los requisitos establecidos en el presente artículo la autoridad administrativa
+CTribRevisionYMultas.lean,70,codigo-tributario,33,sí,no,1.0,145,145,sí,cuando desde la fecha en que se notificó el acto o resolución hubiere transcurrido más de un 1 año en los casos de los n
+CTribRevisionYMultas.lean,72,codigo-tributario,49,sí,no,1.0,145,145,sí,cuando en los casos de los numerales 5 y 6 del mismo artículo hubieren transcurrido treinta 30 días desde que se ejecuto
+CTribRevisionYMultas.lean,76,codigo-tributario,16,sí,no,1.0,145,145,sí,cuando no se configure ninguna de las causales previstas en el artículo 143 de este código
+CTribRevisionYMultas.lean,89,codigo-tributario,12,sí,no,1.0,145,145,sí,cuando el fondo del asunto controvertido hubiere sido resuelto en sede judicial
+CTribRevisionYMultas.lean,90,codigo-tributario,19,sí,no,1.0,145,145,sí,cuando el asunto controvertido hubiere sido resuelto mediante resolución expedida por la máxima autoridad de la administ
+CTribRevisionYMultas.lean,123,codigo-tributario,24,sí,no,1.0,147,147,sí,la autoridad administrativa correspondiente deberá emitir resolución motivada dentro del plazo de ciento ochenta 180 día
+CTribRevisionYMultas.lean,128,codigo-tributario,32,sí,no,1.0,innumerado-tras-147-1,innumerado-tras-147-1,sí,si en el plazo previsto en el artículo anterior la autoridad tributaria correspondiente no emitiere y notificare la resp
+CTribRevisionYMultas.lean,158,codigo-tributario,39,sí,no,1.0,innumerado-tras-305-1,innumerado-tras-305-1,sí,deberá ordenarse la devolución en el mismo acto que atiende el reclamo o recurso siempre que entre la fecha del pago y l
+CTribRevisionYMultas.lean,175,codigo-tributario,31,sí,no,1.0,349,349,sí,una multa que no sea inferior al seis por ciento 6 de una remuneración básica unificada del trabajador en general ni exc
+CTribRevisionYMultas.lean,180,codigo-tributario,31,sí,no,1.0,innumerado-tras-351-1,innumerado-tras-351-1,sí,una multa que no sea inferior al seis por ciento 6 de una remuneración básica unificada del trabajador en general ni exc
 Caducidad.lean,38,codigo-tributario,31,sí,no,1.0,94,94,sí,caduca la facultad de la administración para determinar la obligación tributaria sin que se requiera de pronunciamiento
 Caducidad.lean,42,codigo-tributario,20,sí,no,1.0,94,94,sí,para el caso del sujeto pasivo que no haya presentado su declaración el plazo de caducidad será de seis años
 Caducidad.lean,45,codigo-tributario,17,sí,no,1.0,94,94,sí,la facultad determinadora caducará en un año contado desde la fecha de la notificación de tales actos
@@ -1409,7 +1421,7 @@ Coactiva.lean,267,codigo-tributario,14,sí,no,1.0,196,196,sí,la última postura
 Coactiva.lean,271,codigo-tributario,11,sí,no,1.0,190,190,sí,en caso de igualdad de ofertas se decidirá por la suerte
 Coactiva.lean,284,codigo-tributario,24,sí,no,1.0,203,203,sí,los acreedores tributarios imputarán hasta el 50 del avalúo del bien a la deuda tributaria con arreglo a lo prescrito en
 Coactiva.lean,298,codigo-tributario,26,sí,no,1.0,207,207,sí,la nulidad por el caso 4 podrá proponerse como acción directa ante el tribunal distrital de lo fiscal dentro de seis mes
-Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 145 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 222A 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
+Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125 155 156 176 178 179 191 192 207 209 210 212 216 219 220 221 222 222A 223 227 279 286 302 306 307 308,sí,tribunal distrital de lo fiscal
 Contencioso.lean,25,codigo-tributario,31,sí,no,1.0,279,279,sí,el funcionario ejecutor remitirá al tribunal distrital de lo fiscal dentro del plazo de cinco días copia del proceso coa
 Contencioso.lean,30,codigo-tributario,23,sí,no,1.0,286,286,sí,el ejecutor suspenderá el procedimiento de ejecución y dentro de las 48 horas siguientes remitirá el proceso al tribunal
 Contencioso.lean,35,codigo-tributario,21,sí,no,1.0,301,301,sí,remitirán a las salas de lo contencioso tributario de corte provincial dentro de las 48 horas de contradicha las actuaci
@@ -1419,12 +1431,13 @@ Contencioso.lean,55,codigo-tributario,25,sí,no,1.0,295,295,sí,la demanda se ci
 Contencioso.lean,60,codigo-tributario,5,sí,no,1.0,288,288,sí,de haber hechos que justificar
 Contencioso.lean,82,codigo-tributario,34,sí,no,1.0,302,302,sí,la queja se presentará ante el presidente de este organismo quien oirá al funcionario respectivo por el plazo de cinco d
 Contencioso.lean,97,codigo-tributario,27,sí,no,1.0,308,308,sí,el término para el reembolso en ningún caso será mayor de sesenta días contados desde la fecha en que el acto administra
-Intereses.lean,27,codigo-tributario,39,sí,no,1.0,21,21,sí,este interés se calculará de acuerdo con las tasas de interés aplicables a cada período trimestral que dure la mora por
-Intereses.lean,55,codigo-tributario,58,sí,no,1.0,21,21,sí,la obligación tributaria que no fuera satisfecha en el tiempo que la ley establece causará a favor del respectivo sujeto
-Intereses.lean,66,codigo-tributario,41,sí,no,1.0,21,21,sí,en el caso de obligaciones tributarias establecidas luego del ejercicio de las respectivas facultades de la administraci
-Intereses.lean,109,codigo-tributario,40,sí,no,1.0,90,90,sí,la obligación tributaria así determinada causará un recargo del 20 sobre el principal el mismo que se calculará después
-Intereses.lean,140,codigo-tributario,19,sí,no,1.0,49.1,49.1,sí,los sujetos pasivos podrán acceder a una remisión del 75 de intereses y multas sin que se generen recargos
-Intereses.lean,146,codigo-tributario,28,sí,no,1.0,12 49.1,49.1,sí,siempre que realice el pago de la totalidad de la obligación determinada dentro de los siete 7 días siguientes contados
+Intereses.lean,32,codigo-tributario,39,sí,no,1.0,21,21,sí,este interés se calculará de acuerdo con las tasas de interés aplicables a cada período trimestral que dure la mora por
+Intereses.lean,60,codigo-tributario,58,sí,no,1.0,21,21,sí,la obligación tributaria que no fuera satisfecha en el tiempo que la ley establece causará a favor del respectivo sujeto
+Intereses.lean,71,codigo-tributario,41,sí,no,1.0,21,21,sí,en el caso de obligaciones tributarias establecidas luego del ejercicio de las respectivas facultades de la administraci
+Intereses.lean,126,codigo-tributario,61,sí,no,1.0,22,22,sí,los créditos contra el sujeto activo por el pago de tributos en exceso o indebidamente generarán el interés equivalente
+Intereses.lean,162,codigo-tributario,40,sí,no,1.0,90,90,sí,la obligación tributaria así determinada causará un recargo del 20 sobre el principal el mismo que se calculará después
+Intereses.lean,193,codigo-tributario,19,sí,no,1.0,49.1,49.1,sí,los sujetos pasivos podrán acceder a una remisión del 75 de intereses y multas sin que se generen recargos
+Intereses.lean,199,codigo-tributario,28,sí,no,1.0,12 49.1,49.1,sí,siempre que realice el pago de la totalidad de la obligación determinada dentro de los siete 7 días siguientes contados
 Pago.lean,33,codigo-tributario,35,sí,no,1.0,47,47,sí,cuando el crédito a favor del sujeto activo del tributo comprenda también intereses y multas los pagos parciales se impu
 Pago.lean,77,codigo-tributario,37,sí,no,1.0,48,48,sí,cuando el contribuyente o responsable deba al sujeto activo varias obligaciones de un mismo tributo el pago se imputará
 Pago.lean,101,codigo-tributario,35,sí,no,1.0,153,153,sí,concederá el plazo de hasta 24 meses para el pago de los dividendos periódicos que señale en todos los casos la primera
@@ -3216,24 +3229,24 @@ ContribucionMejoras.lean,126,cootad,28,sí,no,1.0,588,588,sí,costos de los estu
 ContribucionMejoras.lean,132,cootad,12,sí,no,1.0,588,588,sí,los costos de las obras cuyo reembolso se permite son los siguientes
 ContribucionMejoras.lean,146,cootad,26,sí,no,1.0,590,590,sí,en el caso de división de propiedades con débitos pendientes por contribución de mejoras los propietarios tendrán derech
 ContribucionMejoras.lean,153,cootad,38,sí,no,1.0,593,593,sí,el monto total de este tributo no podrá exceder del cincuenta por ciento 50 del mayor valor experimentado por el inmuebl
-CootadAutoridades.lean,25,cootad,25,sí,no,1.0,6,6,sí,en los casos en que por convenio deba recaudarlos los gobiernos autónomos tendrán derecho a beneficiarse hasta con un di
-CootadAutoridades.lean,36,cootad,23,sí,no,1.0,34 47,34,sí,remover con el voto conforme de las dos terceras partes de sus integrantes al gobernador o gobernadora regional y consej
-CootadAutoridades.lean,38,cootad,23,sí,no,1.0,34 47,47,sí,remover con el voto conforme de las dos terceras partes de sus integrantes al prefecto o prefecta o al viceprefecto o vi
-CootadAutoridades.lean,46,cootad,32,sí,no,1.0,67,67,sí,remover al presidente o presidenta o vocales del gobierno autónomo descentralizado parroquial rural que hubiere incurrid
-CootadAutoridades.lean,58,cootad,29,sí,no,1.0,34 47 67,34,sí,conceder licencias a los miembros del gobierno regional que acumulados no sobrepasen sesenta días en el caso de enfermed
-CootadAutoridades.lean,61,cootad,14,sí,no,1.0,34 47 67,47,sí,conceder licencias a los miembros del gobierno provincial que acumulados no sobrepasen sesenta días
-CootadAutoridades.lean,63,cootad,15,sí,no,1.0,34 47 67,67,sí,conceder licencias a los miembros del gobierno parroquial rural que acumulados no sobrepasen sesenta días
-CootadAutoridades.lean,76,cootad,21,sí,no,1.0,39 62 71 92,39,sí,subrogar al gobernador o gobernadora en caso de ausencia temporal mayor a tres días durante el tiempo que dure la misma
-CootadAutoridades.lean,78,cootad,22,sí,no,1.0,39 62 71 92,62,sí,subrogar al alcalde o alcaldesa en caso de ausencia temporal mayor a tres días y durante el tiempo que dure la misma
-CootadAutoridades.lean,80,cootad,14,sí,no,1.0,39 62 71 92,92,sí,subrogar al alcalde o alcaldesa metropolitano en caso de ausencia temporal mayor tres días
-CootadAutoridades.lean,81,cootad,29,sí,no,1.0,39 62 71 92,71,sí,en caso de ausencia temporal mayor a tres días o definitiva de la presidenta o del presidente de la junta parroquial rur
-CootadAutoridades.lean,90,cootad,13,sí,no,1.0,39 62 92,39 52 62 92,sí,la autoridad reemplazante recibirá la remuneración correspondiente a la primera autoridad del ejecutivo
-CootadAutoridades.lean,99,cootad,80,sí,no,1.0,45,45,sí,a en las provincias que tengan hasta cien mil habitantes del área rural el consejo provincial contará con tres president
-CootadAutoridades.lean,123,cootad,29,sí,no,1.0,46,46,sí,el consejo nacional electoral en un plazo máximo de diez días a partir de la posesión de los integrantes de las juntas p
-CootadAutoridades.lean,128,cootad,33,sí,no,1.0,46,46,sí,en ningún caso un mismo presidente o presidenta podrá integrar el consejo por dos ocasiones consecutivas con excepción d
-CootadAutoridades.lean,139,cootad,12,sí,no,1.0,61,61,sí,elegido por la mayoría absoluta del concejo municipal de entre sus miembros
-CootadAutoridades.lean,143,cootad,17,sí,no,1.0,61,61,sí,el o la concejal electa durará dos años en sus funciones y podrá ser reelegida o reelegido
-CootadAutoridades.lean,152,cootad,17,sí,no,1.0,94,94,sí,luego de una consulta aprobada por al menos las dos terceras partes de los votos válidos emitidos
+CootadAutoridades.lean,24,cootad,25,sí,no,1.0,6,6,sí,en los casos en que por convenio deba recaudarlos los gobiernos autónomos tendrán derecho a beneficiarse hasta con un di
+CootadAutoridades.lean,35,cootad,23,sí,no,1.0,34 47,34,sí,remover con el voto conforme de las dos terceras partes de sus integrantes al gobernador o gobernadora regional y consej
+CootadAutoridades.lean,37,cootad,23,sí,no,1.0,34 47,47,sí,remover con el voto conforme de las dos terceras partes de sus integrantes al prefecto o prefecta o al viceprefecto o vi
+CootadAutoridades.lean,45,cootad,32,sí,no,1.0,67,67,sí,remover al presidente o presidenta o vocales del gobierno autónomo descentralizado parroquial rural que hubiere incurrid
+CootadAutoridades.lean,57,cootad,29,sí,no,1.0,34 47 67,34,sí,conceder licencias a los miembros del gobierno regional que acumulados no sobrepasen sesenta días en el caso de enfermed
+CootadAutoridades.lean,60,cootad,14,sí,no,1.0,34 47 67,47,sí,conceder licencias a los miembros del gobierno provincial que acumulados no sobrepasen sesenta días
+CootadAutoridades.lean,62,cootad,15,sí,no,1.0,34 47 67,67,sí,conceder licencias a los miembros del gobierno parroquial rural que acumulados no sobrepasen sesenta días
+CootadAutoridades.lean,75,cootad,21,sí,no,1.0,39 62 71 92,39,sí,subrogar al gobernador o gobernadora en caso de ausencia temporal mayor a tres días durante el tiempo que dure la misma
+CootadAutoridades.lean,77,cootad,22,sí,no,1.0,39 62 71 92,62,sí,subrogar al alcalde o alcaldesa en caso de ausencia temporal mayor a tres días y durante el tiempo que dure la misma
+CootadAutoridades.lean,79,cootad,14,sí,no,1.0,39 62 71 92,92,sí,subrogar al alcalde o alcaldesa metropolitano en caso de ausencia temporal mayor tres días
+CootadAutoridades.lean,80,cootad,29,sí,no,1.0,39 62 71 92,71,sí,en caso de ausencia temporal mayor a tres días o definitiva de la presidenta o del presidente de la junta parroquial rur
+CootadAutoridades.lean,89,cootad,13,sí,no,1.0,39 62 92,39 62 92,sí,la autoridad reemplazante recibirá la remuneración correspondiente a la primera autoridad del ejecutivo
+CootadAutoridades.lean,98,cootad,80,sí,no,1.0,45,45,sí,a en las provincias que tengan hasta cien mil habitantes del área rural el consejo provincial contará con tres president
+CootadAutoridades.lean,122,cootad,29,sí,no,1.0,46,46,sí,el consejo nacional electoral en un plazo máximo de diez días a partir de la posesión de los integrantes de las juntas p
+CootadAutoridades.lean,127,cootad,33,sí,no,1.0,46,46,sí,en ningún caso un mismo presidente o presidenta podrá integrar el consejo por dos ocasiones consecutivas con excepción d
+CootadAutoridades.lean,138,cootad,12,sí,no,1.0,61,61,sí,elegido por la mayoría absoluta del concejo municipal de entre sus miembros
+CootadAutoridades.lean,142,cootad,17,sí,no,1.0,61,61,sí,el o la concejal electa durará dos años en sus funciones y podrá ser reelegida o reelegido
+CootadAutoridades.lean,151,cootad,17,sí,no,1.0,94,94,sí,luego de una consulta aprobada por al menos las dos terceras partes de los votos válidos emitidos
 CootadBienes.lean,22,cootad,22,sí,no,1.0,423,423,sí,previa resolución del órgano de legislación del gobierno autónomo descentralizado con el voto favorable de las dos terce
 CootadBienes.lean,28,cootad,33,sí,no,1.0,436,436,sí,con el voto de los dos tercios de los integrantes para la autorización no se podrá contemplar un valor inferior al de la
 CootadBienes.lean,41,cootad,28,sí,no,1.0,424,424,sí,se entregará como mínimo el quince por ciento 15 calculado del área útil urbanizable del terreno o predio a urbanizar en
@@ -3281,6 +3294,91 @@ CootadGestionTesoreria.lean,104,cootad,12,sí,no,1.0,347,347,sí,serán sanciona
 CootadGestionTesoreria.lean,112,cootad,14,sí,no,1.0,348 349,348,sí,los fondos de los gobiernos autónomos descentralizados serán depositados diariamente en la subcuenta propia
 CootadGestionTesoreria.lean,113,cootad,9,sí,no,1.0,348 349,349,sí,el tesorero depositará diariamente los fondos correspondientes a terceros
 CootadGestionTesoreria.lean,114,cootad,22,sí,no,1.0,348 349,349,sí,en los lugares en que no existieren sucursales o agencias de los prenombrados bancos se transferirán vía electrónica los
+CootadReformaAutoridades.lean,36,cootad,37,sí,no,1.0,52.1,39.1 52.1 62.1 71.1 92.1,sí,la realización de actuaciones mediante medios telemáticos electrónicos o mecanismos de comunicación a distancia no inter
+CootadReformaAutoridades.lean,52,cootad,40,sí,no,1.0,39.1 52.1 62.1 71.1 92.1,39.1,sí,la ausencia temporal del gobernador regional no podrá exceder de noventa 90 días continuos transcurrido dicho plazo la a
+CootadReformaAutoridades.lean,55,cootad,13,sí,no,1.0,39.1 52.1 62.1 71.1 92.1,52.1,sí,la ausencia temporal del prefecto no podrá exceder de noventa 90 días continuos
+CootadReformaAutoridades.lean,57,cootad,13,sí,no,1.0,39.1 52.1 62.1 71.1 92.1,62.1,sí,la ausencia temporal del alcalde no podrá exceder de noventa 90 días continuos
+CootadReformaAutoridades.lean,58,cootad,18,sí,no,1.0,39.1 52.1 62.1 71.1 92.1,71.1,sí,la ausencia temporal del presidente de la junta parroquial rural no podrá exceder de noventa 90 días continuos
+CootadReformaAutoridades.lean,60,cootad,14,sí,no,1.0,39.1 52.1 62.1 71.1 92.1,92.1,sí,la ausencia temporal del alcalde metropolitano no podrá exceder de noventa 90 días continuos
+CootadReformaAutoridades.lean,88,cootad,11,sí,no,1.0,34 47 57 67 87,57,sí,conceder licencias a sus miembros que acumulados no sobrepasen sesenta días
+CootadReformaAutoridades.lean,89,cootad,14,sí,no,1.0,34 47 57 67 87,87,sí,conceder licencias a los miembros del gobierno metropolitano que acumulados no sobrepasen sesenta días
+CootadReformaAutoridades.lean,115,cootad,22,sí,no,1.0,57 87,57,sí,remover según sea el caso con el voto conforme de las dos terceras partes de sus integrantes a la alcaldesa o alcalde
+CootadReformaAutoridades.lean,117,cootad,19,sí,no,1.0,57 87,87,sí,decidir la remoción con el voto conforme de las dos terceras partes de sus integrantes del alcalde o alcaldesa
+CootadReformaAutoridades.lean,125,cootad,34,sí,no,1.0,57,57,sí,crear suprimir y fusionar parroquias urbanas y rurales cambiar sus nombres y determinar sus linderos en el territorio ca
+CootadReformaAutoridades.lean,132,cootad,11,sí,no,1.0,33 50 60 70 90,33,sí,el gobernador o gobernadora regional quien lo presidirá con voto dirimente
+CootadReformaAutoridades.lean,133,cootad,18,sí,no,1.0,33 50 60 70 90,37 50 70 90,sí,el ejecutivo tendrá voto dirimente en caso de empate en las votaciones del órgano legislativo y de fiscalización
+CootadReformaAutoridades.lean,135,cootad,13,sí,no,1.0,33 50 60 70 90,60,sí,convocar y presidir con voz y voto dirimente las sesiones del concejo municipal
+CootadReformaAutoridades.lean,136,cootad,18,sí,no,1.0,33 50 60 70 90,37 50 70 90,sí,el ejecutivo tendrá voto dirimente en caso de empate en las votaciones del órgano legislativo y de fiscalización
+CootadReformaAutoridades.lean,138,cootad,18,sí,no,1.0,33 50 60 70 90,37 50 70 90,sí,el ejecutivo tendrá voto dirimente en caso de empate en las votaciones del órgano legislativo y de fiscalización
+CootadReformaAutoridades.lean,157,cootad,32,sí,no,1.0,50 60 70 90,50,sí,los convenios de crédito o aquellos que comprometan el patrimonio institucional requerirán autorización del consejo prov
+CootadReformaAutoridades.lean,160,cootad,31,sí,no,1.0,50 60 70 90,60,sí,los convenios de crédito o aquellos que comprometan el patrimonio institucional requerirán autorización del concejo en l
+CootadReformaAutoridades.lean,163,cootad,18,sí,no,1.0,50 60 70 90,70,sí,los convenios de crédito o aquellos que comprometan el patrimonio institucional requerirán autorización de la junta parr
+CootadReformaAutoridades.lean,165,cootad,34,sí,no,1.0,50 60 70 90,90,sí,los convenios de crédito o aquellos que comprometan el patrimonio institucional requerirán de la autorización del concej
+CootadReformaAutoridades.lean,184,cootad,22,sí,no,1.0,52,52,sí,subrogar a la prefecta o prefecto en caso de ausencia temporal mayor a tres días y reemplazarlo en caso de ausencia defi
+CootadReformaAutoridades.lean,189,cootad,45,sí,no,1.0,52,52,sí,las viceprefectas o viceprefectos no podrán pronunciarse en su calidad de consejeros o consejeras sobre la legalidad de
+CootadReformaAutoridades.lean,204,cootad,25,sí,no,1.0,58 88,58 88,sí,cumplir una jornada de trabajo de cuarenta 40 horas semanales de conformidad con la ley que incluya un horario permanent
+CootadReformaAutoridades.lean,206,cootad,25,sí,no,1.0,58 88,58 88,sí,cumplir una jornada de trabajo de cuarenta 40 horas semanales de conformidad con la ley que incluya un horario permanent
+CootadReformaAutoridades.lean,217,cootad,45,sí,no,1.0,316,316,sí,serán públicas y se transmitirán en vivo a través de las plataformas digitales institucionales garantizando el acceso li
+CootadReformaAutoridades.lean,225,cootad,36,sí,no,1.0,316,316,sí,los consejos y concejos podrán sesionar fuera de la sede del respectivo gobierno autónomo descentralizado cuando lo cons
+CootadReformaAutoridades.lean,260,cootad,23,sí,no,1.0,317,317,sí,las juntas parroquiales rurales procederán a posesionar como presidenta o presidente a la o el vocal más votado en el pr
+CootadReformaAutoridades.lean,267,cootad,35,sí,no,1.0,317,317,sí,para esta elección serán elegibles las y los vocales del género distinto al de la presidenta o presidente sin que el ord
+CootadReformaAutoridades.lean,274,cootad,16,sí,no,1.0,317,317,sí,mediante el voto favorable de la mayoría absoluta de los miembros de la junta parroquial rural
+CootadReformaAutoridades.lean,276,cootad,22,sí,no,1.0,317,317,sí,la vicepresidencia corresponderá a la o el vocal que le siga en el orden de votación obtenido en el respectivo proceso e
+CootadReformaAutoridades.lean,286,cootad,17,sí,no,1.0,317,317,sí,de persistir el empate se preferirá a quien haya obtenido una mayor votación en el proceso electoral
+CootadReformaAutoridades.lean,321,cootad,7,sí,no,1.0,327,327,sí,integrará obligatoriamente al menos una comisión permanente
+CootadReformaAutoridades.lean,326,cootad,13,sí,no,1.0,327,327,sí,serán designados para un período de dos 2 años pudiendo ser nuevamente designados
+CootadReformaAutoridades.lean,337,cootad,7,sí,no,1.0,33 39.1 50 52 52.1 57 58 60 62.1 70 71.1 87 88 90 92.1 316 317 327 333,333,sí,comprometa gravemente la prestación de servicios públicos
+CootadReformaAutoridades.lean,339,cootad,5,sí,no,1.0,33 39.1 50 52 52.1 57 58 60 62.1 70 71.1 87 88 90 92.1 316 317 327 333,333,sí,genere un perjuicio económico comprobado
+CootadReformaAutoridades.lean,354,cootad,36,sí,no,1.0,333,333,sí,incumplir injustificadamente por acción u omisión las obligaciones que le correspondan en el ámbito de sus competencias
+CootadReformaAutoridades.lean,357,cootad,51,sí,no,1.0,333,333,sí,esta causal se configurará únicamente cuando se acredite que la autoridad contando con las competencias y condiciones ju
+CootadReformaGestion.lean,35,cootad,16,sí,no,1.0,198.2,198.2,sí,se computará únicamente el gasto registrado en los siguientes grupos subgrupos e ítems del clasificador presupuestario
+CootadReformaGestion.lean,37,cootad,23,sí,no,1.0,198.2,198.2,sí,exclusivamente en los siguientes grupos y subgrupos cuando se encuentren directa y materialmente asociados a la ejecució
+CootadReformaGestion.lean,39,cootad,21,sí,no,1.0,198.2,198.2,sí,73 02 servicios generales a excepción de los ítems 73 02 05 73 02 21 73 02 48 73 02 49
+CootadReformaGestion.lean,60,cootad,34,sí,no,1.0,198.2,198.2,sí,siempre que dichos programas y proyectos se enmarquen en sus competencias constitucionales y legales estén contemplados
+CootadReformaGestion.lean,64,cootad,27,sí,no,1.0,198.2,198.2,sí,no podrán computar los gastos ordinarios de funcionamiento administrativo las remuneraciones del personal permanente ni
+CootadReformaGestion.lean,115,cootad,20,sí,no,1.0,219,219,sí,los recursos destinados a educación salud seguridad protección ambiental y otros de carácter social serán considerados c
+CootadReformaGestion.lean,129,cootad,32,sí,no,1.0,278.1,278.1,sí,que al menos el ochenta por ciento 80 de los servicios contratados y de la mano de obra empleada provenga de la respecti
+CootadReformaGestion.lean,163,cootad,34,sí,no,1.0,278.2,278.2,sí,únicamente cuando estos respondan a necesidades técnicas científicas tecnológicas o profesionales especializadas que no
+CootadReformaGestion.lean,166,cootad,23,sí,no,1.0,278.2,278.2,sí,no podrán contratarse consultorías para la ejecución de actividades administrativas ordinarias elaboración de informes r
+CootadReformaGestion.lean,170,cootad,8,sí,no,1.0,278.2,278.2,sí,cuando se trate de equipos o recursos tecnológicos
+CootadReformaGestion.lean,191,cootad,18,sí,no,1.0,363,363,sí,deberán implementar y mantener operativos directamente o mediante plataformas tecnológicas compartidas o consorciadas al
+CootadReformaGestion.lean,193,cootad,10,sí,no,1.0,363,363,sí,sin perjuicio de mantener activos los canales de atención presencial
+CootadReformaGestion.lean,200,cootad,23,sí,no,1.0,363,363,sí,ninguna entidad podrá exigir la presentación física de documentos o requisitos que hayan sido recibidos válidamente por
+CootadReformaGestion.lean,211,cootad,30,sí,no,1.0,363.1,363.1,sí,las solicitudes deberán resolverse y notificarse dentro del término máximo de treinta 30 días contado a partir de la fec
+CootadReformaGestion.lean,216,cootad,19,sí,no,1.0,363.1,363.1,sí,el incumplimiento de este término producirá los efectos jurídicos del silencio administrativo positivo establecidos en e
+CootadReformaGestion.lean,218,cootad,49,sí,no,1.0,363.1,363.1,sí,en ningún caso la aplicación del silencio administrativo positivo permitirá la ubicación de infraestructura en zonas dec
+CootadReformaGestion.lean,260,cootad,14,sí,no,1.0,445,445,sí,las personas arrendatarias que hayan cumplido estrictamente con las cláusulas de los respectivos contratos
+CootadReformaGestion.lean,262,cootad,19,sí,no,1.0,445,445,sí,acrediten una ocupación pacífica pública e ininterrumpida por un plazo mínimo de cinco 5 años previos a la solicitud
+CootadReformaGestion.lean,273,cootad,44,sí,no,1.0,6 445,445,sí,tampoco podrán beneficiarse de la venta directa las autoridades concejalas concejales o servidores públicos del respecti
+CootadReformaGestion.lean,283,cootad,54,sí,no,1.0,445,445,sí,se prohíbe de forma expresa la venta directa o adjudicación de inmuebles ubicados en zonas de riesgo no mitigable áreas
+CootadReformaGestion.lean,303,cootad,26,sí,no,1.0,498,498,sí,podrán establecer estímulos tributarios de hasta el cincuenta por ciento 50 del valor de los tributos de los que sean su
+CootadReformaGestion.lean,305,cootad,11,sí,no,1.0,498,498,sí,una evaluación previa de costo beneficio y de impacto fiscal favorable
+CootadReformaGestion.lean,306,cootad,10,sí,no,1.0,498,498,sí,por un plazo máximo de hasta diez 10 años improrrogables
+CootadReformaGestion.lean,311,cootad,12,sí,no,1.0,498,498,sí,total o parcialmente las metas de inversión plazos o condiciones de cobertura
+CootadReformaGestion.lean,312,cootad,25,sí,no,1.0,498,498,sí,exigirá la restitución inmediata del cien por ciento 100 de los valores exonerados o deducidos con los respectivos inter
+CootadReformaGestion.lean,320,cootad,18,sí,no,1.0,498,498,sí,mantengan las actividades señaladas o realicen incrementos de capital superiores al treinta por ciento 30 sobre el mismo
+CootadReformaGestion.lean,343,cootad,48,sí,no,1.0,569 592.1,569,sí,la determinación liquidación emisión y notificación de los títulos de crédito por concepto de contribución especial de m
+CootadReformaGestion.lean,347,cootad,29,sí,no,1.0,569 592.1,592.1,sí,dentro del plazo máximo de doce 12 meses contados desde la recepción definitiva de la obra o desde la terminación de los
+CootadReformaGestion.lean,360,cootad,22,sí,no,1.0,94 569 592.1,592.1,sí,sin que por sí solo produzca la caducidad de la facultad determinadora la cual se regirá por las disposiciones del códig
+CootadReformaGestion.lean,361,cootad,20,sí,no,1.0,94 569 592.1,569,sí,la facultad determinadora de la administración tributaria municipal se regirá por los plazos de caducidad previstos en e
+CootadReformaTerritorio.lean,30,cootad,35,sí,no,1.0,22,22,sí,a una población residente en el territorio del futuro cantón de al menos cincuenta mil 50 000 habitantes de los cuales a
+CootadReformaTerritorio.lean,33,cootad,10,sí,no,1.0,22,22,sí,no podrá ser inferior a diez mil 10 000 habitantes
+CootadReformaTerritorio.lean,34,cootad,10,sí,no,1.0,22,22,sí,una población residente mínima de veinte mil 20 000 habitantes
+CootadReformaTerritorio.lean,35,cootad,21,sí,no,1.0,22,22,sí,al menos doscientos 200 años de parroquialización y existencia documentada como unidad territorial con anterioridad al 1
+CootadReformaTerritorio.lean,47,cootad,18,sí,no,1.0,22,22,sí,que la parroquia o parroquias rurales que promueven el proceso tengan al menos diez 10 años de creación
+CootadReformaTerritorio.lean,95,cootad,31,sí,no,1.0,26,26,sí,a población residente no menor a diez mil 10 000 habitantes de los cuales por lo menos dos mil 2 000 deberán estar domic
+CootadReformaTerritorio.lean,97,cootad,25,sí,no,1.0,26,26,sí,el requisito de población para la creación de parroquias rurales será de dos mil 2 000 habitantes en el territorio de la
+CootadReformaTerritorio.lean,100,cootad,14,sí,no,1.0,26,26,sí,se podrán crear parroquias rurales con un mínimo de cinco mil 5 000 habitantes
+CootadReformaTerritorio.lean,101,cootad,14,sí,no,1.0,26,26,sí,el requisito de población residente será de al menos cinco mil 5 000 habitantes
+CootadReformaTerritorio.lean,111,cootad,36,sí,no,1.0,26,26,sí,cuando la iniciativa sea de la ciudadanía de la parroquia rural la solicitud deberá estar firmada por al menos el diez p
+CootadReformaTerritorio.lean,165,cootad,11,sí,no,1.0,42 55 129,129,sí,el sistema vial conformado por las troncales nacionales y su señalización
+CootadReformaTerritorio.lean,166,cootad,12,sí,no,1.0,42 55 129,129,sí,el sistema vial de ámbito regional en concordancia con las políticas nacionales
+CootadReformaTerritorio.lean,167,cootad,12,sí,no,1.0,42 55 129,42 129,sí,el sistema vial de ámbito provincial que no incluya las zonas urbanas
+CootadReformaTerritorio.lean,169,cootad,10,sí,no,1.0,42 55 129,129,sí,las facultades de planificar construir y mantener la vialidad urbana
+CootadReformaTerritorio.lean,172,cootad,26,sí,no,1.0,42 55 129,42,sí,planificar construir y mantener el sistema vial de ámbito provincial que no incluya las zonas urbanas en concordancia co
+CootadReformaTerritorio.lean,174,cootad,7,sí,no,1.0,42 55 129,55 129,sí,planificar construir y mantener la vialidad urbana
+CootadReformaTerritorio.lean,182,cootad,22,sí,no,1.0,129,129,sí,cuando la continuidad de una vía del sistema provincial requiera la intervención o mantenimiento de tramos que pertenezc
+CootadReformaTerritorio.lean,184,cootad,13,sí,no,1.0,129,129,sí,sin que ello altere la titularidad de sus respectivas competencias constitucionales y legales
 CootadSuelo.lean,22,cootad,21,sí,no,1.0,475,475,sí,el concejo podrá acordar la suspensión hasta por un año del otorgamiento de autorizaciones de fraccionamiento de terreno
 CootadSuelo.lean,27,cootad,33,sí,no,1.0,476,476,sí,la municipalidad podrá sancionar con una multa equivalente al avalúo del terreno a los responsables excepto cuando el co
 CootadSuelo.lean,36,cootad,35,sí,no,1.0,479,479,sí,en el término de sesenta días contados desde la entrega de tales documentos lo hará la municipalidad el costo más un rec
@@ -3425,57 +3523,57 @@ PresupuestoGAD.lean,343,cootad,26,sí,no,1.0,260,260,sí,los suplementos de cré
 PresupuestoGAD.lean,356,cootad,32,sí,no,1.0,263,263,sí,los ingresos que se recauden con posterioridad a esa fecha se acreditarán en el presupuesto vigente a la fecha en que se
 PresupuestoGAD.lean,363,cootad,14,sí,no,1.0,265,265,sí,procederá a la liquidación del presupuesto del ejercicio anterior hasta el 31 de enero
 PresupuestoGAD.lean,367,cootad,19,sí,no,1.0,265,265,sí,si las rentas efectivas fueren mayores que los gastos devengados se considerará superávit en el caso inverso habrá défic
-SesionesGAD.lean,39,cootad,47,sí,no,1.0,318,318,sí,los consejos regionales y los concejos metropolitanos y municipales sesionarán ordinariamente cada ocho días los consejo
-SesionesGAD.lean,59,cootad,24,sí,no,1.0,318 319,318,sí,la convocatoria del ejecutivo del respectivo gobierno autónomo descentralizado se realizará con al menos setenta y dos h
-SesionesGAD.lean,61,cootad,14,sí,no,1.0,318 319,319,sí,la sesión extraordinaria será convocada con al menos veinte y cuatro horas de anticipación
-SesionesGAD.lean,69,cootad,15,sí,no,1.0,318,318,sí,por uno de los miembros con voto conforme de la mayoría absoluta de los integrantes
-SesionesGAD.lean,76,cootad,21,sí,no,1.0,319,319,sí,por convocatoria del ejecutivo del respectivo gobierno autónomo descentralizado o a petición de al menos una tercera par
-SesionesGAD.lean,86,cootad,27,sí,no,1.0,320,320,sí,adoptar decisiones válidamente en cualquier clase de sesión con la presencia de la mayoría absoluta conformada por la mi
-SesionesGAD.lean,104,cootad,9,sí,no,1.0,321,321,sí,todo voto en blanco se acumulará a la mayoría
-SesionesGAD.lean,104,cootad,25,sí,no,1.0,321,321,sí,los ejecutivos de los gobiernos autónomos descentralizados tendrán voto en las decisiones de los respectivos órganos leg
-SesionesGAD.lean,132,cootad,18,sí,no,1.0,322,322,sí,aprobarán ordenanzas regionales provinciales metropolitanas y municipales respectivamente con el voto conforme de la may
-SesionesGAD.lean,134,cootad,16,sí,no,1.0,322,322,sí,el proyecto de ordenanza será sometido a dos debates para su aprobación realizados en días distintos
-SesionesGAD.lean,143,cootad,5,sí,no,1.0,322,322,sí,el plazo de ocho días
-SesionesGAD.lean,144,cootad,47,sí,no,1.0,322,322,sí,en el caso de insistencia se requerirá el voto favorable de las dos terceras partes de sus integrantes para su aprobació
-SesionesGAD.lean,176,cootad,16,sí,no,1.0,323,323,sí,serán aprobados por el órgano legislativo del gobierno autónomo por simple mayoría en un solo debate
-SesionesGAD.lean,177,cootad,13,sí,no,1.0,323,323,sí,en las juntas parroquiales rurales se requerirá de dos sesiones en días distintos
-SesionesGAD.lean,191,cootad,12,sí,no,1.0,325,325,sí,sus representantes que no serán más de dos por cada organización inscrita
-SesionesGAD.lean,195,cootad,13,sí,no,1.0,324,324,sí,la información será remitida dentro de los noventa días posteriores a su expedición
-SesionesGAD.lean,201,cootad,9,sí,no,1.0,334,334,sí,por inasistencia injustificada a tres sesiones consecutivas válidamente convocadas
-SesionesGAD.lean,206,cootad,25,sí,no,1.0,332 336,332,sí,en una sesión y con el voto conforme de las dos terceras partes de los integrantes del órgano legislativo podrán ser rem
-SesionesGAD.lean,208,cootad,50,sí,no,1.0,332 336,336,sí,la remoción se resolverá con el voto conforme de las dos terceras partes de sus integrantes para el cálculo de manera ob
-SesionesGAD.lean,227,cootad,6,sí,no,1.0,336,336,sí,dentro del término de dos días
-SesionesGAD.lean,228,cootad,8,sí,no,1.0,336,336,sí,la calificará en el término de cinco días
-SesionesGAD.lean,229,cootad,7,sí,no,1.0,336,336,sí,un término de prueba de diez días
-SesionesGAD.lean,229,cootad,6,sí,no,1.0,336,336,sí,dentro del término de cinco días
-SesionesGAD.lean,230,cootad,6,sí,no,1.0,336,336,sí,en el término de dos días
-SesionesGAD.lean,237,cootad,17,sí,no,1.0,336,336,sí,en el término de tres días de haber sido notificada con la resolución de remoción podrá solicitar
-SesionesGAD.lean,239,cootad,15,sí,no,1.0,336,336,sí,que emitirá su pronunciamiento en mérito de los autos en el término de diez días
-SesionesGAD.lean,246,cootad,13,sí,no,1.0,336,336,sí,de concurrir que falte más de un año para la terminación del período
-SesionesGAD.lean,248,cootad,7,sí,no,1.0,336,336,sí,dentro del plazo máximo de treinta días
-SesionesGAD.lean,258,cootad,23,sí,no,1.0,358,358,sí,en ningún caso la remuneración mensual será superior al cincuenta por ciento 50 de la remuneración del ejecutivo del res
-SesionesGAD.lean,260,cootad,22,sí,no,1.0,358,358,sí,en el caso de los vocales de los gobiernos parroquiales rurales este porcentaje no podrá ser superior al cuarenta por ci
-SesionesGAD.lean,272,cootad,20,sí,no,1.0,358,358,sí,en ningún caso la suma total mensual de estas dietas podrá exceder del cincuenta por ciento de su remuneración mensual
-SesionesGAD.lean,278,cootad,57,sí,no,1.0,358,358,sí,los y las viceprefectas no percibirán dietas sino una remuneración equivalente al ochenta por ciento 80 de la fijada par
-SesionesGAD.lean,292,cootad,24,sí,no,1.0,358,358,sí,el monto total de las dietas percibidas durante un mes no excederá del diez por ciento de la remuneración del prefecto o
-TransferenciasGAD.lean,28,cootad,28,sí,no,1.0,192,192,sí,los gobiernos autónomos descentralizados participarán del veintiuno por ciento 21 de ingresos permanentes y del diez por
-TransferenciasGAD.lean,43,cootad,27,sí,no,1.0,192 198.6 271,192,sí,caso contrario el cálculo para las transferencias a cada uno de ellos no excederá los porcentajes establecidos en el art
-TransferenciasGAD.lean,45,cootad,21,sí,no,1.0,192 198.6 271,198.6,sí,el ente rector de las finanzas públicas aplicará los porcentajes establecidos en el artículo 271 de la constitución de l
-TransferenciasGAD.lean,119,cootad,45,sí,no,1.0,192,192,sí,el monto total a transferir se distribuirá entre los gobiernos autónomos descentralizados en la siguiente proporción vei
-TransferenciasGAD.lean,185,cootad,33,sí,no,1.0,193,193,sí,la distribución de las transferencias a los gobiernos autónomos descentralizados tomará el 2010 como año base y repartir
-TransferenciasGAD.lean,188,cootad,20,sí,no,1.0,193,193,sí,el monto excedente del total del veintiuno por ciento 21 de ingresos permanentes y diez por ciento 10 de ingresos
-TransferenciasGAD.lean,213,cootad,24,sí,no,1.0,195,195,sí,la distribución de recursos por este criterio se realizará asignando el cincuenta por ciento 50 en partes iguales a todo
-TransferenciasGAD.lean,229,cootad,18,sí,no,1.0,197,197,sí,cada cuatro años después de la primera modificación efectuada a los dos años de vigencia de este código
-TransferenciasGAD.lean,247,cootad,12,sí,no,1.0,199,199,sí,se considerarán los promedios de los últimos tres años de información disponible
-TransferenciasGAD.lean,257,cootad,23,sí,no,1.0,198,198,sí,podrán financiar hasta el treinta por ciento 30 de gastos permanentes y un mínimo del setenta por ciento 70 de gastos no
-TransferenciasGAD.lean,265,cootad,37,sí,no,1.0,198,198,sí,cuya transferencia por ingresos permanentes y no permanentes sea inferior a quinientos setenta salarios básicos unificad
-TransferenciasGAD.lean,268,cootad,26,sí,no,1.0,198,198,sí,inferior a doscientos salarios básicos unificados del trabajador 200 sbu deberán destinar al menos el diez por ciento 10
-TransferenciasGAD.lean,302,cootad,20,sí,no,1.0,198.1,198.1,sí,para egresos no financieros se considerarán a todos los grupos de egresos del clasificador presupuestario a excepción de
-TransferenciasGAD.lean,312,cootad,29,sí,no,1.0,198.1,198.1,sí,deberán destinar al menos el setenta por ciento 70 del presupuesto institucional anual codificado de egresos no financie
-TransferenciasGAD.lean,333,cootad,18,sí,no,1.0,198.4,198.4,sí,deberá ser publicada en los portales institucionales hasta el día quince 15 del mes siguiente a cada trimestre
-TransferenciasGAD.lean,343,cootad,19,sí,no,1.0,198.5,198.5,sí,realizará el informe de seguimiento trimestral dentro de los sesenta 60 días siguientes a la terminación de cada trimest
-TransferenciasGAD.lean,353,cootad,31,sí,no,1.0,201,201,sí,el monto de las transferencias del gobierno central a los gobiernos autónomos descentralizados no será en ningún caso in
-TransferenciasGAD.lean,362,cootad,34,sí,no,1.0,204,204,sí,estas transferencias serán financiadas por lo menos con los mismos recursos que el gobierno central ha destinado históri
+SesionesGAD.lean,40,cootad,47,sí,no,1.0,318,318,sí,los consejos regionales y los concejos metropolitanos y municipales sesionarán ordinariamente cada ocho días los consejo
+SesionesGAD.lean,60,cootad,24,sí,no,1.0,318 319,318,sí,la convocatoria del ejecutivo del respectivo gobierno autónomo descentralizado se realizará con al menos setenta y dos h
+SesionesGAD.lean,62,cootad,14,sí,no,1.0,318 319,319,sí,la sesión extraordinaria será convocada con al menos veinte y cuatro horas de anticipación
+SesionesGAD.lean,70,cootad,15,sí,no,1.0,318,318,sí,por uno de los miembros con voto conforme de la mayoría absoluta de los integrantes
+SesionesGAD.lean,77,cootad,21,sí,no,1.0,319,319,sí,por convocatoria del ejecutivo del respectivo gobierno autónomo descentralizado o a petición de al menos una tercera par
+SesionesGAD.lean,87,cootad,27,sí,no,1.0,320,320,sí,adoptar decisiones válidamente en cualquier clase de sesión con la presencia de la mayoría absoluta conformada por la mi
+SesionesGAD.lean,105,cootad,9,sí,no,1.0,321,321,sí,todo voto en blanco se acumulará a la mayoría
+SesionesGAD.lean,105,cootad,25,sí,no,1.0,321,321,sí,los ejecutivos de los gobiernos autónomos descentralizados tendrán voto en las decisiones de los respectivos órganos leg
+SesionesGAD.lean,133,cootad,18,sí,no,1.0,322,322,sí,aprobarán ordenanzas regionales provinciales metropolitanas y municipales respectivamente con el voto conforme de la may
+SesionesGAD.lean,135,cootad,16,sí,no,1.0,322,322,sí,el proyecto de ordenanza será sometido a dos debates para su aprobación realizados en días distintos
+SesionesGAD.lean,144,cootad,5,sí,no,1.0,322,322,sí,el plazo de ocho días
+SesionesGAD.lean,145,cootad,47,sí,no,1.0,322,322,sí,en el caso de insistencia se requerirá el voto favorable de las dos terceras partes de sus integrantes para su aprobació
+SesionesGAD.lean,177,cootad,16,sí,no,1.0,323,323,sí,serán aprobados por el órgano legislativo del gobierno autónomo por simple mayoría en un solo debate
+SesionesGAD.lean,178,cootad,13,sí,no,1.0,323,323,sí,en las juntas parroquiales rurales se requerirá de dos sesiones en días distintos
+SesionesGAD.lean,192,cootad,12,sí,no,1.0,325,325,sí,sus representantes que no serán más de dos por cada organización inscrita
+SesionesGAD.lean,196,cootad,13,sí,no,1.0,324,324,sí,la información será remitida dentro de los noventa días posteriores a su expedición
+SesionesGAD.lean,202,cootad,9,sí,no,1.0,334,334,sí,por inasistencia injustificada a tres sesiones consecutivas válidamente convocadas
+SesionesGAD.lean,207,cootad,25,sí,no,1.0,332 336,332,sí,en una sesión y con el voto conforme de las dos terceras partes de los integrantes del órgano legislativo podrán ser rem
+SesionesGAD.lean,209,cootad,50,sí,no,1.0,332 336,336,sí,la remoción se resolverá con el voto conforme de las dos terceras partes de sus integrantes para el cálculo de manera ob
+SesionesGAD.lean,228,cootad,6,sí,no,1.0,336,336,sí,dentro del término de dos días
+SesionesGAD.lean,229,cootad,8,sí,no,1.0,336,336,sí,la calificará en el término de cinco días
+SesionesGAD.lean,230,cootad,7,sí,no,1.0,336,336,sí,un término de prueba de diez días
+SesionesGAD.lean,230,cootad,6,sí,no,1.0,336,336,sí,dentro del término de cinco días
+SesionesGAD.lean,231,cootad,6,sí,no,1.0,336,336,sí,en el término de dos días
+SesionesGAD.lean,238,cootad,17,sí,no,1.0,336,336,sí,en el término de tres días de haber sido notificada con la resolución de remoción podrá solicitar
+SesionesGAD.lean,240,cootad,15,sí,no,1.0,336,336,sí,que emitirá su pronunciamiento en mérito de los autos en el término de diez días
+SesionesGAD.lean,247,cootad,13,sí,no,1.0,336,336,sí,de concurrir que falte más de un año para la terminación del período
+SesionesGAD.lean,249,cootad,7,sí,no,1.0,336,336,sí,dentro del plazo máximo de treinta días
+SesionesGAD.lean,259,cootad,23,sí,no,1.0,358,358,sí,en ningún caso la remuneración mensual será superior al cincuenta por ciento 50 de la remuneración del ejecutivo del res
+SesionesGAD.lean,261,cootad,22,sí,no,1.0,358,358,sí,en el caso de los vocales de los gobiernos parroquiales rurales este porcentaje no podrá ser superior al cuarenta por ci
+SesionesGAD.lean,273,cootad,20,sí,no,1.0,358,358,sí,en ningún caso la suma total mensual de estas dietas podrá exceder del cincuenta por ciento de su remuneración mensual
+SesionesGAD.lean,279,cootad,57,sí,no,1.0,358,358,sí,los y las viceprefectas no percibirán dietas sino una remuneración equivalente al ochenta por ciento 80 de la fijada par
+SesionesGAD.lean,293,cootad,24,sí,no,1.0,358,358,sí,el monto total de las dietas percibidas durante un mes no excederá del diez por ciento de la remuneración del prefecto o
+TransferenciasGAD.lean,29,cootad,28,sí,no,1.0,192,192,sí,los gobiernos autónomos descentralizados participarán del veintiuno por ciento 21 de ingresos permanentes y del diez por
+TransferenciasGAD.lean,44,cootad,27,sí,no,1.0,192 198.6 271,192,sí,caso contrario el cálculo para las transferencias a cada uno de ellos no excederá los porcentajes establecidos en el art
+TransferenciasGAD.lean,46,cootad,21,sí,no,1.0,192 198.6 271,198.6,sí,el ente rector de las finanzas públicas aplicará los porcentajes establecidos en el artículo 271 de la constitución de l
+TransferenciasGAD.lean,120,cootad,45,sí,no,1.0,192,192,sí,el monto total a transferir se distribuirá entre los gobiernos autónomos descentralizados en la siguiente proporción vei
+TransferenciasGAD.lean,186,cootad,33,sí,no,1.0,193,193,sí,la distribución de las transferencias a los gobiernos autónomos descentralizados tomará el 2010 como año base y repartir
+TransferenciasGAD.lean,189,cootad,20,sí,no,1.0,193,193,sí,el monto excedente del total del veintiuno por ciento 21 de ingresos permanentes y diez por ciento 10 de ingresos
+TransferenciasGAD.lean,214,cootad,24,sí,no,1.0,195,195,sí,la distribución de recursos por este criterio se realizará asignando el cincuenta por ciento 50 en partes iguales a todo
+TransferenciasGAD.lean,230,cootad,18,sí,no,1.0,197,197,sí,cada cuatro años después de la primera modificación efectuada a los dos años de vigencia de este código
+TransferenciasGAD.lean,248,cootad,12,sí,no,1.0,199,199,sí,se considerarán los promedios de los últimos tres años de información disponible
+TransferenciasGAD.lean,258,cootad,23,sí,no,1.0,198,198,sí,podrán financiar hasta el treinta por ciento 30 de gastos permanentes y un mínimo del setenta por ciento 70 de gastos no
+TransferenciasGAD.lean,266,cootad,37,sí,no,1.0,198,198,sí,cuya transferencia por ingresos permanentes y no permanentes sea inferior a quinientos setenta salarios básicos unificad
+TransferenciasGAD.lean,269,cootad,26,sí,no,1.0,198,198,sí,inferior a doscientos salarios básicos unificados del trabajador 200 sbu deberán destinar al menos el diez por ciento 10
+TransferenciasGAD.lean,303,cootad,20,sí,no,1.0,198.1,198.1,sí,para egresos no financieros se considerarán a todos los grupos de egresos del clasificador presupuestario a excepción de
+TransferenciasGAD.lean,313,cootad,29,sí,no,1.0,198.1,198.1,sí,deberán destinar al menos el setenta por ciento 70 del presupuesto institucional anual codificado de egresos no financie
+TransferenciasGAD.lean,334,cootad,18,sí,no,1.0,198.4,198.4,sí,deberá ser publicada en los portales institucionales hasta el día quince 15 del mes siguiente a cada trimestre
+TransferenciasGAD.lean,344,cootad,19,sí,no,1.0,198.5,198.5,sí,realizará el informe de seguimiento trimestral dentro de los sesenta 60 días siguientes a la terminación de cada trimest
+TransferenciasGAD.lean,354,cootad,31,sí,no,1.0,201,201,sí,el monto de las transferencias del gobierno central a los gobiernos autónomos descentralizados no será en ningún caso in
+TransferenciasGAD.lean,363,cootad,34,sí,no,1.0,204,204,sí,estas transferencias serán financiadas por lo menos con los mismos recursos que el gobierno central ha destinado históri
 AmbitoYProhibiciones.lean,21,losep,35,sí,no,1.0,3,3,sí,no excederán los techos y pisos para cada puesto o grupo ocupacional establecidos por el ministerio del trabajo en ningú
 AmbitoYProhibiciones.lean,31,losep,22,sí,no,1.0,3,3,sí,cuya participación en el capital o patrimonio esté compuesto por más del cincuenta por ciento por aporte de las instituc
 AmbitoYProhibiciones.lean,48,losep,32,sí,no,1.0,21,21,sí,desempeñen funciones de recepción inversión control administración y custodia de recursos públicos tienen obligación de

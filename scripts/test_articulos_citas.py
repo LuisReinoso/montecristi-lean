@@ -10,7 +10,49 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from articulos_citas import cited_articles, split_labor_articles
+from articulos_citas import (
+    apply_reforms,
+    cited_articles,
+    read_reforms,
+    split_labor_articles,
+)
+
+REFORMA = """# Encabezado
+== 1 | reforma | R.O. 1, art. 1, p. 1
+- quita: en seis | meses.
+en ciento veinte días.
+
+== 2 | sustituye | R.O. 1, art. 2, p. 1
+texto nuevo del artículo dos
+
+== 2.1 | agrega | R.O. 1, art. 3, p. 2
+artículo agregado
+"""
+
+
+class ReformTests(unittest.TestCase):
+    def leer(self, text: str) -> list[dict]:
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "norma.txt"
+            path.write_text(text, encoding="utf-8")
+            return read_reforms(path)
+
+    def test_lo_nuevo_reemplaza_a_lo_anterior(self):
+        articles = {"1": "se devuelve en seis meses y con interés", "2": "texto viejo"}
+        current = "art 1 " + articles["1"] + " art 2 " + articles["2"]
+        current, articles = apply_reforms(current, articles, self.leer(REFORMA))
+        self.assertNotIn("seis meses", current)
+        self.assertNotIn("texto viejo", current)
+        self.assertIn("y con interés", articles["1"])
+        self.assertIn("ciento veinte días", articles["1"])
+        self.assertEqual(articles["2"], "texto nuevo del artículo dos")
+        self.assertEqual(articles["2.1"], "artículo agregado")
+
+    def test_avisa_si_el_consolidado_ya_cambio(self):
+        with self.assertRaises(ValueError):
+            apply_reforms("", {"1": "en ciento veinte días"}, self.leer(REFORMA))
+        with self.assertRaises(ValueError):
+            apply_reforms("", {"2.1": "ya está"}, self.leer(REFORMA)[2:])
 
 
 class ArticleTests(unittest.TestCase):

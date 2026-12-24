@@ -15,8 +15,9 @@ miembros de los órganos legislativos.
 El quórum del Art. 320 es la `mayoriaAbsoluta` de
 `Asamblea.lean`, y el voto dirimente del Art. 321 es el de los Arts. 252 y 253
 de la Constitución (`resuelveConDirimente` en `Territorio.lean`): aquí se
-prueban las dos igualdades. Los Arts. 316 y 317 (clases de sesiones y sesión
-inaugural) los reformó la ley del 9-XII-2026 y no se formalizan.
+prueban las dos igualdades. Los Arts. 316 y 317 (publicidad de las sesiones y
+sesión inaugural), que reformó la ley del 9-XII-2026, están en
+`CootadReformaAutoridades.lean`.
 -/
 
 namespace LeyesEcuador.COOTAD

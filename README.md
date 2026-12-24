@@ -113,11 +113,11 @@ LeyesEcuador/
 │   └── Trabajo.lean                Arts. 33, 46.2, 326.2, 326.3, 327, 328, 332
 ├── COGEP/                          COGEP: 10 módulos
 ├── COIP/                           COIP: 41 módulos
-├── COOTAD/                         COOTAD: 13 módulos
+├── COOTAD/                         COOTAD: 16 módulos
 ├── CodigoCivil/                    Código Civil: 52 módulos
 ├── CodigoDemocracia/               Código de la Democracia: 12 módulos
 ├── CodigoMonetario/                Código Monetario: 22 módulos
-├── CodigoTributario/               Código Tributario: 16 módulos
+├── CodigoTributario/               Código Tributario: 17 módulos
 ├── Coplafip/                       COPLAFIP: 14 módulos
 ├── DefensaConsumidor/              Defensa del Consumidor: 8 módulos
 ├── Discapacidades/                 Personas con Discapacidad: 6 módulos
@@ -175,6 +175,7 @@ data/
 ├── registro-oficial.csv            lo que se bajó, con su URL
 ├── derogaciones.csv                normas derogadas y su R.O. (a mano)
 ├── reformas-constitucion.csv       cada instrucción de reforma, con sus anclas
+├── reformas/                       reformas posteriores al consolidado, transcritas del R.O.
 ├── texto/                          texto extraído de cada edición
 ├── remisiones/, fallas/            resultados de los chequeos
 └── raw/                            PDF (fuera de git)
@@ -225,8 +226,8 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | COIP | 821 | 603 | 208 | 10 | 0 | 1.253 |
 | Código Monetario | 578 | 292 | 256 | 30 | 0 | 640 |
 | COPLAFIP | 234 | 133 | 96 | 5 | 0 | 308 |
-| COOTAD | 632 | 162 | 348 | 93 | 29 | 295 |
-| Código Tributario | 409 | 138 | 151 | 114 | 6 | 211 |
+| COOTAD | 649 | 196 | 360 | 93 | 0 | 380 |
+| Código Tributario | 412 | 147 | 151 | 114 | 0 | 224 |
 | Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 342 |
 | Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 105 |
 | LOGJCC | 202 | 95 | 107 | 0 | 0 | 194 |
@@ -236,8 +237,8 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | LRTI | 229 | 95 | 107 | 27 | 0 | 268 |
 | Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 244 |
 
-Suman 7.893 artículos: 3.341 formalizados, 4.102 sin regla, 415 derogados y 35
-pendientes, con 6.403 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 7.913 artículos: 3.384 formalizados, 4.114 sin regla, 415 derogados y 0
+pendientes, con 6.501 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 
@@ -259,6 +260,9 @@ pendientes, con 6.403 citas. Del Código Monetario y Financiero solo se cubre el
 - Las citas se compararon con el Registro Oficial y con el texto vigente de
   Lexis (ver `docs/chequeos.md`). Ecuador no publica un texto consolidado
   oficial, así que el texto vigente viene de una copia privada.
+- Lo que cambiaron las reformas de octubre y diciembre de 2026 al Código Tributario y al COOTAD
+  todavía no está en un consolidado. Esas citas se comparan con una transcripción del Registro
+  Oficial hecha para el proyecto (`data/reformas/`).
 - Solo se formalizan reglas que se pueden calcular. Los principios generales
   (Art. 1, Art. 33) quedan citados.
 

@@ -16,7 +16,8 @@ sanción del Art. 198.6 tampoco baja de él.
 El dinero va en centavos y los porcentajes se redondean hacia abajo (I-01),
 salvo donde se dice otra cosa. El inciso primero del Art. 192 y los Arts. 198.1
 a 198.6 son los que dejó la ley del R.O.-6S. 229 (23-II-2026). El Art. 198.2
-(gasto computable) lo cambió la reforma del 9-XII-2026 y no se formaliza aquí.
+(gasto computable), que cambió la reforma del 9-XII-2026, está en
+`CootadReformaGestion.lean`.
 -/
 
 namespace LeyesEcuador.COOTAD

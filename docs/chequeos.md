@@ -18,8 +18,8 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 7.685 citas: 502 de la Constitución, 780 del Código
-del Trabajo y 6.403 de las otras 15 leyes (el detalle por ley está en la
+El informe contiene 7.783 citas: 502 de la Constitución, 780 del Código
+del Trabajo y 6.501 de las otras 15 leyes (el detalle por ley está en la
 cobertura del README). Los controles de ambas normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
@@ -32,6 +32,19 @@ nombra su comentario (o, si el comentario no nombra ninguno, alguno de los
 que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
+
+Dos leyes tienen reformas posteriores a su consolidado, publicadas como imagen: el
+COOTAD (R.O.-3S. 425, 9-XII-2026) y el Código Tributario (R.O.-9S. 392, 19-X-2026). Los
+artículos que se citan están transcritos en `data/reformas/<norma>.txt`, con su página. El
+script quita del consolidado lo que dejó de regir y pone lo nuevo; si no encuentra el tramo
+que debe quitar, o si el consolidado ya trae el artículo nuevo, se detiene. Esas citas se
+apoyan en una transcripción revisada contra la imagen, no en un consolidado (ver
+`docs/fuentes.md`).
+
+El 24 de diciembre de 2026 se volvieron a bajar los consolidados de las 17 normas y se
+compararon todas las citas: 7.783 de 7.783 en el texto vigente y en su artículo. La columna
+`en_original` del Código del Trabajo, el COIP y el COGEP viene de la corrida anterior, porque
+su texto original no estaba en ese entorno.
 
 Las citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó

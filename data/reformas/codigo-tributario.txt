@@ -1,0 +1,85 @@
+# Ley Orgánica Reformatoria al Código Tributario
+# R.O.-9S. 392, 19-X-2026, publicada en el Registro Oficial como imagen.
+# Transcripción de los artículos que el proyecto cita: lectura con OCR (Tesseract, 300 ppp)
+# revisada a mano contra las páginas. Las páginas son las del PDF. El texto es del Registro
+# Oficial. Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+# El Art. 22 no es de esa ley: es el texto que volvió a regir por la sentencia 52-25-IN/25,
+# copiado de la nota del consolidado de Lexis.
+
+== 22 | reforma | R.O. E.C. 96, 3-X-2025 (sentencia 52-25-IN/25); texto del R.O.-S. 309, 21-VIII-2018
+- quita: Los créditos contra el sujeto activo, por el pago de tributos en exceso o indebidamente, generarán el interés equivalente al 50% | mientras dure esta suspensión.
+Los créditos contra el sujeto activo, por el pago de tributos en exceso o indebidamente, generarán
+el interés equivalente a la tasa activa referencial para noventa días establecida por el Banco
+Central del Ecuador, señalado en el artículo anterior desde la fecha en que se presentó la
+respectiva solicitud de devolución del pago en exceso o del reclamo por pago indebido.
+
+== 123 | reforma | R.O.-9S. 392, catorce, p. 10
+- quita: Si el contribuyente no recibe la devolución | para el caso de pago indebido.
+Si el contribuyente no recibe la devolución dentro del plazo máximo de ciento veinte (120) días de
+presentada la solicitud, o si considera que lo recibido no es la cantidad correcta, tendrá derecho a
+presentar un reclamo dentro de los veinte (20) días hábiles a partir del día siguiente al de la
+notificación del acto que niega en todo o en parte la devolución; asimismo, el contribuyente podrá
+presentar las acciones judiciales correspondientes conforme a lo previsto en el Código Orgánico
+General de Procesos.
+
+== innumerado-tras-143-1 | agrega | R.O.-9S. 392, dieciocho, pp. 13 y 14
+Admisibilidad. - El escrito de petición del Recurso de Revisión interpuesto de oficio o a petición
+de parte contendrá:
+1. Los requisitos exigidos en el artículo 119 de este Código. Cuando el recurso de revisión sea de
+oficio, contendrá los requisitos de este artículo, en lo que corresponda; y,
+2. La determinación de las causales en que se funda y el anuncio probatorio, cuando corresponda. Si
+el escrito fuere oscuro o no reuniere los requisitos establecidos en el presente artículo, la
+autoridad administrativa competente dispondrá que se lo aclare o complete en el plazo de diez (10)
+días; y de no hacerlo se tendrá por no presentado y se ordenará su archivo.
+Cuando se evidencie que sobre el acto administrativo que se ha presentado un recurso de revisión
+previo, se ha iniciado una acción contencioso tributaria, quedará insubsistente el recurso de
+revisión que sobre el mismo asunto se ha propuesto en la vía administrativa.
+
+== 145 | sustituye | R.O.-9S. 392, diecinueve, p. 14
+Improcedencia del recurso. - No procede el recurso de revisión en los siguientes casos:
+1. Cuando el fondo del asunto controvertido hubiere sido resuelto en sede judicial;
+2. Cuando desde la fecha en que se notificó el acto o resolución hubiere transcurrido más de un (1)
+año en los casos de los numerales 1, 2, 3 y 4 del artículo 143;
+3. Cuando en los casos de los numerales 5 y 6 del mismo artículo hubieren transcurrido treinta (30)
+días desde que se ejecutorió la respectiva sentencia y siempre que hasta entonces no hubieren
+transcurrido cinco (5) años desde la notificación de la resolución o del acto de que se trate;
+4. Cuando el asunto controvertido hubiere sido resuelto mediante resolución expedida por la máxima
+autoridad de la Administración Tributaria respectiva; y,
+5. Cuando no se configure ninguna de las causales previstas en el artículo 143 de este Código.
+
+== 147 | sustituye | R.O.-9S. 392, veintiuno, p. 14
+Plazo y contenido de la resolución. - La autoridad administrativa correspondiente deberá emitir
+resolución motivada dentro del plazo de ciento ochenta (180) días, contados desde la presentación
+del recurso de revisión.
+El silencio administrativo no excluirá el deber de la administración de dictar resolución expresa
+conforme al artículo 134 del Código Tributario.
+
+== innumerado-tras-147-1 | agrega | R.O.-9S. 392, veintidós, p. 15
+Negación tácita. - Si en el plazo previsto en el artículo anterior la autoridad tributaria
+correspondiente no emitiere y notificare la respectiva resolución motivada, se entenderá ratificado
+el acto administrativo objeto del recurso de revisión.
+
+== innumerado-tras-305-1 | agrega | R.O.-9S. 392, veintiséis, p. 16
+En los casos en los que, en el ejercicio de la facultad determinadora, la Administración Tributaria
+establezca o reconozca valores indebidamente pagados por parte del contribuyente, se entenderá que
+se ha interrumpido la prescripción.
+Asimismo, cuando al resolver una impugnación o recurso en sede administrativa contra un acto de
+determinación, se desprendan valores a favor del contribuyente relativos a las diferencias
+determinadas, deberá ordenarse la devolución en el mismo acto que atiende el reclamo o recurso,
+siempre que entre la fecha del pago y la de la presentación de la acción o recurso no hubiesen
+transcurrido más de tres (3) años.
+
+== 349 | reforma | R.O.-9S. 392, veintiocho, p. 16
+- quita: Sanciones por Contravenciones.- A las contravenciones | establezcan en las respectivas normas.
+Sanciones por contravenciones. - A las contravenciones establecidas en este Código y en las demás
+leyes tributarias se aplicará como pena pecuniaria una multa que no sea inferior al seis por ciento
+(6%) de una remuneración básica unificada del trabajador en general ni exceda de tres remuneraciones
+básicas unificadas del trabajador en general, sin perjuicio de las demás sanciones que, para cada
+infracción, se establezcan en las respectivas normas.
+
+== innumerado-tras-351-1 | reforma | R.O.-9S. 392, veintinueve, pp. 16 y 17
+- quita: Sanciones por Faltas Reglamentarias.- Las faltas | establezcan en las respectivas normas.
+Sanciones por faltas reglamentarias. - Las faltas reglamentarias serán sancionadas con una multa que
+no sea inferior al seis por ciento (6%) de una remuneración básica unificada del trabajador en
+general ni exceda de dos remuneraciones básicas unificadas del trabajador en general, sin perjuicio
+de las demás sanciones que, para cada infracción, se establezcan en las respectivas normas.

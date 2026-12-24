@@ -11,9 +11,8 @@ Cuándo un segundo de a bordo subroga al ejecutivo, cuántos días de licencia
 puede conceder el órgano legislativo, con qué votos se remueve a una
 autoridad, cuántos presidentes de juntas parroquiales integran el consejo
 provincial y con qué votación se adopta una circunscripción territorial
-indígena. Los Arts. 39, 62, 71 y 92 tienen artículos agregados por la ley del
-9-XII-2026 (R.O.-3S. 425), que no está en la copia de Lexis; aquí se formaliza
-solo el texto de esa copia.
+indígena. El límite de noventa días de ausencia, que agregó la ley del
+9-XII-2026 (R.O.-3S. 425), está en `CootadReformaAutoridades.lean`.
 -/
 
 namespace LeyesEcuador.COOTAD

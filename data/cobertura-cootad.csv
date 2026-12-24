@@ -20,27 +20,32 @@ articulo,estado,archivo,nota
 19,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 20,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 21,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-22,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+22,formalizado,LeyesEcuador/COOTAD/CootadReformaTerritorio.lean,"población, cabecera y excepciones para crear un cantón (I-735)"
 23,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 24,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 25,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-26,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+26,formalizado,LeyesEcuador/COOTAD/CootadReformaTerritorio.lean,"población, cabecera y firmas para crear una parroquia rural (I-736)"
 27,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 28,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 29,sin_regla,,nombra las tres funciones de cada GAD
+innumerado-tras-29-1,sin_regla,,gobernanza territorial de la seguridad
+innumerado-tras-29-2,sin_regla,,diagnóstico territorial de seguridad
+innumerado-tras-29-3,sin_regla,,plan de seguridad y convivencia
+innumerado-tras-29-4,sin_regla,,"informe anual al órgano legislativo, sin plazo ni consecuencia"
 30,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 31,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 32,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-33,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+33,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,voto dirimente del gobernador regional
 34,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 35,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 36,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 37,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 38,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 39,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+39.1,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,"noventa días continuos de ausencia (I-737, I-738)"
 40,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-41,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-42,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+41,sin_regla,,"funciones del GAD provincial; sin cifra, plazo ni mayoría que calcular"
+42,formalizado,LeyesEcuador/COOTAD/CootadReformaTerritorio.lean,vías provinciales fuera de la zona urbana
 43,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 44,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 45,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
@@ -48,28 +53,33 @@ articulo,estado,archivo,nota
 47,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 48,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 49,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-50,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+50,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,voto dirimente y contratos que el consejo autoriza
 51,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-52,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+52,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,subrogación tras tres días; nulidad si vota sobre su propio acto
+52.1,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,"noventa días continuos de ausencia (I-737, I-738)"
 53,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-54,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-55,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+54,sin_regla,,"funciones del GAD municipal; sin cifra, plazo ni mayoría que calcular"
+55,formalizado,LeyesEcuador/COOTAD/CootadReformaTerritorio.lean,vialidad urbana
+55.1,sin_regla,,telecomunicaciones; remite a la normativa nacional
 56,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-57,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-58,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+57,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,"remoción con dos tercios, licencias y creación de parroquias"
+58,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,jornada de cuarenta horas
 59,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-60,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+60,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,voto dirimente y contratos que el concejo autoriza
 61,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 62,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+62.1,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,"noventa días continuos de ausencia (I-737, I-738)"
 63,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-64,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+64,sin_regla,,"funciones del GAD parroquial; sin cifra, plazo ni mayoría que calcular"
+64.1,sin_regla,,Comité de Seguridad Ciudadana Parroquial; sin plazo ni mayoría
 65,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 66,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 67,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 68,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 69,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-70,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+70,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,voto dirimente y contratos que la junta autoriza
 71,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+71.1,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,"noventa días continuos de ausencia (I-737, I-738)"
 72,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 73,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 74,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
@@ -82,15 +92,16 @@ articulo,estado,archivo,nota
 81,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
 82,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 83,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-84,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+84,sin_regla,,"funciones del GAD metropolitano; sin cifra, plazo ni mayoría que calcular"
 85,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 86,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-87,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-88,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+87,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,remoción con dos tercios y licencias
+88,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,jornada de cuarenta horas
 89,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-90,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+90,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,voto dirimente y contratos que el concejo autoriza
 91,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 92,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
+92.1,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,"noventa días continuos de ausencia (I-737, I-738)"
 93,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 94,formalizado,LeyesEcuador/COOTAD/CootadAutoridades.lean,
 95,formalizado,LeyesEcuador/COOTAD/CreacionCircunscripciones.lean,
@@ -110,6 +121,7 @@ articulo,estado,archivo,nota
 109,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 110,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 111,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+111.1,sin_regla,,"coordinación en telecomunicaciones; sin cifra, plazo ni mayoría que calcular"
 112,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 113,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 114,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -127,7 +139,7 @@ articulo,estado,archivo,nota
 126,sin_regla,,"permite la gestión concurrente de competencias exclusivas mediante convenio, sin cifra ni plazo"
 127,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 128,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-129,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+129,formalizado,LeyesEcuador/COOTAD/CootadReformaTerritorio.lean,quién se encarga de cada clase de vía
 130,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 131,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 132,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -199,7 +211,7 @@ articulo,estado,archivo,nota
 197,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,revisión cada cuatro años (I-705)
 198,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,"30 % y 70 %; topes de las juntas parroquiales (I-706, I-707)"
 198.1,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,regla del 70 % de egresos no financieros
-198.2,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+198.2,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,gasto computable y programas de seguridad
 198.3,sin_regla,,verificación de la regla en el anexo presupuestario; sin cifra propia
 198.4,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,publicación hasta el día 15 (I-708)
 198.5,formalizado,LeyesEcuador/COOTAD/TransferenciasGAD.lean,seguimiento en 60 días (I-708)
@@ -224,7 +236,7 @@ articulo,estado,archivo,nota
 216,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"ejercicio del 1 de enero al 31 de diciembre, sin prórroga"
 217,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 218,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
-219,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+219,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,inversión social
 220,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 221,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 222,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
@@ -281,10 +293,13 @@ articulo,estado,archivo,nota
 272,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 273,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 274,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+274.1,sin_regla,,"informe semestral, sin consecuencia"
 275,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 276,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 277,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 278,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
+278.1,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,80 % de contratación y empleo local (I-739)
+278.2,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,cuándo se puede contratar una consultoría
 279,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 280,sin_regla,,"permite convenios de cogestión de obras y lista su contenido, sin cifra ni plazo"
 281,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -322,8 +337,8 @@ articulo,estado,archivo,nota
 313,formalizado,LeyesEcuador/COOTAD/CootadGestionTesoreria.lean,
 314,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 315,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-316,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
-317,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+316,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,sesiones públicas y transmitidas; 72 horas fuera de la sede
+317,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,vicepresidencia parroquial de otro género
 318,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"frecuencia de sesiones, 72 horas, orden del día (I-714)"
 319,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"extraordinaria: un tercio de los miembros, 24 horas"
 320,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"quórum: mitad más uno, igual a la mayoría absoluta"
@@ -333,13 +348,13 @@ articulo,estado,archivo,nota
 324,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,remisión en noventa días
 325,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,hasta dos representantes por organización
 326,sin_regla,,procedimiento sin cifra ni plazo propio
-327,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+327,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,al menos una comisión permanente; períodos de dos años
 328,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,diez por ciento del presupuesto a grupos de atención prioritaria (I-719)
 329,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
 330,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
 331,sin_regla,,lista de prohibiciones o incompatibilidades sin cifra
 332,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,remoción con dos tercios
-333,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+333,formalizado,LeyesEcuador/COOTAD/CootadReformaAutoridades.lean,causal por obras paralizadas
 334,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,inasistencia a tres sesiones seguidas
 335,sin_regla,,procedimiento sin cifra ni plazo propio
 336,formalizado,LeyesEcuador/COOTAD/SesionesGAD.lean,"términos, dos tercios con el ejecutivo, consulta al TCE, nueva elección (I-717)"
@@ -370,7 +385,8 @@ articulo,estado,archivo,nota
 361,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 361.1,sin_regla,,define el gobierno para resultados; la certificación la dan los entes asociativos con su propia metodología
 362,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
-363,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+363,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,cinco servicios electrónicos mínimos
+363.1,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,treinta días de término y silencio positivo
 364,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
 365,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
 366,derogado,,"derogado por la Disposición Derogatoria Séptima del COA (R.O.-S. 31, 7-VII-2017)"
@@ -453,7 +469,7 @@ articulo,estado,archivo,nota
 442,sin_regla,,"la venta de muebles exige un certificado de la unidad responsable, sin cifra ni plazo"
 443,formalizado,LeyesEcuador/COOTAD/CootadBienes.lean,
 444,sin_regla,,excluye de la subasta los artículos hechos para la venta; el precio se fija con criterios técnicos
-445,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+445,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,venta directa y compradores inhábiles
 446,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 447,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 448,derogado,,"derogado por el artículo 16 de la ley del R.O.-S. 966, 20-III-2017"
@@ -509,7 +525,7 @@ articulo,estado,archivo,nota
 495,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,valor = suelo por superficie más edificaciones
 496,formalizado,LeyesEcuador/COOTAD/PredialMunicipal.lean,actualización cada bienio
 497,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
-498,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+498,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,estímulos de hasta 50 % y diez años
 499,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
 500,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
 501,sin_regla,,"sujetos, valoración o procedimiento sin cifra que calcular"
@@ -601,7 +617,7 @@ articulo,estado,archivo,nota
 566,sin_regla,,"la tasa debe guardar relación con el costo de producción, sin un tope numérico; el monto lo fija la ordenanza"
 567,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 568,sin_regla,,"lista de servicios con tasa, sin cifra"
-569,pendiente,,"reformado por la ley del R.O.-3S. 425 (9-XII-2026), que no está en la copia de Lexis"
+569,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,doce meses para determinar la contribución
 570,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 571,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 572,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
@@ -625,6 +641,7 @@ articulo,estado,archivo,nota
 590,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
 591,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 592,sin_regla,,remite a la ordenanza
+592.1,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,doce meses; el retraso no caduca la facultad
 593,formalizado,LeyesEcuador/COOTAD/ContribucionMejoras.lean,
 594,formalizado,LeyesEcuador/COOTAD/CootadSuelo.lean,
 595,sin_regla,,"sin cifra, plazo ni mayoría que calcular"

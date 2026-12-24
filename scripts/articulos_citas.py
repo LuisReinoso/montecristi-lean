@@ -76,6 +76,62 @@ def to_words(text: str) -> str:
     return " ".join(re.findall(r"[0-9a-záéíóúñü]+", text))
 
 
+def read_reforms(path: Path) -> list[dict]:
+    """Lee data/reformas/<norma>.txt: artículos de una reforma que el consolidado
+    todavía no recoge. Cada bloque empieza con "== id | operación | fuente" y la
+    operación es sustituye, agrega o reforma. En una reforma parcial, cada línea
+    "- quita: inicio | fin" marca el tramo del consolidado que dejó de regir."""
+    blocks = re.split(r"^== ", path.read_text(encoding="utf-8"), flags=re.MULTILINE)
+    reforms = []
+    for block in blocks[1:]:
+        heading, _, body = block.partition("\n")
+        article, operation, source = (part.strip() for part in heading.split(" | "))
+        removed = re.findall(r"^- quita: (.+) \| (.+)$", body, flags=re.MULTILINE)
+        text = re.sub(r"^- quita: .*\n", "", body, flags=re.MULTILINE)
+        reforms.append(
+            {
+                "articulo": article,
+                "operacion": operation,
+                "fuente": source,
+                "quita": [(to_words(start), to_words(end)) for start, end in removed],
+                "texto": to_words(text),
+            }
+        )
+    return reforms
+
+
+def apply_reforms(
+    current: str, articles: dict[str, str], reforms: list[dict]
+) -> tuple[str, dict[str, str]]:
+    """Pone las reformas sobre el consolidado, en palabras: quita lo que dejó de
+    regir y agrega lo nuevo, tanto en el texto corrido como en cada artículo. El
+    separador evita que una cita cruce del texto viejo al nuevo."""
+    articles = dict(articles)
+    for reform in reforms:
+        key = reform["articulo"]
+        old = articles.get(key, "").strip()
+        if reform["operacion"] == "agrega":
+            if old:
+                raise ValueError(f"Art. {key}: el consolidado ya lo trae")
+        elif not old:
+            raise ValueError(f"Art. {key}: no está en el consolidado")
+        cuts = [old] if reform["operacion"] == "sustituye" else []
+        for start, end in reform["quita"]:
+            begin = old.find(start)
+            finish = old.find(end, begin)
+            if begin < 0 or finish < 0:
+                raise ValueError(f"Art. {key}: no se encontró el tramo {start!r}")
+            cuts.append(old[begin : finish + len(end)])
+        for cut in cuts:
+            if cut not in current:
+                raise ValueError(f"Art. {key}: el tramo no está en el texto corrido")
+            current = current.replace(cut, "|", 1)
+            old = old.replace(cut, "|", 1)
+        current = f"{current} | {reform['texto']}"
+        articles[key] = f"{old} | {reform['texto']}".strip(" |")
+    return current, articles
+
+
 def collect_quotes(source: str):
     """Extrae las citas de un módulo sin depender de los PDF del proyecto."""
     header = re.search(r"/-!.*?-/", source, flags=re.DOTALL)

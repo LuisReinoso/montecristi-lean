@@ -321,20 +321,18 @@ probada (404). No hay otra copia oficial consolidada más reciente que la de la 
 Notas sobre el texto:
 
 - **Ley Orgánica Reformatoria del COOTAD (R.O.-3S. 425, 9-XII-2026).** Es posterior a la copia de
-  Lexis y no está en ella. La edición del Registro Oficial viene escaneada; se leyó con OCR para
-  saber qué artículos cambia. Sustituye los Arts. 22, 26, 52, 58, 64, 88, 363, 445, 498 y 569;
-  cambia partes de los Arts. 33, 41, 42, 50, 54, 55, 57, 60, 70, 84, 87, 90, 129, 198.2, 219, 316,
-  317, 327 y 333; y agrega artículos después de los Arts. 29, 39, 52, 55, 62, 64, 71, 92, 111,
-  274, 278, 278.1, 363 y 592. Esos artículos quedan `pendiente` en el ledger y no se formalizan
-  hasta tener un texto consolidado que los incluya. Los artículos nuevos no tienen fila.
-  El 14-XII-2026 se buscó una fuente con capa de texto para confirmar la lectura. Lexis republica
-  la edición (<https://strapi.lexis.com.ec/uploads/Registro_Oficial_Ano_ll_Tercer_Suplemento_No_425_del_09_de_diciembre_de_2026_LEXIS_ECUADOR_pdf_100df25307.pdf>),
-  pero es el mismo escaneo: solo el oficio de la Secretaría General tiene texto. El oficio confirma
-  la fecha y el trámite (allanamiento a la objeción parcial sobre los artículos 5, 11, 19 y 23 del
-  proyecto). El Registro Oficial, la Corte Constitucional y la Asamblea no publican el texto con capa
-  de texto, y no hay todavía una copia consolidada posterior. La reforma sigue sin confirmar y sus
-  artículos siguen `pendiente`. El 24-XII-2026 una búsqueda en la web tampoco encontró un
-  consolidado que la incluya.
+  Lexis. Sustituye los Arts. 22, 26, 52, 58, 64, 88, 363, 445, 498 y 569; cambia partes de los
+  Arts. 33, 41, 42, 50, 54, 55, 57, 60, 70, 84, 87, 90, 129, 198.2, 219, 316, 317, 327 y 333; y
+  agrega artículos después de los Arts. 29, 39, 52, 55, 62, 64, 71, 92, 111, 274, 278, 278.1, 363 y
+  592. La edición se publicó como imagen y no hay un consolidado que la recoja (búsqueda del
+  24-XII-2026). Lexis republica el mismo escaneo
+  (<https://strapi.lexis.com.ec/uploads/Registro_Oficial_Ano_ll_Tercer_Suplemento_No_425_del_09_de_diciembre_de_2026_LEXIS_ECUADOR_pdf_100df25307.pdf>).
+- **Transcripción de la reforma.** Desde el 24-XII-2026 los artículos que el proyecto cita están
+  transcritos en `data/reformas/cootad.txt`: lectura con OCR (Tesseract, 300 ppp) revisada contra la
+  imagen de cada página. El comparador pone ese texto sobre el de Lexis y quita lo que dejó de
+  regir, así que una cita del texto anterior falla. Las citas de esos artículos se apoyan en la
+  transcripción, no en un consolidado; cuando salga uno hay que compararlas con él y borrar el
+  archivo. Los artículos nuevos tienen fila en el ledger.
 - **Arts. 364 a 413.** Los derogó la Disposición Derogatoria Séptima del Código Orgánico
   Administrativo (R.O.-S. 31, 7-VII-2017) y Lexis no deja sus encabezados.
   `scripts/comparar_citas.py` acepta un salto de numeración de hasta 51 artículos en esta ley.
@@ -492,22 +490,26 @@ Confirmación de la reforma de 2026 (14 a 19-XII-2026):
   palabra por palabra con el OCR, salvo "deforma" por "de forma", que es un error del consolidado.
   Esto respalda la calidad del OCR, pero no confirma el articulado del Código Tributario, que el
   consolidado de la LRTI no trae.
-- Ninguna cita de los módulos Lean viene del OCR: todas están en el consolidado de Lexis de 2025.
-  No hubo errores de OCR que corregir.
 - Los Arts. 11, 132 y 214 se formalizan en `CTribReforma2026.lean` con los fragmentos que quedaron
-  iguales en el texto nuevo y en Lexis; lo nuevo se describe sin comillas. Los Arts. 123, 145, 147,
-  349 y el primer innumerado tras el 351 cambiaron cifras que el consolidado de Lexis no tiene y
-  quedan pendientes hasta contar con una copia citable (el 24-XII-2026 una búsqueda en la web
-  tampoco la encontró). Los demás artículos reformados no tienen
-  regla computable y quedan `sin_regla` con su nota.
+  iguales en el texto nuevo y en Lexis; lo nuevo se describe sin comillas.
+- Desde el 24-XII-2026 los Arts. 123, 145, 147 y 349 y los innumerados tras los Arts. 143, 147, 305
+  y 351 están transcritos en `data/reformas/codigo-tributario.txt`: lectura con OCR (Tesseract,
+  300 ppp) revisada contra la imagen de cada página. Se citan en `CTribRevisionYMultas.lean`. Esas
+  citas se apoyan en la transcripción, no en un consolidado. Antes el proyecto no citaba texto leído
+  con OCR. Los demás artículos reformados no tienen regla computable y quedan `sin_regla` con su
+  nota.
 - La misma ley reforma el COGEP (Disposición Reformatoria Primera: Arts. 306, numeral 5, 319, 320,
   321 y 322); ver la sección del COGEP.
 
 Notas sobre artículos del consolidado:
 
 - **Art. 22.** Lexis trae el texto que puso la Ley Orgánica de Integridad Pública (R.O.-3S. 68,
-  26-VI-2025), con una nota de que la Corte Constitucional declaró esa ley inconstitucional por la
-  forma (R.O. Edición Constitucional 96, 3-X-2025). No se formaliza hasta saber qué texto rige.
+  26-VI-2025) y copia en una nota el anterior (R.O.-S. 309, 21-VIII-2018). La sentencia 52-25-IN/25
+  (R.O. Edición Constitucional 96, 3-X-2025) declaró esa ley inconstitucional por la forma. El
+  [auto de aclaración](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic4ZGFjMDE5Mi1lMGMxLTQzYWEtODQ4ZC0yOWQ5YjhmMmU2OWQucGRmJ30=)
+  (párr. 27) manda "aplicar el régimen jurídico anterior a las modificaciones introducidas por esa
+  ley", con efectos hacia el futuro. Rige entonces el texto de 2018 (I-424), que es el que usa
+  `data/reformas/codigo-tributario.txt`.
 - **Arts. 229 a 278.** El COGEP los derogó (R.O.-S. 506, 22-V-2015) y el consolidado no deja sus
   encabezados. `scripts/comparar_citas.py` admite ese salto de numeración.
 - **Art. 43.** El consolidado repite el inciso tercero: primero con la redacción anterior a la
@@ -565,10 +567,12 @@ R.O.-S. 506, 22-V-2015 (`data/raw/registro-oficial/cogep.pdf`, 72 páginas).
 
 | Texto consolidado | Última reforma | Enlace |
 |-------------------|----------------|--------|
-| Lexis, publicado por el Cuerpo de Bomberos de Quito | 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/cogep26.pdf> |
+| Lexis, publicado por SENADI | 14-VIII-2026 (R.O.-8S. 347) | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/19.-C%C3%B3digo-Org%C3%A1nico-General-de-Procesos-COGEP.pdf> |
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/cogep26.pdf> (404 el 24-XII-2026) |
 
-Se bajó el 12 de diciembre de 2026 (PDF generado el 13-I-2026, 158 páginas). Las citas se
-comparan con esta copia (`cogep-lexis-bomberos-2025.pdf`), que tiene 443 artículos sin
+Las citas se comparan desde el 24 de diciembre de 2026 con la copia de SENADI
+(`cogep-lexis-senadi-2026.pdf`, generada el 7-IX-2026, 134 páginas); las 251 coinciden. Antes se
+usaba la de Bomberos de Quito, que ya no está en línea. El texto tiene 443 artículos sin
 contar los que llevan letra: 1 a 439, 53.1, 55.1, 68.1 y un innumerado tras el 133. El ledger
 cuenta los Arts. 14A y 370A dentro de los Arts. 14 y 370.
 
@@ -576,8 +580,7 @@ Notas:
 
 - **R.O.-8S. 347, 14-VIII-2026.** La Ley Orgánica Reformatoria de Varios Cuerpos Legales para la
   Agilización de la Adopción agrega un inciso al final del Art. 95 (un extracto de la sentencia
-  para niñas, niños y adolescentes). La copia de Lexis es anterior y no lo trae. Las páginas de esa
-  edición no tienen texto extraíble; se leyeron con OCR en español. Es la única reforma al COGEP
+  para niñas, niños y adolescentes). La copia de SENADI ya la recoge. Es la única reforma al COGEP
   de esa ley. El Art. 95 no se formaliza.
 - **R.O.-9S. 392, 19-X-2026.** La Ley Orgánica Reformatoria al Código Tributario (Disposición
   Reformatoria Primera) agrega al numeral 5 del Art. 306 un inciso: la acción del Art. 320,
@@ -585,7 +588,7 @@ Notas:
   "acciones directas" por "otras acciones" en los Arts. 319 y 321, elimina el numeral 8 del Art. 320
   y quita una salvedad del numeral 1 del Art. 322. La copia de Lexis del COGEP es anterior y no la
   trae; la edición está en imágenes y se leyó con OCR (ver la sección del Código Tributario).
-- No se pudo descartar otra reforma entre octubre de 2025 y diciembre de 2026.
+- No se pudo descartar otra reforma entre septiembre y diciembre de 2026.
 - El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
   efecto de la citación sobre la prescripción (Arts. 64 y 358).
 ## Código de la Democracia
@@ -717,11 +720,13 @@ Segundo Suplemento del R.O. 306, 22-X-2010.
 
 | Texto consolidado | Última reforma | Enlace |
 |-------------------|----------------|--------|
-| Lexis, publicado por el Cuerpo de Bomberos de Quito | 13-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/copfp26.pdf> |
+| Lexis, publicado por SENADI | 13-X-2025 | <https://www.derechosintelectuales.gob.ec/wp-content/uploads/2026/09/21.-C%C3%B3digo-Org%C3%A1nico-de-Planificaci%C3%B3n-y-Finanzas-P%C3%BAblicas-COPFP.pdf> |
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | 13-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/copfp26.pdf> (404 el 24-XII-2026) |
 | Ediciones Legales, publicado por la ESPE | 13-X-2025 | <https://usgn.espe.edu.ec/wp-content/uploads/2026/01/S4.-Codigo-Organico-de-Planificacion-y-Finanzas-Publicas.pdf> |
 
-Se bajó el 21 de diciembre de 2026 y se guarda como `coplafip-lexis-2025.pdf`. Las citas se
-comparan con esta copia. No se encontró una reforma posterior al 13-X-2025.
+La copia se guarda como `coplafip-lexis-2025.pdf`. La de Bomberos de Quito, bajada el 21 de
+diciembre de 2026, ya no está en línea; el 24 de diciembre se bajó la de SENADI (generada el
+7-IX-2026) y las citas coinciden con ella. No se encontró una reforma posterior al 13-X-2025.
 
 El ledger tiene 234 filas: los Arts. 1 a 180, diez artículos con punto (36.1 a 105.1) y 44
 innumerados, treinta de ellos tras el Art. 177. Coincide con los encabezados del PDF. Las 308 citas

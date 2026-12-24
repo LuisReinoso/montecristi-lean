@@ -17,6 +17,7 @@
 #          notas de reforma entre paréntesis.
 # Inputs:  LeyesEcuador/<carpeta>/*.lean de cada norma en `norms`
 #          data/raw/comparacion/*.pdf (pdftotext), data/texto/*.txt
+#          data/reformas/<norma>.txt: reformas posteriores al consolidado
 # Outputs: data/verificacion-citas.csv
 # ============================================================
 
@@ -29,10 +30,12 @@ from io import StringIO
 from pathlib import Path
 
 from articulos_citas import (
+    apply_reforms,
     article_order,
     cited_articles,
     collect_quotes,
     labor_claims,
+    read_reforms,
     split_labor_articles,
     to_words,
 )
@@ -42,6 +45,7 @@ logger = logging.getLogger("comparar_citas")
 
 project_root = Path(__file__).resolve().parent.parent
 text_dir = project_root / "data" / "texto"
+reform_dir = project_root / "data" / "reformas"
 current_dir = project_root / "data" / "raw" / "comparacion"
 output_path = project_root / "data" / "verificacion-citas.csv"
 
@@ -64,7 +68,7 @@ norms = {
     "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
     "lodc": ("DefensaConsumidor", "lodc-lexis-2022.pdf"),
     "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
-    "cogep": ("COGEP", "cogep-lexis-bomberos-2025.pdf"),
+    "cogep": ("COGEP", "cogep-lexis-senadi-2026.pdf"),
     "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
     "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
     "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
@@ -206,6 +210,15 @@ for norm, file_name in current_files.items():
             ).items()
         },
     }
+    # Artículos reformados después del consolidado, transcritos del Registro
+    # Oficial: el texto nuevo reemplaza al anterior.
+    reform_path = reform_dir / f"{norm}.txt"
+    if reform_path.exists():
+        sources[norm]["vigente"], sources[norm]["articulos"] = apply_reforms(
+            sources[norm]["vigente"],
+            sources[norm]["articulos"],
+            read_reforms(reform_path),
+        )
 
 # %% 2. Collect the quotes in the Lean comments
 quotes = []

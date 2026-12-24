@@ -242,6 +242,7 @@ import LeyesEcuador.LeySeguridadSocial.LssPrestacionesYTransicion
 import LeyesEcuador.CodigoDemocracia.CdJuntasYEscrutinio
 import LeyesEcuador.CodigoDemocracia.CdFinanciamientoYContencioso
 import LeyesEcuador.CodigoTributario.CTribReforma2026
+import LeyesEcuador.CodigoTributario.CTribRevisionYMultas
 import LeyesEcuador.CodigoTributario.CTribObligacionExtincion
 import LeyesEcuador.CodigoTributario.CTribActosReclamos
 import LeyesEcuador.CodigoTributario.CTribEjecucionRemate
@@ -252,6 +253,9 @@ import LeyesEcuador.COOTAD.CootadCompetenciasFinanzas
 import LeyesEcuador.COOTAD.CootadGestionTesoreria
 import LeyesEcuador.COOTAD.CootadBienes
 import LeyesEcuador.COOTAD.CootadSuelo
+import LeyesEcuador.COOTAD.CootadReformaTerritorio
+import LeyesEcuador.COOTAD.CootadReformaAutoridades
+import LeyesEcuador.COOTAD.CootadReformaGestion
 import LeyesEcuador.DefensaConsumidor.ConsumidorSanciones
 import LeyesEcuador.Discapacidades.LopdVehiculos
 import LeyesEcuador.Discapacidades.LopdSeguridadSocial
