@@ -333,7 +333,8 @@ Notas sobre el texto:
   la fecha y el trámite (allanamiento a la objeción parcial sobre los artículos 5, 11, 19 y 23 del
   proyecto). El Registro Oficial, la Corte Constitucional y la Asamblea no publican el texto con capa
   de texto, y no hay todavía una copia consolidada posterior. La reforma sigue sin confirmar y sus
-  artículos siguen `pendiente`.
+  artículos siguen `pendiente`. El 24-XII-2026 una búsqueda en la web tampoco encontró un
+  consolidado que la incluya.
 - **Arts. 364 a 413.** Los derogó la Disposición Derogatoria Séptima del Código Orgánico
   Administrativo (R.O.-S. 31, 7-VII-2017) y Lexis no deja sus encabezados.
   `scripts/comparar_citas.py` acepta un salto de numeración de hasta 51 artículos en esta ley.
@@ -496,7 +497,8 @@ Confirmación de la reforma de 2026 (14 a 19-XII-2026):
 - Los Arts. 11, 132 y 214 se formalizan en `CTribReforma2026.lean` con los fragmentos que quedaron
   iguales en el texto nuevo y en Lexis; lo nuevo se describe sin comillas. Los Arts. 123, 145, 147,
   349 y el primer innumerado tras el 351 cambiaron cifras que el consolidado de Lexis no tiene y
-  quedan pendientes hasta contar con una copia citable. Los demás artículos reformados no tienen
+  quedan pendientes hasta contar con una copia citable (el 24-XII-2026 una búsqueda en la web
+  tampoco la encontró). Los demás artículos reformados no tienen
   regla computable y quedan `sin_regla` con su nota.
 - La misma ley reforma el COGEP (Disposición Reformatoria Primera: Arts. 306, numeral 5, 319, 320,
   321 y 322); ver la sección del COGEP.

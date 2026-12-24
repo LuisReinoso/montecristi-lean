@@ -2,12 +2,12 @@ import LeyesEcuador.Basico
 import LeyesEcuador.Constitucion.Educacion
 
 /-!
-# Salud (Constitución, Arts. 362, 365 y 366)
+# Salud (Constitución, Arts. 362 y 364 a 366)
 
 Autor: Daniel Sánchez
 
 La gratuidad de los servicios estatales de salud y las condiciones para que el Estado apoye a
-instituciones autónomas y privadas. La negativa de atención de emergencia se evalúa por separado.
+instituciones autónomas y privadas, y a quién no se puede penar por consumir. La negativa de atención de emergencia se evalúa por separado.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -107,5 +107,34 @@ example : evaluarArt365 ⟨.establecimientoPublico, some false, some true⟩ =
     .fueraDelSupuesto := by decide
 example : evaluarArt365 ⟨.profesionalDeSalud, some true, none⟩ =
     .faltanDatos := by decide
+
+/-! ## Art. 364: adicciones -/
+
+/-- Quién se relaciona con la sustancia, y para qué. -/
+inductive ConductaConSustancias where
+  | consumoOcasional
+  | consumoHabitual
+  | consumoProblematico
+  | trafico
+  deriving Repr, DecidableEq
+
+/-- Art. 364: al Estado le corresponde "ofrecer tratamiento y rehabilitación a los consumidores
+ocasionales, habituales y problemáticos." -/
+def tieneDerechoATratamiento : ConductaConSustancias → Bool
+  | .trafico => false
+  | _ => true
+
+/-- Art. 364: "En ningún caso se permitirá su criminalización ni se vulnerarán sus derechos
+constitucionales." "Su" se refiere a los consumidores que nombra la oración anterior (I-263). -/
+def criminalizacionPermitida (c : ConductaConSustancias) : Bool := !tieneDerechoATratamiento c
+
+/-- A quien el Estado debe tratar no lo puede penar por consumir. -/
+theorem consumidor_se_trata_no_se_pena (c : ConductaConSustancias)
+    (h : tieneDerechoATratamiento c = true) : criminalizacionPermitida c = false := by
+  simp [criminalizacionPermitida, h]
+
+theorem solo_el_trafico_es_criminalizable (c : ConductaConSustancias) :
+    criminalizacionPermitida c = true ↔ c = .trafico := by
+  cases c <;> decide
 
 end LeyesEcuador.Constitucion

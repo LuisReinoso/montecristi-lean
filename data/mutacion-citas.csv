@@ -593,6 +593,10 @@ Elecciones.lean,441,quitar_palabra,sí,de forma equitativa e la promoción elect
 Elecciones.lean,441,invertir_palabras,sí,de forma equitativa igualitaria e la promoción electoral
 Elecciones.lean,441,negar,sí,de forma equitativa e no igualitaria la promoción electoral
 Elecciones.lean,441,otro_articulo,sí,116
+Elecciones.lean,458,quitar_palabra,sí,los actos y las sesiones los organismos electorales serán públicos
+Elecciones.lean,458,invertir_palabras,sí,los actos y las de sesiones los organismos electorales serán públicos
+Elecciones.lean,458,negar,sí,los actos y las sesiones no de los organismos electorales serán públicos
+Elecciones.lean,458,otro_articulo,sí,224
 EmpresasPublicas.lean,14,quitar_palabra,sí,podrá delegar la participación en los sectores estratégicos y servicios a empresas mixtas en las cuales tenga mayoría ac
 EmpresasPublicas.lean,14,invertir_palabras,sí,podrá delegar la participación en los sectores estratégicos y públicos servicios a empresas mixtas en las cuales tenga m
 EmpresasPublicas.lean,14,negar,sí,podrá delegar la participación en los sectores estratégicos y servicios no públicos a empresas mixtas en las cuales teng
@@ -831,30 +835,50 @@ FinanzasPublicas.lean,460,quitar_palabra,sí,será complementaria la nacional
 FinanzasPublicas.lean,460,invertir_palabras,sí,será a complementaria la nacional
 FinanzasPublicas.lean,460,negar,sí,será complementaria no a la nacional
 FinanzasPublicas.lean,460,otro_articulo,sí,340
-FuerzasArmadas.lean,22,quitar_palabra,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial el ca
-FuerzasArmadas.lean,22,invertir_palabras,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función en judicial el
-FuerzasArmadas.lean,22,negar,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial no en
-FuerzasArmadas.lean,22,otro_articulo,sí,161
-FuerzasArmadas.lean,25,quitar_palabra,sí,los órganos competentes en la ley
-FuerzasArmadas.lean,25,invertir_palabras,sí,los órganos establecidos competentes en la ley
-FuerzasArmadas.lean,25,negar,sí,los órganos competentes no establecidos en la ley
-FuerzasArmadas.lean,25,otro_articulo,sí,161
-FuerzasArmadas.lean,48,quitar_palabra,sí,las fuerzas armadas sólo podrán participar en económicas relacionadas con la defensa nacional
-FuerzasArmadas.lean,48,invertir_palabras,sí,las fuerzas armadas sólo podrán participar actividades en económicas relacionadas con la defensa nacional
-FuerzasArmadas.lean,48,negar,sí,las fuerzas armadas sólo podrán participar en no actividades económicas relacionadas con la defensa nacional
-FuerzasArmadas.lean,48,otro_articulo,sí,163
-FuerzasArmadas.lean,53,quitar_palabra,sí,podrán aportar su contingente para apoyar el nacional de acuerdo con la ley
-FuerzasArmadas.lean,53,invertir_palabras,sí,podrán aportar su contingente para apoyar desarrollo el nacional de acuerdo con la ley
-FuerzasArmadas.lean,53,negar,sí,podrán aportar su contingente para apoyar el no desarrollo nacional de acuerdo con la ley
-FuerzasArmadas.lean,53,otro_articulo,sí,163
-FuerzasArmadas.lean,57,quitar_palabra,sí,los miembros de las fuerzas armadas y de policía nacional serán juzgados por la justicia ordinaria
-FuerzasArmadas.lean,57,invertir_palabras,sí,los miembros de las fuerzas armadas y la de policía nacional serán juzgados por la justicia ordinaria
-FuerzasArmadas.lean,57,negar,sí,los miembros de las fuerzas armadas y de no la policía nacional serán juzgados por la justicia ordinaria
-FuerzasArmadas.lean,57,otro_articulo,sí,189
-FuerzasArmadas.lean,59,quitar_palabra,sí,serán sometidas a sus normas de procedimiento
-FuerzasArmadas.lean,59,invertir_palabras,sí,serán sometidas a propias sus normas de procedimiento
-FuerzasArmadas.lean,59,negar,sí,serán sometidas a sus no propias normas de procedimiento
+FuerzasArmadas.lean,24,quitar_palabra,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial el ca
+FuerzasArmadas.lean,24,invertir_palabras,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función en judicial el
+FuerzasArmadas.lean,24,negar,sí,los miembros de las fuerzas armadas y de la policía nacional serán juzgados por los órganos de la función judicial no en
+FuerzasArmadas.lean,24,otro_articulo,sí,161
+FuerzasArmadas.lean,27,quitar_palabra,sí,los órganos competentes en la ley
+FuerzasArmadas.lean,27,invertir_palabras,sí,los órganos establecidos competentes en la ley
+FuerzasArmadas.lean,27,negar,sí,los órganos competentes no establecidos en la ley
+FuerzasArmadas.lean,27,otro_articulo,sí,161
+FuerzasArmadas.lean,50,quitar_palabra,sí,las fuerzas armadas sólo podrán participar en económicas relacionadas con la defensa nacional
+FuerzasArmadas.lean,50,invertir_palabras,sí,las fuerzas armadas sólo podrán participar actividades en económicas relacionadas con la defensa nacional
+FuerzasArmadas.lean,50,negar,sí,las fuerzas armadas sólo podrán participar en no actividades económicas relacionadas con la defensa nacional
+FuerzasArmadas.lean,50,otro_articulo,sí,163
+FuerzasArmadas.lean,55,quitar_palabra,sí,podrán aportar su contingente para apoyar el nacional de acuerdo con la ley
+FuerzasArmadas.lean,55,invertir_palabras,sí,podrán aportar su contingente para apoyar desarrollo el nacional de acuerdo con la ley
+FuerzasArmadas.lean,55,negar,sí,podrán aportar su contingente para apoyar el no desarrollo nacional de acuerdo con la ley
+FuerzasArmadas.lean,55,otro_articulo,sí,163
+FuerzasArmadas.lean,59,quitar_palabra,sí,los miembros de las fuerzas armadas y de policía nacional serán juzgados por la justicia ordinaria
+FuerzasArmadas.lean,59,invertir_palabras,sí,los miembros de las fuerzas armadas y la de policía nacional serán juzgados por la justicia ordinaria
+FuerzasArmadas.lean,59,negar,sí,los miembros de las fuerzas armadas y de no la policía nacional serán juzgados por la justicia ordinaria
 FuerzasArmadas.lean,59,otro_articulo,sí,189
+FuerzasArmadas.lean,61,quitar_palabra,sí,serán sometidas a sus normas de procedimiento
+FuerzasArmadas.lean,61,invertir_palabras,sí,serán sometidas a propias sus normas de procedimiento
+FuerzasArmadas.lean,61,negar,sí,serán sometidas a sus no propias normas de procedimiento
+FuerzasArmadas.lean,61,otro_articulo,sí,189
+FuerzasArmadas.lean,91,quitar_palabra,sí,no se permitirá el establecimiento de bases militares extranjeras ni de instalaciones extranjeras con militares se prohí
+FuerzasArmadas.lean,91,invertir_palabras,sí,no se permitirá el establecimiento de bases militares extranjeras ni de instalaciones extranjeras propósitos con militar
+FuerzasArmadas.lean,91,negar,sí,no se permitirá el establecimiento de bases militares extranjeras ni de instalaciones extranjeras con no propósitos mili
+FuerzasArmadas.lean,91,otro_articulo,sí,6
+FuerzasArmadas.lean,112,quitar_palabra,sí,las autoridades de las fuerzas armadas y de la policía nacional serán responsables por las órdenes impartan la obedienci
+FuerzasArmadas.lean,112,invertir_palabras,sí,las autoridades de las fuerzas armadas y de la policía nacional serán responsables por las que órdenes impartan la obedi
+FuerzasArmadas.lean,112,negar,sí,las autoridades de las fuerzas armadas y de la policía nacional serán responsables por las órdenes no que impartan la ob
+FuerzasArmadas.lean,112,otro_articulo,sí,160
+FuerzasArmadas.lean,127,quitar_palabra,sí,el servicio cívico es voluntario
+FuerzasArmadas.lean,127,invertir_palabras,sí,el servicio militar cívico es voluntario
+FuerzasArmadas.lean,127,negar,sí,el servicio cívico no militar es voluntario
+FuerzasArmadas.lean,127,otro_articulo,sí,162
+FuerzasArmadas.lean,127,quitar_palabra,sí,se prohíbe toda de reclutamiento forzoso
+FuerzasArmadas.lean,127,invertir_palabras,sí,se prohíbe forma toda de reclutamiento forzoso
+FuerzasArmadas.lean,127,negar,sí,se prohíbe toda no forma de reclutamiento forzoso
+FuerzasArmadas.lean,127,otro_articulo,sí,162
+FuerzasArmadas.lean,131,quitar_palabra,sí,quienes participen en este servicio no serán a áreas de alto riesgo militar
+FuerzasArmadas.lean,131,invertir_palabras,sí,quienes participen en este servicio no destinados serán a áreas de alto riesgo militar
+FuerzasArmadas.lean,131,negar,sí,quienes participen en este servicio no serán no destinados a áreas de alto riesgo militar
+FuerzasArmadas.lean,131,otro_articulo,sí,162
 FuncionEjecutiva.lean,29,quitar_palabra,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,29,invertir_palabras,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,29,negar,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
@@ -1124,6 +1148,18 @@ FuncionJudicial.lean,489,quitar_palabra,sí,el patrocinio de oficio o a petició
 FuncionJudicial.lean,489,invertir_palabras,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la pública informació
 FuncionJudicial.lean,489,negar,sí,el patrocinio de oficio o a petición de parte de las acciones de protección hábeas corpus acceso a la información no púb
 FuncionJudicial.lean,489,otro_articulo,sí,216
+FuncionJudicial.lean,502,quitar_palabra,sí,ninguna autoridad de las demás funciones del estado podrá desempeñar funciones de administración justicia ordinaria sin
+FuncionJudicial.lean,502,invertir_palabras,sí,ninguna autoridad de las demás funciones del estado podrá desempeñar funciones de de administración justicia ordinaria s
+FuncionJudicial.lean,502,negar,sí,ninguna autoridad de las demás funciones del estado podrá desempeñar funciones de administración no de justicia ordinari
+FuncionJudicial.lean,502,otro_articulo,sí,169
+FuncionJudicial.lean,511,quitar_palabra,sí,el acceso a la administración de justicia será la ley establecerá el régimen de costas procesales
+FuncionJudicial.lean,511,invertir_palabras,sí,el acceso a la administración de justicia gratuito será la ley establecerá el régimen de costas procesales
+FuncionJudicial.lean,511,negar,sí,el acceso a la administración de justicia será no gratuito la ley establecerá el régimen de costas procesales
+FuncionJudicial.lean,511,otro_articulo,sí,169
+FuncionJudicial.lean,518,quitar_palabra,sí,en todas sus etapas los juicios y sus decisiones públicos salvo los casos expresamente señalados en la ley
+FuncionJudicial.lean,518,invertir_palabras,sí,en todas sus etapas los juicios y sus serán decisiones públicos salvo los casos expresamente señalados en la ley
+FuncionJudicial.lean,518,negar,sí,en todas sus etapas los juicios y sus decisiones no serán públicos salvo los casos expresamente señalados en la ley
+FuncionJudicial.lean,518,otro_articulo,sí,169
 Garantias.lean,21,quitar_palabra,sí,inmediatamente de interpuesta la acción la jueza o juez convocará una audiencia que deberá realizarse en las veinticuatr
 Garantias.lean,21,invertir_palabras,sí,inmediatamente de interpuesta la acción la jueza o juez a convocará una audiencia que deberá realizarse en las veinticua
 Garantias.lean,21,negar,sí,inmediatamente de interpuesta la acción la jueza o juez convocará no a una audiencia que deberá realizarse en las veinti
@@ -1268,6 +1304,26 @@ Garantias.lean,432,quitar_palabra,sí,si no se atendiera su solicitud ésta acud
 Garantias.lean,432,invertir_palabras,sí,si no se atendiera su solicitud podrá ésta acudir a la jueza o juez
 Garantias.lean,432,negar,sí,si no se atendiera su solicitud ésta no podrá acudir a la jueza o juez
 Garantias.lean,432,otro_articulo,sí,93
+Garantias.lean,469,quitar_palabra,sí,acceder libremente a la información generada en entidades públicas o en privadas que manejen fondos del estado o realice
+Garantias.lean,469,invertir_palabras,sí,acceder libremente a la información generada en entidades públicas o las en privadas que manejen fondos del estado o rea
+Garantias.lean,469,negar,sí,acceder libremente a la información generada en entidades públicas o en no las privadas que manejen fondos del estado o
+Garantias.lean,469,otro_articulo,sí,19
+Garantias.lean,476,quitar_palabra,sí,no existirá reserva de información excepto en los casos expresamente establecidos en la ley caso de violación a los dere
+Garantias.lean,476,invertir_palabras,sí,no existirá reserva de información excepto en los casos expresamente establecidos en la en ley caso de violación a los d
+Garantias.lean,476,negar,sí,no existirá reserva de información excepto en los casos expresamente establecidos en la ley no en caso de violación a lo
+Garantias.lean,476,otro_articulo,sí,19
+Garantias.lean,506,quitar_palabra,sí,no se aplicará a las personas solicitantes de asilo o refugio sanciones penales el hecho de su ingreso o de su permanenc
+Garantias.lean,506,invertir_palabras,sí,no se aplicará a las personas solicitantes de asilo o refugio sanciones por penales el hecho de su ingreso o de su perma
+Garantias.lean,506,negar,sí,no se aplicará a las personas solicitantes de asilo o refugio sanciones penales no por el hecho de su ingreso o de su pe
+Garantias.lean,506,otro_articulo,sí,42
+Garantias.lean,521,quitar_palabra,sí,se podrán ordenar medidas cautelares conjunta o independientemente de las acciones constitucionales de protección de der
+Garantias.lean,521,invertir_palabras,sí,se podrán ordenar medidas cautelares conjunta o independientemente de las acciones constitucionales de protección de con
+Garantias.lean,521,negar,sí,se podrán ordenar medidas cautelares conjunta o independientemente de las acciones constitucionales de protección de der
+Garantias.lean,521,otro_articulo,sí,88
+Garantias.lean,541,quitar_palabra,sí,la acción ciudadana se ejercerá en forma individual o en representación de la colectividad se produzca la violación de u
+Garantias.lean,541,invertir_palabras,sí,la acción ciudadana se ejercerá en forma individual o en representación de la cuando colectividad se produzca la violaci
+Garantias.lean,541,negar,sí,la acción ciudadana se ejercerá en forma individual o en representación de la colectividad no cuando se produzca la viol
+Garantias.lean,541,otro_articulo,sí,100
 Jerarquia.lean,10,quitar_palabra,sí,mantener conformidad con las disposiciones constitucionales caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,10,invertir_palabras,sí,mantener conformidad con las disposiciones en constitucionales caso contrario carecerán de eficacia jurídica
 Jerarquia.lean,10,negar,sí,mantener conformidad con las disposiciones constitucionales no en caso contrario carecerán de eficacia jurídica
@@ -1651,26 +1707,38 @@ Planificacion.lean,26,quitar_palabra,sí,los consejos de planificación en los g
 Planificacion.lean,26,invertir_palabras,sí,los consejos de planificación en los autónomos gobiernos descentralizados estarán presididos por sus máximos representan
 Planificacion.lean,26,negar,sí,los consejos de planificación en los gobiernos no autónomos descentralizados estarán presididos por sus máximos represen
 Planificacion.lean,26,otro_articulo,sí,280
-Propiedad.lean,22,quitar_palabra,sí,conservar la propiedad imprescriptible de sus tierras que serán inalienables inembargables e indivisibles
-Propiedad.lean,22,invertir_palabras,sí,conservar la propiedad imprescriptible de sus comunitarias tierras que serán inalienables inembargables e indivisibles
-Propiedad.lean,22,negar,sí,conservar la propiedad imprescriptible de sus tierras no comunitarias que serán inalienables inembargables e indivisible
-Propiedad.lean,22,otro_articulo,sí,58
-Propiedad.lean,24,quitar_palabra,sí,estas tierras estarán exentas del de tasas e impuestos
-Propiedad.lean,24,invertir_palabras,sí,estas tierras estarán exentas pago del de tasas e impuestos
-Propiedad.lean,24,negar,sí,estas tierras estarán exentas del no pago de tasas e impuestos
-Propiedad.lean,24,otro_articulo,sí,58
-Propiedad.lean,37,quitar_palabra,sí,por razones de utilidad pública o interés social y nacional podrán declarar la de bienes previa justa valoración indemni
-Propiedad.lean,37,invertir_palabras,sí,por razones de utilidad pública o interés social y nacional podrán declarar expropiación la de bienes previa justa valor
-Propiedad.lean,37,negar,sí,por razones de utilidad pública o interés social y nacional podrán declarar la no expropiación de bienes previa justa va
-Propiedad.lean,37,otro_articulo,sí,324
-Propiedad.lean,45,quitar_palabra,sí,se prohíbe toda de confiscación
-Propiedad.lean,45,invertir_palabras,sí,se prohíbe forma toda de confiscación
-Propiedad.lean,45,negar,sí,se prohíbe toda no forma de confiscación
-Propiedad.lean,45,otro_articulo,sí,324
-Propiedad.lean,65,quitar_palabra,sí,se prohíbe la obtención de beneficios a partir de prácticas especulativas sobre el uso del suelo particular por el cambi
-Propiedad.lean,65,invertir_palabras,sí,se prohíbe la obtención de beneficios a partir de prácticas especulativas sobre el uso del en suelo particular por el ca
-Propiedad.lean,65,negar,sí,se prohíbe la obtención de beneficios a partir de prácticas especulativas sobre el uso del suelo no en particular por el
-Propiedad.lean,65,otro_articulo,sí,377
+Propiedad.lean,23,quitar_palabra,sí,conservar la propiedad imprescriptible de sus tierras que serán inalienables inembargables e indivisibles
+Propiedad.lean,23,invertir_palabras,sí,conservar la propiedad imprescriptible de sus comunitarias tierras que serán inalienables inembargables e indivisibles
+Propiedad.lean,23,negar,sí,conservar la propiedad imprescriptible de sus tierras no comunitarias que serán inalienables inembargables e indivisible
+Propiedad.lean,23,otro_articulo,sí,58
+Propiedad.lean,25,quitar_palabra,sí,estas tierras estarán exentas del de tasas e impuestos
+Propiedad.lean,25,invertir_palabras,sí,estas tierras estarán exentas pago del de tasas e impuestos
+Propiedad.lean,25,negar,sí,estas tierras estarán exentas del no pago de tasas e impuestos
+Propiedad.lean,25,otro_articulo,sí,58
+Propiedad.lean,38,quitar_palabra,sí,por razones de utilidad pública o interés social y nacional podrán declarar la de bienes previa justa valoración indemni
+Propiedad.lean,38,invertir_palabras,sí,por razones de utilidad pública o interés social y nacional podrán declarar expropiación la de bienes previa justa valor
+Propiedad.lean,38,negar,sí,por razones de utilidad pública o interés social y nacional podrán declarar la no expropiación de bienes previa justa va
+Propiedad.lean,38,otro_articulo,sí,324
+Propiedad.lean,46,quitar_palabra,sí,se prohíbe toda de confiscación
+Propiedad.lean,46,invertir_palabras,sí,se prohíbe forma toda de confiscación
+Propiedad.lean,46,negar,sí,se prohíbe toda no forma de confiscación
+Propiedad.lean,46,otro_articulo,sí,324
+Propiedad.lean,66,quitar_palabra,sí,se prohíbe la obtención de beneficios a partir de prácticas especulativas sobre el uso del suelo particular por el cambi
+Propiedad.lean,66,invertir_palabras,sí,se prohíbe la obtención de beneficios a partir de prácticas especulativas sobre el uso del en suelo particular por el ca
+Propiedad.lean,66,negar,sí,se prohíbe la obtención de beneficios a partir de prácticas especulativas sobre el uso del suelo no en particular por el
+Propiedad.lean,66,otro_articulo,sí,377
+Propiedad.lean,89,quitar_palabra,sí,se reconoce la propiedad intelectual de acuerdo con las condiciones que señale la ley se prohíbe forma de apropiación de
+Propiedad.lean,89,invertir_palabras,sí,se reconoce la propiedad intelectual de acuerdo con las condiciones que señale la ley se toda prohíbe forma de apropiaci
+Propiedad.lean,89,negar,sí,se reconoce la propiedad intelectual de acuerdo con las condiciones que señale la ley se prohíbe no toda forma de apropi
+Propiedad.lean,89,otro_articulo,sí,323
+Propiedad.lean,93,quitar_palabra,sí,se prohíbe también la apropiación sobre los recursos genéticos contienen la diversidad biológica y la agro biodiversidad
+Propiedad.lean,93,invertir_palabras,sí,se prohíbe también la apropiación sobre los recursos que genéticos contienen la diversidad biológica y la agro biodivers
+Propiedad.lean,93,negar,sí,se prohíbe también la apropiación sobre los recursos genéticos no que contienen la diversidad biológica y la agro biodiv
+Propiedad.lean,93,otro_articulo,sí,323
+Propiedad.lean,96,quitar_palabra,sí,se prohíbe el otorgamiento de derechos incluidos los de propiedad intelectual sobre productos o sintetizados obtenidos a
+Propiedad.lean,96,invertir_palabras,sí,se prohíbe el otorgamiento de derechos incluidos los de propiedad intelectual sobre derivados productos o sintetizados o
+Propiedad.lean,96,negar,sí,se prohíbe el otorgamiento de derechos incluidos los de propiedad intelectual sobre productos no derivados o sintetizado
+Propiedad.lean,96,otro_articulo,sí,403
 Reformas.lean,38,quitar_palabra,sí,la corte constitucional calificará cual de los procedimientos en este capítulo corresponde en cada caso
 Reformas.lean,38,invertir_palabras,sí,la corte constitucional calificará cual de los previstos procedimientos en este capítulo corresponde en cada caso
 Reformas.lean,38,negar,sí,la corte constitucional calificará cual de los procedimientos no previstos en este capítulo corresponde en cada caso
@@ -1739,6 +1807,14 @@ Salud.lean,75,quitar_palabra,sí,por ningún motivo los establecimientos públic
 Salud.lean,75,invertir_palabras,sí,por ningún motivo los establecimientos públicos o privados los ni profesionales de la salud negarán la atención de emerg
 Salud.lean,75,negar,sí,por ningún motivo los establecimientos públicos o privados ni no los profesionales de la salud negarán la atención de em
 Salud.lean,75,otro_articulo,sí,366
+Salud.lean,121,quitar_palabra,sí,ofrecer tratamiento y rehabilitación a consumidores ocasionales habituales y problemáticos
+Salud.lean,121,invertir_palabras,sí,ofrecer tratamiento y rehabilitación los a consumidores ocasionales habituales y problemáticos
+Salud.lean,121,negar,sí,ofrecer tratamiento y rehabilitación a no los consumidores ocasionales habituales y problemáticos
+Salud.lean,121,otro_articulo,sí,365
+Salud.lean,127,quitar_palabra,sí,en ningún caso se permitirá su ni se vulnerarán sus derechos constitucionales
+Salud.lean,127,invertir_palabras,sí,en ningún caso se permitirá criminalización su ni se vulnerarán sus derechos constitucionales
+Salud.lean,127,negar,sí,en ningún caso se permitirá su no criminalización ni se vulnerarán sus derechos constitucionales
+Salud.lean,127,otro_articulo,sí,365
 SeguridadSocial.lean,37,quitar_palabra,sí,el seguro universal obligatorio cubrirá las contingencias de enfermedad maternidad paternidad riesgos de cesantía desemp
 SeguridadSocial.lean,37,invertir_palabras,sí,el seguro universal obligatorio cubrirá las contingencias de enfermedad maternidad paternidad riesgos trabajo de cesantí
 SeguridadSocial.lean,37,negar,sí,el seguro universal obligatorio cubrirá las contingencias de enfermedad maternidad paternidad riesgos de no trabajo cesa
@@ -1807,62 +1883,78 @@ SeguridadSocial.lean,251,quitar_palabra,sí,las personas y las familias que cuid
 SeguridadSocial.lean,251,invertir_palabras,sí,las personas y las familias que cuiden a personas discapacidad con que requieran atención permanente serán cubiertas por
 SeguridadSocial.lean,251,negar,sí,las personas y las familias que cuiden a personas con no discapacidad que requieran atención permanente serán cubiertas
 SeguridadSocial.lean,251,otro_articulo,sí,50
-ServicioPublico.lean,15,quitar_palabra,sí,desempeñar más de un cargo público simultáneamente a excepción la docencia universitaria siempre que su horario lo permi
-ServicioPublico.lean,15,invertir_palabras,sí,desempeñar más de un cargo público simultáneamente a de excepción la docencia universitaria siempre que su horario lo pe
-ServicioPublico.lean,15,negar,sí,desempeñar más de un cargo público simultáneamente a excepción no de la docencia universitaria siempre que su horario lo
-ServicioPublico.lean,15,otro_articulo,sí,231
-ServicioPublico.lean,29,quitar_palabra,sí,quienes incumplan este deber no posesionarse en sus cargos
-ServicioPublico.lean,29,invertir_palabras,sí,quienes incumplan este deber podrán no posesionarse en sus cargos
-ServicioPublico.lean,29,negar,sí,quienes incumplan este deber no no podrán posesionarse en sus cargos
-ServicioPublico.lean,29,otro_articulo,sí,232
-ServicioPublico.lean,34,quitar_palabra,sí,la falta de presentación de la declaración al término de las funciones la inconsistencia no justificada entre las declar
-ServicioPublico.lean,34,invertir_palabras,sí,la falta de presentación de la declaración al término de las o funciones la inconsistencia no justificada entre las decl
-ServicioPublico.lean,34,negar,sí,la falta de presentación de la declaración al término de las funciones no o la inconsistencia no justificada entre las d
-ServicioPublico.lean,34,otro_articulo,sí,232
-ServicioPublico.lean,45,quitar_palabra,sí,no podrán ser funcionarias ni funcionarios ni miembros de organismos directivos de entidades que ejerzan la potestad est
-ServicioPublico.lean,45,invertir_palabras,sí,no podrán ser funcionarias ni funcionarios ni miembros de organismos directivos de entidades que ejerzan la potestad est
-ServicioPublico.lean,45,negar,sí,no podrán ser funcionarias ni funcionarios ni miembros de organismos directivos de entidades que ejerzan la potestad est
-ServicioPublico.lean,45,otro_articulo,sí,233
-ServicioPublico.lean,60,quitar_palabra,sí,el sector público comprende 1 los organismos y dependencias de las ejecutiva legislativa judicial electoral y de transpa
-ServicioPublico.lean,60,invertir_palabras,sí,el sector público comprende 1 los organismos y dependencias de funciones las ejecutiva legislativa judicial electoral y
-ServicioPublico.lean,60,negar,sí,el sector público comprende 1 los organismos y dependencias de las no funciones ejecutiva legislativa judicial electoral
-ServicioPublico.lean,60,otro_articulo,sí,226
-ServicioPublico.lean,62,quitar_palabra,sí,las entidades que integran régimen autónomo descentralizado
-ServicioPublico.lean,62,invertir_palabras,sí,las entidades que el integran régimen autónomo descentralizado
-ServicioPublico.lean,62,negar,sí,las entidades que integran no el régimen autónomo descentralizado
-ServicioPublico.lean,62,otro_articulo,sí,226
-ServicioPublico.lean,63,quitar_palabra,sí,los organismos y entidades creados la constitución o la ley
-ServicioPublico.lean,63,invertir_palabras,sí,los organismos y entidades por creados la constitución o la ley
-ServicioPublico.lean,63,negar,sí,los organismos y entidades creados no por la constitución o la ley
+ServicioPublico.lean,16,quitar_palabra,sí,desempeñar más de un cargo público simultáneamente a excepción la docencia universitaria siempre que su horario lo permi
+ServicioPublico.lean,16,invertir_palabras,sí,desempeñar más de un cargo público simultáneamente a de excepción la docencia universitaria siempre que su horario lo pe
+ServicioPublico.lean,16,negar,sí,desempeñar más de un cargo público simultáneamente a excepción no de la docencia universitaria siempre que su horario lo
+ServicioPublico.lean,16,otro_articulo,sí,231
+ServicioPublico.lean,30,quitar_palabra,sí,quienes incumplan este deber no posesionarse en sus cargos
+ServicioPublico.lean,30,invertir_palabras,sí,quienes incumplan este deber podrán no posesionarse en sus cargos
+ServicioPublico.lean,30,negar,sí,quienes incumplan este deber no no podrán posesionarse en sus cargos
+ServicioPublico.lean,30,otro_articulo,sí,232
+ServicioPublico.lean,35,quitar_palabra,sí,la falta de presentación de la declaración al término de las funciones la inconsistencia no justificada entre las declar
+ServicioPublico.lean,35,invertir_palabras,sí,la falta de presentación de la declaración al término de las o funciones la inconsistencia no justificada entre las decl
+ServicioPublico.lean,35,negar,sí,la falta de presentación de la declaración al término de las funciones no o la inconsistencia no justificada entre las d
+ServicioPublico.lean,35,otro_articulo,sí,232
+ServicioPublico.lean,46,quitar_palabra,sí,no podrán ser funcionarias ni funcionarios ni miembros de organismos directivos de entidades que ejerzan la potestad est
+ServicioPublico.lean,46,invertir_palabras,sí,no podrán ser funcionarias ni funcionarios ni miembros de organismos directivos de entidades que ejerzan la potestad est
+ServicioPublico.lean,46,negar,sí,no podrán ser funcionarias ni funcionarios ni miembros de organismos directivos de entidades que ejerzan la potestad est
+ServicioPublico.lean,46,otro_articulo,sí,233
+ServicioPublico.lean,61,quitar_palabra,sí,el sector público comprende 1 los organismos y dependencias de las ejecutiva legislativa judicial electoral y de transpa
+ServicioPublico.lean,61,invertir_palabras,sí,el sector público comprende 1 los organismos y dependencias de funciones las ejecutiva legislativa judicial electoral y
+ServicioPublico.lean,61,negar,sí,el sector público comprende 1 los organismos y dependencias de las no funciones ejecutiva legislativa judicial electoral
+ServicioPublico.lean,61,otro_articulo,sí,226
+ServicioPublico.lean,63,quitar_palabra,sí,las entidades que integran régimen autónomo descentralizado
+ServicioPublico.lean,63,invertir_palabras,sí,las entidades que el integran régimen autónomo descentralizado
+ServicioPublico.lean,63,negar,sí,las entidades que integran no el régimen autónomo descentralizado
 ServicioPublico.lean,63,otro_articulo,sí,226
-ServicioPublico.lean,63,quitar_palabra,sí,las personas jurídicas creadas por acto de los gobiernos autónomos descentralizados
-ServicioPublico.lean,63,invertir_palabras,sí,las personas jurídicas creadas por normativo acto de los gobiernos autónomos descentralizados
-ServicioPublico.lean,63,negar,sí,las personas jurídicas creadas por acto no normativo de los gobiernos autónomos descentralizados
-ServicioPublico.lean,63,otro_articulo,sí,226
-ServicioPublico.lean,79,quitar_palabra,sí,estarán impedidos para ser candidatos a cargos de elección popular contratar con el estado para desempeñar empleos o car
-ServicioPublico.lean,79,invertir_palabras,sí,estarán impedidos para ser candidatos a cargos de elección para popular contratar con el estado para desempeñar empleos
-ServicioPublico.lean,79,negar,sí,estarán impedidos para ser candidatos a cargos de elección popular no para contratar con el estado para desempeñar emple
-ServicioPublico.lean,79,otro_articulo,sí,234
-ServicioPublico.lean,96,quitar_palabra,sí,la acción para perseguirlos y penas correspondientes serán imprescriptibles
-ServicioPublico.lean,96,invertir_palabras,sí,la acción para perseguirlos las y penas correspondientes serán imprescriptibles
-ServicioPublico.lean,96,negar,sí,la acción para perseguirlos y no las penas correspondientes serán imprescriptibles
-ServicioPublico.lean,96,otro_articulo,sí,234
-ServicioPublico.lean,104,quitar_palabra,sí,ejercerán solamente las competencias y facultades que les atribuidas en la constitución y la ley
-ServicioPublico.lean,104,invertir_palabras,sí,ejercerán solamente las competencias y facultades que sean les atribuidas en la constitución y la ley
-ServicioPublico.lean,104,negar,sí,ejercerán solamente las competencias y facultades que les no sean atribuidas en la constitución y la ley
-ServicioPublico.lean,104,otro_articulo,sí,227
-ServicioPublico.lean,120,quitar_palabra,sí,el ingreso al servicio público el ascenso y la promoción en carrera administrativa se realizarán mediante concurso de mé
-ServicioPublico.lean,120,invertir_palabras,sí,el ingreso al servicio público el ascenso y la promoción la en carrera administrativa se realizarán mediante concurso de
-ServicioPublico.lean,120,negar,sí,el ingreso al servicio público el ascenso y la promoción en no la carrera administrativa se realizarán mediante concurso
-ServicioPublico.lean,120,otro_articulo,sí,229
-ServicioPublico.lean,121,quitar_palabra,sí,con excepción de las servidoras y servidores públicos elección popular o de libre nombramiento y remoción
-ServicioPublico.lean,121,invertir_palabras,sí,con excepción de las servidoras y servidores de públicos elección popular o de libre nombramiento y remoción
-ServicioPublico.lean,121,negar,sí,con excepción de las servidoras y servidores públicos no de elección popular o de libre nombramiento y remoción
+ServicioPublico.lean,64,quitar_palabra,sí,los organismos y entidades creados la constitución o la ley
+ServicioPublico.lean,64,invertir_palabras,sí,los organismos y entidades por creados la constitución o la ley
+ServicioPublico.lean,64,negar,sí,los organismos y entidades creados no por la constitución o la ley
+ServicioPublico.lean,64,otro_articulo,sí,226
+ServicioPublico.lean,64,quitar_palabra,sí,las personas jurídicas creadas por acto de los gobiernos autónomos descentralizados
+ServicioPublico.lean,64,invertir_palabras,sí,las personas jurídicas creadas por normativo acto de los gobiernos autónomos descentralizados
+ServicioPublico.lean,64,negar,sí,las personas jurídicas creadas por acto no normativo de los gobiernos autónomos descentralizados
+ServicioPublico.lean,64,otro_articulo,sí,226
+ServicioPublico.lean,80,quitar_palabra,sí,estarán impedidos para ser candidatos a cargos de elección popular contratar con el estado para desempeñar empleos o car
+ServicioPublico.lean,80,invertir_palabras,sí,estarán impedidos para ser candidatos a cargos de elección para popular contratar con el estado para desempeñar empleos
+ServicioPublico.lean,80,negar,sí,estarán impedidos para ser candidatos a cargos de elección popular no para contratar con el estado para desempeñar emple
+ServicioPublico.lean,80,otro_articulo,sí,234
+ServicioPublico.lean,97,quitar_palabra,sí,la acción para perseguirlos y penas correspondientes serán imprescriptibles
+ServicioPublico.lean,97,invertir_palabras,sí,la acción para perseguirlos las y penas correspondientes serán imprescriptibles
+ServicioPublico.lean,97,negar,sí,la acción para perseguirlos y no las penas correspondientes serán imprescriptibles
+ServicioPublico.lean,97,otro_articulo,sí,234
+ServicioPublico.lean,105,quitar_palabra,sí,ejercerán solamente las competencias y facultades que les atribuidas en la constitución y la ley
+ServicioPublico.lean,105,invertir_palabras,sí,ejercerán solamente las competencias y facultades que sean les atribuidas en la constitución y la ley
+ServicioPublico.lean,105,negar,sí,ejercerán solamente las competencias y facultades que les no sean atribuidas en la constitución y la ley
+ServicioPublico.lean,105,otro_articulo,sí,227
+ServicioPublico.lean,121,quitar_palabra,sí,el ingreso al servicio público el ascenso y la promoción en carrera administrativa se realizarán mediante concurso de mé
+ServicioPublico.lean,121,invertir_palabras,sí,el ingreso al servicio público el ascenso y la promoción la en carrera administrativa se realizarán mediante concurso de
+ServicioPublico.lean,121,negar,sí,el ingreso al servicio público el ascenso y la promoción en no la carrera administrativa se realizarán mediante concurso
 ServicioPublico.lean,121,otro_articulo,sí,229
-ServicioPublico.lean,127,quitar_palabra,sí,su inobservancia provocará la de la autoridad nominadora
-ServicioPublico.lean,127,invertir_palabras,sí,su inobservancia provocará destitución la de la autoridad nominadora
-ServicioPublico.lean,127,negar,sí,su inobservancia provocará la no destitución de la autoridad nominadora
-ServicioPublico.lean,127,otro_articulo,sí,229
+ServicioPublico.lean,122,quitar_palabra,sí,con excepción de las servidoras y servidores públicos elección popular o de libre nombramiento y remoción
+ServicioPublico.lean,122,invertir_palabras,sí,con excepción de las servidoras y servidores de públicos elección popular o de libre nombramiento y remoción
+ServicioPublico.lean,122,negar,sí,con excepción de las servidoras y servidores públicos no de elección popular o de libre nombramiento y remoción
+ServicioPublico.lean,122,otro_articulo,sí,229
+ServicioPublico.lean,128,quitar_palabra,sí,su inobservancia provocará la de la autoridad nominadora
+ServicioPublico.lean,128,invertir_palabras,sí,su inobservancia provocará destitución la de la autoridad nominadora
+ServicioPublico.lean,128,negar,sí,su inobservancia provocará la no destitución de la autoridad nominadora
+ServicioPublico.lean,128,otro_articulo,sí,229
+ServicioPublico.lean,140,quitar_palabra,sí,el estado responderá civilmente por los daños y perjuicios causados a las personas por negligencia y descuido en la de l
+ServicioPublico.lean,140,invertir_palabras,sí,el estado responderá civilmente por los daños y perjuicios causados a las personas por negligencia y descuido en atenció
+ServicioPublico.lean,140,negar,sí,el estado responderá civilmente por los daños y perjuicios causados a las personas por negligencia y descuido en la no a
+ServicioPublico.lean,140,otro_articulo,sí,54
+ServicioPublico.lean,158,quitar_palabra,sí,serán responsables civil y penalmente por la deficiente prestación del servicio por la calidad defectuosa del producto c
+ServicioPublico.lean,158,invertir_palabras,sí,serán responsables civil y penalmente por la deficiente prestación del servicio por la calidad defectuosa del o producto
+ServicioPublico.lean,158,negar,sí,serán responsables civil y penalmente por la deficiente prestación del servicio por la calidad defectuosa del producto n
+ServicioPublico.lean,158,otro_articulo,sí,55
+ServicioPublico.lean,183,quitar_palabra,sí,serán servidoras o servidores públicos todas las personas que en cualquier forma o a cualquier trabajen presten servicio
+ServicioPublico.lean,183,invertir_palabras,sí,serán servidoras o servidores públicos todas las personas que en cualquier forma o a título cualquier trabajen presten s
+ServicioPublico.lean,183,negar,sí,serán servidoras o servidores públicos todas las personas que en cualquier forma o a cualquier no título trabajen preste
+ServicioPublico.lean,183,otro_articulo,sí,230
+ServicioPublico.lean,195,quitar_palabra,sí,las obreras y obreros del sector estarán sujetos al código de trabajo
+ServicioPublico.lean,195,invertir_palabras,sí,las obreras y obreros del público sector estarán sujetos al código de trabajo
+ServicioPublico.lean,195,negar,sí,las obreras y obreros del sector no público estarán sujetos al código de trabajo
+ServicioPublico.lean,195,otro_articulo,sí,230
 Territorio.lean,15,quitar_palabra,sí,dos o más regiones provincias cantones o contiguas podrán agruparse y formar mancomunidades
 Territorio.lean,15,invertir_palabras,sí,dos o más regiones provincias cantones parroquias o contiguas podrán agruparse y formar mancomunidades
 Territorio.lean,15,negar,sí,dos o más regiones provincias cantones o no parroquias contiguas podrán agruparse y formar mancomunidades

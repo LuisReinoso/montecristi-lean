@@ -85,6 +85,24 @@ theorem sin_cautelares_en_la_extraordinaria (p : PeticionCautelar)
     (h : p.enAccionExtraordinariaDeProteccion = true) : procedeCautelar p = false :=
   improcedencia_prevalece p (by simp [improcedenteCautelar, h])
 
+/-- Toda medida que la ley permite cabe en el Art. 87 de la Constitución: hay una violación o una
+amenaza. -/
+theorem cautelar_legal_es_constitucional (p : PeticionCautelar) (c : Bool)
+    (h : procedeCautelar p = true) :
+    Constitucion.cautelarConstitucional p.violacion p.amenazaInminente c = true := by
+  simp only [procedeCautelar, requisitosCautelares, Constitucion.cautelarConstitucional,
+    Bool.and_eq_true, Bool.or_eq_true] at h ⊢
+  exact h.1.imp id And.left
+
+/-- La ley pide más que la Constitución: el Art. 87 habla de "amenaza" sin calificarla, y el
+Art. 27 de la ley la exige inminente y grave. Una amenaza inminente que no es grave cabe en el
+primero y no en el segundo. -/
+theorem ley_mas_exigente_con_la_amenaza :
+    ∃ p : PeticionCautelar,
+      Constitucion.cautelarConstitucional p.violacion p.amenazaInminente false = true ∧
+        procedeCautelar p = false :=
+  ⟨⟨false, true, false, false, false, false, false, false⟩, by decide⟩
+
 /-- Una amenaza inminente de daño irreversible, sin otra vía, procede. -/
 example : procedeCautelar ⟨false, true, true, false, false, false, false, false⟩ = true := by
   decide

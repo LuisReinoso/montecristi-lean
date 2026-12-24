@@ -1,7 +1,7 @@
 import LeyesEcuador.Basico
 
 /-!
-# Derechos y garantías (Constitución, Arts. 42, 51, 66, 76, 79, 80, 84, 86, 88 a 94)
+# Derechos y garantías (Constitución, Arts. 18, 41, 42, 51, 66, 76, 79, 80, 84, 86 a 94, 99)
 
 Autor: Daniel Sánchez
 
@@ -455,5 +455,97 @@ example : requisitoPrevioHabeasData .actualizacionRectificacionEliminacionOAnula
 example : requisitoPrevioHabeasData .acceso .pendiente = .indeterminado := by decide
 example : requisitoPrevioHabeasData .usoIndebidoArt50Num3 .sinSolicitud = .noExigible := by decide
 example : requisitoPrevioHabeasData .acceso .atendidaIntegramente = .noCumplido := by decide
+
+/-! ## Art. 18: acceso a la información pública -/
+
+/-- Quién tiene la información que se pide. -/
+inductive PoseedorDeInformacion where
+  | entidadPublica
+  /-- Entidad privada que maneja fondos del Estado o realiza funciones públicas. -/
+  | privadaConFondosOFunciones
+  | privadaSinVinculo
+  deriving Repr, DecidableEq
+
+/-- Art. 18, numeral 2: toda persona tiene derecho a "Acceder libremente a la información
+generada en entidades públicas, o en las privadas que manejen fondos del Estado o realicen
+funciones públicas." -/
+def sujetaAlAcceso : PoseedorDeInformacion → Bool
+  | .privadaSinVinculo => false
+  | _ => true
+
+/-- Art. 18, numeral 2: "No existirá reserva de información excepto en los casos expresamente
+establecidos en la ley. En caso de violación a los derechos humanos, ninguna entidad pública
+negará la información." La segunda oración nombra solo a la entidad pública (I-260). -/
+def puedeNegarInformacion (p : PoseedorDeInformacion)
+    (reservaExpresaEnLaLey violacionDeDerechosHumanos : Bool) : Bool :=
+  match p with
+  | .entidadPublica => reservaExpresaEnLaLey && !violacionDeDerechosHumanos
+  | .privadaConFondosOFunciones => reservaExpresaEnLaLey
+  | .privadaSinVinculo => true
+
+/-- Sin una ley que la reserve, la información sujeta al acceso no se niega. -/
+theorem sin_ley_no_hay_reserva (p : PoseedorDeInformacion) (v : Bool)
+    (h : sujetaAlAcceso p = true) : puedeNegarInformacion p false v = false := by
+  cases p <;> simp_all [sujetaAlAcceso, puedeNegarInformacion]
+
+/-- Ante una violación de derechos humanos, ni la reserva legal permite a una entidad pública
+negar la información. -/
+theorem derechos_humanos_levantan_la_reserva (r : Bool) :
+    puedeNegarInformacion .entidadPublica r true = false := by
+  simp [puedeNegarInformacion]
+
+/-- Una reserva que cumple el Art. 91 (declarada antes de la petición y por autoridad
+competente) tampoco basta en ese caso: el Art. 18 no la exceptúa. -/
+theorem reserva_oponible_cede_ante_derechos_humanos :
+    reservaOponible true true = true
+      ∧ puedeNegarInformacion .entidadPublica (reservaOponible true true) true = false := by
+  decide
+
+/-! ## Art. 41: asilo y refugio -/
+
+/-- Art. 41: "No se aplicará a las personas solicitantes de asilo o refugio sanciones penales
+por el hecho de su ingreso o de su permanencia en situación de irregularidad." La excepción
+cubre solo ese hecho: otro delito se juzga como cualquiera. -/
+def sancionPenalVedadaPorArt41 (solicitaAsiloORefugio porIngresoOPermanenciaIrregular : Bool) :
+    Bool :=
+  solicitaAsiloORefugio && porIngresoOPermanenciaIrregular
+
+theorem otro_delito_no_queda_cubierto (s : Bool) :
+    sancionPenalVedadaPorArt41 s false = false := by
+  cases s <;> rfl
+
+example : sancionPenalVedadaPorArt41 true true = true := by decide
+
+/-! ## Art. 87: medidas cautelares -/
+
+/-- Art. 87: "Se podrán ordenar medidas cautelares conjunta o independientemente de las acciones
+constitucionales de protección de derechos, con el objeto de evitar o hacer cesar la violación o
+amenaza de violación de un derecho." Que haya o no otra acción no cambia la respuesta. -/
+def cautelarConstitucional (violacion amenaza _conOtraAccion : Bool) : Bool :=
+  violacion || amenaza
+
+theorem cautelar_no_depende_de_otra_accion (v a c c' : Bool) :
+    cautelarConstitucional v a c = cautelarConstitucional v a c' := rfl
+
+theorem sin_violacion_ni_amenaza_no_hay_cautelar (c : Bool) :
+    cautelarConstitucional false false c = false := rfl
+
+/-! ## Art. 99: acción ciudadana -/
+
+/-- Cómo se presenta la acción ciudadana. -/
+inductive FormaAccionCiudadana where
+  | individual
+  | enRepresentacionDeLaColectividad
+  deriving Repr, DecidableEq
+
+/-- Art. 99: "La acción ciudadana se ejercerá en forma individual o en representación de la
+colectividad, cuando se produzca la violación de un derecho o la amenaza de su afectación". -/
+def procedeAccionCiudadana (_forma : FormaAccionCiudadana) (violacion amenaza : Bool) : Bool :=
+  violacion || amenaza
+
+/-- La acción ciudadana y las medidas cautelares se abren con los mismos hechos: basta la
+amenaza. -/
+theorem accion_ciudadana_mismos_hechos_que_cautelar (f : FormaAccionCiudadana) (v a c : Bool) :
+    procedeAccionCiudadana f v a = cautelarConstitucional v a c := rfl
 
 end LeyesEcuador.Constitucion

@@ -18,7 +18,7 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 7.662 citas: 479 de la Constitución, 780 del Código
+El informe contiene 7.685 citas: 502 de la Constitución, 780 del Código
 del Trabajo y 6.403 de las otras 15 leyes (el detalle por ley está en la
 cobertura del README). Los controles de ambas normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
@@ -64,8 +64,8 @@ frase. Elige el siguiente artículo existente que el comentario no nombra y
 vuelve al primero al llegar al final. Si no hay otro, omite esa prueba. El
 destino puede contener la misma frase. En ese caso la mutación sobrevive.
 
-Tras fusionar los PRs #10 a #15, el [informe](../data/mutacion-citas.csv)
-registra 476 citas y 2.019 mutaciones. Se detectan 2.017 y sobreviven dos.
+Al 24-XII-2026, el [informe](../data/mutacion-citas.csv)
+registra 499 citas y 2.111 mutaciones. Se detectan 2.109 y sobreviven dos.
 
 - Una frase del Art. 35 también aparece en el Art. 36.
 - Al cambiar «tercera» por «cuarta» en una cita del Art. 129 se obtiene una
@@ -318,19 +318,19 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 ## Cobertura de la Constitución
 
-`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 255 formalizados, 189 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
+`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 270 formalizados, 174 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
 su módulo. Las citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
-**Formalizados (255):** 6–8, 11, 28, 35–38, 42, 46–47, 49, 51, 57, 61–68, 76–77, 79–80, 84, 86, 88–94, 100–101, 103–110, 112–115, 117–140, 142–154, 157, 160, 162, 164–166, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–222, 224–226, 228, 230–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 266–267, 269, 271, 273–274, 279–280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 323, 326–328, 330, 332, 339, 345, 348, 352–356, 362, 365–366, 369–374, 376, 378–379, 389–390, 396–398, 401, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.
+**Formalizados (270):** 5–8, 11, 18, 28, 35–38, 41–42, 46–47, 49, 51, 53–54, 57, 61–68, 76–77, 79–80, 84, 86–94, 99–101, 103–110, 112–115, 117–140, 142–154, 157, 159–162, 164–166, 168, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–226, 228–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 266–267, 269, 271, 273–274, 279–280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 322–323, 326–328, 330, 332, 339, 345, 348, 352–356, 362, 364–366, 369–374, 376, 378–379, 389–390, 396–398, 401–402, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.
 
-**Sin regla (189):** principios, declaraciones de derechos sin condición
+**Sin regla (174):** principios, declaraciones de derechos sin condición
 computable, y los artículos que son solo organización o remisión a la ley.
 
 **Reclasificados de pendiente a sin regla (16):**
 
-- 17, 39, 43, 52, 53, 57, 69, 81, 97: derechos o deberes declarativos, sin
+- 17, 39, 43, 52, 57, 69, 81, 97: derechos o deberes declarativos, sin
   cifra ni condición computable. El Art. 39 no define la edad de los jóvenes.
 - 125: delega en la ley el número y la composición de las comisiones.
 - 199: el número de notarías y las tasas las fija el Consejo; sin cifra.
@@ -342,6 +342,13 @@ Los Arts. 37, 147, 154, 212 y 219 estuvieron en esta lista y luego se
 formalizaron: el 37 por la gratuidad de la salud y las rebajas, y las listas de
 atribuciones con el mismo criterio que las competencias (261–264 y 267).
 
+
+**Reclasificados de sin regla a formalizado (15), 24-XII-2026:** 5, 18, 41, 53, 54, 87, 99, 159,
+161, 168, 223, 229, 322, 364 y 402. Se releyeron los 189 artículos sin regla contra el texto
+vigente. Estos quince fijan una prohibición, una responsabilidad o una procedencia con una condición
+que se puede comprobar, el mismo criterio de los Arts. 51, 76 y 91. Los otros 174 enuncian
+principios, objetivos o deberes generales, o remiten a la ley. Las lecturas nuevas son I-260 a I-263,
+abiertas.
 
 **Interpretaciones abiertas nuevas:** I-25 a I-47, todas en estado "Abierta"
 (`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,
