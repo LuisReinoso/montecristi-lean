@@ -94,6 +94,7 @@ norms = {
     "lofl": ("FuncionLegislativa", "lofl-edicioneslegales-2026.pdf"),
     "cofj": ("CodigoFuncionJudicial", "cofj-edicioneslegales-2026.pdf"),
     "lopc": ("ParticipacionCiudadana", "lopc-edicioneslegales-2024.pdf"),
+    "lotttsv": ("Transito", "lotttsv-lexis-bomberosquito-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -102,12 +103,14 @@ norms = {
 # En el COOTAD, los Arts. 364 a 413 se derogaron sin dejar encabezados.
 # En el Código de la Niñez, la ley de alimentos sustituyó los Arts. 126 a 147 por
 # artículos sin número (R.O.-S. 643, 28-VII-2009).
+# En la LOTTTSV, los Arts. 106 a 146 se derogaron sin dejar encabezados.
 max_gaps = {
     "ley-seguridad-social": 20,
     "codigo-tributario": 55,
     "ley-companias": 7,
     "cootad": 51,
     "cona": 23,
+    "lotttsv": 42,
 }
 # Artículos del texto que el ledger cuenta dentro de otro (docs/fuentes.md).
 grouped_articles = {
@@ -262,6 +265,16 @@ for norm, file_name in current_files.items():
     if norm == "lofl":
         current = re.sub(
             r"\bArt\.-? (95\.1|95\.2|127\.1)(?::|\.-?)", r"Art. \1.-", current
+    # La LOTTTSV escribe los derogados sin guion ("Art. 10.Nota:"), dos
+    # artículos con guion en el número ("Art. 30-1.-", "Art. 30-1A.-") y cinco
+    # con letra y número ("Art. 49A.1.-"), que se cuentan como innumerados
+    # tras el 49A.
+    if norm == "lotttsv":
+        current = re.sub(r"\bArt\. 30-1(A?)\.-", r"Art. 30.1\1.-", current)
+        current = re.sub(r"\bArt\. 49A\.\d\.-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\.? \(\.\.\.\)\.?(?=Nota:)", "Art. (...).- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+(?:\.\d+)?[A-Z]?)\.(?=Nota:)", r"Art. \1.- ", current
         )
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior

@@ -1600,6 +1600,55 @@ Se bajaron 87 leyes de la lista de leyes aprobadas de la Asamblea (diciembre de 
 ellas el nombre de esta ley: ninguna la reforma. Catorce están publicadas en imagen y se leyeron con OCR el
 25-XII-2026, solo para esa búsqueda.
 
+## Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial (LOTTTSV)
+
+R.O.-S. 398, 7-VIII-2008. El COIP (R.O.-S. 180, 10-II-2014) derogó las infracciones de los Arts. 106 a 146 y el
+procedimiento; hoy están en sus Arts. 371 a 392. La ley del R.O.-S. 512, 10-VIII-2021, sustituyó la mayor parte
+del articulado.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | R.O.-4S. 140, 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/lotttsv26.pdf> |
+| Ley Orgánica Reformatoria a la LOTTTSV, R.O.-7S. 380 (imagen) | 30-IX-2026 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzExODE4Y2QtMmFlNy00NWE0LWIyZDMtNWU4ZTUwYjlhNTMxLnBkZiJ9> |
+| Ley de Ciberseguridad, R.O.-5S. 290 (Art. 12) | 22-V-2026 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTU2YzBiOTQtNzU3ZC00YzQ3LTk2NTItMTJiNjFkZGZiMDQzLnBkZiJ9> |
+
+El archivo local es `data/raw/comparacion/lotttsv-lexis-bomberosquito-2026.pdf` (SHA-256 empieza por
+`ce53a097b801ed30`).
+
+### Qué texto rige
+
+- La reforma del 30-IX-2026 tiene 78 artículos y rige desde su publicación. La copia de Lexis no la trae: está
+  transcrita en `data/reformas/lotttsv.txt` con OCR. Se compararon con la imagen las páginas 13, 14, 16, 20, 23,
+  24, 48, 50, 59, 60, 64, 68, 69, 70 y 84; las demás solo se leyeron en el OCR.
+- La Ley de Ciberseguridad agregó un inciso al Art. 64B. La reforma de septiembre sustituyó el artículo entero y
+  el inciso quedó sin objeto.
+- La Ley de Integridad Pública (R.O.-3S. 68, 26-VI-2025) agregó una letra al Art. 30.3A. La sentencia
+  52-25-IN/25 (R.O. E.C. 96, 3-X-2025) la declaró inconstitucional, el R.O.-4S. 140 la volvió a poner y la reforma
+  de 2026 la eliminó.
+- El Decreto Ley 477 (R.O.-5S. 700, 10-XII-2024) cambió los Arts. 30.3A, 30.4 y 179B. Lexis anota que la Corte lo declaró
+  inconstitucional con efecto retroactivo (R.O.-S. 8, 27-III-2025).
+- Después del 30-IX-2026 se buscó el nombre de la ley en el OCR de las leyes publicadas hasta el 24-XII-2026
+  (entre ellas la del COOTAD, R.O.-3S. 425, 9-XII-2026, que solo la menciona). No se encontró otra reforma.
+- La reforma de 2026 también cambió el COIP (Arts. 388.10, 389.13 a 15 y 392.16).
+
+### Sentencias
+
+- 18-11-IN/25: solo cambia el Art. 386.3 del COIP; no anula nada vigente de esta ley.
+- 83-15-IN/21: desestimó la acción contra los Arts. 147 y 148.
+- 71-14-CN/19: la notificación de una fotomulta tiene que ser efectiva. El Art. 179B recoge esa regla.
+- 106-20-IN/24: trata del Art. 386 del COIP.
+
+### Cómo se numeró
+
+- "Art. 49A.1" a "49A.5" son `innumerado-tras-49A-1` a `-5`; "214.z.1" es `innumerado-tras-214Z-7`; "30-1A", "64.c"
+  y similares son 30.1A, 64C.
+- Los Arts. 106 a 146 y 153 a 159 se derogaron sin dejar encabezado y no tienen fila.
+- La reforma deroga el "artículo 86.b": es el Art. 86B, porque el 86 no tiene letras.
+- Las disposiciones generales y transitorias no están en el ledger. La Trigésima Cuarta (pronto pago) se
+  formalizó y va en la fila del Art. 240B, donde queda al partir el texto.
+- El Reglamento no está formalizado. Los tipos de licencia, los rangos moderados de velocidad y la duración de los
+  títulos habilitantes salen de él o de la Agencia: entran como dato o quedan fuera.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

@@ -1,0 +1,287 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto de la ley
+2,sin_regla,,catálogo de principios
+3,sin_regla,,principios que el Estado garantiza en el transporte público
+3A,sin_regla,,prioridad de la movilidad; política pública sin medida ni plazo
+4,sin_regla,,educación vial obligatoria; sin cifra ni plazo
+4A,sin_regla,,contenidos audiovisuales en el transporte público; el incumplimiento remite a las sanciones de la ley
+5,sin_regla,,capacitación de conductores a cargo del Estado
+6,sin_regla,,el Estado es propietario de las vías públicas
+7,sin_regla,,las vías son bienes nacionales de uso público
+8,sin_regla,,estado de excepción: remite a la autoridad competente
+9,sin_regla,,quiénes circulan por las vías; remite a la ley y al reglamento
+10,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+11,sin_regla,,participación ciudadana
+12,sin_regla,,lineamientos generales de la movilidad
+13,sin_regla,,enumera los órganos del sector
+14,sin_regla,,el Presidente define el ministerio rector
+15,sin_regla,,funciones del ministerio rector
+16,sin_regla,,naturaleza jurídica de la Agencia Nacional de Tránsito
+17,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,mayoría absoluta con voto dirimente (I-2201); cuatro miembros bastan para convocar
+18,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,ocho miembros con voto desde la reforma de 2026; dos asientos de GAD (I-2202)
+19,sin_regla,,prohíbe a los miembros del Directorio interferir en la administración; no fija consecuencia
+20,sin_regla,,funciones del Directorio
+21,sin_regla,,resoluciones motivadas y publicadas en el Registro Oficial
+22,sin_regla,,funciones del Presidente del Directorio
+23,sin_regla,,naturaleza del Consejo Consultivo
+24,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,el Consejo Consultivo se convoca cada mes
+25,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,nueve delegados
+26,derogado,,"derogado por la ley del R.O.-S. 415, 29-III-2011"
+27,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,"presidente y secretario del Consejo salen del Directorio, por mayoría simple (I-2203)"
+27A,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,la Mesa Técnica sesiona de manera bimensual (I-2204)
+28,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,requisitos del Director Ejecutivo e incompatibilidad por dos años
+29,sin_regla,,funciones del Director Ejecutivo
+30,sin_regla,,recursos de la Agencia
+30.1,sin_regla,,régimen de vigilantes y agentes civiles; remite a otras leyes
+30.1A,sin_regla,,funciones de la dirección policial de tránsito
+30.1B,sin_regla,,control policial en carretera; reparto de competencias
+30.1C,sin_regla,,controles integrados entre instituciones
+30.2,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,el contratista de radares no cobra por porcentaje de multas
+30.3,sin_regla,,planificación del control por los GAD
+30.3A,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,"requisitos de los medios tecnológicos: informe, calibración, veinte días de socialización y señal a 500 metros (I-2220)"
+30.4,sin_regla,,atribuciones de los GAD
+30.5,sin_regla,,competencias de los GAD
+44,derogado,,"derogado por la ley del R.O.-S. 303, 19-X-2010, y otra vez por la del R.O.-S. 415, 29-III-2011"
+45,derogado,,"derogado por la ley del R.O.-S. 303, 19-X-2010, y otra vez por la del R.O.-S. 415, 29-III-2011"
+46,sin_regla,,define el transporte terrestre automotor
+47,formalizado,LeyesEcuador/Transito/TransitoTarifas.lean,estudio de costos cada cuatro años
+47A,formalizado,LeyesEcuador/Transito/TransitoTarifas.lean,tarifa con estudio técnico y metodología nacional
+48,formalizado,LeyesEcuador/Transito/TransitoTarifas.lean,"atención preferente y tarifas diferenciadas; comparadas con el Art. 87 de la LOPD (I-2215, I-2216)"
+48A,formalizado,LeyesEcuador/Transito/TransitoTarifas.lean,distintivo gratuito que vale si viaja la persona con discapacidad
+49,sin_regla,,régimen de mercancías peligrosas; remite a normas técnicas
+49A,sin_regla,,competencia de la Agencia sobre mercancías peligrosas
+innumerado-tras-49A-1,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,"Art. 49A.1: leves de mercancías peligrosas, 10 remuneraciones y hasta 30 días"
+innumerado-tras-49A-2,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,"Art. 49A.2: graves, 15 remuneraciones y hasta 45 días"
+innumerado-tras-49A-3,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,"Art. 49A.3: muy graves, 20 remuneraciones y 180 días; la reincidencia revoca (I-2211)"
+innumerado-tras-49A-4,sin_regla,,Art. 49A.4: quién sanciona y qué medidas cautelares puede tomar; sin cifra
+innumerado-tras-49A-5,sin_regla,,Art. 49A.5: contenido de la resolución sancionadora
+50,sin_regla,,fomento de sistemas intermodales
+51,sin_regla,,enumera las clases de servicio; los títulos de cada una están en los Arts. 57 a 76
+52,sin_regla,,garantía estatal del transporte público
+53,sin_regla,,prohíbe el monopolio; no dice desde qué participación lo hay
+54,sin_regla,,"aspectos que debe atender el servicio, sin medida"
+55,sin_regla,,el transporte público es servicio estratégico
+56,sin_regla,,quién puede prestar el servicio público; el título está en los Arts. 72 a 76
+56A,sin_regla,,tipos de transporte público de pasajeros
+57,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,transporte comercial con permiso de operación; carga pesada sin rutas ni frecuencias
+57.1,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,póliza obligatoria para operadoras de servicio público y comercial
+58,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,cuenta propia: registro en línea para bienes y autorización para personas
+58.1,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,"transporte particular, sin título"
+59,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,internacional: contrato de operación
+60,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,fronterizo: contrato o permiso
+61,sin_regla,,servicios conexos: terminales y puertos secos; remite a la normativa técnica
+62,sin_regla,,normas de funcionamiento de terminales
+62A,sin_regla,,plataformas digitales; remite a la regulación de la Agencia
+63,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+64,sin_regla,,control de los terminales y servicios conexos
+64A,sin_regla,,sistema nacional de peajes; plataforma y finalidades
+64B,sin_regla,,medios electrónicos interoperables en los peajes; remite a la norma técnica
+64C,sin_regla,,define el transporte de bienes a domicilio en motocicleta
+64D,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,"requisitos del repartidor en motocicleta, comparados con el COIP 389.13 a 15 (I-2226)"
+64E,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean,el extranjero deja de poder conducir al terminar la visita temporal
+64F,sin_regla,,registro nacional de repartidores; la inscripción se exige en el Art. 64D
+64G,sin_regla,,"define las motocicletas y similares eléctricos y manda pagar la tasa SPPAT, que ya cubre a todo vehículo"
+64H,sin_regla,,define los vehículos de movilidad personal
+64I,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,vías donde no circula la micromovilidad
+64J,sin_regla,,promoción de la micromovilidad
+65,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,servicio puerta a puerta solo con vehículos eléctricos o híbridos
+65A,sin_regla,,modelo de gestión de las operadoras; remite al reglamento
+66,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,"intracantonal: GAD, o la Agencia donde el GAD no asumió la competencia"
+67,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,"intraprovincial: GAD regional, o la Agencia fuera de una región (I-2212)"
+67.1,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+68,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,interprovincial: la Agencia
+69,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,internacional: la Agencia
+70,sin_regla,,define tipo de transporte terrestre
+71,sin_regla,,especificaciones técnicas que quedan en los reglamentos
+72,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,clases de título; el Estado opera sin contrato; dos o más cantones van a la Agencia
+72.1,sin_regla,,dispositivo electrónico de identificación; remite a la normativa secundaria
+73,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,"estudio de necesidad, salvo en la carga pesada"
+73A,sin_regla,,el procedimiento lo regula cada autoridad
+74,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,títulos que da la Agencia (I-2212)
+75,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,"títulos intracantonales del GAD, salvo escolar e institucional"
+76,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,"contrato y permiso para personas jurídicas, con la excepción del comunitario rural"
+77,sin_regla,,define operadora de transporte
+77A,sin_regla,,define compañía de alquiler de vehículos
+77B,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,leves de compañías de alquiler: 5 remuneraciones
+77C,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,graves de compañías de alquiler: 10 remuneraciones y hasta 20 días
+77D,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,muy graves de compañías de alquiler: 20 remuneraciones y 180 días
+77E,sin_regla,,quién sanciona a las compañías de alquiler y qué medidas puede tomar; sin cifra
+77F,sin_regla,,contenido de la resolución sancionadora
+78,sin_regla,,la clase de automotor la fija el reglamento
+79,sin_regla,,objeto social único de las operadoras
+79A,sin_regla,,la jornada máxima la fija la autoridad del trabajo; la ley no da el número de horas
+79.1,sin_regla,,dispositivos de seguridad que fija la Agencia
+79.2,sin_regla,,responsabilidad por daños a usuarios; el monto se prueba en juicio
+80,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,leves de operadoras: 4 remuneraciones; información en término de cuatro días
+81,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,graves de operadoras: 6 remuneraciones; reincidencia en seis meses
+82,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,muy graves de operadoras: 8 remuneraciones; reincidencia en seis meses
+82.1,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,infracciones por cuenta propia; sin medida para los bienes propios (I-2229)
+83,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,medida cautelar de hasta sesenta días
+83A,sin_regla,,incentivos que define cada autoridad
+84,sin_regla,,contenido de la resolución y medios de prueba; remite al Código Orgánico Administrativo
+84A,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,"cuenta propia: quince días de suspensión y, probada la infracción, revocatoria"
+85,sin_regla,,apelación según el Código Orgánico Administrativo
+85A,formalizado,LeyesEcuador/Transito/TransitoSanciones.lean,"prescripción a uno, tres y cinco años"
+85B,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,el Estado arrienda cuenta propia solo sin oferta local ni nacional (I-2213)
+innumerado-tras-85B-1,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,"prohibido contratar a personas naturales, salvo la que tiene permiso comunitario rural (I-2228)"
+innumerado-tras-85B-2,sin_regla,,control de quienes contratan transporte sin título
+innumerado-tras-85B-3,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+86,sin_regla,,certificado de homologación previo al ingreso al país
+innumerado-tras-86-1,formalizado,LeyesEcuador/Transito/TransitoTitulos.lean,cobro electrónico para cooperativas y GAD de más de 200 mil habitantes (I-2214)
+86A,sin_regla,,registro nacional integral del transporte
+86B,derogado,,"derogado por la Ley Reformatoria del R.O.-7S. 380, 30-IX-2026"
+86C,sin_regla,,área especializada en datos de la Agencia
+86D,sin_regla,,define el registro de patrones de movilidad
+86E,sin_regla,,recopilación y análisis de datos
+86F,sin_regla,,evaluación de vehículos importados de forma individual; remite a la reglamentación técnica
+87,sin_regla,,quiénes están sujetos al libro de tránsito
+88,sin_regla,,objetivos de la ley en tránsito
+89,sin_regla,,la circulación exige autorización administrativa previa
+90,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean,mayoría de edad; permiso desde los dieciséis años con garantía de 25 remuneraciones (I-2207)
+91,sin_regla,,la vigencia de las autorizaciones depende de mantener los requisitos
+92,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean,el curso se exige solo para la primera licencia
+93,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean,educación básica media para el curso no profesional
+94,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean,exámenes anuales del conductor profesional; reentrenamiento al agotar los intentos
+95,sin_regla,,categorías de licencia; los tipos los define el reglamento
+96,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean,requisitos del curso profesional y cinco años de vigencia (I-2208)
+96A,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean,licencias extranjeras: visita temporal o un año
+97,formalizado,LeyesEcuador/Transito/TransitoPuntos.lean,treinta puntos por cinco años
+98,formalizado,LeyesEcuador/Transito/TransitoPuntos.lean,"curso voluntario: 15, 10 y 5 puntos, una vez al año, tres por vigencia"
+98A,formalizado,LeyesEcuador/Transito/TransitoPuntos.lean,"pérdida total: 60, 120, 365 días y cinco años (I-2205, I-2206)"
+98B,formalizado,LeyesEcuador/Transito/TransitoPuntos.lean,la renovación conserva el saldo de puntos
+98C,formalizado,LeyesEcuador/Transito/TransitoPuntos.lean,cuatro puntos por año limpio y mitad de la especie
+99,sin_regla,,"quién puede anular, revocar o suspender licencias; las causas están en el Art. 100"
+100,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean LeyesEcuador/Transito/TransitoPuntos.lean,"anulación, revocación y suspensión (I-2209)"
+101,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,vehículo nuevo con matrícula y placas; casco con la motocicleta
+101A,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,dos placas en todo vehículo (I-2222)
+101B,sin_regla,,identificación electrónica para traslado de vehículos nuevos; vigencia a cargo de la Agencia
+101.1,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,unidades de carga matriculadas en 72 horas
+102,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,"traspaso en un mes, comparado con los treinta días del COIP 392.13 (I-2223)"
+103,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,requisitos para matricular
+104,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,matrícula de cinco años con pago anual
+105,sin_regla,,remite a las normas andinas y convenios
+147,sin_regla,,jurisdicción y competencia en infracciones de tránsito
+147A,sin_regla,,registro de sanciones por circunscripción
+148,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,juez penal donde no hay juzgado de tránsito
+149,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+150,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+151,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+152,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+160,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+161,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+162,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+163,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,parte policial en veinticuatro horas
+164,sin_regla,,el parte policial es referencial; lo valora el juez
+165,sin_regla,,facultad de detener y aprehensión de vehículos según el COIP
+165.1,sin_regla,,formato único del parte y custodia de vehículos
+166,sin_regla,,quién practica las pericias
+167,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+168,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+169,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+170,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+171,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+172,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+173,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+174,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+175,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+176,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+177,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+178,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+178.1,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+179,formalizado,LeyesEcuador/Transito/TransitoLicencias.lean LeyesEcuador/Transito/TransitoNotificacion.lean LeyesEcuador/Transito/TransitoVehiculos.lean,boleta en 72 horas; sin notificación no hay cobro
+179A,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,la boleta no impugnada o el acta son título de crédito
+179B,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,impugnación en término de tres días; sin conductor identificado no hay rebaja de puntos
+180,derogado,,"derogado por la Disposición Derogatoria Décimo Octava del COIP (R.O.-S. 180, 10-II-2014)"
+181,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,"casco, prenda reflectiva y cinturón"
+181.1,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,vehículos a motor prohibidos en la playa; multa del COIP 388.10
+182,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,negarse a la prueba presume el máximo grado de intoxicación (I-2221)
+183,sin_regla,,deber de obedecer las señales
+184,sin_regla,,publicidad que no puede incitar a infringir; lo aprecia la autoridad
+185,sin_regla,,objetivos de la educación vial
+186,sin_regla,,programas educativos
+187,sin_regla,,capacitación del personal médico
+188,formalizado,LeyesEcuador/Transito/TransitoEscuelas.lean,programas gratuitos dos veces al año; práctica presencial
+188A,formalizado,LeyesEcuador/Transito/TransitoEscuelas.lean,"horas de práctica: 25 a 40 %, y al menos 40 % en el curso profesional (I-2217)"
+189,sin_regla,,normativa de las escuelas a cargo del Directorio
+190,sin_regla,,tipos de escuelas que dicta el Directorio
+191,sin_regla,,quién sanciona a las escuelas; las sanciones están en el Art. 194
+192,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+192.1,sin_regla,,los institutos y universidades dictan los cursos por convenio con la Agencia
+193,formalizado,LeyesEcuador/Transito/TransitoEscuelas.lean,subsanación en término de treinta días y suspensión provisional de hasta quince
+194,formalizado,LeyesEcuador/Transito/TransitoEscuelas.lean LeyesEcuador/Transito/TransitoSanciones.lean,"faltas de las escuelas: 5, 10 y 20 remuneraciones; dos muy graves en cinco años revocan (I-2210, I-2218, I-2219)"
+195,sin_regla,,la sanción administrativa no excluye las acciones civiles o penales
+196,sin_regla,,programas para reducir siniestros
+196A,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,vidrios polarizados: quién puede y permiso anual
+196B,sin_regla,,ejecución de programas de seguridad vial
+196C,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,retención infantil en vehículos particulares
+197,sin_regla,,red de emergencias
+198,sin_regla,,derechos de los peatones
+199,sin_regla,,obligaciones de los peatones; la multa está en el COIP
+200,sin_regla,,preferencia de paso de las personas con discapacidad
+201,formalizado,LeyesEcuador/Transito/TransitoTarifas.lean,"tarifas especiales por respetar, con los estudiantes"
+202,sin_regla,,obligaciones de los pasajeros
+203,sin_regla,,auxilio policial a los usuarios
+204,sin_regla,,"derechos de los ciclistas, sin cifra ni plazo"
+204A,sin_regla,,deberes de los ciclistas
+204B,sin_regla,,prohibiciones a conductores de motocicletas; la multa está en el COIP
+204C,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,chaleco reflectivo de 18:00 a 6:00 y un metro de la orilla
+204D,sin_regla,,formación de conductores de motocicletas
+204E,sin_regla,,cursos y campañas
+205,sin_regla,,certificado de homologación para vender vehículos y repuestos
+206,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,la revisión técnica vale en todo el país
+206A,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,revisión técnica antes de matricular el transporte público y comercial
+207,sin_regla,,homologación de dispositivos
+208,sin_regla,,regulación de la señalización
+209,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,auditor vial: ingeniero civil acreditado con cinco años de experiencia
+210,sin_regla,,control de la Contraloría sobre las auditorías viales
+211,sin_regla,,emisiones y ruido según la normativa vigente
+212,sin_regla,,dispositivos anticontaminantes de importadores y ensambladores
+213,sin_regla,,revisión completa de vehículos donados al Estado
+214,sin_regla,,contaminación visual
+214A,sin_regla,,interés público de la movilidad eléctrica
+214B,sin_regla,,incentivos que establecen el gobierno y los GAD
+214C,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,eléctricos exentos de la restricción de circulación
+214D,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,eléctricos con parqueo público gratuito
+214E,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,2 % de plazas para eléctricos (I-2227)
+214F,sin_regla,,distintivo en la matrícula de los eléctricos
+214G,sin_regla,,define la movilidad activa
+214H,sin_regla,,fomento de la caminata y la bicicleta
+214I,sin_regla,,jerarquía de movilidad en la política pública
+214J,sin_regla,,objetivos de la movilidad activa
+214K,sin_regla,,sistema de información de movilidad
+214L,sin_regla,,dependencias de planificación
+214M,sin_regla,,"presupuesto, sin porcentaje"
+214N,sin_regla,,principios de la movilidad activa
+214O,sin_regla,,criterios de planificación
+214P,sin_regla,,actividades recreativas
+214Q,sin_regla,,intervenciones temporales
+214R,sin_regla,,"bicicleta pública, facultativa"
+214S,formalizado,LeyesEcuador/Transito/TransitoMovilidad.lean,"30 km/h en zonas pacificadas y 20 en escolares, sin rango moderado; sanción del COIP"
+214T,sin_regla,,intermodalidad
+214U,sin_regla,,incentivos a servidores y empleados
+214V,sin_regla,,registro de biciusuarios
+214W,sin_regla,,"red de bici parqueaderos, sin número de plazas"
+214X,sin_regla,,"espacio para bicicletas en edificios públicos, sin número de plazas"
+214Y,sin_regla,,estructuras portabicicletas
+214Z,sin_regla,,"naturaleza, fondo y destino de los recursos del SPPAT; la tasa está en los innumerados siguientes"
+innumerado-tras-214Z-1,sin_regla,,obligación del Estado de garantizar las prestaciones
+innumerado-tras-214Z-2,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,recargo del 15 % por mes o fracción en la tasa SPPAT (I-2224)
+innumerado-tras-214Z-3,sin_regla,,derecho de las víctimas; límites y exclusiones en el reglamento
+innumerado-tras-214Z-4,sin_regla,,"valores de las prestaciones médicas, que aprueba la autoridad"
+innumerado-tras-214Z-5,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,lo que el SPPAT no cubre lo paga el causante
+innumerado-tras-214Z-6,sin_regla,,el SPPAT no sustituye la responsabilidad civil
+innumerado-tras-214Z-7,formalizado,LeyesEcuador/Transito/TransitoVehiculos.lean,Art. 214.z.1: tasa proporcional de los vehículos de matrícula extranjera (I-2225)
+230,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+231,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+232,derogado,,"derogado por la ley del R.O.-S. 415, 29-III-2011"
+233,derogado,,"derogado por la ley del R.O.-S. 415, 29-III-2011"
+234,sin_regla,,naturaleza jurídica de la CTE
+235,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,cinco miembros en el Directorio de la CTE
+235A,formalizado,LeyesEcuador/Transito/TransitoGobernanza.lean,requisitos del Director Ejecutivo de la CTE
+236,derogado,,"derogado por la ley del R.O.-S. 512, 10-VIII-2021"
+237,sin_regla,,"designación del Director Ejecutivo de la CTE, de una terna del ministro"
+238,sin_regla,,atribuciones del Director Ejecutivo de la CTE
+239,sin_regla,,atribuciones del Directorio de la CTE
+240,sin_regla,,patrimonio de la CTE
+240A,sin_regla,,naturaleza de la dirección policial de tránsito
+240B,formalizado,LeyesEcuador/Transito/TransitoNotificacion.lean,"la fila cubre la Disposición General Trigésima Cuarta (pronto pago), que el consolidado deja tras este artículo; el artículo define a los servidores policiales de tránsito"

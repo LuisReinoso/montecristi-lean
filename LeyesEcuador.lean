@@ -511,3 +511,13 @@ import LeyesEcuador.RecursosHidricos.AguaServidumbres
 import LeyesEcuador.RecursosHidricos.AguaAprovechamientos
 import LeyesEcuador.RecursosHidricos.AguaSanciones
 import LeyesEcuador.RecursosHidricos.AguaVigencia
+import LeyesEcuador.Transito.TransitoGobernanza
+import LeyesEcuador.Transito.TransitoTitulos
+import LeyesEcuador.Transito.TransitoTarifas
+import LeyesEcuador.Transito.TransitoSanciones
+import LeyesEcuador.Transito.TransitoEscuelas
+import LeyesEcuador.Transito.TransitoLicencias
+import LeyesEcuador.Transito.TransitoPuntos
+import LeyesEcuador.Transito.TransitoNotificacion
+import LeyesEcuador.Transito.TransitoVehiculos
+import LeyesEcuador.Transito.TransitoMovilidad

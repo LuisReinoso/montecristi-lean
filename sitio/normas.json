@@ -497,6 +497,21 @@
     "referencias": []
   },
   {
+    "clave": "lotttsv",
+    "nombre": "Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial",
+    "corto": "Ley de Tránsito",
+    "detalle": "Registro Oficial Suplemento 398, 7 de agosto de 2008, con sus reformas hasta el 30 de septiembre de 2026",
+    "carpeta": "Transito",
+    "norma_citas": "lotttsv",
+    "prefijos": [
+      "LOTTTSV"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lotttsv.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
