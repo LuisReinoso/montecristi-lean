@@ -411,3 +411,12 @@ import LeyesEcuador.PoderDeMercado.MercadoRecursos
 import LeyesEcuador.PoderDeMercado.MercadoInfracciones
 import LeyesEcuador.PoderDeMercado.MercadoMultas
 import LeyesEcuador.PoderDeMercado.MercadoDelacion
+import LeyesEcuador.Inquilinato.InquilinatoReparaciones
+import LeyesEcuador.Inquilinato.InquilinatoCanon
+import LeyesEcuador.Inquilinato.InquilinatoContrato
+import LeyesEcuador.Inquilinato.InquilinatoTerminacion
+import LeyesEcuador.Inquilinato.InquilinatoSubarriendo
+import LeyesEcuador.Inquilinato.InquilinatoProcedimiento
+import LeyesEcuador.PropiedadHorizontal.HorizontalBienes
+import LeyesEcuador.PropiedadHorizontal.HorizontalExpensas
+import LeyesEcuador.PropiedadHorizontal.HorizontalAsamblea

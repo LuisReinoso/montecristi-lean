@@ -83,6 +83,11 @@ norms = {
     "loes": ("EducacionSuperior", "loes-lexis-unemi-2026.pdf"),
     "logidc": ("IdentidadCivil", "logidc-lexis-cc-2024.pdf"),
     "lorcpm": ("PoderDeMercado", "lorcpm-lexis-sce-2026.pdf"),
+    "inquilinato": ("Inquilinato", "inquilinato-edicioneslegales-2025.pdf"),
+    "propiedad-horizontal": (
+        "PropiedadHorizontal",
+        "propiedad-horizontal-edicioneslegales-2025.pdf",
+    ),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código

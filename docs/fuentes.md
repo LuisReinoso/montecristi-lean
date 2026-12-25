@@ -457,7 +457,7 @@ La Ley Reformatoria a la Codificación de la Ley de Inquilinato (R.O.-7S. 433, 2
 como imagen y leída con OCR, no reforma el Código Civil. Se aplica en los perímetros urbanos y deja al
 Código Civil como ley supletoria (Art. 2). Fija un desahucio de noventa días y una duración mínima de
 dos años con excepciones (Arts. 28 y 33), distintos de los plazos de los Arts. 1892, 1897 y 1917. La
-Ley de Inquilinato no se formaliza.
+Ley de Inquilinato tiene su propia sección en este documento.
 
 ## Ley Orgánica de Defensa del Consumidor
 
@@ -1209,6 +1209,69 @@ Regulación.
 
 No se halló una reforma posterior al 24-VII-2026 en las ediciones del Registro Oficial de julio a
 diciembre de 2026 que se pudieron leer.
+
+## Ley de Inquilinato
+
+Codificación, R.O. 196, 1-XI-2000.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado en gob.ec | 30-XII-2016 | <https://www.gob.ec/sites/default/files/regulations/2025-03/LEY_DE_INQUILINATO_2016.pdf> |
+
+Las citas se comparan con esa copia (`inquilinato-edicioneslegales-2025.pdf`; el año es el de la carga
+en gob.ec) y con `data/reformas/inquilinato.txt`, que transcribe la reforma de 2026. En los artículos
+que la reforma no sustituyó, una copia de Lexis de 2022 trae el mismo texto, salvo tildes, una
+letra en el Art. 14 y "notaria" por "notaría" en el Art. 29.
+
+Reformas:
+
+- **R.O.-S. 506, 22-V-2015** (COGEP, disposición reformatoria décima). No derogó la parte procesal: la
+  reescribió. Sustituye el inciso tercero del Art. 19 y los Arts. 29, 42, 43, 45, 46, 48 y 51, y reforma
+  el Art. 47. Las controversias pasan al procedimiento sumario. La copia de Ediciones Legales cita esta
+  edición como "R.O. 509-S" en varias notas; es la 506.
+- **R.O.-6S. 913, 30-XII-2016.** Reforma el Art. 47: la declaración juramentada se hace "en cualquier
+  momento ante Notario".
+- **R.O.-7S. 433, 21-XII-2026** (Ley Reformatoria a la Codificación de la Ley de Inquilinato), publicada
+  como imagen. Sustituye los Arts. 1 a 7, 11, 12, 18, 22, 23, 26 a 28, 33, 36, 39 a 41, 50 y 56 y el
+  primer párrafo del Art. 42; agrega un inciso al Art. 17 y los Arts. 27.1 a 27.7, 33.1 y 46.1; deroga
+  los Arts. 24, 25, 38, 43, 44, 54, 55, 57, 60 y 62. Su disposición general primera cambia "Juez de
+  Inquilinato" por "juez competente" en toda la ley, lo que toca los Arts. 14, 19, 45 y 53. El texto se
+  leyó con OCR a dos resoluciones y se revisó contra las páginas 9 a 30 del PDF.
+
+Sentencias de la Corte Constitucional:
+
+- **007-15-SCN-CC, 3-VI-2015.** Condiciona la consignación del Art. 42: primero se admite la apelación y
+  después el tribunal superior ordena consignar, en un término de hasta quince días (I-3321).
+- **64-20-EP/24, 3-X-2024.** Aplica esa condición al Art. 42 con el texto del COGEP y deja sin efecto los
+  autos que negaron la apelación por falta de consignación.
+- **003-16-SCN-CC, 22-III-2016.** Niega la consulta sobre el inciso final del Art. 48.
+
+## Ley de Propiedad Horizontal
+
+Codificación 2005-013, R.O. 119, 6-X-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado en gob.ec | 27-IX-2011 | <https://www.gob.ec/sites/default/files/regulations/2025-11/Documento_Ley-propiedad-horizontal.pdf> |
+| Lexis, publicado por la EPMHV de Quito | 27-IX-2011 | <https://epmhv.quito.gob.ec/wp-content/uploads/2026/02/Ley-de-propiedad-horizontal.pdf> |
+
+Las citas se comparan con la copia de Ediciones Legales
+(`propiedad-horizontal-edicioneslegales-2025.pdf`). Las dos copias coinciden palabra por palabra en los
+artículos. No se encontró una reforma de la ley posterior al 27-IX-2011.
+
+- **R.O.-S. 543, 27-IX-2011.** Sustituye los Arts. 1, 2, 3 y 13, reforma los Arts. 5, 7, 10, 11 y 12, y
+  agrega un artículo después del 10 y otro después del 23.
+- **R.O.-S. 506, 22-V-2015** (COGEP, disposición reformatoria primera, numeral 2). En todas las leyes
+  cambia "juicio verbal sumario" por "procedimiento sumario". Toca el Art. 7. Ninguna de las dos copias
+  lo recoge; está en `data/reformas/propiedad-horizontal.txt`.
+
+El Reglamento General (Decreto 1229, R.O. 270, 6-IX-1999) fija lo que la ley no dice y no se formaliza:
+votos según la alícuota (Arts. 34 y 39), convocatoria con ocho días hábiles (Art. 37), quórum de más del
+50 % de las alícuotas en primera convocatoria y con los presentes en la segunda (Art. 39), decisiones por
+más de la mitad de los votos de los concurrentes (Art. 42) y un fondo de reserva de al menos el 5 % de los
+gastos comunes (Art. 31). Lo reformó el Decreto 462 (R.O.-4S. 339, 3-VIII-2026), que restringe el uso de
+bienes comunes no indispensables a quien está en mora, con aviso previo de cinco días, y confirma que la
+mora impide votar. Se leyó con OCR; no se transcribió.
 
 ## Normas y sentencias de fuera de las leyes cubiertas
 

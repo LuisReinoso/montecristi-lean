@@ -377,6 +377,36 @@
     "referencias": []
   },
   {
+    "clave": "inquilinato",
+    "nombre": "Ley de Inquilinato",
+    "corto": "Inquilinato",
+    "detalle": "Codificación, Registro Oficial 196, 1 de noviembre de 2000, con sus reformas hasta el 21 de diciembre de 2026",
+    "carpeta": "Inquilinato",
+    "norma_citas": "inquilinato",
+    "prefijos": [
+      "INQ"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-inquilinato.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
+    "clave": "propiedad-horizontal",
+    "nombre": "Ley de Propiedad Horizontal",
+    "corto": "Propiedad Horizontal",
+    "detalle": "Codificación 2005-013, Registro Oficial 119, 6 de octubre de 2005, con sus reformas hasta el 27 de septiembre de 2011",
+    "carpeta": "PropiedadHorizontal",
+    "norma_citas": "propiedad-horizontal",
+    "prefijos": [
+      "LPH"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-propiedad-horizontal.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
