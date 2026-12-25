@@ -86,20 +86,21 @@ def derechoACentroDeAcogida (atendidaPorSuFamilia tieneDondeResidir : Bool) : Bo
 
 theorem con_familia_y_vivienda_sin_acogida : derechoACentroDeAcogida true true = false := rfl
 
-/-- Dónde estudia una persona con discapacidad. -/
+/-- Tipo de plantel del Art. 47. -/
 inductive Plantel where
   | regular
   | especial
   deriving Repr, DecidableEq
 
-/-- Art. 47, numeral 7: "Se garantizará su educación dentro de la educación regular." La
-educación especializada del numeral 8 es para la discapacidad intelectual. El modelo no
-excluye a nadie del plantel regular (I-54). -/
-def puedeEstudiarEn (discapacidadIntelectual : Bool) : Plantel → Bool
+/-- Qué plantel garantiza de forma expresa el Art. 47. Numeral 7: "Se garantizará su educación
+dentro de la educación regular." El numeral 8 garantiza la educación especializada para la
+discapacidad intelectual. Nadie queda excluido del plantel regular (I-54). Un `false` no prohíbe
+el plantel de atención especial, que el numeral 7 también menciona. -/
+def garantiaExpresaDePlantel (discapacidadIntelectual : Bool) : Plantel → Bool
   | .regular => true
   | .especial => discapacidadIntelectual
 
-theorem plantel_regular_siempre (d : Bool) : puedeEstudiarEn d .regular = true := rfl
+theorem plantel_regular_siempre (d : Bool) : garantiaExpresaDePlantel d .regular = true := rfl
 
 /-! ## Art. 330: remuneración de la persona con discapacidad -/
 

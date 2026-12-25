@@ -49,35 +49,39 @@ theorem tarifa_vehiculo_monotona (c : Bool) {p q : Nat} (h : p ≤ q) :
   all_goals simp only [usd] at *
   all_goals omega
 
-/-- Art. 82: a los vehículos con base de hasta US$ 40.000 "que cuenten con al menos tres de los
+/-- Art. 76, numeral 5: "la base imponible será el precio de venta al público sugerido por el
+fabricante o importador menos el IVA y el ICE." El precio de venta al público solo elige la tarifa;
+el impuesto se calcula sobre la base.
+
+Art. 82: a los vehículos con base de hasta US$ 40.000 "que cuenten con al menos tres de los
 siguientes elementos de seguridad y con estándares de emisiones superiores a Euro 3 o sus
 equivalentes, del valor resultante de aplicar las tarifas previstas, se descontará el 15%". -/
-def iceVehiculo (precioDeVenta : Nat) (esCamionetaOFurgoneta : Bool) (elementosDeSeguridad : Nat)
-    (superaEuro3 : Bool) : Nat :=
-  let ice := porcentaje (tarifaIceVehiculo precioDeVenta esCamionetaOFurgoneta) precioDeVenta
-  if precioDeVenta ≤ usd 40000 && 3 ≤ elementosDeSeguridad && superaEuro3 then
+def iceVehiculo (precioDeVenta baseImponible : Nat) (esCamionetaOFurgoneta : Bool)
+    (elementosDeSeguridad : Nat) (superaEuro3 : Bool) : Nat :=
+  let ice := porcentaje (tarifaIceVehiculo precioDeVenta esCamionetaOFurgoneta) baseImponible
+  if baseImponible ≤ usd 40000 && 3 ≤ elementosDeSeguridad && superaEuro3 then
     ice - porcentaje 15 ice
   else ice
 
 /-- El descuento nunca sube el impuesto. -/
-theorem descuento_no_sube (p : Nat) (c : Bool) (n : Nat) (e : Bool) :
-    iceVehiculo p c n e ≤ porcentaje (tarifaIceVehiculo p c) p := by
+theorem descuento_no_sube (p b : Nat) (c : Bool) (n : Nat) (e : Bool) :
+    iceVehiculo p b c n e ≤ porcentaje (tarifaIceVehiculo p c) b := by
   simp only [iceVehiculo]
   split <;> omega
 
-/-- Un auto de US$ 25.000 paga US$ 2.500; con tres elementos de seguridad y Euro 4, US$ 2.125. -/
-example : iceVehiculo (usd 25000) false 0 false = usd 2500 := by decide
-example : iceVehiculo (usd 25000) false 3 true = usd 2125 := by decide
+/-- Un auto que se vende en US$ 25.000, con US$ 20.000 de base, paga US$ 2.000; con tres elementos
+de seguridad y Euro 4, US$ 1.700. -/
+example : iceVehiculo (usd 25000) (usd 20000) false 0 false = usd 2000 := by decide
+example : iceVehiculo (usd 25000) (usd 20000) false 3 true = usd 1700 := by decide
 
-/-- Hallazgo: la tarifa sube por saltos. Un auto de US$ 20.000 paga US$ 1.000 de ICE; uno de
-US$ 20.001, US$ 2.000,10. Con el impuesto, el segundo cuesta US$ 1.001,10 más por un dólar de
-diferencia en el precio. -/
+/-- Hallazgo: la tarifa sube por saltos. Entre un auto de US$ 20.000 y uno de US$ 20.001 se duplica
+por un dólar de diferencia en el precio. -/
 theorem salto_en_20000 :
-    iceVehiculo (usd 20000) false 0 false = usd 1000 ∧
-      iceVehiculo (usd 20001) false 0 false = 200010 := by decide
+    tarifaIceVehiculo (usd 20000) false = 5 ∧ tarifaIceVehiculo (usd 20001) false = 10 := by decide
 
-/-- Una camioneta de US$ 30.000 paga la mitad que un auto del mismo precio. -/
-example : iceVehiculo (usd 30000) true 0 false * 2 = iceVehiculo (usd 30000) false 0 false := by
+/-- Una camioneta de US$ 30.000 paga la mitad que un auto del mismo precio y la misma base. -/
+example : iceVehiculo (usd 30000) (usd 24000) true 0 false * 2 =
+    iceVehiculo (usd 30000) (usd 24000) false 0 false := by
   decide
 
 /-! ## Art. 82, Grupos IV y V: tarifas específicas -/

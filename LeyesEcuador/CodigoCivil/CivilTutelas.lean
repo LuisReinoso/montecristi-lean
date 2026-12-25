@@ -134,9 +134,11 @@ def puedeAfianzar (aFavorDeConyugeAscendienteODescendiente causaUrgenteYGrave
 
 /-- Art. 432: no puede arrendar "los predios rústicos del pupilo por más de ocho
 años, ni de los urbanos por más de cinco, ni por más años que los que falten al
-pupilo para llegar a los dieciocho." Tope en años completos. -/
+pupilo para llegar a los dieciocho." Tope en años completos. Para un pupilo adulto (curaduría del
+interdicto, Art. 371) solo rigen los ocho y los cinco años. -/
 def topeDeArriendo (rustico : Bool) (edadDelPupilo : Nat) : Nat :=
-  min (if rustico then 8 else 5) (18 - edadDelPupilo)
+  let tope := if rustico then 8 else 5
+  if edadDelPupilo < 18 then min tope (18 - edadDelPupilo) else tope
 
 /-- Art. 432: "no será obligatorio el arrendamiento para el pupilo, o para el que
 le suceda en el dominio del predio, por el tiempo que excediere de los límites
@@ -146,14 +148,15 @@ def anosQueObligan (anosPactados : Nat) (rustico : Bool) (edadDelPupilo : Nat) :
 
 theorem arriendo_nunca_pasa_de_ocho (n : Nat) (r : Bool) (e : Nat) : anosQueObligan n r e ≤ 8 := by
   cases r <;> simp only [anosQueObligan, topeDeArriendo, Bool.false_eq_true, ite_true, ite_false] <;>
-    omega
+    split <;> omega
 
 theorem urbano_nunca_pasa_de_cinco (n e : Nat) : anosQueObligan n false e ≤ 5 := by
   simp only [anosQueObligan, topeDeArriendo, Bool.false_eq_true, ite_false]
-  omega
+  split <;> omega
 
 /-- Un pupilo de 15 años: el arriendo rústico de diez años lo obliga por tres. -/
 example : anosQueObligan 10 true 15 = 3 := by decide
+example : anosQueObligan 10 true 40 = 8 ∧ anosQueObligan 3 false 40 = 3 := by decide
 
 /-! ## Art. 437: contratos con el guardador -/
 
@@ -164,16 +167,27 @@ def compraOArriendoDeRaicesProhibido (esGuardadorOSuConyugeAscendienteODescendie
     Bool :=
   esGuardadorOSuConyugeAscendienteODescendiente
 
-/-- Art. 437: los demás actos en que tenga interés el guardador o sus parientes
-"hasta el cuarto grado inclusive" piden la autorización de los otros
-guardadores o del juez. -/
-def actoPideAutorizacion (gradoDelParienteInteresado : Option Nat) : Bool :=
-  match gradoDelParienteInteresado with
-  | none => false
-  | some g => decide (g ≤ 4)
+/-- Quién tiene interés en el acto (Art. 437). -/
+inductive InteresadoEnElActo where
+  | guardador
+  | conyuge
+  | ascendienteODescendiente
+  | pariente (grado : Nat)
+  | socioDeComercio
+  | nadie
+  deriving DecidableEq, Repr
 
-example : actoPideAutorizacion (some 4) = true ∧ actoPideAutorizacion (some 5) = false := by
-  decide
+/-- Art. 437: los demás actos en que tenga interés el guardador, su cónyuge, sus
+ascendientes o descendientes, sus parientes "hasta el cuarto grado inclusive, o
+alguno de sus socios de comercio" piden la autorización de los otros guardadores o
+del juez. -/
+def actoPideAutorizacion : InteresadoEnElActo → Bool
+  | .nadie => false
+  | .pariente g => decide (g ≤ 4)
+  | _ => true
+
+example : actoPideAutorizacion (.pariente 4) = true ∧ actoPideAutorizacion (.pariente 5) = false ∧
+    actoPideAutorizacion .guardador = true := by decide
 
 /-! ## Art. 450: prescripción de la acción contra el guardador -/
 

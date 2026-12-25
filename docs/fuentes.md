@@ -659,8 +659,8 @@ Notas:
 - La copia escribe varios encabezados sin el guion ("Art. 64.Facturación", "Art 4.1.-",
   "Art. 37.2-", "Art. ... (1).-", "Art.- (...).-", "Art. (...) Residencia"). `scripts/comparar_citas.py` los lleva a
   la forma "Art. N.-" solo para esta norma.
-- Los Arts. 39.2.1, 40A y 107 A a 107 D no tienen identificador propio en el comparador: quedan
-  dentro de los Arts. 39.2, 40 y 107.
+- El ledger cuenta los Arts. 39.2.1, 40A y 107 A a 107 D dentro de los Arts. 39.2, 40 y 107; el
+  innumerado que sigue al 40A es `innumerado-tras-40-1`.
 - La Sentencia 010-18-SIN-CC declaró inconstitucional el Art. 153 de la Ley Reformatoria para la
   Equidad Tributaria, que le daba jerarquía de orgánica (ver I-301).
 - La copia trae en el cuerpo del Art. 36, literal d), la exoneración del impuesto a la herencia al

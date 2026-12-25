@@ -138,12 +138,13 @@ example : actoSocietarioDeSASAprobado .primera 100 49 49 = false ∧ actoSocieta
 pública, caso en el cual se regirá por dicha formalidad." La misma regla que al constituir. -/
 def formaDelActoDeSAS (bienesQuePidenEscritura : List Bool) : FormaDelActo := formaDeConstituirLaSAS bienesQuePidenEscritura
 
-/-- `innumerado-tras-317-52`: una compañía se transforma en SAS, y una SAS en otra compañía, con el voto de "cuando menos, las dos terceras
-partes del capital social", y siempre "antes de su disolución". -/
-def transformacionEnSASAprobada (disuelta : Bool) (aFavor capitalSocial : Nat) : Bool :=
-  !disuelta && alMenos 2 3 aFavor capitalSocial
+/-- `innumerado-tras-317-52`: una compañía se transforma en SAS "antes de su disolución" con el voto de "cuando menos, las dos terceras
+partes del capital social". La SAS se transforma en otra compañía con el mismo voto; ese inciso no repite la condición. -/
+def transformacionEnSASAprobada (haciaSAS disuelta : Bool) (aFavor capitalSocial : Nat) : Bool :=
+  (!haciaSAS || !disuelta) && alMenos 2 3 aFavor capitalSocial
 
-example : transformacionEnSASAprobada false 67 100 = true ∧ transformacionEnSASAprobada false 66 100 = false := by decide
+example : transformacionEnSASAprobada true false 67 100 = true ∧ transformacionEnSASAprobada true false 66 100 = false ∧
+    transformacionEnSASAprobada true true 67 100 = false ∧ transformacionEnSASAprobada false true 67 100 = true := by decide
 
 /-- `innumerado-tras-317-56`: "En aquellos casos en que una sociedad por acciones simplificada detente más del 90% de las acciones de otra
 sociedad de la misma especie", la absorbe por decisión de los representantes legales o las juntas directivas. -/
@@ -202,7 +203,7 @@ example : requiereResolucionPrevia .disolucionVoluntaria = false ∧ requiereRes
 /-- `innumerado-tras-317-63`: la SAS "puede reactivarse hasta antes de que se cancele su inscripción", si se solucionó la causa. "Si la disolución
 tuvo como antecedente un informe de inspección o control", hace falta un informe favorable. -/
 def sasPuedeReactivarse (inscripcionCancelada causaSolucionada disueltaPorInforme informeFavorable : Bool) : Bool :=
-  puedeReactivarse inscripcionCancelada causaSolucionada && (!disueltaPorInforme || informeFavorable)
+  puedeReactivarse inscripcionCancelada causaSolucionada disueltaPorInforme informeFavorable
 
 example : sasPuedeReactivarse false true true false = false := by decide
 example : sasPuedeReactivarse false true false false = true := by decide

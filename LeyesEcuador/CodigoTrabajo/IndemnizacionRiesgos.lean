@@ -107,7 +107,7 @@ theorem pago_en_plazo_sin_recargo (c : Bool) (i r : Nat) :
     liquidacionDeRiesgo true c i r = i + r := by
   simp [liquidacionDeRiesgo, recargoAplica]
 
-/-- La mora con sentencia condenatoria siempre cuesta más que pagar en plazo. -/
+/-- La mora con sentencia condenatoria nunca cuesta menos que pagar en plazo. -/
 theorem mora_no_baja (i r : Nat) :
     liquidacionDeRiesgo true true i r ≤ liquidacionDeRiesgo false true i r := by
   have h := recargo_entre_uno_y_dos i

@@ -137,19 +137,20 @@ example : esperaPropuestaAdmisible 12 [24, 12, 18] = true ∧
 /-! ## Arts. 430, 432 y 435: rehabilitación, bienes nuevos e informe del síndico -/
 
 /-- Art. 430: "Si los bienes alcanzan para pagar la totalidad de los créditos, la o el juzgador
-declarará extinguida la obligación y rehabilitará a la o al deudor." Y se rehabilita al fallido
-"si este se encuentra en estado de abandono por más de diez años, siempre que no se haya dado
+declarará extinguida la obligación y rehabilitará a la o al deudor." Y "También se rehabilitará a la o al
+fallido, persona natural contra quien haya seguido el proceso, si este se encuentra en estado de abandono por más de diez años, siempre que no se haya dado
 antes la declaración de fraudulencia." `ultimoActo` es la fecha del último acto del proceso. -/
 def rehabilitacionProcede (bienes creditos : Centavos) (ultimoActo hoy : Fecha)
-    (declaradoFraudulento : Bool) : Bool :=
+    (esPersonaNatural declaradoFraudulento : Bool) : Bool :=
   decide (creditos ≤ bienes) ||
-    (!declaradoFraudulento && !hoy.noDespuesDe (ultimoDiaDelPlazo ultimoActo (10 * 12)))
+    (esPersonaNatural && !declaradoFraudulento && !hoy.noDespuesDe (ultimoDiaDelPlazo ultimoActo (10 * 12)))
 
 /-- Proceso abandonado desde el 15 de marzo de 2016: el 15 de marzo de 2026 aún no han pasado
 más de diez años; al día siguiente, sí. -/
-example : rehabilitacionProcede 0 1 ⟨2016, 3, 15⟩ ⟨2026, 3, 15⟩ false = false ∧
-    rehabilitacionProcede 0 1 ⟨2016, 3, 15⟩ ⟨2026, 3, 16⟩ false = true ∧
-    rehabilitacionProcede 0 1 ⟨2016, 3, 15⟩ ⟨2026, 3, 16⟩ true = false := by decide
+example : rehabilitacionProcede 0 1 ⟨2016, 3, 15⟩ ⟨2026, 3, 15⟩ true false = false ∧
+    rehabilitacionProcede 0 1 ⟨2016, 3, 15⟩ ⟨2026, 3, 16⟩ true false = true ∧
+    rehabilitacionProcede 0 1 ⟨2016, 3, 15⟩ ⟨2026, 3, 16⟩ false false = false ∧
+    rehabilitacionProcede 0 1 ⟨2016, 3, 15⟩ ⟨2026, 3, 16⟩ true true = false := by decide
 
 /-- Art. 432: de los bienes que el fallido adquiera, "el 50% pasará a la masa común repartible
 entre acreedores, y quedará el otro 50% para los gastos personales de la o del fallido y de su

@@ -178,7 +178,7 @@ Devuelve el rango dentro del cual se impone la pena. Con una agravante manda la 
 no atenuantes; con una sola atenuante la pena queda en el rango del tipo (I-505). -/
 def penaSegunCircunstancias (r : Rango) (atenuantes agravantes : Nat) : Rango :=
   if 1 ≤ agravantes then ⟨r.max + r.max / 3, r.max + r.max / 3⟩
-  else if 2 ≤ atenuantes then ⟨r.min - r.min / 3, r.min - r.min / 3⟩
+  else if 2 ≤ atenuantes then ⟨2 * r.min / 3, 2 * r.min / 3⟩
   else r
 
 /-- Con una agravante la pena pasa del máximo del tipo. -/
@@ -240,12 +240,12 @@ theorem asesinato_agravado_es_el_techo :
 
 theorem asesinato_reincidente_es_el_techo : penaReincidencia asesinato = penaMaxima := by decide
 
-/-- El homicidio con dos atenuantes: diez años menos un tercio, 2434 días (unos seis años y
+/-- El homicidio con dos atenuantes: diez años menos un tercio, 2433 días (unos seis años y
 ocho meses). -/
-example : penaSegunCircunstancias homicidio 2 0 = ⟨2434, 2434⟩ := by decide
+example : penaSegunCircunstancias homicidio 2 0 = ⟨2433, 2433⟩ := by decide
 
 /-- La tentativa de homicidio, sobre la pena máxima: de cuatro años y un tercio a ocho años y
-casi siete meses. -/
+casi ocho meses. -/
 example : penaTentativa (anios 13) = ⟨1581, 3163⟩ := by decide
 
 end LeyesEcuador.COIP

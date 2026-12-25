@@ -125,16 +125,19 @@ def gravedadCaptacionDeServiciosFinancieros (emiteObligaciones : Bool) : Option 
   if emiteObligaciones then none else some .muyGrave
 
 /-- Arts. 438 y 475: las compañías de servicios auxiliares "cuyos accionistas sean
-entidades financieras privadas" (Art. 438) o "populares y solidarias" (Art. 475) "no
+entidades financieras privadas" (Art. 438) o "populares y solidarias" (Art. 475), y también, por
+el Art. 475, "las organizaciones de la economía popular y solidaria cuyo objeto sea la
+prestación de servicios auxiliares", "no
 podrán invertir en el capital de otra persona jurídica, pertenezca o no al sistema
 financiero nacional"; hacerlo es "infracción muy grave, sin perjuicio de su
 desinversión" (Art. 438). -/
-def gravedadInversionDeAuxiliar (accionistaFinanciero invierteEnOtraPersonaJuridica : Bool) :
-    Option Gravedad :=
-  if accionistaFinanciero && invierteEnOtraPersonaJuridica then some .muyGrave else none
+def gravedadInversionDeAuxiliar (accionistaFinanciero esOrganizacionPopularAuxiliar
+    invierteEnOtraPersonaJuridica : Bool) : Option Gravedad :=
+  if (accionistaFinanciero || esOrganizacionPopularAuxiliar) && invierteEnOtraPersonaJuridica then some .muyGrave else none
 
 /-- Sin accionistas financieros, la compañía auxiliar puede invertir. -/
-example : gravedadInversionDeAuxiliar false true = none := by decide
+example : gravedadInversionDeAuxiliar false false true = none ∧
+    gravedadInversionDeAuxiliar false true true = some .muyGrave := by decide
 
 /-! ## Art. 256: empresas ajenas a la actividad financiera -/
 
@@ -239,7 +242,8 @@ structure SituacionPersonal where
   incapaz : Bool
   deriving Repr
 
-/-- El hecho ocurrió dentro de los últimos `n`. -/
+/-- El hecho ocurrió dentro de los últimos `n`. En los numerales 4, 6 y 8 el mes empezado
+cuenta como mes entero: cinco años justos son 60 y un día más, 61. -/
 def enLosUltimos (n : Nat) : Option Nat → Bool
   | none => false
   | some t => decide (t ≤ n)

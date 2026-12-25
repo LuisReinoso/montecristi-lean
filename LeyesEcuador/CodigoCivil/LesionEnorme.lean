@@ -47,14 +47,16 @@ theorem lesion_de_uno_solo (p j : Nat) :
 /-- Art. 1831: "No habrá lugar a la acción rescisoria por lesión enorme en las
 ventas de bienes muebles, ni en las que se hubieren hecho por ministerio de la
 justicia." Art. 1833: "Perdida la cosa en poder del comprador, no habrá
-derecho, por una ni por otra parte, para la rescisión del contrato." Art. 1836:
+derecho, por una ni por otra parte, para la rescisión del contrato. Lo mismo
+será si el comprador hubiere enajenado la cosa"; si la vendió por más de lo que
+pagó, queda solo el reclamo del exceso (`reclamoPorReventa`). Art. 1836:
 "La acción rescisoria por lesión enorme expira en cuatro años, contados desde la
 fecha del contrato." Art. 1832: "Si se estipulare que no podrá intentarse la
 acción rescisoria por lesión enorme, no valdrá la estipulación". La renuncia
 pactada se recibe y no cambia nada. -/
-def rescisionPorLesion (precio justoPrecio : Nat) (mueble porMinisterioDeLaJusticia cosaPerdida : Bool)
+def rescisionPorLesion (precio justoPrecio : Nat) (mueble porMinisterioDeLaJusticia cosaPerdidaOEnajenada : Bool)
     (mesesDesdeElContrato : Nat) (_renunciaPactada : Bool) : Bool :=
-  !mueble && !porMinisterioDeLaJusticia && !cosaPerdida && decide (mesesDesdeElContrato < 48) &&
+  !mueble && !porMinisterioDeLaJusticia && !cosaPerdidaOEnajenada && decide (mesesDesdeElContrato < 48) &&
     (lesionDelVendedor precio justoPrecio || lesionDelComprador precio justoPrecio)
 
 /-- La renuncia a la acción no vale (Art. 1832). -/

@@ -2,7 +2,7 @@ import LeyesEcuador.CodigoCivil.Matrimonio
 import LeyesEcuador.CodigoCivil.Sucesiones
 
 /-!
-# Unión de hecho (Código Civil, Arts. 222, 223, 231 y 233)
+# Unión de hecho (Código Civil, Arts. 222, 223, 231, 233 y 233A)
 
 Autor: Daniel Sánchez
 
@@ -100,16 +100,40 @@ def seReputaConcebidoEnElMatrimonio (diaDelMatrimonio diaDelNacimiento : Nat) : 
   decide (diaDelMatrimonio + 180 < diaDelNacimiento)
 
 /-- Art. 62: cuando opera la presunción del Art. 233, la concepción pudo
-ocurrir después del matrimonio: los 180 días son el mínimo de gestación que
+ocurrir desde el día del matrimonio: los 180 días son el mínimo de gestación que
 presume el Art. 62. -/
 theorem art233_conforme_art62 (m n : Nat) (h : seReputaConcebidoEnElMatrimonio m n = true) :
-    ∃ c, m < c ∧ concepcionPosible n c = true := by
+    ∃ c, m ≤ c ∧ concepcionPosible n c = true := by
   simp only [seReputaConcebidoEnElMatrimonio, decide_eq_true_eq] at h
-  refine ⟨n - 180, by omega, ?_⟩
+  refine ⟨n - 181, by omega, ?_⟩
   simp only [concepcionPosible, Bool.and_eq_true, decide_eq_true_eq]
   omega
 
 example : seReputaConcebidoEnElMatrimonio 0 180 = false ∧
     seReputaConcebidoEnElMatrimonio 0 181 = true := by decide
+
+/-! ## Art. 233A: impugnación de la paternidad o maternidad -/
+
+/-- Art. 233A: quiénes pueden impugnar: "Quien se pretenda verdadero padre o madre", el hijo, "El que
+consta legalmente registrado como padre o madre y cuya filiación impugna" y "Las personas a quienes la
+paternidad o maternidad impugnable perjudique en sus derechos sobre la sucesión de los que constan
+legalmente como padre o madre". -/
+inductive QuienImpugna where
+  | pretendidoPadreOMadre
+  | hijo
+  | registradoComoPadreOMadre
+  | perjudicadoEnLaSucesion
+  deriving Repr, DecidableEq
+
+/-- Art. 233A: solo a los perjudicados en la sucesión este artículo les fija plazo: "En este caso, el
+plazo para impugnar será de ciento ochenta días contados a partir de la defunción del padre o madre."
+Días corridos desde la defunción. -/
+def impugnacionEnPlazo (q : QuienImpugna) (diasDesdeLaDefuncion : Nat) : Bool :=
+  q != .perjudicadoEnLaSucesion || decide (diasDesdeLaDefuncion ≤ 180)
+
+/-- El hijo puede impugnar años después; un heredero perjudicado, hasta el día 180. -/
+example : impugnacionEnPlazo .hijo 5000 = true ∧
+    impugnacionEnPlazo .perjudicadoEnLaSucesion 180 = true ∧
+    impugnacionEnPlazo .perjudicadoEnLaSucesion 181 = false := by decide
 
 end LeyesEcuador.CodigoCivil

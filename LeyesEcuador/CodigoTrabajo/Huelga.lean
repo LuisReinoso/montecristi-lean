@@ -29,30 +29,38 @@ def mesesGarantiaRetorno : Nat := 12
 
 /-- Art. 503: "Terminada la huelga volverán a sus puestos todos los trabajadores salvo el caso de huelga ilícita, y quedará garantizada su permanencia por un año, durante el cual no podrán ser separados sino por las causas determinadas en el artículo 172 de este Código."
 
-Art. 509: "Los huelguistas solidarios no gozarán de la garantía de estabilidad, prevista en el artículo 503 de este Código." -/
-def tieneGarantiaDeRetorno (ilicita solidaria : Bool) : Bool := !ilicita && !solidaria
+Art. 509: "Los huelguistas solidarios no gozarán de la garantía de estabilidad, prevista en el artículo 503 de este Código."
 
-/-- Art. 503, con la excepción del Art. 509: ¿puede el empleador separar a quien
+Art. 504, numeral 3: "Si declararen la huelga fuera de los casos indicados en el artículo 497 de este Código o la continuaren después de ejecutoriado el fallo. En los casos de este inciso los huelguistas no gozarán de la garantía establecida en el artículo anterior." -/
+def tieneGarantiaDeRetorno (ilicita solidaria fueraDeCasos continuaTrasFallo : Bool) : Bool :=
+  !ilicita && !solidaria && !fueraDeCasos && !continuaTrasFallo
+
+/-- Art. 503, con las excepciones de los Arts. 504 y 509: ¿puede el empleador separar a quien
 vuelve? Sin garantía, sí. Con garantía, solo por una causa del Art. 172 o cuando
 han pasado doce meses desde el retorno (I-220). -/
-def puedeSepararseAlRetorno (ilicita solidaria : Bool) (meses : Nat) (causaArt172 : Bool) : Bool :=
-  !tieneGarantiaDeRetorno ilicita solidaria || causaArt172 || decide (mesesGarantiaRetorno ≤ meses)
+def puedeSepararseAlRetorno (ilicita solidaria fueraDeCasos continuaTrasFallo : Bool) (meses : Nat) (causaArt172 : Bool) : Bool :=
+  !tieneGarantiaDeRetorno ilicita solidaria fueraDeCasos continuaTrasFallo || causaArt172
+    || decide (mesesGarantiaRetorno ≤ meses)
 
 /-- Art. 509: un huelguista solidario no tiene la garantía. -/
-theorem solidario_sin_garantia (ilicita : Bool) : tieneGarantiaDeRetorno ilicita true = false := by
+theorem solidario_sin_garantia (ilicita fuera continua : Bool) :
+    tieneGarantiaDeRetorno ilicita true fuera continua = false := by
   simp [tieneGarantiaDeRetorno]
 
 /-- Art. 503: antes de un año, sin causa del Art. 172, no se puede separar a un
 trabajador que tiene la garantía. -/
 theorem sin_separar_antes_de_un_anio (meses : Nat) (h : meses < mesesGarantiaRetorno) :
-    puedeSepararseAlRetorno false false meses false = false := by
+    puedeSepararseAlRetorno false false false false meses false = false := by
   simp only [puedeSepararseAlRetorno, tieneGarantiaDeRetorno]
   simp only [mesesGarantiaRetorno] at h ⊢
   simp [show ¬ 12 ≤ meses by omega]
 
 /-- Art. 503: la huelga ilícita no tiene garantía, así que el empleador puede
 separar a quien vuelve. -/
-example : puedeSepararseAlRetorno true false 0 false = true := by decide
+example : puedeSepararseAlRetorno true false false false 0 false = true := by decide
+
+/-- Tampoco la hay si la huelga se declaró fuera de los casos del Art. 497. -/
+example : puedeSepararseAlRetorno false false true false 0 false = true := by decide
 
 /-! ## Art. 504: remuneración durante la huelga -/
 

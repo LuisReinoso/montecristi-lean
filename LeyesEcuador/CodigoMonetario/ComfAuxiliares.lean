@@ -119,9 +119,10 @@ def perdidaACargoDelAlmacen (perdida : Nat) (fuerzaMayor : Bool) : Nat := if fue
 
 /-- Art. 434: las auxiliares "que tengan capital de propiedad de entidades del sector financiero" necesitan
 autorización para prestar servicios a personas ajenas al sistema; las que "no tienen acciones o
-participaciones de propiedad de una entidad financiera privada, no requerirán autorización". -/
-def auxiliarPuedeServirATerceros (tieneCapitalFinanciero autorizada : Bool) : Bool :=
-  !tieneCapitalFinanciero || autorizada
+participaciones de propiedad de una entidad financiera privada, no requerirán autorización". Si el capital financiero es
+solo público o popular y solidario, no hace falta autorización. -/
+def auxiliarPuedeServirATerceros (tieneAccionistaFinancieroPrivado autorizada : Bool) : Bool :=
+  !tieneAccionistaFinancieroPrivado || autorizada
 
 example : auxiliarPuedeServirATerceros true false = false ∧
     auxiliarPuedeServirATerceros false false = true := by decide

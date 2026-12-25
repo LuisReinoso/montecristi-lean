@@ -59,11 +59,13 @@ example : resuelveConDirimente 5 4 false = true := by decide
 /-- Art. 247: "El cantón o conjunto de cantones contiguos en los que existan
 conurbaciones, con un número de habitantes mayor al siete por ciento de la
 población nacional podrán constituir un distrito metropolitano". -/
-def puedeFormarDistritoMetropolitano (habitantes poblacionNacional : Nat) : Bool :=
-  100 * habitantes > 7 * poblacionNacional
+def puedeFormarDistritoMetropolitano (habitantes poblacionNacional : Nat)
+    (contiguosConConurbacion : Bool) : Bool :=
+  contiguosConConurbacion && 100 * habitantes > 7 * poblacionNacional
 
-example : puedeFormarDistritoMetropolitano 700000 10000000 = false := by decide
-example : puedeFormarDistritoMetropolitano 700001 10000000 = true := by decide
+example : puedeFormarDistritoMetropolitano 700000 10000000 true = false := by decide
+example : puedeFormarDistritoMetropolitano 700001 10000000 true = true := by decide
+example : puedeFormarDistritoMetropolitano 700001 10000000 false = false := by decide
 
 /-- Art. 249: los cantones con territorio "dentro de una franja fronteriza de
 cuarenta kilómetros" reciben "atención preferencial". Basta que parte del

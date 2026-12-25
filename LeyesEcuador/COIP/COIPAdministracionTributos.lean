@@ -175,7 +175,9 @@ de cinco a siete años."
 
 Art. 298: cuando los impuestos no entregados o devueltos dolosamente "superen los cien salarios
 básicos unificados del trabajador en general, será sancionada con pena privativa de libertad de
-siete a diez años."
+siete a diez años." Ese aumento es de los numerales 18 (retenidos y no entregados) y 19 (devueltos).
+El numeral 20, las personas interpuestas o fantasmas, queda en cinco a siete años con cualquier
+monto.
 
 Art. 298: "Constituye defraudación agravada y será sancionada con el máximo de la pena prevista para
 cada caso, la cometida con la participación de uno o más funcionarios o servidores de la
@@ -191,7 +193,7 @@ def defraudacionTributaria (numeral monto sbu : Nat) (conServidor : Bool) : Opti
       let base := if numeral ≤ 14 then rangoAnios 3 5 else rangoAnios 5 7
       some (if supera then ⟨base.max, base.max⟩ else base)
     else if 18 ≤ numeral ∧ numeral ≤ 20 then
-      some (if supera then rangoAnios 7 10 else rangoAnios 5 7)
+      some (if supera && decide (numeral ≤ 19) then rangoAnios 7 10 else rangoAnios 5 7)
     else none
   if conServidor then r.map (fun x => ⟨x.max, x.max⟩) else r
 
@@ -200,6 +202,10 @@ a diez años. -/
 example : (salarioBasico 2026).map (fun s => defraudacionTributaria 18 (usd 48201) s false) =
     some (some (rangoAnios 7 10)) ∧
     (salarioBasico 2026).map (fun s => defraudacionTributaria 18 (usd 48200) s false) =
+    some (some (rangoAnios 5 7)) := by decide
+
+/-- Con el mismo monto, el numeral 20 no sube de rango. -/
+example : (salarioBasico 2026).map (fun s => defraudacionTributaria 20 (usd 48201) s false) =
     some (some (rangoAnios 5 7)) := by decide
 
 /-- Art. 298, numeral 18: la falta de entrega de lo retenido "después de diez días de vencido el

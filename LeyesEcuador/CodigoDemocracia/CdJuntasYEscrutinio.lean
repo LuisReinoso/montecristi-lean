@@ -62,8 +62,11 @@ extraordinarias, "con anticipación de doce horas por lo menos". -/
 def convocatoriaCNEATiempo (horasDeAntelacion : Nat) : Bool := 12 ≤ horasDeAntelacion
 
 /-- Art. 28: la presidencia convoca "a solicitud de tres consejeras o consejeros
-principales". -/
-def debeConvocarExtraordinaria (solicitantes : Nat) : Bool := 3 ≤ solicitantes
+principales". Queda obligada cuando insisten: "si su petición no fuese acogida por la presidencia,
+los peticionarios podrán insistir en su requerimiento y el presidente estará en la obligación de
+convocarla". -/
+def debeConvocarExtraordinaria (solicitantes : Nat) (insistieron : Bool) : Bool :=
+  decide (3 ≤ solicitantes) && insistieron
 
 /-- Art. 28: "Si la sesión tiene el quórum mínimo de tres, será necesario el
 voto de todas las consejeras o consejeros presentes, para adoptar una

@@ -211,20 +211,24 @@ def respondeElSolidario (deuda : Nat) (ejecutorAutorizado : Bool) : Nat :=
 solamente con el capital que pusieron o debieron poner en ella." Art. 73: si
 hacen gestión, intervención o administración, o amplían los poderes de los
 comanditados, "los comanditarios quedarán obligados solidariamente por todas las
-deudas de la compañía." -/
-def respondeElComanditario (deuda capitalPuestoODebido : Nat) (contravinoElArt73 : Bool) : Nat :=
-  if contravinoElArt73 then deuda else min deuda capitalPuestoODebido
+deudas de la compañía." Art. 59: "El comanditario que tolerare la inclusión de su
+nombre en la razón social quedará solidaria e ilimitadamente responsable de las
+obligaciones contraídas por la compañía." -/
+def respondeElComanditario (deuda capitalPuestoODebido : Nat)
+    (contravinoElArt73 toleraSuNombreEnLaRazonSocial : Bool) : Nat :=
+  if contravinoElArt73 || toleraSuNombreEnLaRazonSocial then deuda else min deuda capitalPuestoODebido
 
-/-- El comanditario que no interviene nunca pierde más que su capital. -/
-theorem comanditario_limitado (d c : Nat) : respondeElComanditario d c false ≤ c := by
-  simp only [respondeElComanditario, Bool.false_eq_true, ↓reduceIte]
+/-- El comanditario que no interviene ni tolera su nombre en la razón social nunca
+pierde más que su capital. -/
+theorem comanditario_limitado (d c : Nat) : respondeElComanditario d c false false ≤ c := by
+  simp only [respondeElComanditario, Bool.or_self, Bool.false_eq_true, ↓reduceIte]
   exact Nat.min_le_right _ _
 
 /-- El que interviene responde como el comanditado. -/
-theorem comanditario_que_interviene (d c : Nat) :
-    respondeElComanditario d c true = respondeElSolidario d true := rfl
+theorem comanditario_que_interviene (d c : Nat) (t : Bool) :
+    respondeElComanditario d c true t = respondeElSolidario d true := rfl
 
-example : respondeElComanditario (usd 50000) (usd 10000) false = usd 10000 := by decide
+example : respondeElComanditario (usd 50000) (usd 10000) false false = usd 10000 := by decide
 
 /-- Art. 83: "El socio excluido queda sujeto a las pérdidas hasta el día de la
 exclusión." Y "También queda obligado a terceros por las obligaciones que la

@@ -131,20 +131,25 @@ example : coberturaAprobada .polizaParaAdministradores 60 40 100 = true ∧
 /-- Art. 272.12: si prospera alguna pretensión contra el demandado, "se deducirá porcentualmente del valor reembolsado el monto
 que corresponda a la pretensión en la que no hubiere resultado victorioso." El modelo reparte el gasto según el monto de
 las pretensiones (I-1238). La compañía no paga nada si el demandado actuó "de manera dolosa o de mala fe" o recibió un
-beneficio indebido. -/
+beneficio indebido. Si no perdió ninguna pretensión se reembolsa todo, aunque las pretensiones no tengan monto; una pretensión
+perdida sin monto queda fuera de la función. -/
 def reembolsoDeDefensa (gastos montoGanado montoPerdido : Nat) (doloOBeneficioIndebido : Bool) : Nat :=
-  if doloOBeneficioIndebido then 0 else gastos * montoGanado / (montoGanado + montoPerdido)
+  if doloOBeneficioIndebido then 0 else if montoPerdido = 0 then gastos
+  else gastos * montoGanado / (montoGanado + montoPerdido)
 
 example : reembolsoDeDefensa (usd 1000) (usd 75) (usd 25) false = usd 750 := by decide
 example : reembolsoDeDefensa (usd 1000) (usd 75) (usd 25) true = 0 := by decide
+example : reembolsoDeDefensa (usd 1000) 0 0 false = usd 1000 := by decide
 
 /-- Nunca se reembolsa más de lo gastado. -/
 theorem reembolso_no_excede (g a b : Nat) (d : Bool) : reembolsoDeDefensa g a b d ≤ g := by
   cases d
   · simp only [reembolsoDeDefensa, Bool.false_eq_true, ↓reduceIte]
-    exact Nat.div_le_of_le_mul (by
-      rw [Nat.mul_comm]
-      exact Nat.mul_le_mul_right g (Nat.le_add_right a b))
+    split
+    · exact Nat.le_refl _
+    · exact Nat.div_le_of_le_mul (by
+        rw [Nat.mul_comm]
+        exact Nat.mul_le_mul_right g (Nat.le_add_right a b))
   · simp [reembolsoDeDefensa]
 
 /-! ## Exoneración estatutaria (Art. 272.14) -/

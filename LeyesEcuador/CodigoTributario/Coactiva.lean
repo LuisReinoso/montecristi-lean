@@ -52,12 +52,12 @@ def primerDiaDeEmbargo (feriados : List Fecha) (citacion : Fecha) : Fecha :=
   primerDiaParaEjecutar feriados limiteDeProrroga
     (diaSiguiente (vencimientoEnDias feriados citacion diasParaPagarODimitir))
 
-/-- Si el auto de pago se cita el último día del plazo de pago voluntario, los
-dos plazos seguidos vencen el día hábil 28 desde la notificación del título, y
-desde el día siguiente puede embargarse. -/
+/-- El auto de pago solo se dicta "Vencido el plazo para el pago" (Art. 161). Si se
+cita el primer día hábil siguiente, los veinte días vencen el día hábil 29 desde la
+notificación del título, y desde el día siguiente puede embargarse. -/
 theorem del_titulo_al_embargo (fer : List Fecha) (n : Fecha) :
-    primerDiaDeEmbargo fer (vencimientoEnDias fer n diasParaPagarElTitulo) =
-      primerDiaParaEjecutar fer limiteDeProrroga (diaSiguiente (vencimientoEnDias fer n 28)) := by
+    primerDiaDeEmbargo fer (vencimientoEnDias fer n (diasParaPagarElTitulo + 1)) =
+      primerDiaParaEjecutar fer limiteDeProrroga (diaSiguiente (vencimientoEnDias fer n 29)) := by
   simp only [primerDiaDeEmbargo, plazos_seguidos, diasParaPagarElTitulo, diasParaPagarODimitir]
 
 set_option maxRecDepth 4000 in
@@ -310,8 +310,12 @@ intervalos de un minuto". -/
 def pregonesDeLaUltimaPostura : Nat := 3
 
 /-- Art. 190: "En caso de igualdad de ofertas, se decidirá por la suerte". La
-mejor oferta de la subasta, si es única; `none` si hay empate y decide el
-sorteo. -/
+oferta más alta, si es única, entre ofertas con las mismas condiciones de pago;
+`none` si hay empate y decide el sorteo.
+
+El modelo compara solo la cantidad. El Art. 191 manda elegir la mejor postura
+"prefiriendo la que satisfaga de contado el crédito del coactivante", y eso queda
+fuera de esta función. -/
 def mejorOfertaUnica (ofertas : List Nat) : Option Nat :=
   let m := ofertas.foldl max 0
   if ofertas.count m = 1 then some m else none

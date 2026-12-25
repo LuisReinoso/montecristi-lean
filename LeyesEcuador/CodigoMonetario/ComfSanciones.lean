@@ -36,8 +36,8 @@ def Gravedad.rango : Gravedad → Nat
   | .grave => 1
   | .muyGrave => 2
 
-/-- Art. 262, numerales 11 y 12, y Art. 261, numerales 18 y 19: no pagar la
-multa o reiterar la infracción "en el plazo de un año" sube un grado. Art. 261,
+/-- Art. 262, numeral 12, y Art. 261, numeral 19: reiterar la misma infracción "en
+el plazo de un año" sube un grado. Art. 261,
 numeral 19: "La comisión reiterada de la misma infracción grave en el plazo de
 un año." Art. 262, numeral 12: "El cometimiento reiterado de la misma infracción
 leve en el plazo de un año". -/
@@ -47,12 +47,19 @@ def agravar : Gravedad → Gravedad
   | .muyGrave => .muyGrave
 
 /-- Gravedad de una infracción que se repite: sube un grado si la anterior es
-del mismo tipo y de menos de doce meses, o si la multa anterior no se pagó. -/
-def gravedadConAntecedente (g : Gravedad) (mesesDesdeLaAnterior : Option Nat)
-    (multaAnteriorImpaga : Bool) : Gravedad :=
+la misma infracción y de menos de doce meses. -/
+def gravedadConAntecedente (g : Gravedad) (mesesDesdeLaAnterior : Option Nat) : Gravedad :=
   match mesesDesdeLaAnterior with
-  | some m => if m < 12 || multaAnteriorImpaga then agravar g else g
+  | some m => if m < 12 then agravar g else g
   | none => g
+
+/-- Art. 262, numeral 11: "No pagar la multa impuesta por infracción leve" es una
+infracción grave. Art. 261, numeral 18: "No pagar la multa impuesta por infracción
+grave" es muy grave. Es una infracción aparte: no cambia el grado de otra. -/
+def gravedadPorNoPagarLaMulta : Gravedad → Option Gravedad
+  | .leve => some .grave
+  | .grave => some .muyGrave
+  | .muyGrave => none
 
 /-- Agravar nunca baja la gravedad. -/
 theorem agravar_no_baja (g : Gravedad) : g.rango ≤ (agravar g).rango := by
@@ -60,8 +67,8 @@ theorem agravar_no_baja (g : Gravedad) : g.rango ≤ (agravar g).rango := by
 
 /-- Una leve repetida a los seis meses se sanciona como grave; a los trece,
 sigue siendo leve. -/
-example : gravedadConAntecedente .leve (some 6) false = .grave := by decide
-example : gravedadConAntecedente .leve (some 13) false = .leve := by decide
+example : gravedadConAntecedente .leve (some 6) = .grave := by decide
+example : gravedadConAntecedente .leve (some 13) = .leve := by decide
 
 /-! ## Art. 264: multas de las superintendencias -/
 
@@ -242,12 +249,16 @@ def gravedadNumeral24 : Gravedad := .muyGrave
 theorem encaje_240_igual_261 : gravedadFaltaDeEncaje = gravedadNumeral24 := rfl
 
 /-- Art. 240: el encaje se mantiene sobre los depósitos y captaciones. Encaje
-requerido con el porcentaje que fija la Junta (Art. 241), en puntos básicos. -/
-def encajeRequerido (porcentajePb depositos : Nat) : Nat := depositos * porcentajePb / 10000
+requerido con el porcentaje que fija la Junta (Art. 241), en puntos básicos.
+Art. 240: "Se exceptúa de esta obligación a las sociedades especializadas en depósitos
+y pagos electrónicos". -/
+def encajeRequerido (esSociedadDePagosElectronicos : Bool) (porcentajePb depositos : Nat) : Nat :=
+  if esSociedadDePagosElectronicos then 0 else depositos * porcentajePb / 10000
 
 /-- El encaje cubierto alcanza el requerido. -/
-def encajeCubierto (porcentajePb depositos encajeEnBCE : Nat) : Bool :=
-  decide (encajeRequerido porcentajePb depositos ≤ encajeEnBCE)
+def encajeCubierto (esSociedadDePagosElectronicos : Bool)
+    (porcentajePb depositos encajeEnBCE : Nat) : Bool :=
+  decide (encajeRequerido esSociedadDePagosElectronicos porcentajePb depositos ≤ encajeEnBCE)
 
 /-! ## Arts. 272 y 275: multas fijas -/
 

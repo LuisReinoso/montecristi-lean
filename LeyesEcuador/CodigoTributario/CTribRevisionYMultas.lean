@@ -77,13 +77,15 @@ que se trate"; "Cuando no se configure ninguna de las causales previstas en el
 artículo 143 de este Código."
 
 Si la revisión pedida el día `pedido` está a tiempo. Los cinco años son un tope
-para pedirla, no una excepción que la reabra (I-423). -/
+para pedirla, no una excepción que la reabra (I-423). Art. 12: los plazos que
+vencen en día inhábil "se entenderán prorrogados hasta el primer día hábil
+siguiente." -/
 def revisionATiempo (feriados : List Fecha) (notificacion pedido : Fecha) :
     CausalDeRevision → Bool
-  | .errorODocumentos => pedido.noDespues (sumarAnios notificacion 1)
+  | .errorODocumentos => pedido.noDespues (vencimientoEnAnios feriados notificacion 1)
   | .delitoDeclarado ejecutoria =>
     pedido.noDespues (vencimientoEnDias feriados ejecutoria 30) &&
-      ejecutoria.noDespues (sumarAnios notificacion 5)
+      pedido.noDespues (vencimientoEnAnios feriados notificacion 5)
   | .ninguna => false
 
 /-- Art. 145: tampoco procede "Cuando el fondo del asunto controvertido hubiere
@@ -112,11 +114,22 @@ theorem lo_juzgado_no_se_revisa (fs : List Fecha) (n p : Fecha) (c : CausalDeRev
     (m : Bool) : procedeLaRevision fs n p c true m = false := by
   simp [procedeLaRevision]
 
+set_option maxRecDepth 4000 in
 /-- Acto notificado el 10 de noviembre de 2026: por error evidente se puede pedir
 la revisión hasta el 10 de noviembre de 2027. -/
 example : procedeLaRevision [] ⟨2026, 11, 10⟩ ⟨2027, 11, 10⟩ .errorODocumentos false false = true ∧
     procedeLaRevision [] ⟨2026, 11, 10⟩ ⟨2027, 11, 11⟩ .errorODocumentos false false = false := by
   decide
+
+set_option maxRecDepth 4000 in
+/-- La sentencia quedó firme dentro de los cinco años, pero la revisión se pidió
+después: llega tarde. -/
+example : revisionATiempo [] ⟨2021, 11, 10⟩ ⟨2026, 12, 1⟩ (.delitoDeclarado ⟨2026, 11, 5⟩) = false := by
+  decide
+
+set_option maxRecDepth 4000 in
+/-- El año vence un sábado: se puede pedir hasta el lunes (Art. 12). -/
+example : revisionATiempo [] ⟨2026, 11, 13⟩ ⟨2027, 11, 15⟩ .errorODocumentos = true := by decide
 
 /-! ## Art. 147 y su innumerado: plazo y silencio -/
 
@@ -142,9 +155,11 @@ def actoRatificadoPorSilencio (feriados : List Fecha) (presentacion hoy : Fecha)
 plazo sin resolución, el reclamo se entiende aceptado (Art. 104) y el acto que se
 pidió revisar, ratificado. -/
 theorem silencio_opuesto_en_reclamo_y_revision (fs : List Fecha) (p hoy : Fecha)
+    (h1 : hoy.noDespues (vencimientoEnDias fs p 120) = false)
     (h : hoy.noDespues (vencimientoEnDias fs p diasParaResolverRevision) = false) :
-    actoRatificadoPorSilencio fs p hoy none = true := by
-  simp [actoRatificadoPorSilencio, h]
+    aceptacionTacita fs p 120 none hoy = true ∧
+      actoRatificadoPorSilencio fs p hoy none = true := by
+  simp [aceptacionTacita, actoRatificadoPorSilencio, h, h1]
 
 /-- Una resolución notificada dentro del plazo impide la ratificación. -/
 theorem resolucion_a_tiempo_impide_ratificar (fs : List Fecha) (p hoy f : Fecha)
@@ -158,12 +173,16 @@ theorem resolucion_a_tiempo_impide_ratificar (fs : List Fecha) (p hoy f : Fecha)
 reclamo o recurso hay valores a favor del contribuyente, "deberá ordenarse la
 devolución en el mismo acto que atiende el reclamo o recurso, siempre que entre
 la fecha del pago y la de la presentación de la acción o recurso no hubiesen
-transcurrido más de tres (3) años." -/
-def devolucionEnElMismoActo (valoresAFavor : Nat) (pago presentacion : Fecha) : Bool :=
-  decide (0 < valoresAFavor) && presentacion.noDespues (sumarAnios pago 3)
+transcurrido más de tres (3) años." Si los tres años vencen en día inhábil se
+prorrogan (Art. 12), igual que en `pagoIndebidoPrescrito`. -/
+def devolucionEnElMismoActo (feriados : List Fecha) (valoresAFavor : Nat) (pago presentacion : Fecha) : Bool :=
+  decide (0 < valoresAFavor) && presentacion.noDespues (vencimientoEnAnios feriados pago 3)
 
-example : devolucionEnElMismoActo 50000 ⟨2024, 3, 15⟩ ⟨2027, 3, 15⟩ = true ∧
-    devolucionEnElMismoActo 50000 ⟨2024, 3, 15⟩ ⟨2027, 3, 16⟩ = false := by decide
+example : devolucionEnElMismoActo [] 50000 ⟨2024, 3, 15⟩ ⟨2027, 3, 15⟩ = true ∧
+    devolucionEnElMismoActo [] 50000 ⟨2024, 3, 15⟩ ⟨2027, 3, 16⟩ = false := by decide
+
+/-- Los tres años vencen el sábado 15 de mayo de 2027: vale presentar el lunes 17. -/
+example : devolucionEnElMismoActo [] 50000 ⟨2024, 5, 15⟩ ⟨2027, 5, 17⟩ = true := by decide
 
 /-! ## Art. 349 e innumerado tras el Art. 351: multas -/
 

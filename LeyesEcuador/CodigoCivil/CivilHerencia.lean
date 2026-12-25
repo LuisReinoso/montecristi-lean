@@ -86,12 +86,15 @@ def desheredamientoSinPrueba (mesesSinReclamar : Nat) : Bool := decide (48 ≤ m
 contados desde el día en que tuvieron conocimiento del testamento y de su
 calidad de legitimarios", y para quien no administraba sus bienes, "antes de la
 expiración de cuatro años, contados desde el día en que tomare esa
-administración." -/
+administración." Para este último cuenta el plazo que venza más tarde. -/
 def reformaATiempo (mesesDesdeElConocimiento : Nat) (mesesDesdeLaAdministracion : Option Nat) :
     Bool :=
   match mesesDesdeLaAdministracion with
-  | some m => decide (m < 48)
+  | some m => decide (mesesDesdeElConocimiento < 48) || decide (m < 48)
   | none => decide (mesesDesdeElConocimiento < 48)
+
+example : reformaATiempo 5 (some 50) = true := by decide
+example : reformaATiempo 50 (some 50) = false := by decide
 
 /-- El plazo de la reforma es el mismo que libera de probar el desheredamiento. -/
 theorem cuatro_anios_en_ambos (m : Nat) : reformaATiempo m none = !desheredamientoSinPrueba m := by
@@ -222,6 +225,12 @@ mitad de la porción de bienes de que el testador haya podido disponer a su
 arbitrio." -/
 def encargoSecretoValido (destinado acervo : Nat) (hayDescendientes : Bool) : Bool :=
   decide (2 * destinado ≤ libreDisposicion acervo hayDescendientes)
+
+/-- Un encargo secreto válido cabe en la cuarta de libre disposición. -/
+theorem encargo_secreto_cabe (d a : Nat) (h : Bool) (hv : encargoSecretoValido d a h = true) :
+    d ≤ libreDisposicion a h := by
+  simp only [encargoSecretoValido, decide_eq_true_eq] at hv
+  omega
 
 /-- Art. 1336: el albacea fiduciario puede ser obligado a "dejar en depósito o
 afianzar la cuarta parte de lo que por razón del encargo se le entregue";

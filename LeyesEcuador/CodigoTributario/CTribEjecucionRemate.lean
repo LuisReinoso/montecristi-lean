@@ -229,6 +229,15 @@ example : efectoDeLaTerceria false false false = .sigueSinAdjudicar := by decide
 
 /-! ## Art. 180: avalúo mínimo -/
 
+/-- Con qué se compara el avalúo pericial (Art. 180). -/
+inductive ReferenciaDeAvaluo where
+  | ninguna
+  /-- Avalúo municipal del inmueble; `impugnado`, por una razón justificada. -/
+  | municipal (avaluo : Nat) (impugnado : Bool)
+  /-- Cotización en la Bolsa de Valores. -/
+  | bolsa (cotizacion : Nat)
+  deriving Repr, DecidableEq
+
 /-- Art. 180: "el avalúo pericial no podrá ser inferior al último avalúo que
 hubiere practicado la municipalidad del lugar en que se encuentren ubicados, a
 menos que se impugne ese avalúo por una razón justificada."
@@ -236,16 +245,17 @@ menos que se impugne ese avalúo por una razón justificada."
 Art. 180: "no podrá ser inferior a las cotizaciones respectivas que hubieren en
 la Bolsa de Valores, al momento de practicarlo."
 
-`referencia` es el avalúo municipal del inmueble o la cotización del título, si
-la hay; `impugnado` solo cuenta para el avalúo municipal. -/
-def avaluoValido (pericial : Nat) (referencia : Option Nat) (impugnado : Bool) : Bool :=
-  match referencia with
-  | none => true
-  | some r => impugnado || decide (r ≤ pericial)
+Solo el avalúo municipal se puede impugnar. -/
+def avaluoValido (pericial : Nat) : ReferenciaDeAvaluo → Bool
+  | .ninguna => true
+  | .municipal avaluo impugnado => impugnado || decide (avaluo ≤ pericial)
+  | .bolsa cotizacion => decide (cotizacion ≤ pericial)
 
-example : avaluoValido 90000 (some 100000) false = false := by decide
+example : avaluoValido 90000 (.municipal 100000 false) = false := by decide
 
-example : avaluoValido 90000 (some 100000) true = true := by decide
+example : avaluoValido 90000 (.municipal 100000 true) = true := by decide
+
+example : avaluoValido 90000 (.bolsa 100000) = false := by decide
 
 /-! ## Arts. 187, 193, 194 y 198: postura, saldo y quiebra -/
 

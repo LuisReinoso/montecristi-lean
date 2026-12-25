@@ -86,7 +86,7 @@
       "La ausencia temporal del alcalde no podrá exceder de noventa (90) días continuos."
     ],
     "texto": [
-      "El concejo puede prorrogar sin tope la licencia por enfermedad catastrófica. La reforma de diciembre de 2026 vuelve definitiva toda ausencia de más de noventa días y solo exceptúa las medidas de protección. El texto no dice cuál de las dos reglas gana. El proyecto aplica la nueva: a los noventa días pierde el cargo, aunque el concejo haya dado la licencia (I-737)."
+      "El concejo puede prorrogar sin tope la licencia por enfermedad catastrófica. La reforma de diciembre de 2026 vuelve definitiva toda ausencia de más de noventa días y solo exceptúa las medidas de protección. El texto no dice cuál de las dos reglas gana. El proyecto aplica la nueva: pasados los noventa días pierde el cargo, aunque el concejo haya dado la licencia (I-737)."
     ]
   },
   {
@@ -114,13 +114,24 @@
   {
     "tipo": "teorema",
     "norma": "constitucion",
-    "articulos": "Arts. 66, 328 y 371",
-    "titulo": "La pensión alimenticia es la única excepción",
+    "articulos": "Art. 66",
+    "titulo": "Solo la pensión alimenticia permite prisión por deudas",
     "citas": [],
     "texto": [
-      "Es la única deuda que permite prisión, y la única que permite embargar a la vez el sueldo y una pensión del IESS."
+      "Es la única obligación cuyo incumplimiento permite prisión."
     ],
     "teorema": "unica_excepcion_es_alimentos"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Arts. 328 y 371",
+    "titulo": "Los alimentos embargan el sueldo y la pensión",
+    "citas": [],
+    "texto": [
+      "La pensión alimenticia permite embargar tanto el sueldo como una prestación del IESS."
+    ],
+    "teorema": "alimentos_embargan_sueldo_y_prestacion"
   },
   {
     "tipo": "teorema",
@@ -170,10 +181,10 @@
     "tipo": "teorema",
     "norma": "codigo-tributario",
     "articulos": "Art. 22",
-    "titulo": "El fisco paga el mismo interés que cobra",
+    "titulo": "El fisco paga el mismo interés que cobra por la mora",
     "citas": [],
     "texto": [
-      "La Ley de Integridad Pública había bajado a la mitad el interés por pagos en exceso. La Corte Constitucional la dejó sin vigencia en octubre de 2025 y volvió la tasa completa, igual a la de la mora."
+      "La Ley de Integridad Pública había bajado a la mitad el interés por pagos en exceso. La Corte Constitucional la dejó sin vigencia en octubre de 2025 y volvió la tasa completa, igual a la de la mora. Los meses entre el 26 de junio y el 3 de octubre de 2025 conservan la mitad. Y si la deuda la determinó la administración, cobra 1,3 veces la tasa."
     ],
     "teorema": "fisco_y_contribuyente_pagan_igual"
   },

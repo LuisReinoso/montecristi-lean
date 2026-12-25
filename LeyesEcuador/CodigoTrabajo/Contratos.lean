@@ -21,6 +21,10 @@ R.O.-3S. 483, 20-IV-2015.
 > país, o los existentes que amplíen o diversifiquen su industria, actividad o
 > negocio, no se sujetarán al porcentaje del quince por ciento durante los
 > seis meses posteriores [...]
+> Para el caso de ampliación o diversificación, la exoneración del porcentaje
+> no se aplicará con respecto a todos los trabajadores de la empresa sino
+> exclusivamente sobre el incremento en el número de trabajadores de las nuevas
+> actividades comerciales o industriales.
 -/
 
 namespace LeyesEcuador.CodigoTrabajo
@@ -45,11 +49,22 @@ def pruebaValida (p : PeriodoPrueba) : Bool :=
   p.primerContrato && !p.pruebaPrevia && p.dias ≤ pruebaMaxima p.trabajoDelHogar
 
 /-- Cupo del Art. 15: quienes están a prueba no pueden exceder el 15 % del
-total de trabajadores, salvo durante los seis meses de exoneración por inicio,
-ampliación o diversificación de operaciones. -/
+total de trabajadores, salvo durante los seis meses de exoneración por inicio de
+operaciones. Para la ampliación o diversificación, ver `cupoPruebaEnAmpliacion`. -/
 def cupoPruebaRespetado (totalTrabajadores enPrueba : Nat)
     (exonerado : Bool := false) : Bool :=
   exonerado || enPrueba * 100 ≤ 15 * totalTrabajadores
+
+/-- Cupo durante los seis meses de una ampliación o diversificación: el 15 % sigue
+rigiendo para quienes no son parte del incremento. `nuevos` y `nuevosEnPrueba` son
+los trabajadores del incremento, ya incluidos en los totales. -/
+def cupoPruebaEnAmpliacion (totalTrabajadores enPrueba nuevos nuevosEnPrueba : Nat) : Bool :=
+  cupoPruebaRespetado (totalTrabajadores - nuevos) (enPrueba - nuevosEnPrueba)
+
+/-- Una empresa de 100 que contrata 20 más, todos a prueba, puede tener además 15 a
+prueba entre los anteriores, no 16. -/
+example : cupoPruebaEnAmpliacion 120 35 20 20 = true := by decide
+example : cupoPruebaEnAmpliacion 120 36 20 20 = false := by decide
 
 /-- Consecuencia literal del cupo: un empleador sin exoneración que tiene
 menos de siete trabajadores no puede tener a nadie a prueba, porque el 15 %

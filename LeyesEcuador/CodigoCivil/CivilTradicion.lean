@@ -10,7 +10,8 @@ Los días y los cantones son números.
 
 Lean prueba que la ratificación repone la tradición al día en que se hizo (Arts. 688 y 689), que
 no pagar el precio no impide que el comprador sea dueño salvo reserva de dominio (Art. 696) y que
-el heredero nunca puede vender solo un inmueble sin inscribir la partición (Art. 704).
+cuando hay varios herederos, ninguno puede vender solo un inmueble sin inscribir la partición
+(Art. 704).
 -/
 
 namespace LeyesEcuador.CodigoCivil.Tradicion
@@ -178,7 +179,8 @@ def disponenDeConsuno (i : InscripcionesDeLaHerencia) : Bool :=
   (!i.hayTestamento || i.testamentoInscrito) && i.inmueblesInscritos
 
 /-- Art. 704: sin la inscripción de la partición "no podrá el heredero disponer por sí solo de los inmuebles
-hereditarios que en la partición le hayan cabido." -/
+hereditarios que en la partición le hayan cabido." Se aplica cuando hay varios herederos. El heredero único
+no tiene con quién partir: le basta `disponenDeConsuno`. -/
 def disponeSolo (i : InscripcionesDeLaHerencia) : Bool := disponenDeConsuno i && i.particionInscrita
 
 theorem solo_exige_mas_que_juntos (i : InscripcionesDeLaHerencia) (h : disponeSolo i = true) :

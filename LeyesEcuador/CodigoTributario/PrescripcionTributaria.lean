@@ -72,59 +72,73 @@ tácito de la obligación por parte del deudor o con la citación legal del auto
 de pago."
 
 Fecha desde la que corre el plazo: el inicio, o el último acto que la
-interrumpió y cuenta (I-405). -/
-def inicioEfectivo (inicio : Fecha) (interrupcion : Option Fecha) : Fecha :=
-  match interrupcion with
-  | none => inicio
-  | some i => if inicio.noDespues i then i else inicio
+interrumpió y cuenta (I-405). `interrupciones` va en orden de fecha. Un acto
+posterior al vencimiento no interrumpe un plazo que ya terminó. Si el deudor
+reconoce la deuda después, renuncia a la prescripción, y eso queda fuera de esta
+función. -/
+def inicioEfectivo (feriados : List Fecha) (inicio : Fecha) (interrupciones : List Fecha) :
+    Fecha :=
+  interrupciones.foldl
+    (fun desde i =>
+      if desde.noDespues i
+          && i.noDespues (vencimientoEnAnios feriados desde aniosPrescripcionCobro) then i
+      else desde)
+    inicio
 
 /-- Último día del plazo de prescripción de la acción de cobro. -/
 def finPrescripcionCobro (feriados : List Fecha) (origen : OrigenDelCobro)
-    (interrupcion : Option Fecha) : Fecha :=
-  vencimientoEnAnios feriados (inicioEfectivo (inicioDePrescripcion origen) interrupcion)
+    (interrupciones : List Fecha) : Fecha :=
+  vencimientoEnAnios feriados (inicioEfectivo feriados (inicioDePrescripcion origen) interrupciones)
     aniosPrescripcionCobro
 
 /-- La acción de cobro ya prescribió el día `hoy`. -/
 def cobroPrescrito (feriados : List Fecha) (origen : OrigenDelCobro)
-    (interrupcion : Option Fecha) (hoy : Fecha) : Bool :=
-  !(hoy.noDespues (finPrescripcionCobro feriados origen interrupcion))
+    (interrupciones : List Fecha) (hoy : Fecha) : Bool :=
+  !(hoy.noDespues (finPrescripcionCobro feriados origen interrupciones))
 
 /-- Art. 55: "La prescripción debe ser alegada expresamente por quien pretende
 beneficiarse de ella, el juez o autoridad administrativa no podrá declararla de
 oficio." -/
 def declararPrescripcion (feriados : List Fecha) (origen : OrigenDelCobro)
-    (interrupcion : Option Fecha) (hoy : Fecha) (alegada : Bool) : Bool :=
-  alegada && cobroPrescrito feriados origen interrupcion hoy
+    (interrupciones : List Fecha) (hoy : Fecha) (alegada : Bool) : Bool :=
+  alegada && cobroPrescrito feriados origen interrupciones hoy
 
 /-- Sin alegación no hay declaración de prescripción, aunque el plazo haya
 pasado. -/
 theorem sin_alegacion_no_se_declara (fer : List Fecha) (o : OrigenDelCobro)
-    (i : Option Fecha) (h : Fecha) : declararPrescripcion fer o i h false = false := rfl
+    (i : List Fecha) (h : Fecha) : declararPrescripcion fer o i h false = false := rfl
 
 /-- Una interrupción nunca hace correr el plazo desde antes del inicio. -/
-theorem interrupcion_no_retrocede (inicio : Fecha) (i : Option Fecha) :
-    inicio.clave ≤ (inicioEfectivo inicio i).clave := by
-  cases i with
-  | none => exact Nat.le_refl _
-  | some f =>
-    simp only [inicioEfectivo, Fecha.noDespues]
-    by_cases h : inicio.clave ≤ f.clave
-    · simp [h]
-    · simp [h]
+theorem interrupcion_no_retrocede (fer : List Fecha) (inicio : Fecha) (is : List Fecha) :
+    inicio.clave ≤ (inicioEfectivo fer inicio is).clave := by
+  induction is generalizing inicio with
+  | nil => exact Nat.le_refl _
+  | cons i r ih =>
+    simp only [inicioEfectivo, List.foldl] at *
+    split
+    · rename_i h
+      simp only [Bool.and_eq_true, Fecha.noDespues, decide_eq_true_eq] at h
+      exact Nat.le_trans h.1 (ih i)
+    · exact ih inicio
 
 /-- Una obligación exigible desde el 3 de marzo de 2021 prescribe al terminar
 el martes 3 de marzo de 2026: el 4 ya está prescrita, el 3 todavía no. -/
-example : cobroPrescrito [] (.exigible ⟨2021, 3, 3⟩) none ⟨2026, 3, 4⟩ = true := by decide
+example : cobroPrescrito [] (.exigible ⟨2021, 3, 3⟩) [] ⟨2026, 3, 4⟩ = true := by decide
 
-example : cobroPrescrito [] (.exigible ⟨2021, 3, 3⟩) none ⟨2026, 3, 3⟩ = false := by decide
+example : cobroPrescrito [] (.exigible ⟨2021, 3, 3⟩) [] ⟨2026, 3, 3⟩ = false := by decide
 
 /-- Si el último día cae en domingo (1 de marzo de 2026), se prorroga al lunes:
 el 2 de marzo todavía no ha prescrito. -/
-example : cobroPrescrito [] (.exigible ⟨2021, 3, 1⟩) none ⟨2026, 3, 2⟩ = false := by decide
+example : cobroPrescrito [] (.exigible ⟨2021, 3, 1⟩) [] ⟨2026, 3, 2⟩ = false := by decide
 
 /-- La citación del auto de pago el 10 de enero de 2024 hace correr el plazo de
 nuevo: en 2026 la acción no ha prescrito. -/
-example : cobroPrescrito [] (.exigible ⟨2021, 3, 3⟩) (some ⟨2024, 1, 10⟩) ⟨2026, 3, 4⟩ = false := by
+example : cobroPrescrito [] (.exigible ⟨2021, 3, 3⟩) [⟨2024, 1, 10⟩] ⟨2026, 3, 4⟩ = false := by
+  decide
+
+/-- Una obligación de 2015 prescribió en 2020: citar el auto de pago en 2023 no la
+revive. -/
+example : cobroPrescrito [] (.exigible ⟨2015, 3, 3⟩) [⟨2023, 1, 10⟩] ⟨2026, 3, 4⟩ = true := by
   decide
 
 /-- Una ejecución parada desde el 1 de junio de 2023 ya no cuenta como
@@ -166,26 +180,31 @@ el plazo de tres años, contados desde la fecha del pago. La prescripción se
 interrumpirá con la presentación del reclamo o de la demanda, en su caso."
 
 Si se presentó el reclamo o la demanda (`reclamo`) dentro del plazo, la acción
-no prescribe mientras se tramita. -/
+no prescribe mientras se tramita (`enTramite`); terminado el trámite, valen los
+tres años nuevos desde el reclamo (I-426). -/
 def pagoIndebidoPrescrito (feriados : List Fecha) (pago : Fecha) (reclamo : Option Fecha)
-    (hoy : Fecha) : Bool :=
+    (enTramite : Bool) (hoy : Fecha) : Bool :=
   let fin := vencimientoEnAnios feriados pago 3
   match reclamo with
-  | some r => !(r.noDespues fin)
+  | some r =>
+    !(r.noDespues fin && (enTramite || hoy.noDespues (vencimientoEnAnios feriados r 3)))
   | none => !(hoy.noDespues fin)
 
-/-- El reclamo presentado a tiempo impide la prescripción, pase el tiempo que
-pase. -/
+/-- El reclamo presentado a tiempo impide la prescripción mientras está en trámite. -/
 theorem reclamo_a_tiempo (fer : List Fecha) (p r h : Fecha)
     (hr : r.noDespues (vencimientoEnAnios fer p 3) = true) :
-    pagoIndebidoPrescrito fer p (some r) h = false := by
+    pagoIndebidoPrescrito fer p (some r) true h = false := by
   simp [pagoIndebidoPrescrito, hr]
 
 /-- Un pago del 15 de julio de 2023 se puede reclamar hasta el 15 de julio de
 2026 (miércoles). -/
-example : pagoIndebidoPrescrito [] ⟨2023, 7, 15⟩ none ⟨2026, 7, 15⟩ = false := by decide
+example : pagoIndebidoPrescrito [] ⟨2023, 7, 15⟩ none false ⟨2026, 7, 15⟩ = false := by decide
 
-example : pagoIndebidoPrescrito [] ⟨2023, 7, 15⟩ none ⟨2026, 7, 16⟩ = true := by decide
+example : pagoIndebidoPrescrito [] ⟨2023, 7, 15⟩ none false ⟨2026, 7, 16⟩ = true := by decide
+
+/-- Un reclamo de 2010 que ya terminó no mantiene viva la acción en 2026. -/
+example : pagoIndebidoPrescrito [] ⟨2010, 5, 17⟩ (some ⟨2010, 6, 1⟩) false ⟨2026, 5, 17⟩ = true := by
+  decide
 
 /-! ## Arts. 340 y 341: infracciones y penas -/
 
@@ -199,12 +218,12 @@ la fecha en la que se ejecutoríe la resolución o sentencia que la imponga y se
 interrumpirá por la citación del auto de pago, en la misma forma que las
 obligaciones tributarias." -/
 def penaPecuniariaPrescrita (feriados : List Fecha) (ejecutoria : Fecha)
-    (citacion : Option Fecha) (hoy : Fecha) : Bool :=
-  !(hoy.noDespues (vencimientoEnAnios feriados (inicioEfectivo ejecutoria citacion) 5))
+    (citaciones : List Fecha) (hoy : Fecha) : Bool :=
+  !(hoy.noDespues (vencimientoEnAnios feriados (inicioEfectivo feriados ejecutoria citaciones) 5))
 
 /-- La pena pecuniaria tarda en prescribir lo mismo que la acción de cobro de
 una obligación ejecutoriada ese día. -/
-theorem pena_como_cobro (fer : List Fecha) (e : Fecha) (c : Option Fecha) (h : Fecha) :
+theorem pena_como_cobro (fer : List Fecha) (e : Fecha) (c : List Fecha) (h : Fecha) :
     penaPecuniariaPrescrita fer e c h = cobroPrescrito fer (.determinada e) c h := rfl
 
 /-- Una contravención del 3 de febrero de 2023 ya no se puede sancionar el 4 de

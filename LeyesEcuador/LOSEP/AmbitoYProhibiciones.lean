@@ -156,21 +156,18 @@ example : designacionValida 85 [85, 92, 70] = false := by decide
 administrativa (a), "Las o los que ejerzan funciones con nombramiento a período
 fijo por mandato legal" (b), "Las o los dignatarios elegidos por votación
 popular" (c), las Fuerzas Armadas y la Policía (g), los de libre nombramiento
-y remoción (h) y los cuerpos colegiados (j). El contrato ocasional no está en
-la lista; el Art. 58 lo deja fuera de la carrera mientras dure. -/
+y remoción, y de nombramiento provisional (h) y los cuerpos colegiados (j). El contrato ocasional no está en
+la lista; el Art. 58 lo deja fuera de la carrera mientras dure. El artículo
+nombra otros grupos, como los docentes, que `Condicion` no tiene. -/
 def excluidaPorElArt83 : Condicion → Bool
   | .carrera => false
   | .contratoOcasional => false
   | _ => true
 
-/-- Las exclusiones del Art. 83 están todas en las del derecho de organización. -/
-theorem excluida_de_carrera_no_se_organiza (c : Condicion) (h : excluidaPorElArt83 c = true) :
-    puedeOrganizarse c = false := by
-  cases c <;> simp_all [excluidaPorElArt83, puedeOrganizarse]
-
-/-- El derecho de organización es solo de la carrera. -/
-theorem organizacion_solo_carrera (c : Condicion) : puedeOrganizarse c = true ↔ c = .carrera := by
-  cases c <;> simp [puedeOrganizarse]
+/-- Quien tiene nombramiento provisional puede organizarse sin ser de carrera. -/
+theorem provisional_se_organiza_sin_ser_de_carrera :
+    excluidaPorElArt83 .nombramientoProvisional = true ∧
+      puedeOrganizarse .nombramientoProvisional = true := ⟨rfl, rfl⟩
 
 /-- Art. 83: la servidora o servidor de carrera que ocupe un puesto de los
 literales a o b "perderá su condición de carrera y podrá ser libremente

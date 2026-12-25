@@ -159,10 +159,11 @@ theorem no_subsanable_archiva (d : Option Nat) : demandaSubsiste .noSubsanable d
 
 /-- Art. 333, numerales 1 y 2: "No procede la reforma de la demanda." "Solo se admitirá la
 reconvención conexa." Art. 359, en el monitorio: "En este proceso no procede la reforma a la
-demanda, ni la reconvención." -/
+demanda, ni la reconvención." El ejecutivo sigue al sumario. Art. 355: "En todo lo no previsto en
+este Título serán aplicables las normas del procedimiento sumario." -/
 def reformaDeDemandaProcede : Procedimiento → Bool
-  | .sumario | .monitorio => false
-  | _ => true
+  | .sumario | .ejecutivo | .monitorio => false
+  | .ordinario => true
 
 /-- Art. 333, numeral 4: la audiencia única "se realizará en el término máximo de treinta días a
 partir de la contestación a la demanda." En niñez y adolescencia y en el despido intempestivo
@@ -255,9 +256,11 @@ def efectoApelacionEjecutivo : Efecto := efectoDeLaApelacion .poneFin true
 
 theorem ejecutivo_sin_efecto_suspensivo : efectoApelacionEjecutivo = .noSuspensivo := rfl
 
-/-- Art. 354: "No será admisible el recurso de casación para este tipo de procesos." -/
+/-- Art. 354: "No será admisible el recurso de casación para este tipo de procesos." Art. 359, en el
+monitorio: "dictará sentencia, contra la cual solo caben la ampliación, aclaración y el recurso de
+apelación." -/
 def casacionAdmisible : Procedimiento → Bool
-  | .ejecutivo => false
+  | .ejecutivo | .monitorio => false
   | _ => true
 
 /-! ## Procedimiento monitorio: Arts. 356 a 360 -/

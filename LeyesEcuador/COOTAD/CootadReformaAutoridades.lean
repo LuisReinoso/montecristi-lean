@@ -124,7 +124,9 @@ theorem remocion_igual_en_todos_los_niveles (v i : Nat) :
 
 /-- Art. 57, literal v): "Crear, suprimir y fusionar parroquias urbanas y rurales,
 cambiar sus nombres y determinar sus linderos en el territorio cantonal, para lo
-que se requiere el voto favorable de la mayoría absoluta de sus miembros." -/
+que se requiere el voto favorable de la mayoría absoluta de sus miembros." El
+mismo literal permite parroquias con menos población: ver
+`RegimenDeParroquia.conservacionOPueblos`. -/
 def creacionDeParroquiaAprobada (votos concejales : Nat) : Bool := mayoriaAbsoluta votos concejales
 
 /-! ## Arts. 33, 50, 60, 70 y 90: voto dirimente -/
@@ -168,16 +170,24 @@ metropolitano, en los montos y casos previstos en las ordenanzas distritales que
 se dicten en la materia".
 
 `previstoEnOrdenanza` dice si el monto y el caso están en la ordenanza. La junta
-parroquial no depende de ninguna. -/
-def requiereAutorizacion (g : GobiernoQueFirma) (creditoOPatrimonio previstoEnOrdenanza : Bool) :
-    Bool :=
-  creditoOPatrimonio && (decide (g = .parroquial) || previstoEnOrdenanza)
+parroquial no depende de ninguna. El empréstito se autoriza siempre. Art. 57,
+literal i): "Autorizar la contratación de empréstitos destinados a financiar la
+ejecución de programas y proyectos previstos en el plan cantonal de desarrollo";
+los Arts. 47, 67 y 87 dan la misma atribución a los otros niveles. -/
+def requiereAutorizacion (g : GobiernoQueFirma)
+    (esEmprestito comprometePatrimonio previstoEnOrdenanza : Bool) : Bool :=
+  esEmprestito || (comprometePatrimonio && (decide (g = .parroquial) || previstoEnOrdenanza))
 
-/-- La junta parroquial autoriza siempre el crédito; en los demás niveles, el que
-la ordenanza no prevé lo firma solo el ejecutivo. -/
+/-- Un convenio que compromete el patrimonio sin ser empréstito: la junta
+parroquial lo autoriza siempre; los demás órganos, solo si la ordenanza lo prevé. -/
 theorem solo_la_junta_autoriza_siempre (g : GobiernoQueFirma) :
-    requiereAutorizacion g true false = true ↔ g = .parroquial := by
+    requiereAutorizacion g false true false = true ↔ g = .parroquial := by
   cases g <;> decide
+
+/-- Ningún ejecutivo contrata solo un empréstito. -/
+theorem emprestito_siempre_se_autoriza (g : GobiernoQueFirma) (p o : Bool) :
+    requiereAutorizacion g true p o = true := by
+  simp [requiereAutorizacion]
 
 /-! ## Art. 52: viceprefectura -/
 
@@ -194,10 +204,17 @@ serán nulas". -/
 def resolucionNula (trataDeSuPropioActoDelegado votoLaViceprefectura : Bool) : Bool :=
   trataDeSuPropioActoDelegado && votoLaViceprefectura
 
-/-- La nulidad no depende de que su voto fuera decisivo: basta con que haya votado.
--/
-theorem nula_aunque_sobren_votos (aFavor enContra : Nat) (v : Bool)
-    (_ : decisionDelOrgano aFavor enContra v = true) : resolucionNula true true = true := rfl
+/-- Una resolución vale si reúne los votos y no es nula. -/
+def resolucionValida (aFavor enContra : Nat)
+    (votoDelEjecutivo trataDeSuPropioActoDelegado votoLaViceprefectura : Bool) : Bool :=
+  decisionDelOrgano aFavor enContra votoDelEjecutivo
+    && !resolucionNula trataDeSuPropioActoDelegado votoLaViceprefectura
+
+/-- La nulidad no depende de que su voto fuera decisivo: basta con que haya votado,
+sean cuales sean los demás votos. -/
+theorem nula_aunque_sobren_votos (aFavor enContra : Nat) (v : Bool) :
+    resolucionValida aFavor enContra v true true = false := by
+  simp [resolucionValida, resolucionNula]
 
 /-! ## Arts. 58 y 88: jornada de los concejales -/
 
@@ -275,8 +292,9 @@ def elegiblesParaVicepresidencia : List Vocal → List Vocal
 absoluta de los miembros de la junta parroquial rural". Si toda la junta es del
 mismo género, "la vicepresidencia corresponderá a la o el vocal que le siga en el
 orden de votación obtenido en el respectivo proceso electoral." `elegido` es el
-vocal votado y `votos`, los que obtuvo en la junta. `none` si nadie queda
-elegido. -/
+vocal votado y `votos`, los que obtuvo en la junta. `none` si esa votación no da
+mayoría absoluta. Eso incluye el empate: el Art. 317 manda repetir la votación y,
+si el empate sigue, la vicepresidencia es de `desempate`. -/
 def vicepresidencia (junta : List Vocal) (elegido : Vocal) (votos : Nat) : Option Vocal :=
   match elegiblesParaVicepresidencia junta with
   | [] => junta.tail.head?
@@ -284,7 +302,8 @@ def vicepresidencia (junta : List Vocal) (elegido : Vocal) (votos : Nat) : Optio
     if elegido ∈ elegibles ∧ mayoriaAbsoluta votos junta.length = true then some elegido else none
 
 /-- Art. 317: "de persistir el empate, se preferirá a quien haya obtenido una mayor
-votación en el proceso electoral." -/
+votación en el proceso electoral." Se usa cuando el empate persiste tras la segunda
+votación, en la que `vicepresidencia` da `none`. -/
 def desempate (a b : Vocal) : Vocal := if b.votos ≤ a.votos then a else b
 
 /-- Si alguien es elegible, la vicepresidencia nunca queda en el género de quien

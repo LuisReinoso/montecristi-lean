@@ -11,8 +11,8 @@ Autor: Daniel Sánchez
 Los montos están en centavos y cada división se redondea hacia abajo (I-01).
 Los plazos de años se cuentan en meses completos (I-1505).
 
-Lean prueba, entre otras cosas, que lo adquirido a título gratuito nunca
-entra al haber social (Arts. 158 y 164), que la recompensa por expensas nunca
+Lean prueba, entre otras cosas, que, salvo capitulaciones (Art. 152,
+numeral 3), lo adquirido a título gratuito no entra al haber social (Arts. 158 y 164), que la recompensa por expensas nunca
 pasa de lo gastado (Art. 177), que las dos mitades de gananciales no reparten
 más que el residuo (Art. 198) y que el cónyuge que oculta una cosa termina con
 menos que si la hubiera declarado (Art. 193).
@@ -59,8 +59,10 @@ heredero o legatario". Art. 164: "no se atenderá a si las donaciones u otros
 actos gratuitos a favor de un cónyuge han sido hechos por consideración al
 otro." Art. 167: "La especie adquirida durante la sociedad no pertenece a ésta,
 aunque se haya adquirido a título oneroso, cuando la causa o título de la
-adquisición ha precedido a la sociedad." Las capitulaciones del Art. 152 y las
-excepciones del Art. 159 llegan como `excluidoPorCapitulacionesOArt159`. -/
+adquisición ha precedido a la sociedad." Las exclusiones pactadas según el Art.
+152, numeral 4, y las excepciones del Art. 159 llegan como
+`excluidoPorCapitulacionesOArt159`. Los bienes que las capitulaciones hacen ingresar
+(Art. 152, numeral 3) quedan fuera del modelo. -/
 def ingresaAlHaberSocial (t : Titulo) (duranteElMatrimonio causaAnterior
     excluidoPorCapitulacionesOArt159 : Bool) : Bool :=
   match t with
@@ -70,7 +72,8 @@ def ingresaAlHaberSocial (t : Titulo) (duranteElMatrimonio causaAnterior
     duranteElMatrimonio && !causaAnterior && !excluidoPorCapitulacionesOArt159
   | _ => duranteElMatrimonio && !excluidoPorCapitulacionesOArt159
 
-theorem gratuito_nunca_entra (d c e : Bool) : ingresaAlHaberSocial .gratuito d c e = false := rfl
+theorem gratuito_no_entra_sin_capitulaciones (d c e : Bool) :
+    ingresaAlHaberSocial .gratuito d c e = false := rfl
 
 theorem causa_anterior_no_entra (d e : Bool) :
     ingresaAlHaberSocial .onerosoDeInmueble d true e = false := by
@@ -204,9 +207,11 @@ example : derechoDeUsoYHabitacion [{ edad := 20, estudiaSinRecursos := true }] 1
 
 /-- Art. 195: "el pago del resto del haber deberá hacerse dentro de un año,
 contado desde dicha terminación." El juez puede cambiar el plazo, que llega
-como dato si lo cambió. -/
+como dato si lo cambió. Meses completos (I-1505). -/
 def pagoDelHaberATiempo (mesesDesdeElInventario : Nat) (plazoJudicial : Option Nat) : Bool :=
-  decide (mesesDesdeElInventario ≤ plazoJudicial.getD 12)
+  decide (mesesDesdeElInventario < plazoJudicial.getD 12)
+
+example : pagoDelHaberATiempo 11 none = true ∧ pagoDelHaberATiempo 12 none = false := by decide
 
 /-- Art. 201: quien paga por la hipoteca o prenda una deuda de la sociedad
 "tendrá acción contra el otro cónyuge para el reintegro de la mitad de lo que

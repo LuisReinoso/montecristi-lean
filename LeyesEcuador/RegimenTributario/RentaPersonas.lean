@@ -255,12 +255,14 @@ def declaracionHerenciaATiempo (mesesDesdeLaAceptacion : Nat) : Bool :=
 
 /-- Art. 36, literal d): la acción de cobro "prescribirá en diez años, contados a partir de la
 fecha que fueron exigibles; y, en quince años si resulta incompleta o si no la hubiere
-presentado." Años desde la exigibilidad. -/
+presentado." Años cumplidos desde la exigibilidad; la acción prescribe al completarse el plazo. -/
 def aniosDePrescripcionHerencia (declaracionCompleta : Bool) : Nat :=
   if declaracionCompleta then 10 else 15
 
 def cobroHerenciaPrescrito (declaracionCompleta : Bool) (aniosDesdeExigible : Nat) : Bool :=
-  decide (aniosDePrescripcionHerencia declaracionCompleta < aniosDesdeExigible)
+  decide (aniosDePrescripcionHerencia declaracionCompleta ≤ aniosDesdeExigible)
+
+example : cobroHerenciaPrescrito true 10 = true ∧ cobroHerenciaPrescrito true 9 = false := by decide
 
 /-- Sin declaración completa el plazo es más largo. -/
 theorem sin_declaracion_prescribe_despues (n : Nat) (h : cobroHerenciaPrescrito false n = true) :

@@ -72,20 +72,25 @@ inductive Administrador where
   | elNombradoPorLosBeneficiarios
   /-- El que nombra el juez a pedido de la mayoría. -/
   | elNombradoPorElJuez
+  | elDesignadoPorElInstituyente
   deriving DecidableEq, Repr
 
 /-- Art. 842: administran los cónyuges "si ambos lo han constituido". "En caso de muerte o de impedimento legal de uno
 de los cónyuges, le reemplazará el otro, y a falta de ambos, el administrador que nombraren los beneficiarios mayores de
 edad y el curador o curadores". El juez nombra administrador "cuando la mayoría de los que deben aprovechar de la cosa
-común, así lo determinare": más de la mitad de todos los beneficiarios (I-1524). -/
-def administrador (puedeUno puedeOtro : Bool) (beneficiarios pidenAlJuez : Nat) : Administrador :=
+común, así lo determinare": más de la mitad de todos los beneficiarios (I-1524). Art. 842: "La administración del
+patrimonio familiar instituido por un célibe, corresponderá a la persona que designare el instituyente, quien podrá
+designarse a sí mismo." -/
+def administrador (instituyenteCelibe puedeUno puedeOtro : Bool) (beneficiarios pidenAlJuez : Nat) : Administrador :=
   if beneficiarios < 2 * pidenAlJuez then .elNombradoPorElJuez
+  else if instituyenteCelibe then .elDesignadoPorElInstituyente
   else if puedeUno && puedeOtro then .ambosConyuges
   else if puedeUno || puedeOtro then .elOtroConyuge
   else .elNombradoPorLosBeneficiarios
 
-example : administrador true false 4 2 = .elOtroConyuge ∧ administrador true true 4 3 = .elNombradoPorElJuez ∧
-    administrador false false 4 0 = .elNombradoPorLosBeneficiarios := by decide
+example : administrador false true false 4 2 = .elOtroConyuge ∧ administrador false true true 4 3 = .elNombradoPorElJuez ∧
+    administrador false false false 4 0 = .elNombradoPorLosBeneficiarios ∧
+    administrador true true false 4 0 = .elDesignadoPorElInstituyente := by decide
 
 /-! ## Arts. 843 y 848: cuantía -/
 

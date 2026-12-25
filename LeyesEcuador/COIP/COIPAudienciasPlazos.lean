@@ -52,7 +52,11 @@ def recesoValido (minutos : Nat) (reanudaElMismoDia : Bool) : Bool :=
   decide (minutos ≤ 120) && reanudaElMismoDia
 
 /-- Art. 612: "En caso de no comparecer a la instalación de la audiencia, la acusación particular, se
-entenderá abandonada." La comparecencia puede ser por procurador judicial. -/
+entenderá abandonada." La comparecencia puede ser por procurador judicial.
+
+El Art. 433, numeral 6, dice lo contrario para la audiencia de juicio: el acusador "deberá estar
+presente, caso contrario se declarará abandonada la acusación particular". El modelo aplica el
+Art. 612 (I-542). -/
 def acusacionAbandonada (compareceElAcusador compareceElProcurador : Bool) : Bool :=
   !(compareceElAcusador || compareceElProcurador)
 

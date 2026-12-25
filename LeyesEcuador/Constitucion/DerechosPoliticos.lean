@@ -103,10 +103,11 @@ theorem condena_suspende (interdiccion insolvencia : Bool) :
 
 /-! ## Art. 61: derechos de participación -/
 
-/-- Los derechos que enumera el Art. 61. -/
+/-- Los derechos que enumera el Art. 61. El numeral 1, "Elegir y ser elegidos", se parte en
+`votar` y `serElegido`. -/
 inductive DerechoDeParticipacion where
   | votar
-  | elegirYSerElegido
+  | serElegido
   | participarEnAsuntosPublicos
   | iniciativaNormativa
   | serConsultado
@@ -118,11 +119,11 @@ inductive DerechoDeParticipacion where
 
 /-- Art. 61: "Las personas extranjeras gozarán de estos derechos en lo que les sea aplicable."
 Para elegir, el Art. 63 fija cuándo es aplicable: cinco años de residencia legal. Para los
-demás derechos el texto no lo dice, y el modelo lo recibe como dato (`aplicable`). -/
+demás derechos el texto no lo dice, y el modelo lo recibe como dato (`aplicable`). Para ser
+elegido, la nacionalidad se exige cargo por cargo (por ejemplo, Arts. 119 y 142). -/
 def gozaDelDerecho (ecuatoriano : Bool) (aniosResidenciaLegal : Nat) (aplicable : Bool) :
     DerechoDeParticipacion → Bool
   | .votar => ecuatoriano || tieneVotoExtranjero aniosResidenciaLegal
-  | .elegirYSerElegido => ecuatoriano
   | _ => ecuatoriano || aplicable
 
 /-- Una persona ecuatoriana goza de todos los derechos del Art. 61. -/
@@ -132,7 +133,8 @@ theorem ecuatoriano_goza_de_todos (a : Nat) (ap : Bool) (d : DerechoDeParticipac
 
 example : gozaDelDerecho false 4 true .votar = false := by decide
 example : gozaDelDerecho false 5 false .votar = true := by decide
-example : gozaDelDerecho false 5 true .elegirYSerElegido = false := by decide
+example : gozaDelDerecho false 5 false .serElegido = false := by decide
+example : gozaDelDerecho false 5 true .serElegido = true := by decide
 
 /-! ## Art. 65: paridad y alternancia -/
 

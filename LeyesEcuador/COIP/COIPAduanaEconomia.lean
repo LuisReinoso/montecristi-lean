@@ -147,17 +147,17 @@ doscientos salarios básicos unificados del trabajador en general."
 
 Art. 317: "El máximo de las penas privativas de libertad previstas en el presente artículo se
 impondrá cuando para la realización de las conductas se efectuaren operaciones de cambio o de
-comercio exterior".
+comercio exterior, o se introdujeren mercancías al territorio nacional."
 
 La pena según el monto, en centavos, y las circunstancias de los literales b y c de los numerales 2
 y 3, que se reciben como dato (I-520). -/
 def lavadoActivos (monto sbu : Nat) (circunstanciaNumeral2 circunstanciaNumeral3
-    cambioOComercioExterior : Bool) : Rango :=
+    cambioComercioExteriorOMercancias : Bool) : Rango :=
   let r :=
     if 200 * sbu < monto || circunstanciaNumeral3 then rangoAnios 19 22
     else if 100 * sbu ≤ monto || circunstanciaNumeral2 then rangoAnios 10 13
     else rangoAnios 5 7
-  if cambioOComercioExterior then ⟨r.max, r.max⟩ else r
+  if cambioComercioExteriorOMercancias then ⟨r.max, r.max⟩ else r
 
 /-- Art. 317: "el lavado de activos también se sanciona con una multa equivalente al quintuplo del
 monto de los activos del delito". -/

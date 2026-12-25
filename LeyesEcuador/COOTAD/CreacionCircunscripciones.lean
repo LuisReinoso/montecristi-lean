@@ -162,9 +162,9 @@ población nacional podrán constituir un distrito metropolitano autónomo". -/
 def puedeConstituirDistrito (habitantes poblacionNacional : Nat) (conurbacion : Bool) : Bool :=
   conurbacion && 7 * poblacionNacional < 100 * habitantes
 
-/-- Con conurbación, el Art. 74 es el Art. 247 de la Constitución. -/
-theorem distrito_es_la_regla_constitucional (h n : Nat) :
-    puedeConstituirDistrito h n true = puedeFormarDistritoMetropolitano h n := by
+/-- El Art. 74 es el Art. 247 de la Constitución. -/
+theorem distrito_es_la_regla_constitucional (h n : Nat) (c : Bool) :
+    puedeConstituirDistrito h n c = puedeFormarDistritoMetropolitano h n c := by
   simp [puedeConstituirDistrito, puedeFormarDistritoMetropolitano]
 
 /-- Art. 75: la iniciativa "se iniciará con la resolución o resoluciones

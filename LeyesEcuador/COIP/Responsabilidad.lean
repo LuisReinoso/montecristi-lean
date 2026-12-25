@@ -67,7 +67,7 @@ example : sometidaAlCOIP (some 17) = false := by decide
 /-! ## Arts. 31, 35.1, 36 y 37: el mínimo reducido en un tercio -/
 
 /-- El mínimo del tipo penal reducido en un tercio. -/
-def minimoReducido (r : Rango) : Nat := r.min - r.min / 3
+def minimoReducido (r : Rango) : Nat := 2 * r.min / 3
 
 /-- Es la misma pena que dan dos atenuantes sin agravantes (Art. 44). -/
 theorem minimo_reducido_como_dos_atenuantes (r : Rango) :
@@ -160,8 +160,8 @@ theorem premeditada_supera_el_maximo (r : Rango) :
     ∃ q, penaPorIntoxicacion r .premeditada = some q ∧ r.max ≤ q.min :=
   ⟨_, rfl, agravante_supera_el_maximo r 0 1 (Nat.le_refl 1)⟩
 
-/-- El homicidio con capacidad disminuida: 2434 días. -/
-example : penaPorCapacidad homicidio .disminuida = some ⟨2434, 2434⟩ := by decide
+/-- El homicidio con capacidad disminuida: 2433 días. -/
+example : penaPorCapacidad homicidio .disminuida = some ⟨2433, 2433⟩ := by decide
 
 /-! ## Art. 26: delito preterintencional -/
 

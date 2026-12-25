@@ -260,10 +260,15 @@ theorem tasas_sin_ley_no_se_cobran (derechoPublico : Bool) :
   cases derechoPublico <;> rfl
 
 /-- Art. 288: "Se priorizarán los productos y servicios nacionales, en particular los provenientes de la
-economía popular y solidaria". -/
-def prioridadEnCompras (nacional economiaPopularOSolidaria : Bool) : Bool := nacional || economiaPopularOSolidaria
+economía popular y solidaria, y de las micro, pequeñas y medianas unidades productivas."
 
-theorem nacional_tiene_prioridad : prioridadEnCompras true false = true := rfl
+Grado de prioridad: 0, ninguna; 1, por ser nacional; 2, la de los nacionales que el artículo destaca. -/
+def prioridadEnCompras (nacional economiaPopularOSolidaria mipyme : Bool) : Nat :=
+  if !nacional then 0 else if economiaPopularOSolidaria || mipyme then 2 else 1
+
+theorem nacional_tiene_prioridad (e m : Bool) :
+    prioridadEnCompras false e m < prioridadEnCompras true e m := by
+  cases e <;> cases m <;> decide
 
 /-- Art. 291: "realizarán análisis financieros, sociales y ambientales previos del impacto de los
 proyectos que impliquen endeudamiento público". -/
@@ -274,9 +279,10 @@ theorem endeudarse_sin_analisis_no_puede (financiero social : Bool) :
     endeudamientoConAnalisis true financiero social false = false := by
   simp [endeudamientoConAnalisis]
 
-/-- Los tres análisis hacen falta: con el financiero y el social no basta. -/
-theorem endeudarse_con_los_tres_analisis : endeudamientoConAnalisis true true true true = true :=
-  rfl
+/-- Hacen falta los tres análisis, y con los tres basta. -/
+theorem endeudarse_con_los_tres_analisis (f s a : Bool) :
+    endeudamientoConAnalisis true f s a = true ↔ f = true ∧ s = true ∧ a = true := by
+  cases f <;> cases s <;> cases a <;> decide
 
 /-- Art. 292: el Presupuesto General del Estado incluye "todos los ingresos y egresos del sector público,
 con excepción de los pertenecientes a la seguridad social, la banca pública, las empresas públicas y los

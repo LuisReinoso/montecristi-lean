@@ -217,11 +217,11 @@ theorem quema_culposa_sin_multa_258 :
 /-- Art. 259: "Se podrá reducir hasta un cuarto de las penas contenidas en este Capítulo, cuando la
 persona que ha cometido la infracción, adopte las medidas y acciones que compensen los daños
 ambientales." Para una pena dada, el rango en que puede quedar. -/
-def atenuanteAmbiental (pena : Nat) : Rango := ⟨pena - pena / 4, pena⟩
+def atenuanteAmbiental (pena : Nat) : Rango := ⟨3 * pena / 4, pena⟩
 
 /-- Reparar el daño de una contaminación de agua con pena de cinco años la deja en no menos de
-tres años, nueve meses y un poco. -/
-example : atenuanteAmbiental (anios 5) = ⟨1369, 1825⟩ := by decide
+unos tres años y nueve meses. -/
+example : atenuanteAmbiental (anios 5) = ⟨1368, 1825⟩ := by decide
 
 /-! ## Sección Sexta: recursos mineros y combustibles -/
 

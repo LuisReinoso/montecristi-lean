@@ -180,7 +180,7 @@ example : recargoPorDeterminacion (usd 5000) (usd 1000) = usd 800 := by decide
 structure Determinacion where
   /-- Tributo adeudado, en centavos, ya imputados los pagos previos. -/
   tributo : Nat
-  /-- Intereses, en centavos. -/
+  /-- Intereses, en centavos, liquidados hasta el día del pago. -/
   intereses : Nat
   /-- Multas, en centavos. -/
   multas : Nat
@@ -202,7 +202,9 @@ notificación del acto determinativo." Los siete días son hábiles (Art. 12). -
 def pagoConRemision (feriados : List Fecha) (notificacion pago : Fecha) : Bool :=
   pago.noDespues (vencimientoEnDias feriados notificacion 7)
 
-/-- Lo que paga quien cancela todo el día `pago`. -/
+/-- Lo que paga quien cancela todo el día `pago`. Los intereses de `d` vienen ya
+liquidados hasta ese día: siguen corriendo por cada mes de retraso hasta el pago
+(Art. 21) y esta función no los actualiza. -/
 def totalAPagar (feriados : List Fecha) (notificacion pago : Fecha) (d : Determinacion) :
     Centavos :=
   if pagoConRemision feriados notificacion pago then totalConRemision d else totalConRecargo d

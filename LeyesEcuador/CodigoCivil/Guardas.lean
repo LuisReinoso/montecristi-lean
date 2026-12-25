@@ -1,9 +1,11 @@
 import LeyesEcuador.CodigoCivil.Personas
 
 /-!
-# Tutores y curadores: edad, excusas, plazos y remuneración (Código Civil, Arts. 520, 532, 533, 535, 537, 539 y 545)
+# Tutores y curadores: edad, excusas, plazos y remuneración (Código Civil, Arts. 520, 532 a 535, 537, 539 y 545)
 
 Autor: Daniel Sánchez
+
+Art. 545:
 
 > El tutor o curador tendrá, en general, en recompensa de su trabajo, la
 > décima parte de los frutos de los bienes pupilares que administre.
@@ -15,7 +17,7 @@ días se cuentan como en el Art. 33 (I-1503) y los de años en meses completos
 Lean prueba que la edad para ser guardador es la mayoría de edad del Art. 21 y
 que la décima repartida entre varios guardadores nunca pasa de la décima.
 
-Los Arts. 525 a 531, 534, 536 y 538 tratan de incapacidades y excusas sin
+Los Arts. 525 a 531, 536 y 538 tratan de incapacidades y excusas sin
 cifras que calcular.
 -/
 
@@ -56,6 +58,8 @@ structure Nombrado where
   mesesConElMismoPupilo : Nat := 0
   /-- Es cónyuge, ascendiente o descendiente del pupilo. -/
   conyugeAscendienteODescendiente : Bool := false
+  /-- El pupilo es hijo suyo. -/
+  pupiloEsHijo : Bool := false
   /-- El pupilo es descendiente suyo. -/
   pupiloEsDescendiente : Bool := false
 
@@ -66,11 +70,15 @@ patria potestad cinco o más hijos". Art. 535: "La excusa del numeral 8., del
 Art. 533, no podrá alegarse para no servir la tutela o curaduría de un
 descendiente." Art. 537: "El que por diez o más años continuos haya servido la
 guarda de un mismo pupilo" podrá excusarse, "pero no podrán alegar esta excusa
-el cónyuge, ni un ascendiente o descendiente." -/
+el cónyuge, ni un ascendiente o descendiente."
+
+Art. 534, para la guarda de un hijo propio: quien ya ejerce dos guardas puede pedir
+"que se le exonere de una de ellas, a fin de encargarse de la guarda de un hijo suyo,
+pero no podrá excusarse de ésta." -/
 def puedeExcusarse (n : Nombrado) : Bool :=
   decide (65 ≤ n.edad) ||
-    decide (2 ≤ n.guardasQueEjerce) ||
-    (n.casadoOConHijosBajoPatriaPotestad && decide (1 ≤ n.guardasQueEjerce)) ||
+    (decide (2 ≤ n.guardasQueEjerce) && !n.pupiloEsHijo) ||
+    (n.casadoOConHijosBajoPatriaPotestad && decide (n.guardasQueEjerce = 1)) ||
     (decide (5 ≤ n.hijos) && !n.pupiloEsDescendiente) ||
     (decide (120 ≤ n.mesesConElMismoPupilo) && !n.conyugeAscendienteODescendiente)
 
@@ -79,6 +87,10 @@ example : puedeExcusarse { edad := 65 } = true ∧ puedeExcusarse { edad := 64 }
 /-- Cinco hijos excusan de una guarda ajena, no de la de un nieto. -/
 example : puedeExcusarse { edad := 40, hijos := 5 } = true := by decide
 example : puedeExcusarse { edad := 40, hijos := 5, pupiloEsDescendiente := true } = false := by decide
+
+/-- Dos guardas excusan de una tercera, no de la de un hijo propio (Art. 534). -/
+example : puedeExcusarse { edad := 40, guardasQueEjerce := 2 } = true := by decide
+example : puedeExcusarse { edad := 40, guardasQueEjerce := 2, pupiloEsHijo := true } = false := by decide
 
 /-- Diez años con el mismo pupilo excusan, salvo al abuelo. -/
 example : puedeExcusarse { edad := 50, mesesConElMismoPupilo := 120 } = true := by decide

@@ -220,7 +220,7 @@ def impugnacionJudicialATiempo (diasHabilesDesdeLaNotificacion : Nat) : Bool :=
 structure DemandanteDeNulidad where
   tieneInteres : Bool
   aproboLaResolucion : Bool
-  ejecutoSabiendoElVicio : Bool
+  ejecutoSabiendoODebiendoSaberElVicio : Bool
   calloElDefectoDeForma : Bool
 
 /-- Art. 216.7: la nulidad se demanda si en el término del Art. 216.1 "no se hubiere presentado la
@@ -231,10 +231,10 @@ def viaDeNulidadAbierta (huboSolicitudATiempo inadmitida superintendenteNoSuspen
 
 /-- Art. 216.7: "Las acciones de nulidad podrán ser interpuestas por todo el que tenga interés en ello,
 excepto quienes hubieren aprobado la resolución cuya nulidad se demanda", quienes la ejecutaron
-sabiendo del vicio y quienes, "habiendo tenido ocasión de alertar defectos de forma en el proceso
+"sabiendo o debiendo saber el vicio que los invalidaba" y quienes, "habiendo tenido ocasión de alertar defectos de forma en el proceso
 de adopción del acuerdo en el momento oportuno, no lo hubieran hecho." -/
 def puedeDemandarNulidad (d : DemandanteDeNulidad) : Bool :=
-  d.tieneInteres && !d.aproboLaResolucion && !d.ejecutoSabiendoElVicio && !d.calloElDefectoDeForma
+  d.tieneInteres && !d.aproboLaResolucion && !d.ejecutoSabiendoODebiendoSaberElVicio && !d.calloElDefectoDeForma
 
 /-- Quien votó a favor no puede pedir la nulidad, tenga el interés que tenga. -/
 theorem quien_aprobo_no_demanda (d : DemandanteDeNulidad) (h : d.aproboLaResolucion = true) :

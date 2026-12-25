@@ -213,7 +213,7 @@ inductive Parte where
   | paredesMaestrasYTecho
   deriving DecidableEq, Repr
 
-/-- Art. 895: numeral 2, el dueño de cada piso conserva "el suelo o pavimento de su vivienda"; numeral 4, las escaleras de
+/-- Art. 895: numeral 2, el dueño de cada piso se encarga "del suelo o pavimento de su vivienda"; numeral 4, las escaleras de
 "uso" común las pagan todos los dueños que las usan "y las demás lo serán por sólo el dueño del piso a quien sirvan
 exclusivamente". ¿Es gasto compartido? -/
 def esGastoCompartido : Parte → Bool

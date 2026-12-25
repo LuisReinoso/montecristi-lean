@@ -21,20 +21,34 @@ open Constitucion
 
 /-- Art. 423: los bienes pueden pasar de una categoría a otra "previa
 resolución del órgano de legislación del gobierno autónomo descentralizado con
-el voto favorable de las dos terceras partes de sus miembros." -/
-def cambioDeCategoriaAprobado (votos miembros : Nat) : Bool := alMenos 2 3 votos miembros
+el voto favorable de las dos terceras partes de sus miembros." Los bienes de uso
+público pasan "solo excepcionalmente a la categoría de bienes de dominio privado,
+salvo las quebradas con sus taludes y franjas de protección, los esteros y los ríos
+con sus lechos y sus zonas de remanso y protección; parques, canchas, zonas de
+reserva e instalaciones que se encuentren al servicio directo de la comunidad." -/
+def cambioDeCategoriaAprobado (votos miembros : Nat) (excluidoQuePasaADominioPrivado : Bool) :
+    Bool :=
+  alMenos 2 3 votos miembros && !excluidoQuePasaADominioPrivado
+
+/-- Ni con todos los votos un parque pasa a dominio privado. -/
+example : cambioDeCategoriaAprobado 9 9 true = false ∧ cambioDeCategoriaAprobado 6 9 false = true := by
+  decide
 
 /-- Art. 436: los consejos, concejos o juntas podrán autorizar la venta,
 donación, hipoteca y permuta de inmuebles de uso privado "con el voto de los
 dos tercios de los integrantes. Para la autorización no se podrá contemplar un
 valor inferior al de la propiedad, de acuerdo con el registro o catastro
-municipal actualizado." -/
-def transferenciaAutorizada (votos integrantes valorAutorizado valorCatastral : Nat) : Bool :=
-  alMenos 2 3 votos integrantes && valorCatastral ≤ valorAutorizado
+municipal actualizado." Y: "La donación únicamente procederá entre instituciones del
+sector público." -/
+def transferenciaAutorizada (votos integrantes valorAutorizado valorCatastral : Nat)
+    (esDonacion entreInstitucionesPublicas : Bool) : Bool :=
+  alMenos 2 3 votos integrantes && valorCatastral ≤ valorAutorizado &&
+    (!esDonacion || entreInstitucionesPublicas)
 
-example : transferenciaAutorizada 6 9 (usd 50000) (usd 50000) = true := by decide
-example : transferenciaAutorizada 6 9 (usd 49999) (usd 50000) = false := by decide
-example : transferenciaAutorizada 5 9 (usd 60000) (usd 50000) = false := by decide
+example : transferenciaAutorizada 6 9 (usd 50000) (usd 50000) false false = true := by decide
+example : transferenciaAutorizada 6 9 (usd 50000) (usd 50000) true false = false := by decide
+example : transferenciaAutorizada 6 9 (usd 49999) (usd 50000) false false = false := by decide
+example : transferenciaAutorizada 5 9 (usd 60000) (usd 50000) false false = false := by decide
 
 /-! ## Art. 424: áreas verdes y comunitarias -/
 

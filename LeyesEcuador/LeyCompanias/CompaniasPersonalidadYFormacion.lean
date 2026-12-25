@@ -22,19 +22,22 @@ namespace LeyesEcuador.LeyCompanias
 /-- Art. 3: "La compañía quedará obligada frente a terceros de buena fe por todos
 los actos o contratos ejecutados o celebrados por sus administradores, aun
 cuando tales actos o contratos excedan los límites determinados por su objeto
-social". Y "Como excepción, la compañía no quedará obligada por dichos actos o
+social o de las funciones del respectivo representante legal". Y "Como excepción, la compañía no quedará obligada por dichos actos o
 contratos si ella demuestra que el tercero conocía que el acto o contrato
-excedía los límites fijados por su objeto social". -/
-def obligaALaCompania (excedeElObjeto demuestraQueElTerceroLoSabia : Bool) : Bool :=
-  !(excedeElObjeto && demuestraQueElTerceroLoSabia)
+excedía los límites fijados por su objeto social o los límites fijados para el
+ejercicio de sus funciones". -/
+def obligaALaCompania (excedeElObjeto excedeLasFunciones demuestraQueElTerceroLoSabia : Bool) :
+    Bool :=
+  !((excedeElObjeto || excedeLasFunciones) && demuestraQueElTerceroLoSabia)
 
-/-- Dentro del objeto, el conocimiento del tercero no cambia nada. -/
-theorem dentro_del_objeto_siempre_obliga (s : Bool) : obligaALaCompania false s = true := rfl
+/-- Dentro del objeto y de las funciones, el conocimiento del tercero no cambia nada. -/
+theorem dentro_de_los_limites_siempre_obliga (s : Bool) :
+    obligaALaCompania false false s = true := rfl
 
-/-- Fuera del objeto, la compañía queda obligada mientras no pruebe que el
+/-- Fuera del objeto o de las funciones, la compañía queda obligada mientras no pruebe que el
 tercero lo sabía. -/
-theorem sin_prueba_obliga (e : Bool) : obligaALaCompania e false = true := by
-  cases e <;> rfl
+theorem sin_prueba_obliga (e f : Bool) : obligaALaCompania e f false = true := by
+  cases e <;> cases f <;> rfl
 
 /-! ## Compañías extranjeras (Arts. 6, 8 y 23) -/
 
@@ -291,7 +294,8 @@ tales actos o contratos son ratificados por parte de la compañía", con
 "previa resolución de la respectiva junta general o asamblea, en su caso, dentro
 del plazo improrrogable de tres meses contados desde la inscripción registral de
 la compañía." `mesesHastaRatificar` es `none` si no se ratificó. Vale la
-ratificación hecha en el tercer mes, sin pasar de él. -/
+ratificación hecha hasta el día en que se cumplen los tres meses. El mes empezado cuenta
+como mes entero (I-1227): tres meses y veinte días son cuatro. -/
 def respondeQuienContrato (mesesHastaRatificar : Option Nat) (aprobadaPorLaJunta : Bool) :
     Bool :=
   match mesesHastaRatificar with

@@ -6,7 +6,7 @@ import LeyesEcuador.Basico
 Autor: Daniel Sánchez
 
 Qué competencias son exclusivas de cada nivel, y las reglas que cruzan dos niveles: el tránsito
-regional cede ante el municipal, la vialidad urbana es municipal y no provincial, y la
+cantonal que ejerce la región cede ante el municipal, la vialidad urbana es municipal y no provincial, y la
 cooperación internacional aparece en todos los gobiernos descentralizados. Se codifican solo
 las competencias que el modelo usa; el resto de cada lista queda citado.
 -/
@@ -50,12 +50,15 @@ theorem cooperacion_en_todos_los_descentralizados :
       gestionaCooperacion .municipal = true ∧ gestionaCooperacion .parroquial = true :=
   ⟨rfl, rfl, rfl, rfl⟩
 
-/-- Art. 262, numeral 3: el gobierno regional planifica el tránsito "en tanto no lo asuman las
-municipalidades". -/
-def transitoRegionalVigente (municipalidadLoAsume : Bool) : Bool := !municipalidadLoAsume
+/-- Art. 262, numeral 3: "Planificar, regular y controlar el tránsito y el transporte regional
+y el cantonal en tanto no lo asuman las municipalidades". Solo el tránsito cantonal pasa a la
+municipalidad; el regional es siempre de la región. -/
+def regionEjerceTransito (cantonal municipalidadLoAsume : Bool) : Bool :=
+  !cantonal || !municipalidadLoAsume
 
-theorem transito_regional_cede_al_municipal :
-    transitoRegionalVigente true = false := rfl
+theorem transito_cantonal_cede_al_municipal : regionEjerceTransito true true = false := rfl
+
+theorem transito_regional_no_cede (m : Bool) : regionEjerceTransito false m = true := rfl
 
 /-- Art. 263, numeral 2: la vialidad provincial es la que "no incluya las zonas urbanas".
 Art. 264, numeral 3: "Planificar, construir y mantener la vialidad urbana" es municipal. -/

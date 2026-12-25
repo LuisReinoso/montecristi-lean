@@ -227,13 +227,21 @@ def vinculadaEnPopularYSolidario (pbDeAdministradores pbDeSusParientes : Nat)
   vinculadaSociedad pbDeAdministradores pbDeSusParientes || superaCupo
 
 /-- Para un administrador, todo pariente hasta el cuarto grado de
-consanguinidad o el segundo de afinidad es vinculado. -/
+consanguinidad es vinculado. -/
 theorem parientes_del_administrador (r : ReferenciaVinculo) (h : r.administrador = true)
     (g : Nat) (hg : 1 ≤ g ∧ g ≤ 4) :
     vinculadoPorParentesco (.consanguinidad g) r = true := by
   simp only [vinculadoPorParentesco, parienteCercano, parienteLejano, h, Bool.or_true,
     Bool.true_or, Bool.and_true, Bool.or_eq_true, Bool.and_eq_true, decide_eq_true_eq]
   omega
+
+/-- También lo es todo pariente hasta el segundo grado de afinidad. -/
+theorem parientes_por_afinidad_del_administrador (r : ReferenciaVinculo)
+    (h : r.administrador = true) (g : Nat) (hg : 1 ≤ g ∧ g ≤ 2) :
+    vinculadoPorParentesco (.afinidad g) r = true := by
+  have : g = 1 ∨ g = 2 := by omega
+  rcases this with rfl | rfl <;>
+    simp [vinculadoPorParentesco, parienteCercano, parienteLejano, h]
 
 /-- El primo hermano (cuarto grado) de un accionista con 10 % no es vinculado;
 el de uno con 13 % sí. -/

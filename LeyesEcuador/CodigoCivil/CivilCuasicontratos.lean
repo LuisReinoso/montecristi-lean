@@ -112,15 +112,20 @@ def danioApreciado (danio reduccion : Nat) (seExpusoImprudentemente : Bool) : Na
 
 /-! ## Arts. 2233 y 2235: acciones -/
 
-/-- Art. 2233: en caso de imposibilidad física de la víctima, la acción por daño
-moral la ejercen "su representante legal, cónyuge o parientes hasta el segundo
-grado de consanguinidad." -/
-def puedeDemandarDanioMoral (esVictimaORepresentante esConyuge : Bool) (grado : Option Nat) :
-    Bool :=
-  esVictimaORepresentante || esConyuge ||
+/-- Art. 2233: "La acción por daño moral corresponde exclusivamente a la víctima o a su
+representante legal." En caso de imposibilidad física de la víctima la ejercen "su
+representante legal, cónyuge o parientes hasta el segundo grado de consanguinidad." La
+acción de los herederos cuando la víctima muere no está en el modelo. -/
+def puedeDemandarDanioMoral (esVictimaORepresentante imposibilidadFisica esConyuge : Bool)
+    (grado : Option Nat) : Bool :=
+  esVictimaORepresentante || (imposibilidadFisica && (esConyuge ||
     match grado with
     | none => false
-    | some g => decide (1 ≤ g ∧ g ≤ 2)
+    | some g => decide (1 ≤ g ∧ g ≤ 2)))
+
+/-- El cónyuge no demanda por una víctima que puede hacerlo. -/
+example : puedeDemandarDanioMoral false false true none = false ∧
+    puedeDemandarDanioMoral false true true none = true := by decide
 
 /-- Art. 2235: prescripción en cuatro años desde la perpetración del acto. -/
 def accionPorDanioPrescrita (mesesDesdeElActo : Nat) : Bool := decide (48 ≤ mesesDesdeElActo)

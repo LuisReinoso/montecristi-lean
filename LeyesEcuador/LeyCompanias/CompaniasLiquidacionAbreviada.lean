@@ -87,16 +87,15 @@ structure Objecion where
 /-- Art. 414.21: el plan pide "el consentimiento unánime de todo el capital social". Art. 414.22: los acreedores se oponen "en el término improrrogable de diez días
 contado a partir de la última publicación"; "De no presentarse objeciones en dicho período de tiempo, el plan se entenderá aprobado". Art. 414.23: si la oposición es
 fundada, "se concederá un término improrrogable de diez días para la presentación de un plan alternativo"; sin él "ordenará la clausura del procedimiento"; si no lo
-es, el plan se aprueba. `diasDesdeElPedido` son los días hábiles desde que se pidió el plan alternativo; `alternativo` es `some true` si el que se presentó supera
-las objeciones. -/
+es, el plan se aprueba. `diasDesdeElPedido` son los días hábiles desde que se pidió el plan alternativo; `alternativo` es el día hábil en que se presentó
+el plan y si supera las objeciones; presentado tras el décimo día, se clausura. -/
 def estadoDelPlan (unanime : Bool) (diasDesdeLaPublicacion : Nat) (objeciones : List Objecion) (diasDesdeElPedido : Nat)
-    (alternativo : Option Bool) : EstadoDelPlan :=
+    (alternativo : Option (Nat × Bool)) : EstadoDelPlan :=
   if !unanime then .noPresentable
   else if (objeciones.filter fun o => decide (o.diaHabil ≤ 10) && o.fundada).isEmpty then
     if diasDesdeLaPublicacion ≤ 10 then .enOposicion else .aprobado
   else match alternativo with
-    | some true => .aprobado
-    | some false => .clausurado
+    | some (dia, supera) => if dia ≤ 10 && supera then .aprobado else .clausurado
     | none => if diasDesdeElPedido ≤ 10 then .debeModificarse else .clausurado
 
 example : estadoDelPlan true 11 [] 0 none = .aprobado := by decide
@@ -104,6 +103,8 @@ example : estadoDelPlan true 11 [] 0 none = .aprobado := by decide
 example : estadoDelPlan true 12 [⟨11, true⟩] 0 none = .aprobado := by decide
 example : estadoDelPlan true 11 [⟨5, true⟩] 10 none = .debeModificarse := by decide
 example : estadoDelPlan true 11 [⟨5, true⟩] 11 none = .clausurado := by decide
+example : estadoDelPlan true 11 [⟨5, true⟩] 11 (some (11, true)) = .clausurado := by decide
+example : estadoDelPlan true 11 [⟨5, true⟩] 11 (some (10, true)) = .aprobado := by decide
 
 /-- Art. 414.22: la Superintendencia notifica el plan a los acreedores "en el plazo máximo de diez días contado a partir de su recepción. Dichas publicaciones serán
 efectuadas por tres días consecutivos." -/

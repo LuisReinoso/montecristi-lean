@@ -60,9 +60,10 @@ def promocionMaxima (d : Dignidad) (gastoMaximo : Centavos) : Centavos :=
 /-- Art. 202: las alianzas "recibirán un veinte por ciento (20%) adicional al
 monto asignado para promoción electoral, por cada organización política
 participante de la alianza". Se lee como un 20 % por cada organización (I-1012).
--/
-def promocionAlianza (asignado : Centavos) (organizaciones : Nat) : Centavos :=
-  asignado + porcentaje (20 * organizaciones) asignado
+Art. 202: "Este incentivo corresponderá solo cuando las mencionadas alianzas sean entre
+organizaciones políticas del mismo nivel territorial/electoral". -/
+def promocionAlianza (asignado : Centavos) (organizaciones : Nat) (mismoNivel : Bool) : Centavos :=
+  if mismoNivel then asignado + porcentaje (20 * organizaciones) asignado else asignado
 
 /-- Ninguna promoción pasa del 45 % del gasto máximo. -/
 theorem promocion_le_45 (d : Dignidad) (g : Centavos) : promocionMaxima d g ≤ g * 45 / 100 := by
@@ -72,9 +73,14 @@ theorem promocion_le_45 (d : Dignidad) (g : Centavos) : promocionMaxima d g ≤ 
   cases d <;> decide
 
 /-- Una alianza de tres recibe un 60 % más. -/
-example : promocionAlianza (usd 1000) 3 = usd 1600 := by decide
+example : promocionAlianza (usd 1000) 3 true = usd 1600 := by decide
+example : promocionAlianza (usd 1000) 2 false = usd 1000 := by decide
 
-/-! ## Art. 209: gasto máximo -/
+/-! ## Art. 209: gasto máximo
+
+Art. 209: "Ningún sujeto político que intervenga en el proceso electoral, podrá exceder en otros
+gastos diferentes a los de publicidad, los siguientes límites máximos". La publicidad no entra en
+estos límites. -/
 
 /-- Monto por elector en milésimas de dólar, multiplicado por los electores, en
 centavos. -/
@@ -170,8 +176,9 @@ theorem segunda_vuelta_le_primera (r : Nat) : gastoPresidencial r true ≤ gasto
 
 /-- Art. 209: "El pago por concepto del impuesto al valor agregado, por su
 naturaleza, no será considerado para determinar el monto máximo del gasto
-electoral." El gasto que se compara con el límite no incluye el IVA. -/
-def dentroDelLimite (gastoSinIVA limite : Centavos) : Bool := gastoSinIVA ≤ limite
+electoral." El gasto que se compara con el límite no incluye el IVA ni la publicidad. -/
+def dentroDelLimite (gastoSinPublicidadNiIVA limite : Centavos) : Bool :=
+  gastoSinPublicidadNiIVA ≤ limite
 
 /-! ## Art. 210: democracia directa -/
 
@@ -193,11 +200,15 @@ ciento de sus ingresos declarados el año anterior." -/
 def aportePersonaValido (aporte limite ingresosAnioAnterior : Centavos) : Bool :=
   aporte * 100 ≤ limite * 5 && aporte * 100 ≤ ingresosAnioAnterior * 30
 
-def aporteCandidatoValido (aporte limite : Centavos) : Bool := aporte * 100 ≤ limite * 10
+/-- Art. 221: el candidato es también una persona natural, así que su aporte tiene además el
+tope del treinta por ciento de sus ingresos (I-1022). -/
+def aporteCandidatoValido (aporte limite ingresosAnioAnterior : Centavos) : Bool :=
+  aporte * 100 ≤ limite * 10 && aporte * 100 ≤ ingresosAnioAnterior * 30
 
-/-- Un candidato puede aportar el doble que cualquier otra persona. -/
-theorem candidato_aporta_el_doble (a l i : Centavos) (h : aportePersonaValido a l i = true) :
-    aporteCandidatoValido (2 * a) l = true := by
+/-- El tope de un candidato según el límite de gasto es el doble del de otra persona (10 %
+contra 5 %); el 30 % de los ingresos rige para los dos. -/
+theorem candidato_aporta_el_doble (a l i : Centavos) (h : aportePersonaValido a l i = true)
+    (hi : 2 * a * 100 ≤ i * 30) : aporteCandidatoValido (2 * a) l i = true := by
   simp only [aportePersonaValido, aporteCandidatoValido, Bool.and_eq_true, decide_eq_true_eq,
     Centavos] at *
   omega

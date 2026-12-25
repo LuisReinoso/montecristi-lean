@@ -209,13 +209,14 @@ def tarifaDeTransporte (tarifaRegular : Centavos) : Centavos := porcentaje 50 ta
 /-- El pasaje urbano de US$ 0,45 queda en 22 centavos. -/
 example : tarifaDeTransporte 45 = 22 := by decide
 
-/-- Espectáculo y transporte nacional dan, al centavo, a lo sumo la mitad. -/
+/-- El transporte nacional cuesta, al centavo, a lo sumo la mitad. -/
 theorem transporte_mitad (t : Nat) : 2 * tarifaDeTransporte t ≤ t := by
   show 2 * (t * 50 / 100) ≤ t
   omega
 
-theorem espectaculo_mitad (t : Nat) : t ≤ 2 * tarifaDeEspectaculo t + 1 := by
-  show t ≤ 2 * (t - t * 50 / 100) + 1
+/-- El espectáculo cuesta a lo sumo la mitad más medio centavo (I-1613). -/
+theorem espectaculo_mitad (t : Nat) : 2 * tarifaDeEspectaculo t ≤ t + 1 := by
+  show 2 * (t - t * 50 / 100) ≤ t + 1
   omega
 
 /-- Art. 87: "En el caso del transporte aéreo en rutas internacionales, la

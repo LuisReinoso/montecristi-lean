@@ -51,9 +51,10 @@ structure ProgramaDeSeguridad where
   enSusCompetencias : Bool
   enPlanificacionYPresupuesto : Bool
   indicadoresVerificables : Bool
-  /-- Funcionamiento administrativo ordinario, remuneraciones del personal
-  permanente o transferencias para gasto corriente de otras instituciones. -/
-  gastoCorriente : Bool
+  /-- Parte de `monto` que va a funcionamiento administrativo ordinario,
+  remuneraciones del personal permanente o transferencias para gasto corriente de
+  otras instituciones. -/
+  gastoCorriente : Nat
   deriving DecidableEq, Repr
 
 /-- Art. 198.2: los GAD provinciales y municipales también pueden computar los
@@ -64,16 +65,20 @@ institucionales, y cuenten con objetivos, productos e indicadores de cumplimient
 verificables." "no podrán computar los gastos ordinarios de funcionamiento
 administrativo, las remuneraciones del personal permanente ni las transferencias
 destinadas al financiamiento de gastos corrientes de otras instituciones
-públicas." -/
-def ProgramaDeSeguridad.computable (p : ProgramaDeSeguridad) : Bool :=
-  p.enSusCompetencias && p.enPlanificacionYPresupuesto && p.indicadoresVerificables
-    && !p.gastoCorriente
+públicas." Se descuentan esos gastos, no el programa que los contiene. -/
+def ProgramaDeSeguridad.montoComputable (p : ProgramaDeSeguridad) : Nat :=
+  if p.enSusCompetencias && p.enPlanificacionYPresupuesto && p.indicadoresVerificables then
+    p.monto - p.gastoCorriente
+  else 0
+
+/-- De un programa de 100 con 20 en sueldos permanentes cuentan 80. -/
+example : ProgramaDeSeguridad.montoComputable ⟨100, true, true, true, 20⟩ = 80 := by decide
 
 /-- Gasto que cuenta para la regla del 70 %. Los programas de seguridad van aparte
 y no se repiten en la lista de egresos. -/
 def gastoComputable (egresos : List Egreso) (seguridad : List ProgramaDeSeguridad) : Nat :=
   ((egresos.filter esComputable).map (·.monto)).sum
-    + ((seguridad.filter (·.computable)).map (·.monto)).sum
+    + (seguridad.map (·.montoComputable)).sum
 
 /-- Todo lo que el Art. 198.2 deja contar es egreso no financiero del Art. 198.1:
 los dos artículos no se contradicen. -/
@@ -97,7 +102,7 @@ al 70 %; si además gasta 40 en un programa de seguridad que cumple las
 condiciones, sí. El programa entra como egreso del grupo 73. -/
 example :
     let obra : Egreso := ⟨75, 1, 1, 65, true⟩
-    let programa : ProgramaDeSeguridad := ⟨40, true, true, true, false⟩
+    let programa : ProgramaDeSeguridad := ⟨40, true, true, true, 0⟩
     cumpleReglaAsignacionMinima [(51, 45), (75, 65)] (gastoComputable [obra] []) = false ∧
       cumpleReglaAsignacionMinima [(51, 45), (75, 65), (73, 40)]
         (gastoComputable [obra] [programa]) = true := by decide
@@ -122,7 +127,7 @@ def esInversionSocial : DestinoDelRecurso → Bool
 /-- "Gasto de inversión" no significa lo mismo en los dos artículos: el sueldo de
 un guardia es inversión social (Art. 219) y no cuenta para el 70 % (Art. 198.2). -/
 example : esInversionSocial .seguridad = true ∧
-    ProgramaDeSeguridad.computable ⟨100, true, true, true, true⟩ = false := by decide
+    ProgramaDeSeguridad.montoComputable ⟨100, true, true, true, 100⟩ = 0 := by decide
 
 /-! ## Arts. 278.1 y 278.2: contratación -/
 
@@ -158,6 +163,9 @@ structure PedidoDeConsultoria where
   certificanUnidadesTecnicas : Bool
   /-- Actividad administrativa ordinaria, informe recurrente o función permanente. -/
   actividadOrdinaria : Bool
+  /-- El informe de necesidad justifica técnicamente por qué no bastan las
+  capacidades propias. -/
+  informeJustificado : Bool
   deriving DecidableEq, Repr
 
 /-- Art. 278.2: se contratan consultorías "únicamente cuando estos respondan a
@@ -167,10 +175,14 @@ equipos o los recursos tecnológicos disponibles en la institución." "No podrá
 contratarse consultorías para la ejecución de actividades administrativas
 ordinarias, elaboración de informes recurrentes, cumplimiento de funciones
 permanentes de las dependencias institucionales". La certificación de las unidades
-técnicas se pide "cuando se trate de equipos o recursos tecnológicos." -/
+técnicas se pide "cuando se trate de equipos o recursos tecnológicos." En el informe
+de necesidad, la entidad "deberá justificar técnicamente las razones por las cuales no
+es posible satisfacer la contratación mediante las capacidades institucionales
+existentes." -/
 def consultoriaPermitida (p : PedidoDeConsultoria) : Bool :=
   p.necesidadEspecializada && !p.capacidadPropia && p.certificaTalentoHumano
     && (!p.requiereEquipos || p.certificanUnidadesTecnicas) && !p.actividadOrdinaria
+    && p.informeJustificado
 
 /-- Un informe recurrente no se terceriza aunque falte personal. -/
 theorem lo_ordinario_no_se_contrata (p : PedidoDeConsultoria) (h : p.actividadOrdinaria = true) :
@@ -222,14 +234,19 @@ en las que se contravenga la normativa ambiental nacional o los planes de uso y
 gestión del suelo (PUGS)."
 
 `recepcion` y `hoy` son días numerados; `notificada`, el de la notificación, si la
-hubo. El día de hoy ya no está dentro del término. -/
+hubo; notificar el mismo día de la recepción es responder a tiempo. El día de hoy ya
+no está dentro del término. -/
 def permisoPorSilencio (cal : COGEP.Calendario) (recepcion hoy : Nat) (notificada : Option Nat)
     (zonaProhibida : Bool) : Bool :=
   !zonaProhibida && decide (recepcion < hoy)
     && !COGEP.enTermino cal terminoParaResolverPermiso recepcion hoy
     && match notificada with
        | none => true
-       | some n => !COGEP.enTermino cal terminoParaResolverPermiso recepcion n
+       | some n => decide (recepcion < n)
+           && !COGEP.enTermino cal terminoParaResolverPermiso recepcion n
+
+/-- Responder el mismo día impide el silencio. -/
+example : permisoPorSilencio (COGEP.semanaHabil []) 0 60 (some 0) false = false := by decide
 
 /-- En una zona prohibida el silencio no autoriza nada, por más que pase el tiempo.
 -/
@@ -346,7 +363,8 @@ obligatoria dentro del plazo máximo de doce (12) meses contados a partir de la 
 de suscripción del acta de recepción definitiva de la obra pública". Art. 592.1:
 "dentro del plazo máximo de doce (12) meses contados desde la recepción definitiva
 de la obra, o desde la terminación de los tramos o partes susceptibles de cobro
-independiente". -/
+independiente". Meses desde la recepción; el mes empezado cuenta como mes entero, así
+que doce meses y un día son trece. -/
 def determinacionDeMejorasATiempo (mesesDesdeLaRecepcion : Nat) : Bool :=
   decide (mesesDesdeLaRecepcion ≤ 12)
 
@@ -361,7 +379,8 @@ servidores, "sin que por sí solo produzca la caducidad de la facultad determina
 la cual se regirá por las disposiciones del Código Tributario." Art. 569: "La
 facultad determinadora de la administración tributaria municipal se regirá por los
 plazos de caducidad previstos en el Código Tributario." `caducada` es esa caducidad,
-que decide el Art. 94 del Código Tributario. -/
+que decide el Art. 94 del Código Tributario. `meses` cuenta el mes empezado como mes
+entero. -/
 def efectoDelRetraso (meses : Nat) (justificado caducada : Bool) : EfectoDelRetraso where
   responsabilidadDelServidor := !determinacionDeMejorasATiempo meses && !justificado
   contribucionExigible := !caducada

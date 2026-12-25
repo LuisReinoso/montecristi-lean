@@ -75,7 +75,7 @@ structure CambioPropuesto where
   /-- Límite de endeudamiento antes y después del cambio. -/
   limiteDeudaAntes : Nat
   limiteDeudaDespues : Nat
-  /-- El gasto resultante respeta las reglas fiscales. -/
+  /-- Los aumentos ordinarios, los que computan en el 5 %, respetan las reglas fiscales. -/
   cumpleReglasFiscales : Bool
   deriving Repr, DecidableEq
 
@@ -85,7 +85,8 @@ alguna, todo incremento de los presupuestos aprobados deberá contar con el resp
 financiamiento. Estos aumentos y rebajas de ingresos y gastos no podrán modificar el límite de
 endeudamiento aprobado por la Asamblea Nacional." -/
 def enteRectorPuedeAumentar (aprobado : Nat) (c : CambioPropuesto) : Bool :=
-  dentroDelCincoPorCiento aprobado c.aumentos && c.cumpleReglasFiscales &&
+  dentroDelCincoPorCiento aprobado c.aumentos &&
+    (c.aumentos.ordinarios == 0 || c.cumpleReglasFiscales) &&
     decide (c.aumentos.total ≤ c.financiamientoNuevo) &&
     decide (c.limiteDeudaDespues = c.limiteDeudaAntes)
 
@@ -98,6 +99,9 @@ theorem sin_financiamiento_no_hay_aumento (ap : Nat) (c : CambioPropuesto)
 
 /-- El límite de deuda que aprobó la Asamblea no lo cambia el ministerio. -/
 example : enteRectorPuedeAumentar 1000 ⟨⟨10, 0, 0⟩, 10, 400, 410, true⟩ = false := by decide
+
+/-- El gasto de un estado de excepción no computa en el 5 %, así que ese tope no lo alcanza. -/
+example : enteRectorPuedeAumentar 36000 ⟨⟨0, 0, 900⟩, 900, 400, 400, false⟩ = true := by decide
 
 /-- Art. 118: en los GAD, "el aumento o disminución sólo se podrá realizar en caso de aumento o
 disminución de los ingresos permanentes o no permanentes que les corresponde por Ley y hasta ese

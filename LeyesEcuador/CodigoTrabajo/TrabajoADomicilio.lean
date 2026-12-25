@@ -117,10 +117,10 @@ theorem empate_decide_el_presidente (n : Nat) (p : Bool) : decisionDeLaComision 
 
 /-- Art. 281: los sueldos "fijados por la comisión deberán ser pagados
 íntegramente al trabajador, sin ninguna deducción para retribución del
-empresario, contratista, etc." El pago es válido si se paga lo fijado y no se
-descuenta nada para el empresario o el contratista. -/
+empresario, contratista, etc." El pago es válido si se paga al menos lo fijado
+y no se descuenta nada para el empresario o el contratista. -/
 def pagoIntegroDelSueldoFijado (fijado pagado deduccionParaElEmpresario : Centavos) : Bool :=
-  decide (pagado = fijado) && decide (deduccionParaElEmpresario = 0)
+  decide (fijado ≤ pagado) && decide (deduccionParaElEmpresario = 0)
 
 example : pagoIntegroDelSueldoFijado (usd 100) (usd 100) 0 = true := by decide
 

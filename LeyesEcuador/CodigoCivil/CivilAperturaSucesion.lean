@@ -67,16 +67,18 @@ inductive Llamamiento where
 /-- Art. 998: se defiere "en el momento de fallecer la persona de cuya sucesión se trata, si el heredero o legatario no es llamado
 condicionalmente; o en el momento de cumplirse la condición, si el llamamiento es condicional." Si la condición es de no hacer
 algo que dependa "de la sola voluntad del asignatario", se defiere a la muerte dando "caución suficiente de restituir la cosa";
-no tiene lugar si el testador dispuso que entre tanto "pertenezca a otro asignatario la cosa asignada." -/
+no tiene lugar si el testador dispuso que entre tanto "pertenezca a otro asignatario la cosa asignada." Sin caución rige la regla
+general: se defiere al cumplirse la condición. -/
 def diaDeLaDelacion (muerte : Nat) : Llamamiento → Option Nat
   | .puro => some muerte
   | .condicional c => c.map (max muerte)
   | .condicionDeNoHacer caucion deOtro c =>
-    if caucion && !deOtro then some muerte else if deOtro then c.map (max muerte) else none
+    if caucion && !deOtro then some muerte else c.map (max muerte)
 
 example : diaDeLaDelacion 100 (.condicional (some 150)) = some 150 ∧ diaDeLaDelacion 100 (.condicional none) = none ∧
     diaDeLaDelacion 100 (.condicionDeNoHacer true false none) = some 100 ∧
-    diaDeLaDelacion 100 (.condicionDeNoHacer true true none) = none := by decide
+    diaDeLaDelacion 100 (.condicionDeNoHacer true true none) = none ∧
+    diaDeLaDelacion 100 (.condicionDeNoHacer false false (some 150)) = some 150 := by decide
 
 /-- Art. 999: el que muere "antes de haber aceptado o repudiado la herencia o legado que se le ha deferido, transmite a sus herederos el
 derecho", si no ha prescrito, "aún cuando fallezca sin saber que se le ha deferido. No se puede ejercer este derecho sin aceptar la
@@ -218,7 +220,7 @@ inductive Hecho where
   /-- Art. 1010, numeral 5: detuvo u ocultó el testamento; si probó que no hubo dolo. -/
   | ocultoElTestamento (pruebaQueNoHuboDolo : Bool)
   /-- Art. 1011: no denunció el homicidio. Edad, si la justicia ya había empezado, y si es de los parientes exceptuados. -/
-  | noDenuncioElHomicidio (edad : Nat) (yaSeProcedia exceptuado : Bool)
+  | noDenuncioElHomicidio (edad : Nat) (leFuePosible yaSeProcedia exceptuado : Bool)
   /-- Art. 1012: no pidió guardador para el causante incapaz. Meses de omisión, si es menor o está bajo curaduría, si le fue
   imposible, si otro llamado lo pidió y si la incapacidad cesó. -/
   | noPidioGuardador (meses : Nat) (menorOBajoCuraduria imposible otroLoPidio ceso : Bool)
@@ -239,7 +241,7 @@ por sentencia ejecutoriada"; "El consanguíneo dentro del cuarto grado inclusive
 obtuvo del testador alguna disposición testamentaria, o le impidió testar"; y el que "ha detenido u ocultado el testamento; presumiéndose dolo por
 el mero hecho de la detención u ocultación."
 
-Art. 1011: el que "siendo mayor de edad, no hubiere denunciado o acusado ante la justicia el homicidio". "Cesará esta indignidad si la
+Art. 1011: el que "siendo mayor de edad, no hubiere denunciado o acusado ante la justicia el homicidio", debe hacerlo "tan presto como le hubiere sido posible". "Cesará esta indignidad si la
 justicia hubiere empezado a proceder sobre el caso."
 
 Art. 1012: el ascendiente o descendiente que "permaneció en esta omisión un año entero; a menos que aparezca haberle sido imposible
@@ -256,13 +258,16 @@ def causaDeIndignidad : Hecho → Bool
   | .noLoSocorrio g p => decide (g ≤ 4) && p
   | .fuerzaODoloAlTestar => true
   | .ocultoElTestamento sinDolo => !sinDolo
-  | .noDenuncioElHomicidio e yaSeProcedia exceptuado => esMayorDeEdad e && !yaSeProcedia && !exceptuado
+  | .noDenuncioElHomicidio e posible yaSeProcedia exceptuado =>
+    esMayorDeEdad e && posible && !yaSeProcedia && !exceptuado
   | .noPidioGuardador m exento imposible otro ceso => decide (12 ≤ m) && !exento && !imposible && !otro && !ceso
   | .seExcusoDelCargo causa sirvio => !causa && !sirvio
   | .prometioPasarBienes sabia temor ejecuto => sabia && (!temor || ejecuto)
 
 example : causaDeIndignidad (.homicidio false) = false ∧ causaDeIndignidad (.noLoSocorrio 5 true) = false ∧
-    causaDeIndignidad (.noDenuncioElHomicidio 17 false false) = false ∧
+    causaDeIndignidad (.noDenuncioElHomicidio 17 true false false) = false ∧
+    causaDeIndignidad (.noDenuncioElHomicidio 30 false false false) = false ∧
+    causaDeIndignidad (.noDenuncioElHomicidio 30 true false false) = true ∧
     causaDeIndignidad (.noPidioGuardador 11 false false false false) = false ∧
     causaDeIndignidad (.noPidioGuardador 12 false false false false) = true ∧
     causaDeIndignidad (.prometioPasarBienes true true false) = false := by decide

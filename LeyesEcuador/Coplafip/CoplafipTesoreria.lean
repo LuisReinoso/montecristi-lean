@@ -227,19 +227,21 @@ example : saldoDeNotasPermitido 2800 2881 36000 = false := by decide
 
 /-- Art. 171: "En ningún caso, el plazo para la redención de las Notas del Tesoro será igual o mayor a los
 trescientos sesenta (360) días." En canjes y novaciones "se considera las fechas de la colocación
-inicial y la fecha de vencimiento del último canje o novación." Plazos sucesivos, en días. -/
-def plazoDeNotaValido (plazoInicial : Nat) (canjes : List Nat) : Bool :=
-  decide (plazoInicial + canjes.sum < 360)
+inicial y la fecha de vencimiento del último canje o novación." Los dos días se cuentan desde un mismo
+origen. -/
+def plazoDeNotaValido (diaDeColocacionInicial diaDeVencimientoDelUltimo : Nat) : Bool :=
+  decide (diaDeVencimientoDelUltimo - diaDeColocacionInicial < 360)
 
-/-- Renovar no sirve para estirar el plazo: dos notas de 180 días encadenadas ya no valen. -/
-example : plazoDeNotaValido 180 [] = true ∧ plazoDeNotaValido 180 [180] = false := by decide
+/-- Una nota de 180 días vale. Canjeada el día 100 por otra de 180, vence el día 280 y también vale;
+canjeada a su vencimiento, vence el día 360 y ya no. -/
+example : plazoDeNotaValido 0 180 = true ∧ plazoDeNotaValido 0 280 = true ∧
+    plazoDeNotaValido 0 360 = false := by decide
 
-/-- Un canje nunca vuelve válido un plazo que ya no lo era. -/
-theorem canje_no_sanea (p c : Nat) (cs : List Nat) (h : plazoDeNotaValido p (c :: cs) = true) :
-    plazoDeNotaValido p cs = true := by
-  have h' : p + (c + cs.sum) < 360 := by
-    simpa using of_decide_eq_true h
-  exact decide_eq_true (by omega)
+/-- Alargar el vencimiento nunca vuelve válido un plazo que ya no lo era. -/
+theorem canje_no_sanea (c v v' : Nat) (hv : v ≤ v') (h : plazoDeNotaValido c v' = true) :
+    plazoDeNotaValido c v = true := by
+  simp only [plazoDeNotaValido, decide_eq_true_eq] at *
+  omega
 
 /-- Art. 171: "El Banco Central no podrá invertir en Notas del Tesoro o en cualquier título valor emitido
 por el Estado o por las instituciones que lo componen". -/

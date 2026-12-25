@@ -34,10 +34,13 @@ def pagoDeVacacionesDe (anual : Retribuciones) : Centavos :=
 
 /-- Art. 71, inciso 2: "Si el trabajador fuere separado o saliere del trabajo
 sin haber gozado de vacaciones, percibirá por tal concepto la parte
-proporcional al tiempo de servicios." -/
-def pagoDeVacacionesProporcional (percibidoEnElAnio : Centavos) (diasDeServicio : Nat) :
+proporcional al tiempo de servicios." El primer dato es la remuneración de un año
+completo, no lo recibido hasta la salida: quien trabajó seis meses a US$ 482 entra
+con 12 * 482. Si solo se tiene lo recibido en el período, su veinticuatroava parte ya
+es la parte proporcional. -/
+def pagoDeVacacionesProporcional (remuneracionDeUnAnioCompleto : Centavos) (diasDeServicio : Nat) :
     Centavos :=
-  percibidoEnElAnio * diasDeServicio / (24 * 365)
+  remuneracionDeUnAnioCompleto * diasDeServicio / (24 * 365)
 
 /-- Un año completo de servicio da el pago completo. -/
 theorem proporcional_anio_completo (p : Centavos) :

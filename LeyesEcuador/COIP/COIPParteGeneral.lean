@@ -227,22 +227,26 @@ example : cumplimientoDelDeber true true false false = true ∧
 "siempre y cuando se reúnan todos los siguientes requisitos": el acto de servicio y los tres de la
 defensa.
 
+Art. 30.2, numeral 3: "Necesidad racional de la defensa de la vida propia o de la de terceros". Más
+estrecho que el Art. 33, que protege cualquier derecho.
+
 Art. 30.2, numeral 4: "Falta de provocación suficiente por parte de quien actúa en defensa de un
 derecho." -/
-def cumplimientoDeComplementarias (actoDeServicio : Bool) (d : LegitimaDefensa) : Bool :=
-  actoDeServicio && d.justifica
+def cumplimientoDeComplementarias (actoDeServicio defensaDeLaVida : Bool) (d : LegitimaDefensa) :
+    Bool :=
+  actoDeServicio && defensaDeLaVida && d.justifica
 
 /-- Para un agente de una entidad complementaria el Art. 30.2 no agrega nada a la legítima defensa:
 quien cumple sus requisitos ya estaba justificado por el Art. 33. -/
-theorem complementarias_ya_en_legitima_defensa (s : Bool) (d : LegitimaDefensa)
-    (h : cumplimientoDeComplementarias s d = true) : d.justifica = true := by
+theorem complementarias_ya_en_legitima_defensa (s v : Bool) (d : LegitimaDefensa)
+    (h : cumplimientoDeComplementarias s v d = true) : d.justifica = true := by
   simp only [cumplimientoDeComplementarias, Bool.and_eq_true] at h
   exact h.2
 
 /-- El Art. 30.1 sí amplía: la policía puede quedar justificada sin que haya una agresión. -/
 theorem policia_sin_agresion_previa :
     cumplimientoDelDeber true true false false = true ∧
-      cumplimientoDeComplementarias true ⟨false, true, true⟩ = false := by decide
+      cumplimientoDeComplementarias true true ⟨false, true, true⟩ = false := by decide
 
 /-- Las causas que excluyen la antijuridicidad. -/
 inductive Justificacion where

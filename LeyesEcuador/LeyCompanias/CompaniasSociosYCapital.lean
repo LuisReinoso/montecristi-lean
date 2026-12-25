@@ -207,12 +207,13 @@ theorem pago_total_basta (e : Especie) (s : Nat) :
 
 /-- Art. 102: "El saldo del capital deberá integrarse en un plazo no mayor de
 doce meses, a contarse desde la fecha de constitución de la compañía." Meses
-desde la constitución (I-1205). -/
+desde la constitución (I-1205). El mes empezado cuenta como mes entero (I-1227). -/
 def saldoDeLimitadaATiempo (mesesDesdeLaConstitucion : Nat) : Bool :=
   decide (mesesDesdeLaConstitucion ≤ 12)
 
 /-- `innumerado-tras-317-13`: "No obstante, en ningún caso el plazo para el
-pago de las acciones excederá de 24 meses." -/
+pago de las acciones excederá de 24 meses." El mes empezado cuenta como mes
+entero (I-1227). -/
 def pagoDeSASATiempo (mesesDesdeLaSuscripcion : Nat) : Bool :=
   decide (mesesDesdeLaSuscripcion ≤ 24)
 

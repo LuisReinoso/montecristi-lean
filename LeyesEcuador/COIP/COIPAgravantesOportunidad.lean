@@ -66,15 +66,19 @@ def prohibicionRetorno : Nat := anios 10
 def plazoResolverExpulsion : Nat := 15
 
 /-- Día, contado desde la expulsión original, en que termina la prohibición si hubo un reingreso
-el día `reingreso`: el plazo vuelve a correr entero. -/
+el día `reingreso`: el plazo vuelve a correr entero. Entrar cuando la prohibición ya terminó no la
+reinicia. -/
 def finProhibicion (reingreso : Option Nat) : Nat :=
   match reingreso with
   | none => prohibicionRetorno
-  | some d => d + prohibicionRetorno
+  | some d => if d ≤ prohibicionRetorno then d + prohibicionRetorno else prohibicionRetorno
+
+example : finProhibicion (some 4000) = prohibicionRetorno := by decide
 
 /-- Reingresar nunca acorta la prohibición. -/
 theorem reingreso_no_acorta (d : Nat) : finProhibicion none ≤ finProhibicion (some d) := by
-  simp [finProhibicion]
+  simp only [finProhibicion]
+  split <;> omega
 
 /-- Art. 61, numeral 2: no se expulsa a quien "haya contraido matrimonio o registrada unión de hecho
 con una persona ecuatoriana o extranjera residente en Ecuador con al menos dos (2) años de
@@ -112,7 +116,9 @@ example : recuperaDerechos (anios 10) perdidaParticipacionCorrupcion.min = anios
 /-! ## Arts. 412 a 430.2: ejercicio de la acción y denuncia -/
 
 /-- Art. 412, numeral 1: el fiscal puede abstenerse "Cuando se trate de una infracción sancionada con
-pena privativa de libertad de hasta cinco años". La pena se mide por el máximo del tipo (I-529).
+pena privativa de libertad de hasta cinco años, con excepción de las infracciones que comprometen
+gravemente el interés público y no vulneren a los intereses del Estado." La pena se mide por el
+máximo del tipo (I-529).
 
 Art. 412, numeral 2: "En aquellas infracciones culposas en las que el investigado o procesado sufre
 un daño físico grave que le imposibilite llevar una vida normal."
@@ -120,18 +126,20 @@ un daño físico grave que le imposibilite llevar una vida normal."
 Art. 412: "No podrá aplicarse el principio de oportunidad cuando la persona ha sido sancionada
 previamente por el cometimiento de otro delito que afecte al mismo bien jurídico protegido." Los
 delitos excluidos (violencia contra la mujer, delincuencia organizada y los demás) son un dato. -/
-def oportunidadProcede (r : Rango) (culposaConDanoGrave delitoExcluido sancionMismoBien : Bool) :
-    Bool :=
-  !delitoExcluido && !sancionMismoBien && (decide (r.max ≤ anios 5) || culposaConDanoGrave)
+def oportunidadProcede (r : Rango) (culposaConDanoGrave delitoExcluido sancionMismoBien
+    comprometeInteresPublico : Bool) : Bool :=
+  !delitoExcluido && !sancionMismoBien &&
+    ((decide (r.max ≤ anios 5) && !comprometeInteresPublico) || culposaConDanoGrave)
 
 /-- Un delito de tres a cinco años admite oportunidad; uno de cinco a siete solo si es culposo con
 daño grave al procesado. -/
-example : oportunidadProcede (rangoAnios 3 5) false false false = true ∧
-    oportunidadProcede (rangoAnios 5 7) false false false = false ∧
-    oportunidadProcede (rangoAnios 5 7) true false false = true := by decide
+example : oportunidadProcede (rangoAnios 3 5) false false false false = true ∧
+    oportunidadProcede (rangoAnios 3 5) false false false true = false ∧
+    oportunidadProcede (rangoAnios 5 7) false false false false = false ∧
+    oportunidadProcede (rangoAnios 5 7) true false false false = true := by decide
 
 /-- El homicidio culposo (Art. 145, tres a cinco años) entra en el numeral 1. -/
-example : oportunidadProcede homicidioCulposo false false false = true := by decide
+example : oportunidadProcede homicidioCulposo false false false false = true := by decide
 
 /-- Art. 413: si el juzgador no está de acuerdo, "enviará dentro de los tres días siguientes a la o al
 fiscal superior, para que ratifique o revoque dicha decisión en el plazo de diez días contados desde

@@ -28,9 +28,18 @@ empieza su gestión. -/
 theorem reelecto_tiene_menos_plazo : 30 * 3 = diasParaPresentarPrimerAnio := rfl
 
 /-- Art. 106: "Cada entidad y organismo que no forma parte del Presupuesto General del Estado
-deberá aprobar su presupuesto hasta el último día del año previo al cual se expida." -/
-def aprobacionPropiaEnPlazo (anioDeAprobacion anioDelPresupuesto : Nat) : Bool :=
-  decide (anioDeAprobacion < anioDelPresupuesto)
+deberá aprobar su presupuesto hasta el último día del año previo al cual se expida." Art. 106: "En los gobiernos autónomos
+descentralizados, los plazos de aprobación de presupuesto del año en que se posesiona su máxima
+autoridad serán los mismos que establece la Constitución para el Presupuesto General del Estado".
+Ese año el GAD aprueba dentro del mismo año; los días del Art. 295 de la Constitución se comprueban
+aparte (`diasParaPresentarPrimerAnio`, `diasMaximosTramite`). -/
+def aprobacionPropiaEnPlazo (gadEnAnioDePosesion : Bool)
+    (anioDeAprobacion anioDelPresupuesto : Nat) : Bool :=
+  decide (anioDeAprobacion < anioDelPresupuesto) ||
+    (gadEnAnioDePosesion && anioDeAprobacion == anioDelPresupuesto)
+
+example : aprobacionPropiaEnPlazo false 2027 2027 = false ∧
+    aprobacionPropiaEnPlazo true 2027 2027 = true := by decide
 
 /-- Momento cuyo presupuesto codificado se prorroga. -/
 inductive CodificadoQueRige where

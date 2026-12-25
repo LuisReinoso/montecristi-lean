@@ -221,10 +221,17 @@ de precios al consumidor, y el valor actualizado es un dato. -/
 def capitalMinimoBanco : Nat := usd 11000000
 
 /-- Art. 392: "Los aportes de capital de los bancos deberán pagarse totalmente
-en dinero". Puede constituirse si el capital pagado en dinero alcanza el
+en dinero, salvo que la Superintendencia de Bancos autorice que se capitalicen
+obligaciones por compensación de créditos." Puede constituirse si la suma alcanza el
 mínimo vigente. -/
-def capitalConstitucionSuficiente (minimoVigente pagadoEnDinero : Nat) : Bool :=
-  decide (minimoVigente ≤ pagadoEnDinero)
+def capitalConstitucionSuficiente (minimoVigente pagadoEnDinero capitalizadoPorCompensacion : Nat)
+    (autorizadoPorLaSuperintendencia : Bool) : Bool :=
+  decide (minimoVigente ≤ pagadoEnDinero +
+    (if autorizadoPorLaSuperintendencia then capitalizadoPorCompensacion else 0))
+
+example : capitalConstitucionSuficiente capitalMinimoBanco (usd 10000000) (usd 1000000) true = true ∧
+    capitalConstitucionSuficiente capitalMinimoBanco (usd 10000000) (usd 1000000) false = false := by
+  decide
 
 /-! ## Art. 399: accionistas -/
 

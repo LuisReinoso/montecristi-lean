@@ -73,15 +73,15 @@ def ErrorDelActo.rectificable : ErrorDelActo → Bool
 /-- Art. innumerado-tras-86-2: "en cualquier tiempo dentro de los plazos de prescripción, de oficio
 o a instancia de los interesados". El plazo es el de la acción de cobro del Art. 55 (I-425). -/
 def rectificacionProcede (feriados : List Fecha) (origen : OrigenDelCobro)
-    (interrupcion : Option Fecha) (error : ErrorDelActo) (correccion : Fecha) : Bool :=
-  error.rectificable && !cobroPrescrito feriados origen interrupcion correccion
+    (interrupciones : List Fecha) (error : ErrorDelActo) (correccion : Fecha) : Bool :=
+  error.rectificable && !cobroPrescrito feriados origen interrupciones correccion
 
 /-- Un error de fondo nunca se arregla por esta vía. -/
-theorem fondo_no_se_rectifica (fs : List Fecha) (o : OrigenDelCobro) (i : Option Fecha)
+theorem fondo_no_se_rectifica (fs : List Fecha) (o : OrigenDelCobro) (i : List Fecha)
     (c : Fecha) : rectificacionProcede fs o i .deFondo c = false := rfl
 
 /-- Prescrita la acción de cobro, ningún error se rectifica. -/
-theorem prescrito_no_se_rectifica (fs : List Fecha) (o : OrigenDelCobro) (i : Option Fecha)
+theorem prescrito_no_se_rectifica (fs : List Fecha) (o : OrigenDelCobro) (i : List Fecha)
     (e : ErrorDelActo) (c : Fecha) (h : cobroPrescrito fs o i c = true) :
     rectificacionProcede fs o i e c = false := by
   simp [rectificacionProcede, h]
@@ -90,7 +90,7 @@ theorem prescrito_no_se_rectifica (fs : List Fecha) (o : OrigenDelCobro) (i : Op
 revisión por error evidente ya no procede (Art. 145), pero la suma todavía se corrige. -/
 theorem corregir_dura_mas_que_revisar :
     revisionATiempo [] ⟨2026, 11, 10⟩ ⟨2028, 11, 10⟩ .errorODocumentos = false ∧
-      rectificacionProcede [] (.determinada ⟨2026, 11, 10⟩) none .calculo ⟨2028, 11, 10⟩ = true := by
+      rectificacionProcede [] (.determinada ⟨2026, 11, 10⟩) [] .calculo ⟨2028, 11, 10⟩ = true := by
   decide
 
 /-! ## Disposición transitoria única: revisiones pendientes -/

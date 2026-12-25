@@ -19,7 +19,9 @@ namespace LeyesEcuador.COIP
 inductive CausaRevisionTraslado where
   /-- Art. 668.2, numeral 1: "Condición de embarazo, puerperio o lactancia de la persona privada de
   libertad, por un tiempo de doce meses contados desde el nacimiento del hijo o hija, cuando el
-  centro de privación de libertad no cuente con condiciones adecuadas". `none` durante el embarazo. -/
+  centro de privación de libertad no cuente con condiciones adecuadas". `none` durante el embarazo.
+  Doce meses son un año de 365 días (Código Civil, Art. 33); los meses de 30 días de I-501 son solo
+  para las penas. -/
   | maternidad (diasDesdeElNacimiento : Option Nat) (centroAdecuado : Bool)
   /-- Art. 668.2, numeral 2: "Padecimiento de enfermedad catastrófica, rara o huérfana, que implique
   peligro para su vida o incapacidad permanente". -/
@@ -31,7 +33,7 @@ inductive CausaRevisionTraslado where
 
 def CausaRevisionTraslado.procede : CausaRevisionTraslado → Bool
   | .maternidad none adecuado => !adecuado
-  | .maternidad (some d) adecuado => decide (d ≤ meses 12) && !adecuado
+  | .maternidad (some d) adecuado => decide (d ≤ anios 1) && !adecuado
   | .enfermedadCatastrofica grave => grave
   | .tratamientoPsiquiatrico perito atencion => perito && !atencion
 
@@ -44,8 +46,8 @@ def impugnacionDelTrasladoProcede (diasHabiles : Nat) (causa : CausaRevisionTras
     (procesada porAcercamientoFamiliar : Bool) : Bool :=
   decide (diasHabiles ≤ 10) && causa.procede && !(procesada && porAcercamientoFamiliar)
 
-example : impugnacionDelTrasladoProcede 10 (.maternidad (some 360) false) false false = true ∧
-    impugnacionDelTrasladoProcede 10 (.maternidad (some 361) false) false false = false ∧
+example : impugnacionDelTrasladoProcede 10 (.maternidad (some 365) false) false false = true ∧
+    impugnacionDelTrasladoProcede 10 (.maternidad (some 366) false) false false = false ∧
     impugnacionDelTrasladoProcede 10 (.maternidad none true) false false = false := by decide
 
 /-- Art. 670: cuando la reparación integral involucra a instituciones públicas "se ordenará su
@@ -149,10 +151,13 @@ meses a la autoridad competente del centro." -/
 def recibeApoyoPostpenitenciario (diasDesdeLaLibertad : Nat) : Bool :=
   decide (diasDesdeLaLibertad ≤ anios 1)
 
-def informesDeProgreso (diasDePena : Nat) : Nat := diasDePena / meses 6
+/-- Cada año completo da dos informes; del resto cuentan los semestres completos. -/
+def informesDeProgreso (diasDePena : Nat) : Nat :=
+  2 * (diasDePena / anios 1) + diasDePena % anios 1 / meses 6
 
 /-- En una pena de tres años hay seis informes de progreso. -/
 example : informesDeProgreso (anios 3) = 6 := by decide
+example : informesDeProgreso (anios 40) = 80 := by decide
 
 /-! ## Arts. 725.1 a 725.6: régimen disciplinario -/
 

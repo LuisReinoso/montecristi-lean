@@ -106,19 +106,22 @@ o más, tendrán un plazo de tres años a partir de la notificación respectiva"
 cultural, si no fueren reconstruidas o nuevamente construidas, dentro de un
 plazo de seis años, a partir de la fecha de la notificación respectiva." -/
 inductive CausalDeExpropiacionSocial where
-  /-- Predio urbano sin edificar: años sin edificar y años desde la notificación. -/
-  | sinEdificar (aniosSinEdificar aniosDesdeLaNotificacion : Nat)
+  /-- Predio urbano sin edificar: años sin edificar, años en poder de la
+  misma persona y años desde la notificación. -/
+  | sinEdificar (aniosSinEdificar aniosEnPoderDeLaMismaPersona aniosDesdeLaNotificacion : Nat)
   /-- Predio grande sin urbanizar: superficie, años sin urbanizar y desde la notificación. -/
   | sinUrbanizar (superficieM2 aniosSinUrbanizar aniosDesdeLaNotificacion : Nat)
   /-- Edificación deteriorada: si es patrimonio cultural y años desde la notificación. -/
   | deteriorada (patrimonioCultural : Bool) (aniosDesdeLaNotificacion : Nat)
 
 def procedeExpropiacionSocial : CausalDeExpropiacionSocial → Bool
-  | .sinEdificar a n => 5 ≤ a && 3 ≤ n
+  | .sinEdificar a p n => 5 ≤ a && 5 ≤ p && 3 ≤ n
   | .sinUrbanizar s a n => 10000 ≤ s && 5 ≤ a && 3 ≤ n
   | .deteriorada p n => !p && 6 ≤ n
 
-example : procedeExpropiacionSocial (.sinEdificar 5 3) = true := by decide
+example : procedeExpropiacionSocial (.sinEdificar 5 5 3) = true := by decide
+/-- Un lote que cambió de dueño hace dos años no entra todavía. -/
+example : procedeExpropiacionSocial (.sinEdificar 8 2 3) = false := by decide
 example : procedeExpropiacionSocial (.sinUrbanizar 9999 8 4) = false := by decide
 example : procedeExpropiacionSocial (.deteriorada true 10) = false := by decide
 

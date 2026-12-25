@@ -57,11 +57,13 @@ cinco días, determinando explícitamente el o los defectos." -/
 def terminoParaCompletarLaDemanda : Nat := 5
 
 /-- Art. 146: si el actor no completa, "ordenará el archivo". Y: "No se ordenará el archivo de la
-demanda si el actor aclaró o completó en el término legal previsto en este artículo." -/
+demanda si el actor aclaró o completó en el término legal previsto en este artículo." Completar el mismo día de la notificación es a tiempo. -/
 def demandaSeArchiva (cal : Calendario) (notificacion : Nat) (completo : Option Nat) : Bool :=
   match completo with
-  | some d => !enTermino cal terminoParaCompletarLaDemanda notificacion d
+  | some d => !(d == notificacion || enTermino cal terminoParaCompletarLaDemanda notificacion d)
   | none => true
+
+example : demandaSeArchiva (semanaHabil []) 0 (some 0) = false := by decide
 
 theorem completar_a_tiempo_evita_archivo (cal : Calendario) {n d : Nat}
     (h : enTermino cal terminoParaCompletarLaDemanda n d = true) :

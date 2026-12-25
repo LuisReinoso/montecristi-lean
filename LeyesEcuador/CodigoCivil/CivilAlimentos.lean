@@ -56,12 +56,22 @@ inductive Titulo where
   | donante
   deriving Repr, DecidableEq
 
+/-- Injuria del alimentario contra quien le debe alimentos (Art. 352). -/
+inductive Injuria where
+  | ninguna
+  | graveNoCalumniosa
+  | calumniosa
+  deriving Repr, DecidableEq
+
 /-- Art. 352: "Se deben alimentos congruos a las personas designadas en los
 cuatro primeros numerales y en el último del Art. 349". A los demás, los
-necesarios. -/
-def congruos : Titulo → Bool
-  | .ascendiente | .hermano => false
-  | _ => true
+necesarios. También se limitan a lo necesario "en los casos en que el alimentario se
+haya hecho culpado de injuria no calumniosa grave contra la persona que le debía
+alimentos." -/
+def congruos (t : Titulo) (i : Injuria) : Bool :=
+  i == .ninguna && match t with
+    | .ascendiente | .hermano => false
+    | _ => true
 
 /-- Art. 354: se prefiere "en primer lugar, al que tenga según los numerales
 1. y 7.;" "En segundo lugar, al que tenga según los numerales 4. y 5.;" "En
@@ -97,7 +107,12 @@ correspondiente a su posición social, o para sustentar la vida." Lo que se
 debe, con la necesidad (congrua o necesaria) y los medios propios. -/
 def alimentosDebidos (necesidad mediosPropios : Nat) : Nat := necesidad - mediosPropios
 
-theorem no_mas_de_lo_que_falta (n m : Nat) : alimentosDebidos n m + m ≥ n := by
+/-- Los alimentos completan la necesidad, sin pasarse. -/
+theorem no_mas_de_lo_que_falta {n m : Nat} (h : m ≤ n) : alimentosDebidos n m + m = n := by
+  simp only [alimentosDebidos]
+  omega
+
+theorem con_medios_suficientes_no_se_deben {n m : Nat} (h : n ≤ m) : alimentosDebidos n m = 0 := by
   simp only [alimentosDebidos]
   omega
 
@@ -110,9 +125,15 @@ def mesadasExigibles (mesesDesdeLaDemanda : Nat) : Nat := mesesDesdeLaDemanda + 
 necesarios, podrá pedirlos después que haya cumplido dieciocho años, salvo
 que por algún impedimento corporal o mental, se haya inhabilitado para
 subsistir de su trabajo". El modelo aplica el texto; su compatibilidad con la
-igualdad de la Constitución queda fuera del modelo (I-1521). -/
-def puedePedirAlimentos (t : Titulo) (varon : Bool) (edad : Nat) (inhabilitado : Bool) : Bool :=
-  congruos t || !varon || esMenorDeEdad edad || inhabilitado
+igualdad de la Constitución queda fuera del modelo (I-1521). Art. 352: "En caso de
+injuria calumniosa cesará enteramente la obligación de prestar alimentos." -/
+def puedePedirAlimentos (t : Titulo) (i : Injuria) (varon : Bool) (edad : Nat)
+    (inhabilitado : Bool) : Bool :=
+  i != .calumniosa && (congruos t i || !varon || esMenorDeEdad edad || inhabilitado)
+
+example : puedePedirAlimentos .hijo .ninguna true 30 false = true ∧
+    puedePedirAlimentos .hijo .graveNoCalumniosa true 30 false = false ∧
+    puedePedirAlimentos .hijo .calumniosa true 10 false = false := by decide
 
 /-! ## Art. 370: tutela -/
 

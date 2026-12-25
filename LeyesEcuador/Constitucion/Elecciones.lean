@@ -331,7 +331,12 @@ example : puedeSerCandidato magistradoRenunciado = true := by decide
 example : puedeSerCandidato magistradoEnFuncion = false := by decide
 
 /-- Art. 117: "Se prohíbe realizar reformas legales en materia electoral durante el
-año anterior a la celebración de elecciones." Un año son 365 días (I-02). -/
+año anterior a la celebración de elecciones." Un año son 365 días (I-02).
+
+La función cubre solo el inciso primero. El segundo prevé un caso aparte: si una declaratoria de
+inconstitucionalidad afecta el proceso, "el Consejo Nacional Electoral propondrá a la Función
+Legislativa un proyecto de ley para que ésta lo considere en un plazo no mayor de treinta días".
+Ese proyecto no está en el modelo. -/
 def reformaElectoralPermitida (diasHastaLaEleccion : Nat) : Bool := 365 < diasHastaLaEleccion
 
 theorem un_anio_antes_no_se_reforma : reformaElectoralPermitida 365 = false := by decide

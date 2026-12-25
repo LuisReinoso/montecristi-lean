@@ -271,42 +271,44 @@ es del 90 % y del 65 % de la base de cálculo; en los literales c y d,
 "sesenta y dos punto cinco por ciento (62.5%) de la base de cálculo, que se
 incrementará en uno punto veinticinco (1.25%) por ciento por cada año adicional
 de aportación a partir del año veinte (20) alcanzando un máximo de ochenta y
-cinco (85%) por ciento de la base de cálculo". En milésimas; con 1,25 % por año
-se cuentan diezmilésimas y se redondea hacia abajo a la milésima (I-01). -/
-def milesimasJubilacionHogar (t : TramoDeIngreso) (aniosDeAportacion : Nat) : Nat :=
+cinco (85%) por ciento de la base de cálculo". En diezmilésimas, porque 1,25 % por
+año no cabe en milésimas. -/
+def diezmilesimasJubilacionHogar (t : TramoDeIngreso) (aniosDeAportacion : Nat) : Nat :=
   match t with
-  | .a => 900
-  | .b => 650
-  | .c | .d => min (625 + 125 * (aniosDeAportacion - 20) / 10) 850
+  | .a => 9000
+  | .b => 6500
+  | .c | .d => min (6250 + 125 * (aniosDeAportacion - 20)) 8500
 
-/-- Los mínimos de la jubilación son los de la incapacidad absoluta. -/
-def tablaJubilacionHogar (t : TramoDeIngreso) (aniosDeAportacion : Nat) : TablaDePension :=
-  ⟨milesimasJubilacionHogar t aniosDeAportacion, (tablaIncapacidadAbsoluta t).minimoUsd⟩
+/-- Pensión de jubilación sobre la base de cálculo. Los mínimos son los de la
+incapacidad absoluta; el monto se redondea hacia abajo al centavo (I-01). -/
+def pensionJubilacionHogar (t : TramoDeIngreso) (aniosDeAportacion : Nat) (base : Centavos) :
+    Centavos :=
+  max (base * diezmilesimasJubilacionHogar t aniosDeAportacion / 10000)
+    (usd (tablaIncapacidadAbsoluta t).minimoUsd)
 
 /-- En los tramos c y d la jubilación no pasa del 85 % y lo alcanza con
 treinta y ocho años de aportes. -/
 theorem jubilacion_hogar_tope (t : TramoDeIngreso) (a : Nat) :
-    milesimasJubilacionHogar t a ≤ 900 ∧ milesimasJubilacionHogar .c 38 = 850 := by
-  cases t <;> simp only [milesimasJubilacionHogar] <;> omega
+    diezmilesimasJubilacionHogar t a ≤ 9000 ∧ diezmilesimasJubilacionHogar .c 38 = 8500 := by
+  cases t <;> simp only [diezmilesimasJubilacionHogar] <;> omega
 
 /-- Más años de aportación nunca bajan la jubilación. -/
 theorem jubilacion_hogar_monotona (t : TramoDeIngreso) {a₁ a₂ : Nat} (h : a₁ ≤ a₂) :
-    milesimasJubilacionHogar t a₁ ≤ milesimasJubilacionHogar t a₂ := by
-  cases t <;> simp only [milesimasJubilacionHogar]
-  all_goals
-    have : 125 * (a₁ - 20) / 10 ≤ 125 * (a₂ - 20) / 10 :=
-      Nat.div_le_div_right (Nat.mul_le_mul_left 125 (by omega))
-    omega
+    diezmilesimasJubilacionHogar t a₁ ≤ diezmilesimasJubilacionHogar t a₂ := by
+  cases t <;> simp only [diezmilesimasJubilacionHogar] <;> omega
 
 /-- En los tramos a y b la jubilación paga lo mismo que la incapacidad
 permanente absoluta, y en c y d parte de ese porcentaje. -/
 theorem jubilacion_hogar_desde_absoluta (t : TramoDeIngreso) (a : Nat) (ha : a ≤ 20) :
-    milesimasJubilacionHogar t a = (tablaIncapacidadAbsoluta t).milesimas := by
+    diezmilesimasJubilacionHogar t a = 10 * (tablaIncapacidadAbsoluta t).milesimas := by
   have : a - 20 = 0 := by omega
-  cases t <;> simp [milesimasJubilacionHogar, tablaIncapacidadAbsoluta, this]
+  cases t <;> simp [diezmilesimasJubilacionHogar, tablaIncapacidadAbsoluta, this]
 
-example : milesimasJubilacionHogar .c 20 = 625 := by decide
-example : milesimasJubilacionHogar .d 24 = 675 := by decide
+example : diezmilesimasJubilacionHogar .c 20 = 6250 := by decide
+example : diezmilesimasJubilacionHogar .d 24 = 6750 := by decide
+
+/-- Con 21 años la tasa es 63,75 %: sobre US$ 1.000 son US$ 637,50. -/
+example : pensionJubilacionHogar .c 21 (usd 1000) = 63750 := by decide
 
 /-- `innumerado-tras-219-8`: quien sea declarada en incapacidad permanente y
 "al mismo tiempo alcance los requisitos para acceder a la pensión de jubilación
@@ -381,21 +383,25 @@ example : conservaLaPension (.hijo 17 false) = true ∧ conservaLaPension (.hijo
 
 /-- `innumerado-tras-219-16`: el subsidio para funerales procede "siempre que
 la persona causante hubiere realizado seis (6) aportaciones mensuales durante
-los doce (12) meses anteriores a su fallecimiento". `innumerado-tras-219-17`:
+los doce (12) meses anteriores a su fallecimiento", sea pensionista o no. `innumerado-tras-219-17`:
 "tendrá derecho, por una sola vez, al monto equivalente a cuatro (4) salarios
 básicos unificados." -/
-def subsidioFuneralesHogar (salarioBasico : Centavos) (esPensionista : Bool)
+def subsidioFuneralesHogar (salarioBasico : Centavos)
     (aportacionesEnLosUltimos12Meses : Nat) : Centavos :=
-  if esPensionista || 6 ≤ aportacionesEnLosUltimos12Meses then 4 * salarioBasico else 0
+  if 6 ≤ aportacionesEnLosUltimos12Meses then 4 * salarioBasico else 0
 
-/-- El requisito es el mismo del subsidio para funerales general (Art. 197). -/
-theorem funerales_mismo_requisito (s : Nat) (j : Bool) {a : Nat} (ha : a ≤ 12) :
-    0 < subsidioFuneralesHogar s j a ↔ 0 < s ∧ causaSubsidioFunerales j a = true := by
+/-- Para quien no era pensionista, el requisito es el mismo del subsidio para funerales
+general (Art. 197). -/
+theorem funerales_mismo_requisito (s : Nat) {a : Nat} (ha : a ≤ 12) :
+    0 < subsidioFuneralesHogar s a ↔ 0 < s ∧ causaSubsidioFunerales false a = true := by
   have : min a 12 = a := Nat.min_eq_left ha
   simp only [subsidioFuneralesHogar, causaSubsidioFunerales, this, Centavos]
-  cases j <;> by_cases h6 : 6 ≤ a <;> simp [h6] <;> omega
+  by_cases h6 : 6 ≤ a <;> simp [h6] <;> omega
+
+/-- El Art. 197 no pide aportes al pensionista; este artículo sí. -/
+example : causaSubsidioFunerales true 0 = true ∧ subsidioFuneralesHogar (usd 482) 0 = 0 := by decide
 
 /-- Con un salario básico de US$ 482, el subsidio es de US$ 1.928. -/
-example : subsidioFuneralesHogar (usd 482) false 6 = usd 1928 := by decide
+example : subsidioFuneralesHogar (usd 482) 6 = usd 1928 := by decide
 
 end LeyesEcuador.LeySeguridadSocial

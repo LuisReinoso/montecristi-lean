@@ -126,8 +126,10 @@ semana, y el pago de sueldos, no mayor de un mes." Una semana son siete días;
 el mes se cuenta como un mes calendario. -/
 def salarioPagadoAtiempo (diasDesdeElInicio : Nat) : Bool := diasDesdeElInicio ≤ 7
 
-/-- El pago de sueldos, en meses completos. -/
-def sueldoPagadoAtiempo (mesesDesdeElInicio : Nat) : Bool := mesesDesdeElInicio ≤ 1
+/-- El pago de sueldos: a más tardar cuando se cumple el mes, que tiene de 28 a 31
+días. -/
+def sueldoPagadoAtiempo (diasDesdeElInicio diasDelMes : Nat) : Bool :=
+  diasDesdeElInicio ≤ diasDelMes
 
 /-- Art. 84: "Si el trabajo fuere por tarea, o la obra de las que pueden
 entregarse por partes, tendrá derecho el trabajador a que cada semana se le
@@ -137,7 +139,8 @@ def abonoDeTareaEnPlazo (diasDesdeLaEntrega : Nat) : Bool := diasDesdeLaEntrega 
 
 example : salarioPagadoAtiempo 7 = true := by decide
 example : salarioPagadoAtiempo 8 = false := by decide
-example : sueldoPagadoAtiempo 2 = false := by decide
+example : sueldoPagadoAtiempo 30 30 = true := by decide
+example : sueldoPagadoAtiempo 50 30 = false := by decide
 
 /-! ## Art. 85: anticipo por obra completa -/
 
@@ -204,9 +207,15 @@ def retencionValida (retencion remuneracionMensual : Centavos) : Bool :=
 
 /-- Art. 90: se retiene "en ningún caso, por deudas contraídas por asociados,
 familiares o dependientes del trabajador, a menos que se hubiere constituido
-responsable en forma legal". -/
-def puedeRetenerPorDeudaAjena (seConstituyoResponsable : Bool) : Bool :=
-  seConstituyoResponsable
+responsable en forma legal, salvo lo dispuesto en el numero 6 del artículo 42 de
+este Código."
+
+Art. 42, numeral 6, sobre lo que el almacén de la empresa provee al trabajador y a
+su familia: "El valor de dichos artículos le será descontado al trabajador al
+tiempo de pagársele su remuneración". Esa compra no entra en el tope del diez por
+ciento. -/
+def puedeRetenerPorDeudaAjena (seConstituyoResponsable compraEnElAlmacenDelArt42 : Bool) : Bool :=
+  seConstituyoResponsable || compraEnElAlmacenDelArt42
 
 /-- El empleador siempre deja al trabajador al menos el noventa por ciento. -/
 theorem retencion_deja_noventa (retencion rem : Centavos)

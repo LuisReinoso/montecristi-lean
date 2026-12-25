@@ -74,10 +74,14 @@ def mesesComputados (mesesPresente mesesAusente : Nat) : Nat :=
 
 /-- Art. 2409: "cesando la causa de la suspensión, se le cuenta al poseedor el
 tiempo anterior a ella, si hubo alguno." ¿Se ganó la cosa? Los meses
-suspendidos solo se descuentan si la prescripción admite suspensión. -/
+suspendidos solo se descuentan si la prescripción admite suspensión. La cuenta entre
+ausentes del Art. 2408 es solo de la ordinaria; la extraordinaria corre "contra toda
+persona" (Art. 2411). -/
 def prescripcionGanada (p : Prescripcion) (mesesPresente mesesAusente suspendidos : Nat) : Bool :=
   let suspension := if admiteSuspension p then suspendidos else 0
-  decide (mesesNecesarios p + suspension ≤ mesesComputados mesesPresente mesesAusente)
+  let corridos := if admiteSuspension p then mesesComputados mesesPresente mesesAusente
+    else mesesPresente + mesesAusente
+  decide (mesesNecesarios p + suspension ≤ corridos)
 
 /-- La extraordinaria no depende de la suspensión. -/
 theorem extraordinaria_sin_suspension (pr a s s' : Nat) :
@@ -95,6 +99,7 @@ dueño vivió esos cinco años en el extranjero, cuentan como dos años y medio.
 example : prescripcionGanada .ordinariaRaiz 60 0 0 = true := by decide
 example : prescripcionGanada .ordinariaRaiz 0 60 0 = false := by decide
 example : prescripcionGanada .ordinariaRaiz 0 120 0 = true := by decide
+example : prescripcionGanada .extraordinaria 0 180 0 = true := by decide
 
 /-- Un año de suspensión por la minoría de edad del dueño alarga la ordinaria,
 no la extraordinaria. -/

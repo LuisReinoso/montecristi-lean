@@ -203,9 +203,9 @@ def fiscaliaPuedeAbstenerse (elementosSuficientes oportunidad cuestionPrevia : B
 
 /-- Con elementos suficientes y sin cuestión previa, la Fiscalía solo se abstiene donde cabe la
 oportunidad: en un delito de siete a diez años, no. -/
-example : fiscaliaPuedeAbstenerse true (oportunidadProcede (rangoAnios 7 10) false false false) false =
+example : fiscaliaPuedeAbstenerse true (oportunidadProcede (rangoAnios 7 10) false false false false) false =
       false ∧
-    fiscaliaPuedeAbstenerse true (oportunidadProcede (rangoAnios 1 3) false false false) false = true := by
+    fiscaliaPuedeAbstenerse true (oportunidadProcede (rangoAnios 1 3) false false false false) false = true := by
   decide
 
 /-- Art. 414: si la acción depende de una cuestión que decide solo el fuero civil, "no podrá iniciarse el
@@ -334,7 +334,8 @@ example : denunciaSuscrita false false true false = false ∧ denunciaSuscrita f
 investigación se archivarán por la o el fiscal correspondiente." -/
 def denunciaSeArchiva (anonima datosConcretos : Bool) : Bool := anonima && !datosConcretos
 
-/-- Los demás delitos, fuera de los de corrupción, de la lista del Art. 430.1. -/
+/-- Los demás delitos, fuera de los de corrupción, de los Arts. 427 y 430.1. `fueraDeLaLista` es el
+que no está en ninguno de los dos. -/
 inductive OtroDelitoConReserva where
   | drogas
   | enriquecimientoPrivado
@@ -344,6 +345,9 @@ inductive OtroDelitoConReserva where
   | reclutamientoDeMenores
   | extorsion
   | sexual
+  /-- Contra la administración pública, sin estar en la lista del Art. 430.1: la reserva procede
+  por el Art. 427 cuando se solicita. -/
+  | otroContraLaAdministracionPublica
   | fueraDeLaLista
   deriving Repr, DecidableEq
 

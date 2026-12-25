@@ -50,9 +50,12 @@ theorem sin_colectivo_conforme (p : Centavos) : individualConforme none p = true
 Ley reconoce con capacidad civil para obligarse. Sin embargo, los adolescentes
 que han cumplido quince años de edad tienen capacidad legal para suscribir
 contratos de trabajo, sin necesidad de autorización alguna". La capacidad
-civil llega como dato. -/
+civil llega como dato. La regla especial es de los adolescentes, menores de
+dieciocho (I-68): un adulto sin capacidad civil no puede contratar. -/
 def habilParaContratar (edad : Nat) (capacidadCivil : Bool) : Bool :=
-  capacidadCivil || 15 ≤ edad
+  capacidadCivil || (15 ≤ edad && edad < 18)
+
+example : habilParaContratar 40 false = false := by decide
 
 /-- Art. 35: los adolescentes de quince años "recibirán directamente su
 remuneración". -/
@@ -60,9 +63,9 @@ def recibeDirectamenteLaRemuneracion (edad : Nat) (capacidadCivil : Bool) : Bool
   habilParaContratar edad capacidadCivil
 
 /-- Desde los quince años, todo adolescente puede contratar. -/
-theorem quince_anios_habil (edad : Nat) (cc : Bool) (h : 15 ≤ edad) :
+theorem quince_anios_habil (edad : Nat) (cc : Bool) (h : 15 ≤ edad) (h' : edad < 18) :
     habilParaContratar edad cc = true := by
-  simp [habilParaContratar, h]
+  simp [habilParaContratar, h, h']
 
 /-- Bajo los quince años solo sirve la capacidad civil. -/
 theorem menor_de_quince (edad : Nat) (cc : Bool) (h : edad < 15) :
@@ -70,12 +73,12 @@ theorem menor_de_quince (edad : Nat) (cc : Bool) (h : edad < 15) :
   have : ¬ 15 ≤ edad := by omega
   simp [habilParaContratar, this]
 
-/-- Sin capacidad civil, quien puede contratar es exactamente quien puede
+/-- Antes de los dieciocho, sin capacidad civil, quien puede contratar es exactamente quien puede
 trabajar según el Art. 134: ni la prohibición de trabajar a los menores de
 quince años ni la capacidad de contratar a los quince se contradicen. -/
-theorem habil_iff_no_prohibido (edad : Nat) :
+theorem habil_iff_no_prohibido (edad : Nat) (h : edad < 18) :
     habilParaContratar edad false = true ↔ trabajoProhibido edad = false := by
-  simp [habilParaContratar, trabajoProhibido]
+  simp [habilParaContratar, trabajoProhibido, h]
 
 /-! ## Arts. 36 y 41: solidaridad -/
 

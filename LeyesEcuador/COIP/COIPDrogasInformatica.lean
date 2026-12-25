@@ -149,10 +149,10 @@ def prescripcionInjustificada (grupoProtegido : Bool) : Rango :=
 /-- Art. 225: poner sustancias para incriminar a otra persona "será sancionada con pena privativa
 de libertad de cinco a siete años."
 
-Art. 225: si lo hace un servidor público, "será sancionada con el máximo de la pena privativa de
-libertad." -/
-def incriminacionMalaFe (servidorPublico : Bool) : Rango :=
-  if servidorPublico then ⟨anios 7, anios 7⟩ else rangoAnios 5 7
+Art. 225: si quien lo hace "es servidor público o finge cumplir órdenes de autoridad competente, será
+sancionada con el máximo de la pena privativa de libertad." -/
+def incriminacionMalaFe (servidorPublicoOFingeOrdenes : Bool) : Rango :=
+  if servidorPublicoOFingeOrdenes then ⟨anios 7, anios 7⟩ else rangoAnios 5 7
 
 /-- Sembrar droga para incriminar pesa como la mediana escala del tráfico. -/
 theorem incriminar_como_mediana_escala : incriminacionMalaFe false = Escala.mediana.pena := rfl

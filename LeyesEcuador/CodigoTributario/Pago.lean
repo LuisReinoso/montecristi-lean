@@ -122,12 +122,17 @@ obligación tributaria por una sola vez". Facilidades que se pueden conceder
 sobre una obligación: la primera y una segunda. -/
 def facilidadesPosibles : Nat := 2
 
-/-- Se puede conceder una facilidad más cuando ya se concedieron `n`. -/
-def puedeConcederseOtra (n : Nat) : Bool := decide (n < facilidadesPosibles)
+/-- Se puede conceder una facilidad más cuando ya se concedieron `n`. La segunda
+solo cabe, según el Art. 153, "En caso de incumplimiento de la facilidad de pago
+otorgada" y con "garantía suficiente que respalde el pago del saldo". -/
+def puedeConcederseOtra (n : Nat) (incumplioLaPrimera garantiaSuficiente : Bool) : Bool :=
+  decide (n < facilidadesPosibles) && (decide (n = 0) || (incumplioLaPrimera && garantiaSuficiente))
 
-example : puedeConcederseOtra 1 = true := by decide
+example : puedeConcederseOtra 1 true true = true := by decide
 
-example : puedeConcederseOtra 2 = false := by decide
+example : puedeConcederseOtra 1 true false = false := by decide
+
+example : puedeConcederseOtra 2 true true = false := by decide
 
 /-- Una deuda de US$ 12.345,67 exige una primera cuota de US$ 2.469,14. -/
 example : primeraCuota 1234567 = 246914 := by decide

@@ -137,8 +137,9 @@ siguientes al del siniestro"; tras una transferencia, "no habrá lugar a éste e
 el año en que se efectúe el traspaso ni en el año siguiente", plazo que "se
 extenderá a cinco años" si el adquirente no tiene otro inmueble en el cantón y
 tramita un préstamo de vivienda, y que para los migrantes "se extenderá a diez
-años". Años completos desde el hecho (0 es el mismo año) durante los que no hay
-recargo. -/
+años". En el siniestro y en la transferencia, la entrada es el año del impuesto
+menos el año del hecho (0 es el mismo año). Con préstamo de vivienda o con
+migrantes, son los años completos desde la escritura. -/
 inductive CausaDeExcepcion where
   | siniestro
   | transferencia
@@ -153,7 +154,8 @@ def aniosSinRecargo : CausaDeExcepcion → Nat
   | .transferenciaAMigrante => 10
 
 /-- El siniestro cuenta desde el año siguiente: el año del siniestro y los cinco
-siguientes quedan libres (I-720). Las transferencias cuentan desde su año. -/
+siguientes quedan libres (I-720). Las transferencias cuentan desde su año.
+`aniosDesdeElHecho` se mide como dice `CausaDeExcepcion`. -/
 def exceptuadoDelRecargo (c : CausaDeExcepcion) (aniosDesdeElHecho : Nat) : Bool :=
   match c with
   | .siniestro => aniosDesdeElHecho ≤ 5

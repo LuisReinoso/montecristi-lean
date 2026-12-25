@@ -270,7 +270,7 @@ este tendrá derecho a una franja exenta de tres salarios unificados del trabaja
 respecto de cada sociedad que distribuya el dividendo, y dentro de un mismo periodo fiscal." -/
 def franjaExentaDividendos (salarioBasicoDelAnio : Nat) : Nat := 3 * salarioBasicoDelAnio
 
-/-- Impuesto sobre el dividendo de una sociedad en el año. Art. 39.2, numeral 2: la sociedad retiene "el
+/-- Impuesto sobre el dividendo de una sociedad en el año. Art. 39.2, numeral 2: la retención es "del
 100% del impuesto causado". -/
 def impuestoDividendo (p : PerceptorDividendo) (b q i : Bool) (salarioBasicoDelAnio monto : Nat) :
     Nat :=
@@ -350,14 +350,16 @@ def deduccionPerdidaEnLiquidacion (saldoUltimosCincoEjercicios : Nat) : Nat :=
 
 /-- Art. 11: "No se aceptará la deducción de pérdidas por enajenación" de activos o acciones
 "cuando la transacción tenga lugar entre partes relacionadas" o con el socio, su cónyuge o "sus
-parientes dentro del cuarto grado de consanguinidad o segundo de afinidad". -/
-def perdidaPorEnajenacionDeducible (partesRelacionadas : Bool)
+parientes dentro del cuarto grado de consanguinidad o segundo de afinidad". `socioOConyuge`: la otra
+parte es el socio, su cónyuge o el cónyuge del contribuyente. -/
+def perdidaPorEnajenacionDeducible (partesRelacionadas socioOConyuge : Bool)
     (gradoConsanguinidad gradoAfinidad : Option Nat) : Bool :=
-  !partesRelacionadas &&
+  !partesRelacionadas && !socioOConyuge &&
     (match gradoConsanguinidad with | some g => decide (4 < g) | none => true) &&
     (match gradoAfinidad with | some g => decide (2 < g) | none => true)
 
-example : perdidaPorEnajenacionDeducible false (some 4) none = false := by decide
-example : perdidaPorEnajenacionDeducible false (some 5) none = true := by decide
+example : perdidaPorEnajenacionDeducible false false (some 4) none = false := by decide
+example : perdidaPorEnajenacionDeducible false true none none = false := by decide
+example : perdidaPorEnajenacionDeducible false false (some 5) none = true := by decide
 
 end LeyesEcuador.RegimenTributario

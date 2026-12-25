@@ -43,8 +43,9 @@ def diasParaFallarApelacionHonorarios : Nat := 2
 /-- Art. 522: la apelación llega dentro de dos días. -/
 def apelacionHonorariosOportuna (dias : Nat) : Bool := decide (dias ≤ diasParaApelarHonorarios)
 
-/-- Art. 522: el plazo para apelar y el de fallar son iguales, así que el proceso
-vuelve a la primera instancia en cuatro días como máximo. -/
+/-- Art. 522: los dos términos, el de apelar y el de fallar, suman cuatro días. El de
+fallar corre desde que se recibe el proceso, así que el tiempo de enviarlo no está
+incluido. -/
 example : diasParaApelarHonorarios + diasParaFallarApelacionHonorarios = 4 := by decide
 
 /-! ## Art. 539: jurisdicción de las Direcciones Regionales -/

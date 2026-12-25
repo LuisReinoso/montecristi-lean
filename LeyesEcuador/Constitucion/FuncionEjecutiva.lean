@@ -162,11 +162,15 @@ example : puedeSerMinistro { ministroBase with afinidad := some 3 } = true := by
 
 /-- Art. 153: quienes "hayan ejercido la titularidad de los ministerios de Estado"
 y "una vez hayan cesado en su cargo y durante los siguientes dos años" no pueden
-formar parte del directorio de empresas con contratos con el Estado. -/
+formar parte del directorio de empresas con contratos con el Estado. El Art. 153
+incluye a "las servidoras y servidores públicos de nivel jerárquico superior
+definidos por la ley" y agrega "ni ser funcionarias o funcionarios de
+instituciones financieras internacionales acreedoras del país". -/
 def aniosRestriccionTrasCese : Nat := 2
 
-def restringidoTrasCese (ejercioMinisterio empresaConContratoEstado : Bool) (aniosDesdeCese : Nat) : Bool :=
-  ejercioMinisterio && empresaConContratoEstado && decide (aniosDesdeCese < aniosRestriccionTrasCese)
+def restringidoTrasCese (ministroONivelJerarquicoSuperior
+    empresaConContratoOAcreedorInternacional : Bool) (aniosDesdeCese : Nat) : Bool :=
+  ministroONivelJerarquicoSuperior && empresaConContratoOAcreedorInternacional && decide (aniosDesdeCese < aniosRestriccionTrasCese)
 
 /-- Pasados dos años desde el cese, la restricción termina. -/
 theorem restriccion_termina_a_los_dos_anios (aniosDesdeCese : Nat) (h : 2 ≤ aniosDesdeCese) :
@@ -175,8 +179,8 @@ theorem restriccion_termina_a_los_dos_anios (aniosDesdeCese : Nat) (h : 2 ≤ an
   simp only [Bool.true_and, decide_eq_false_iff_not]
   omega
 
-/-- Quien dejó el ministerio hace un año sigue restringido si la empresa tiene contrato con el
-Estado; quien nunca fue ministro no lo está (I-35). -/
+/-- Quien dejó el cargo hace un año sigue restringido si la empresa tiene contrato con el
+Estado; quien no ejerció ninguno de esos cargos no lo está (I-35). -/
 example : restringidoTrasCese true true 1 = true := by decide
 example : restringidoTrasCese false true 1 = false := by decide
 example : restringidoTrasCese true false 1 = false := by decide

@@ -35,11 +35,13 @@ def habeasEnPlazo (horasHastaAudiencia horasHastaResolucion : Nat) : Bool :=
 example : habeasEnPlazo 24 24 = true := by decide
 example : habeasEnPlazo 25 0 = false := by decide
 
-/-- Art. 89: "En caso de privación ilegítima o arbitraria, se dispondrá la libertad". Sin
-privación ilegítima no se ordena la libertad por este camino. -/
-def ordenaLibertad (ilegitimaOArbitraria : Bool) : Bool := ilegitimaOArbitraria
+/-- Art. 89: "En caso de privación ilegítima o arbitraria, se dispondrá la libertad". También:
+"En caso de verificarse cualquier forma de tortura, trato inhumano, cruel o degradante se
+dispondrá la libertad de la víctima". -/
+def ordenaLibertad (ilegitimaOArbitraria torturaOTratoInhumano : Bool) : Bool :=
+  ilegitimaOArbitraria || torturaOTratoInhumano
 
-theorem privacion_legitima_no_libera : ordenaLibertad false = false := rfl
+theorem privacion_legitima_sin_tortura_no_libera : ordenaLibertad false false = false := rfl
 
 /-- Art. 86, numeral 3: "Se presumirán ciertos los fundamentos alegados por la persona
 accionante cuando la entidad pública requerida no demuestre lo contrario o no suministre
@@ -135,12 +137,14 @@ theorem sin_grupo_sin_preferencia : tratamientoPreferenteEnCarcel false false fa
 
 /-- Art. 91: "El carácter reservado de la información deberá ser declarado con anterioridad a la
 petición, por autoridad competente y de acuerdo con la ley." -/
-def reservaOponible (declaradaAntesDeLaPeticion porAutoridadCompetente : Bool) : Bool :=
-  declaradaAntesDeLaPeticion && porAutoridadCompetente
+def reservaOponible (declaradaAntesDeLaPeticion porAutoridadCompetente deAcuerdoConLaLey : Bool) :
+    Bool :=
+  declaradaAntesDeLaPeticion && porAutoridadCompetente && deAcuerdoConLaLey
 
-theorem reserva_no_declarada_no_es_oponible (c : Bool) : reservaOponible false c = false := rfl
+theorem reserva_no_declarada_no_es_oponible (c l : Bool) : reservaOponible false c l = false := rfl
 
-example : reservaOponible true true = true := by decide
+example : reservaOponible true true true = true := by decide
+example : reservaOponible true true false = false := by decide
 
 /-! ## Art. 66: derechos de libertad -/
 
@@ -164,8 +168,9 @@ def prisionPorIncumplimiento : Obligacion → Bool
   | .pensionAlimenticia => true
   | _ => false
 
-/-- Las pensiones alimenticias son la única excepción en los tres artículos: prisión por deudas
-(Art. 66), embargo de la remuneración (Art. 328) y embargo de las prestaciones (Art. 371). -/
+/-- Las pensiones alimenticias son la única excepción a la prohibición de prisión por deudas
+(Art. 66, numeral 29, letra c). El Art. 328 también las exceptúa para embargar la remuneración; el
+Art. 371 exceptúa además las obligaciones con la institución aseguradora. -/
 theorem unica_excepcion_es_alimentos (o : Obligacion) :
     prisionPorIncumplimiento o = true ↔ o = .pensionAlimenticia := by
   cases o <;> simp [prisionPorIncumplimiento]
@@ -227,6 +232,8 @@ inductive DelitoExtradicion where
   | politicoOConexo
   | terrorismo
   | contraLaHumanidad
+  /-- Delito que un convenio internacional excluye de la excepción política. -/
+  | excluidoPorConvenio
   deriving Repr, DecidableEq
 
 /-- Art. 79: "La extradición se concederá por los jueces establecidos en la Ley, a solicitud de
@@ -243,7 +250,7 @@ def extradicionConcedible (d : DelitoExtradicion)
   d != .politicoOConexo && tipificadoEnEcuador && sinPenaDeMuerteNiInhumana
     && solicitudDeAutoridadCompetente
 
-/-- Un delito político nunca da lugar a extradición. -/
+/-- Un delito político o conexo que ningún convenio excluye no da lugar a extradición. -/
 theorem politico_no_se_extradita (t p s : Bool) :
     extradicionConcedible .politicoOConexo t p s = false := by
   simp [extradicionConcedible]
@@ -259,7 +266,7 @@ theorem sin_extradicion_hacia_pena_de_muerte (d : DelitoExtradicion) (t s : Bool
 
 /-! ## Art. 80: delitos imprescriptibles -/
 
-/-- Los delitos que enumera el Art. 80, y cualquier otro. -/
+/-- Los delitos que enumera el Art. 80, y `otro` para los que no nombra. -/
 inductive DelitoInternacional where
   | genocidio
   | lesaHumanidad
@@ -270,7 +277,8 @@ inductive DelitoInternacional where
   deriving Repr, DecidableEq
 
 /-- Art. 80: "Las acciones y penas por delitos de genocidio, lesa humanidad, crímenes de guerra,
-desaparición forzada de personas o crímenes de agresión a un Estado serán imprescriptibles." -/
+desaparición forzada de personas o crímenes de agresión a un Estado serán imprescriptibles." `false` dice solo que el Art. 80 no
+nombra el delito: los Arts. 46, numeral 4, y 233 declaran imprescriptibles otros. -/
 def imprescriptible : DelitoInternacional → Bool
   | .otro => false
   | _ => true
@@ -497,8 +505,8 @@ theorem derechos_humanos_levantan_la_reserva (r : Bool) :
 /-- Una reserva que cumple el Art. 91 (declarada antes de la petición y por autoridad
 competente) tampoco basta en ese caso: el Art. 18 no la exceptúa. -/
 theorem reserva_oponible_cede_ante_derechos_humanos :
-    reservaOponible true true = true
-      ∧ puedeNegarInformacion .entidadPublica (reservaOponible true true) true = false := by
+    reservaOponible true true true = true
+      ∧ puedeNegarInformacion .entidadPublica (reservaOponible true true true) true = false := by
   decide
 
 /-! ## Art. 41: asilo y refugio -/

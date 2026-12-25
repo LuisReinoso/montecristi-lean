@@ -89,9 +89,9 @@ def artesanoAutonomoPuedeEjercer (inscrito : Bool) : Bool := inscrito
 requisito del Art. 286: a diferencia del maestro, no necesita título ni
 taller. -/
 theorem autonomo_solo_necesita_la_inscripcion (edad : Nat) (t a : Bool) :
-    puedeSerMaestroDeTaller edad t a true = true → artesanoAutonomoPuedeEjercer true = true := by
-  intro _
-  rfl
+    artesanoAutonomoPuedeEjercer true = true ∧ puedeSerMaestroDeTaller edad false a true = false ∧
+      puedeSerMaestroDeTaller edad t false true = false := by
+  simp [artesanoAutonomoPuedeEjercer, puedeSerMaestroDeTaller]
 
 /-! ## Art. 294: contrato de trabajo -/
 
@@ -147,9 +147,14 @@ example : rebajaDelArtesanoPorRetardo (usd 100) 150 = usd 100 := by decide
 
 /-- Art. 296: "Si el artesano hubiere concluido la obra dentro del término
 convenido y el contratista no la retirare dentro de los ocho días siguientes a
-su vencimiento, se observará estas reglas". Pasados ocho días. -/
-def aplicanLasReglasDelArt296 (diasDespuesDelVencimiento : Nat) : Bool :=
-  decide (8 < diasDespuesDelVencimiento)
+su vencimiento, se observará estas reglas". Pasados ocho días,
+y solo si el artesano terminó a tiempo. -/
+def aplicanLasReglasDelArt296 (concluidaDentroDelTermino : Bool)
+    (diasDespuesDelVencimiento : Nat) : Bool :=
+  concluidaDentroDelTermino && decide (8 < diasDespuesDelVencimiento)
+
+example : aplicanLasReglasDelArt296 true 9 = true := by decide
+example : aplicanLasReglasDelArt296 false 9 = false := by decide
 
 /-- Quién suministró los materiales. -/
 inductive MaterialesDeLaObra where

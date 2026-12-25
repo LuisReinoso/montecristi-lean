@@ -63,33 +63,39 @@ inductive CausaTerminacion where
 
 /-- Arts. 184 y 185: la bonificación por desahucio se paga cuando la
 relación termina por desahucio (numeral 9) y "en los casos en que la relación
-laboral termine por acuerdo entre las partes" (numeral 2). -/
-def generaBonificacionDesahucio : CausaTerminacion → Bool
-  | .acuerdoDeLasPartes => true
-  | .desahucioDelTrabajador => true
+laboral termine por acuerdo entre las partes" (numeral 2). También cuando el
+trabajador se separa por una causa del Art. 173 (numeral 8; Art. 191, I-117) y al
+concluir la obra o servicio determinado del Art. 16.1 (numeral 3): "siendo
+procedente el pago de la bonificación por desahucio conforme lo establecido en el
+artículo 185". -/
+def generaBonificacionDesahucio (contratoDelArt161 : Bool) : CausaTerminacion → Bool
+  | .acuerdoDeLasPartes | .desahucioDelTrabajador | .voluntadDelTrabajador => true
+  | .conclusionDeLaObra => contratoDelArt161
   | _ => false
 
 /-- La bonificación del Art. 185 que corresponde según la causa. -/
-def bonificacionPorCausa (c : CausaTerminacion) (remuneracion : Centavos)
-    (diasServicio : Nat) : Centavos :=
-  if generaBonificacionDesahucio c then bonificacionDesahucio remuneracion diasServicio
+def bonificacionPorCausa (contratoDelArt161 : Bool) (c : CausaTerminacion)
+    (remuneracion : Centavos) (diasServicio : Nat) : Centavos :=
+  if generaBonificacionDesahucio contratoDelArt161 c then
+    bonificacionDesahucio remuneracion diasServicio
   else 0
 
-/-- Solo dos de las nueve causas dan la bonificación. -/
-theorem bonificacion_solo_acuerdo_o_desahucio (c : CausaTerminacion) :
-    generaBonificacionDesahucio c = true ↔
-      (c = .acuerdoDeLasPartes ∨ c = .desahucioDelTrabajador) := by
-  cases c <;> simp [generaBonificacionDesahucio]
+/-- Las causas que dan la bonificación. -/
+theorem bonificacion_segun_la_causa (o : Bool) (c : CausaTerminacion) :
+    generaBonificacionDesahucio o c = true ↔
+      (c = .acuerdoDeLasPartes ∨ c = .desahucioDelTrabajador ∨ c = .voluntadDelTrabajador
+        ∨ (o = true ∧ c = .conclusionDeLaObra)) := by
+  cases o <;> cases c <;> simp [generaBonificacionDesahucio]
 
-/-- Por una causa sin bonificación no se paga nada de este artículo. -/
+/-- Al concluir una obra que no es del Art. 16.1 no se paga nada de este artículo. -/
 theorem sin_bonificacion_si_no_hay_causa (r : Centavos) (d : Nat) :
-    bonificacionPorCausa .conclusionDeLaObra r d = 0 := by
+    bonificacionPorCausa false .conclusionDeLaObra r d = 0 := by
   simp [bonificacionPorCausa, generaBonificacionDesahucio]
 
 /-- Con el salario básico de 2026 (US$ 482), un acuerdo de terminación tras
 cuatro años da la misma bonificación que un desahucio. -/
-example : bonificacionPorCausa .acuerdoDeLasPartes (usd 482) (4 * 365) =
-    bonificacionPorCausa .desahucioDelTrabajador (usd 482) (4 * 365) := by decide
+example : bonificacionPorCausa false .acuerdoDeLasPartes (usd 482) (4 * 365) =
+    bonificacionPorCausa false .desahucioDelTrabajador (usd 482) (4 * 365) := by decide
 
 /-! ## Art. 170: terminación sin desahucio -/
 
@@ -348,10 +354,14 @@ example : indemnizacionPorNoRecibir (conservaElDerechoAlReintegro 30 false) (usd
 deberá comunicar este particular, por escrito, al empleador y a la
 inspección del trabajo respectiva, dentro de los tres primeros días de la
 enfermedad. Si no cumpliere esta obligación se presumirá que no existe la
-enfermedad." Se presume la enfermedad solo si se comunicó por escrito dentro
-de los tres primeros días. -/
-def enfermedadPresumida (comunicadaPorEscrito : Bool) (diaDeLaComunicacion : Nat) : Bool :=
-  comunicadaPorEscrito && decide (diaDeLaComunicacion ≤ 3)
+enfermedad." El aviso a tiempo solo evita esa presunción; la enfermedad se
+comprueba con un certificado médico (Art. 178). -/
+def sePresumeQueNoExisteLaEnfermedad (avisoAlEmpleador avisoALaInspeccion : Bool)
+    (diaDeLaComunicacion : Nat) : Bool :=
+  !(avisoAlEmpleador && avisoALaInspeccion && decide (diaDeLaComunicacion ≤ 3))
+
+example : sePresumeQueNoExisteLaEnfermedad true true 3 = false := by decide
+example : sePresumeQueNoExisteLaEnfermedad true false 3 = true := by decide
 
 /-! ## Art. 182: pasaje de regreso -/
 

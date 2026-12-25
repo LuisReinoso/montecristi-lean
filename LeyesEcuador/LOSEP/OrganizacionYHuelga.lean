@@ -32,6 +32,7 @@ inductive Condicion where
   | autoridadNominadora
   | periodoFijo
   | libreNombramiento
+  | nombramientoProvisional
   | cuerpoColegiado
   | contratoOcasional
   deriving Repr, DecidableEq
@@ -42,9 +43,10 @@ elección popular, autoridades nominadoras de las instituciones del Estado,
 servidoras y servidores públicos que ejerzan funciones con nombramiento a
 período fijo por mandato legal, servidoras y servidores públicos de libre
 nombramiento y remoción, miembros de cuerpos colegiados y servidoras y
-servidores bajo contrato de servicios ocasionales." -/
+servidores bajo contrato de servicios ocasionales." El nombramiento provisional no está
+en la lista. -/
 def puedeOrganizarse : Condicion → Bool
-  | .carrera => true
+  | .carrera | .nombramientoProvisional => true
   | _ => false
 
 /-- `innumerado-tras-49-5` Los servidores estarán representados "por un comité cuyas afiliadas y
@@ -224,10 +226,12 @@ structure HechosDeLaHuelga where
 colectivas de trabajo distintas a las establecidas en este Capítulo. También
 será ilegal la huelga cuando, en cualquier etapa de la misma, se paralice el
 servicio público". "Es ilegal la huelga en la que no se presten los servicios
-mínimos" o en que se causen lesiones o daños. -/
+mínimos" o en que se causen lesiones o daños.
+`innumerado-tras-49-17` El derecho de huelga es de los servidores de las instituciones "en las que
+no se encuentre prohibida la paralización de los servicios públicos". -/
 def huelgaIlegal (h : HechosDeLaHuelga) : Bool :=
   !(h.causal.map causalValida).getD false || h.paralizoElServicio ||
-    h.sinServiciosMinimos || h.danos
+    h.sinServiciosMinimos || h.danos || paralizacionProhibida h.servicio
 
 /-- `innumerado-tras-49-23` En los casos de huelga ilegal "las y los servidores públicos
 huelguistas no percibirán sus remuneraciones por los días no laborados".
@@ -238,6 +242,10 @@ def pagoPorDiasDeHuelga (h : HechosDeLaHuelga) (remuneracionDeEsosDias : Centavo
 /-- Paralizar un servicio de salud hace ilegal la huelga, aunque tenga causal
 válida. -/
 example : huelgaIlegal ⟨some (.faltaDePago 4), .salud, true, false, false⟩ = true := by decide
+
+/-- En salud no hay huelga legal, aunque el servicio no se paralice. -/
+example : huelgaIlegal ⟨some (.faltaDePago 4), .salud, false, false, false⟩ = true ∧
+    huelgaIlegal ⟨some (.faltaDePago 4), .otro, false, false, false⟩ = false := by decide
 
 /-- Sin causal, toda suspensión colectiva es ilegal. -/
 theorem sin_causal_ilegal (s : Servicio) (p m d : Bool) :

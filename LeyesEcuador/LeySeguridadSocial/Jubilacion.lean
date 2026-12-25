@@ -230,8 +230,8 @@ theorem base_le_veinte_mejores_mas_cinco (d v : Centavos) :
   simp only [baseDeCalculo, Centavos]
   omega
 
-/-- Quien ganó más en los últimos diez años que en sus veinte mejores (lo que
-solo pasa si su carrera fue corta) tiene la base topada. -/
+/-- Quien ganó más en los últimos diez años que en sus veinte mejores (por
+ejemplo, veinte años con US$ 800 y los diez últimos con US$ 1.200) tiene la base topada. -/
 example : baseDeCalculo (usd 1200) (usd 1000) = usd 1050 := by decide
 example : baseDeCalculo (usd 800) (usd 1000) = usd 1000 := by decide
 
@@ -361,8 +361,10 @@ theorem montepio_mismo_minimo (i : Nat) :
   simp only [tasaMontepioTotal, causaMontepio, Bool.false_or]
   split <;> simp_all
 
-/-- La renta total de los deudos supera la pensión de invalidez del causante. -/
-theorem montepio_mayor_que_invalidez : tasaInvalidez < 650 := by decide
+/-- La tasa del montepío de un afiliado activo (65 %) es mayor que la de invalidez
+(50 %). Si el causante ya cobraba una pensión o subsidio, la base es otra. Art. 203: "la
+cuantía de la última pensión o subsidio percibidos por el causante". -/
+theorem tasa_de_montepio_mayor_que_la_de_invalidez : tasaInvalidez < 650 := by decide
 
 /-! ## Art. 229: régimen de transición -/
 

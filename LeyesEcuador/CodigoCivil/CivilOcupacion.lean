@@ -102,9 +102,11 @@ def franjaDelPescador (enElMar : Bool) : Nat := if enElMar then 800 else 0
 /-- Art. 633: el cazador hace suyo el animal "desde que lo ha herido gravemente, de manera que ya no
 le sea fácil escapar, y mientras persiste en perseguirlo, o desde que el animal ha caído en sus
 trampas o redes, con tal que las haya armado o tendido en paraje donde le sea lícito cazar o
-pescar." -/
-def haceSuyoElAnimal (heridoGravemente persiste cayoEnTrampa trampaEnLugarLicito : Bool) : Bool :=
-  (heridoGravemente && persiste) || (cayoEnTrampa && trampaEnLugarLicito)
+pescar." Pero "Si el animal herido entra en tierras ajenas, donde no es lícito cazar sin permiso
+del dueño, podrá éste hacerlo suyo." -/
+def haceSuyoElAnimal (heridoGravemente persiste entroEnTierraVedadaYElDuenioLoTomo cayoEnTrampa
+    trampaEnLugarLicito : Bool) : Bool :=
+  (heridoGravemente && persiste && !entroEnTierraVedadaYElDuenioLoTomo) || (cayoEnTrampa && trampaEnLugarLicito)
 
 /-- Art. 634: si otro persigue al animal que ya persigue un cazador "sin su consentimiento, y se
 apoderare del animal, podrá el otro reclamarlo como suyo." -/

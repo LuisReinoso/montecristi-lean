@@ -125,13 +125,18 @@ theorem protegido_por_el_iess_no_paga_el_empleador (c : CircunstanciasDelAcciden
 /-- Art. 354, numeral 3: exime "respecto de los derechohabientes de la víctima
 que hayan provocado voluntariamente el accidente u ocasionándolo por su culpa
 grave, únicamente en lo que a esto se refiere". El derechohabiente que lo
-provocó pierde su parte; los demás conservan la suya. -/
-def parteDelDerechohabiente (parte : Centavos) (provocoElAccidente : Bool) : Centavos :=
-  if provocoElAccidente then 0 else parte
+provocó pierde su parte; los demás conservan la suya. "La prueba de las excepciones
+señaladas en este artículo corresponde al empleador" (I-180). -/
+def parteDelDerechohabiente (parte : Centavos) (provocoElAccidente probadoPorElEmpleador : Bool) :
+    Centavos :=
+  if provocoElAccidente && probadoPorElEmpleador then 0 else parte
 
-theorem quien_provoco_pierde_su_parte (p : Centavos) : parteDelDerechohabiente p true = 0 := rfl
+theorem quien_provoco_pierde_su_parte (p : Centavos) : parteDelDerechohabiente p true true = 0 := rfl
 
-theorem los_demas_conservan_su_parte (p : Centavos) : parteDelDerechohabiente p false = p := rfl
+theorem sin_prueba_conserva_su_parte (p : Centavos) : parteDelDerechohabiente p true false = p := rfl
+
+theorem los_demas_conservan_su_parte (p : Centavos) (b : Bool) :
+    parteDelDerechohabiente p false b = p := rfl
 
 /-! ## Art. 356: seguro facultativo -/
 
@@ -164,9 +169,14 @@ theorem seguro_sin_efecto_no_libera (c s : Centavos) : saldoDelEmpleador c s fal
 
 /-- Art. 357: "La indemnización que se reciba de terceros libera al empleador
 de su responsabilidad en la parte que el tercero causante del accidente sea
-obligado a pagar." Lo que queda a cargo del empleador. -/
-def saldoTrasElTercero (indemnizacion obligacionDelTercero : Centavos) : Centavos :=
-  indemnizacion - obligacionDelTercero
+obligado a pagar." Lo que queda a cargo del empleador: solo descuenta lo que se
+recibió del tercero, hasta lo que este estaba obligado a pagar. -/
+def saldoTrasElTercero (indemnizacion obligacionDelTercero recibido : Centavos) : Centavos :=
+  indemnizacion - min recibido obligacionDelTercero
+
+/-- Si el tercero no ha pagado nada, el empleador debe todo. -/
+example : saldoTrasElTercero (usd 10000) (usd 10000) 0 = usd 10000 ∧
+    saldoTrasElTercero (usd 10000) (usd 10000) (usd 4000) = usd 6000 := by decide
 
 /-- Art. 357: "La acción contra terceros puede ser ejercida por el empleador a
 su costa y a nombre de la víctima o al de los que tienen derecho a la

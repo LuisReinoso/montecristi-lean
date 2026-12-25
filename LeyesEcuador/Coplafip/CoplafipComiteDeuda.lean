@@ -30,6 +30,8 @@ theorem comite_de_tres : integrantesDelComite.length = 3 := rfl
 inductive QuienAutoriza where
   | comiteDeDeuda
   | juntaDePoliticaFinancieraYMonetaria
+  /-- Bajo el monto que fija el propio Comité no hace falta autorización. -/
+  | nadieBajoElMontoExento
   deriving Repr, DecidableEq
 
 /-- Art. 139: el Comité "autorizará mediante resolución, la contratación o novación de operaciones de
@@ -39,15 +41,19 @@ Comité de Deuda y Financiamiento podrá resolver en forma definitiva sobre el e
 correspondiente".
 Art. 139: "Se exceptúan las líneas contingentes contratadas por el Banco Central del Ecuador por
 cuenta propia, para atender necesidades de liquidez, las cuales serán reguladas y autorizadas por
-la Junta de Política y Regulación Financiera y Monetaria." -/
-def quienAutorizaLaDeuda (lineaContingenteDelBancoCentral : Bool) : QuienAutoriza :=
+la Junta de Política y Regulación Financiera y Monetaria."
+Art. 140, numeral 6: al Comité le toca "Establecer el monto máximo de contratación de deuda pública,
+por tipo, que no requiere autorización del comité, en casos no contemplados en este Código." -/
+def quienAutorizaLaDeuda (lineaContingenteDelBancoCentral bajoElMontoDelArt140 : Bool) :
+    QuienAutoriza :=
   if lineaContingenteDelBancoCentral then .juntaDePoliticaFinancieraYMonetaria
+  else if bajoElMontoDelArt140 then .nadieBajoElMontoExento
   else .comiteDeDeuda
 
 /-- El comité del Art. 289 de la Constitución es el que autoriza toda deuda que no sea la línea
-del Banco Central: sin su autorización no se contrata. -/
+del Banco Central ni quede bajo el monto exento del Art. 140: sin su autorización no se contrata. -/
 theorem sin_comite_no_hay_deuda (planificada : Bool) :
-    quienAutorizaLaDeuda false = .comiteDeDeuda ∧ deudaContratable planificada false = false := by
+    quienAutorizaLaDeuda false false = .comiteDeDeuda ∧ deudaContratable planificada false = false := by
   cases planificada <;> decide
 
 /-- Art. 140, numeral 2: del deber de aprobar los términos financieros "Se excluyen los contratos de

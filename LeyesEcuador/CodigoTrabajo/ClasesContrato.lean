@@ -165,14 +165,20 @@ pactado (I-67). -/
 def incrementoHora (valorHoraSalarioBasico : Centavos) : Centavos :=
   porcentaje 35 valorHoraSalarioBasico
 
-/-- Valor hora de un contrato eventual u ocasional. -/
-def valorHoraEventual (pactadoPorHora valorHoraSalarioBasico : Centavos) : Centavos :=
-  pactadoPorHora + incrementoHora valorHoraSalarioBasico
+/-- Valor hora de un contrato eventual u ocasional. Art. 152.1: los contratos eventuales para
+reemplazar a quien usa la licencia sin remuneración "estarán exentos del pago del 35% previsto en
+el segundo inciso del artículo 17 del Código del Trabajo". -/
+def valorHoraEventual (pactadoPorHora valorHoraSalarioBasico : Centavos)
+    (reemplazaLicenciaDelArt152_1 : Bool) : Centavos :=
+  if reemplazaLicenciaDelArt152_1 then pactadoPorHora
+  else pactadoPorHora + incrementoHora valorHoraSalarioBasico
+
+example : valorHoraEventual (usd 3) (usd 3) true = usd 3 := by decide
+example : valorHoraEventual (usd 3) (usd 3) false = 405 := by decide
 
 /-- El incremento nunca baja la remuneración pactada. -/
-theorem eventual_no_baja (p b : Centavos) : p ≤ valorHoraEventual p b := by
-  simp only [valorHoraEventual, Centavos]
-  omega
+theorem eventual_no_baja (p b : Centavos) (r : Bool) : p ≤ valorHoraEventual p b r := by
+  cases r <;> simp [valorHoraEventual, Centavos]
 
 /-- Un contrato eventual por reemplazo debe precisar: "las exigencias
 circunstanciales que motivan la contratación, el nombre o nombres de los

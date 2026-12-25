@@ -6,11 +6,11 @@ Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/).
 Página del proyecto: <https://danielstats.io/montecristi/>. La Constitución se redactó en
 Montecristi y es la base de todo el ordenamiento; por eso el proyecto empieza por ella y lleva su nombre.
 
-Esta primera versión cubre artículos de la Constitución de 2008 y del Código
-del Trabajo.
+Cubre la Constitución de 2008, el Código del Trabajo y otras quince leyes; el avance de
+cada una está en `data/cobertura-<norma>.csv`.
 
 *English summary: a Lean 4 formalization of Ecuadorian law, starting with the
-2008 Constitution and the Labour Code. Each article becomes a definition that
+2008 Constitution, the Labour Code and fifteen other laws. Each article becomes a definition that
 computes what the law says, plus theorems that Lean checks: bounds,
 monotonicity, and conformity of the Labour Code with the Constitution.*
 
@@ -44,8 +44,9 @@ de Lean fijada en `lean-toolchain` (4.36.0). El proyecto no depende de Mathlib.
 lake build
 ```
 
-Si la compilación termina sin errores, todas las pruebas y todos los ejemplos
-son correctos.
+Si la compilación termina sin errores ni avisos de `sorry`, todas las pruebas y todos
+los ejemplos son correctos. La integración continua rechaza `sorry`, `axiom` y
+`native_decide`.
 
 ## Página web
 
@@ -57,7 +58,7 @@ verificación de citas, las tablas de `data/remisiones/` y `data/fallas/`,
 (no se guarda en git). El flujo `.github/workflows/pages.yml` la genera y la
 publica en GitHub Pages en cada push a `main`.
 
-En la pestaña de la Constitución o del Código del Trabajo se puede elegir
+En la pestaña de cada norma con ledger se puede elegir
 un artículo por la lista o el mapa. La ficha distingue los derogados y
 enlaza cada módulo por separado. Si el informe agrupa artículos con punto
 o innumerados, solo se muestra el total de citas de esa norma.
@@ -93,6 +94,7 @@ LeyesEcuador/
 │   ├── Educacion.lean              Arts. 28, 345, 348, 352 a 356
 │   ├── Salud.lean                  Arts. 362, 364 a 366
 │   ├── Cultura.lean                Arts. 378, 379
+│   ├── Planificacion.lean          Art. 279
 │   ├── SeguridadSocial.lean        Arts. 369 a 374
 │   ├── Ambiente.lean               Arts. 318, 396 a 398, 401, 405, 407, 408, 411
 │   ├── Garantias.lean              Arts. 11, 18, 41, 42, 51, 66, 76, 79, 80, 84, 86 a 94, 99
@@ -128,35 +130,7 @@ LeyesEcuador/
 ├── RegimenTributario/              LRTI: 11 módulos
 ├── Acuerdos/
 │   └── SalarioBasico.lean          salario básico 2024-2026
-└── CodigoTrabajo/
-    ├── Principios.lean             Arts. 4, 7
-    ├── Contratos.lean              Art. 15
-    ├── ClasesContrato.lean         Arts. 12, 14, 16.1, 17, 19, 20, 21, 40 y el innumerado del teletrabajo
-    ├── ContratoGrupo.lean          Arts. 31, 32, 34
-    ├── TrabajoJuvenil.lean         Arts. 34.1 a 34.4
-    ├── Capacidad.lean              Arts. 23, 35 a 39, 41
-    ├── ObligacionesEmpleador.lean  Arts. 42 (numerales 4, 5, 6, 9, 19, 24, 25, 27, 30, 31, 33), 42.2 a 42.4, 43
-    ├── Prohibiciones.lean          Arts. 44, 46.1
-    ├── Jornada.lean                Arts. 47, 55
-    ├── Descansos.lean              Arts. 50 a 54, 62, 65 a 68, 93
-    ├── JornadaEspecial.lean        Arts. 47.1, 47.2, 48, 49, 56 a 60
-    ├── Menores.lean                Arts. 134, 136
-    ├── Vacaciones.lean             Art. 69
-    ├── VacacionesPago.lean         Arts. 71 a 76
-    ├── Salarios.lean               Arts. 79, 82 a 85, 89 a 92, 94, 95
-    ├── PoliticaSalarial.lean       Arts. 81, 118, 122, 123, 127, 128, 130 a 133.1
-    ├── Remuneraciones.lean         Arts. 97, 111, 113
-    ├── Utilidades.lean             Arts. 98 a 109 (sin 103)
-    ├── Decimos.lean                Arts. 111 a 115
-    ├── Terminacion.lean            Arts. 185, 188
-    ├── ProteccionMenores.lean      Arts. 134, 135, 137 a 139, 141, 142, 144, 147, 149, 150, 156 e innumerados
-    ├── Maternidad.lean             Arts. 152, 152.1, 152.2, 153 a 155 e innumerado tras 152.4
-    ├── Aprendices.lean             Arts. 157, 159, 164, 165, 168
-    ├── DespidoIneficaz.lean        Arts. 187, 195.1 a 195.3
-    ├── CausasTerminacion.lean      Arts. 169 a 177, 179, 182, 191
-    ├── Indemnizaciones.lean        Arts. 184, 185, 188, 190, 192 a 195
-    ├── FondoReserva.lean           Arts. 196 a 200
-    └── Remisiones.lean             estructura de 2005 y chequeos (generado)
+└── CodigoTrabajo/                  Código del Trabajo: 51 módulos
 scripts/
 ├── descargar_registro_oficial.py   baja las ediciones de data/ediciones.csv
 ├── extraer_texto.py                PDF a texto, columna por columna
@@ -198,9 +172,9 @@ python scripts/reconstruir_constitucion.py
 
 ## Cobertura
 
-| Norma | Formalizado | Citado sin regla |
+| Norma | Formalizado | Sin regla |
 |-------|-------------|------------------|
-| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 77.1 (flagrancia), 77.9, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 121 a 124 (directiva, sesiones, bancadas), 126 (reglamento), 128 (fuero), 129 (mayorías), 130 (mayoría y plazo), 131 (juicio político), 133 (leyes orgánicas), 134 a 136 (iniciativa y requisitos), 137 (plazo de objeción), 138, 139 (dictamen), 140, 142, 143 (incisos 2 y 3), 144, 145, 146, 148 (plazo), 149, 150, 151 a 153 (ministros), 157 (consejos de igualdad), 107 (gastos electorales), 109, 110, 112, 113, 117 (partidos, candidaturas y reforma electoral), 180, 181, 184, 185 (Consejo de la Judicatura y Corte Nacional), 186, 187, 189 (jueces), 188 (militares y policías), 205 (Transparencia), 207, 208, 209, 210 (Consejo de Participación), 174, 192, 203 (justicia), 216 (Defensoría del Pueblo), 236, 237 (Procuraduría), 36 (adultos mayores), 63, 64 (derechos políticos), 68 (adopción), 86, 89 (garantías jurisdiccionales), 225, 230 a 232 (sector público y servicio público), 296 (informes semestrales), 316 (empresas mixtas), 356 (gratuidad), 243, 244, 245, 247, 249, 251 a 256, 269 (territorio), 160 y 162 (Fuerzas Armadas), 165 (derechos suspendibles), 218, 220, 222, 224 (CNE y TCE), 164 (causales), 166 (notificación y plazos), 179 (integración y período), 182 (integración y períodos), 183, 196 (requisitos y período), 200 (requisitos y período), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 419 (tratados), 424, 425, 432 (inciso 1), 433, 434 (comisión), 436 (numerales 8 y 10), 438 (dictámenes), 441, 442 (iniciativa y referéndum), 444, 42, 51, 76, 91 (garantías), 92 (solicitud previa en el hábeas data), 127 (asambleístas), 147, 154 (atribuciones del Ejecutivo), 202 (justicia), 206, 212, 213 (control social), 219, 221 (CNE y TCE), 233 (servicio público), 235, 428, 431, 435, 437 (organismos y Corte Constitucional), 238, 257, 258, 273 (territorio), 261 a 264, 267 (competencias), 287, 288, 291 a 293, 299, 300, 303, 305, 307 a 309, 311, 312 (finanzas públicas y sistema financiero), 313, 315 (sectores estratégicos y empresas públicas), 369 a 374 (seguridad social), 418 (jerarquía), 318, 396 a 398, 401, 405, 407, 408, 411 (agua y ambiente), 66, 79, 80, 84, 88, 90, 93, 94 (derechos y garantías), 35, 47, 330 (atención prioritaria y discapacidad), 37, 38 (adultos mayores), 28, 345, 348, 352 a 355 (educación), 362, 365, 366 (salud), 61, 65 (derechos políticos), 101 (silla vacía), 108, 115 (organizaciones políticas y campaña), 132 (materias de ley), 171, 172, 176, 190, 193, 195, 215 (justicia), 226, 228 (servicio público), 240, 246, 389, 390 (territorio y gestión de riesgos), 280, 289, 294, 297, 339 (planificación e inversión), 327 (trabajo), 378, 379 (cultura), 417, 420, 422, 426 (tratados y aplicación directa), 429, 440 (Corte Constitucional), 11, 49, 57, 67, 100, 125, 266, 274, 279, 323, 376 (artículos que remiten a la ley o a un criterio de juicio), 5, 159, 161 (bases militares, órdenes y servicio cívico-militar), 18, 41, 87, 99 (información, asilo, medidas cautelares y acción ciudadana), 53, 54, 229 (servicios y servidores públicos), 168 (numerales 3 a 5), 223 (publicidad electoral), 322, 402 (conocimientos colectivos), 364 (adicciones) | 33 |
+| Constitución | 6 (inciso 3), 7, 8, 46.2, 62, 77.1 (flagrancia), 77.9, 103, 104 (incisos 3 y 5), 105, 106 (plazos y mayorías), 114 (inciso 1), 118 (numerales 1 y 2), 119, 120.1 (fecha de posesión), 121 a 124 (directiva, sesiones, bancadas), 126 (reglamento), 128 (fuero), 129 (mayorías), 130 (mayoría y plazo), 131 (juicio político), 133 (leyes orgánicas), 134 a 136 (iniciativa y requisitos), 137 (plazo de objeción), 138, 139 (dictamen), 140, 142, 143 (incisos 2 y 3), 144, 145, 146, 148 (plazo), 149, 150, 151 a 153 (ministros), 157 (consejos de igualdad), 107 (gastos electorales), 109, 110, 112, 113, 117 (partidos, candidaturas y reforma electoral), 180, 181, 184, 185 (Consejo de la Judicatura y Corte Nacional), 186, 187, 189 (jueces), 188 (militares y policías), 205 (Transparencia), 207, 208, 209, 210 (Consejo de Participación), 174, 192, 203 (justicia), 216 (Defensoría del Pueblo), 236, 237 (Procuraduría), 36 (adultos mayores), 63, 64 (derechos políticos), 68 (adopción), 86, 89 (garantías jurisdiccionales), 225, 230 a 232 (sector público y servicio público), 296 (informes semestrales), 316 (empresas mixtas), 356 (gratuidad), 243, 244, 245, 247, 249, 251 a 256, 269 (territorio), 160 y 162 (Fuerzas Armadas), 165 (derechos suspendibles), 218, 220, 222, 224 (CNE y TCE), 164 (causales), 166 (notificación y plazos), 179 (integración y período), 182 (integración y períodos), 183, 196 (requisitos y período), 200 (requisitos y período), 271, 286, 290 (numerales 1 y 3), 295, 298, 301, 326.2, 326.3, 328 (inembargabilidad, utilidades), 419 (tratados), 424, 425, 432 (inciso 1), 433, 434 (comisión), 436 (numerales 8 y 10), 438 (dictámenes), 441, 442 (iniciativa y referéndum), 444, 42, 51, 76, 91 (garantías), 92 (solicitud previa en el hábeas data), 127 (asambleístas), 147, 154 (atribuciones del Ejecutivo), 202 (justicia), 206, 212, 213 (control social), 219, 221 (CNE y TCE), 233 (servicio público), 235, 428, 431, 435, 437 (organismos y Corte Constitucional), 238, 257, 258, 273 (territorio), 261 a 264, 267 (competencias), 287, 288, 291 a 293, 299, 300, 303, 305, 307 a 309, 311, 312 (finanzas públicas y sistema financiero), 313, 315 (sectores estratégicos y empresas públicas), 369 a 374 (seguridad social), 418 (jerarquía), 318, 396 a 398, 401, 405, 407, 408, 411 (agua y ambiente), 66, 79, 80, 84, 88, 90, 93, 94 (derechos y garantías), 35, 47, 330 (atención prioritaria y discapacidad), 37, 38 (adultos mayores), 28, 345, 348, 352 a 355 (educación), 362, 365, 366 (salud), 61, 65 (derechos políticos), 101 (silla vacía), 108, 115 (organizaciones políticas y campaña), 132 (materias de ley), 171, 172, 176, 190, 193, 195, 215 (justicia), 226, 228 (servicio público), 240, 246, 389, 390 (territorio y gestión de riesgos), 280, 289, 294, 297, 339 (planificación e inversión), 327, 332 (trabajo), 378, 379 (cultura), 417, 420, 422, 426 (tratados y aplicación directa), 429, 440 (Corte Constitucional), 11, 49, 57, 67, 100, 125, 266, 274, 279, 323, 376 (artículos que remiten a la ley o a un criterio de juicio), 5, 159, 161 (bases militares, órdenes y servicio cívico-militar), 18, 41, 87, 99 (información, asilo, medidas cautelares y acción ciudadana), 53, 54, 229 (servicios y servidores públicos), 168 (numerales 3 a 5), 223 (publicidad electoral), 322, 402 (conocimientos colectivos), 364 (adicciones) | 174 |
 | Código del Trabajo | 347 artículos de los Títulos I a VII (contrato, jornada, remuneraciones, menores, terminación, fondo de reserva, jubilación patronal, contrato colectivo, trabajos especiales, riesgos del trabajo, sindicatos, conflictos colectivos, huelga, autoridades, sanciones y prescripción); la lista completa está en `data/cobertura-codigo-trabajo.csv` | 269 |
 
 El estado de cada artículo de la Constitución (1 a 444) está en
@@ -221,24 +195,24 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 
 | Norma | Artículos | Formalizado | Sin regla | Derogado | Pendiente | Citas |
 |-------|----------:|------------:|----------:|---------:|----------:|------:|
-| Código Civil | 2.425 | 818 | 1.566 | 41 | 0 | 1.299 |
-| COGEP | 443 | 143 | 300 | 0 | 0 | 256 |
-| COIP | 821 | 603 | 208 | 10 | 0 | 1.253 |
-| Código Monetario | 578 | 292 | 256 | 30 | 0 | 640 |
-| COPLAFIP | 234 | 133 | 96 | 5 | 0 | 308 |
-| COOTAD | 649 | 196 | 360 | 93 | 0 | 380 |
-| Código Tributario | 414 | 150 | 150 | 114 | 0 | 231 |
-| Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 342 |
-| Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 105 |
-| LOGJCC | 202 | 95 | 107 | 0 | 0 | 194 |
-| Personas con Discapacidad | 144 | 44 | 100 | 0 | 0 | 101 |
-| LOSEP | 173 | 89 | 83 | 1 | 0 | 220 |
-| Ley de Compañías | 723 | 376 | 324 | 23 | 0 | 672 |
-| LRTI | 229 | 95 | 107 | 27 | 0 | 268 |
-| Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 244 |
+| Código Civil | 2.428 | 820 | 1.567 | 41 | 0 | 1.318 |
+| COGEP | 443 | 143 | 300 | 0 | 0 | 260 |
+| COIP | 821 | 603 | 208 | 10 | 0 | 1.259 |
+| Código Monetario | 578 | 292 | 256 | 30 | 0 | 646 |
+| COPLAFIP | 234 | 133 | 96 | 5 | 0 | 310 |
+| COOTAD | 649 | 196 | 360 | 93 | 0 | 388 |
+| Código Tributario | 415 | 150 | 151 | 114 | 0 | 236 |
+| Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 345 |
+| Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 106 |
+| LOGJCC | 202 | 95 | 107 | 0 | 0 | 197 |
+| Personas con Discapacidad | 144 | 44 | 100 | 0 | 0 | 104 |
+| LOSEP | 173 | 90 | 82 | 1 | 0 | 222 |
+| Ley de Compañías | 723 | 376 | 324 | 23 | 0 | 680 |
+| LRTI | 229 | 95 | 107 | 27 | 0 | 271 |
+| Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 247 |
 
-Suman 7.915 artículos: 3.390 formalizados, 4.110 sin regla, 415 derogados y 0
-pendientes, con 6.513 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 7.919 artículos: 3.393 formalizados, 4.111 sin regla, 415 derogados y 0
+pendientes, con 6.589 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 

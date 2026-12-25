@@ -18,9 +18,9 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 7.795 citas: 502 de la Constitución, 780 del Código
-del Trabajo y 6.513 de las otras 15 leyes (el detalle por ley está en la
-cobertura del README). Los controles de ambas normas
+El informe contiene 7.891 citas: 509 de la Constitución, 793 del Código
+del Trabajo y 6.589 de las otras 15 leyes (el detalle por ley está en la
+cobertura del README). Los controles de cobertura de las 17 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
 usa el CSV del repositorio y textos ficticios. Para verificar el texto
@@ -42,9 +42,32 @@ apoyan en una transcripción revisada contra la imagen, no en un consolidado (ve
 `docs/fuentes.md`).
 
 El 24 de diciembre de 2026 se volvieron a bajar los consolidados de las 17 normas y se
-compararon todas las citas: 7.795 de 7.795 en el texto vigente y en su artículo. La columna
+compararon todas las citas; el 25, tras la revisión del código, se repitió la comparación:
+7.891 de 7.891 en el texto vigente y en su artículo. La columna
 `en_original` del Código del Trabajo, el COIP y el COGEP viene de la corrida anterior, porque
 su texto original no estaba en ese entorno.
+
+Desde el 25 de diciembre la comparación es por palabras enteras ("embargable" ya no pasa por
+"inembargable") y no cuenta como ley las sentencias que Lexis copia tras cada artículo. Para los
+Arts. 79 y 86 de la Constitución, `data/reformas/constitucion-2008.txt` quita el texto anterior a
+2024, que Lexis conserva como cuerpo del artículo. El script avisa si un artículo del texto vigente
+no tiene fila en su ledger.
+
+Queda un caso abierto: en los Arts. 73 y 118 de la LRTI la copia trae el texto sustituido en 2011 y
+el anterior, por la Sentencia 58-11-IN/22, y no se ha comprobado cuál rige. Ningún módulo los cita.
+
+## Revisión del código
+
+El 24 y el 25 de diciembre de 2026, 20 agentes leyeron los módulos, los scripts y la página contra
+los textos legales, y otros 5 intentaron refutar cada hallazgo. De 228 hallazgos quedaron 221
+confirmados, 6 dudosos y uno refutado. Los 221 están corregidos, salvo el caso
+abierto de la LRTI que se cuenta arriba. Donde la corrección dependía de una
+lectura del texto, la lectura quedó anotada como abierta en `docs/interpretaciones.md`. Los dudosos
+no cambiaron el código: CRE 114 (reelección tras las elecciones de los Arts. 130 y 148), CT 378
+(numeral 5), COIP 685 y 720 (Fuerzas Armadas en las cárceles), COOTAD 526.1 (actualización que baja
+el valor), COOTAD 16 y 78 (silencio en la segunda revisión) y LODC 85 (peritaje en el exterior).
+
+## Citas y reformas
 
 Las citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
@@ -68,8 +91,8 @@ de la reforma:
 ## Prueba de mutación del verificador
 
 `scripts/mutar_citas.py` toma las citas de los módulos constitucionales que
-aparecen en el texto vigente. Quita una palabra, invierte dos, inserta «no»
-o cambia un número cuando hay uno en el diccionario. Busca el texto alterado
+aparecen en el texto vigente. Quita una palabra, invierte dos, inserta «no»,
+corta el principio de una palabra o cambia un número cuando hay uno en el diccionario. Busca el texto alterado
 en toda la Constitución.
 
 Para cambiar la atribución parte del primer artículo citado que contiene la
@@ -77,8 +100,8 @@ frase. Elige el siguiente artículo existente que el comentario no nombra y
 vuelve al primero al llegar al final. Si no hay otro, omite esa prueba. El
 destino puede contener la misma frase. En ese caso la mutación sobrevive.
 
-Al 24-XII-2026, el [informe](../data/mutacion-citas.csv)
-registra 499 citas y 2.111 mutaciones. Se detectan 2.109 y sobreviven dos.
+Al 25-XII-2026, el [informe](../data/mutacion-citas.csv)
+registra 506 citas y 2.646 mutaciones. Se detectan 2.644 y sobreviven dos.
 
 - Una frase del Art. 35 también aparece en el Art. 36.
 - Al cambiar «tercera» por «cuarta» en una cita del Art. 129 se obtiene una

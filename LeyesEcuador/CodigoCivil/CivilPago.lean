@@ -109,9 +109,10 @@ example : interesesDeMora (usd 10000) (usd 500) 800 900 1 = usd 900 := by decide
 
 /-- Art. 1586: "En los pagos periódicos la carta de pago de tres períodos
 determinados y consecutivos, hará presumir los pagos de los anteriores
-períodos". -/
-def presumePagosAnteriores (periodosConsecutivosConCartaDePago : Nat) : Bool :=
-  decide (3 ≤ periodosConsecutivosConCartaDePago)
+períodos, siempre que hayan debido efectuarse entre los mismos acreedor y deudor." -/
+def presumePagosAnteriores (periodosConsecutivosConCartaDePago : Nat)
+    (mismosAcreedorYDeudor : Bool) : Bool :=
+  mismosAcreedorYDeudor && decide (3 ≤ periodosConsecutivosConCartaDePago)
 
 /-- Art. 1607: "El deudor no puede obligar al acreedor a que reciba por partes lo
 que se le deba, salvo el caso de convención contraria". -/

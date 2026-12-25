@@ -1,5 +1,6 @@
 import LeyesEcuador.CodigoDemocracia.GastoElectoral
 import LeyesEcuador.CodigoDemocracia.OrganizacionesPoliticas
+import LeyesEcuador.CodigoDemocracia.SufragioYPosesion
 
 /-!
 # Infracciones electorales y multas (Código de la Democracia, Arts. 274, 277 a 279, 281 a 283, 290 a 292, 295 y 299 a 301 y 304)
@@ -116,7 +117,8 @@ example : encuestaEnVeda 11 = false := by decide
 /-- Art. 281, numeral 6: quien gasta de más paga "una multa equivalente al
 doble del total de los gastos realizados en exceso". "Si el exceso supera el
 treinta por ciento del total permitido, la multa será equivalente al cuádruple
-del total de los gastos electorales efectuados en exceso." -/
+del total de los gastos electorales efectuados en exceso." El gasto que se compara no incluye publicidad ni
+IVA (Art. 209). -/
 def multaExcesoGasto (permitido gastado : Centavos) : Centavos :=
   let exceso := gastado - permitido
   if permitido * 30 < exceso * 100 then 4 * exceso else 2 * exceso
@@ -140,7 +142,8 @@ theorem multa_al_menos_doble (p g : Nat) : 2 * (g - p) ≤ multaExcesoGasto p g 
 
 /-- Art. 295: el Consejo Nacional Electoral "podrá ordenar la inmovilización de
 la cuenta bancaria única electoral de los sujetos políticos que se excedieren de
-los montos de financiamiento y gasto permitidos en esta Ley". -/
+los montos de financiamiento y gasto permitidos en esta Ley". El gasto que se compara no
+incluye publicidad ni IVA (Art. 209). -/
 def puedeInmovilizarCuenta (gasto limite : Centavos) : Bool := !dentroDelLimite gasto limite
 
 /-- Art. 281, numeral 7, literal b: a la candidata o candidato "se le multará
@@ -252,21 +255,22 @@ def excusaValida (x : ExcusaVoto) : Bool :=
         | none => false)
 
 /-- Art. 292: paga la multa quien "teniendo la obligación de votar no hubieren
-sufragado", salvo las excusas. La obligación es la del Art. 62 de la
-Constitución. -/
-def pagaMultaPorNoVotar (e : Elector) (voto_ : Bool) (x : ExcusaVoto) : Bool :=
-  voto e == .obligatorio && !voto_ && !excusaValida x
+sufragado", salvo las excusas. La obligación es la del Art. 11, que hace
+facultativo el voto de las personas analfabetas (I-1020). -/
+def pagaMultaPorNoVotar (e : Elector) (analfabeta voto_ : Bool) (x : ExcusaVoto) : Bool :=
+  votoArt11 e analfabeta == .obligatorio && !voto_ && !excusaValida x
 
 /-- Numeral 5: quien tiene voto facultativo nunca paga, aunque no vote y no
 tenga excusa. -/
-theorem facultativo_no_paga (e : Elector) (h : voto e = .facultativo) (x : ExcusaVoto) :
-    pagaMultaPorNoVotar e false x = false := by
+theorem facultativo_no_paga (e : Elector) (a : Bool) (h : votoArt11 e a = .facultativo)
+    (x : ExcusaVoto) : pagaMultaPorNoVotar e a false x = false := by
   simp [pagaMultaPorNoVotar, h]
 
-example : pagaMultaPorNoVotar { edad := 30 } false {} = true := by decide
-example : pagaMultaPorNoVotar { edad := 30 } false { calamidadDiasAntes := some 8 } = false := by
+example : pagaMultaPorNoVotar { edad := 30 } false false {} = true := by decide
+example : pagaMultaPorNoVotar { edad := 30 } true false {} = false := by decide
+example : pagaMultaPorNoVotar { edad := 30 } false false { calamidadDiasAntes := some 8 } = false := by
   decide
-example : pagaMultaPorNoVotar { edad := 30 } false { calamidadDiasAntes := some 9 } = true := by
+example : pagaMultaPorNoVotar { edad := 30 } false false { calamidadDiasAntes := some 9 } = true := by
   decide
 
 /-! ## Plazos y prescripción -/

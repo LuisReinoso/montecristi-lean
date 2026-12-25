@@ -137,7 +137,11 @@ inductive TrabajoPeligroso where
 años en industrias o tareas que sean consideradas como peligrosas e
 insalubres". Una tarea se describe por los trabajos peligrosos que
 incluye; es permitida a quien tiene dieciocho años o más, o si no incluye
-ninguno. -/
+ninguno.
+
+`true` solo dice que la prohibición de ocupar a menores no alcanza el caso, no
+que el trabajo sea lícito: la esclavitud, el trabajo forzoso y la trata están
+prohibidos a cualquier edad. -/
 def tareaPermitida (edad : Nat) (incluye : List TrabajoPeligroso) : Bool :=
   decide (18 ≤ edad) || incluye.isEmpty
 
@@ -149,7 +153,8 @@ theorem menor_no_hace_trabajo_peligroso {edad : Nat} (h : edad < 18)
   simp [tareaPermitida]
   omega
 
-/-- Quien tiene dieciocho años o más no está alcanzado por el Art. 138. -/
+/-- Quien tiene dieciocho años o más no está alcanzado por la prohibición de ocupar
+a menores del Art. 138. Eso no vuelve lícito el trabajo forzoso ni la trata. -/
 theorem adulto_tarea_permitida {edad : Nat} (h : 18 ≤ edad)
     (incluye : List TrabajoPeligroso) : tareaPermitida edad incluye = true := by
   simp [tareaPermitida]
@@ -322,7 +327,9 @@ example : RegistroEspecial.completo
 a culpa del empleador" si el accidente o enfermedad de una mujer o de un
 varón menor de edad "han sido ocasionados por un trabajo de los prohibidos
 para ellos" o "se han producido en condiciones que signifiquen infracción
-de las disposiciones de este capítulo". -/
+de las disposiciones de este capítulo o del reglamento aprobado o lo prescrito en
+el TÍTULO V del LIBRO I del Código de la Niñez y Adolescencia". Se aplica solo a
+menores de dieciocho años, también a las mujeres (I-266). -/
 def culpaPresumida (edad : Nat) (trabajoProhibidoParaMenores infraccion : Bool) : Bool :=
   decide (edad < 18) && (trabajoProhibidoParaMenores || infraccion)
 
@@ -356,6 +363,9 @@ structure SemanaDeAdolescente where
   viernes : Nat
   sabado : Nat
   domingo : Nat
+  /-- Horas trabajadas en días de descanso obligatorio que caen de lunes a viernes, ya
+  incluidas en su día. -/
+  horasEnDescansoObligatorio : Nat := 0
   deriving Repr, DecidableEq
 
 /-- Horas de la semana. -/
@@ -364,11 +374,13 @@ def SemanaDeAdolescente.total (s : SemanaDeAdolescente) : Nat :=
 
 /-- Art. 150: "Prohíbese a los adolescentes el trabajo en los días sábados,
 domingos y en los de descanso obligatorio." Solo los días de lunes a viernes
-pueden tener horas, y cada uno hasta seis (Art. 136). -/
+pueden tener horas, cada uno hasta seis (Art. 136), y no se trabaja en los
+feriados que caen entre semana. -/
 def SemanaDeAdolescente.valida (s : SemanaDeAdolescente) : Bool :=
   decide (s.sabado = 0) && decide (s.domingo = 0) &&
     decide (s.lunes ≤ 6) && decide (s.martes ≤ 6) && decide (s.miercoles ≤ 6) &&
-    decide (s.jueves ≤ 6) && decide (s.viernes ≤ 6)
+    decide (s.jueves ≤ 6) && decide (s.viernes ≤ 6) &&
+    decide (s.horasEnDescansoObligatorio = 0)
 
 /-- Sin sábado ni domingo, el límite diario de seis horas ya impone el
 límite semanal de treinta del Art. 136: cinco días por seis horas. -/

@@ -164,9 +164,13 @@ theorem multa_del_codigo_bajo_la_minima (s : Nat) (hs : 0 < s) :
 
 /-- Personas con derecho a la deducción del Art. 54: las que pasan del cupo.
 Las que cubren el cupo son las primeras `minimoDelCupo`; si el empleador no
-está obligado al cupo, todas dan derecho (I-1607). -/
-def personasConDeduccion (trabajadores base contratadas : Nat) : Nat :=
-  if obligadoAlCupo trabajadores then contratadas - minimoDelCupo base else contratadas
+está obligado al cupo, todas dan derecho (I-1607). `contratadas` incluye a las personas
+sustitutas. Art. 54: cuentan además los contratos "de las y los trabajadores que tengan
+cónyuge, pareja en unión de hecho o hijo con discapacidad y que se encuentren bajo su
+cuidado". -/
+def personasConDeduccion (trabajadores base contratadas conDependienteACargo : Nat) : Nat :=
+  (if obligadoAlCupo trabajadores then contratadas - minimoDelCupo base else contratadas) +
+    conDependienteACargo
 
 /-- Art. 54: "Las o los empleadores podrán deducir el ciento cincuenta por
 ciento adicional para el cálculo de la base imponible del impuesto a la renta
@@ -184,11 +188,12 @@ theorem deduccion_ge_remuneracion (r : Nat) : r ≤ deduccionAdicional r := by
 
 /-- Con cien trabajadores y seis personas con discapacidad, dos pasan del
 cupo. -/
-example : personasConDeduccion 100 100 6 = 2 := by decide
+example : personasConDeduccion 100 100 6 0 = 2 := by decide
 
-/-- Quien está justo en el cupo no deduce nada. -/
+/-- Quien está justo en el cupo y no tiene trabajadores con dependientes a cargo no deduce
+nada. -/
 theorem en_el_cupo_sin_deduccion (t base : Nat) (h : obligadoAlCupo t = true) :
-    personasConDeduccion t base (minimoDelCupo base) = 0 := by
+    personasConDeduccion t base (minimoDelCupo base) 0 = 0 := by
   simp [personasConDeduccion, h]
 
 /-- Un año de salario básico de 2026 (US$ 482 por doce) da una deducción

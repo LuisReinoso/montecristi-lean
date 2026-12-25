@@ -13,8 +13,8 @@ en meses completos (I-1505).
 
 Lean prueba, entre otras cosas, que el desahucio general del Art. 1892 y el
 de casas y almacenes del Art. 1917 piden la misma anticipación, que la rebaja
-por reparaciones no pasa de la renta (Art. 1869) y que en la falta de
-presentación al transporte las dos partes pagan la misma pena (Art. 1954).
+por reparaciones no pasa de la renta (Art. 1869) y que las penas de las dos
+partes por no presentarse al transporte no suman más que el flete (Art. 1954).
 -/
 
 namespace LeyesEcuador.CodigoCivil.Arrendamiento
@@ -153,12 +153,21 @@ theorem medio_periodo (d : Nat) : d ≤ 2 * anticipacionDelServicio d := by
 
 /-- Art. 1896: cuando el arriendo cesa por desahucio o por el plazo, "el
 arrendatario estará obligado a pagar la renta de todos los días que falten para
-que cese, aunque voluntariamente restituya la cosa antes del último día." Art.
-1886: si termina por su culpa, paga "la renta por el tiempo que falte hasta el
-día en que, desahuciando, hubiera podido hacer cesar el arriendo", salvo que
-proponga "persona idónea que le sustituya". -/
-def rentaDeLosDiasQueFaltan (rentaDiaria diasQueFaltan : Nat) (sustitutoIdoneo : Bool) : Nat :=
-  if sustitutoIdoneo then 0 else rentaDiaria * diasQueFaltan
+que cese, aunque voluntariamente restituya la cosa antes del último día." -/
+def rentaHastaElCese (rentaDiaria diasQueFaltan : Nat) : Nat := rentaDiaria * diasQueFaltan
+
+/-- Art. 1886: si termina por culpa del arrendatario, paga "la renta por el
+tiempo que falte hasta el día en que, desahuciando, hubiera podido hacer cesar el
+arriendo". Se libra "proponiendo, bajo su responsabilidad, persona idónea que le
+sustituya por el tiempo que falte, y prestando al efecto fianza u otra seguridad
+suficiente". -/
+def rentaPorCulpaDelArrendatario (rentaDiaria diasQueFaltan : Nat)
+    (sustitutoIdoneo prestaSeguridad : Bool) : Nat :=
+  if sustitutoIdoneo && prestaSeguridad then 0 else rentaDiaria * diasQueFaltan
+
+/-- Un sustituto sin fianza ni otra seguridad no libera de la renta. -/
+example : rentaPorCulpaDelArrendatario 100 20 true false = 2000 := by decide
+example : rentaPorCulpaDelArrendatario 100 20 true true = 0 := by decide
 
 /-! ## Art. 1897: renovación tácita -/
 
@@ -201,18 +210,20 @@ theorem hipotecario_mas_exigente (e i : Bool) (h : respetaElArriendo .acreedorHi
 derecho, "después de dos reconvenciones, entre las cuales medien a lo menos
 cuatro días, para hacer cesar inmediatamente el arriendo, si no se presta
 seguridad suficiente de que se verificará el pago dentro de un plazo
-razonable, que no bajará de treinta días." -/
-def puedeHacerCesarPorMora (periodosEnMora reconvenciones diasEntreReconvenciones : Nat)
-    (seguridadDePago : Option Nat) : Bool :=
+razonable, que no bajará de treinta días." `plazoRazonable` es el que fija el
+juez, nunca menor de treinta días; `seguridadDePago` son los días en que está
+asegurado el pago. -/
+def puedeHacerCesarPorMora (periodosEnMora reconvenciones diasEntreReconvenciones
+    plazoRazonable : Nat) (seguridadDePago : Option Nat) : Bool :=
   decide (1 ≤ periodosEnMora) && decide (2 ≤ reconvenciones) &&
     decide (4 ≤ diasEntreReconvenciones) &&
     match seguridadDePago with
-    | some plazo => decide (plazo < 30)
+    | some plazo => decide (max 30 plazoRazonable < plazo)
     | none => true
 
-/-- Una seguridad de pago con plazo de treinta días o más impide la cesación. -/
-theorem seguridad_impide (p r d : Nat) {plazo : Nat} (h : 30 ≤ plazo) :
-    puedeHacerCesarPorMora p r d (some plazo) = false := by
+/-- Asegurar el pago dentro del plazo razonable impide la cesación. -/
+theorem seguridad_impide (p r d z : Nat) {plazo : Nat} (h : plazo ≤ max 30 z) :
+    puedeHacerCesarPorMora p r d z (some plazo) = false := by
   simp [puedeHacerCesarPorMora]
   omega
 

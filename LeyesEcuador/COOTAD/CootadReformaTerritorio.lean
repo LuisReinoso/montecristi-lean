@@ -90,6 +90,9 @@ inductive RegimenDeParroquia where
   | mayoriaDePueblos
   /-- Zona no delimitada cuya pertenencia se resolvió por consulta popular. -/
   | zonaResueltaPorConsulta
+  /-- Conservación ambiental o del patrimonio, o unidad y supervivencia de
+  comunidades, pueblos y nacionalidades (Arts. 57, literal v, y 87, literal t). -/
+  | conservacionOPueblos
   deriving DecidableEq, Repr
 
 /-- Art. 26: "a) Población residente no menor a diez mil (10.000) habitantes, de
@@ -101,12 +104,17 @@ mayoría indígena, afroecuatoriana o montubia "se podrán crear parroquias rura
 con un mínimo de cinco mil (5.000) habitantes." En las zonas no delimitadas, "el
 requisito de población residente será de al menos cinco mil (5.000) habitantes".
 
-La cifra especial reemplaza toda la letra a) (I-736). -/
+La cifra especial reemplaza toda la letra a) (I-736).
+
+Art. 57, literal v): "los concejos cantonales pueden constituir parroquias rurales
+con un número menor de habitantes del previsto en este Código, observando en los
+demás aspectos los mismos requisitos". El Código no fija otro mínimo. -/
 def poblacionParaParroquia (habitantes enLaCabecera : Nat) : RegimenDeParroquia → Bool
   | .general => decide (10000 ≤ habitantes) && decide (2000 ≤ enLaCabecera)
   | .amazoniaOFrontera => decide (2000 ≤ habitantes)
   | .mayoriaDePueblos => decide (5000 ≤ habitantes)
   | .zonaResueltaPorConsulta => decide (5000 ≤ habitantes)
+  | .conservacionOPueblos => true
 
 /-- Art. 26: "Cuando la iniciativa sea de la ciudadanía de la parroquia rural, la
 solicitud deberá estar firmada por al menos el diez por ciento (10%) de los
@@ -152,6 +160,7 @@ inductive ClaseDeVia where
   urbano según el plan de uso y gestión del suelo del cantón. -/
   | provincial (enZonaUrbana : Bool)
   | urbana
+  | parroquialOVecinal
   deriving DecidableEq, Repr
 
 /-- Gobierno titular de la competencia vial. -/
@@ -160,9 +169,10 @@ inductive TitularDeVia where
   | regional
   | provincial
   | municipal
+  | parroquialRural
   deriving DecidableEq, Repr
 
-/-- Art. 129: al gobierno central le corresponde "el sistema vial conformado por
+/-- Art. 129: al gobierno central le corresponde la rectoría "del sistema vial conformado por
 las troncales nacionales y su señalización." Al regional, "el sistema vial de
 ámbito regional en concordancia con las políticas nacionales." Al provincial, "el
 sistema vial de ámbito provincial, que no incluya las zonas urbanas." Al
@@ -172,21 +182,29 @@ urbana."
 Art. 42, letra b): "Planificar, construir y mantener el sistema vial de ámbito
 provincial que no incluya las zonas urbanas, en concordancia con la
 categorización de la Red Vial Provincial". Art. 55, literal c): "Planificar,
-construir y mantener la vialidad urbana". -/
+construir y mantener la vialidad urbana".
+
+Art. 129: al parroquial rural, "las facultades de planificar y mantener, en
+coordinación con el gobierno autónomo descentralizado provincial la vialidad
+parroquial y vecinal, para el efecto se establecerán convenios entre ambos
+niveles de gobierno". -/
 def titularDeLaVia : ClaseDeVia → TitularDeVia
   | .troncalNacional => .gobiernoCentral
   | .regional => .regional
   | .provincial enZonaUrbana => if enZonaUrbana then .municipal else .provincial
   | .urbana => .municipal
+  | .parroquialOVecinal => .parroquialRural
 
 /-- Art. 129: "Cuando la continuidad de una vía del sistema provincial requiera la
 intervención o mantenimiento de tramos que pertenezcan al sistema vial urbano",
 la provincia y el municipio coordinan o delegan, "sin que ello altere la
 titularidad de sus respectivas competencias constitucionales y legales." Si el
-tramo se puede intervenir desde el gobierno dado. -/
+tramo se puede intervenir desde el gobierno dado. En la vía parroquial o vecinal la
+provincia entra con el convenio. -/
 def puedeIntervenir (via : ClaseDeVia) (quien : TitularDeVia) (hayDelegacion : Bool) : Bool :=
   decide (titularDeLaVia via = quien) ||
-    (hayDelegacion && decide (via = .provincial true) && decide (quien = .provincial))
+    (hayDelegacion && decide (via = .provincial true ∨ via = .parroquialOVecinal)
+      && decide (quien = .provincial))
 
 /-- El tramo urbano de una vía provincial es del municipio, y la prefectura solo
 puede intervenirlo con un acuerdo de coordinación o delegación. -/

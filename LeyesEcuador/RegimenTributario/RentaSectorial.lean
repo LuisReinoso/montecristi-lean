@@ -68,16 +68,19 @@ ser reducida hasta el uno por ciento (1%) para el segmento de microproductores y
 economía popular y solidaria cuyos montos de ingresos brutos anuales no superen el doble del monto
 de ingresos establecido para la obligación de llevar contabilidad", o para quien tenga el
 certificado de buenas prácticas agrícolas. En centésimas de punto. -/
-def tarifaBananoLocalPermitida (tarifa ingresosBrutos : Nat) (certificadoBuenasPracticas : Bool) :
-    Bool :=
+def tarifaBananoLocalPermitida (tarifa ingresosBrutos : Nat)
+    (esMicroproductorOEPS certificadoBuenasPracticas : Bool) : Bool :=
   let minimo :=
-    if decide (ingresosBrutos ≤ 2 * topeContabilidad) || certificadoBuenasPracticas then 100
+    if (esMicroproductorOEPS && decide (ingresosBrutos ≤ 2 * topeContabilidad)) ||
+        certificadoBuenasPracticas then 100
     else 125
   decide (minimo ≤ tarifa) && decide (tarifa ≤ 200)
 
-/-- Un microproductor puede pagar 1 % solo si factura hasta US$ 600.000. -/
-example : tarifaBananoLocalPermitida 100 (usd 600000) false = true ∧
-    tarifaBananoLocalPermitida 100 (usd 600000 + 1) false = false := by
+/-- Un microproductor puede pagar 1 % solo si factura hasta US$ 600.000; quien no lo es, ni
+con ventas menores. -/
+example : tarifaBananoLocalPermitida 100 (usd 600000) true false = true ∧
+    tarifaBananoLocalPermitida 100 (usd 600000 + 1) true false = false ∧
+    tarifaBananoLocalPermitida 100 (usd 100000) false false = false := by
   decide
 
 /-- Art. 27, numeral 2: en la exportación "la tarifa aplicada será del tres por ciento tres por

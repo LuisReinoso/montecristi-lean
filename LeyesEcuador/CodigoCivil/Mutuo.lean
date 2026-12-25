@@ -108,25 +108,29 @@ theorem valida_no_es_anatocismo (a : Bool) (t m : Nat) (h : estipulacionValida a
 máximo permitido con arreglo a la ley, aún cuando fuere en concepto de cláusula
 penal, perderá el veinte por ciento de su crédito que será entregado al
 Instituto Ecuatoriano de Seguridad Social, para el Seguro Social Campesino". -/
-def perdidaPorUsura (credito tasaPactada maximo : Nat) : Nat :=
-  if maximo < tasaPactada then porcentaje 20 credito else 0
+def perdidaPorUsura (credito tasaPactada tasaPercibida maximo : Nat) : Nat :=
+  if maximo < max tasaPactada tasaPercibida then porcentaje 20 credito else 0
 
 /-- Lo que el acreedor conserva de su crédito. -/
-def creditoConservado (credito tasaPactada maximo : Nat) : Nat :=
-  credito - perdidaPorUsura credito tasaPactada maximo
+def creditoConservado (credito tasaPactada tasaPercibida maximo : Nat) : Nat :=
+  credito - perdidaPorUsura credito tasaPactada tasaPercibida maximo
 
 /-- El acreedor usurero conserva al menos el 80 % de su crédito. -/
-theorem conserva_ochenta (c t m : Nat) : c * 80 / 100 ≤ creditoConservado c t m := by
+theorem conserva_ochenta (c t p m : Nat) : c * 80 / 100 ≤ creditoConservado c t p m := by
   simp only [creditoConservado, perdidaPorUsura, porcentaje]
   split <;> omega
 
-/-- Sin usura no pierde nada. -/
-theorem sin_usura_no_pierde {t m : Nat} (c : Nat) (h : t ≤ m) : creditoConservado c t m = c := by
-  have : ¬ m < t := by omega
+/-- Sin usura, ni pactada ni percibida, no pierde nada. -/
+theorem sin_usura_no_pierde {t p m : Nat} (c : Nat) (h : t ≤ m) (h' : p ≤ m) :
+    creditoConservado c t p m = c := by
+  have : ¬ m < max t p := by omega
   simp [creditoConservado, perdidaPorUsura, this]
 
 /-- Un crédito de US$ 50.000 pactado sobre el máximo: el acreedor pierde
 US$ 10.000, que van al Seguro Social Campesino. -/
-example : perdidaPorUsura (usd 50000) 2500 1677 = usd 10000 := by decide
+example : perdidaPorUsura (usd 50000) 2500 2500 1677 = usd 10000 := by decide
+
+/-- Pactar dentro del máximo y cobrar más también se sanciona. -/
+example : perdidaPorUsura (usd 50000) 1000 2500 1677 = usd 10000 := by decide
 
 end LeyesEcuador.CodigoCivil

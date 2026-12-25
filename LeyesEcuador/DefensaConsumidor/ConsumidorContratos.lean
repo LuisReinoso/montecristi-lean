@@ -32,10 +32,11 @@ def textoFidedignoATiempo (diasHabilesDesdeElContrato : Nat) : Bool :=
   decide (diasHabilesDesdeElContrato ≤ 3)
 
 /-- Art. 41: si no se remite el texto, "caso contrario se podrá dar por
-terminado unilateralmente por parte del consumidor o usuario". -/
-def consumidorPuedeTerminarPorFaltaDeTexto (textoRemitido : Bool)
-    (diasHabilesDesdeElContrato : Nat) : Bool :=
-  !(textoRemitido && textoFidedignoATiempo diasHabilesDesdeElContrato)
+terminado unilateralmente por parte del consumidor o usuario". `diasHabiles` son los
+transcurridos desde el contrato hasta que se remitió el texto o, si no se ha remitido, hasta
+hoy: dentro de los tres días todavía no hay incumplimiento. -/
+def consumidorPuedeTerminarPorFaltaDeTexto (diasHabiles : Nat) : Bool :=
+  !textoFidedignoATiempo diasHabiles
 
 /-- Art. 41: el proveedor que ofrece un servicio a distancia tiene "la
 obligación de entregar mediante correo electrónico a quienes lo tengan o
@@ -56,9 +57,11 @@ example : fuenteLegible 9 = false := by decide
 
 /-- Un texto remitido el cuarto día hábil permite al consumidor terminar el
 contrato; remitido el tercero, no. -/
-example : consumidorPuedeTerminarPorFaltaDeTexto true 4 = true := by decide
+example : consumidorPuedeTerminarPorFaltaDeTexto 4 = true := by decide
 
-example : consumidorPuedeTerminarPorFaltaDeTexto true 3 = false := by decide
+example : consumidorPuedeTerminarPorFaltaDeTexto 3 = false := by decide
+
+example : consumidorPuedeTerminarPorFaltaDeTexto 0 = false := by decide
 
 /-- Un aviso de renovación con catorce días no basta. -/
 example : avisoDeRenovacionATiempo 14 = false := by decide
@@ -121,7 +124,7 @@ def clausulaQueRige (aprobadaPorEscritoPorElConsumidor : Bool) : ClausulaQueRige
 /-! ## Art. 43: cláusulas prohibidas -/
 
 /-- Las estipulaciones de un contrato de adhesión, según los numerales del
-Art. 43. Los numerales 4 y 6 tienen excepción. -/
+Art. 43. Los numerales 4, 6 y 8 tienen excepción. -/
 inductive Clausula where
   /-- Numeral 1: eximir o limitar la responsabilidad por vicios. -/
   | limitaResponsabilidadPorVicios
@@ -138,7 +141,7 @@ inductive Clausula where
   /-- Numeral 7: espacios en blanco o texto ilegible. -/
   | espaciosEnBlancoOIlegible
   /-- Numeral 8: renuncia a derechos procesales. -/
-  | renunciaADerechosProcesales
+  | renunciaADerechosProcesales (casoEspecialDeOtraLey : Bool)
   /-- Numeral 9: otra que cause indefensión o sea contraria al orden público. -/
   | causaIndefension
   /-- Cualquier otra estipulación. -/
@@ -152,10 +155,14 @@ manifieste de manera expresa su consentimiento;" Numeral 6: "Autoricen
 exclusivamente al proveedor a resolver unilateralmente el contrato, suspender
 su ejecución o revocar cualquier derecho del consumidor nacido del contrato,
 excepto cuando tal resolución o modificación esté condicionada al
-incumplimiento imputable al consumidor;" -/
+incumplimiento imputable al consumidor;" Numeral 8: la renuncia a los derechos
+procesales, "sin perjuicio de los casos especiales previstos en el Código de
+Procedimiento Civil, Código de Comercio, Ley de Arbitraje y Mediación y demás leyes
+conexas". -/
 def clausulaNula : Clausula → Bool
   | .arbitrajeOMediacionObligatorios consiente => !consiente
   | .resolucionUnilateral condicionada => !condicionada
+  | .renunciaADerechosProcesales especial => !especial
   | .otra => false
   | _ => true
 

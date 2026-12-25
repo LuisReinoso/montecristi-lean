@@ -55,7 +55,8 @@ inductive PrestacionDeSalud where
 contingencia de enfermedad"; "Doce (12) imposiciones mensuales ininterrumpidas,
 anteriores al parto, para contingencia de maternidad"; y "Seis (6)
 imposiciones mensuales ininterrumpidas, para el subsidio monetario de
-enfermedad". -/
+enfermedad". Aplica el Art. 107; la Disposición General Tercera habla de tres
+meses para los beneficios de salud (I-826). -/
 def imposicionesRequeridas : PrestacionDeSalud → Nat
   | .asistenciaPorEnfermedad => 6
   | .asistenciaPorMaternidad => 12
@@ -65,10 +66,13 @@ def imposicionesRequeridas : PrestacionDeSalud → Nat
 su derecho a las prestaciones de enfermedad o maternidad hasta dos (2) meses
 posteriores al cese de sus aportaciones." Y "Se exceptúa del tiempo de espera
 para contingencia de enfermedad al jubilado y al derechohabiente de orfandad
-en goce de pensiones." `mesesDesdeElCese` es cero mientras aporta. -/
+en goce de pensiones." `mesesDesdeElCese` es cero mientras aporta. En un accidente o
+emergencia el afiliado que aporta tiene atención médica desde el primer día de
+afiliación (Disposición General Tercera, R.O.-S. 323, 18-XI-2010; I-826). -/
 def derechoAPrestacionDeSalud (p : PrestacionDeSalud) (imposicionesIninterrumpidas : Nat)
-    (mesesDesdeElCese : Nat) (jubiladoUOrfandad : Bool) : Bool :=
+    (mesesDesdeElCese : Nat) (jubiladoUOrfandad accidenteOEmergencia : Bool) : Bool :=
   (p == .asistenciaPorEnfermedad && jubiladoUOrfandad) ||
+    (p == .asistenciaPorEnfermedad && accidenteOEmergencia && mesesDesdeElCese == 0) ||
     (imposicionesRequeridas p ≤ imposicionesIninterrumpidas && mesesDesdeElCese ≤ 2)
 
 /-- La maternidad pide el doble de espera que la enfermedad. -/
@@ -78,16 +82,20 @@ theorem maternidad_doble_espera :
 
 /-- Con seis imposiciones hay asistencia por enfermedad pero no por
 maternidad. -/
-example : derechoAPrestacionDeSalud .asistenciaPorEnfermedad 6 0 false = true := by decide
-example : derechoAPrestacionDeSalud .asistenciaPorMaternidad 6 0 false = false := by decide
+example : derechoAPrestacionDeSalud .asistenciaPorEnfermedad 6 0 false false = true := by decide
+example : derechoAPrestacionDeSalud .asistenciaPorMaternidad 6 0 false false = false := by decide
+
+/-- Recién afiliado, solo un accidente o una emergencia da derecho a atención. -/
+example : derechoAPrestacionDeSalud .asistenciaPorEnfermedad 0 0 false true = true ∧
+    derechoAPrestacionDeSalud .asistenciaPorEnfermedad 0 0 false false = false := by decide
 
 /-- Dos meses después del cese se conserva el derecho; al tercero, no. -/
-example : derechoAPrestacionDeSalud .asistenciaPorMaternidad 24 2 false = true := by decide
-example : derechoAPrestacionDeSalud .asistenciaPorMaternidad 24 3 false = false := by decide
+example : derechoAPrestacionDeSalud .asistenciaPorMaternidad 24 2 false false = true := by decide
+example : derechoAPrestacionDeSalud .asistenciaPorMaternidad 24 3 false false = false := by decide
 
 /-- El jubilado tiene asistencia por enfermedad sin tiempo de espera. -/
 theorem jubilado_sin_espera (i : Nat) :
-    derechoAPrestacionDeSalud .asistenciaPorEnfermedad i 0 true = true := by
+    derechoAPrestacionDeSalud .asistenciaPorEnfermedad i 0 true false = true := by
   simp [derechoAPrestacionDeSalud]
 
 /-! ## Arts. 104 y 105: qué recibe el afiliado -/
@@ -99,7 +107,7 @@ def recibeSubsidioPorEnfermedad (esElAfiliado incapacidadEnElTrabajo : Bool)
     (imposicionesIninterrumpidas mesesDesdeElCese : Nat) : Bool :=
   esElAfiliado && incapacidadEnElTrabajo &&
     derechoAPrestacionDeSalud .subsidioPorEnfermedad imposicionesIninterrumpidas
-      mesesDesdeElCese false
+      mesesDesdeElCese false false
 
 /-- Un familiar nunca recibe el subsidio. -/
 theorem familiar_sin_subsidio (b : Bool) (i m : Nat) :
@@ -142,7 +150,7 @@ def pagoDelEmpleadorPorEnfermedad (remuneracionMensual : Centavos) (mesesDeBaja 
     (imposicionesIninterrumpidas mesesDesdeElCese : Nat) : Centavos :=
   CodigoTrabajo.pagoPorEnfermedad remuneracionMensual mesesDeBaja
     (derechoAPrestacionDeSalud .subsidioPorEnfermedad imposicionesIninterrumpidas
-      mesesDesdeElCese false)
+      mesesDesdeElCese false false)
 
 /-- Con seis imposiciones paga el seguro y el empleador no paga nada. -/
 theorem con_seis_imposiciones_paga_el_seguro (r : Centavos) (m : Nat) {i : Nat} (h : 6 ≤ i) :
@@ -173,7 +181,7 @@ example : pagoPorLosTresPrimerosDias (usd 20) 5 = usd 30 := by decide
 afiliada tiene las doce imposiciones del Art. 107; si no, nada. -/
 def subsidioDeMaternidadDelSeguro (subsidio : Centavos) (imposicionesIninterrumpidas : Nat) :
     Centavos :=
-  if derechoAPrestacionDeSalud .asistenciaPorMaternidad imposicionesIninterrumpidas 0 false
+  if derechoAPrestacionDeSalud .asistenciaPorMaternidad imposicionesIninterrumpidas 0 false false
   then subsidio else 0
 
 /-- Sin las doce imposiciones, el empleador paga la remuneración completa
