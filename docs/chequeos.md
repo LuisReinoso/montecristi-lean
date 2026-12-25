@@ -18,9 +18,9 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 7.936 citas: 509 de la Constitución, 793 del Código
-del Trabajo y 6.634 de las otras 16 leyes (el detalle por ley está en la
-cobertura del README). Los controles de cobertura de las 18 normas
+El informe contiene 7.989 citas: 509 de la Constitución, 793 del Código
+del Trabajo y 6.687 de las otras 17 leyes (el detalle por ley está en la
+cobertura del README). Los controles de cobertura de las 19 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
 usa el CSV del repositorio y textos ficticios. Para verificar el texto
@@ -43,7 +43,8 @@ apoyan en una transcripción revisada contra la imagen, no en un consolidado (ve
 
 El 24 de diciembre de 2026 se volvieron a bajar los consolidados de las 17 normas y se
 compararon todas las citas; el 25, tras la revisión del código, se repitió la comparación:
-7.936 de 7.936 en el texto vigente y en su artículo. La columna
+7.936 de 7.936 en el texto vigente y en su artículo. Con las 53 citas de la Ley de Protección de Datos
+son 7.989 de 7.989. La columna
 `en_original` del Código del Trabajo, el COIP y el COGEP viene de la corrida anterior, porque
 su texto original no estaba en ese entorno.
 
@@ -85,6 +86,14 @@ GAD (I-743), la adopción (I-1542), las servidumbres de agua (I-1543), los pasaj
 Cuando otra norma desplaza un artículo que sigue en el texto, el módulo conserva la regla del artículo,
 lo dice en el comentario y agrega la que se aplica. Las normas de fuera de las 18 leyes no se citan entre
 comillas, porque el verificador no las compara. Están en la última sección de `docs/fuentes.md`.
+
+## Ley de Protección de Datos Personales
+
+Los cuatro módulos son de Luis Reinoso (PR #19). El 25 de diciembre de 2026 se fusionaron con las
+correcciones de la revisión: la condición que faltaba en el literal f del Art. 26, las excepciones al
+aviso del Art. 46 y sus dos umbrales de riesgo, los días de inicio de los Arts. 43 y 46, los principios
+que rigen los casos excluidos del Art. 2 y las comunicaciones anteriores a la obtención de los datos
+(Art. 12). Quedan 54 artículos pendientes.
 
 ## Citas y reformas
 

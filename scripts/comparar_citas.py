@@ -94,6 +94,8 @@ max_gaps = {
 grouped_articles = {
     "cogep": {"14A", "370A"},
     "lrti": {"40A", "innumerado-tras-40A-1"},
+    # Artículos de la Ley de Telecomunicaciones que copian las reformatorias.
+    "lopdp": {"78", "81", "82"},
     # El ledger del COMF termina en el Art. 520, con el Libro I.
     "comf": {f"innumerado-tras-520-{n}" for n in range(1, 8)},
 }

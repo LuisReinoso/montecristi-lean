@@ -899,8 +899,11 @@ El archivo local es `data/raw/comparacion/lopdp-lexis-cpccs-2021.pdf` (descargad
 SHA-256 empieza por `0f4d0c0bcd80f178`). La edición del Registro Oficial no se bajó: las citas se
 comprobaron solo contra este consolidado.
 
+El 25-XII-2026 se buscó en la web y en el buscador de la Corte Constitucional: no se encontró una reforma
+ni una sentencia que cambie los artículos formalizados.
 
-## Normas y sentencias de fuera de las 18 leyes
+
+## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en
 los módulos y el verificador no las compara. Leídas el 24 y el 25 de diciembre de 2026.

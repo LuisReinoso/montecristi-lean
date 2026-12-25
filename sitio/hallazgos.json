@@ -242,5 +242,16 @@
       "El Art. 89 dice que, si se verifica tortura, se dispondrá la libertad. La Corte Constitucional lo precisó en 2021. Si la prisión es legal, el juez debe proteger a la víctima, pero solo la libera si es la medida adecuada."
     ],
     "teorema": "tortura_no_libera_por_si_sola"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "lopdp",
+    "articulos": "Arts. 2 y 4",
+    "titulo": "El sueldo de un servidor público es público; su huella de voz, no",
+    "citas": [],
+    "texto": [
+      "La Ley de Protección de Datos hace públicos el nombre, el cargo, el contacto, la declaración patrimonial y la remuneración de los servidores públicos. Ninguno de esos datos es sensible. La huella de voz que sirve para identificarlos es un dato biométrico y sigue protegida."
+    ],
+    "teorema": "publico_no_es_sensible"
   }
 ]

@@ -15,11 +15,11 @@ Aquí están los casos excluidos, qué datos hace públicos el Art. 2, cuáles s
 son de categoría especial. El teorema central dice que ningún dato que el Art. 2 hace público es
 sensible: la voz o el rostro de un servidor público, usados para identificarlo, siguen protegidos.
 
-Quedan sin regla que se pueda calcular el Art. 1 (objeto), el Art. 3 (ámbito territorial) y la
-cláusula abierta de los datos sensibles ("aquellos cuyo tratamiento indebido pueda dar origen a
+El Art. 3 (ámbito territorial) está pendiente. Quedan sin regla que se pueda calcular el Art. 1
+(objeto) y la cláusula abierta de los datos sensibles ("aquellos cuyo tratamiento indebido pueda dar origen a
 discriminación"), que pide un juicio caso por caso (I-1803).
 
-Las lecturas que el texto no fija son I-1801 a I-1803 en `docs/interpretaciones.md`.
+Las lecturas que el texto no fija son I-1801 a I-1803 e I-1808 en `docs/interpretaciones.md`.
 -/
 
 namespace LeyesEcuador.LOPDP
@@ -31,16 +31,21 @@ inductive Exclusion where
   /-- Literal a: "Personas naturales que utilicen estos datos en la realización de actividades
   familiares o domésticas". -/
   | familiarODomestica
-  /-- Literal b: "Personas fallecidas, sin perjuicio de lo establecido en el artículo 28 de la
-  presente Ley". -/
+  /-- Art. 2, literal b: "Personas fallecidas, sin perjuicio de lo establecido en el artículo 28 de la
+  presente Ley". El Art. 28 trata de datos crediticios; las personas fallecidas están en el 27
+  (I-1808). -/
   | personaFallecida
   /-- Literal c: "Datos anonimizados, en tanto no sea posible identificar a su titular". -/
   | anonimizados
   /-- Literal d: "Actividades periodísticas y otros contenidos editoriales". -/
   | periodistica
-  /-- Literal e: gestión de riesgos por desastres naturales y seguridad y defensa del Estado. -/
+  /-- Literal e: datos "cuyo tratamiento se encuentre regulado en normativa especializada de igual o
+  mayor jerarquía en materia de gestión de riesgos por desastres naturales; y, seguridad y defensa
+  del Estado". Sin esa normativa no hay exclusión. -/
   | desastresOSeguridad
-  /-- Literal f: prevención, investigación y enjuiciamiento de infracciones penales. -/
+  /-- Literal f: datos para la prevención, investigación, detección o enjuiciamiento de infracciones
+  penales, si los tratan "los organismos estatales competentes en cumplimiento de sus funciones
+  legales". -/
   | penal
   /-- Literal g: "Datos que identifican o hacen identificable a personas jurídicas." -/
   | personaJuridica
@@ -57,6 +62,27 @@ estará sujeto al cumplimiento de las obligaciones de esta Ley". Un dato anonimi
 identificar a su titular pierde la exclusión. -/
 def exclusionPorAnonimizacion (sigueSiendoAnonimo : Bool) : List Exclusion :=
   if sigueSiendoAnonimo then [.anonimizados] else []
+
+/-- Art. 2, literales e y f: aun excluidos, "deberá darse cumplimiento a los estándares internacionales
+en la materia de derechos humanos y a los principios de esta Ley". Las demás exclusiones no lo dicen. -/
+def exclusionConservaPrincipios : Exclusion → Bool
+  | .desastresOSeguridad | .penal => true
+  | _ => false
+
+/-- Si los principios de la ley rigen un tratamiento: porque se aplica toda la ley, o porque todas las
+exclusiones que concurren los conservan. -/
+def rigenLosPrincipios (exclusiones : List Exclusion) : Bool :=
+  exclusiones.all exclusionConservaPrincipios
+
+/-- Donde se aplica la ley, rigen sus principios. -/
+theorem ley_implica_principios (l : List Exclusion) (h : seAplicaLaLey l = true) :
+    rigenLosPrincipios l = true := by
+  cases l <;> simp_all [seAplicaLaLey, rigenLosPrincipios]
+
+/-- Lo contrario no vale: una investigación penal está fuera de la ley y dentro de sus principios. Un
+uso doméstico queda fuera de los dos. -/
+example : seAplicaLaLey [.penal] = false ∧ rigenLosPrincipios [.penal] = true ∧
+    rigenLosPrincipios [.familiarODomestica] = false := by decide
 
 theorem reidentificado_vuelve_a_la_ley : seAplicaLaLey (exclusionPorAnonimizacion false) = true :=
   rfl

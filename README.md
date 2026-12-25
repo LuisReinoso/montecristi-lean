@@ -213,10 +213,10 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | LRTI | 229 | 92 | 99 | 38 | 0 | 268 |
 | Botellas Plásticas | 13 | 5 | 8 | 0 | 0 | 7 |
 | Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 248 |
-| Protección de Datos | 77 | 13 | 11 | 0 | 53 | 42 |
+| Protección de Datos | 77 | 13 | 10 | 0 | 54 | 53 |
 
-Suman 8.027 artículos: 3.417 formalizados, 4.130 sin regla, 427 derogados y 53
-pendientes, con 6.676 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 8.027 artículos: 3.417 formalizados, 4.129 sin regla, 427 derogados y 54
+pendientes, con 6.687 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 
