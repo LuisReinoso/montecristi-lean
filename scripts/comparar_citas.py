@@ -265,6 +265,8 @@ for norm, file_name in current_files.items():
     if norm == "lofl":
         current = re.sub(
             r"\bArt\.-? (95\.1|95\.2|127\.1)(?::|\.-?)", r"Art. \1.-", current
+        )
+
     # La LOTTTSV escribe los derogados sin guion ("Art. 10.Nota:"), dos
     # artículos con guion en el número ("Art. 30-1.-", "Art. 30-1A.-") y cinco
     # con letra y número ("Art. 49A.1.-"), que se cuentan como innumerados
