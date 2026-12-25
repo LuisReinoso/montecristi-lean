@@ -48,16 +48,16 @@ def apruebaLey (_materia : MateriaLey) (votos miembros : Nat) : Bool := absoluta
 theorem ordinaria_igual_que_organica (m m' : MateriaLey) (v n : Nat) :
     apruebaLey m v n = apruebaLey m' v n := rfl
 
-/-- Los votos que pide esta ley bastan para los que el Art. 133 de la Constitución pide a una ley
+/-- Los votos que pide esta ley son los que el Art. 133 de la Constitución pide a una ley
 orgánica. -/
-theorem aprobar_ley_alcanza_art133 (m : MateriaLey) (v n : Nat) (h : apruebaLey m v n = true) :
-    aprobaLeyOrganica v n = true :=
-  absolutaLofl_es_absoluta v n h
+theorem aprobar_ley_como_art133 (m : MateriaLey) (v n : Nat) :
+    apruebaLey m v n = aprobaLeyOrganica v n :=
+  absolutaLofl_es_la_de_la_constitucion v n
 
-/-- Con 151 integrantes, 76 votos aprueban una ley orgánica según el modelo de la Constitución y no
-según esta ley. Es el único caso en que difieren (`difieren_solo_por_un_voto`, I-2601). -/
+/-- Con 151 integrantes, 76 votos son más de la mitad y no aprueban una ley: faltan 77 (I-2601). -/
 theorem setenta_y_seis_no_bastan :
-    aprobaLeyOrganica 76 151 = true ∧ apruebaLey .partidosYElectoral 76 151 = false := by decide
+    mayoriaAbsoluta 76 151 = true ∧ apruebaLey .partidosYElectoral 76 151 = false ∧
+      apruebaLey .partidosYElectoral 77 151 = true := by decide
 
 /-! ## Art. 54: iniciativa -/
 

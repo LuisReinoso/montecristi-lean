@@ -136,26 +136,26 @@ def textoTrasObjecionLofl : DecisionParcial → TextoPublicado
   | _ => .conObjecion
 
 /-- Lo que se ratifica con esta ley se ratifica también con la Constitución. -/
-theorem ratificar_lofl_alcanza_art138 (dia v n : Nat) (hn : 0 < n)
+theorem ratificar_lofl_alcanza_art138 (dia v n : Nat) (hn : 4 ≤ n)
     (h : textoTrasObjecionLofl (.ratificar dia v n) = .original) :
     textoTrasObjecionParcial (.ratificar dia v n) = .original := by
   simp only [textoTrasObjecionLofl] at h
   split at h
   · rename_i hc
     simp only [Bool.and_eq_true, decide_eq_true_eq] at hc
-    have := dos_tercios_es_mayoria v n hn hc.2
+    have := dos_tercios_es_mayoria_de_la_asamblea v n hn hc.2
     simp [textoTrasObjecionParcial, plazoObjecion, hc.1, this]
   · cases h
 
-/-- Al revés no, desde la enmienda de 2024: con 151 integrantes, entre 76 y 100 votos la
+/-- Al revés no, desde la enmienda de 2024: con 151 integrantes, entre 77 y 100 votos la
 Constitución publica el texto de la Asamblea y esta ley, el de la Presidencia. El modelo escribe la
 regla de la ley tal como está impresa; en ese choque la Constitución prevalece por su Art. 424
 (I-2612). -/
-theorem choque_con_art138 (v : Nat) (h1 : 76 ≤ v) (h2 : v ≤ 100) (dia : Nat) (hd : dia ≤ 30) :
+theorem choque_con_art138 (v : Nat) (h1 : 77 ≤ v) (h2 : v ≤ 100) (dia : Nat) (hd : dia ≤ 30) :
     textoTrasObjecionParcial (.ratificar dia v 151) = .original ∧
       textoTrasObjecionLofl (.ratificar dia v 151) = .conObjecion := by
-  have ha : mayoriaAbsoluta v 151 = true := by
-    simp only [mayoriaAbsoluta, decide_eq_true_eq]; omega
+  have ha : mayoriaDeLaAsamblea v 151 = true := by
+    simp only [mayoriaDeLaAsamblea, decide_eq_true_eq]; omega
   have hc : calificada v 151 = false := by
     simp only [calificada, alMenos, decide_eq_false_iff_not]; omega
   simp [textoTrasObjecionParcial, textoTrasObjecionLofl, plazoObjecion, hd, ha, hc]

@@ -204,7 +204,7 @@ votos se aprueba en el segundo debate; la mayoría absoluta la pone la ley. -/
 theorem reforma_como_art442 (i d k v n : Nat) (h : apruebaReformaParcialLofl i d k v n = true) :
     iniciaReformaParcial i n = true ∧ segundoDebateReformaValido k = true := by
   simp only [apruebaReformaParcialLofl, Bool.and_eq_true] at h
-  exact ⟨absolutaLofl_es_absoluta i n h.1.1.1, h.1.2⟩
+  exact ⟨(absolutaLofl_es_la_de_la_constitucion i n).symm.trans h.1.1.1, h.1.2⟩
 
 /-- La reforma, que cambia más, pide menos votos en la Asamblea que la enmienda: 77 contra 101. Lo
 que falta lo pone el referéndum. -/

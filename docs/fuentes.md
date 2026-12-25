@@ -1763,6 +1763,7 @@ los módulos y el verificador no las compara. Leídas el 24 y el 25 de diciembre
 
 | Fuente | Para | Enlace |
 |--------|------|--------|
+| Ley Orgánica Interpretativa de la Disposición General Novena de la LOEI, R.O.-S. 407, 16-I-2019, Art. 1 (leída en la imagen de la página; ni la Codificación de 2024 la deroga ni una búsqueda encontró una sentencia que la anule) | I-2314 | <https://www.asambleanacional.gob.ec/es/system/files/ro_ley_interpretativa_educacion_intercultural.pdf> |
 | Sentencia 365-18-JH/21 | I-269 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidmNzM1YWFmYi01ZWZiLTRlOWEtYmY1NC00MWU2ZjhmZWYwZjAucGRmJ30=> |
 | Sentencia 113-14-SEP-CC | I-270 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2FsZnJlc2NvJywgdXVpZDonZTJjMGFlNDgtMWE0OC00MTFmLTljY2QtY2I0NTgyNjZmZDViLnBkZid9> |
 | Sentencia 4-20-EI/24 | I-270 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic1MDBmMmQ5MS1jNDY1LTQyNDgtODM1NC0wMTc4NDM1NWZiMGQucGRmJ30=> |

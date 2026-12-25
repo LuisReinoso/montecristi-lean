@@ -103,11 +103,11 @@ theorem quorum_minimo_exige_unanimidad (s : Bool) (f : Nat) (hf : f ≤ 12) :
     votaElPleno 12 f s = .aprobada ↔ f = 12 := by
   cases s <;> simp only [votaElPleno] <;> split <;> (try split) <;> simp_all <;> omega
 
-/-- Doce de veintiuno es más que la mayoría absoluta, que se logra con once. Es "la mitad más uno" leída como suma,
-igual que en la I-2507: la mitad de 21 es 10,5 y más uno, 11,5. -/
-theorem doce_es_la_mitad_mas_uno :
+/-- Doce de veintiuno es un voto más que la mayoría absoluta, que se logra con once. Aquí el artículo da el número y
+no hace falta leer una fracción (I-2507). -/
+theorem doce_pide_un_voto_mas_que_la_mayoria :
     Constitucion.mayoriaAbsoluta 11 Constitucion.juecesCorteNacional = true ∧
-      Constitucion.juecesCorteNacional + 2 ≤ 2 * 12 ∧ ¬ Constitucion.juecesCorteNacional + 2 ≤ 2 * 11 := by
+      Constitucion.mayoriaAbsoluta 10 Constitucion.juecesCorteNacional = false ∧ 11 + 1 = 12 := by
   decide
 
 /-- Art. 181: los jueces de la Corte Constitucional son juzgados penalmente por el Pleno "con el voto de las dos

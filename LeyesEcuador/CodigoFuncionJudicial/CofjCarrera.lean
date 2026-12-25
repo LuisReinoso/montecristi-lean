@@ -184,14 +184,13 @@ def integrantesConsejoDirectivo : Nat := 2 + 1 + 1 + 1
 
 /-- Art. 82: las sesiones se convocan por la presidencia "o por pedido de al menos tres de sus
 integrantes." Y: "Para instalar las sesiones deberá contarse con, al menos, la mitad más uno de las y
-los integrantes." La mitad de cinco, más uno, es tres y medio: hacen falta cuatro (I-2507). -/
+los integrantes." Se lee como más de la mitad: tres de cinco (I-2507). -/
 def instalaConsejoDirectivo (presentes : Nat) : Bool :=
-  decide (integrantesConsejoDirectivo + 2 ≤ 2 * presentes)
+  Constitucion.mayoriaAbsoluta presentes integrantesConsejoDirectivo
 
-/-- Tres integrantes pueden pedir la sesión, pero no instalarla. Con mayoría absoluta sí podrían. -/
-theorem tres_convocan_pero_no_instalan :
-    instalaConsejoDirectivo 3 = false ∧ instalaConsejoDirectivo 4 = true ∧
-      Constitucion.mayoriaAbsoluta 3 integrantesConsejoDirectivo = true := by decide
+/-- Los tres integrantes que pueden pedir la sesión bastan también para instalarla. -/
+theorem quienes_convocan_pueden_instalar :
+    instalaConsejoDirectivo 3 = true ∧ instalaConsejoDirectivo 2 = false := by decide
 
 /-- Resultado de la evaluación de una servidora o un servidor. -/
 inductive ResultadoEvaluacion where

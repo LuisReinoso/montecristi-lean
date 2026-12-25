@@ -92,16 +92,17 @@ theorem una_pension_no_basta_como_en_el_codigo_civil :
   decide
 
 /-- Art. 30, letra h): si no empieza la demolición en la fecha fijada, el arrendador "pagará la
-indemnización contemplada en el inciso segundo del Art. 6". -/
-def indemnizacionPorNoDemoler (canon : Nat) (comenzoEnLaFecha : Bool) : Nat :=
-  if comenzoEnLaFecha then 0 else multaAlArrendador canon true none
+indemnización contemplada en el inciso segundo del Art. 6". La reforma de 2026 reescribió el Art. 6
+y la desocupación, que estaba en ese inciso, pasó al tercero. La remisión se lee como hecha a la
+desocupación, y el canon es el vigente al desocupar (I-3315). -/
+def indemnizacionPorNoDemoler (canonAlDesocupar : Nat) (comenzoEnLaFecha : Bool) : Nat :=
+  if comenzoEnLaFecha then 0 else multaAlArrendador canonAlDesocupar false (some canonAlDesocupar)
 
-/-- La reforma de 2026 reescribió el Art. 6 y la remisión quedó apuntando a la reincidencia y no a
-la desocupación, que hoy está en el inciso tercero. El monto es el mismo con las dos lecturas:
-tres cánones (I-3315). -/
+/-- Son tres cánones, los mismos que daría la remisión leída a la letra, que hoy lleva a la
+reincidencia. -/
 theorem no_demoler_cuesta_tres_canones (canon : Nat) :
     indemnizacionPorNoDemoler canon false = 3 * canon ∧
-      indemnizacionPorNoDemoler canon false = multaAlArrendador canon false (some canon) :=
+      indemnizacionPorNoDemoler canon false = multaAlArrendador canon true none :=
   ⟨rfl, rfl⟩
 
 /-! ## Arts. 31 y 34: venta y remate -/

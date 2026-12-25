@@ -39,7 +39,27 @@ theorem dos_tercios_es_mayoria (votos miembros : Nat) (hm : 0 < miembros)
 example : alMenos 2 3 101 151 = true := by decide
 example : alMenos 2 3 100 151 = false := by decide
 example : alMenos 1 3 51 151 = true := by decide
-example : mayoriaAbsoluta 76 151 = true := by decide
+
+/-- Mayoría absoluta de la Asamblea Nacional: la mitad más uno de sus integrantes, subida al
+entero siguiente si la cuenta no es exacta. La Constitución no la define; se usa la definición
+del Art. 8 de la Ley Orgánica de la Función Legislativa (I-2601). Con 151 integrantes son 77
+votos, uno más que en `mayoriaAbsoluta`, que sigue siendo la regla de los demás órganos. -/
+def mayoriaDeLaAsamblea (votos miembros : Nat) : Bool := miembros + 2 ≤ votos * 2
+
+/-- Los votos de la mayoría absoluta de la Asamblea son siempre más de la mitad. -/
+theorem mayoriaDeLaAsamblea_es_absoluta (votos miembros : Nat)
+    (h : mayoriaDeLaAsamblea votos miembros = true) : mayoriaAbsoluta votos miembros = true := by
+  simp only [mayoriaDeLaAsamblea, mayoriaAbsoluta, decide_eq_true_eq] at *
+  omega
+
+/-- En una Asamblea de cuatro integrantes o más, las dos terceras partes son mayoría absoluta. -/
+theorem dos_tercios_es_mayoria_de_la_asamblea (votos miembros : Nat) (hm : 4 ≤ miembros)
+    (h : alMenos 2 3 votos miembros = true) : mayoriaDeLaAsamblea votos miembros = true := by
+  simp only [alMenos, mayoriaDeLaAsamblea, decide_eq_true_eq] at *
+  omega
+
+example : mayoriaDeLaAsamblea 76 151 = false := by decide
+example : mayoriaDeLaAsamblea 77 151 = true := by decide
 
 /-! ## Art. 118: integración de la Asamblea -/
 
@@ -160,10 +180,10 @@ theorem sesiones_ordinarias_minimas : 365 - diasDeRecesoAnual = 335 := rfl
 de la mayoría de los miembros de la Asamblea o de la Presidenta o Presidente de
 la República". La mayoría absoluta basta por sí sola. -/
 def peticionConvoca (firmantes miembros : Nat) (presidenteRepublica : Bool) : Bool :=
-  mayoriaAbsoluta firmantes miembros || presidenteRepublica
+  mayoriaDeLaAsamblea firmantes miembros || presidenteRepublica
 
-example : peticionConvoca 76 151 false = true := by decide
-example : peticionConvoca 75 151 false = false := by decide
+example : peticionConvoca 77 151 false = true := by decide
+example : peticionConvoca 76 151 false = false := by decide
 example : peticionConvoca 75 151 true = true := by decide
 
 /-- Art. 124: "Los partidos o movimientos políticos que cuenten con un número de
@@ -247,13 +267,13 @@ theorem una_sola_vez (votos miembros anio : Nat) :
 
 /-- Art. 126: para reformar o codificar la ley que rige a la Asamblea "se
 requerirá la mayoría absoluta de los miembros de la Asamblea". -/
-def reformaReglamento (votos miembros : Nat) : Bool := mayoriaAbsoluta votos miembros
+def reformaReglamento (votos miembros : Nat) : Bool := mayoriaDeLaAsamblea votos miembros
 
 /-- Dos tercios son más que la mitad: con ellos también se reforma el
 reglamento. -/
-theorem dos_tercios_reforman_reglamento (votos miembros : Nat) (hm : 0 < miembros)
+theorem dos_tercios_reforman_reglamento (votos miembros : Nat) (hm : 4 ≤ miembros)
     (h : alMenos 2 3 votos miembros = true) : reformaReglamento votos miembros = true :=
-  dos_tercios_es_mayoria votos miembros hm h
+  dos_tercios_es_mayoria_de_la_asamblea votos miembros hm h
 
 /-- Art. 128: "Si la solicitud de la jueza o juez competente en la que pide la
 autorización para el enjuiciamiento no se contesta en el plazo de treinta días,
@@ -309,7 +329,7 @@ excepción de las ministras o ministros de Estado y los miembros de la Función
 Electoral y del Consejo de la Judicatura, en cuyo caso se requerirá las dos
 terceras partes." -/
 def votosParaCensurar : CargoJuicio → Nat → Nat → Bool
-  | .otro, votos, miembros => mayoriaAbsoluta votos miembros
+  | .otro, votos, miembros => mayoriaDeLaAsamblea votos miembros
   | _, votos, miembros => alMenos 2 3 votos miembros
 
 /-- Art. 131: el juicio se pide "a solicitud de al menos una cuarta parte de sus
@@ -324,10 +344,10 @@ def juzgablePorCese (enElCargo : Bool) (diasDesdeQueCesa : Nat) : Bool :=
 
 /-- Censurar a un ministro exige más que censurar a cualquier otra autoridad
 del artículo: lo que alcanza para el ministro alcanza también para el resto. -/
-theorem ministro_mas_exigente (votos miembros : Nat) (hm : 0 < miembros)
+theorem ministro_mas_exigente (votos miembros : Nat) (hm : 4 ≤ miembros)
     (h : votosParaCensurar .ministro votos miembros = true) :
     votosParaCensurar .otro votos miembros = true := by
-  simp only [votosParaCensurar, alMenos, mayoriaAbsoluta, decide_eq_true_eq] at h ⊢
+  simp only [votosParaCensurar, alMenos, mayoriaDeLaAsamblea, decide_eq_true_eq] at h ⊢
   omega
 
 /-- Quien reúne los votos para censurar reúne también una cuarta parte para
@@ -335,15 +355,15 @@ pedir el juicio, en cualquier caso del artículo. -/
 theorem censura_alcanza_solicitud_autoridad (c : CargoJuicio) (votos miembros : Nat)
     (h : votosParaCensurar c votos miembros = true) :
     puedeSolicitarJuicioAutoridad votos miembros = true := by
-  cases c <;> simp only [votosParaCensurar, alMenos, mayoriaAbsoluta,
+  cases c <;> simp only [votosParaCensurar, alMenos, mayoriaDeLaAsamblea,
     puedeSolicitarJuicioAutoridad, decide_eq_true_eq] at h ⊢ <;> omega
 
 example : puedeSolicitarJuicioAutoridad 37 151 = false := by decide
 example : puedeSolicitarJuicioAutoridad 38 151 = true := by decide
 example : votosParaCensurar .ministro 100 151 = false := by decide
 example : votosParaCensurar .ministro 101 151 = true := by decide
-example : votosParaCensurar .otro 75 151 = false := by decide
-example : votosParaCensurar .otro 76 151 = true := by decide
+example : votosParaCensurar .otro 76 151 = false := by decide
+example : votosParaCensurar .otro 77 151 = true := by decide
 example : juzgablePorCese false 365 = true := by decide
 example : juzgablePorCese false 366 = false := by decide
 
@@ -391,7 +411,7 @@ example : declaracionValida .abandono 100 151 = false := by decide
 /-- Art. 150: "En caso de falta definitiva de la Vicepresidenta o Vicepresidente de
 la República, la Asamblea Nacional, con el voto conforme de la mayoría de sus
 integrantes, elegirá su reemplazo de una terna presentada por la Presidencia". -/
-def eligeVicepresidenciaPorVoto (votos miembros : Nat) : Bool := mayoriaAbsoluta votos miembros
+def eligeVicepresidenciaPorVoto (votos miembros : Nat) : Bool := mayoriaDeLaAsamblea votos miembros
 
 /-- Art. 150: "Si la Asamblea Nacional omite pronunciarse en el plazo de treinta
 días de notificada la petición, se entenderá elegida la primera persona que
@@ -414,7 +434,7 @@ theorem votacion_impide_silencio (dias : Nat) : elegidaPrimeraPorSilencio dias t
   simp [elegidaPrimeraPorSilencio]
 
 example : elegidaPrimeraPorSilencio 31 false = true := by decide
-example : eligeVicepresidenciaPorVoto 76 151 = true := by decide
+example : eligeVicepresidenciaPorVoto 77 151 = true := by decide
 
 /-! ## Art. 127: prohibiciones a asambleístas -/
 

@@ -106,17 +106,27 @@ inductive ResponsableDelDesacato where
 /-- Art. 18: "En caso de desacato de lo aprobado, la ciudadanía podrá demandar la revocatoria del
 mandato de las integrantes y los integrantes de la Asamblea Nacional o la destitución de la
 autoridad pública responsable." Art. 18: "En el primer caso, no se requerirá cumplir el requisito
-de recolección de firmas." Las firmas para revocar a asambleístas, en centésimas de punto; `none`
-cuando la vía no es la revocatoria, sino la destitución. -/
-def respaldoPorDesacato (hayDesacato : Bool) : ResponsableDelDesacato → Option Nat
+de recolección de firmas." Las firmas para revocar a asambleístas según la letra de esta ley, en
+centésimas de punto; `none` cuando la vía no es la revocatoria, sino la destitución. -/
+def respaldoPorDesacatoSegunLaLey (hayDesacato : Bool) : ResponsableDelDesacato → Option Nat
   | .asambleista => some (if hayDesacato then 0 else Constitucion.respaldoRevocatoria false)
   | .otraAutoridad => none
 
 /-- El choque: el Art. 105 de la Constitución pide al menos el 10 % para toda autoridad que no sea
-la Presidencia y no exceptúa el desacato; la ley lo deja en cero (I-2710). -/
+la Presidencia y no exceptúa el desacato; la ley lo deja en cero. -/
 theorem desacato_por_debajo_del_piso :
-    respaldoPorDesacato true .asambleista = some 0 ∧
+    respaldoPorDesacatoSegunLaLey true .asambleista = some 0 ∧
       0 < Constitucion.respaldoRevocatoria false := by decide
+
+/-- Las firmas que se exigen: las de la ley, y nunca menos que el piso del Art. 105 de la
+Constitución, que prevalece (I-2710). -/
+def respaldoPorDesacato (hayDesacato : Bool) (r : ResponsableDelDesacato) : Option Nat :=
+  (respaldoPorDesacatoSegunLaLey hayDesacato r).map (max (Constitucion.respaldoRevocatoria false))
+
+/-- El desacato no rebaja las firmas: revocar a un asambleísta pide el 10 % en los dos casos. -/
+theorem desacato_no_rebaja_las_firmas (h : Bool) :
+    respaldoPorDesacato h .asambleista = some (Constitucion.respaldoRevocatoria false) := by
+  cases h <;> decide
 
 /-! ## Arts. 20 y 21: consulta de los gobiernos autónomos y de la ciudadanía -/
 
@@ -232,7 +242,7 @@ integrantes, podrá declarar de interés nacional la petición de la Presidenta 
 República en relación con la explotación de recursos no renovables en áreas protegidas y en zonas
 declaradas como intangibles, incluida la explotación forestal." -/
 def declaraInteresNacional (peticionPresidencial : Bool) (debates votos miembros : Nat) : Bool :=
-  peticionPresidencial && 2 ≤ debates && mayoriaAbsoluta votos miembros
+  peticionPresidencial && 2 ≤ debates && mayoriaDeLaAsamblea votos miembros
 
 /-- La declaratoria completa la excepción del Art. 407 de la Constitución: ese artículo no dice con
 qué votos ni en cuántos debates; esta ley sí. -/
@@ -245,7 +255,8 @@ theorem declaratoria_abre_la_excepcion (p : Bool) (d v m : Nat)
   subst hp
   simpa [extraccionPermitida] using h
 
-example : declaraInteresNacional true 2 76 151 = true := by decide
+example : declaraInteresNacional true 2 77 151 = true ∧ declaraInteresNacional true 2 76 151 = false := by
+  decide
 example : declaraInteresNacional true 1 151 151 = false := by decide
 
 /-- Art. 23: la ley y el estatuto se promulgan si la consulta es "aprobada por la mayoría absoluta

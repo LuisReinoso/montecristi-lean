@@ -89,14 +89,14 @@ quienes comprueben haber cursado y finalizado una carrera universitaria" o un po
 dictaron en castellano.
 
 Art. 72: "Quienes tuvieren más de 65 años de edad en la fecha en la que ingresen la solicitud" están exentos del
-numeral 5, "pero deberán hablar y escribir en idioma castellano". Se lee "más de 65" como 66 años cumplidos o
-más (I-3111).
+numeral 5, "pero deberán hablar y escribir en idioma castellano". "Más de 65" se lee como 65 años cumplidos
+(I-3111).
 
 Art. 72: "Quedan exonerados de los requisitos establecidos en los numerales 5 y 9 de este artículo, las niñas,
 niños y adolescentes" y las personas con las discapacidades que describe. -/
 def exenta (s : SolicitudDeCarta) : PruebaDeCarta → Bool
   | .conocimientos =>
-    s.estudiosSuperioresEnCastellano || decide (65 < s.edad) || decide (s.edad < 18) || s.discapacidadQueExime
+    s.estudiosSuperioresEnCastellano || decide (65 ≤ s.edad) || decide (s.edad < 18) || s.discapacidadQueExime
   | .castellano => s.estudiosSuperioresEnCastellano
   | .entrevista => decide (s.edad < 18) || s.discapacidadQueExime
 
@@ -131,13 +131,13 @@ theorem castellano_solo_por_estudios (s : SolicitudDeCarta) (h : s.estudiosSuper
     (hc : s.hablaCastellano = false) (d : Nat) : puedePedirCarta s d = false := by
   simp [puedePedirCarta, cumpleRequisitosDeCarta, exenta, h, hc]
 
-/-- Quien es mayor de 65 no rinde la prueba de conocimientos, pero sí la entrevista. -/
+/-- Quien cumplió 65 no rinde la prueba de conocimientos, pero sí la entrevista. -/
 example : cumpleRequisitosDeCarta
-      { situacion := .residentePermanente, edad := 66, conoceElEcuador := false } = true ∧
+      { situacion := .residentePermanente, edad := 65, conoceElEcuador := false } = true ∧
     cumpleRequisitosDeCarta
-      { situacion := .residentePermanente, edad := 65, conoceElEcuador := false } = false ∧
+      { situacion := .residentePermanente, edad := 64, conoceElEcuador := false } = false ∧
     cumpleRequisitosDeCarta
-      { situacion := .residentePermanente, edad := 66, entrevista := false } = false := by decide
+      { situacion := .residentePermanente, edad := 65, entrevista := false } = false := by decide
 
 /-! ## Arts. 73 y 73A: matrimonio o unión de hecho -/
 

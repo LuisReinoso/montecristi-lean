@@ -414,13 +414,13 @@ que se puede comprobar, el mismo criterio de los Arts. 51, 76 y 91. Los otros 17
 principios, objetivos o deberes generales, o remiten a la ley. Las lecturas nuevas son I-260 a I-263,
 decididas el mismo día a pedido del titular, junto con I-422 a I-425 e I-735 a I-740.
 
-**Interpretaciones abiertas nuevas:** I-25 a I-47, todas en estado "Abierta"
-(`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,
+**Interpretaciones abiertas nuevas:** I-25 a I-47, abiertas en ese
+momento y decididas después (`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,
 149, 136, 139, 434, 151, 152, 153, 160, 188, 180, 185, 207, 209, 231, 255, 203,
 296, 356 y 68.
 
 Al vaciar la lista de pendientes se agregaron I-48 a I-57 (Arts. 369, 371,
-372, 373, 318, 411, 398, 35, 47, 101, 108 y 327), también abiertas.
+372, 373, 318, 411, 398, 35, 47, 101, 108 y 327), decididas después.
 
 El 10 de diciembre de 2026 se decidieron las I-03 a I-60 a pedido del titular.
 Tres decisiones cambiaron el modelo: el límite de reelección alcanza a la
