@@ -6,11 +6,11 @@ Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/).
 Página del proyecto: <https://danielstats.io/montecristi/>. La Constitución se redactó en
 Montecristi y es la base de todo el ordenamiento; por eso el proyecto empieza por ella y lleva su nombre.
 
-Cubre la Constitución de 2008, el Código del Trabajo y otras veinticinco leyes; el avance de
+Cubre la Constitución de 2008, el Código del Trabajo y otras veintiséis leyes; el avance de
 cada una está en `data/cobertura-<norma>.csv`.
 
 *English summary: a Lean 4 formalization of Ecuadorian law, starting with the
-2008 Constitution, the Labour Code and twenty-five other laws. Each article becomes a definition that
+2008 Constitution, the Labour Code and twenty-six other laws. Each article becomes a definition that
 computes what the law says, plus theorems that Lean checks: bounds,
 monotonicity, and conformity of the Labour Code with the Constitution.*
 
@@ -127,6 +127,7 @@ LeyesEcuador/
 ├── LOGJCC/                         LOGJCC: 10 módulos
 ├── LOSEP/                          LOSEP: 10 módulos
 ├── LOPDP/                          Protección de Datos: 4 módulos
+├── COA/                            Código Administrativo: 18 módulos
 ├── Ninez/                          Niñez y Adolescencia: 18 módulos
 ├── PropiedadHorizontal/            Propiedad Horizontal: 3 módulos
 ├── Inquilinato/                    Inquilinato: 6 módulos
@@ -230,9 +231,10 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Inquilinato | 71 | 49 | 12 | 10 | 0 | 150 |
 | Propiedad Horizontal | 25 | 20 | 5 | 0 | 0 | 47 |
 | Niñez y Adolescencia | 504 | 231 | 195 | 78 | 0 | 432 |
+| Código Administrativo | 344 | 206 | 138 | 0 | 0 | 461 |
 
-Suman 9.302 artículos: 4.141 formalizados, 4.572 sin regla, 535 derogados y 54
-pendientes, con 8.403 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 9.646 artículos: 4.347 formalizados, 4.710 sin regla, 535 derogados y 54
+pendientes, con 8.864 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 

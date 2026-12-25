@@ -9704,3 +9704,464 @@ ConaResolucionesFamilia.lean,100,cona,17,sí,no,1.0,119 290 291,291,sí,la posic
 ConaResolucionesFamilia.lean,106,cona,14,sí,no,1.0,120,120,sí,se cumplirán de inmediato debiendo recurrirse al apremio personal y al allanamiento del domicilio
 ConaResolucionesFamilia.lean,113,cona,20,sí,no,1.0,294 295 296,294,sí,la mediación procederá en todas las materias transigibles siempre que no vulneren derechos irrenunciables de la niñez y
 ConaResolucionesFamilia.lean,114,cona,15,sí,no,1.0,294 295 296,295,sí,se oirá la opinión del niño niña o adolescente que esté en condiciones de expresarla
+CoaActoAdministrativo.lean,42,coa,17,sí,no,1.0,98 120 128,98,sí,produce efectos jurídicos individuales o generales siempre que se agote con su cumplimiento y de forma directa
+CoaActoAdministrativo.lean,44,coa,8,sí,no,1.0,98 120 128,120,sí,produce efectos jurídicos individuales y de forma indirecta
+CoaActoAdministrativo.lean,44,coa,15,sí,no,1.0,98 120 128,128,sí,produce efectos jurídicos generales que no se agota con su cumplimiento y de forma directa
+CoaActoAdministrativo.lean,69,coa,6,sí,no,1.0,131,131,sí,restringir los derechos y garantías constitucionales
+CoaActoAdministrativo.lean,70,coa,6,sí,no,1.0,131,131,sí,regular materias reservadas a la ley
+CoaActoAdministrativo.lean,70,coa,17,sí,no,1.0,131,131,sí,solicitar requisitos adicionales para el ejercicio de derechos y garantías distintos a los previstos en la ley
+CoaActoAdministrativo.lean,71,coa,9,sí,no,1.0,131,131,sí,regular materias asignadas a la competencia de otras administraciones
+CoaActoAdministrativo.lean,72,coa,7,sí,no,1.0,131,131,sí,delegar la competencia normativa de carácter administrativo
+CoaActoAdministrativo.lean,73,coa,11,sí,no,1.0,131,131,sí,emitir actos normativos de carácter administrativo sin competencia legal o constitucional
+CoaActoAdministrativo.lean,100,coa,16,sí,no,1.0,100,100,sí,el señalamiento de la norma jurídica o principios jurídicos aplicables y la determinación de su alcance
+CoaActoAdministrativo.lean,101,coa,6,sí,no,1.0,100,100,sí,la calificación de los hechos relevantes
+CoaActoAdministrativo.lean,101,coa,15,sí,no,1.0,100,100,sí,la explicación de la pertinencia del régimen jurídico invocado en relación con los hechos determinados
+CoaActoAdministrativo.lean,103,coa,24,sí,no,1.0,100,100,sí,siempre que la referencia se incorpore al texto del acto administrativo y conste en el expediente al que haya tenido acc
+CoaActoAdministrativo.lean,105,coa,21,sí,no,1.0,100,100,sí,no se deriva del procedimiento o no se desprende lógicamente de los fundamentos expuestos se entenderá que no ha sido mo
+CoaActoAdministrativo.lean,111,coa,14,sí,no,1.0,99,99,sí,son requisitos de validez 1 competencia 2 objeto 3 voluntad 4 procedimiento 5 motivación
+CoaActoAdministrativo.lean,132,coa,10,sí,no,1.0,101,101,sí,el acto administrativo será eficaz una vez notificado al administrado
+CoaActoAdministrativo.lean,141,coa,18,sí,no,1.0,102,102,sí,solo cuando produzca efectos favorables a la persona y no se lesionen derechos o intereses legítimos de otra
+CoaActoAdministrativo.lean,142,coa,20,sí,no,1.0,102,102,sí,los supuestos de hecho para la eficacia retroactiva deben existir en la fecha a la que el acto se retrotraiga
+CoaActoAdministrativo.lean,172,coa,9,sí,no,1.0,105,105,sí,sea contrario a la constitución y a la ley
+CoaActoAdministrativo.lean,173,coa,12,sí,no,1.0,105,105,sí,se dictó sin competencia por razón de la materia territorio o tiempo
+CoaActoAdministrativo.lean,173,coa,18,sí,no,1.0,105,105,sí,se dictó fuera del tiempo para ejercer la competencia siempre que el acto sea gravoso para el interesado
+CoaActoAdministrativo.lean,175,coa,14,sí,no,1.0,105,105,sí,resulte contrario al acto administrativo presunto cuando se haya producido el silencio administrativo positivo
+CoaActoAdministrativo.lean,176,coa,13,sí,no,1.0,105,105,sí,se origine en hechos que constituyan infracción penal declarada en sentencia judicial ejecutoriada
+CoaActoAdministrativo.lean,177,coa,11,sí,no,1.0,105,105,sí,se origine de modo principal en un acto de simple administración
+CoaActoAdministrativo.lean,178,coa,16,sí,no,1.0,105,105,sí,derechos en violación del ordenamiento jurídico o en contravención de los requisitos materiales para su adquisición
+CoaActoAdministrativo.lean,194,coa,23,sí,no,1.0,105,105,sí,el acto administrativo nulo no es convalidable cualquier otra infracción al ordenamiento jurídico en que se incurra en u
+CoaActoAdministrativo.lean,218,coa,11,sí,no,1.0,104,104,sí,es válido el acto administrativo mientras no se declare su nulidad
+CoaActoAdministrativo.lean,221,coa,30,sí,no,1.0,107 111,107,sí,la declaración de nulidad tiene efecto retroactivo a partir de la fecha de expedición del acto declarado nulo salvo que
+CoaActoAdministrativo.lean,223,coa,20,sí,no,1.0,107 111,107,sí,la declaración de nulidad con respecto a los derechos de terceros adquiridos de buena fe generará efectos desde su exped
+CoaActoAdministrativo.lean,225,coa,9,sí,no,1.0,107 111,111,sí,surte efectos únicamente desde la fecha de su declaración
+CoaActoAdministrativo.lean,246,coa,34,sí,no,1.0,109,109,sí,no afecta a las otras partes que resulten independientes de aquella nula salvo que sea su consecuencia o la parte viciad
+CoaActoAdministrativo.lean,255,coa,31,sí,no,1.0,109,109,sí,los actos nulos que contengan los elementos constitutivos de otro distinto producen los efectos de este en cuyo caso la
+CoaActuacionesPreviasYPrueba.lean,26,coa,23,sí,no,1.0,178,178,sí,dentro de los diez días posteriores a su notificación que podrán prorrogarse hasta por cinco días más a petición de la p
+CoaActuacionesPreviasYPrueba.lean,36,coa,37,sí,no,1.0,179,179,sí,en el plazo de seis meses contados desde el acto administrativo con el que se ordenan las actuaciones previas a cuyo tér
+CoaActuacionesPreviasYPrueba.lean,82,coa,30,sí,no,1.0,180 189,180 189,sí,las medidas contempladas en los numerales 14 19 y 22 del artículo 66 de la constitución de la república que requieren au
+CoaActuacionesPreviasYPrueba.lean,108,coa,5,sí,no,1.0,181 182,181 189,sí,cuando la ley lo permita
+CoaActuacionesPreviasYPrueba.lean,108,coa,7,sí,no,1.0,181 182,181,sí,que se trate de una medida urgente
+CoaActuacionesPreviasYPrueba.lean,109,coa,5,sí,no,1.0,181 182,181,sí,que sea necesaria y proporcionada
+CoaActuacionesPreviasYPrueba.lean,109,coa,9,sí,no,1.0,181 182,181,sí,que la motivación no se fundamente en meras afirmaciones
+CoaActuacionesPreviasYPrueba.lean,110,coa,19,sí,no,1.0,181 182,182,sí,impliquen violación de derechos amparados constitucionalmente o que puedan causar perjuicio de difícil o imposible repar
+CoaActuacionesPreviasYPrueba.lean,117,coa,12,sí,no,1.0,181,181,sí,término que no podrá ser mayor a diez días desde su adopción
+CoaActuacionesPreviasYPrueba.lean,118,coa,36,sí,no,1.0,181,181,sí,las medidas provisionales ordenadas quedan sin efecto si no se inicia el procedimiento en el término previsto en el párr
+CoaActuacionesPreviasYPrueba.lean,135,coa,7,sí,no,1.0,190 191,190,sí,existen elementos de juicio suficientes para ello
+CoaActuacionesPreviasYPrueba.lean,135,coa,10,sí,no,1.0,190 191,191,sí,la caducidad del procedimiento extingue la medida cautelar previamente adoptada
+CoaActuacionesPreviasYPrueba.lean,157,coa,12,sí,no,1.0,194,194,sí,la prueba será aportada por la persona interesada en su primera comparecencia
+CoaActuacionesPreviasYPrueba.lean,158,coa,28,sí,no,1.0,194,194,sí,hasta antes de la resolución siempre que se acredite que no fue de conocimiento de la persona interesada o que habiéndol
+CoaActuacionesPreviasYPrueba.lean,159,coa,9,sí,no,1.0,194,194,sí,la administración pública podrá aceptar o no esta solicitud
+CoaActuacionesPreviasYPrueba.lean,164,coa,6,sí,no,1.0,194,194 225,sí,en un término de cinco días
+CoaActuacionesPreviasYPrueba.lean,165,coa,6,sí,no,1.0,194,194,sí,de no más de treinta días
+CoaActuacionesPreviasYPrueba.lean,175,coa,10,sí,no,1.0,195,195,sí,pueda ser agravada con la resolución de la administración pública
+CoaActuacionesPreviasYPrueba.lean,176,coa,11,sí,no,1.0,195,195,sí,la carga de la prueba le corresponde a la administración pública
+CoaActuacionesPreviasYPrueba.lean,177,coa,16,sí,no,1.0,195,195,sí,en todos los demás casos la carga de la prueba le corresponde a la persona interesada
+CoaActuacionesPreviasYPrueba.lean,190,coa,21,sí,no,1.0,195,195,sí,la demostración de hechos negativos la ausencia de responsabilidad su inocencia o cualquier otra forma de prueba ilógica
+CoaActuacionesPreviasYPrueba.lean,199,coa,13,sí,no,1.0,196 199,196,sí,únicamente tendrá valor si la persona interesada ha tenido la oportunidad de contradecirla
+CoaActuacionesPreviasYPrueba.lean,200,coa,11,sí,no,1.0,196 199,199,sí,con excepción de la declaración de parte de los servidores públicos
+CoaActuacionesPreviasYPrueba.lean,205,coa,5,sí,no,1.0,200,200,sí,son de cargo del solicitante
+CoaActuacionesPreviasYPrueba.lean,205,coa,16,sí,no,1.0,200,200,sí,las pruebas solicitadas por la persona interesada que estén en poder de la misma administración pública
+CoaAvocacionYExcusa.lean,29,coa,12,sí,no,1.0,78 79,78,sí,los órganos superiores pueden avocar para sí el conocimiento de un asunto
+CoaAvocacionYExcusa.lean,30,coa,5,sí,no,1.0,78 79,78,sí,lo hagan conveniente o necesario
+CoaAvocacionYExcusa.lean,30,coa,8,sí,no,1.0,78 79,78,sí,con anterioridad a la expedición del acto administrativo
+CoaAvocacionYExcusa.lean,32,coa,8,sí,no,1.0,78 79,79,sí,puede ser avocado únicamente por el órgano delegante
+CoaAvocacionYExcusa.lean,48,coa,8,sí,no,1.0,80 144,80,sí,contra la decisión de avocación no cabe recurso
+CoaAvocacionYExcusa.lean,48,coa,11,sí,no,1.0,80 144,80,sí,con ocasión del recurso que se interponga contra el acto administrativo
+CoaAvocacionYExcusa.lean,49,coa,11,sí,no,1.0,80 144,144,sí,contra la decisión de acumulación o disgregación no procede recurso alguno
+CoaAvocacionYExcusa.lean,68,coa,14,sí,no,1.0,85,85,sí,entre órganos administrativos de la misma administración pública serán resueltos por su máxima autoridad
+CoaAvocacionYExcusa.lean,69,coa,14,sí,no,1.0,85,85,sí,se resolverá por una o un juzgador del tribunal distrital de lo contencioso administrativo
+CoaAvocacionYExcusa.lean,70,coa,25,sí,no,1.0,85,85,sí,entre la administración pública central y los gobiernos autónomos descentralizados o entre estos serán resueltos conform
+CoaAvocacionYExcusa.lean,79,coa,13,sí,no,1.0,85,85,sí,en el término de tres días desde la fecha en que tuvo conocimiento
+CoaAvocacionYExcusa.lean,80,coa,6,sí,no,1.0,85,63 85 88 273,sí,en el término de tres días
+CoaAvocacionYExcusa.lean,109,coa,8,sí,no,1.0,86,86,sí,tener interés personal o profesional en el asunto
+CoaAvocacionYExcusa.lean,109,coa,6,sí,no,1.0,86,86,sí,mantener relaciones comerciales societarias o financieras
+CoaAvocacionYExcusa.lean,110,coa,17,sí,no,1.0,86,86,sí,ser pariente hasta el cuarto grado de consanguinidad o segundo de afinidad de cualquiera de los interesados
+CoaAvocacionYExcusa.lean,112,coa,11,sí,no,1.0,86,86,sí,tener amistad íntima enemistad manifiesta conflicto de intereses o controversia pendiente
+CoaAvocacionYExcusa.lean,113,coa,10,sí,no,1.0,86,86,sí,haber intervenido como representante perito o testigo en el procedimiento
+CoaAvocacionYExcusa.lean,114,coa,5,sí,no,1.0,86,86,sí,en el año inmediato anterior
+CoaAvocacionYExcusa.lean,132,coa,10,sí,no,1.0,87 88,87,sí,debe resolver la excusa en el término de cinco días
+CoaAvocacionYExcusa.lean,133,coa,14,sí,no,1.0,87 88,88,sí,el superior resolverá en el término de tres días sobre el mérito del expediente
+CoaCobroCoactivo.lean,24,coa,16,sí,no,1.0,235 236,235,sí,únicamente cuando el destinatario del acto administrativo no cumpla voluntariamente con la obligación derivada del mismo
+CoaCobroCoactivo.lean,26,coa,12,sí,no,1.0,235 236,236,sí,por el medio menos gravoso que sirva para cumplir un acto administrativo
+CoaCobroCoactivo.lean,27,coa,8,sí,no,1.0,235 236,236,sí,el consentimiento del mismo o la autorización judicial
+CoaCobroCoactivo.lean,41,coa,12,sí,no,1.0,237,237,sí,el acto administrativo se ejecuta únicamente a través de los siguientes medios
+CoaCobroCoactivo.lean,49,coa,7,sí,no,1.0,238 239 240 241,238,sí,se seguirá el procedimiento de ejecución coactiva
+CoaCobroCoactivo.lean,50,coa,14,sí,no,1.0,238 239 240 241,239,sí,una obligación de hacer que pueda ser realizado por persona distinta de la obligada
+CoaCobroCoactivo.lean,51,coa,9,sí,no,1.0,238 239 240 241,240,sí,a efecto de exigir el cumplimiento del acto administrativo
+CoaCobroCoactivo.lean,52,coa,5,sí,no,1.0,238 239 240 241,241,sí,no hacer o de soportar
+CoaCobroCoactivo.lean,52,coa,12,sí,no,1.0,238 239 240 241,241,sí,por compulsión directa en los casos en que la ley lo autorice
+CoaCobroCoactivo.lean,65,coa,28,sí,no,1.0,239,239,sí,los gastos generados por esta actividad de ejecución con un recargo del 20 más el interés legal hasta la fecha del pago
+CoaCobroCoactivo.lean,76,coa,6,sí,no,1.0,261 262 267,261,sí,cuando esté previsto en la ley
+CoaCobroCoactivo.lean,77,coa,16,sí,no,1.0,261 262 267,262,sí,sino fundado en la orden de cobro general o especial legalmente transmitida por la autoridad correspondiente
+CoaCobroCoactivo.lean,78,coa,9,sí,no,1.0,261 262 267,267,sí,tiempo previsto en este código para su pago voluntario
+CoaCobroCoactivo.lean,84,coa,8,sí,no,1.0,264,264,sí,le corresponden al órgano que ejerce la tesorería
+CoaCobroCoactivo.lean,85,coa,5,sí,no,1.0,264,264,sí,responsable de la administración financiera
+CoaCobroCoactivo.lean,95,coa,10,sí,no,1.0,265,265,sí,hasta antes de la emisión de la orden de cobro
+CoaCobroCoactivo.lean,96,coa,23,sí,no,1.0,265,265,sí,una vez emitida la orden de cobro le corresponde al órgano ejecutor la liquidación de los intereses devengados hasta la
+CoaCobroCoactivo.lean,103,coa,33,sí,no,1.0,267,267,sí,cuando se ha identificado a la o al deudor y se ha fijado su medida por lo menos hasta quince días antes de la fecha de
+CoaCobroCoactivo.lean,121,coa,13,sí,no,1.0,267,267,sí,es actualmente exigible desde el día siguiente a la fecha en que suceda
+CoaCobroCoactivo.lean,122,coa,8,sí,no,1.0,267,267,sí,el cumplimiento o la falla de la condición
+CoaCobroCoactivo.lean,126,coa,18,sí,no,1.0,268,268,sí,la falta de alguno de los requisitos previstos en este artículo causa la nulidad del título de crédito
+CoaCobroCoactivo.lean,128,coa,8,sí,no,1.0,268,268,sí,de manera previa dentro del procedimiento administrativo pertinente
+CoaCobroCoactivo.lean,141,coa,10,sí,no,1.0,271,271,sí,dentro diez días contados desde la fecha de su notificación
+CoaCobroCoactivo.lean,149,coa,26,sí,no,1.0,269,269,sí,exclusivamente respecto a los requisitos del título de crédito o del derecho de la administración para su emisión dentro
+CoaCobroCoactivo.lean,156,coa,18,sí,no,1.0,279,279,sí,paguen la deuda o dimitan bienes dentro de tres días contados desde el siguiente al de la notificación
+CoaCobroCoactivo.lean,167,coa,23,sí,no,1.0,272 278 325 327,272,sí,únicamente puede suspender el procedimiento de ejecución coactiva si se ha concedido facilidades de pago o si la suspens
+CoaCobroCoactivo.lean,181,coa,26,sí,no,1.0,281,281,sí,monto máximo sobre el cual se podrá ordenar el secuestro la retención o la prohibición de enajenar bienes ascenderá al v
+CoaCobroCoactivo.lean,187,coa,9,sí,no,1.0,281,281,sí,acceder a la totalidad de los valores no retenidos
+CoaCobroCoactivo.lean,200,coa,29,sí,no,1.0,281,281,sí,incondicional y de cobro inmediato por el valor reflejado en el título de crédito que sustenta el procedimiento coactivo
+CoaCobroCoactivo.lean,213,coa,14,sí,no,1.0,281,281,sí,no podrá disponer el secuestro o la prohibición de enajenar de ningún otro bien
+CoaCobroCoactivo.lean,214,coa,10,sí,no,1.0,281,281,sí,y así sucesivamente hasta asegurar el pago de la obligación
+CoaCompetencia.lean,24,coa,15,sí,no,1.0,45,45,sí,cuyos órganos de dirección estén integrados en la mitad o más por delegados o representantes
+CoaCompetencia.lean,46,coa,21,sí,no,1.0,45,45,sí,puede crear reformar o suprimir los órganos o entidades de la administración pública central cualquiera sea su origen me
+CoaCompetencia.lean,48,coa,7,sí,no,1.0,45,45,sí,creadas por la constitución o la ley
+CoaCompetencia.lean,48,coa,24,sí,no,1.0,45,45,sí,únicamente se aplique para la modificación de la organización interna conforme a lo dispuesto en la norma que las creó n
+CoaCompetencia.lean,75,coa,11,sí,no,1.0,51 52,51,sí,determinación de su forma de integración y su dependencia o adscripción
+CoaCompetencia.lean,76,coa,8,sí,no,1.0,51 52,51,sí,especificación de los recursos necesarios para su funcionamiento
+CoaCompetencia.lean,77,coa,13,sí,no,1.0,51 52,51,sí,de los órganos competentes en materia de planificación y finanzas cuando se requiera
+CoaCompetencia.lean,78,coa,14,sí,no,1.0,51 52,52,sí,salvo que en el mismo acto se suprima o restrinja la competencia de estos
+CoaCompetencia.lean,88,coa,21,sí,no,1.0,47,47,sí,no requiere delegación o autorización alguna de un órgano o entidad superior salvo en los casos expresamente previstos e
+CoaCompetencia.lean,95,coa,17,sí,no,1.0,66,66,sí,sin especificar el órgano que la ejercerá corresponde a la máxima autoridad de esa administración pública determinarlo
+CoaCompetencia.lean,117,coa,21,sí,no,1.0,68,68,sí,salvo los casos de delegación avocación suplencia subrogación descentralización y desconcentración cuando se efectúen en
+CoaCompetencia.lean,157,coa,7,sí,no,1.0,69 72,69,sí,de la misma administración pública jerárquicamente dependientes
+CoaCompetencia.lean,158,coa,7,sí,no,1.0,69 72,69,sí,para la firma de sus actos administrativos
+CoaCompetencia.lean,159,coa,11,sí,no,1.0,69 72,69,sí,sujetos de derecho privado conforme con la ley de la materia
+CoaCompetencia.lean,160,coa,9,sí,no,1.0,69 72,69,sí,exige coordinación previa de los órganos o entidades afectados
+CoaCompetencia.lean,162,coa,14,sí,no,1.0,69 72,72,sí,las competencias reservadas por el ordenamiento jurídico a una entidad u órgano administrativo específico
+CoaCompetencia.lean,163,coa,13,sí,no,1.0,69 72,72,sí,se ejerzan por delegación salvo autorización expresa del órgano titular de la competencia
+CoaCompetencia.lean,164,coa,7,sí,no,1.0,69 72,72,sí,la adopción de disposiciones de carácter general
+CoaCompetencia.lean,164,coa,17,sí,no,1.0,69 72,72,sí,la resolución de reclamos en los órganos administrativos que hayan dictado los actos objeto de dicho reclamo
+CoaCompetencia.lean,166,coa,15,sí,no,1.0,69 72,72,sí,prestaciones en los contratos públicos cuando se la instrumenta con respecto a una contraprestación dineral
+CoaCompetencia.lean,208,coa,9,sí,no,1.0,70,70,sí,órgano delegante y la atribución para delegar dicha competencia
+CoaCompetencia.lean,209,coa,7,sí,no,1.0,70,70,sí,las competencias que son objeto de delegación
+CoaCompetencia.lean,209,coa,7,sí,no,1.0,70,70,sí,el plazo o condición cuando sean necesarios
+CoaCompetencia.lean,210,coa,7,sí,no,1.0,70,70,sí,las decisiones que pueden adoptarse por delegación
+CoaCompetencia.lean,216,coa,9,sí,no,1.0,71,71,sí,las decisiones delegadas se consideran adoptadas por el delegante
+CoaCompetencia.lean,232,coa,8,sí,no,1.0,73,73,sí,el cumplimiento del plazo o de la condición
+CoaCompetencia.lean,233,coa,16,sí,no,1.0,73,73,sí,el cambio de titular del órgano delegante o delegado no extingue la delegación de la competencia
+CoaCompetencia.lean,239,coa,11,sí,no,1.0,73,73,sí,dentro los tres días siguientes a la posesión de su cargo
+CoaCompetencia.lean,255,coa,27,sí,no,1.0,74,74,sí,cuando no se tenga la capacidad técnica o económica o cuando la demanda del servicio no pueda ser cubierta por empresas
+CoaCompetencia.lean,256,coa,7,sí,no,1.0,74,74,sí,no está sujeta al criterio de excepcionalidad
+CoaCompetencia.lean,257,coa,9,sí,no,1.0,74,74,sí,sino a los criterios de eficiencia y eficacia administrativas
+CoaCompetencia.lean,276,coa,21,sí,no,1.0,77,77,sí,cuando la ley especial no haya determinado la excepcionalidad de modo general le corresponde al presidente de la repúbli
+CoaCompetencia.lean,278,coa,9,sí,no,1.0,77,77,sí,le corresponde esta calificación a su máxima autoridad administrativa
+CoaCompetencia.lean,287,coa,12,sí,no,1.0,76,76,sí,la selección del gestor de derecho privado se efectuará mediante concurso público
+CoaConvalidacionYRevocatoria.lean,39,coa,18,sí,no,1.0,105 111,111,sí,ha sido oportunamente impugnado en la vía judicial sin que se haya convalidado previamente en la vía administrativa
+CoaConvalidacionYRevocatoria.lean,40,coa,9,sí,no,1.0,105 111,111,sí,la subsanación del vicio sea legal o físicamente imposible
+CoaConvalidacionYRevocatoria.lean,41,coa,12,sí,no,1.0,105 111,111,sí,el vicio haya tenido origen en las actuaciones de la persona interesada
+CoaConvalidacionYRevocatoria.lean,42,coa,10,sí,no,1.0,105 111,111,sí,la subsanación cause perjuicios a terceros o al interés general
+CoaConvalidacionYRevocatoria.lean,43,coa,7,sí,no,1.0,105 111,105,sí,el acto administrativo nulo no es convalidable
+CoaConvalidacionYRevocatoria.lean,58,coa,16,sí,no,1.0,110 111,110,sí,la convalidación produce efectos retroactivos desde la fecha en que se expidió el acto originalmente viciado
+CoaConvalidacionYRevocatoria.lean,59,coa,7,sí,no,1.0,110 111,111,sí,únicamente desde la fecha de su declaración
+CoaConvalidacionYRevocatoria.lean,70,coa,32,sí,no,1.0,113,113,sí,el decurso de los plazos para la interposición de los recursos administrativos inicia a partir de la fecha de notificaci
+CoaConvalidacionYRevocatoria.lean,93,coa,10,sí,no,1.0,114,114,sí,en la fecha de la actuación por parte del interesado
+CoaConvalidacionYRevocatoria.lean,94,coa,8,sí,no,1.0,114,114,sí,en la fecha de expedición del acto administrativo
+CoaConvalidacionYRevocatoria.lean,94,coa,11,sí,no,1.0,114,114,sí,en la fecha en que el acto administrativo haya causado estado
+CoaConvalidacionYRevocatoria.lean,95,coa,11,sí,no,1.0,114,114,sí,desde la fecha en que se ha producido el evento preclusivo
+CoaConvalidacionYRevocatoria.lean,101,coa,12,sí,no,1.0,114,114,sí,siempre que del vicio no se derive la nulidad del procedimiento administrativo
+CoaConvalidacionYRevocatoria.lean,124,coa,15,sí,no,1.0,116 118 132,116,sí,no pueden efectuarse si han transcurrido tres años desde que se notificó el acto administrativo
+CoaConvalidacionYRevocatoria.lean,126,coa,17,sí,no,1.0,116 118 132,132,sí,por la máxima autoridad administrativa en cualquier momento a iniciativa propia o por insinuación de persona interesada
+CoaConvalidacionYRevocatoria.lean,145,coa,8,sí,no,1.0,115,115,sí,las máximas autoridades de las respectivas administraciones públicas
+CoaConvalidacionYRevocatoria.lean,146,coa,8,sí,no,1.0,115,115,sí,declaración judicial de lesividad previa a la revocatoria
+CoaConvalidacionYRevocatoria.lean,163,coa,18,sí,no,1.0,115,115,sí,no puede anularse en vía administrativa cuando la persona interesada o el tercero que resultarían afectadas presentan op
+CoaConvalidacionYRevocatoria.lean,164,coa,8,sí,no,1.0,115,115,sí,la anulación únicamente se efectuará en vía judicial
+CoaConvalidacionYRevocatoria.lean,168,coa,29,sí,no,1.0,118,118,sí,siempre que tal revocatoria no constituya dispensa o exención no permitida por el ordenamiento jurídico o sea contraria
+CoaConvalidacionYRevocatoria.lean,175,coa,28,sí,no,1.0,132,132,sí,el transcurso del plazo de dos meses desde el día siguiente al inicio del procedimiento de revisión de oficio sin dictar
+CoaConvalidacionYRevocatoria.lean,194,coa,18,sí,no,1.0,133,133,sí,dentro de los tres días siguientes al de la notificación del acto administrativo la persona interesada puede solicitar
+CoaConvalidacionYRevocatoria.lean,199,coa,11,sí,no,1.0,133,133,sí,debe decidir lo que corresponde en un término de tres días
+CoaConvalidacionYRevocatoria.lean,202,coa,15,sí,no,1.0,133,133,sí,no interrumpe la tramitación del procedimiento ni los plazos para la interposición de los recursos
+CoaEmbargo.lean,33,coa,19,sí,no,1.0,282,282,sí,si la o el deudor no paga la deuda ni dimite bienes para el embargo en el término dispuesto
+CoaEmbargo.lean,34,coa,22,sí,no,1.0,282,282,sí,la dimisión de bienes es maliciosa o los bienes dimitidos por la o el deudor son manifiestamente inútiles para alcanzar
+CoaEmbargo.lean,35,coa,13,sí,no,1.0,282,282,sí,se encuentran situados fuera del país o en general son de difícil acceso
+CoaEmbargo.lean,36,coa,10,sí,no,1.0,282,282,sí,si los bienes dimitidos no alcanzan a cubrir el crédito
+CoaEmbargo.lean,58,coa,11,sí,no,1.0,283,283,sí,los bienes sobre los que se haya ejecutado una medida cautelar
+CoaEmbargo.lean,59,coa,8,sí,no,1.0,283,283,sí,los de mayor liquidez a los de menor
+CoaEmbargo.lean,59,coa,9,sí,no,1.0,283,283,sí,los que requieran de menores exigencias para la ejecución
+CoaEmbargo.lean,60,coa,10,sí,no,1.0,283,283,sí,los que mayor facilidad ofrezcan para su remate o transferencia
+CoaEmbargo.lean,84,coa,29,sí,no,1.0,285,285,sí,en un término de tres días bajo la prevención de ser multado con el 10 de un salario básico unificado del trabajador en
+CoaEmbargo.lean,103,coa,34,sí,no,1.0,287,287,sí,es responsable solidario del pago de la obligación si dentro de tres días de la notificación no opone objeción admisible
+CoaEmbargo.lean,122,coa,22,sí,no,1.0,288,288,sí,siempre y cuando el valor sea suficiente para cancelar el capital sus intereses y costas en caso contrario continuará po
+CoaEmbargo.lean,133,coa,8,sí,no,1.0,288,288,sí,se efectuará el remate en la forma común
+CoaEmbargo.lean,138,coa,14,sí,no,1.0,289 291,289,sí,dentro del término de diez días desde la fecha en que hayan sido notificadas
+CoaEmbargo.lean,140,coa,13,sí,no,1.0,289 291,291,sí,dentro del término de tres días con notificación a la o al deudor
+CoaEmbargo.lean,144,coa,14,sí,no,1.0,291,291,sí,previa autorización de allanamiento emitida por la o el juzgador de contravenciones del lugar
+CoaEmbargo.lean,164,coa,16,sí,no,1.0,292 294,292,sí,no impide el embargo dispuesto por la o el ejecutor en el procedimiento de ejecución coactiva
+CoaEmbargo.lean,165,coa,11,sí,no,1.0,292 294,292,sí,tenga derecho preferente al que le corresponde a la administración pública
+CoaEmbargo.lean,167,coa,20,sí,no,1.0,292 294,294,sí,con crédito preferente de conformidad con el régimen común no pueden cancelarse por embargos decretados posteriormente p
+CoaEmbargo.lean,177,coa,12,sí,no,1.0,293,293,sí,subsisten no obstante el embargo practicado en el procedimiento de ejecución coactiva
+CoaEmbargo.lean,178,coa,6,sí,no,1.0,293,293,sí,por el ministerio de la ley
+CoaEmbargo.lean,184,coa,27,sí,no,1.0,297,297,sí,un plazo no mayor a cinco días que podrá ser prorrogado por una sola vez a petición de la o del perito salvo casos espec
+CoaEmbargo.lean,194,coa,6,sí,no,1.0,298,133 285 298,sí,en un término de tres días
+CoaEmbargo.lean,195,coa,14,sí,no,1.0,298,298,sí,el criterio de las o los peritos no será vinculante para el órgano ejecutor
+CoaFacilidadesDePago.lean,23,coa,6,sí,no,1.0,273,63 85 88 273,sí,en el término de tres días
+CoaFacilidadesDePago.lean,26,coa,11,sí,no,1.0,274,274,sí,a partir de la notificación con el requerimiento de pago voluntario
+CoaFacilidadesDePago.lean,27,coa,13,sí,no,1.0,274,274,sí,mientras se encuentre en curso la etapa de remate de los bienes embargados
+CoaFacilidadesDePago.lean,32,coa,22,sí,no,1.0,274,274,sí,la determinación de la obligación incluirá los gastos en los que haya incurrido la administración pública hasta la fecha
+CoaFacilidadesDePago.lean,37,coa,15,sí,no,1.0,275,275,sí,se requerirá garante o fiador únicamente cuando la garantía para la obligación no sea suficiente
+CoaFacilidadesDePago.lean,66,coa,8,sí,no,1.0,276,276,sí,cien salarios básicos unificados del trabajador en general
+CoaFacilidadesDePago.lean,72,coa,5,sí,no,1.0,276,276,sí,superior a cien salarios básicos
+CoaFacilidadesDePago.lean,73,coa,7,sí,no,1.0,276,276,sí,igual o menor a cien salarios básicos
+CoaFacilidadesDePago.lean,74,coa,8,sí,no,1.0,276,276,sí,únicamente se ha ofertado mecanismos automatizados de débito
+CoaFacilidadesDePago.lean,75,coa,14,sí,no,1.0,276,276,sí,el 50 de los ingresos de la o del deudor en el mismo periodo
+CoaFacilidadesDePago.lean,80,coa,26,sí,no,1.0,278,278,sí,por una última vez a otra facilidad de pago con el pago de un monto que represente al menos el diez por ciento del capit
+CoaFacilidadesDePago.lean,85,coa,10,sí,no,1.0,276 278,276,sí,ya han sido objeto de concesión de facilidades de pago
+CoaFacilidadesDePago.lean,87,coa,12,sí,no,1.0,276 278,276,sí,de manera excepcional y por única vez un convenio de pago adicional
+CoaFacilidadesDePago.lean,94,coa,8,sí,no,1.0,276,276,sí,alterar la prelación de créditos del régimen común
+CoaFacilidadesDePago.lean,95,coa,11,sí,no,1.0,276,276,sí,de manera ostensible el riesgo de no poder efectuarse la recuperación
+CoaFacilidadesDePago.lean,125,coa,8,sí,no,1.0,277,277,sí,en diez días la cantidad ofrecida al contado
+CoaFacilidadesDePago.lean,139,coa,19,sí,no,1.0,277,277,sí,en plazos que no excedan de veinte y cuatro meses contados desde la fecha de notificación de la resolución
+CoaFacilidadesDePago.lean,140,coa,10,sí,no,1.0,277,277,sí,salvo que haya previsto un régimen distinto en la ley
+CoaFacilidadesDePago.lean,141,coa,6,sí,no,1.0,277,277,sí,podrán no atender el plazo máximo
+CoaFacilidadesDePago.lean,141,coa,10,sí,no,1.0,277,277,sí,sus propios plazos máximos de conformidad con la normativa interna
+CoaFacilidadesDePago.lean,155,coa,10,sí,no,1.0,277,277,sí,podrán considerar un período de gracia mínimo de 12 meses
+CoaFacilidadesDePago.lean,170,coa,16,sí,no,1.0,278,278,sí,no se puede iniciar el procedimiento de ejecución coactiva o se debe suspender hasta la resolución
+CoaFacilidadesDePago.lean,171,coa,13,sí,no,1.0,278,278,sí,suspensión del procedimiento administrativo hasta la fecha de pago íntegro de la obligación
+CoaFacilidadesDePago.lean,178,coa,15,sí,no,1.0,278,278,sí,siempre y cuando existan otras garantías suficientes que cubran el monto total de la obligación
+CoaFacilidadesDePago.lean,183,coa,19,sí,no,1.0,278,278,sí,sin que pueda alegarse prescripción por haberse suspendido el transcurso del tiempo por la concesión de facilidades de p
+CoaNotificacion.lean,31,coa,25,sí,no,1.0,164,164,sí,la notificación de la primera actuación de las administraciones públicas se realizará personalmente por boleta o a travé
+CoaNotificacion.lean,33,coa,18,sí,no,1.0,164,164,sí,por cualquier medio físico o digital que permita tener constancia de la transmisión y recepción de su contenido
+CoaNotificacion.lean,44,coa,22,sí,no,1.0,166,166,sí,por medio de dos boletas que se entregarán en días distintos en su domicilio o residencia a cualquier persona de la fami
+CoaNotificacion.lean,46,coa,20,sí,no,1.0,166,166,sí,mediante una sola boleta en caso de que la persona interesada haya fijado su domicilio de conformidad con este código
+CoaNotificacion.lean,78,coa,34,sí,no,1.0,167,167,sí,es nula cuando la administración pública tiene o puede tener por cualquier mecanismo legal acceso a la identificación de
+CoaNotificacion.lean,95,coa,8,sí,no,1.0,168,168,sí,publicaciones que se realizarán en dos fechas distintas
+CoaNotificacion.lean,95,coa,11,sí,no,1.0,168,168,sí,serán nulas las publicaciones que contengan un extracto del acto administrativo
+CoaNotificacion.lean,100,coa,29,sí,no,1.0,168,168,sí,mensajes que se transmitirán en dos fechas distintas por lo menos tres veces al día en una radiodifusora de la localidad
+CoaNotificacion.lean,102,coa,9,sí,no,1.0,168,168,sí,este sea el principal medio de comunicación del lugar
+CoaNotificacion.lean,120,coa,13,sí,no,1.0,168,168,sí,el acto administrativo se considera notificado transcurridos diez días después de su publicación
+CoaNotificacion.lean,132,coa,23,sí,no,1.0,170,170,sí,a tres miembros de la comunidad que sean reconocidos como sus dirigentes y por carteles que se fijarán en los lugares má
+CoaNotificacion.lean,134,coa,16,sí,no,1.0,170,170,sí,se entregará copias en el idioma de la comunidad en la que se realiza la diligencia
+CoaNotificacion.lean,155,coa,15,sí,no,1.0,172,172,sí,una casilla judicial ubicada en el lugar en el que se tramita el procedimiento administrativo
+CoaNotificacion.lean,156,coa,19,sí,no,1.0,172,172,sí,únicamente en los casos en que la administración pública haya habilitado previamente un sistema de notificación por corr
+CoaNotificacion.lean,164,coa,21,sí,no,1.0,172,172,sí,se entenderá notificado a los tres días de que el órgano competente lo haya puesto a disposición de la persona interesad
+CoaNotificacion.lean,174,coa,18,sí,no,1.0,173,173,sí,se ordenará en el término máximo de tres días a partir de la fecha en que se dictó
+CoaNotificacion.lean,175,coa,15,sí,no,1.0,173,173,sí,el incumplimiento de este término no es causa que determine la invalidez de la notificación
+CoaOrganosColegiados.lean,26,coa,18,sí,no,1.0,54,54,sí,los órganos colegiados se integran en número impar y con un mínimo de tres personas naturales o jurídicas
+CoaOrganosColegiados.lean,42,coa,15,sí,no,1.0,55,55,sí,en ningún caso serán competentes para conocer y resolver recursos de impugnación en vía administrativa
+CoaOrganosColegiados.lean,49,coa,19,sí,no,1.0,58,58,sí,para la instalación de un órgano colegiado se requiere la presencia al menos de la mitad de sus miembros
+CoaOrganosColegiados.lean,63,coa,18,sí,no,1.0,58,58,sí,las decisiones se adoptarán por la mayoría simple de votos afirmativos de los miembros asistentes a la sesión
+CoaOrganosColegiados.lean,130,coa,17,sí,no,1.0,59,59,sí,por cualquier medio del que quede constancia en el expediente con al menos un día de anticipación
+CoaOrganosColegiados.lean,131,coa,21,sí,no,1.0,59,59,sí,en la convocatoria constará el orden del día y se acompañará los documentos que deban ser tratados en la correspondiente
+CoaOrganosColegiados.lean,152,coa,8,sí,no,1.0,60,60,sí,la mayoría de los miembros del órgano colegiado
+CoaOrganosColegiados.lean,153,coa,8,sí,no,1.0,60,60,sí,motivada debidamente en una situación de excepcional gravedad
+CoaOrganosColegiados.lean,154,coa,10,sí,no,1.0,60,60,sí,requerida por la mayoría de los miembros del órgano colegiado
+CoaOrganosColegiados.lean,154,coa,15,sí,no,1.0,60,60,sí,se haya negado a efectuarla dentro de un período de tres meses desde el requerimiento
+CoaOrganosColegiados.lean,155,coa,15,sí,no,1.0,60,60,sí,cuando sea necesario nombrar al presidente o quien lo sustituya en caso de ausencia definitiva
+CoaOrganosColegiados.lean,161,coa,13,sí,no,1.0,60,60,sí,cuando participen en ella todos sus miembros y adopten sus decisiones por unanimidad
+CoaOrganosColegiados.lean,183,coa,5,sí,no,1.0,62,62,sí,nómina de los miembros asistentes
+CoaOrganosColegiados.lean,184,coa,7,sí,no,1.0,62,62,sí,aspectos principales de los debates y deliberaciones
+CoaOrganosColegiados.lean,184,coa,11,sí,no,1.0,62,62,sí,decisiones adoptadas con la respectiva responsabilidad prevista en el ordenamiento jurídico
+CoaOrganosColegiados.lean,204,coa,26,sí,no,1.0,63,63,sí,cuando los miembros del órgano voten en contra o se abstengan quedan exentos de la responsabilidad que en su caso pueda
+CoaOrganosColegiados.lean,217,coa,19,sí,no,1.0,63,63,sí,su voto particular por escrito en el término de tres días desde la fecha de finalización de la sesión
+CoaRecursosAdministrativos.lean,23,coa,22,sí,no,1.0,224,224,sí,el término para la interposición del recurso de apelación es de diez días contados a partir de la notificación del acto
+CoaRecursosAdministrativos.lean,41,coa,10,sí,no,1.0,217 219 224,217,sí,solo el acto administrativo puede ser impugnado en vía administrativa
+CoaRecursosAdministrativos.lean,41,coa,12,sí,no,1.0,217 219 224,217,sí,la elección de la vía judicial impide la impugnación en vía administrativa
+CoaRecursosAdministrativos.lean,42,coa,15,sí,no,1.0,217 219 224,219,sí,el acto expedido por la máxima autoridad administrativa solo puede ser impugnado en vía judicial
+CoaRecursosAdministrativos.lean,79,coa,11,sí,no,1.0,218,218,sí,se ha expedido un acto administrativo producto del recurso de apelación
+CoaRecursosAdministrativos.lean,80,coa,17,sí,no,1.0,218,218,sí,ha fenecido el plazo para interposición del recurso de apelación y no se ha ejercido el derecho
+CoaRecursosAdministrativos.lean,81,coa,13,sí,no,1.0,218,218,sí,se ha interpuesto acción contenciosa administrativa respecto del acto del que se trate
+CoaRecursosAdministrativos.lean,86,coa,12,sí,no,1.0,218,218,sí,el acto administrativo es firme cuando no admite impugnación en ninguna vía
+CoaRecursosAdministrativos.lean,96,coa,6,sí,no,1.0,221 225,87 151 221,sí,en el término de cinco días
+CoaRecursosAdministrativos.lean,97,coa,6,sí,no,1.0,221 225,194 225,sí,en un término de cinco días
+CoaRecursosAdministrativos.lean,101,coa,17,sí,no,1.0,223,223,sí,la resolución de la impugnación en ningún caso podrá agravar la situación inicial de la persona interesada
+CoaRecursosAdministrativos.lean,108,coa,14,sí,no,1.0,227,227,sí,únicamente si la causa que la provoca tiene influencia en la decisión del proceso
+CoaRecursosAdministrativos.lean,119,coa,19,sí,no,1.0,228,228,sí,no se requieran actuaciones adicionales que el órgano que resuelve el recurso esté impedido de ejecutarlas por sí mismo
+CoaRecursosAdministrativos.lean,120,coa,7,sí,no,1.0,228,228,sí,se resolverá sobre el fondo del asunto
+CoaRecursosAdministrativos.lean,121,coa,13,sí,no,1.0,228,228,sí,corrija los vicios que motivan la nulidad y emita el acto administrativo sustitutivo
+CoaRecursosAdministrativos.lean,139,coa,20,sí,no,1.0,229,229,sí,no suspenderá la ejecución del acto impugnado salvo que la persona interesada lo solicite dentro del término de tres día
+CoaRecursosAdministrativos.lean,141,coa,11,sí,no,1.0,229,229,sí,que la ejecución pueda causar perjuicios de imposible o difícil reparación
+CoaRecursosAdministrativos.lean,141,coa,15,sí,no,1.0,229,229,sí,que la impugnación se fundamente en alguna de las causas de nulidad de pleno derecho
+CoaRecursosAdministrativos.lean,148,coa,5,sí,no,1.0,229,229,sí,se entenderá como negativa tácita
+CoaRecursosAdministrativos.lean,161,coa,19,sí,no,1.0,230,230,sí,el plazo máximo para resolver y notificar la resolución es de un mes contado desde la fecha de interposición
+CoaRecursosAdministrativos.lean,168,coa,8,sí,no,1.0,231,231,sí,término de tres días contados desde la notificación
+CoaRecursosAdministrativos.lean,169,coa,13,sí,no,1.0,231,231,sí,en un término no mayor a siete días desde la interposición del recurso
+CoaRecursosAdministrativos.lean,180,coa,8,sí,no,1.0,231,231,sí,no suspende la ejecución del acto administrativo impugnado
+CoaRecursosAdministrativos.lean,181,coa,15,sí,no,1.0,231,231,sí,suspenderá en el portal institucional la continuación del procedimiento hasta la resolución del recurso interpuesto
+CoaRecursosAdministrativos.lean,214,coa,17,sí,no,1.0,232,232,sí,dentro del plazo de un año siguiente a la fecha de la notificación de la resolución impugnada
+CoaRecursosAdministrativos.lean,215,coa,43,sí,no,1.0,232,232,sí,en los demás casos el término es de veinte días contados desde la fecha en que se tiene conocimiento de los documentos d
+CoaRecursosAdministrativos.lean,228,coa,9,sí,no,1.0,232,232,sí,cuando el asunto ha sido resuelto en vía judicial
+CoaRecursosAdministrativos.lean,250,coa,9,sí,no,1.0,233,233,sí,no se funde en alguna de las causales previstas
+CoaRecursosAdministrativos.lean,250,coa,13,sí,no,1.0,233,233,sí,se hayan desestimado en cuanto al fondo otras revisiones de terceros sustancialmente iguales
+CoaRecursosAdministrativos.lean,255,coa,23,sí,no,1.0,233 234,233,sí,transcurrido el término de veinte días desde la interposición del recurso sin haberse dictado y notificado la admisión d
+CoaRecursosAdministrativos.lean,256,coa,9,sí,no,1.0,233 234,234,sí,debe ser resuelto en el plazo de un mes
+CoaRemate.lean,36,coa,17,sí,no,1.0,295,295,sí,los bienes de los que se trate sean semovientes y el costo de su mantenimiento resulte oneroso
+CoaRemate.lean,37,coa,13,sí,no,1.0,295,295,sí,bienes fungibles o de artículos de fácil descomposición o con fecha de expiración
+CoaRemate.lean,38,coa,13,sí,no,1.0,295,295,sí,cuando en el remate no se haya llegado a la realización del bien
+CoaRemate.lean,47,coa,16,sí,no,1.0,301,301,sí,con el término de por lo menos veinte días de anticipación a la fecha del remate
+CoaRemate.lean,55,coa,22,sí,no,1.0,301,301,sí,el 10 de la postura realizada si la postura contempla el pago a plazo se entregará el 15 de la postura realizada
+CoaRemate.lean,56,coa,16,sí,no,1.0,301,301,sí,exento del depósito del 10 salvo que en la audiencia única se hayan admitido tercerías coadyuvantes
+CoaRemate.lean,67,coa,9,sí,no,1.0,308 404,308,sí,al valor de su crédito sin consignar el 10
+CoaRemate.lean,68,coa,9,sí,no,1.0,308 404,308,sí,superior al valor del crédito materia de la ejecución
+CoaRemate.lean,69,coa,8,sí,no,1.0,308 404,308,sí,de lo que la oferta exceda al crédito
+CoaRemate.lean,82,coa,10,sí,no,1.0,302,302,sí,no podrán ser inferiores al 100 del avalúo pericial efectuado
+CoaRemate.lean,83,coa,17,sí,no,1.0,302,302,sí,en tercer señalamiento se realizará el remate sobre la base de la mitad del precio del avalúo
+CoaRemate.lean,121,coa,26,sí,no,1.0,303 401,303,sí,plazos que excedan de cinco años contados desde el día del remate ni las que no ofrezcan el pago de por lo menos el inte
+CoaRemate.lean,122,coa,6,sí,no,1.0,303 401,303,sí,todo pago se hará al contado
+CoaRemate.lean,123,coa,14,sí,no,1.0,303 401,303,sí,a menos que el órgano ejecutor y la o el ejecutado convengan lo contrario
+CoaRemate.lean,135,coa,23,sí,no,1.0,303,303,sí,de existir posturas iguales se preferirá la que se haya ingresado en primer lugar salvo que se trate de postura del órga
+CoaRemate.lean,144,coa,17,sí,no,1.0,306,306,sí,se notificará dentro de las cuarenta y ocho horas siguientes al de la realización de la audiencia
+CoaRemate.lean,164,coa,33,sí,no,1.0,304,304,sí,hayan intervenido en el procedimiento de ejecución las y los servidores públicos de la respectiva administración así com
+CoaRemate.lean,189,coa,9,sí,no,1.0,310,310,sí,siempre que no haya otra u otro postor admitido
+CoaRemate.lean,195,coa,12,sí,no,1.0,310,310,sí,únicamente puede reclamarse con la impugnación del acto administrativo de calificación definitiva
+CoaRemate.lean,196,coa,5,sí,no,1.0,310,310,sí,puede proponerse como acción directa
+CoaRemate.lean,197,coa,8,sí,no,1.0,310,310,sí,dentro de seis meses de efectuado el remate
+CoaRemate.lean,208,coa,28,sí,no,1.0,305,305,sí,derecho preferente para adjudicarse los bienes ofrecidos en remate a falta de posturas por el 100 del bien caso contrari
+CoaRemate.lean,222,coa,15,sí,no,1.0,311 312,311,sí,dentro del término de diez días de notificado el acto administrativo de calificación de posturas
+CoaRemate.lean,223,coa,5,sí,no,1.0,311 312,140 252 256 312,sí,el término de diez días
+CoaRemate.lean,230,coa,30,sí,no,1.0,312 313,313,sí,la diferencia entre el precio aceptado por la o el postor cuya oferta se declaró preferente y el ofrecido por la o el po
+CoaRemate.lean,232,coa,18,sí,no,1.0,312 313,312,sí,con la cantidad que haya consignado al tiempo de hacer la postura y si falta con otros bienes
+CoaRemate.lean,243,coa,20,sí,no,1.0,316,316,sí,dentro de los tres días siguientes a la presentación de la postura única o del día señalado para la subasta
+CoaRemate.lean,245,coa,12,sí,no,1.0,316,316,sí,dentro de los tres días contados desde la fecha de su notificación
+CoaRemate.lean,258,coa,18,sí,no,1.0,263 318,318,sí,serán apelables exclusivamente el acto administrativo de admisión y calificación de postura y el acto administrativo de
+CoaRemate.lean,260,coa,5,sí,no,1.0,263 318,263,sí,el único medio de impugnación
+CoaRemate.lean,260,coa,10,sí,no,1.0,263 318,263,sí,el ejercicio de la acción contenciosa ante los tribunales competentes
+CoaRemate.lean,266,coa,20,sí,no,1.0,317 412,317,sí,en concepto del principal de su crédito intereses indemnizaciones y costas el sobrante se entregará a la o al deudor
+CoaRemate.lean,281,coa,13,sí,no,1.0,319 320,319,sí,según el orden de enunciación por el 100 de la base del remate
+CoaRemate.lean,282,coa,7,sí,no,1.0,319 320,319,sí,otras administraciones públicas que requieran los bienes
+CoaRemate.lean,282,coa,10,sí,no,1.0,319 320,319,sí,personas jurídicas de derecho privado con finalidad social o pública
+CoaRemate.lean,283,coa,10,sí,no,1.0,319 320,320,sí,a un valor inferior al 100 del avalúo de base
+CoaRemate.lean,295,coa,6,sí,no,1.0,321,321,sí,valor del bien a la deuda
+CoaResponsabilidad.lean,42,coa,39,sí,no,1.0,334,334,sí,aquel que la persona no tiene la obligación jurídica de soportar o que resulte de la violación del principio de igualdad
+CoaResponsabilidad.lean,47,coa,11,sí,no,1.0,330 331 334 337,330,sí,las instituciones del sector público con excepción de la función judicial
+CoaResponsabilidad.lean,48,coa,5,sí,no,1.0,330 331 334 337,330,sí,incluso cuando estas sean lícitas
+CoaResponsabilidad.lean,48,coa,11,sí,no,1.0,330 331 334 337,331,sí,la falta o deficiencia en la provisión de un servicio público
+CoaResponsabilidad.lean,49,coa,6,sí,no,1.0,330 331 334 337,331,sí,la existencia de un nexo causal
+CoaResponsabilidad.lean,50,coa,21,sí,no,1.0,330 331 334 337,334,sí,que no se hubiesen podido prever o evitar según el estado de los conocimientos de la ciencia o de la técnica
+CoaResponsabilidad.lean,51,coa,21,sí,no,1.0,330 331 334 337,337,sí,el caso fortuito la fuerza mayor la culpa de la víctima o el hecho de un tercero son eximentes de responsabilidad
+CoaResponsabilidad.lean,76,coa,5,sí,no,1.0,332,332,sí,la responsabilidad es de este
+CoaResponsabilidad.lean,76,coa,12,sí,no,1.0,332,332,sí,la responsabilidad es del correspondiente delegatario o concesionario y subsidiariamente del estado
+CoaResponsabilidad.lean,92,coa,6,sí,no,1.0,339,339,sí,gestión conjunta de varias administraciones públicas
+CoaResponsabilidad.lean,93,coa,18,sí,no,1.0,339,339,sí,para cada administración pública atendiendo a los criterios de competencia interés público tutelado e intensidad de la i
+CoaResponsabilidad.lean,113,coa,13,sí,no,1.0,338,338,sí,la persona que alegue debe probar el daño sufrido y el nexo causal
+CoaResponsabilidad.lean,114,coa,14,sí,no,1.0,338,338,sí,la prueba de los eximentes de responsabilidad y la prueba de la diligencia exigible
+CoaResponsabilidad.lean,122,coa,21,sí,no,1.0,340,340,sí,en el término de noventa días desde el día siguiente al de la actuación u omisión administrativa que originó el daño
+CoaResponsabilidad.lean,134,coa,8,sí,no,1.0,333 344,333,sí,generaron el daño por dolo o culpa grave
+CoaResponsabilidad.lean,135,coa,15,sí,no,1.0,333 344,344,sí,declarada la responsabilidad extracontractual del estado y efectuado el pago completo de la respectiva indemnización
+CoaResponsabilidad.lean,136,coa,7,sí,no,1.0,333 344,344,sí,deberá ser declarada en el proceso judicial
+CoaResponsabilidad.lean,145,coa,27,sí,no,1.0,344,344,sí,la acción prescribirá en cuatro años contados a partir de la fecha en que se efectuó el pago único o el último si se efe
+CoaSancionador.lean,31,coa,6,sí,no,1.0,245,245,sí,al año para las infracciones leves
+CoaSancionador.lean,31,coa,8,sí,no,1.0,245,245,sí,a los tres años para las infracciones graves
+CoaSancionador.lean,32,coa,9,sí,no,1.0,245,245,sí,a los cinco años para las infracciones muy graves
+CoaSancionador.lean,46,coa,9,sí,no,1.0,245,245,sí,desde el día siguiente al de comisión del hecho
+CoaSancionador.lean,46,coa,13,sí,no,1.0,245,245,sí,desde el día siguiente al cese de los hechos constitutivos de la infracción
+CoaSancionador.lean,47,coa,16,sí,no,1.0,245,245,sí,desde el día siguiente a aquel en que la administración pública tenga conocimiento de los hechos
+CoaSancionador.lean,69,coa,13,sí,no,1.0,244,244,sí,esto no impide la iniciación de otro procedimiento mientras no opere la prescripción
+CoaSancionador.lean,81,coa,15,sí,no,1.0,245 246 247,246,sí,también prescriben por el transcurso del tiempo desde que el acto administrativo ha causado estado
+CoaSancionador.lean,82,coa,21,sí,no,1.0,245 246 247,247,sí,el plazo de prescripción comienza a contarse desde el día siguiente a aquel en que el acto administrativo ha causado est
+CoaSancionador.lean,84,coa,8,sí,no,1.0,245 246 247,245,sí,y las sanciones que por ellas se impongan
+CoaSancionador.lean,102,coa,51,sí,no,1.0,247,247,sí,el cómputo del plazo de prescripción se interrumpe por el inicio del procedimiento de ejecución de la sanción si las act
+CoaSancionador.lean,134,coa,15,sí,no,1.0,248,248,sí,debida separación entre la función instructora y la sancionadora que corresponderá a servidores públicos distintos
+CoaSancionador.lean,135,coa,15,sí,no,1.0,248,248,sí,en ningún caso se impondrá una sanción sin que se haya tramitado el necesario procedimiento
+CoaSancionador.lean,137,coa,23,sí,no,1.0,248,248,sí,así como de la identidad del instructor de la autoridad competente para imponer la sanción y de la norma que atribuya ta
+CoaSancionador.lean,142,coa,6,sí,no,1.0,248,248,sí,mantiene su estatus jurídico de inocencia
+CoaSancionador.lean,142,coa,11,sí,no,1.0,248,248,sí,mientras no exista un acto administrativo firme que resuelva lo contrario
+CoaSancionador.lean,149,coa,13,sí,no,1.0,259,259,sí,en los casos en que se aprecie identidad de sujeto objeto y causa
+CoaSancionador.lean,150,coa,7,sí,no,1.0,259,259,sí,independientemente de la responsabilidad civil o penal
+CoaSancionador.lean,157,coa,24,sí,no,1.0,255,255,sí,dispone de un término de diez días para alegar aportar documentos o información que estime conveniente y solicitar la pr
+CoaSancionador.lean,162,coa,26,sí,no,1.0,252,252,sí,en el término de diez días este se considerará como el dictamen previsto en este código cuando contenga un pronunciamien
+CoaSancionador.lean,178,coa,25,sí,no,1.0,253,253,sí,el cumplimiento voluntario de la sanción por parte de la o del inculpado en cualquier momento anterior a la resolución i
+CoaSancionador.lean,189,coa,20,sí,no,1.0,256,256,sí,la carga de la prueba corresponde a la administración pública salvo en lo que respecta a los eximentes de responsabilida
+CoaSancionador.lean,205,coa,9,sí,no,1.0,257,257,sí,la determinación de la infracción con todas sus circunstancias
+CoaSancionador.lean,206,coa,9,sí,no,1.0,257,257,sí,los elementos en los que se funda la instrucción
+CoaSancionador.lean,207,coa,13,sí,no,1.0,257,257,sí,la disposición legal que sanciona el acto por el que se le inculpa
+CoaSancionador.lean,207,coa,6,sí,no,1.0,257,257,sí,la sanción que se pretende imponer
+CoaSancionador.lean,215,coa,22,sí,no,1.0,258,258,sí,expedirá nuevo acto de inicio dispondrá la reproducción íntegra de las actuaciones efectuadas y ordenará el archivo del
+CoaSancionador.lean,223,coa,6,sí,no,1.0,260,260,sí,la determinación de la persona responsable
+CoaSancionador.lean,223,coa,6,sí,no,1.0,260,260,sí,la singularización de la infracción cometida
+CoaSancionador.lean,224,coa,6,sí,no,1.0,260,260,sí,la valoración de la prueba practicada
+CoaSancionador.lean,224,coa,15,sí,no,1.0,260,260,sí,la sanción que se impone o la declaración de inexistencia de la infracción o responsabilidad
+CoaSancionador.lean,225,coa,8,sí,no,1.0,260,260,sí,las medidas cautelares necesarias para garantizar su eficacia
+CoaSancionador.lean,226,coa,10,sí,no,1.0,260,260,sí,hechos distintos a los determinados en el curso del procedimiento
+CoaSancionador.lean,241,coa,7,sí,no,1.0,229 260,229,sí,deben ser ejecutados luego de su notificación
+CoaSancionador.lean,242,coa,13,sí,no,1.0,229 260,260,sí,el acto administrativo es ejecutivo desde que causa estado en la vía administrativa
+CoaSilencioYCaducidad.lean,29,coa,21,sí,no,1.0,202,202,sí,el vencimiento de los plazos previstos para resolver no exime al órgano competente de su obligación de emitir el acto ad
+CoaSilencioYCaducidad.lean,30,coa,7,sí,no,1.0,202,202,sí,la falta u oscuridad de la ley
+CoaSilencioYCaducidad.lean,33,coa,21,sí,no,1.0,203 204,203,sí,se expedirá y notificará en el plazo máximo de un mes contado a partir de terminado el plazo de la prueba
+CoaSilencioYCaducidad.lean,34,coa,8,sí,no,1.0,203 204,204,sí,se puede ampliar el plazo hasta dos meses
+CoaSilencioYCaducidad.lean,48,coa,10,sí,no,1.0,206,206,sí,sin sujetarse a los requisitos y formalidades del procedimiento administrativo
+CoaSilencioYCaducidad.lean,49,coa,5,sí,no,1.0,206,206,sí,la administración requerirá autorización judicial
+CoaSilencioYCaducidad.lean,57,coa,10,sí,no,1.0,207,207,sí,deberán ser resueltos en el término de treinta 30 días
+CoaSilencioYCaducidad.lean,78,coa,11,sí,no,1.0,207,207,sí,con excepción de las solicitudes de acceso a la información pública
+CoaSilencioYCaducidad.lean,79,coa,18,sí,no,1.0,207,207,sí,vencido el cual sin que se haya notificado la decisión que lo resuelva se entenderá que es positiva
+CoaSilencioYCaducidad.lean,80,coa,14,sí,no,1.0,207,207,sí,no debe incurrir en ninguna de las causales de nulidad prescritas por este código
+CoaSilencioYCaducidad.lean,131,coa,7,sí,no,1.0,207,207,sí,título de ejecución en la vía judicial
+CoaSilencioYCaducidad.lean,131,coa,17,sí,no,1.0,207,207,sí,una declaración bajo juramento de que no le ha sido notificada la decisión dentro del término previsto
+CoaSilencioYCaducidad.lean,133,coa,13,sí,no,1.0,207,207 344,sí,el original de la petición en la que aparezca la fe de recepción
+CoaSilencioYCaducidad.lean,134,coa,8,sí,no,1.0,207,207,sí,el juzgador declarará la inejecutabilidad del acto presunto
+CoaSilencioYCaducidad.lean,169,coa,13,sí,no,1.0,207 208 209 229 233 234,208,sí,los interesados que hayan comparecido deben entender estimadas sus pretensiones por silencio administrativo
+CoaSilencioYCaducidad.lean,171,coa,9,sí,no,1.0,207 208 209 229 233 234,209,sí,contra la estimación por silencio administrativo de una solicitud
+CoaSilencioYCaducidad.lean,174,coa,5,sí,no,1.0,207 208 209 229 233 234,229,sí,se entenderá como negativa tácita
+CoaSilencioYCaducidad.lean,192,coa,22,sí,no,1.0,210,210,sí,en los casos de silencio administrativo positivo la resolución expresa posterior a la producción del acto solo puede dic
+CoaSilencioYCaducidad.lean,210,coa,10,sí,no,1.0,210,210,sí,efectos desde el día siguiente al vencimiento del plazo máximo
+CoaSilencioYCaducidad.lean,222,coa,7,sí,no,1.0,211,211,sí,cuando no esté prohibido por la ley
+CoaSilencioYCaducidad.lean,222,coa,11,sí,no,1.0,211,211,sí,en cualquier momento antes de que se notifique el acto administrativo
+CoaSilencioYCaducidad.lean,240,coa,13,sí,no,1.0,211,211,sí,si no se precisa se considera que se trata de un desistimiento total
+CoaSilencioYCaducidad.lean,244,coa,16,sí,no,1.0,211,211,sí,no puede volver a plantear igual pretensión en otro procedimiento con el mismo objeto y causa
+CoaSilencioYCaducidad.lean,259,coa,42,sí,no,1.0,212,212,sí,en los procedimientos iniciados por solicitud de la persona interesada cuando esta deje de impulsarlo por dos meses a ex
+CoaSilencioYCaducidad.lean,262,coa,12,sí,no,1.0,212,212,sí,no operará el abandono cuando haya resolución en firme en la ejecución
+CoaSilencioYCaducidad.lean,274,coa,17,sí,no,1.0,213,213,sí,en dos meses contados a partir de la expiración del plazo máximo para dictar el acto administrativo
+CoaSilencioYCaducidad.lean,293,coa,18,sí,no,1.0,216,216,sí,siempre y cuando no sea contrario a la ley y verse sobre materias que sean susceptibles de transacción
+CoaSolicitudes.lean,20,coa,33,sí,no,1.0,22,22,sí,no se afectarán por errores u omisiones de los servidores públicos en los procedimientos administrativos salvo que el er
+CoaSolicitudes.lean,25,coa,8,sí,no,1.0,27,27,sí,no puedan ser alcanzados en los niveles inferiores
+CoaSolicitudes.lean,26,coa,10,sí,no,1.0,27,27,sí,en caso de falta temporal de la administración pública competente
+CoaSolicitudes.lean,27,coa,11,sí,no,1.0,27,27,sí,actuará la administración pública más cercana al domicilio de las personas
+CoaSolicitudes.lean,41,coa,17,sí,no,1.0,36,36,sí,partidas actualizadas de nacimiento de estado civil o defunción salvo el caso de cambio de estado civil
+CoaSolicitudes.lean,42,coa,21,sí,no,1.0,36,36,sí,tampoco se exigirá partida de nacimiento cuando se presente la cédula de identidad ni documentos acreditados dentro de l
+CoaSolicitudes.lean,54,coa,44,sí,no,1.0,28,28,sí,cuando la administración pública de la que se solicita no esté expresamente facultada para prestarla no disponga de medi
+CoaSolicitudes.lean,61,coa,11,sí,no,1.0,29,29,sí,son infracciones administrativas las acciones u omisiones previstas en la ley
+CoaSolicitudes.lean,61,coa,17,sí,no,1.0,29,29,sí,las normas que prevén infracciones y sanciones no son susceptibles de aplicación analógica tampoco de interpretación ext
+CoaSolicitudes.lean,69,coa,22,sí,no,1.0,30,30,sí,los hechos que constituyan infracción administrativa serán sancionados de conformidad con lo previsto en las disposicion
+CoaSolicitudes.lean,70,coa,12,sí,no,1.0,30,30,sí,las disposiciones sancionadoras producen efecto retroactivo en cuanto favorezcan al presunto infractor
+CoaSolicitudes.lean,80,coa,28,sí,no,1.0,137,137,sí,salvo los procedimientos regulados en la ley orgánica de movilidad humana en los que por disposición de la norma la real
+CoaSolicitudes.lean,85,coa,26,sí,no,1.0,138,138,sí,no pueden negarse a recibir los escritos que la persona interesada presente salvo el caso en que no se haya consignado e
+CoaSolicitudes.lean,103,coa,19,sí,no,1.0,141,141,sí,información o documentos que la misma administración pública posee o debe mantener en sus archivos o bases de datos
+CoaSolicitudes.lean,104,coa,7,sí,no,1.0,141,141,sí,requisitos materiales que no se encuentren previstos
+CoaSolicitudes.lean,105,coa,7,sí,no,1.0,141,141,sí,la forma de acreditar los requisitos materiales
+CoaSolicitudes.lean,106,coa,12,sí,no,1.0,141,141,sí,una actuación enmendada por la persona interesada de acuerdo con las instrucciones
+CoaSolicitudes.lean,116,coa,11,sí,no,1.0,140,140,sí,para que en el término de diez días subsane su omisión
+CoaSolicitudes.lean,127,coa,12,sí,no,1.0,140,140,sí,no cumple lo dispuesto por la administración pública se entenderá como desistimiento
+CoaSolicitudes.lean,128,coa,22,sí,no,1.0,140,140,sí,no podrá disponer el archivo del procedimiento o la restitución de la petición a la persona interesada sin haber dispues
+CoaSolicitudes.lean,153,coa,5,sí,no,1.0,141,141,sí,o manifiestamente carentes de fundamento
+CoaSolicitudes.lean,154,coa,12,sí,no,1.0,141,141,sí,en el plazo de diez días contados a partir de su recepción
+CoaSolicitudes.lean,161,coa,20,sí,no,1.0,142,142,sí,de acuerdo con el orden cronológico de recepción salvo que por razones justificadas el titular del órgano altere ese ord
+CoaSolicitudes.lean,169,coa,8,sí,no,1.0,149,149,sí,no puede ser meramente hipotético potencial o futuro
+CoaSolicitudes.lean,176,coa,11,sí,no,1.0,151,151,sí,para que ejerza sus derechos en el término de cinco días
+CoaSolicitudes.lean,177,coa,9,sí,no,1.0,151,151,sí,no tiene efectos con respecto a la persona interesada
+CoaSolicitudes.lean,191,coa,19,sí,no,1.0,153,153,sí,dentro del término de diez días o de un término mayor cuando las circunstancias del caso así lo requieran
+CoaSolicitudes.lean,217,coa,19,sí,no,1.0,155,155,sí,a falta de representante la administración pública designará uno para garantizar la efectividad del derecho a la tutela
+CoaSolicitudes.lean,219,coa,10,sí,no,1.0,155,155,sí,se desconozca su residencia o se encuentre en el extranjero
+CoaSolicitudes.lean,220,coa,6,sí,no,1.0,155,155,sí,tenga la capacidad de ejercicio restringida
+CoaSolicitudes.lean,224,coa,28,sí,no,1.0,156,156,sí,no surte efecto en el procedimiento hasta que tenga constancia la administración pública de la sustitución formal del mi
+CoaSolicitudes.lean,230,coa,14,sí,no,1.0,157,157,sí,y en su defecto de oficio con el interesado que figure en primer término
+CoaTerceriasYExcepciones.lean,23,coa,21,sí,no,1.0,322,322,sí,en caso de que los bienes embargados o el producto de los procedimientos de remate no permitan solucionar íntegramente l
+CoaTerceriasYExcepciones.lean,27,coa,22,sí,no,1.0,323,323,sí,desde que se haya ordenado el embargo de bienes hasta antes del remate acompañando el título en que se funde su acreenci
+CoaTerceriasYExcepciones.lean,32,coa,7,sí,no,1.0,323,323,sí,con el sobrante del producto del remate
+CoaTerceriasYExcepciones.lean,49,coa,23,sí,no,1.0,324,324,sí,presentando título que justifique la propiedad o protestando con juramento hacerlo en un término no menor de diez días n
+CoaTerceriasYExcepciones.lean,68,coa,24,sí,no,1.0,325,325,sí,suspende el procedimiento de ejecución coactiva hasta que la o el juzgador competente resuelva salvo que la o el ejecuto
+CoaTerceriasYExcepciones.lean,69,coa,26,sí,no,1.0,325,325,sí,no se suspende la coactiva pero si llega a verificarse el remate no surtirá efecto ni podrá ordenar la adjudicación mien
+CoaTerceriasYExcepciones.lean,84,coa,21,sí,no,1.0,326,326,sí,los intereses calculados al máximo convencional sobre la cantidad consignada por la o el postor cuya oferta haya sido de
+CoaTerceriasYExcepciones.lean,105,coa,6,sí,no,1.0,328,328,sí,únicamente puede oponerse las siguientes excepciones
+CoaTerceriasYExcepciones.lean,143,coa,28,sí,no,1.0,212 328,328,sí,hallarse en trámite la petición de facilidades para el pago o no estar vencido ninguno de los plazos concedidos ni en mo
+CoaTerceriasYExcepciones.lean,156,coa,7,sí,no,1.0,327,327,sí,interrumpe el procedimiento de ejecución coactiva únicamente
+CoaTerceriasYExcepciones.lean,157,coa,7,sí,no,1.0,327,327,sí,corresponden a las previstas en este código
+CoaTerceriasYExcepciones.lean,158,coa,6,sí,no,1.0,327,327,sí,se han rendido las garantías previstas
+CoaTerceriasYExcepciones.lean,172,coa,10,sí,no,1.0,329,329,sí,ante la o el juzgador competente dentro de veinte días
+CoaTerminosYPlazos.lean,42,coa,25,sí,no,1.0,158,158,sí,los términos solo pueden fijarse en días y los plazos en meses o en años se prohíbe la fijación de términos o plazos en
+CoaTerminosYPlazos.lean,58,coa,14,sí,no,1.0,133 141 158 180 189 297,133,sí,en el plazo de tres días subsiguientes a la expedición de cualquier acto administrativo
+CoaTerminosYPlazos.lean,59,coa,12,sí,no,1.0,133 141 158 180 189 297,141,sí,en el plazo de diez días contados a partir de su recepción
+CoaTerminosYPlazos.lean,60,coa,9,sí,no,1.0,133 141 158 180 189 297,180 189,sí,en el término de hasta cuarenta y ocho horas
+CoaTerminosYPlazos.lean,61,coa,7,sí,no,1.0,133 141 158 180 189 297,297,sí,un plazo no mayor a cinco días
+CoaTerminosYPlazos.lean,73,coa,24,sí,no,1.0,159,159,sí,los días declarados como feriados en la jurisdicción de la persona interesada se entenderán como tal en la sede del órga
+CoaTerminosYPlazos.lean,78,coa,11,sí,no,1.0,158 159,158,sí,se computan a partir del día hábil siguiente a la fecha
+CoaTerminosYPlazos.lean,79,coa,14,sí,no,1.0,158 159,159,sí,se excluyen del cómputo de términos los días sábados domingos y los declarados feriados
+CoaTerminosYPlazos.lean,133,coa,18,sí,no,1.0,158,158,sí,los plazos y los términos en días se computan a partir del día hábil siguiente a la fecha
+CoaTerminosYPlazos.lean,143,coa,37,sí,no,1.0,160,160,sí,el plazo se lo computará de fecha a fecha si en el mes de vencimiento no hay día equivalente a aquel en que comienza el
+CoaTerminosYPlazos.lean,217,coa,19,sí,no,1.0,161,161,sí,pueden conceder la ampliación de los términos o plazos previstos que no excedan de la mitad de los mismos
+CoaTerminosYPlazos.lean,218,coa,9,sí,no,1.0,161,161,sí,siempre que no perjudiquen derechos de una tercera persona
+CoaTerminosYPlazos.lean,219,coa,19,sí,no,1.0,161,161,sí,la petición de la persona interesada y la decisión de la ampliación se producirán antes del vencimiento del plazo
+CoaTerminosYPlazos.lean,220,coa,16,sí,no,1.0,161,161,sí,no se ampliará el término o plazo máximo para la emisión y notificación del acto administrativo
+CoaTerminosYPlazos.lean,271,coa,18,sí,no,1.0,162,162,sí,el término concedido no puede superar los diez días salvo que una norma específica determine un término menor
+CoaTerminosYPlazos.lean,282,coa,25,sí,no,1.0,162,162,sí,cuando el órgano competente no haya concedido expresamente un plazo para la actuación o la negociación el procedimiento
+CoaTerminosYPlazos.lean,289,coa,19,sí,no,1.0,162,162,sí,los términos y plazos previstos en un procedimiento se suspenden únicamente por el tiempo inicialmente concedido para la
+CoaTerminosYPlazos.lean,312,coa,21,sí,no,1.0,162,162,sí,las cuestiones incidentales que se susciten en el procedimiento no suspenden su tramitación salvo las relativas a la exc
+CoaTerminosYPlazos.lean,326,coa,18,sí,no,1.0,163,163,sí,cuando razones de interés público lo aconsejen y siempre que no se traten de procedimientos sancionatorios o coactivos
+CoaTerminosYPlazos.lean,338,coa,23,sí,no,1.0,163,163,sí,los plazos previstos para esta tramitación serán los ordinarios reducidos a la mitad salvo los relativos a la presentaci

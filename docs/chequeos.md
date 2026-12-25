@@ -18,9 +18,9 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 9.705 citas: 509 de la Constitución, 793 del Código
-del Trabajo y 8.403 de las otras 25 leyes (el detalle por ley está en la
-cobertura del README). Los controles de cobertura de las 27 normas
+El informe contiene 10.166 citas: 509 de la Constitución, 793 del Código
+del Trabajo y 8.864 de las otras 26 leyes (el detalle por ley está en la
+cobertura del README). Los controles de cobertura de las 28 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
 usa el CSV del repositorio y textos ficticios. Para verificar el texto
