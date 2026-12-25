@@ -1,0 +1,236 @@
+articulo,estado,archivo,nota
+1,sin_regla,,Ámbito de la ley
+2,sin_regla,,Objeto de la ley
+3,sin_regla,,Fines de la educación superior
+4,sin_regla,,Enuncia el derecho a la educación superior
+5,sin_regla,,Catálogo de derechos de los estudiantes; las reglas con condiciones están en los artículos que lo desarrollan
+6,sin_regla,,Catálogo de derechos de profesores e investigadores; remite a la LOSEP y al Código del Trabajo
+6.1,sin_regla,,"Deberes de profesores e investigadores, sin plazo ni consecuencia propia"
+7,sin_regla,,Accesibilidad para personas con discapacidad; sin medida exigible en cifras
+8,sin_regla,,Fines que persigue la educación superior
+9,sin_regla,,Relación con el buen vivir
+10,sin_regla,,Articulación con los demás niveles educativos
+11,sin_regla,,Obligaciones generales del Estado; la gratuidad está en el Art. 80
+12,sin_regla,,Principios del sistema
+13,sin_regla,,Funciones del sistema; el literal m lo sustituyó el R.O.-3S. 375 (23-IX-2026)
+14,sin_regla,,Enumera las instituciones del sistema; la condición de universitario remite al reglamento
+15,sin_regla,,Enumera los organismos públicos del sistema
+16,sin_regla,,Enumera los organismos de consulta
+17,sin_regla,,Reconoce la autonomía responsable
+18,sin_regla,,En qué consiste la autonomía responsable
+19,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+20,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+21,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+22,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+23,sin_regla,,El Estado garantiza el financiamiento en el Presupuesto; no fija monto ni porcentaje
+23.1,sin_regla,,Régimen especial de compras; lo regula el órgano de contratación pública
+24,sin_regla,,"Criterios de la fórmula de distribución; la fórmula la elabora el órgano rector y la aprueba el CES, sin pesos en la ley"
+25,sin_regla,,Rendición anual de cuentas de fondos públicos por el mecanismo de la Contraloría
+26,sin_regla,,Quién controla los fondos que no vienen del Estado
+27,sin_regla,,Rendición anual de cuentas a la sociedad; sin fecha ni consecuencia
+28,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+29,sin_regla,,El CES decide cómo se distribuyen los incrementos del FOPEDEUPO
+30,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,Numeral 3 sustituido por el R.O.-8S. 347 (14-VIII-2026)
+31,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+32,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+33,sin_regla,,"Acreditación automática de rentas, según la ley"
+34,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+35,sin_regla,,Acceso preferente a fondos concursables; sin criterio de cálculo
+36,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+37,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+38,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+39,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+40,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+41,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+42,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,Rige con la condición de la sentencia 12-11-IN/20
+43,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,Rige con la condición de la sentencia 12-11-IN/20
+44,formalizado,LeyesEcuador/EducacionSuperior/LoesFinanciamiento.lean,
+45,sin_regla,,Principio de cogobierno
+46,sin_regla,,Los órganos colegiados los define cada estatuto
+47,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+47.1,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+47.2,sin_regla,,Atribuciones del Consejo de Regentes; la terna y la remoción están en los Arts. 53.1 y 64.1
+48,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+49,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+50,sin_regla,,Informe anual del rector; sin fecha ni consecuencia
+51,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+52,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+53,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+53.1,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+54,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+55,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+56,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+57,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,Texto fijado por la sentencia 14-11-IN/20
+58,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+59,sin_regla,,Elección de los docentes por votación universal; la norma el estatuto
+60,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,Texto fijado por la sentencia 14-11-IN/20
+61,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+62,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+63,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+64,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+64.1,formalizado,LeyesEcuador/EducacionSuperior/LoesCogobierno.lean,
+65,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,Quién designa en los institutos; I-2431
+66,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+67,sin_regla,,Responsabilidad personal y pecuniaria de los órganos de gobierno; sin cuantía
+68,sin_regla,,Garantía de gremios; la renovación de directivas depende de su estatuto
+69,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+70,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+71,sin_regla,,Principio de igualdad de oportunidades
+72,sin_regla,,Programas para ecuatorianos en el exterior; las normas las dicta el CES
+73,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,
+74,sin_regla,,"Políticas de cuotas obligatorias; las fija el órgano rector, sin porcentaje en la ley"
+75,sin_regla,,"Políticas de participación equitativa, sin porcentaje"
+76,sin_regla,,Mecanismos para aplicar las cuotas y la participación
+77,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,Segundo inciso sustituido por el R.O.-7S. 382 (2-X-2026)
+78,sin_regla,,"Define beca, crédito educativo y ayuda económica; las condiciones van al reglamento"
+79,sin_regla,,Fomento del crédito educativo y las becas
+80,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,Literal d sustituido por el R.O.-2S. 261 (9-IV-2026); I-2416 a I-2418
+81,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,Acceso por puntaje y cupos; empates y nivelación general quedan al reglamento
+82,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,
+83,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,
+84,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,
+85,sin_regla,,Políticas de evaluación estudiantil que dicta el CES
+86,sin_regla,,Unidad de Bienestar y sus atribuciones; el literal l lo agregó el R.O.-7S. 382 (2-X-2026)
+87,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,Carrera de Derecho: remite al Código Orgánico de la Función Judicial
+88,sin_regla,,A quién se orientan los servicios a la comunidad
+89,formalizado,LeyesEcuador/EducacionSuperior/LoesGratuidadYBecas.lean,
+90,sin_regla,,Aranceles diferenciados: la ley pide procurarlos y no fija escala
+91,sin_regla,,Prohíbe discriminar en la selección docente; juicio de hecho
+92,sin_regla,,Prohíbe discriminar a servidores y trabajadores; juicio de hecho
+93,sin_regla,,Principio de calidad
+94,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,Tercer inciso sustituido por el R.O.-2S. 261 (9-IV-2026); reconocimiento de la acreditación internacional
+95,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,Vigencia de tres años de los estándares
+96,sin_regla,,Define el aseguramiento interno de la calidad
+96.1,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,
+97,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,
+98,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+99,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+100,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+101,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,Acta y declaración de cada evaluador; el Código de Ética lo aprueba el CACES
+102,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,
+103,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,
+104,formalizado,LeyesEcuador/EducacionSuperior/LoesCalidad.lean,La sentencia 59-17-IN/22 desestimó la demanda
+105,sin_regla,,La evaluación incluye los criterios de creación
+106,sin_regla,,El CACES paga las evaluaciones externas
+107,sin_regla,,Principio de pertinencia
+108,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+108.1,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+108.2,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+109,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+110,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+111,sin_regla,,Creación de públicas supeditada al desarrollo nacional; sin criterio medible
+112,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+113,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+114,sin_regla,,Objetivo de la formación técnica y tecnológica
+115,sin_regla,,Enumera los institutos superiores
+115.1,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+115.2,sin_regla,,Naturaleza de los institutos; los requisitos para ser universitario van al reglamento
+115.3,sin_regla,,Naturaleza de los institutos de artes
+115.4,sin_regla,,Naturaleza de los institutos pedagógicos y su articulación con la UNAE
+115.5,sin_regla,,El gobierno de los institutos públicos lo regula el reglamento
+115.6,sin_regla,,Órgano colegiado de consulta; su integración va al reglamento
+115.7,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+115.8,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+115.9,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+115.10,formalizado,LeyesEcuador/EducacionSuperior/LoesAutoridades.lean,
+115.11,sin_regla,,Escalafón y dedicación en institutos: normativa del CES
+116,sin_regla,,Principio de integralidad
+117,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+118,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+119,sin_regla,,Define la especialización
+120,sin_regla,,Define los dos tipos de maestría
+121,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+122,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+123,sin_regla,,El Reglamento de Régimen Académico lo aprueba el CES
+124,sin_regla,,Contenidos comunes para los egresados; sin nivel ni medida
+124.1,sin_regla,,Educación para el desarrollo sostenible transversal; agregado por el R.O.-3S. 375 (23-IX-2026)
+125,sin_regla,,Cursos de vinculación abiertos a quien no es estudiante regular
+126,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+127,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+128,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+129,sin_regla,,Notificación de graduados al órgano rector; sin plazo
+130,sin_regla,,El CES unifica la nomenclatura de títulos
+131,sin_regla,,Aceptación de bachilleratos extranjeros reconocidos por el Ministerio
+132,sin_regla,,Reconocimiento de créditos según el Reglamento de Régimen Académico
+133,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+134,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+135,sin_regla,,Convenios de homologación de institutos
+136,sin_regla,,Entrega de informes de investigación; sin plazo
+137,sin_regla,,Entrega de la información que pida el órgano rector; sin plazo
+138,sin_regla,,Fomento de relaciones entre instituciones
+139,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+140,sin_regla,,La investigación pública se articula con una universidad pública
+141,sin_regla,,Publicidad de carreras clara y precisa; la sanción la fija el CES
+142,sin_regla,,Seguimiento a graduados; sin plazo
+143,sin_regla,,Sistemas interconectados de bibliotecas
+144,sin_regla,,Entrega de trabajos de titulación en digital; sin plazo
+145,sin_regla,,Principio de autodeterminación del pensamiento
+146,sin_regla,,Libertad de cátedra e investigación
+147,sin_regla,,Quiénes son personal académico; combinación de funciones si el horario lo permite
+148,sin_regla,,Participación en beneficios de la investigación; la cuantía la fija cada institución
+149,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+150,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+150.1,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+151,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+152,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+153,sin_regla,,Requisitos de no titulares: van al reglamento de escalafón
+154,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+155,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+156,sin_regla,,Partidas obligatorias para capacitación y año sabático; sin monto
+157,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+158,formalizado,LeyesEcuador/EducacionSuperior/LoesPersonalAcademico.lean,
+159,formalizado,LeyesEcuador/EducacionSuperior/LoesCreacion.lean,
+160,sin_regla,,Fines de las instituciones
+161,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,La sentencia 12-22-IN/25 desestimó la demanda
+162,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+163,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+164,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+165,sin_regla,,Articulación con el Plan Nacional de Desarrollo
+166,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+167,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+168,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,La sentencia 35-17-IN/22 desestimó la demanda
+169,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,"Literales a, f y o; las demás atribuciones no traen plazo ni cifra. Sentencia 7-17-IN/22 condiciona el literal o"
+170,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+171,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+172,sin_regla,,Sujeción al Código de Ética del CACES
+173,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+174,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,Literal g; las demás funciones no traen cifra
+175,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+176,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+177,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+178,sin_regla,,Comité Asesor con voz y sin voto; integración por reglamento
+179,sin_regla,,La integración del Comité Asesor la fija el reglamento
+180,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+181,derogado,,"Derogado por el R.O.-S. 297, 2-VIII-2018"
+182,sin_regla,,Órgano rector de la política pública
+183,sin_regla,,Funciones del órgano rector; el literal l lo agregó el R.O.-7S. 382 (2-X-2026)
+184,sin_regla,,Enumera los organismos de consulta
+185,sin_regla,,Naturaleza de la Asamblea del Sistema
+186,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+187,sin_regla,,El aumento de miembros de la Asamblea lo fija el reglamento
+188,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+189,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+190,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+191,sin_regla,,Atribuciones de la Asamblea del Sistema
+192,formalizado,LeyesEcuador/EducacionSuperior/LoesOrganismos.lean,
+193,sin_regla,,Atribuciones del Directorio Ejecutivo
+194,sin_regla,,Comités regionales: uno por región autónoma
+195,sin_regla,,La integración de los comités regionales va al instructivo
+196,sin_regla,,Funciones de los comités regionales
+197,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+198,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+199,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+200,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+201,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+202,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+203,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+204,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+205,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+206,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+207,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+207.1,sin_regla,,Fraude en el examen nacional: se suma a las faltas del Art. 207 y la sanción la fija el CACES
+207.2,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+208,sin_regla,,Control periódico de las exenciones; sin plazo
+209,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+210,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,
+211,formalizado,LeyesEcuador/EducacionSuperior/LoesIntervencionYSanciones.lean,

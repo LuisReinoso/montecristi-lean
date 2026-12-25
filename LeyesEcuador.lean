@@ -380,3 +380,12 @@ import LeyesEcuador.Contraloria.ContraloriaRevision
 import LeyesEcuador.Contraloria.ContraloriaPenal
 import LeyesEcuador.Contraloria.ContraloriaCaducidad
 import LeyesEcuador.Contraloria.ContraloriaColaboracion
+import LeyesEcuador.EducacionSuperior.LoesPersonalAcademico
+import LeyesEcuador.EducacionSuperior.LoesAutoridades
+import LeyesEcuador.EducacionSuperior.LoesCogobierno
+import LeyesEcuador.EducacionSuperior.LoesFinanciamiento
+import LeyesEcuador.EducacionSuperior.LoesGratuidadYBecas
+import LeyesEcuador.EducacionSuperior.LoesCalidad
+import LeyesEcuador.EducacionSuperior.LoesCreacion
+import LeyesEcuador.EducacionSuperior.LoesOrganismos
+import LeyesEcuador.EducacionSuperior.LoesIntervencionYSanciones

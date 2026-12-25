@@ -1029,6 +1029,64 @@ Contratación Pública y de Consultoría, derogadas en 2008.
 El Art. 45 tiene dos numerales con el número 14. No es un error de la copia: la nota del editor dice que
 así salió en el Registro Oficial. El Art. 57 dice "beneficiaría" por "beneficiaria".
 
+## Ley Orgánica de Educación Superior (LOES)
+
+Suplemento del R.O. 298, 12-X-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la UNEMI | 14-VIII-2026 | <https://www.unemi.edu.ec/wp-content/uploads/2026/09/LEY-ORGANICA-DE-EDUCACION-SUPERIOR.pdf> |
+
+La copia se guarda como `loes-lexis-unemi-2026.pdf`. Se contrastó con otras tres copias: la de
+Ediciones Legales que publica el ISTIA (9-IV-2026), la de Lexis que publica la UTPL (14-V-2025) y la
+del CES (2-VIII-2018).
+
+El ledger tiene 235 filas: los Arts. 1 a 211 y veinticuatro artículos con punto (6.1 a 207.2). Doce
+están derogados desde la reforma del R.O.-S. 297, 2-VIII-2018. El Art. 124.1 no está en la copia. Las
+disposiciones generales y transitorias no tienen fila.
+
+Reformas leídas en el Registro Oficial:
+
+| Edición | Qué cambió |
+|---------|------------|
+| R.O.-7S. 38, 14-V-2025 | Art. 70, último inciso; 150.1; 183, literal k |
+| R.O.-2S. 261, 9-IV-2026 | Art. 80, literal d; 94, tercer inciso |
+| R.O.-8S. 347, 14-VIII-2026 | Art. 30, numeral 3; 77, segundo inciso |
+| R.O.-3S. 375, 23-IX-2026 | Art. 13, literal m; agrega el 124.1 |
+| R.O.-7S. 382, 2-X-2026 | Art. 77, segundo inciso; agrega el literal l a los Arts. 86 y 183 |
+
+Las dos últimas son posteriores a la copia. Están en `data/reformas/loes.txt`, transcritas con OCR y
+revisadas contra las páginas (las ediciones son imagen). La del R.O.-7S. 38 y la del R.O.-8S. 347
+también se leyeron con OCR. La ley del R.O.-3S. 375 da seis meses al CES para adecuar su normativa.
+
+Después del 14 de agosto se revisaron los índices mensuales del Registro Oficial de agosto a
+noviembre de 2026 y las leyes publicadas en diciembre hasta el 24. No se encontró otra reforma. La
+Asamblea archivó un proyecto de reforma integral el 26-III-2026 y tramita otro, que no es ley.
+
+Sentencias de la Corte Constitucional:
+
+| Sentencia | Artículos | Resultado |
+|-----------|-----------|-----------|
+| 14-11-IN/20, 22-I-2020 (R.O.-S. 39, 18-II-2020) | 57, 60 | Inconstitucionales los porcentajes de 25 % y 35 %; fija el texto vigente |
+| 12-11-IN/20, 29-VII-2020 (R.O.-S. 90, 23-X-2020) | 42, 43 | Constitucionalidad condicionada; niega lo pedido sobre los Arts. 48, 51, 53, 68, 73 y 89 |
+| 7-17-IN/22, 27-I-2022 | 169, literal o | Constitucional si se respeta el debido proceso |
+| 6-15-IN/20, 22-I-2020 | 41 | Desestimada |
+| 19-11-IN/20, 6-II-2020 | 25 | Desestimada; la norma ya había cambiado en 2018 |
+| 14-21-IN/21, 24-XI-2021 | 55 | Desestimada; sigue el voto desde el segundo año |
+| 59-17-IN/22, 1-VI-2022 | 104 | Desestimada |
+| 35-17-IN/22, 14-XII-2022 | 168 | Desestimada |
+| 12-22-IN/25, 22-V-2025 | 161 | Desestimada |
+
+De la 14-11-IN/20 se leyó la decisión. Las demás se conocen por la ficha del buscador de la Corte y
+por las notas de Lexis.
+
+En los Arts. 57 y 60 la copia trae también el texto anterior a la sentencia 14-11-IN/20;
+`scripts/comparar_citas.py` lo quita. El Art. 209 remite al "artículo 563 del Código Penal", que ya
+no rige desde el COIP. El Art. 196 termina con los literales w y x, que no siguen a su literal e.
+
+Para la I-2417 se leyeron los reglamentos de gratuidad de la UNEMI y de la UNACH, y una resolución
+de la ESPE de 2021 que cita el Art. 11 del reglamento del CES. El reglamento del CES no se abrió.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

@@ -80,6 +80,7 @@ norms = {
     "lopdp": ("LOPDP", "lopdp-lexis-cpccs-2021.pdf"),
     "losncp": ("ContratacionPublica", "losncp-edicioneslegales-2025.pdf"),
     "locge": ("Contraloria", "locge-edicioneslegales-2026.pdf"),
+    "loes": ("EducacionSuperior", "loes-lexis-unemi-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -205,6 +206,15 @@ for norm, file_name in current_files.items():
         current = re.sub(r"¬\s*", "", current)
         current = current.replace("Art. 89- ", "Art. 89.- ")
 
+    # En la LOES, el texto de los Arts. 57 y 60 anterior a la sentencia
+    # 14-11-IN/20 va sin "Nota:" y con su propio encabezado. Ya no rige.
+    if norm == "loes":
+        current = re.sub(
+            r"El texto anterior a la inconstitucionalidad era el siguiente:.*?(?=Nota:)",
+            " ",
+            current,
+            flags=re.DOTALL,
+        )
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.
     current = re.sub(
