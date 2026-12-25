@@ -400,3 +400,14 @@ import LeyesEcuador.IdentidadCivil.IdentidadResidencia
 import LeyesEcuador.IdentidadCivil.IdentidadModificaciones
 import LeyesEcuador.IdentidadCivil.IdentidadCedula
 import LeyesEcuador.IdentidadCivil.IdentidadMultas
+import LeyesEcuador.PoderDeMercado.MercadoAbuso
+import LeyesEcuador.PoderDeMercado.MercadoColusion
+import LeyesEcuador.PoderDeMercado.MercadoConcentraciones
+import LeyesEcuador.PoderDeMercado.MercadoAccionDelEstado
+import LeyesEcuador.PoderDeMercado.MercadoSuperintendencia
+import LeyesEcuador.PoderDeMercado.MercadoProcedimiento
+import LeyesEcuador.PoderDeMercado.MercadoCompromisos
+import LeyesEcuador.PoderDeMercado.MercadoRecursos
+import LeyesEcuador.PoderDeMercado.MercadoInfracciones
+import LeyesEcuador.PoderDeMercado.MercadoMultas
+import LeyesEcuador.PoderDeMercado.MercadoDelacion

@@ -82,6 +82,7 @@ norms = {
     "locge": ("Contraloria", "locge-edicioneslegales-2026.pdf"),
     "loes": ("EducacionSuperior", "loes-lexis-unemi-2026.pdf"),
     "logidc": ("IdentidadCivil", "logidc-lexis-cc-2024.pdf"),
+    "lorcpm": ("PoderDeMercado", "lorcpm-lexis-sce-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -102,6 +103,8 @@ grouped_articles = {
     "lopdp": {"78", "81", "82"},
     # El ledger del COMF termina en el Art. 520, con el Libro I.
     "comf": {f"innumerado-tras-520-{n}" for n in range(1, 8)},
+    # Artículos que la LORCPM agregó a las leyes de bancos y de radiodifusión.
+    "lorcpm": {"innumerado-tras-93-1", "innumerado-tras-93-2"},
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
@@ -196,6 +199,10 @@ for norm, file_name in current_files.items():
     # La Ley de Compañías también escribe "Art. 276.Nota:" en los derogados.
     if norm == "ley-companias":
         current = re.sub(r"\bArt\. (\d+)\.(?=Nota:)", r"Art. \1.- ", current)
+
+    # La LORCPM escribe "Art. 25.Nota:" en los derogados y numera así el 27.2.
+    if norm == "lorcpm":
+        current = re.sub(r"\bArt\. (\d+(?:\.\d+)?)\.(?=Nota:)", r"Art. \1.- ", current)
 
     # El COPLAFIP escribe un innumerado con dos puntos ("Art. (..).-").
     if norm == "coplafip":

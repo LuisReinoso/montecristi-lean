@@ -362,6 +362,21 @@
     "referencias": []
   },
   {
+    "clave": "lorcpm",
+    "nombre": "Ley Orgánica de Regulación y Control del Poder de Mercado",
+    "corto": "Poder de Mercado",
+    "detalle": "Registro Oficial Suplemento 555, 13 de octubre de 2011, con sus reformas hasta el 24 de julio de 2026",
+    "carpeta": "PoderDeMercado",
+    "norma_citas": "lorcpm",
+    "prefijos": [
+      "LORCPM"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lorcpm.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

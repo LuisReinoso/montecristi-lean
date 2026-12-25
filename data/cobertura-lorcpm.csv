@@ -1,0 +1,97 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto de la ley
+2,formalizado,LeyesEcuador/PoderDeMercado/MercadoAbuso.lean,Ámbito por actividad o por efectos en el país; imputación al controlador
+3,formalizado,LeyesEcuador/PoderDeMercado/MercadoAbuso.lean,Primacía de la realidad; la costumbre no exime
+4,sin_regla,,lineamientos y principios
+5,formalizado,LeyesEcuador/PoderDeMercado/MercadoAbuso.lean,Mercado relevante como elemento de la motivación
+6,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Volumen de negocios sin IVA
+7,formalizado,LeyesEcuador/PoderDeMercado/MercadoAbuso.lean,Tener poder de mercado no es ilícito
+8,formalizado,LeyesEcuador/PoderDeMercado/MercadoAbuso.lean,Al menos un criterio para determinar el poder
+9,formalizado,LeyesEcuador/PoderDeMercado/MercadoAbuso.lean,Elementos concurrentes del abuso (I-3002); texto del R.O.-7S. 333 de 2026
+10,derogado,,derogado por el R.O.-S. 311 de 16-V-2023
+11,formalizado,LeyesEcuador/PoderDeMercado/MercadoColusion.lean,Prohibición por objeto o por efecto (I-3003); texto del R.O.-7S. 333 de 2026
+12,formalizado,LeyesEcuador/PoderDeMercado/MercadoColusion.lean,Exención con tres condiciones y su cesación (I-3004)
+13,formalizado,LeyesEcuador/PoderDeMercado/MercadoColusion.lean,Regla de mínimis; no cubre lo prohibido por objeto
+14,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Actos que son concentración
+15,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Cuándo se puede denegar o condicionar
+16,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Umbrales y plazo de notificación (I-3005 a I-3007)
+17,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,"Más de la mitad del capital, los votos o el órgano; suma del grupo"
+18,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,La remisión al artículo anterior es al Art. 16 (I-3009)
+19,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Operaciones exentas de notificar
+20,sin_regla,,intercambio de información entre entidades
+21,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Sesenta días calendario y prórroga en días hábiles (I-3008)
+22,sin_regla,,criterios de valoración sin medida
+23,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Silencio positivo
+24,formalizado,LeyesEcuador/PoderDeMercado/MercadoConcentraciones.lean,Impugnable solo por información falsa o incompleta
+25,derogado,,derogado por el R.O.-3S. 113 de 29-VIII-2025
+26,derogado,,derogado por el R.O.-3S. 113 de 29-VIII-2025
+27,derogado,,derogado por el R.O.-3S. 113 de 29-VIII-2025
+27.2,derogado,,derogado por el R.O.-3S. 113 de 29-VIII-2025
+28,formalizado,LeyesEcuador/PoderDeMercado/MercadoAccionDelEstado.lean,Cinco casos y las exigencias de la sentencia 53-11-IN/21 (I-3010)
+29,formalizado,LeyesEcuador/PoderDeMercado/MercadoAccionDelEstado.lean,Ayudas que se evalúan y tres excepciones
+30,formalizado,LeyesEcuador/PoderDeMercado/MercadoAccionDelEstado.lean,Notificación en quince días hábiles (I-3011)
+31,formalizado,LeyesEcuador/PoderDeMercado/MercadoAccionDelEstado.lean,Cuándo se insta la supresión de la ayuda
+32,formalizado,LeyesEcuador/PoderDeMercado/MercadoAccionDelEstado.lean,Políticas de precios excepcionales y temporales
+33,sin_regla,,deber general de las entidades públicas
+34,formalizado,LeyesEcuador/PoderDeMercado/MercadoAccionDelEstado.lean,Mínimis de ayudas; el monto lo fija la Junta
+35,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,Cuatro votos; el Superintendente no vota
+36,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,Órgano de resolución de cinco integrantes
+37,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,Límites de las normas de la Superintendencia
+38,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Num. 9: opinión no vinculante; num. 15: orden judicial para el domicilio (I-3014)
+39,sin_regla,,información que puede pedir la Superintendencia
+40,sin_regla,,informes a otras autoridades
+41,sin_regla,,deber de motivar las resoluciones
+42,sin_regla,,representación legal
+43,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,"Terna, requisitos, cinco años y una reelección (I-3012)"
+44,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,"Num. 15: consulta vinculante para quien pregunta; el resto, lista de atribuciones"
+45,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,Causas de cese
+46,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,Dedicación exclusiva y un año sin ejercer en la materia (I-3013)
+47,formalizado,LeyesEcuador/PoderDeMercado/MercadoSuperintendencia.lean,Reserva
+48,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Carga de la prueba y su inversión
+49,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Inspecciones (I-3014)
+50,sin_regla,,deber de colaborar; la multa está en el Art. 79
+51,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Autorización judicial en veinticuatro horas (I-3015)
+52,formalizado,LeyesEcuador/PoderDeMercado/MercadoAccionDelEstado.lean,Suspensión de restricciones y sus límites
+53,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Entidades financieras
+54,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Contenido de la denuncia
+55,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Calificación y traslado
+56,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Diez días para decidir el inicio
+56.1,sin_regla,,confidencialidad según la norma que dicte la Superintendencia
+57,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Archivo
+58,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Excepciones y rebeldía
+59,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Prueba de sesenta días más treinta
+60,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Audiencia facultativa
+61,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,Resolución en noventa días (I-3016)
+62,formalizado,LeyesEcuador/PoderDeMercado/MercadoProcedimiento.lean,"Medidas preventivas, caducidad y clausura"
+63,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Archivo a los tres años (I-3018)
+64,sin_regla,,derecho a demandar por denuncia maliciosa
+64.1,formalizado,LeyesEcuador/PoderDeMercado/MercadoInfracciones.lean,Infracciones que se tramitan por el COA (I-3023)
+65,formalizado,LeyesEcuador/PoderDeMercado/MercadoRecursos.lean,Revocación de oficio
+66,derogado,,derogado por el R.O.-S. 311 de 16-V-2023
+67,formalizado,LeyesEcuador/PoderDeMercado/MercadoRecursos.lean,Apelación en veinte días y firmeza
+68,formalizado,LeyesEcuador/PoderDeMercado/MercadoRecursos.lean,Revisión extraordinaria en tres años
+69,formalizado,LeyesEcuador/PoderDeMercado/MercadoRecursos.lean,Acción contenciosa y caución de la mitad (I-3019 e I-3020)
+70,formalizado,LeyesEcuador/PoderDeMercado/MercadoRecursos.lean,Prescripción de cuatro y ocho años e interrupción (I-3021)
+71,formalizado,LeyesEcuador/PoderDeMercado/MercadoRecursos.lean,Acción de daños: cinco años
+72,sin_regla,,aviso a la Fiscalía
+73,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Medidas correctivas además de la sanción
+74,sin_regla,,implementación de las medidas correctivas
+75,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Descargo en setenta y dos horas (I-3017)
+76,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Interventor solo por abuso o colusión
+77,formalizado,LeyesEcuador/PoderDeMercado/MercadoInfracciones.lean,Responsabilidad del controlador y de los miembros de una asociación
+78,formalizado,LeyesEcuador/PoderDeMercado/MercadoInfracciones.lean,Diecisiete infracciones vigentes (I-3001 e I-3022)
+79,formalizado,LeyesEcuador/PoderDeMercado/MercadoMultas.lean,"Techos, rangos, reincidencia, beneficios y directivos (I-3025 a I-3027)"
+80,formalizado,LeyesEcuador/PoderDeMercado/MercadoMultas.lean,Texto del R.O.-7S. 333 de 2026; la metodología es de la Junta
+81,formalizado,LeyesEcuador/PoderDeMercado/MercadoInfracciones.lean,"El literal d remite a una letra equivocada (I-3024); el resto, agravantes sin medida"
+82,formalizado,LeyesEcuador/PoderDeMercado/MercadoDelacion.lean,La atenuante por colaborar no se suma a la reducción
+83,formalizado,LeyesEcuador/PoderDeMercado/MercadoDelacion.lean,Exención y cuatro requisitos
+84,formalizado,LeyesEcuador/PoderDeMercado/MercadoDelacion.lean,Reducción según el puesto (I-3029)
+85,formalizado,LeyesEcuador/PoderDeMercado/MercadoMultas.lean,Hasta doscientas remuneraciones por día (I-3028)
+86,sin_regla,,destino de las multas
+87,formalizado,LeyesEcuador/PoderDeMercado/MercadoMultas.lean,Solo se publican las sanciones firmes
+88,sin_regla,,acción coactiva
+89,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Cuarenta y cinco días para decidir y ciento veinte de suspensión
+90,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Condiciones concurrentes del compromiso
+91,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,"Aceptado, concluye la investigación"
+92,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Ejecución por incumplimiento
+93,formalizado,LeyesEcuador/PoderDeMercado/MercadoCompromisos.lean,Revisión por cambio del mercado

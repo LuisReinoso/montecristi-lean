@@ -1153,6 +1153,63 @@ rige desde el día siguiente (Código Civil, Art. 34).
 El Reglamento de la ley (Decreto 294, R.O.-2S. 579, 14-VI-2024, reformado por el Decreto 462,
 R.O.-4S. 690, 25-XI-2024) consta en los índices, no se leyó y no se formaliza.
 
+## Ley Orgánica de Regulación y Control del Poder de Mercado
+
+R.O.-S. 555, 13-X-2011.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Superintendencia de Competencia Económica | 24-VII-2026 | <https://www.sce.gob.ec/sitio/wp-content/uploads/2026/11/401-01-3.1-LORCPM-JULIO-2026.pdf> |
+| Lexis, publicado por la Superintendencia de Competencia Económica | 22-I-2024 | <https://www.sce.gob.ec/sitio/wp-content/uploads/2025/02/LEY-ORGA%CC%81NICA-DE-REGULACIO%CC%81N-Y-CONTROL-DEL-PODER-DE-MERCADO-Lexis-22-01-2024.pdf> |
+
+Las citas se comparan con la copia de 2026 (`lorcpm-lexis-sce-2026.pdf`), corregida en el Art. 80 con
+`data/reformas/lorcpm.txt`.
+
+Reformas y sentencias que cambian el texto que se usa:
+
+- **R.O.-S. 311, 16-V-2023** (primer suplemento). Su Disposición Reformatoria Segunda tiene 25
+  numerales. Cambia el nombre de la Superintendencia; sustituye los Arts. 2, 11, 13, 29, 30, 58 y
+  80, el inciso primero del Art. 9 y el segundo del Art. 36; pasa la prueba, la audiencia y las
+  medidas preventivas al órgano de resolución (Arts. 59, 60 y 62); cambia la multa por no dar
+  información (Art. 79), y agrega los Arts. 27.2, 56.1 y 64.1. Deroga los Arts. 10 y 66.
+- **R.O.-3S. 113, 29-VIII-2025** (Ley Orgánica de Regulación contra la Competencia Desleal).
+  Sustituye los Arts. 1 y 37. Deroga los Arts. 25, 26, 27 y 27.2, el inciso final del Art. 28 y las
+  letras a), b), i) y j) del numeral 1 y c) del numeral 2 del Art. 78.
+- **Sentencia 43-24-IN/26, R.O. E.C. 276, 24-VII-2026.** Declara inconstitucionales por la forma, con
+  efecto retroactivo, los numerales 6, 7, 20 y 23 de la Reformatoria Segunda de 2023 (Arts. 9, 11,
+  78 y 80), porque lo publicado no era el texto de la objeción presidencial. El auto de aclaración,
+  en la misma edición, dice en su párrafo 24 que "no se dispuso que normas derogadas cobren
+  nuevamente vigencia".
+- **R.O.-7S. 333, 24-VII-2026.** La Presidencia publica los textos que rigen en lugar de los anulados.
+  Está en imagen (páginas 4 a 8) y se leyó con OCR; el Art. 80 se revisó contra las páginas. Los
+  Arts. 9 y 11 de la copia de Lexis coinciden con esa edición.
+- **Sentencia 53-11-IN/21, R.O. E.C. 6, 25-II-2022.** El Art. 28 es constitucional solo con la
+  interpretación que fija el decisorio 2. Desestima las demandas contra los Arts. 32, 33 y 35.
+
+La Corte desestimó las demandas contra el Art. 46 (año sin ejercer en la materia, sentencia
+16-21-IN/25) y el Art. 69 (caución del cincuenta por ciento, sentencia 88-21-IN/25). De esas dos se
+leyó solo la ficha de la Corte.
+
+Errores de la copia de 2026:
+
+- **Art. 80.** Imprime el texto anulado, que da la metodología de cálculo a la Superintendencia,
+  aunque su propia nota dice que se envió otro. En el texto que rige la metodología es de la Junta de
+  Regulación.
+- **Art. 78, numeral 1, letra i).** La copia la da por derogada, sin mencionar que el R.O.-7S. 333
+  publicó un texto para ella (I-3001).
+
+Remisiones que la ley dejó desactualizadas: el Art. 64.1 nombra el Art. 27 y la letra a) del
+Art. 78.1, ya derogados; el Art. 67 nombra el recurso de reposición, derogado en 2023; el Art. 81.d
+remite a la letra g) del Art. 78.1 cuando describe la h); y el Art. 18 remite al artículo anterior,
+que solo calcula el volumen de negocios.
+
+No están en la ley, y el modelo los recibe como dato: el monto del Art. 16, letra a), los criterios
+de la regla de mínimis (Art. 13) y el monto de las ayudas del Art. 34. Los fija la Junta de
+Regulación.
+
+No se halló una reforma posterior al 24-VII-2026 en las ediciones del Registro Oficial de julio a
+diciembre de 2026 que se pudieron leer.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en
