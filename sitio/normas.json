@@ -512,6 +512,21 @@
     "referencias": []
   },
   {
+    "clave": "lomh",
+    "nombre": "Ley Orgánica de Movilidad Humana",
+    "corto": "Movilidad Humana",
+    "detalle": "Registro Oficial Suplemento 938, 6 de febrero de 2017, con sus reformas hasta el 24 de octubre de 2025",
+    "carpeta": "MovilidadHumana",
+    "norma_citas": "lomh",
+    "prefijos": [
+      "LOMH"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lomh.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

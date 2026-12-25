@@ -70,6 +70,7 @@ norms = {
     "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
     "lodc": ("DefensaConsumidor", "lodc-lexis-2022.pdf"),
     "lorhuaa": ("RecursosHidricos", "lorhuaa-edicioneslegales-2026.pdf"),
+    "lomh": ("MovilidadHumana", "lomh-edicioneslegales-2025.pdf"),
     "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
     "cogep": ("COGEP", "cogep-lexis-senadi-2026.pdf"),
     "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
@@ -111,6 +112,7 @@ max_gaps = {
     "cootad": 51,
     "cona": 23,
     "lotttsv": 42,
+    "lomh": 7,
 }
 # Artículos del texto que el ledger cuenta dentro de otro (docs/fuentes.md).
 grouped_articles = {
@@ -240,6 +242,14 @@ for norm, file_name in current_files.items():
     # La Ley de Recursos Hídricos escribe tres encabezados sin punto ("Art. 48- ").
     if norm == "lorhuaa":
         current = re.sub(r"\bArt\. (48|61|75)- ", r"Art. \1.- ", current)
+    # La copia de Ediciones Legales de la LOMH escribe los artículos con letra de
+    # varias formas ("Art. 1.A.-", "Art. 81. A.-", "Art.- 73.A.-", "Art 77.B.-") y
+    # pone entre paréntesis notas que empiezan con "Eliminado" o "Reenumerado".
+    if norm == "lomh":
+        current = re.sub(
+            r"\bArt\.?-?\s+(\d+)\.?\s?([A-C])\.?\s?-", r"Art. \1\2.-", current
+        )
+        current = re.sub(r"\((?:Eliminad|Reenumerad)[^)]*\)\.?-?", " ", current)
 
     # El COPLAFIP escribe un innumerado con dos puntos ("Art. (..).-").
     if norm == "coplafip":

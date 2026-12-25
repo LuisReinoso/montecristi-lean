@@ -1649,6 +1649,52 @@ El archivo local es `data/raw/comparacion/lotttsv-lexis-bomberosquito-2026.pdf` 
 - El Reglamento no está formalizado. Los tipos de licencia, los rangos moderados de velocidad y la duración de los
   títulos habilitantes salen de él o de la Agencia: entran como dato o quedan fuera.
 
+## Ley Orgánica de Movilidad Humana
+
+R.O.-S. 938, 6-II-2017.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, en el repositorio de la ESPOL | R.O.-7S. 151, 24-X-2025 | <https://dspace.espol.edu.ec/bitstream/123456789/66942/1/LEY_ORG%c3%81NICA_DE_MOVILIDAD_HUMANA_LOMH_OCTUBRE.pdf> |
+
+Solo se leyó una copia consolidada. Se comparó con la edición oficial de la última ley reformatoria, publicada
+por la [Asamblea Nacional](https://www.asambleanacional.gob.ec/es/system/files/ro_ley_ref_a_la_ley_de_movilidad.pdf)
+en imágenes y leída con OCR. No hay diferencias de fondo.
+
+Reformas que más cambian los artículos formalizados:
+
+- **R.O.-3S. 386, 5-II-2021.** Eliminó los Arts. 61, 78 y 83 a 89 (comunidad suramericana).
+- **R.O.-4S. 268, 14-III-2023.** Dio plazos de caducidad y prescripción a la inadmisión y a la deportación
+  (Arts. 136A, 138, 138B y 145A).
+- **R.O.-3S. 582, 19-VI-2024.** Reformó los derechos de las personas retornadas y de quienes viven en el exterior.
+- **R.O.-7S. 151, 24-X-2025.** Sustituyó o cambió, entre otros, los Arts. 38, 40, 56, 56A, 103, 108, 109, 111,
+  137, 140, 141, 143, 143A, 147 y 170, y agregó los Arts. 105A, 105B, 112A, 141A y 141B.
+
+El Capítulo VI (Arts. 117 a 122, trata y tráfico) está derogado por la ley del R.O.-2S. 252, 16-II-2023. La copia
+no trae esos artículos.
+
+Sentencias de la Corte Constitucional:
+
+- **13-17-IN/24** (R.O. E.C. 508, 13-II-2025). Condicionó los Arts. 52, 64 numeral 4 y 143, declaró
+  inconstitucional el inciso segundo del Art. 144 y dio un texto al Art. 108: revocar el refugio por una condena
+  exige un delito grave que sea una amenaza para la comunidad. La ley de octubre de 2025 corrigió el Art. 144 y
+  volvió a escribir el Art. 108 sin esa condición (I-3117).
+- **51-25-IN/25** y **52-25-IN/25** (R.O. E.C. 96, 3-X-2025). Dejaron sin efecto las reformas de la Ley de
+  Solidaridad Nacional y de la Ley de Integridad Pública. La ley de octubre de 2025 reguló de nuevo parte de esas materias.
+- **71-23-IN/26** (21-V-2026). Trata la autorización judicial de salida de niñas y niños refugiados. No cambia las
+  palabras del Art. 130.
+- **94-25-IN/26** (26-XI-2026). Anuló hacia el futuro las reformas que hizo la Ley de Áreas Protegidas. El Art. 56
+  mantiene el texto que le dio la ley de octubre de 2025, por ser posterior.
+
+Reformas posteriores: se buscó "movilidad humana" en las leyes que descargamos de la lista de la Asamblea Nacional
+posteriores al 24-X-2025, con OCR en las publicadas como imagen. Ninguna reforma esta ley. El proyecto unificado de
+reforma pasó el primer debate el 27-X-2026.
+
+Errores de la copia que no se citan: "retomada" por "retornada", "artículo 141.13" por "141.B" (Art. 143,
+numeral 11), "Punciones Judicial" por "Funciones Judicial" (Art. 152), "número familiar" por "núcleo familiar"
+(Art. 15), "jitera del país" por "fuera del país" (Art. 111), "salados" por "salarios", "mulla" por "multa" y
+"uisa" por "visa" (Art. 170).
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

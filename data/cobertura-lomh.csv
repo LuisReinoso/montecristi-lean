@@ -1,0 +1,212 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto
+1A,sin_regla,,ámbito
+2,sin_regla,,principios y definiciones
+3,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisitantes.lean,definiciones; se modela el año cronológico (numeral 21)
+4,sin_regla,,finalidades
+5,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+6,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+7,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+8,sin_regla,,competencias y coordinación
+9,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+10,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+11,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+12,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+13,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDerechos.lean,
+14,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+15,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDerechos.lean,
+16,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+17,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+18,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+19,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+20,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+20A,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+21,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDerechos.lean,
+21A,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+21B,sin_regla,,trato no menos favorable en programas de migración circular
+22,sin_regla,,obligaciones de registro y presentación de documentos
+23,sin_regla,,competencias y coordinación
+24,sin_regla,,competencias y coordinación
+25,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRetornados.lean,
+26,sin_regla,,"clases de retorno, sin efecto propio"
+27,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+27A,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+27B,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+28,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+29,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+30,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+31,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+32,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+33,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+33A,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+34,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+35,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+35A,sin_regla,,define menaje de casa; el beneficio está en el Art. 36
+36,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRetornados.lean,
+36A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRetornados.lean,
+37,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+37A,sin_regla,,deber de registrar el retorno
+38,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRetornados.lean,
+39,sin_regla,,"casos de repatriación, a cargo de la autoridad"
+39A,sin_regla,,declaratoria de emergencia sin plazo ni umbral
+40,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDerechos.lean,
+40.1,derogado,,"derogado por la ley del R.O.-7S. 151, 24-X-2025"
+41,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRetornados.lean,
+42,sin_regla,,definición
+43,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+44,sin_regla,,derecho a pedir una condición; remite al reglamento
+45,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+46,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+47,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+48,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+49,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDerechos.lean,
+50,sin_regla,,"derecho enunciado, sin cifra ni condición computable"
+51,sin_regla,,aportes sobre ingresos declarados; sin cifra
+52,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDerechos.lean,con la condición de la sentencia 13-17-IN/24 (I-3105)
+52A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDerechos.lean,
+52B,sin_regla,,garantías del debido proceso
+53,sin_regla,,obligaciones de las personas extranjeras
+54,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisitantes.lean,
+55,sin_regla,,define transeúnte; el plazo lo fija el reglamento
+56,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisitantes.lean,
+56A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisitantes.lean,
+57,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisitantes.lean,
+58,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisitantes.lean,
+59,sin_regla,,definición
+60,formalizado,LeyesEcuador/MovilidadHumana/MovilidadResidencia.lean,
+61,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+62,formalizado,LeyesEcuador/MovilidadHumana/MovilidadResidencia.lean,
+63,formalizado,LeyesEcuador/MovilidadHumana/MovilidadResidencia.lean,
+64,formalizado,LeyesEcuador/MovilidadHumana/MovilidadResidencia.lean,con la condición de la sentencia 13-17-IN/24 (I-3107)
+65,formalizado,LeyesEcuador/MovilidadHumana/MovilidadResidencia.lean LeyesEcuador/MovilidadHumana/MovilidadVisas.lean,
+65A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadResidencia.lean,
+66,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisitantes.lean,
+67,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisas.lean,
+68,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisas.lean,
+69,formalizado,LeyesEcuador/MovilidadHumana/MovilidadVisas.lean,
+70,sin_regla,,definición
+71,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+71A,sin_regla,,remite al reglamento
+72,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+73,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+73A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+74,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+75,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+76,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+77,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+77A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNaturalizacion.lean,
+77B,sin_regla,,garantías de la declaratoria de lesividad
+77C,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNacionalidad.lean,
+78,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+79,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNacionalidad.lean,
+80,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNacionalidad.lean,
+81,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNacionalidad.lean,
+81A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadNacionalidad.lean,
+82,sin_regla,,notificaciones
+83,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+84,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+85,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+86,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+87,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+88,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+89,derogado,,"eliminado por la ley del R.O.-3S. 386, 5-II-2021"
+90,sin_regla,,concepto de protección internacional
+91,sin_regla,,enumera los sujetos de protección
+91A,sin_regla,,mismos derechos que las personas ecuatorianas
+92,sin_regla,,procedimiento especial de ingreso
+93,sin_regla,,"inclusión, retorno voluntario y reasentamiento"
+94,sin_regla,,confidencialidad de datos
+94A,sin_regla,,entrevista de niñas y niños por personal especializado
+95,sin_regla,,definición de asilo
+96,sin_regla,,potestad soberana; remite al reglamento
+97,sin_regla,,modalidades de asilo
+98,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRefugio.lean,
+99,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRefugio.lean,
+100,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRefugio.lean,
+101,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRefugio.lean,
+102,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRefugio.lean,
+103,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRefugio.lean,
+104,formalizado,LeyesEcuador/MovilidadHumana/MovilidadRefugio.lean,
+105,formalizado,LeyesEcuador/MovilidadHumana/MovilidadProteccion.lean,
+105A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadProteccion.lean,
+105B,formalizado,LeyesEcuador/MovilidadHumana/MovilidadProteccion.lean,
+106,formalizado,LeyesEcuador/MovilidadHumana/MovilidadProteccion.lean,
+107,formalizado,LeyesEcuador/MovilidadHumana/MovilidadProteccion.lean,
+108,formalizado,LeyesEcuador/MovilidadHumana/MovilidadProteccion.lean,texto de 2025 y condición de la sentencia 13-17-IN/24 (I-3117)
+109,formalizado,LeyesEcuador/MovilidadHumana/MovilidadProteccion.lean,
+110,formalizado,LeyesEcuador/MovilidadHumana/MovilidadApatridia.lean,
+111,formalizado,LeyesEcuador/MovilidadHumana/MovilidadApatridia.lean,
+112,formalizado,LeyesEcuador/MovilidadHumana/MovilidadApatridia.lean,
+112A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadApatridia.lean,
+113,formalizado,LeyesEcuador/MovilidadHumana/MovilidadApatridia.lean,
+114,formalizado,LeyesEcuador/MovilidadHumana/MovilidadApatridia.lean,
+115,sin_regla,,"remite a lo dispuesto en la ley, sin requisitos"
+116,sin_regla,,mismo trato que a los nacionales del Estado que reconoció
+117,derogado,,"derogado con el Capítulo VI por la ley del R.O.-2S. 252, 16-II-2023"
+118,derogado,,"derogado con el Capítulo VI por la ley del R.O.-2S. 252, 16-II-2023"
+119,derogado,,"derogado con el Capítulo VI por la ley del R.O.-2S. 252, 16-II-2023"
+120,derogado,,"derogado con el Capítulo VI por la ley del R.O.-2S. 252, 16-II-2023"
+121,derogado,,"derogado con el Capítulo VI por la ley del R.O.-2S. 252, 16-II-2023"
+122,derogado,,"derogado con el Capítulo VI por la ley del R.O.-2S. 252, 16-II-2023"
+123,formalizado,LeyesEcuador/MovilidadHumana/MovilidadIngreso.lean,
+124,sin_regla,,obligación de registro
+125,formalizado,LeyesEcuador/MovilidadHumana/MovilidadIngreso.lean,
+126,formalizado,LeyesEcuador/MovilidadHumana/MovilidadIngreso.lean,
+127,sin_regla,,registro posterior de la nacionalidad
+128,formalizado,LeyesEcuador/MovilidadHumana/MovilidadIngreso.lean,
+129,formalizado,LeyesEcuador/MovilidadHumana/MovilidadIngreso.lean,
+129A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadIngreso.lean,
+130,formalizado,LeyesEcuador/MovilidadHumana/MovilidadIngreso.lean,
+131,sin_regla,,control de documento y condición; remite al reglamento
+132,sin_regla,,competencias y coordinación
+133,sin_regla,,competencias y coordinación
+134,sin_regla,,competencias y coordinación
+135,sin_regla,,aviso y entrega por alerta internacional
+136,sin_regla,,definición
+136A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadInadmision.lean,
+136B,sin_regla,,condiciones de la zona de inadmisión
+136C,sin_regla,,espacios para el control migratorio
+137,formalizado,LeyesEcuador/MovilidadHumana/MovilidadInadmision.lean,
+138,formalizado,LeyesEcuador/MovilidadHumana/MovilidadInadmision.lean,
+138A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadInadmision.lean,
+138B,formalizado,LeyesEcuador/MovilidadHumana/MovilidadInadmision.lean,
+139,sin_regla,,alerta internacional de salud
+140,formalizado,LeyesEcuador/MovilidadHumana/MovilidadInadmision.lean,
+141,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDeportacion.lean,
+141A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadExpulsion.lean,
+141B,formalizado,LeyesEcuador/MovilidadHumana/MovilidadExpulsion.lean,
+142,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDeportacion.lean,
+143,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDeportacion.lean,con la condición de la sentencia 13-17-IN/24 (I-3121)
+143A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDeportacion.lean,
+144,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDeportacion.lean,
+144A,sin_regla,,procedimiento por amenaza; la audiencia y su plazo están en el Art. 141A
+145,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDeportacion.lean,
+145A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDeportacion.lean,
+146,sin_regla,,traslado de la persona deportada
+147,formalizado,LeyesEcuador/MovilidadHumana/MovilidadExpulsion.lean,
+148,sin_regla,,tipos de documentos de viaje
+149,sin_regla,,definición y derecho a pasaporte
+150,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDocumentos.lean,
+151,sin_regla,,quién emite el pasaporte ordinario
+152,sin_regla,,lista de quienes reciben pasaporte diplomático
+153,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDocumentos.lean,
+154,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDocumentos.lean,
+155,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDocumentos.lean,
+156,sin_regla,,el plazo lo fija la autoridad
+157,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDocumentos.lean,
+158,sin_regla,,devolución de pasaportes
+159,formalizado,LeyesEcuador/MovilidadHumana/MovilidadDocumentos.lean,
+160,sin_regla,,competencia para legalizar
+161,sin_regla,,remite a normativa de la autoridad
+162,sin_regla,,validez de documentos legalizados o apostillados
+163,sin_regla,,competencias y coordinación
+164,sin_regla,,competencias y coordinación
+165,sin_regla,,competencias y coordinación
+166,sin_regla,,competencias y coordinación
+166A,sin_regla,,recursos de los gobiernos locales
+167,sin_regla,,competencias y coordinación
+168,sin_regla,,sistema de información
+169,sin_regla,,tasas fijadas por acuerdo ministerial
+170,formalizado,LeyesEcuador/MovilidadHumana/MovilidadSanciones.lean,
+170A,formalizado,LeyesEcuador/MovilidadHumana/MovilidadSanciones.lean,
+171,formalizado,LeyesEcuador/MovilidadHumana/MovilidadSanciones.lean,
