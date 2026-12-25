@@ -12,6 +12,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Sin sorry, axiom ni native_decide
+        run: "! grep -rnwE 'sorry|axiom|native_decide' LeyesEcuador"
       - uses: leanprover/lean-action@v1
 
   citas:
@@ -24,6 +26,12 @@ jobs:
       - run: python -m unittest discover -s scripts
       - run: python scripts/cobertura_constitucion.py
       - run: python scripts/cobertura_codigo_trabajo.py
+      - name: Cobertura de las otras leyes
+        run: |
+          for n in cootad codigo-tributario logjcc ley-seguridad-social coip losep \
+            codigo-civil ley-companias cogep codigo-democracia lrti lodc comf coplafip lopd; do
+            python scripts/cobertura_norma.py "$n" || exit 1
+          done
 
   ruff:
     runs-on: ubuntu-latest

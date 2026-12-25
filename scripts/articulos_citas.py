@@ -12,13 +12,21 @@ from pathlib import Path
 heading_pattern = re.compile(
     r"\bArt\. (?:(\d+(?:\.\d+)?(?:-?[A-Z])?)\.|\(\.\.\.\)\.|\.\.\.(?:\s*\.)?)\s?-"
 )
-unnumbered_id = re.compile(r"\binnumerado-tras-\d+(?:\.\d+)?-\d+\b")
+unnumbered_id = re.compile(r"\binnumerado-tras-\d+(?:\.\d+)?(?:-?[A-Z])?-\d+\b")
+
+# Las sentencias que Lexis copia después de un artículo no son ley.
+rulings_heading = "JURISPRUDENCIA:"
 
 
 def split_labor_articles(text: str, max_gap: int = 5) -> dict[str, str]:
     """Conserva los identificadores del ledger y la tolerancia de cinco artículos
     (o `max_gap`, si la norma tiene un título derogado sin encabezados)."""
     articles = {}
+
+    def add(key: str, body: str) -> None:
+        body = body.partition(rulings_heading)[0]
+        articles[key] = articles.get(key, "") + " " + body
+
     current = "0"
     base = 0
     ordinal = 0
@@ -39,11 +47,11 @@ def split_labor_articles(text: str, max_gap: int = 5) -> dict[str, str]:
             ordinal += 1
             next_key = f"innumerado-tras-{current}-{ordinal}"
         if key is not None:
-            articles[key] = articles.get(key, "") + " " + text[start : match.start()]
+            add(key, text[start : match.start()])
         key = next_key
         start = match.end()
     if key is not None:
-        articles[key] = articles.get(key, "") + " " + text[start:]
+        add(key, text[start:])
     return articles
 
 
@@ -74,6 +82,11 @@ def to_words(text: str) -> str:
     """Texto en minúsculas, sin puntuación ni cortes de palabra."""
     text = re.sub(r"-\s*\n\s*", "", text.lower())
     return " ".join(re.findall(r"[0-9a-záéíóúñü]+", text))
+
+
+def contains(words: str, text: str) -> bool:
+    """Palabras enteras: "embargable" no está en "inembargable" ni "18" en "180"."""
+    return f" {words} " in f" {text} "
 
 
 def read_reforms(path: Path) -> list[dict]:

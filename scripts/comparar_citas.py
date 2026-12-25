@@ -34,8 +34,10 @@ from articulos_citas import (
     article_order,
     cited_articles,
     collect_quotes,
+    contains,
     labor_claims,
     read_reforms,
+    rulings_heading,
     split_labor_articles,
     to_words,
 )
@@ -86,6 +88,13 @@ max_gaps = {
     "ley-companias": 7,
     "cootad": 51,
 }
+# Artículos del texto que el ledger cuenta dentro de otro (docs/fuentes.md).
+grouped_articles = {
+    "cogep": {"14A", "370A"},
+    "lrti": {"40A", "innumerado-tras-40A-1"},
+    # El ledger del COMF termina en el Art. 520, con el Libro I.
+    "comf": {f"innumerado-tras-520-{n}" for n in range(1, 8)},
+}
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
 
@@ -97,10 +106,12 @@ def split_articles(text: str, strict: bool = False) -> dict[int, str]:
     Régimen de Transición de la Constitución vuelve a numerar desde 1. Lo
     demás queda dentro del artículo en curso. Con `strict`, N tiene que ser
     el anterior o el siguiente: la Constitución no tiene huecos, y las notas
-    de jurisprudencia que citan "Art. 148" o "Art. 315" no mueven el conteo."""
+    de jurisprudencia que citan "Art. 148" o "Art. 315" no mueven el conteo. Lo
+    que sigue a "JURISPRUDENCIA:" se descarta hasta el siguiente artículo."""
     parts = re.split(r"\bArt\. (\d+)\.\s?-", text)
     articles: dict[int, str] = {}
     current = 0
+    in_rulings = False
     for heading, body in zip(parts[1::2], parts[2::2], strict=True):
         number = int(heading)
         if strict:
@@ -109,8 +120,13 @@ def split_articles(text: str, strict: bool = False) -> dict[int, str]:
             accepted = current <= number <= current + 5
         if accepted:
             current = number
+            in_rulings = False
+        elif in_rulings:
+            continue
         else:
             body = f"Art. {heading}.- {body}"
+        body, rulings, _ = body.partition(rulings_heading)
+        in_rulings = bool(rulings)
         articles[current] = articles.get(current, "") + " " + to_words(body)
     return articles
 
@@ -214,10 +230,12 @@ for norm, file_name in current_files.items():
     # Oficial: el texto nuevo reemplaza al anterior.
     reform_path = reform_dir / f"{norm}.txt"
     if reform_path.exists():
+        reforms = read_reforms(reform_path)
+        # En la Constitución los artículos se identifican con un número.
+        if norm == "constitucion-2008":
+            reforms = [r | {"articulo": int(r["articulo"])} for r in reforms]
         sources[norm]["vigente"], sources[norm]["articulos"] = apply_reforms(
-            sources[norm]["vigente"],
-            sources[norm]["articulos"],
-            read_reforms(reform_path),
+            sources[norm]["vigente"], sources[norm]["articulos"], reforms
         )
 
 # %% 2. Collect the quotes in the Lean comments
@@ -238,7 +256,8 @@ for file_name, folder_norm, line, words, comment, header_text in quotes:
         (
             n
             for n in [folder_norm, *sources]
-            if words in sources[n]["vigente"] or words in sources[n]["original"]
+            if contains(words, sources[n]["vigente"])
+            or contains(words, sources[n]["original"])
         ),
         folder_norm,
     )
@@ -269,7 +288,7 @@ for file_name, folder_norm, line, words, comment, header_text in quotes:
         (
             number
             for number, text in sources[norm]["articulos"].items()
-            if body_words in text
+            if contains(body_words, text)
         ),
         key=article_order,
     )
@@ -279,10 +298,10 @@ for file_name, folder_norm, line, words, comment, header_text in quotes:
             "linea": line,
             "norma": norm,
             "palabras": len(tokens),
-            "en_vigente": "sí" if words in current else "no",
-            "en_original": "sí" if words in sources[norm]["original"] else "no",
+            "en_vigente": "sí" if contains(words, current) else "no",
+            "en_original": "sí" if contains(words, sources[norm]["original"]) else "no",
             "coincidencia_vigente": round(
-                sum(span in current for span in spans) / len(spans), 2
+                sum(contains(span, current) for span in spans) / len(spans), 2
             ),
             "articulos_citados": " ".join(map(str, sorted(claimed, key=article_order))),
             "articulo_encontrado": " ".join(map(str, found)),
@@ -315,6 +334,22 @@ logger.info(
     sum(r["en_vigente"] == "no" and r["en_original"] == "sí" for r in rows),
     sum(r["en_articulo_citado"] == "no" for r in rows),
 )
+
+# Artículos del texto vigente que no tienen fila en el ledger de su norma.
+for norm, source in sources.items():
+    ledger_path = project_root / "data" / f"cobertura-{norm.removesuffix('-2008')}.csv"
+    if not ledger_path.exists():
+        continue
+    with ledger_path.open(encoding="utf-8", newline="") as handle:
+        listed = {row["articulo"] for row in csv.DictReader(handle)}
+    missing = {str(n) for n in source["articulos"]} - listed
+    missing -= grouped_articles.get(norm, set()) | {"0"}
+    if missing:
+        logger.warning(
+            "%s: sin fila en el ledger: %s",
+            norm,
+            " ".join(sorted(missing, key=article_order)),
+        )
 
 if any(r["en_vigente"] != "sí" or r["en_articulo_citado"] != "sí" for r in rows):
     raise SystemExit(1)

@@ -1,0 +1,27 @@
+# Constitución de la República: enmiendas del referéndum del 21 de abril de 2024
+# R.O.-S. 554, 9-V-2024 (resultados); texto en el R.O.-S. 508, 29-II-2024, pp. 25 y 26.
+# El consolidado de Lexis deja como cuerpo del artículo el texto anterior y pone el vigente en una
+# nota. Este archivo hace que una cita del texto anterior falle. El Art. 158 no está aquí: su
+# reforma agrega incisos y no quita ninguno.
+# Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 79 | sustituye | R.O.-S. 508, 29-II-2024, p. 25
+La extradición se solicitará y se concederá de acuerdo con las condiciones, requisitos, restricciones
+e impedimentos establecidos en esta Constitución, los instrumentos internacionales de los que es parte
+el Ecuador y, en lo no regulado en aquéllos, por la Ley.
+La extradición se concederá por los jueces establecidos en la Ley, a solicitud de autoridad competente,
+por delitos tipificados como tales por la legislación ecuatoriana y con la condición de no aplicarse la
+pena de muerte y otras inhumanas, crueles o degradantes. No se concederá la extradición por delitos
+políticos y conexos, con la exclusión del terrorismo, los delitos contra la humanidad y otros
+establecidos en los convenios internacionales.
+
+== 86 | reforma | R.O.-S. 508, 29-II-2024, p. 26
+- quita: 2. Será competente la jueza o juez del lugar | las siguientes normas de procedimiento
+- quita: Las sentencias de primera instancia podrán ser apeladas ante la corte provincial | la ejecución integral de la sentencia o resolución
+2. Será competente la jueza o juez constitucional especializado del lugar en el que se origina el acto
+o la omisión o donde se producen sus efectos. La jueza o juez que, pese a ser incompetente, admita a
+trámite y resuelva una garantía jurisdiccional, responderá administrativa y penalmente. Serán
+aplicables las siguientes normas de procedimiento
+3. Las sentencias de primera instancia podrán ser apeladas para ante la Sala Especializada de lo
+Constitucional de la Corte Provincial competente. Los procesos judiciales sólo finalizarán con la
+ejecución integral de la sentencia o resolución.
