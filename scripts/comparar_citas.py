@@ -92,6 +92,7 @@ norms = {
     "coa": ("COA", "coa-edicioneslegales-2026.pdf"),
     "lofl": ("FuncionLegislativa", "lofl-edicioneslegales-2026.pdf"),
     "cofj": ("CodigoFuncionJudicial", "cofj-edicioneslegales-2026.pdf"),
+    "lopc": ("ParticipacionCiudadana", "lopc-edicioneslegales-2024.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código

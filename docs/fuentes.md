@@ -1493,6 +1493,58 @@ Notas sobre la copia:
   derogó tácitamente los Arts. 318 a 322; la reforma de 2020 volvió a escribir los Arts. 318 a 321.
 - El título del Art. 230.1 conserva la mención al conflicto armado interno, que ya no está en el texto.
 
+## Ley Orgánica de Participación Ciudadana
+
+Ley s/n, R.O.-S. 175, 20-IV-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Superintendencia de Ordenamiento Territorial | 21-VI-2024 | <https://www.sot.gob.ec/wp-content/uploads/2024/11/16.-Ley-Organica-de-Participacion-Ciudadana.pdf> |
+| Copia del Tribunal Contencioso Electoral, usada solo para comparar | 7-II-2023 | <https://www.tce.gob.ec/wp-content/uploads/2023/08/Ley-Organica-Participacion-Ciudadana.pdf> |
+
+El archivo local es `data/raw/comparacion/lopc-edicioneslegales-2024.pdf`. No se encontró una copia
+de Lexis.
+
+Reformas confirmadas en el Registro Oficial:
+
+| Edición | Qué cambió |
+|---------|------------|
+| R.O. 445, 11-V-2011, Art. 2 | Revocatoria: Arts. 25, 26 (primer inciso) y 27, y un innumerado tras el 25 y otro tras el 26 |
+| R.O.-2S. 245, 7-II-2023, reformatoria quinta | Art. 34: inhabilita a las organizaciones que incumplen la LOTAIP |
+| R.O.-4S. 584, 21-VI-2024 (en imagen, leído con OCR) | Arts. 4, 36, 40, 44, 45, 74.1, 75, 76, 77 y 87 |
+| R.O.-3S. 112, 28-VIII-2025, reformatoria segunda (Ley Orgánica de Transparencia Social) | Arts. 30, 33 y 36 y cinco innumerados tras el 36 |
+
+La última es posterior a la copia. Su texto está en `data/reformas/lopc.txt`. La reforma de 2020 al
+Código de la Democracia (R.O.-S. 134, 3-II-2020) no aparece entre las fuentes de esta ley.
+
+Un error de la copia: el Art. 26 aparece sin su segundo inciso, que pide el 15 % del registro
+nacional para revocar a la Presidencia. La ley de 2011 manda sustituir solo "el primer inciso del
+artículo 26" y el segundo está en el R.O.-S. 175. Se agregó en `data/reformas/lopc.txt` (I-2701). La
+copia de 2015 de Ediciones Legales publicada por ETAPA tampoco lo trae.
+
+La ley tiene dos Títulos IV en el Registro Oficial; la copia lo advierte y conserva la numeración.
+
+Sentencias de la Corte Constitucional leídas:
+
+| Sentencia | Efecto |
+|-----------|--------|
+| 001-11-SIO-CC (R.O.-S. 378, 4-II-2011) | Suspendió las revocatorias hasta que la Asamblea las regulara; de ahí la reforma de 2011 |
+| 019-15-SIN-CC, 24-VI-2015 | Negó la demanda contra la escala del Art. 26: el 10 % de la Constitución es un piso |
+| 38-14-AN/20 (R.O. E.C. 61, 4-VIII-2020) | Quitó "empezar a" del Art. 10: en 180 días hay que decidir. La copia ya lo recoge |
+| 1-18-IP/24, 21-II-2024 | Art. 9: la inadmisión solo puede fundarse en requisitos de la ley |
+| 1149-19-JP/21, 10-XI-2021 | Consulta ambiental: consulta el Estado, a toda comunidad que pueda ser afectada |
+| 273-19-JP/22, 27-I-2022, y 1296-19-JP/25, 13-XI-2025 | Art. 83 en la consulta previa sin consentimiento: motivación reforzada |
+| 22-18-IN/21, 8-IX-2021, y 51-23-IN/23, 9-XI-2023 | El Art. 184 del Código del Ambiente no reemplaza la consulta previa; el Decreto 754 es inconstitucional por reserva de ley, con efectos diferidos |
+
+Hay demandas contra la Ley Orgánica de Transparencia Social (118-25-IN y 159-25-IN). No se encontró
+sentencia ni suspensión hasta el 25-XII-2026.
+
+Para buscar reformas posteriores se revisaron los índices mensuales del Registro Oficial de julio de
+2024 a diciembre de 2026 y los suplementos de diciembre de 2026 hasta el 24. En las leyes publicadas
+desde el 28-VIII-2025 que esos índices listan (las que están en imagen, con OCR) no aparece otra reforma a
+esta ley. No se leyeron nueve leyes en imagen de julio de 2024 a mayo de 2025, anteriores a la
+última reforma.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

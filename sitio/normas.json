@@ -467,6 +467,21 @@
     "referencias": []
   },
   {
+    "clave": "lopc",
+    "nombre": "Ley Orgánica de Participación Ciudadana",
+    "corto": "Participación Ciudadana",
+    "detalle": "Suplemento del Registro Oficial 175, 20 de abril de 2010, con sus reformas hasta el 28 de agosto de 2025",
+    "carpeta": "ParticipacionCiudadana",
+    "norma_citas": "lopc",
+    "prefijos": [
+      "LOPC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lopc.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
