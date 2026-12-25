@@ -77,6 +77,7 @@ norms = {
     "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
     "lopd": ("Discapacidades", "lopd-edicioneslegales-2025.pdf"),
     "coplafip": ("Coplafip", "coplafip-lexis-2025.pdf"),
+    "lopdp": ("LOPDP", "lopdp-lexis-cpccs-2021.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -93,6 +94,8 @@ max_gaps = {
 grouped_articles = {
     "cogep": {"14A", "370A"},
     "lrti": {"40A", "innumerado-tras-40A-1"},
+    # Artículos de la Ley de Telecomunicaciones que copian las reformatorias.
+    "lopdp": {"78", "81", "82"},
     # El ledger del COMF termina en el Art. 520, con el Libro I.
     "comf": {f"innumerado-tras-520-{n}" for n in range(1, 8)},
 }

@@ -287,6 +287,21 @@
     "referencias": []
   },
   {
+    "clave": "lopdp",
+    "nombre": "Ley Orgánica de Protección de Datos Personales",
+    "corto": "Protección de Datos",
+    "detalle": "Quinto Suplemento del Registro Oficial 459, 26 de mayo de 2021",
+    "carpeta": "LOPDP",
+    "norma_citas": "lopdp",
+    "prefijos": [
+      "LOPDP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lopdp.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
