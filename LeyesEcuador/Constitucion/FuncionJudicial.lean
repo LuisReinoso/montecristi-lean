@@ -50,21 +50,28 @@ def limitePrisionPreventiva : ClaseDelito → Nat
 /-- Art. 77, numeral 9: "Si se exceden estos plazos, la orden de prisión
 preventiva quedará sin efecto." El plazo "se suspenderá ipso jure" mientras
 la persona procesada demora su juzgamiento: esos días no cuentan.
-`diasPreso` cuenta desde que se hizo efectiva la orden. -/
-def prisionCaducada (c : ClaseDelito) (diasPreso diasDemoraProcesado : Nat) : Bool :=
-  limitePrisionPreventiva c < diasPreso - diasDemoraProcesado
+`diasPreso` cuenta desde que se hizo efectiva la orden. Una condena, aunque no esté
+ejecutoriada, interrumpe el plazo (sentencia 22-20-CN/24, I-271); la prisión no
+puede volverse indefinida, pero la Corte no fijó un número de días. -/
+def prisionCaducada (c : ClaseDelito) (diasPreso diasDemoraProcesado : Nat)
+    (condenaDictada : Bool) : Bool :=
+  !condenaDictada && decide (limitePrisionPreventiva c < diasPreso - diasDemoraProcesado)
 
-/-- Sin demoras del procesado, nadie pasa más de un año en prisión
+/-- Sin condena ni demoras del procesado, nadie pasa más de un año en prisión
 preventiva: al día 366 la orden caducó, sea cual sea el delito. -/
 theorem a_lo_sumo_un_anio (c : ClaseDelito) (dias : Nat) (h : 365 < dias) :
-    prisionCaducada c dias 0 = true := by
-  unfold prisionCaducada
-  cases c <;> exact decide_eq_true (by simp [limitePrisionPreventiva]; omega)
+    prisionCaducada c dias 0 false = true := by
+  simp only [prisionCaducada, Bool.not_false, Bool.true_and, decide_eq_true_eq]
+  cases c <;> simp only [limitePrisionPreventiva] <;> omega
+
+/-- Después de la condena este plazo ya no opera. -/
+theorem condena_interrumpe (c : ClaseDelito) (dias demora : Nat) :
+    prisionCaducada c dias demora true = false := rfl
 
 /-- La demora del procesado alarga el plazo exactamente en los días que
 duró, ni uno más. -/
-theorem demora_alarga_lo_justo (c : ClaseDelito) (dias demora : Nat) :
-    prisionCaducada c (dias + demora) demora = prisionCaducada c dias 0 := by
+theorem demora_alarga_lo_justo (c : ClaseDelito) (dias demora : Nat) (s : Bool) :
+    prisionCaducada c (dias + demora) demora s = prisionCaducada c dias 0 s := by
   simp [prisionCaducada]
 
 /-- Un delito con pena máxima de cinco años es de prisión: la orden caduca a
@@ -381,18 +388,25 @@ theorem defensor_cumple_requisitos_de_juez (a : Abogado) (h : cumpleArt216 a tru
 
 /-- Art. 171: las autoridades indígenas aplicarán "normas y procedimientos propios para la
 solución de sus conflictos internos, y que no sean contrarios a la Constitución y a los derechos
-humanos reconocidos en instrumentos internacionales". Una decisión que los contraría no vale. -/
-def decisionIndigenaValida (dentroDeSuAmbitoTerritorial contrariaALaConstitucionODerechosHumanos :
-    Bool) : Bool :=
-  dentroDeSuAmbitoTerritorial && !contrariaALaConstitucionODerechosHumanos
+humanos reconocidos en instrumentos internacionales". Una decisión que los contraría no vale. Los
+casos que atentan contra la vida los juzga solo la justicia penal ordinaria, aunque ocurran dentro
+de la comunidad (regla obligatoria de la sentencia 113-14-SEP-CC, I-270). -/
+def decisionIndigenaValida (dentroDeSuAmbitoTerritorial contrariaALaConstitucionODerechosHumanos
+    atentaContraLaVida : Bool) : Bool :=
+  dentroDeSuAmbitoTerritorial && !contrariaALaConstitucionODerechosHumanos && !atentaContraLaVida
 
 /-- Art. 171: "El Estado garantizará que las decisiones de la jurisdicción indígena sean
 respetadas por las instituciones y autoridades públicas. Dichas decisiones estarán sujetas al
 control de constitucionalidad." -/
 def sujetaAControlDeConstitucionalidad : Bool := true
 
-theorem decision_contraria_invalida (d : Bool) : decisionIndigenaValida d true = false := by
+theorem decision_contraria_invalida (d v : Bool) : decisionIndigenaValida d true v = false := by
   cases d <;> rfl
+
+/-- Un caso contra la vida nunca es de la jurisdicción indígena. -/
+theorem caso_contra_la_vida_es_de_la_justicia_penal (d c : Bool) :
+    decisionIndigenaValida d c true = false := by
+  simp [decisionIndigenaValida]
 
 /-! ## Arts. 172 y 176: responsabilidad e ingreso de los jueces -/
 

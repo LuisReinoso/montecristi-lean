@@ -90,9 +90,9 @@ def emancipacionPorPena (mesesDePenaDeAmbos : Nat) : Bool := decide (48 ≤ mese
 
 /-! ## Arts. 314, 316, 318, 319 y 321: adopción
 
-Estas reglas y la del Art. 326 son las del texto del Código Civil. El Código de la Niñez y
-Adolescencia (R.O. 737, 3-I-2003) regula la adopción con otras edades y otros requisitos, y el Art. 4
-del Código Civil da paso a las leyes especiales. Qué texto rige está abierto en I-1542. -/
+Estas reglas y la del Art. 326 son las del texto del Código Civil. Las que se aplican son las del
+Código de la Niñez y Adolescencia (R.O. 737, 3-I-2003, reformado en el R.O.-8S. 347, 14-VIII-2026),
+que es la ley especial (Art. 4; I-1542). Van al final de cada tema, con el nombre `aplicable`. -/
 
 /-- Art. 314: "Sólo para los efectos de la adopción se tendrá como menor de
 edad al que no cumple 21 años." -/
@@ -132,6 +132,66 @@ example : requisitosDeAdopcion ⟨35, 10, true, false, true, false⟩ = true ∧
     requisitosDeAdopcion ⟨45, 10, true, false, false, true⟩ = false ∧
     requisitosDeAdopcion ⟨50, 10, true, false, false, true⟩ = true := by decide
 
+/-- Una adopción según el Código de la Niñez y Adolescencia. En una pareja, `edadDelAdoptante` es la
+de la persona más joven. -/
+structure AdopcionAplicable where
+  edadDelAdoptante : Nat
+  edadDelAdoptado : Nat
+  /-- La persona adulta está en una de las cuatro excepciones: pariente hasta el quinto grado,
+  acogimiento previo, crianza en el hogar o hijo de la pareja. -/
+  excepcionDeAdulto : Bool := false
+  esHijoDeLaPareja : Bool := false
+  sonParientes : Bool := false
+  /-- Meses de unión, si adopta una pareja. -/
+  mesesDeUnion : Option Nat := none
+  parejaDeDistintoSexo : Bool := true
+  /-- Domicilio, capacidad, salud, recursos, antecedentes e idoneidad: los juzga la autoridad. -/
+  cumpleLosDemasRequisitos : Bool := true
+  deriving Repr
+
+/-- Edad de la persona adoptada (Código de la Niñez, Art. 157): menos de 18 años; con una excepción,
+menos de 21. -/
+def adoptableAplicable (a : AdopcionAplicable) : Bool :=
+  decide (a.edadDelAdoptado < 18) || (a.excepcionDeAdulto && adoptable a.edadDelAdoptado)
+
+/-- Diferencia de edad (Código de la Niñez, Art. 159, numeral 5): de 14 a 45 años; desde 10 con el
+hijo de la pareja; sin límites entre parientes. -/
+def diferenciaDeEdadAplicable (a : AdopcionAplicable) : Bool :=
+  a.sonParientes ||
+    (decide (a.edadDelAdoptado + (if a.esHijoDeLaPareja then 10 else 14) ≤ a.edadDelAdoptante) &&
+      decide (a.edadDelAdoptante ≤ a.edadDelAdoptado + 45))
+
+/-- Requisitos que se aplican (Código de la Niñez, Arts. 157 y 159; I-1542): adoptante mayor de 25
+años y, si es una pareja, de distinto sexo y con más de tres años de unión. La edad se lee en años
+cumplidos (I-1520). -/
+def requisitosAplicables (a : AdopcionAplicable) : Bool :=
+  adoptableAplicable a && decide (25 ≤ a.edadDelAdoptante) && diferenciaDeEdadAplicable a &&
+    a.cumpleLosDemasRequisitos &&
+    match a.mesesDeUnion with
+    | none => true
+    | some m => a.parejaDeDistintoSexo && decide (36 < m)
+
+/-- Las dos leyes coinciden en un límite: nadie se adopta desde los 21 años. -/
+theorem nadie_se_adopta_desde_los_21 (a : AdopcionAplicable) (h : requisitosAplicables a = true) :
+    a.edadDelAdoptado < 21 := by
+  simp only [requisitosAplicables, adoptableAplicable, adoptable, Bool.and_eq_true,
+    Bool.or_eq_true, decide_eq_true_eq] at h
+  omega
+
+/-- A los 26 años ya se puede adoptar, aunque el Art. 316 pida treinta. A los 60 no se adopta a un
+niño de 10 que no es pariente, aunque el Código Civil no ponga tope. -/
+example : requisitosAplicables { edadDelAdoptante := 26, edadDelAdoptado := 5 } = true ∧
+    requisitosDeAdopcion ⟨26, 5, true, false, true, false⟩ = false ∧
+    requisitosAplicables { edadDelAdoptante := 60, edadDelAdoptado := 10 } = false ∧
+    requisitosDeAdopcion ⟨60, 10, true, false, true, false⟩ = true := by decide
+
+/-- Una persona de 19 años solo se adopta con una excepción, y una pareja necesita más de tres años. -/
+example : requisitosAplicables { edadDelAdoptante := 40, edadDelAdoptado := 19 } = false ∧
+    requisitosAplicables
+      { edadDelAdoptante := 40, edadDelAdoptado := 19, excepcionDeAdulto := true } = true ∧
+    requisitosAplicables
+      { edadDelAdoptante := 40, edadDelAdoptado := 5, mesesDeUnion := some 36 } = false := by decide
+
 /-- Art. 321: "Si el menor fuere adulto, se requerirá su expreso
 consentimiento." "Si el menor tuviere más de diez y ocho años, no será
 necesaria la autorización de sus padres naturales, siendo suficiente su
@@ -149,6 +209,10 @@ theorem sin_padres_consiente_el (e : Nat) (h : consientenLosPadres e = false) :
   simp
   omega
 
+/-- Consentimiento que se aplica (Código de la Niñez, Art. 161): el de la persona adolescente, desde
+los 12 años sin distinguir el sexo. A los niños se les escucha. -/
+def consienteElAdoptadoAplicable (edadDelAdoptado : Nat) : Bool := decide (12 ≤ edadDelAdoptado)
+
 /-! ## Art. 326: herencia de los padres del adoptante -/
 
 /-- Art. 326: concurriendo los padres del adoptante "con uno o más menores
@@ -157,5 +221,14 @@ para dicho padre o padres, y otra para él o los adoptados." Lo que toca a los
 padres y a cada adoptado. -/
 def repartoConAdoptados (herencia adoptados : Nat) : Nat × Nat :=
   (herencia / 2, herencia / 2 / adoptados)
+
+/-- El reparto que se aplica (I-1542): la persona adoptada se asimila en todo a un hijo consanguíneo
+(Código de la Niñez, Art. 152; Constitución, Art. 69, numeral 6), y los hijos excluyen a los padres
+del causante. -/
+def repartoAplicable (herencia adoptados : Nat) : Nat × Nat := (0, herencia / adoptados)
+
+/-- Con una herencia de US$ 1.000 y dos adoptados, cada uno recibe 500 y no 250. -/
+example : repartoAplicable (usd 1000) 2 = (0, usd 500) ∧
+    repartoConAdoptados (usd 1000) 2 = (usd 500, usd 250) := by decide
 
 end LeyesEcuador.CodigoCivil.Familia

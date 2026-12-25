@@ -223,9 +223,7 @@ theorem espectaculo_mitad (t : Nat) : 2 * tarifaDeEspectaculo t ≤ t + 1 := by
 tarifa aplicable será la prevista en la Ley, los acuerdos y los convenios
 respectivos, la misma que no será menor al veinticinco por ciento de la tarifa
 regular." Leída al pie de la letra, es un piso para la tarifa y no un
-descuento mínimo (I-1614). La Ley Orgánica de Aviación Civil, Art. 127
-(R.O.-6S. 382, 2-X-2026), da el cincuenta por ciento de descuento en todas las
-tarifas aéreas; si alcanza a estas rutas está abierto en I-1623. -/
+descuento mínimo (I-1614). -/
 def tarifaInternacionalAdmisible (tarifa tarifaRegular : Centavos) : Bool :=
   alMenos 25 100 tarifa tarifaRegular
 
@@ -234,6 +232,23 @@ este artículo: por sí solo no garantiza ningún descuento. -/
 theorem tarifa_regular_admisible (t : Nat) : tarifaInternacionalAdmisible t t = true := by
   simp only [tarifaInternacionalAdmisible, alMenos, decide_eq_true_eq]
   omega
+
+/-- Art. 87: la tarifa internacional que se cobra. "La prevista en la Ley" es hoy la de la
+Ley Orgánica de Aviación Civil, Art. 127 (R.O.-6S. 382, 2-X-2026): cincuenta por
+ciento de descuento en todas las tarifas aéreas (I-1623). Es la misma cuenta del
+transporte nacional. -/
+def tarifaInternacional (tarifaRegular : Centavos) : Centavos := tarifaDeTransporte tarifaRegular
+
+/-- El descuento respeta el piso del veinticinco por ciento del Art. 87. El centavo
+suelto queda fuera por el redondeo. -/
+theorem descuento_respeta_el_piso (t : Nat) (h : 2 ≤ t) :
+    tarifaInternacionalAdmisible (tarifaInternacional t) t = true := by
+  simp only [tarifaInternacionalAdmisible, alMenos, decide_eq_true_eq]
+  show t * 25 ≤ t * 50 / 100 * 100
+  omega
+
+/-- Un pasaje internacional de US$ 800 cuesta US$ 400. -/
+example : tarifaInternacional (usd 800) = usd 400 := by decide
 
 /-- Las tarifas de transporte y espectáculos son rebajas que la Constitución
 exige también en los servicios privados (Art. 47, numeral 3). -/

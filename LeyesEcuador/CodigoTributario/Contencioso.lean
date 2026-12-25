@@ -1,4 +1,5 @@
 import LeyesEcuador.CodigoTributario.PlazosTributarios
+import LeyesEcuador.COGEP.COGEPAccionesTributarias
 
 /-!
 # Plazos del procedimiento contencioso que siguen en el Código (Código Tributario, Arts. 279, 286 a 288, 295, 301, 302 y 308)
@@ -9,7 +10,7 @@ El COGEP derogó en 2015 la mayor parte del procedimiento contencioso del Libro
 III (Arts. 229 a 278) y la reforma del R.O.-9S. 392 (19-X-2026) derogó los
 Arts. 280 a 285. Quedan en el Código plazos sueltos: la remisión de las
 excepciones y de la tercería al tribunal, los traslados y términos de prueba de
-diez días, la remisión de los conflictos de competencia, la queja ante el
+diez días (hoy desplazados por los del COGEP, I-427), la remisión de los conflictos de competencia, la queja ante el
 tribunal y los sesenta días para reembolsar el pago indebido.
 
 La reforma de 2026 cambió el nombre "Tribunal Distrital de lo Fiscal" (y
@@ -43,8 +44,9 @@ theorem misma_urgencia : horasParaRemitirTerceria = horasParaRemitirConflicto :=
 
 /-! ## Arts. 287, 288 y 295: traslados y prueba
 
-El Art. 222A manda sustanciar estas acciones según el COGEP. Si estos plazos siguen aplicándose está
-abierto en I-427. -/
+El Art. 222A manda sustanciar estas acciones según el COGEP, cuyo Art. 322 las cuenta entre las
+acciones especiales, de procedimiento sumario. Los plazos de diez días siguen en el texto, pero se
+aplican los del COGEP (I-427). -/
 
 /-- Art. 287: "correrá traslado de la demanda al coactivado, para que la
 conteste, en el plazo de diez días." -/
@@ -60,25 +62,36 @@ de las respectivas administraciones tributarias, concediéndoles el plazo de
 diez días para que la contesten." -/
 def diasParaContestarConsignacion : Nat := 10
 
-/-- Art. 288: el término de prueba solo se abre "de haber hechos que
-justificar". Último día de prueba, si se abre, contado desde la contestación o
-la rebeldía. -/
-def finDePruebaEnTerceria (feriados : List Fecha) (contestacion : Fecha) (hayHechos : Bool) :
-    Option Fecha :=
-  if hayHechos then some (vencimientoEnDias feriados contestacion diasDePruebaEnTerceria)
-  else none
+/-- Término para contestar la tercería excluyente: el del procedimiento sumario del COGEP (Arts. 322,
+numeral 3, y 333, numeral 3; I-427). -/
+def terminoParaContestarTerceria (coactivadoEsDelSectorPublico : Bool) : Nat :=
+  COGEP.terminoParaContestar COGEP.AccionTributaria.especial.procedimiento
+    (if coactivadoEsDelSectorPublico then .sectorPublico else .general)
 
-/-- Sin hechos que probar no hay término de prueba. -/
-theorem sin_hechos_sin_prueba (fer : List Fecha) (c : Fecha) :
-    finDePruebaEnTerceria fer c false = none := rfl
+/-- Término de las administraciones tributarias para contestar la consignación especial: el del
+sector público en el procedimiento sumario (COGEP, Arts. 322, numeral 8, y 333, numeral 3; I-427). -/
+def terminoParaContestarConsignacion : Nat :=
+  COGEP.terminoParaContestar COGEP.AccionTributaria.especial.procedimiento .sectorPublico
 
-/-- Desde el traslado de la tercería hasta el fin de la prueba pasan, a lo
-sumo, veinte días hábiles si el coactivado contesta el último día. -/
-theorem terceria_en_veinte_dias (fer : List Fecha) (t : Fecha) :
-    finDePruebaEnTerceria fer (vencimientoEnDias fer t diasParaContestarTerceria) true =
-      some (vencimientoEnDias fer t 20) := by
-  simp [finDePruebaEnTerceria, plazos_seguidos, diasDePruebaEnTerceria,
-    diasParaContestarTerceria]
+/-- El COGEP da más tiempo que el texto del Código: quince días al coactivado y treinta a las
+administraciones, en lugar de diez. -/
+theorem cogep_da_mas_tiempo :
+    terminoParaContestarTerceria false = 15 ∧ terminoParaContestarConsignacion = 30 ∧
+      diasParaContestarTerceria < terminoParaContestarTerceria false ∧
+      diasParaContestarConsignacion < terminoParaContestarConsignacion := by decide
+
+/-- La prueba ya no tiene un término propio: se practica en la audiencia única, a más tardar treinta
+días después de la contestación (COGEP, Art. 333, numeral 4). -/
+def limiteAudienciaDeTerceria (feriados : List Fecha) (contestacion : Fecha) : Fecha :=
+  vencimientoEnDias feriados contestacion 30
+
+/-- Si el coactivado contesta el último día, la audiencia llega a más tardar a los cuarenta y cinco
+días hábiles del traslado. -/
+theorem terceria_en_cuarenta_y_cinco_dias (fer : List Fecha) (t : Fecha) :
+    limiteAudienciaDeTerceria fer
+        (vencimientoEnDias fer t (terminoParaContestarTerceria false)) =
+      vencimientoEnDias fer t 45 :=
+  plazos_seguidos fer t 15 30
 
 /-! ## Art. 302: queja ante el tribunal -/
 

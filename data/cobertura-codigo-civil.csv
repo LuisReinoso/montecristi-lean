@@ -316,19 +316,19 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 311,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
 312,sin_regla,,donación bajo condición de emancipación
 313,sin_regla,,irrevocabilidad de la emancipación y excepciones
-314,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+314,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,se aplica el Código de la Niñez (I-1542)
 315,sin_regla,,apellidos del adoptado
-316,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+316,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,se aplica el Código de la Niñez (I-1542)
 317,sin_regla,,el guardador adopta solo con cuentas aprobadas y pagadas
-318,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
-319,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+318,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,se aplica el Código de la Niñez (I-1542)
+319,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,se aplica el Código de la Niñez (I-1542)
 320,sin_regla,,nadie es adoptado por dos personas salvo los cónyuges
-321,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+321,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,se aplica el Código de la Niñez (I-1542)
 322,sin_regla,,competencia del juez de la niñez
 323,sin_regla,,inscripción del fallo de adopción
 324,sin_regla,,efectos desde la inscripción
 325,sin_regla,,el adoptado conserva su familia; pasa la patria potestad
-326,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
+326,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,se aplica el Código de la Niñez (I-1542)
 327,sin_regla,,la adopción no confiere ciertos derechos hereditarios
 328,sin_regla,,suspensión de la patria potestad del adoptante
 329,sin_regla,,revocación por causas graves de desheredamiento
@@ -906,7 +906,7 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 901,sin_regla,,"el acueducto no debe dejar derrames, agua estancada ni basuras; exigencia técnica sin medida"
 902,sin_regla,,"puentes y canales a cargo del dueño de la acequia, de mampostería salvo acuerdo; las dimensiones dependen del uso"
 903,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,rumbo menos perjudicial; el más corto se presume tal
-904,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"suelo y costados de un metro, más el diez por ciento, más perjuicios"
+904,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"suelo y costados de un metro, más el diez por ciento, más perjuicios; se aplica la Ley de Recursos Hídricos (I-1543)"
 905,sin_regla,,entrada de trabajadores e inspectores con aviso previo; la frecuencia la fija el juez
 906,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,sin plantaciones en el espacio lateral
 907,formalizado,LeyesEcuador/CodigoCivil/CivilAcueducto.lean,"paso por el acueducto ajeno a prorrata del agua, sin recargo"
@@ -931,7 +931,7 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 926,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,continuas y aparentes por cinco años; las demás solo por título
 927,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,reconocimiento expreso y destinación anterior como título
 928,sin_regla,,el título o la posesión fijan los derechos del dominante; el alcance está en cada título
-929,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,cinco causas de extinción; diez años sin goce
+929,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,cinco causas de extinción; diez años sin goce; las de agua según I-1543
 930,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,el goce de un comunero interrumpe para todos
 931,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,revive si la imposibilidad cesa antes de diez años
 932,formalizado,LeyesEcuador/CodigoCivil/CivilServidumbres.lean,el modo de ejercerla se adquiere como la servidumbre misma

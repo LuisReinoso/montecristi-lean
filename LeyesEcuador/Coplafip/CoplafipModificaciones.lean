@@ -105,18 +105,29 @@ example : enteRectorPuedeAumentar 36000 ⟨⟨0, 0, 900⟩, 900, 400, 400, false
 
 /-- Art. 118: en los GAD, "el aumento o disminución sólo se podrá realizar en caso de aumento o
 disminución de los ingresos permanentes o no permanentes que les corresponde por Ley y hasta ese
-límite." Montos con signo: negativos son disminuciones. -/
-def ajusteAGadValido (ajuste variacionDeIngresos : Int) : Bool :=
+límite." Montos con signo: negativos son disminuciones. En los GAD el tope del 5 % de lo aprobado
+alcanza también a las rebajas, como lo lee la sentencia 3-21-IN/26 (I-1722). `aprobado` es la
+asignación aprobada del GAD. -/
+def ajusteAGadValido (aprobado : Nat) (ajuste variacionDeIngresos : Int) : Bool :=
   decide ((0 ≤ ajuste ∧ ajuste ≤ variacionDeIngresos) ∨ (variacionDeIngresos ≤ ajuste ∧ ajuste ≤ 0))
+    && decide (ajuste.natAbs * 100 ≤ 5 * aprobado)
 
 /-- Si sus ingresos por ley no bajaron, no se puede rebajar la asignación de un GAD. -/
-theorem sin_caida_no_hay_rebaja (a v : Int) (hv : 0 ≤ v) (ha : a < 0) :
-    ajusteAGadValido a v = false := by
-  simp only [ajusteAGadValido, decide_eq_false_iff_not]
+theorem sin_caida_no_hay_rebaja (ap : Nat) (a v : Int) (hv : 0 ≤ v) (ha : a < 0) :
+    ajusteAGadValido ap a v = false := by
+  simp only [ajusteAGadValido, Bool.and_eq_false_iff, decide_eq_false_iff_not]
   omega
 
-example : ajusteAGadValido (-50) (-80) = true := by decide
-example : ajusteAGadValido (-81) (-80) = false := by decide
+/-- Por mucho que caigan los ingresos, la rebaja a un GAD no pasa del 5 %. -/
+theorem rebaja_a_gad_hasta_el_cinco (ap : Nat) (a v : Int) (h : ajusteAGadValido ap a v = true) :
+    a.natAbs * 100 ≤ 5 * ap := by
+  simp only [ajusteAGadValido, Bool.and_eq_true, decide_eq_true_eq] at h
+  exact h.2
+
+/-- Con 1.000 aprobados y una caída de 80, se pueden rebajar 50 y no 51. Con una caída de 40, no se
+pueden rebajar 50. -/
+example : ajusteAGadValido 1000 (-50) (-80) = true ∧ ajusteAGadValido 1000 (-51) (-80) = false ∧
+    ajusteAGadValido 1000 (-50) (-40) = false := by decide
 
 /-- Art. 118: las modificaciones "serán puestas en conocimiento de la Asamblea Nacional en el plazo
 de 60 días de terminado cada semestre." -/

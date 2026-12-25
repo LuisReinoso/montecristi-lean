@@ -71,6 +71,21 @@ obligatoria (I-917), la reincidencia en faltas leves (I-916), los tres meses de 
 médica (I-826), la hipoteca frente a una entidad suspendida (I-1461) y el Art. 526.1 del COOTAD, que
 salió del modelo porque está derogado (I-741).
 
+## Revisión de vigencia
+
+El 24 y el 25 de diciembre de 2026, nueve agentes buscaron en las 18 leyes artículos derogados,
+sentencias que cambian una regla y reformas más nuevas que las copias. Los hallazgos confirmados están
+corregidos. Las dieciséis lecturas que quedaron abiertas se decidieron el 25 de diciembre a pedido del
+titular. Once cambiaron el código: la tortura y la libertad (I-269), la justicia indígena (I-270), la
+caducidad de la prisión preventiva (I-271), las multas laborales (I-272), la rebaja de la jubilación
+patronal (I-273), los términos ante el tribunal tributario (I-427), la prórroga del presupuesto de los
+GAD (I-743), la adopción (I-1542), las servidumbres de agua (I-1543), los pasajes internacionales
+(I-1623) y el tope del 5 % en los GAD (I-1722).
+
+Cuando otra norma desplaza un artículo que sigue en el texto, el módulo conserva la regla del artículo,
+lo dice en el comentario y agrega la que se aplica. Las normas de fuera de las 18 leyes no se citan entre
+comillas, porque el verificador no las compara. Están en la última sección de `docs/fuentes.md`.
+
 ## Citas y reformas
 
 Las citas aparecen palabra por palabra en el texto vigente, cada una en

@@ -220,5 +220,27 @@
       "Desde noviembre de 2026 la trata de personas que causa la muerte se castiga con treinta a treinta y cinco años. La tabla de multas del Art. 70 no se cambió y no tiene un numeral para ese rango. La trata sin muerte sí tiene multa."
     ],
     "teorema": "trata_con_muerte_sin_multa"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "codigo-trabajo",
+    "articulos": "Art. 628",
+    "titulo": "El código dice 200 dólares y la multa empieza en 1.446",
+    "citas": [],
+    "texto": [
+      "El Art. 628 deja al Director Regional multar hasta con 200 dólares. La Corte Nacional declaró obligatorio aplicar el Mandato Constituyente 8: de tres a veinte salarios básicos. Con el salario de 2026, la multa más baja ya supera siete veces el tope que dice el código."
+    ],
+    "teorema": "tope_del_texto_no_alcanza_el_minimo"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Art. 89",
+    "titulo": "La tortura no siempre lleva a la libertad",
+    "citas": [],
+    "texto": [
+      "El Art. 89 dice que, si se verifica tortura, se dispondrá la libertad. La Corte Constitucional lo precisó en 2021. Si la prisión es legal, el juez debe proteger a la víctima, pero solo la libera si es la medida adecuada."
+    ],
+    "teorema": "tortura_no_libera_por_si_sola"
   }
 ]

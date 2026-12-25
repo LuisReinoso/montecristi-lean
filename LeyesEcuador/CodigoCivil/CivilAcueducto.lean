@@ -108,7 +108,8 @@ example : franja 80 (anchuraDelCostado none) = 280 ∧ anchuraDelCostado (some 6
 
 /-- Art. 904: se paga "el precio de todo el terreno que fuere ocupado por el acueducto"; el del espacio lateral; "y un diez por
 ciento más sobre la suma total." "Tendrá, además, derecho para que se le indemnice de cualquier perjuicio". El recargo va
-sobre los dos terrenos, no sobre los perjuicios (I-1536). Art. 908: a las obras nuevas para meter más agua se aplica "lo
+sobre los dos terrenos, no sobre los perjuicios (I-1536). Es la cuenta del texto; hoy se paga la de
+`indemnizacionPorAcueducto` (I-1543). Art. 908: a las obras nuevas para meter más agua se aplica "lo
 dispuesto en el Art. 904." -/
 def pagoPorAcueducto (terreno costados perjuicios : Nat) : Nat :=
   terreno + costados + porcentaje 10 (terreno + costados) + perjuicios
@@ -118,6 +119,45 @@ theorem se_paga_mas_que_el_suelo (t c p : Nat) : t + c ≤ pagoPorAcueducto t c 
   omega
 
 example : pagoPorAcueducto (usd 400) (usd 600) (usd 50) = usd 1150 := by decide
+
+/-- Lo que se paga hoy por la servidumbre de acueducto (I-1543). La Ley Orgánica de Recursos
+Hídricos, Art. 98 (R.O.-2S. 305, 6-VIII-2014), indemniza según los daños que cause la servidumbre:
+el suelo cuenta como un daño más y no hay recargo. La sentencia 45-15-IN/22 declaró
+inconstitucional esa ley por la forma y la mantuvo vigente hasta que haya otra. -/
+def indemnizacionPorAcueducto (sueloPerdido otrosDanios : Nat) : Nat := sueloPerdido + otrosDanios
+
+/-- Si se pierde todo el suelo ocupado, la diferencia con el Art. 904 es el diez por ciento. -/
+theorem ley_de_aguas_sin_recargo (t c p : Nat) :
+    indemnizacionPorAcueducto (t + c) p + porcentaje 10 (t + c) = pagoPorAcueducto t c p := by
+  simp only [indemnizacionPorAcueducto, pagoPorAcueducto]
+  omega
+
+/-- Extinción de una servidumbre de agua. -/
+structure ExtincionDeAgua where
+  obrasNoEjecutadasATiempo : Bool := false
+  /-- Meses completos sin uso y si pasó algún día más. -/
+  mesesSinUso : Nat := 0
+  algunDiaMas : Bool := false
+  faltaDeUsoJustificada : Bool := false
+  objetoCumplido : Bool := false
+  usoDistintoDelAutorizado : Bool := false
+  finDelPlazo : Bool := false
+  deriving DecidableEq, Repr
+
+/-- Las servidumbres de agua se extinguen con las causas de la Ley de Recursos Hídricos, Art. 102, y
+no con los diez años del Art. 929 (I-1543). La falta de uso debe ser injustificada y de más de un
+año. -/
+def extinguidaPorLaLeyDeAguas (e : ExtincionDeAgua) : Bool :=
+  e.obrasNoEjecutadasATiempo || e.objetoCumplido || e.usoDistintoDelAutorizado || e.finDelPlazo ||
+    (!e.faltaDeUsoJustificada &&
+      (decide (12 < e.mesesSinUso) || (e.mesesSinUso == 12 && e.algunDiaMas)))
+
+/-- Trece meses sin usar el canal, sin justificarlo, extinguen el acueducto. Con el Código Civil
+harían falta diez años y un acto contrario. -/
+example : extinguidaPorLaLeyDeAguas { mesesSinUso := 13 } = true ∧
+    extinguidaPorLaLeyDeAguas { mesesSinUso := 12 } = false ∧
+    extinguidaPorLaLeyDeAguas { mesesSinUso := 13, faltaDeUsoJustificada := true } = false ∧
+    Servidumbres.extinguida { mesesSinGozar := 13 } = false := by decide
 
 /-- Art. 906: el dueño del acueducto impide "toda plantación u obra nueva en el espacio lateral de que habla el Art. 904."
 Distancia de la plantación al canal, en centímetros. -/

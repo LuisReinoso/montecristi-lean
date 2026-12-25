@@ -322,15 +322,15 @@ innumerado-tras-147-1,formalizado,LeyesEcuador/CodigoTributario/CTribRevisionYMu
 284,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
 285,derogado,,"Derogado por la ley del R.O.-9S. 392, 19-X-2026"
 286,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,48 horas para remitir la tercería
-287,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,diez días para contestar la tercería
-288,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,diez días de prueba si hay hechos que justificar
+287,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,"diez días en el texto; se aplica el término del COGEP, quince (I-427)"
+288,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,"diez días de prueba en el texto; se aplica la audiencia única del COGEP (I-427)"
 289,sin_regla,,el tribunal puede comisionar la tercería a un juez civil del lugar de los bienes
 290,sin_regla,,depósito en la cuenta que señale el Consejo de la Judicatura cuando el recaudador se niega a recibir
 291,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
 292,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
 293,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
 294,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
-295,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,diez días para contestar la consignación especial
+295,formalizado,LeyesEcuador/CodigoTributario/Contencioso.lean,"diez días en el texto; se aplica el término del COGEP, treinta (I-427)"
 296,derogado,,"Derogado por la disposición derogatoria quinta del COGEP, R.O.-S. 506, 22-V-2015 (vigente desde el 22-V-2016)"
 297,formalizado,LeyesEcuador/CodigoTributario/CTribEjecucionRemate.lean,sin intereses desde la presentación de la demanda de consignación (I-419)
 298,sin_regla,,"las apelaciones de los Arts. 176, 191 y 209 se tramitan por el COGEP"

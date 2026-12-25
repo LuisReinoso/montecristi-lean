@@ -252,8 +252,8 @@ theorem exigencia_desde_2040 {a : Nat} (h : 2040 ≤ a) (r : Nat) (s : SistemasB
 /-- Art. 128: "Las operaciones de redescuento se podrán realizar cuando se haya
 cumplido la regla de respaldo y únicamente con la liquidez en el cuarto
 sistema una vez cubiertos los tres primeros." La liquidez propia del Cuarto
-Sistema se recibe como dato (I-1409). El modelo exige la cobertura en cualquier año; si antes de
-2040 la condición se da por cumplida está abierto en I-1464. -/
+Sistema se recibe como dato (I-1409). La cobertura se exige en cualquier año, también antes
+de 2040: el artículo la pide aparte de la regla de respaldo (I-1464). -/
 def redescuentoPermitido (reservas liquidezPropiaCuarto monto : Nat) (s : SistemasBCE) :
     Bool :=
   cubreTercerSistema reservas s &&

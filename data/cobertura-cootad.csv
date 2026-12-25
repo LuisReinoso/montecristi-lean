@@ -233,7 +233,7 @@ innumerado-tras-29-4,sin_regla,,"informe anual al órgano legislativo, sin plazo
 213,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,deuda flotante y último semestre (I-712)
 214,sin_regla,,"sin cifra, plazo ni mayoría que calcular"
 215,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
-216,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"ejercicio del 1 de enero al 31 de diciembre, sin prórroga"
+216,formalizado,LeyesEcuador/COOTAD/PresupuestoGAD.lean,"ejercicio del 1 de enero al 31 de diciembre, sin prórroga salvo el año de posesión (I-743)"
 217,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 218,sin_regla,,principio o procedimiento presupuestario sin cifra ni plazo
 219,formalizado,LeyesEcuador/COOTAD/CootadReformaGestion.lean,inversión social

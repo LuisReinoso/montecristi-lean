@@ -331,7 +331,9 @@ theorem no_excluida_antes_de_veinte (s : Bool) {d : Nat} (h : d ≤ 20) :
   simp [excluidaDeRevision, dentroDe, diasParaSeleccionar, h]
 
 /-- Desde la ejecutoría, la sentencia más tardía en la revisión llega a los 63 días de
-término: 3 para remitirla, 20 para seleccionarla y 40 para resolver. -/
+término: 3 para remitirla, 20 para seleccionarla y 40 para resolver. Es la suma de los términos,
+no un máximo sin excepciones: la Corte los declara inaplicables en algunos casos, como cuando el
+daño subsiste y no se ha reparado (I-1115). -/
 theorem revision_a_lo_sumo :
     diasParaRemitirALaCorte + diasParaSeleccionar + diasParaSentenciaDeRevision = 63 := rfl
 

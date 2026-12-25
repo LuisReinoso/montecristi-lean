@@ -885,3 +885,27 @@ la Igualdad de Discapacidades, gob.ec, Ministerio del Trabajo). Lexis solo publi
 ley, gob.ec tiene la ficha sin el archivo y el Ministerio del Trabajo todavía publica la ley de
 2012. No se encontró; la fuente sigue siendo la copia de la ESPOL, que coincide con el Registro
 Oficial más su fe de erratas en los dos artículos corregidos.
+
+## Normas y sentencias de fuera de las 18 leyes
+
+Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en
+los módulos y el verificador no las compara. Leídas el 24 y el 25 de diciembre de 2026.
+
+| Fuente | Para | Enlace |
+|--------|------|--------|
+| Sentencia 365-18-JH/21 | I-269 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidmNzM1YWFmYi01ZWZiLTRlOWEtYmY1NC00MWU2ZjhmZWYwZjAucGRmJ30=> |
+| Sentencia 113-14-SEP-CC | I-270 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2FsZnJlc2NvJywgdXVpZDonZTJjMGFlNDgtMWE0OC00MTFmLTljY2QtY2I0NTgyNjZmZDViLnBkZid9> |
+| Sentencia 4-20-EI/24 | I-270 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic1MDBmMmQ5MS1jNDY1LTQyNDgtODM1NC0wMTc4NDM1NWZiMGQucGRmJ30=> |
+| Sentencia 22-20-CN/24 | I-271 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidjMzM1ZTcwZi0zMTQ5LTRjM2YtODljZC00N2U4ZjI0MWE3OWEucGRmJ30=> |
+| Corte Nacional, Resolución 03-2017 (Mandato Constituyente 8, Art. 7) | I-272 | R.O.-S. 962, 14-III-2017 |
+| Corte Nacional, Resolución 16-2025 | I-273 | R.O.-6S. 159, 7-XI-2025 |
+| Código de la Niñez y Adolescencia | I-1542 | R.O. 737, 3-I-2003 |
+| Ley para la Agilización de la Adopción, Arts. 4, 8 y 9 | I-1542 | R.O.-8S. 347, 14-VIII-2026 |
+| Ley Orgánica de Recursos Hídricos, copia de 2026 | I-1543 | <https://www.antonioante.gob.ec/AntonioAnte/wp-content/documentos/BaseLegal20260305/LEY_ORGANICA_DE_RECURSOS_H%C3%8DDRICOS_APROVECHAMIENTO_%20AGUA.pdf> |
+| Sentencia 45-15-IN/22 | I-1543 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkMjZkZDQ3ZC03NzQyLTRhMzQtOGFmOS1hY2M2OWY4NGEyYTYucGRmJ30=> |
+| Ley Orgánica de Aviación Civil, Art. 127 | I-1623 | R.O.-6S. 382, 2-X-2026 |
+| Sentencia 3-21-IN/26 | I-1722 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxNDllNDVkNC03MTJjLTQyNzktYjlmZC1lMDI0NWNhYzA5MzEucGRmJ30=> |
+
+La ley del R.O.-8S. 347 está publicada en imagen y se leyó con OCR. No cambió el Art. 157 ni los
+numerales 4, 5 y 6 del Art. 159. La sentencia 45-15-IN/22 se conoce por la nota de la copia de la Ley de
+Recursos Hídricos.

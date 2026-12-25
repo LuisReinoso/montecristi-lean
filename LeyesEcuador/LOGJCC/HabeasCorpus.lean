@@ -29,30 +29,33 @@ def excarcelacionPorCaducidad (c : Constitucion.ClaseDelito) (diasPreso : Nat) :
 /-- Sin demoras de la persona procesada, la ley y el Art. 77, numeral 9, de la Constitución
 dicen lo mismo. -/
 theorem caducidad_igual_a_la_constitucion (c : Constitucion.ClaseDelito) (d : Nat) :
-    excarcelacionPorCaducidad c d = Constitucion.prisionCaducada c d 0 := by
+    excarcelacionPorCaducidad c d = Constitucion.prisionCaducada c d 0 false := by
   simp [excarcelacionPorCaducidad, Constitucion.prisionCaducada]
 
 /-- La ley es de 2009 y no recoge la suspensión del plazo que el referéndum de 2011 agregó al
 Art. 77.9 de la Constitución: con 200 días de prisión, 30 de ellos por demoras del procesado,
 la ley ordenaría excarcelar y la Constitución no (I-1106). -/
 example : excarcelacionPorCaducidad .prision 200 = true
-    ∧ Constitucion.prisionCaducada .prision 200 30 = false := ⟨rfl, rfl⟩
+    ∧ Constitucion.prisionCaducada .prision 200 30 false = false := ⟨rfl, rfl⟩
 
 /-- Con cualquier demora, la ley nunca excarcela más tarde que la Constitución. -/
 theorem ley_no_excarcela_despues (c : Constitucion.ClaseDelito) (d demora : Nat)
-    (h : Constitucion.prisionCaducada c d demora = true) : excarcelacionPorCaducidad c d = true := by
-  simp only [excarcelacionPorCaducidad, Constitucion.prisionCaducada, decide_eq_true_eq] at *
+    (condena : Bool) (h : Constitucion.prisionCaducada c d demora condena = true) :
+    excarcelacionPorCaducidad c d = true := by
+  simp only [excarcelacionPorCaducidad, Constitucion.prisionCaducada, Bool.and_eq_true,
+    decide_eq_true_eq] at *
   omega
 
 /-- La regla que se aplica es la del Art. 77, numeral 9, de la Constitución reformado en 2011,
 que prevalece sobre la ley (Arts. 424 y 425): el plazo se suspende por las demoras del procesado
-(I-1106). -/
-def excarcelacionAplicable (c : Constitucion.ClaseDelito) (diasPreso demora : Nat) : Bool :=
-  Constitucion.prisionCaducada c diasPreso demora
+(I-1106). Solo rige antes de la condena (I-271). -/
+def excarcelacionAplicable (c : Constitucion.ClaseDelito) (diasPreso demora : Nat)
+    (condenaDictada : Bool) : Bool :=
+  Constitucion.prisionCaducada c diasPreso demora condenaDictada
 
-/-- Sin demoras, la regla aplicable es la del Art. 43, numeral 8. -/
+/-- Sin demoras ni condena, la regla aplicable es la del Art. 43, numeral 8. -/
 theorem aplicable_sin_demoras (c : Constitucion.ClaseDelito) (d : Nat) :
-    excarcelacionAplicable c d 0 = excarcelacionPorCaducidad c d :=
+    excarcelacionAplicable c d 0 false = excarcelacionPorCaducidad c d :=
   (caducidad_igual_a_la_constitucion c d).symm
 
 /-- Art. 43, numeral 10: el derecho "A ser puesta a disposición del juez o tribunal competente
@@ -125,6 +128,12 @@ structure AudienciaHabeas where
   particularJustificaLaPrivacion : Bool
   /-- El juez ya halló ilegítima o arbitraria la privación por otros motivos. -/
   ilegitimaPorOtrosMotivos : Bool
+  /-- Por qué está privada de la libertad, si la privación es legal. -/
+  titulo : Constitucion.TituloDePrivacion := .medidaCautelar
+  /-- El juez halló que la libertad es la medida adecuada para proteger la integridad. -/
+  libertadEsLaMedidaAdecuada : Bool := false
+  /-- Caso excepcional de una persona condenada, según la sentencia 365-18-JH/21. -/
+  casoExcepcional : Bool := false
   deriving Repr
 
 /-- Art. 45, numeral 2: "La privación arbitraria o ilegítima se presumirá en los siguientes
@@ -140,8 +149,12 @@ def privacionArbitraria (a : AudienciaHabeas) : Bool :=
 
 /-- Art. 45, numeral 1: "En caso de verificarse cualquier forma de tortura se dispondrá la
 libertad de la víctima". Numeral 2: en caso de privación ilegítima o arbitraria el juez
-"dispondrá la inmediata libertad y la reparación integral." -/
-def disponeLibertad (a : AudienciaHabeas) : Bool := a.tortura || privacionArbitraria a
+"dispondrá la inmediata libertad y la reparación integral." Si la privación es legal, la tortura
+lleva a la libertad con los criterios de la sentencia 365-18-JH/21 (I-269). -/
+def disponeLibertad (a : AudienciaHabeas) : Bool :=
+  privacionArbitraria a ||
+    (a.tortura &&
+      Constitucion.libertadPorTortura a.titulo a.libertadEsLaMedidaAdecuada a.casoExcepcional)
 
 /-- No presentar a la persona en la audiencia basta para ordenar su libertad. -/
 theorem no_presentar_libera (a : AudienciaHabeas) (h : a.personaPresentada = false) :
@@ -151,10 +164,26 @@ theorem no_presentar_libera (a : AudienciaHabeas) (h : a.personaPresentada = fal
 /-- La ley repite las dos causas de libertad del Art. 89 de la Constitución: la privación
 ilegítima o arbitraria y la tortura. -/
 theorem ley_coincide_con_la_constitucion (a : AudienciaHabeas) :
-    disponeLibertad a = Constitucion.ordenaLibertad (privacionArbitraria a) a.tortura := by
-  simp [disponeLibertad, Constitucion.ordenaLibertad, Bool.or_comm]
+    disponeLibertad a = Constitucion.ordenaLibertad (privacionArbitraria a) a.tortura a.titulo
+      a.libertadEsLaMedidaAdecuada a.casoExcepcional := rfl
 
-example : disponeLibertad ⟨true, true, true, true, false, false, false, false⟩ = true := rfl
+/-- Una audiencia sin ningún vicio, en la que se verificó tortura. -/
+def torturaConOrdenLegal : AudienciaHabeas where
+  tortura := true
+  personaPresentada := true
+  ordenExhibida := true
+  ordenCumpleRequisitos := true
+  viciosDeProcedimiento := false
+  privacionPorParticulares := false
+  particularJustificaLaPrivacion := false
+  ilegitimaPorOtrosMotivos := false
+
+/-- Con una orden legal, la libertad depende de que sea la medida adecuada. A una persona condenada
+no le basta. -/
+example : disponeLibertad torturaConOrdenLegal = false ∧
+    disponeLibertad { torturaConOrdenLegal with libertadEsLaMedidaAdecuada := true } = true ∧
+    disponeLibertad { torturaConOrdenLegal with
+      titulo := .condena, libertadEsLaMedidaAdecuada := true } = false := by decide
 
 /-! ## Art. 46: desaparición forzada -/
 
