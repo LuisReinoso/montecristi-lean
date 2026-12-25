@@ -56,13 +56,23 @@ Agregado para la prestación de los servicios definidos como actividades turíst
 solo rige si hay decreto para esas fechas. -/
 def tarifaTurismoEnFeriado : Nat := 8
 
-/-- Tarifa que corresponde a una operación, dada la tarifa general vigente y si hay decreto de
-rebaja turística para la fecha. -/
-def tarifaIva (general : Nat) (hayDecretoTuristico : Bool) : OperacionIva → Nat
+/-- `innumerado-tras-65-1`: la rebaja cubre los feriados "y los días sábado y domingo que los
+preceden o siguen, sin superar en cada año 12 días en total." El tope volvió con la sentencia
+94-25-IN/26, que quitó la reforma de 2025 que lo había eliminado. -/
+def diasMaximosDeTurismoPorAnio : Nat := 12
+
+/-- Si la rebaja turística rige en una fecha: hay decreto para ella y, contándola, el año no pasa de
+12 días rebajados. -/
+def rebajaTuristicaRige (hayDecreto : Bool) (diasRebajadosEnElAnio : Nat) : Bool :=
+  hayDecreto && decide (diasRebajadosEnElAnio ≤ diasMaximosDeTurismoPorAnio)
+
+/-- Tarifa que corresponde a una operación, dada la tarifa general vigente y si la rebaja turística
+rige en la fecha (`rebajaTuristicaRige`). -/
+def tarifaIva (general : Nat) (rebajaTuristica : Bool) : OperacionIva → Nat
   | .general => general
   | .tarifaCero => 0
   | .materialesDeConstruccion => tarifaMaterialesDeConstruccion
-  | .turismoEnFeriado => if hayDecretoTuristico then tarifaTurismoEnFeriado else general
+  | .turismoEnFeriado => if rebajaTuristica then tarifaTurismoEnFeriado else general
 
 /-- Las dos tarifas reducidas son las "excepciones previstas en esta ley": quedan por debajo del
 mínimo de la tarifa general. -/
@@ -77,6 +87,16 @@ theorem tarifa_le_general (g : Nat) (d : Bool) (o : OperacionIva) (h : 13 ≤ g)
 
 /-- Sin decreto, el turismo en feriado paga la tarifa general. -/
 theorem turismo_sin_decreto (g : Nat) : tarifaIva g false .turismoEnFeriado = g := rfl
+
+/-- Pasados los 12 días del año, el turismo paga la tarifa general aunque haya decreto. -/
+theorem turismo_pasado_el_tope (g : Nat) (decreto : Bool) {dias : Nat} (h : 12 < dias) :
+    tarifaIva g (rebajaTuristicaRige decreto dias) .turismoEnFeriado = g := by
+  have h' : ¬ dias ≤ 12 := by omega
+  simp [tarifaIva, rebajaTuristicaRige, diasMaximosDeTurismoPorAnio, h']
+
+/-- El día 12 paga 8 %; el 13, la tarifa general de 15 %. -/
+example : tarifaIva 15 (rebajaTuristicaRige true 12) .turismoEnFeriado = 8 := by decide
+example : tarifaIva 15 (rebajaTuristicaRige true 13) .turismoEnFeriado = 15 := by decide
 
 /-- IVA de una operación: la tarifa aplicada a la base imponible. -/
 def ivaCausado (tarifa : Nat) (base : Centavos) : Centavos := porcentaje tarifa base

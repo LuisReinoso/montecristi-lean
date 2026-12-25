@@ -10,7 +10,8 @@ se exigen a sus miembros, a los directores y a los comisionados.
 
 Las edades mínimas de los Arts. 29 ("mayor de cuarenta") y 37 ("mayor de
 treinta") fueron declaradas inconstitucionales por la Corte Constitucional
-(Res. 11, R.O.-S. 504, 20-V-2015) y no se formalizan. El modelo aplica el quórum del Art. 28
+(Res. 11, R.O.-S. 504, 20-V-2015) y no se formalizan. Los Arts. 32 y 37 siguen el texto que les dio
+la ley del R.O.-5S. 136 (1-X-2025), que quitó el período fijo de los directores. El modelo aplica el quórum del Art. 28
 (I-820 en `docs/interpretaciones.md`).
 -/
 
@@ -58,13 +59,11 @@ theorem sesion_con_una_ausencia : instalaSesionDelConsejo 2 = true := rfl
 /-! ## Períodos y reelección -/
 
 /-- Art. 28: "El periodo de duración será de cuatro años y podrán reelegirse
-por una sola vez, de forma consecutiva o no." Art. 32: el Director General es
-"designado por el Consejo Directivo para un período de cuatro (4) años, y podrá
-ser reelegido por una sola vez". Si una persona que ya ejerció `periodos`
-períodos puede ser elegida otra vez. -/
+por una sola vez, de forma consecutiva o no." Si un miembro del Consejo
+Directivo que ya ejerció `periodosEjercidos` períodos puede ser elegido otra vez. -/
 def puedeSerElegidoOtraVez (periodosEjercidos : Nat) : Bool := periodosEjercidos < 2
 
-/-- Años máximos en el cargo con una sola reelección. -/
+/-- Años máximos de un miembro del Consejo Directivo con una sola reelección. -/
 def aniosMaximosEnElCargo : Nat := 4 * 2
 
 example : puedeSerElegidoOtraVez 1 = true := by decide
@@ -104,8 +103,28 @@ theorem nacional_exige_mas {a : Nat} (h : cumpleExperiencia .comisionadoNacional
   have := of_decide_eq_true h
   exact decide_eq_true (by omega)
 
-/-- Art. 37: el Director Provincial es "nombrado por el Director General para
-un período de cuatro (4) años". -/
-def periodoDelDirectorProvincial : Nat := 4
+/-! ## Arts. 28, 32 y 37: quién tiene período fijo -/
+
+/-- Autoridades del IESS que nombran los Arts. 28, 32 y 37. -/
+inductive AutoridadDelIess where
+  | miembroDelConsejoDirectivo
+  | directorGeneral
+  | directorProvincial
+  deriving Repr, DecidableEq
+
+/-- Años del período de cada cargo. Art. 28: "El periodo de duración será de cuatro años" para los
+miembros del Consejo Directivo. Art. 32: "El Director General es funcionario de libre nombramiento y
+remoción, designado por el Consejo Directivo". Art. 37: "El Director Provincial es funcionario de
+libre nombramiento y remoción en cualquier momento, nombrado por el Director General." Los dos
+directores no tienen período. -/
+def periodoEnAnios : AutoridadDelIess → Option Nat
+  | .miembroDelConsejoDirectivo => some 4
+  | .directorGeneral => none
+  | .directorProvincial => none
+
+/-- Solo los miembros del Consejo Directivo tienen período fijo. -/
+theorem solo_el_consejo_tiene_periodo (a : AutoridadDelIess) :
+    (periodoEnAnios a).isSome = true ↔ a = .miembroDelConsejoDirectivo := by
+  cases a <;> simp [periodoEnAnios]
 
 end LeyesEcuador.LeySeguridadSocial

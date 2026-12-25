@@ -40,12 +40,22 @@ example : diaDelAnio 12 31 = 365 := by decide
 /-- Art. 216: "El ejercicio financiero de los gobiernos autónomos
 descentralizados se iniciará el primero de enero y terminará el treinta y uno
 de diciembre de cada año". "No podrá mantenerse ni prorrogarse la vigencia del
-presupuesto del año anterior." Un presupuesto solo rige en su propio año. -/
-def presupuestoRige (anioDelPresupuesto anioEnCurso : Nat) : Bool :=
+presupuesto del año anterior." Un presupuesto solo rige en su propio año, con una excepción: la
+transitoria tercera de la ley del R.O.-6S. 229 (23-II-2026) hace que los GAD obligados a la regla de
+asignación mínima (Art. 198.1) empiecen 2027 con el presupuesto codificado al 31 de diciembre de
+2026. La relación con el Art. 107 del COPLAFIP está en I-743. -/
+def presupuestoRige (obligadoALaRegla : Bool) (anioDelPresupuesto anioEnCurso : Nat) : Bool :=
   anioDelPresupuesto == anioEnCurso
+    || (obligadoALaRegla && anioDelPresupuesto == 2026 && anioEnCurso == 2027)
 
-theorem no_se_prorroga (a : Nat) : presupuestoRige a (a + 1) = false := by
-  simp [presupuestoRige]
+/-- Fuera de 2026, el presupuesto no pasa al año siguiente. -/
+theorem no_se_prorroga (o : Bool) {a : Nat} (h : a ≠ 2026) :
+    presupuestoRige o a (a + 1) = false := by
+  simp [presupuestoRige, h]
+
+/-- El de 2026 sí pasa a 2027, solo para los GAD obligados a la regla. -/
+example : presupuestoRige true 2026 2027 = true := by decide
+example : presupuestoRige false 2026 2027 = false := by decide
 
 /-! ## Arts. 233 a 248: el calendario -/
 

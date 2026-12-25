@@ -145,11 +145,11 @@ def mesDePagoRimpe : Nat := 6
 /-- Art. 97.9: las operaciones "efectuadas por negocios populares estarán gravadas con tarifa 0%
 del Impuesto al Valor Agregado. Los negocios populares no presentarán declaraciones de IVA." Los
 emprendedores gravan con la tarifa que corresponda. -/
-def tarifaIvaRimpe (c : CategoriaRimpe) (general : Nat) (decretoTuristico : Bool)
+def tarifaIvaRimpe (c : CategoriaRimpe) (general : Nat) (rebajaTuristica : Bool)
     (op : OperacionIva) : Nat :=
   match c with
   | .negocioPopular => 0
-  | .emprendedor => tarifaIva general decretoTuristico op
+  | .emprendedor => tarifaIva general rebajaTuristica op
 
 def presentaDeclaracionIva (c : CategoriaRimpe) : Bool := c == .emprendedor
 

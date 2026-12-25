@@ -237,9 +237,17 @@ Ley 2001-55, R.O.-S. 465, 30-XI-2001.
 |-------------------|----------------|--------|
 | Lexis, publicado por el IESS | 26-VI-2025 | <https://www.iess.gob.ec/documents/10162/34738848/12.+Ley+de+Seguridad+Social> |
 
-Se bajó el 12 de diciembre de 2026 (PDF generado el 5-VIII-2025). Solo se leyó esta copia. No
-se pudo descartar una reforma posterior: la Ley de Fortalecimiento y Sostenibilidad Crediticia
-(octubre de 2025) habría reformado artículos de esta ley.
+Se bajó el 12 de diciembre de 2026 (PDF generado el 5-VIII-2025).
+
+La Ley de Fortalecimiento y Sostenibilidad Crediticia
+([R.O.-5S. 136, 1-X-2025](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiODAwYzEzYTktNmU1My00MDA2LTg2YzctYjk4NzQ1MWRlYzlkLnBkZiJ9),
+disposición reformatoria segunda) reformó los Arts. 27, 28, 28.1, 32, 37, 45, 113, 142, 163 y 169.
+El director general y los provinciales ya no tienen período fijo. La edición está en imagen; se
+transcribió en `data/reformas/ley-seguridad-social.txt`, salvo el inciso del Art. 28.1. Hay
+demandas contra esa ley en la Corte Constitucional; no se encontró sentencia hasta el 25-XII-2026.
+
+El Art. 109 lo derogó la ley del R.O.-3S. 68 (26-VI-2025), que la Corte declaró inconstitucional
+(52-25-IN/25), y otra vez la reforma a la ley de contratación pública (R.O.-4S. 140, 7-X-2025).
 
 Notas sobre el texto:
 
@@ -349,6 +357,9 @@ Notas sobre el texto:
   dentro del Art. 476. El ledger les da una fila propia.
 - **Art. 192.** El inciso primero (21 % de ingresos permanentes y 10 % de no permanentes) es el que
   sustituyó la ley del R.O.-6S. 229 (23-II-2026).
+- **Transitorias de la ley del R.O.-6S. 229.** La primera aplica la regla del Art. 198.1 por etapas:
+  65 % en 2026, 68 % en 2027 y 70 % desde 2028. La tercera hace que los GAD obligados empiecen 2027
+  con el presupuesto codificado de 2026. Lexis las trae al final del COOTAD.
 ## Ley Orgánica del Servicio Público (LOSEP)
 
 R.O.-2S. 294, 6-X-2010.
@@ -611,6 +622,9 @@ Notas:
   texto nuevo está transcrito en `data/reformas/cogep.txt` y se cita en
   `COGEPAccionesTributarias.lean` y `COGEPCitacionPruebaYEjecucion.lean`. No se encontró otra copia
   con la que compararlo.
+- **Art. 363, numeral 5.** La Corte Constitucional lo condicionó en la
+  [sentencia 6-22-IN/25](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZSIsInV1aWQiOiJjMjc2ZmIzMi0wYTlkLTQxOWItODY1OC03NTIwMjI1ZWZiZDcucGRmIn0=)
+  (R.O.-S. 47, 7-VII-2025): el laudo arbitral extranjero se ejecuta sin homologación.
 - No se pudo descartar otra reforma entre septiembre y diciembre de 2026.
 - El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
   efecto de la citación sobre la prescripción (Arts. 64 y 358).
@@ -701,6 +715,17 @@ Difirió el efecto al 31-XII-2023, lo amplió al 31-XII-2024 y negó otra amplia
 - En los Arts. 73 y 118 la copia imprime el texto de 2011 y el anterior. El de 2011 ya no rige. La
   Corte no dijo si el anterior vuelve a regir. Pasa lo mismo con el Art. 71, que esa ley eliminó, y
   con el innumerado sobre las formas de imposición del ICE, que agregó tras el 75. Ningún módulo los usa.
+
+### IVA de 8 % para turismo: volvió el tope de 12 días
+
+La Ley de Áreas Protegidas (R.O.-4S. 80, 14-VII-2025) quitó del innumerado tras el Art. 65 el tope de
+12 días al año. La Corte Constitucional declaró inconstitucional esa reforma en la
+[sentencia 94-25-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOiczNDA0NjlmOS0wNjMwLTRlNzctODA0MC00ZTBmMzQwM2YzODYucGRmJ30=)
+(26-XI-2026), con efectos a futuro, y dijo que vuelve el texto anterior (párr. 87). Ese texto se leyó
+en dos copias de Lexis anteriores a la reforma
+([marzo de 2024](https://gadbulan.gob.ec/azuay/wp-content/uploads/2024/06/Ley-de-Regimen-Tributario-Interno-LRTI-mar-2024.pdf)
+y [junio de 2024](https://kva.com.ec/wp-content/uploads/2024/09/LRTI-14-06-2024.pdf)), que coinciden.
+No se encontró la edición del Registro Oficial que publica la sentencia.
 
 ## Impuesto Redimible a las Botellas Plásticas (Decreto-Ley 877)
 

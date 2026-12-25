@@ -18,8 +18,8 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 7.891 citas: 509 de la Constitución, 793 del Código
-del Trabajo y 6.589 de las otras 16 leyes (el detalle por ley está en la
+El informe contiene 7.893 citas: 509 de la Constitución, 793 del Código
+del Trabajo y 6.591 de las otras 16 leyes (el detalle por ley está en la
 cobertura del README). Los controles de cobertura de las 18 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
@@ -43,7 +43,7 @@ apoyan en una transcripción revisada contra la imagen, no en un consolidado (ve
 
 El 24 de diciembre de 2026 se volvieron a bajar los consolidados de las 17 normas y se
 compararon todas las citas; el 25, tras la revisión del código, se repitió la comparación:
-7.891 de 7.891 en el texto vigente y en su artículo. La columna
+7.893 de 7.893 en el texto vigente y en su artículo. La columna
 `en_original` del Código del Trabajo, el COIP y el COGEP viene de la corrida anterior, porque
 su texto original no estaba en ese entorno.
 

@@ -1895,16 +1895,17 @@ LssPrestacionesYTransicion.lean,257,ley-seguridad-social,18,sí,no,1.0,186 211,2
 LssPrestacionesYTransicion.lean,265,ley-seguridad-social,16,sí,no,1.0,218,218,sí,igual al cuarenta y cinco por ciento 45 del promedio mensual de las remuneraciones imponibles actualizadas
 LssPrestacionesYTransicion.lean,281,ley-seguridad-social,19,sí,no,1.0,236,236,sí,en el mes de diciembre y la decimocuarta pensión en el mes de abril o septiembre según la región
 LssPrestacionesYTransicion.lean,289,ley-seguridad-social,34,sí,no,1.0,237,237,sí,el iess cubrirá el sesenta por ciento 60 de la pensión respectiva y el estado continuará financiando obligatoriamente el
-Organizacion.lean,21,ley-seguridad-social,11,sí,no,1.0,28,28,sí,el consejo directivo del iess estará integrado por tres miembros principales
-Organizacion.lean,25,ley-seguridad-social,16,sí,no,1.0,28,28,sí,deberá instalar sus sesiones con la presencia de al menos dos de sus tres vocales miembros
-Organizacion.lean,29,ley-seguridad-social,16,sí,no,1.0,28.3,28.3,sí,el quorum para la instalación de cada sesión estará conformado con mínimo 3 de sus miembros
-Organizacion.lean,60,ley-seguridad-social,20,sí,no,1.0,28 32,28,sí,el periodo de duración será de cuatro años y podrán reelegirse por una sola vez de forma consecutiva o no
-Organizacion.lean,62,ley-seguridad-social,20,sí,no,1.0,28 32,32,sí,designado por el consejo directivo para un período de cuatro 4 años y podrá ser reelegido por una sola vez
-Organizacion.lean,84,ley-seguridad-social,16,sí,no,1.0,29 37 42 44,29,sí,acreditar experiencia en el desempeño de ellas por un período no menor de diez 10 años
-Organizacion.lean,86,ley-seguridad-social,9,sí,no,1.0,29 37 42 44,37,sí,en los cinco 5 años anteriores a su nominación
-Organizacion.lean,87,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,42,sí,de reconocida solvencia y quince 15 años de experiencia profesional
-Organizacion.lean,88,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,44,sí,de reconocida solvencia y diez 10 años de experiencia profesional
-Organizacion.lean,107,ley-seguridad-social,12,sí,no,1.0,37,37,sí,nombrado por el director general para un período de cuatro 4 años
+Organizacion.lean,22,ley-seguridad-social,11,sí,no,1.0,28,28,sí,el consejo directivo del iess estará integrado por tres miembros principales
+Organizacion.lean,26,ley-seguridad-social,16,sí,no,1.0,28,28,sí,deberá instalar sus sesiones con la presencia de al menos dos de sus tres vocales miembros
+Organizacion.lean,30,ley-seguridad-social,16,sí,no,1.0,28.3,28.3,sí,el quorum para la instalación de cada sesión estará conformado con mínimo 3 de sus miembros
+Organizacion.lean,61,ley-seguridad-social,20,sí,no,1.0,28,28,sí,el periodo de duración será de cuatro años y podrán reelegirse por una sola vez de forma consecutiva o no
+Organizacion.lean,83,ley-seguridad-social,16,sí,no,1.0,29 37 42 44,29,sí,acreditar experiencia en el desempeño de ellas por un período no menor de diez 10 años
+Organizacion.lean,85,ley-seguridad-social,9,sí,no,1.0,29 37 42 44,37,sí,en los cinco 5 años anteriores a su nominación
+Organizacion.lean,86,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,42,sí,de reconocida solvencia y quince 15 años de experiencia profesional
+Organizacion.lean,87,ley-seguridad-social,10,sí,no,1.0,29 37 42 44,44,sí,de reconocida solvencia y diez 10 años de experiencia profesional
+Organizacion.lean,115,ley-seguridad-social,8,sí,no,1.0,28 32 37,28,sí,el periodo de duración será de cuatro años
+Organizacion.lean,116,ley-seguridad-social,15,sí,no,1.0,28 32 37,32,sí,el director general es funcionario de libre nombramiento y remoción designado por el consejo directivo
+Organizacion.lean,117,ley-seguridad-social,18,sí,no,1.0,28 32 37,37,sí,el director provincial es funcionario de libre nombramiento y remoción en cualquier momento nombrado por el director gen
 Recaudacion.lean,24,ley-seguridad-social,42,sí,no,1.0,73,73,sí,desde el primer día de labor y a remitir al iess el aviso de entrada dentro de los primeros quince 15 días con excepción
 Recaudacion.lean,37,ley-seguridad-social,42,sí,no,1.0,73,73,sí,el empleador dará aviso al iess de la modificación del sueldo o salario la enfermedad la separación del trabajador u otr
 Recaudacion.lean,43,ley-seguridad-social,32,sí,no,1.0,73,73,sí,pagar las aportaciones del seguro universal obligatorio de sus afiliados dentro del plazo de quince 15 días posteriores
@@ -3538,39 +3539,39 @@ PredialMunicipal.lean,275,cootad,45,sí,no,1.0,523,523,sí,el pago del impuesto 
 PredialMunicipal.lean,289,cootad,18,sí,no,1.0,525,525,sí,que fluctúe entre el 25 y el 125 de la remuneración mínima unificada del trabajador privado en general
 PredialMunicipal.lean,291,cootad,20,sí,no,1.0,525,525,sí,multa equivalente al 12 5 y hasta el 250 de la remuneración mensual mínima unificada del trabajador privado en general
 PredialMunicipal.lean,302,cootad,9,sí,no,1.0,526,526,sí,dentro de los diez primeros días de cada mes
-PresupuestoGAD.lean,40,cootad,25,sí,no,1.0,216,216,sí,el ejercicio financiero de los gobiernos autónomos descentralizados se iniciará el primero de enero y terminará el trein
-PresupuestoGAD.lean,42,cootad,12,sí,no,1.0,216,216,sí,no podrá mantenerse ni prorrogarse la vigencia del presupuesto del año anterior
-PresupuestoGAD.lean,54,cootad,17,sí,no,1.0,235,235,sí,efectuar antes del 30 de julio una estimación provisional de los ingresos para el próximo ejercicio financiero
-PresupuestoGAD.lean,57,cootad,15,sí,no,1.0,237,237,sí,señalará a cada dependencia o servicio hasta el 15 de agosto los límites del gasto
-PresupuestoGAD.lean,60,cootad,22,sí,no,1.0,233,233,sí,deberán preparar antes del 10 de septiembre de cada año su plan operativo anual y el correspondiente presupuesto para el
-PresupuestoGAD.lean,63,cootad,18,sí,no,1.0,239,239,sí,deberán ser presentados a la unidad financiera o a quien haga sus veces hasta el 30 de septiembre
-PresupuestoGAD.lean,66,cootad,18,sí,no,1.0,240,240,sí,preparará el anteproyecto de presupuesto y lo presentará a consideración del ejecutivo local hasta el 20 de octubre
-PresupuestoGAD.lean,69,cootad,15,sí,no,1.0,242,242,sí,presentará al órgano legislativo local el proyecto definitivo del presupuesto hasta el 31 de octubre
-PresupuestoGAD.lean,72,cootad,11,sí,no,1.0,244,244,sí,emitirá su informe hasta el 20 de noviembre de cada año
-PresupuestoGAD.lean,75,cootad,13,sí,no,1.0,245,245,sí,lo aprobará en dos sesiones hasta el 10 de diciembre de cada año
-PresupuestoGAD.lean,78,cootad,9,sí,no,1.0,247,247,sí,podrá oponer su veto hasta el 15 de diciembre
-PresupuestoGAD.lean,80,cootad,16,sí,no,1.0,247,247,sí,deberá pronunciarse sobre el veto del ejecutivo al proyecto de presupuesto hasta el 20 de diciembre
-PresupuestoGAD.lean,124,cootad,24,sí,no,1.0,248,248,sí,la máxima autoridad del ejecutivo lo sancionará dentro del plazo de tres días y entrará en vigencia indefectiblemente a
-PresupuestoGAD.lean,137,cootad,17,sí,no,1.0,243,243,sí,el total de los gastos del proyecto de presupuesto no podrá exceder del total de sus ingresos
-PresupuestoGAD.lean,149,cootad,33,sí,no,1.0,246,246,sí,el órgano legislativo del gobierno autónomo descentralizado no podrá aumentar la estimación de los ingresos de la profor
-PresupuestoGAD.lean,162,cootad,32,sí,no,1.0,236,236,sí,la base para la estimación de los ingresos será la suma resultante del promedio de los incrementos de recaudación de los
-PresupuestoGAD.lean,191,cootad,15,sí,no,1.0,245,245,sí,si a la expiración de este plazo no lo hubiere aprobado éste entrará en vigencia
-PresupuestoGAD.lean,213,cootad,18,sí,no,1.0,247,247,sí,para rechazar el veto se requerirá la decisión de los dos tercios de los miembros del órgano legislativo
-PresupuestoGAD.lean,214,cootad,33,sí,no,1.0,247,247,sí,si a la expiración del plazo indicado en el inciso anterior el legislativo del gobierno autónomo descentralizado no se h
-PresupuestoGAD.lean,240,cootad,48,sí,no,1.0,249,249,sí,no se aprobará el presupuesto del gobierno autónomo descentralizado si en el mismo no se asigna por lo menos el diez por
-PresupuestoGAD.lean,258,cootad,21,sí,no,1.0,249 328,328,sí,aprobar el presupuesto anual si no contiene asignaciones suficientes para la continuación de los programas y proyectos i
-PresupuestoGAD.lean,260,cootad,21,sí,no,1.0,249 328,328,sí,si no se asigna como mínimo el diez por ciento del presupuesto para programas de desarrollo con grupos de atención prior
-PresupuestoGAD.lean,286,cootad,22,sí,no,1.0,213,213,sí,no podrán registrar como deuda flotante los gastos cuyos compromisos de pago en el ejercicio excedan la caja disponible
-PresupuestoGAD.lean,292,cootad,31,sí,no,1.0,213,213,sí,en el último semestre del período para el cual fueron elegidas las autoridades de los gobiernos autónomos descentralizad
-PresupuestoGAD.lean,303,cootad,14,sí,no,1.0,251,251,sí,fijar los primeros ocho días de cada mes los cupos de gasto por partidas
-PresupuestoGAD.lean,307,cootad,23,sí,no,1.0,251,251,sí,los compromisos que no fueren satisfechos hasta el 31 de diciembre para los fines de la liquidación definitiva del presu
-PresupuestoGAD.lean,314,cootad,17,sí,no,1.0,256,256,sí,los traspasos de un área a otra deberán ser autorizados por el legislativo del gobierno autónomo descentralizado
-PresupuestoGAD.lean,319,cootad,12,sí,no,1.0,257,257,sí,no podrán efectuarse traspasos en los casos que se indican a continuación
-PresupuestoGAD.lean,347,cootad,18,sí,no,1.0,259,259,sí,los suplementos de créditos no podrán significar en ningún caso disminución de las partidas constantes en el presupuesto
-PresupuestoGAD.lean,357,cootad,26,sí,no,1.0,260,260,sí,los suplementos de crédito serán solicitados al legislativo del gobierno autónomo descentralizado por el ejecutivo en el
-PresupuestoGAD.lean,370,cootad,32,sí,no,1.0,263,263,sí,los ingresos que se recauden con posterioridad a esa fecha se acreditarán en el presupuesto vigente a la fecha en que se
-PresupuestoGAD.lean,377,cootad,14,sí,no,1.0,265,265,sí,procederá a la liquidación del presupuesto del ejercicio anterior hasta el 31 de enero
-PresupuestoGAD.lean,381,cootad,19,sí,no,1.0,265,265,sí,si las rentas efectivas fueren mayores que los gastos devengados se considerará superávit en el caso inverso habrá défic
+PresupuestoGAD.lean,40,cootad,25,sí,no,1.0,107 198.1 216,216,sí,el ejercicio financiero de los gobiernos autónomos descentralizados se iniciará el primero de enero y terminará el trein
+PresupuestoGAD.lean,42,cootad,12,sí,no,1.0,107 198.1 216,216,sí,no podrá mantenerse ni prorrogarse la vigencia del presupuesto del año anterior
+PresupuestoGAD.lean,64,cootad,17,sí,no,1.0,235,235,sí,efectuar antes del 30 de julio una estimación provisional de los ingresos para el próximo ejercicio financiero
+PresupuestoGAD.lean,67,cootad,15,sí,no,1.0,237,237,sí,señalará a cada dependencia o servicio hasta el 15 de agosto los límites del gasto
+PresupuestoGAD.lean,70,cootad,22,sí,no,1.0,233,233,sí,deberán preparar antes del 10 de septiembre de cada año su plan operativo anual y el correspondiente presupuesto para el
+PresupuestoGAD.lean,73,cootad,18,sí,no,1.0,239,239,sí,deberán ser presentados a la unidad financiera o a quien haga sus veces hasta el 30 de septiembre
+PresupuestoGAD.lean,76,cootad,18,sí,no,1.0,240,240,sí,preparará el anteproyecto de presupuesto y lo presentará a consideración del ejecutivo local hasta el 20 de octubre
+PresupuestoGAD.lean,79,cootad,15,sí,no,1.0,242,242,sí,presentará al órgano legislativo local el proyecto definitivo del presupuesto hasta el 31 de octubre
+PresupuestoGAD.lean,82,cootad,11,sí,no,1.0,244,244,sí,emitirá su informe hasta el 20 de noviembre de cada año
+PresupuestoGAD.lean,85,cootad,13,sí,no,1.0,245,245,sí,lo aprobará en dos sesiones hasta el 10 de diciembre de cada año
+PresupuestoGAD.lean,88,cootad,9,sí,no,1.0,247,247,sí,podrá oponer su veto hasta el 15 de diciembre
+PresupuestoGAD.lean,90,cootad,16,sí,no,1.0,247,247,sí,deberá pronunciarse sobre el veto del ejecutivo al proyecto de presupuesto hasta el 20 de diciembre
+PresupuestoGAD.lean,134,cootad,24,sí,no,1.0,248,248,sí,la máxima autoridad del ejecutivo lo sancionará dentro del plazo de tres días y entrará en vigencia indefectiblemente a
+PresupuestoGAD.lean,147,cootad,17,sí,no,1.0,243,243,sí,el total de los gastos del proyecto de presupuesto no podrá exceder del total de sus ingresos
+PresupuestoGAD.lean,159,cootad,33,sí,no,1.0,246,246,sí,el órgano legislativo del gobierno autónomo descentralizado no podrá aumentar la estimación de los ingresos de la profor
+PresupuestoGAD.lean,172,cootad,32,sí,no,1.0,236,236,sí,la base para la estimación de los ingresos será la suma resultante del promedio de los incrementos de recaudación de los
+PresupuestoGAD.lean,201,cootad,15,sí,no,1.0,245,245,sí,si a la expiración de este plazo no lo hubiere aprobado éste entrará en vigencia
+PresupuestoGAD.lean,223,cootad,18,sí,no,1.0,247,247,sí,para rechazar el veto se requerirá la decisión de los dos tercios de los miembros del órgano legislativo
+PresupuestoGAD.lean,224,cootad,33,sí,no,1.0,247,247,sí,si a la expiración del plazo indicado en el inciso anterior el legislativo del gobierno autónomo descentralizado no se h
+PresupuestoGAD.lean,250,cootad,48,sí,no,1.0,249,249,sí,no se aprobará el presupuesto del gobierno autónomo descentralizado si en el mismo no se asigna por lo menos el diez por
+PresupuestoGAD.lean,268,cootad,21,sí,no,1.0,249 328,328,sí,aprobar el presupuesto anual si no contiene asignaciones suficientes para la continuación de los programas y proyectos i
+PresupuestoGAD.lean,270,cootad,21,sí,no,1.0,249 328,328,sí,si no se asigna como mínimo el diez por ciento del presupuesto para programas de desarrollo con grupos de atención prior
+PresupuestoGAD.lean,296,cootad,22,sí,no,1.0,213,213,sí,no podrán registrar como deuda flotante los gastos cuyos compromisos de pago en el ejercicio excedan la caja disponible
+PresupuestoGAD.lean,302,cootad,31,sí,no,1.0,213,213,sí,en el último semestre del período para el cual fueron elegidas las autoridades de los gobiernos autónomos descentralizad
+PresupuestoGAD.lean,313,cootad,14,sí,no,1.0,251,251,sí,fijar los primeros ocho días de cada mes los cupos de gasto por partidas
+PresupuestoGAD.lean,317,cootad,23,sí,no,1.0,251,251,sí,los compromisos que no fueren satisfechos hasta el 31 de diciembre para los fines de la liquidación definitiva del presu
+PresupuestoGAD.lean,324,cootad,17,sí,no,1.0,256,256,sí,los traspasos de un área a otra deberán ser autorizados por el legislativo del gobierno autónomo descentralizado
+PresupuestoGAD.lean,329,cootad,12,sí,no,1.0,257,257,sí,no podrán efectuarse traspasos en los casos que se indican a continuación
+PresupuestoGAD.lean,357,cootad,18,sí,no,1.0,259,259,sí,los suplementos de créditos no podrán significar en ningún caso disminución de las partidas constantes en el presupuesto
+PresupuestoGAD.lean,367,cootad,26,sí,no,1.0,260,260,sí,los suplementos de crédito serán solicitados al legislativo del gobierno autónomo descentralizado por el ejecutivo en el
+PresupuestoGAD.lean,380,cootad,32,sí,no,1.0,263,263,sí,los ingresos que se recauden con posterioridad a esa fecha se acreditarán en el presupuesto vigente a la fecha en que se
+PresupuestoGAD.lean,387,cootad,14,sí,no,1.0,265,265,sí,procederá a la liquidación del presupuesto del ejercicio anterior hasta el 31 de enero
+PresupuestoGAD.lean,391,cootad,19,sí,no,1.0,265,265,sí,si las rentas efectivas fueren mayores que los gastos devengados se considerará superávit en el caso inverso habrá défic
 SesionesGAD.lean,40,cootad,47,sí,no,1.0,318,318,sí,los consejos regionales y los concejos metropolitanos y municipales sesionarán ordinariamente cada ocho días los consejo
 SesionesGAD.lean,60,cootad,24,sí,no,1.0,318 319,318,sí,la convocatoria del ejecutivo del respectivo gobierno autónomo descentralizado se realizará con al menos setenta y dos h
 SesionesGAD.lean,62,cootad,14,sí,no,1.0,318 319,319,sí,la sesión extraordinaria será convocada con al menos veinte y cuatro horas de anticipación
@@ -3618,11 +3619,11 @@ TransferenciasGAD.lean,262,cootad,23,sí,no,1.0,198,198,sí,las transferencias p
 TransferenciasGAD.lean,274,cootad,37,sí,no,1.0,198,198,sí,cuya transferencia por ingresos permanentes y no permanentes sea inferior a quinientos setenta salarios básicos unificad
 TransferenciasGAD.lean,277,cootad,26,sí,no,1.0,198,198,sí,inferior a doscientos salarios básicos unificados del trabajador 200 sbu deberán destinar al menos el diez por ciento 10
 TransferenciasGAD.lean,311,cootad,20,sí,no,1.0,198.1,198.1,sí,para egresos no financieros se considerarán a todos los grupos de egresos del clasificador presupuestario a excepción de
-TransferenciasGAD.lean,321,cootad,29,sí,no,1.0,198.1,198.1,sí,deberán destinar al menos el setenta por ciento 70 del presupuesto institucional anual codificado de egresos no financie
-TransferenciasGAD.lean,342,cootad,18,sí,no,1.0,198.4,198.4,sí,deberá ser publicada en los portales institucionales hasta el día quince 15 del mes siguiente a cada trimestre
-TransferenciasGAD.lean,352,cootad,19,sí,no,1.0,198.5,198.5,sí,realizará el informe de seguimiento trimestral dentro de los sesenta 60 días siguientes a la terminación de cada trimest
-TransferenciasGAD.lean,362,cootad,31,sí,no,1.0,201,201,sí,el monto de las transferencias del gobierno central a los gobiernos autónomos descentralizados no será en ningún caso in
-TransferenciasGAD.lean,371,cootad,34,sí,no,1.0,204,204,sí,estas transferencias serán financiadas por lo menos con los mismos recursos que el gobierno central ha destinado históri
+TransferenciasGAD.lean,334,cootad,29,sí,no,1.0,198.1,198.1,sí,deberán destinar al menos el setenta por ciento 70 del presupuesto institucional anual codificado de egresos no financie
+TransferenciasGAD.lean,369,cootad,18,sí,no,1.0,198.4,198.4,sí,deberá ser publicada en los portales institucionales hasta el día quince 15 del mes siguiente a cada trimestre
+TransferenciasGAD.lean,379,cootad,19,sí,no,1.0,198.5,198.5,sí,realizará el informe de seguimiento trimestral dentro de los sesenta 60 días siguientes a la terminación de cada trimest
+TransferenciasGAD.lean,389,cootad,31,sí,no,1.0,201,201,sí,el monto de las transferencias del gobierno central a los gobiernos autónomos descentralizados no será en ningún caso in
+TransferenciasGAD.lean,398,cootad,34,sí,no,1.0,204,204,sí,estas transferencias serán financiadas por lo menos con los mismos recursos que el gobierno central ha destinado históri
 AmbitoYProhibiciones.lean,21,losep,35,sí,no,1.0,3,3,sí,no excederán los techos y pisos para cada puesto o grupo ocupacional establecidos por el ministerio del trabajo en ningú
 AmbitoYProhibiciones.lean,31,losep,22,sí,no,1.0,3,3,sí,cuya participación en el capital o patrimonio esté compuesto por más del cincuenta por ciento por aporte de las instituc
 AmbitoYProhibiciones.lean,48,losep,32,sí,no,1.0,21,21,sí,desempeñen funciones de recepción inversión control administración y custodia de recursos públicos tienen obligación de
@@ -6056,36 +6057,36 @@ Demanda.lean,108,cogep,11,sí,sí,1.0,156,156,sí,en el mismo término previsto 
 Demanda.lean,109,cogep,25,sí,sí,1.0,156,156,sí,ordenará que la contestación o la reconvención se aclaren o completen en el término de tres días con la advertencia de t
 Demanda.lean,122,cogep,12,sí,sí,1.0,168,168,sí,la audiencia se podrá suspender hasta por el término de quince días
 EjecucionYRemate.lean,23,cogep,6,sí,sí,1.0,363,363,sí,son títulos de ejecución los siguientes
-EjecucionYRemate.lean,54,cogep,24,sí,sí,1.0,366 372,372,sí,pagar o cumplir con la obligación en el término de cinco días bajo prevención que de no hacerlo se procederá a la ejecuc
-EjecucionYRemate.lean,56,cogep,8,sí,sí,1.0,366 372,366,sí,lo entregue en el término de cinco días
-EjecucionYRemate.lean,72,cogep,19,sí,no,1.0,373,373,sí,excepción de existencia de convenio arbitral para los casos del artículo 363 numerales 3 4 6 7 y 10
-EjecucionYRemate.lean,77,cogep,22,sí,sí,1.0,373,373,sí,la o el deudor únicamente podrá oponerse al mandamiento de ejecución dentro del término de cinco días señalados en el ar
-EjecucionYRemate.lean,78,cogep,32,sí,sí,1.0,373,373,sí,la causa que se invoque deberá estar debidamente justificada así como el hecho de haberse producido luego de la ejecutor
-EjecucionYRemate.lean,91,cogep,11,sí,sí,1.0,375 379,375,sí,deberá llevarse a cabo en el término máximo de quince días
-EjecucionYRemate.lean,92,cogep,19,sí,sí,1.0,375 379,379,sí,en el término de tres días o en la audiencia de ejecución la o el notificado podrá oponerse fundadamente
-EjecucionYRemate.lean,96,cogep,20,sí,sí,1.0,393,393,sí,por una sola vez un nuevo día y hora para llevarla a cabo en un término máximo de diez días
-EjecucionYRemate.lean,104,cogep,9,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,del dinero de propiedad de la o del deudor
-EjecucionYRemate.lean,106,cogep,11,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los bienes hipotecados prendados o gravados con otra garantía real
-EjecucionYRemate.lean,108,cogep,10,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los bienes sobre los cuales se dictó providencia preventiva
-EjecucionYRemate.lean,110,cogep,10,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los demás bienes que señale la o el acreedor
-EjecucionYRemate.lean,114,cogep,8,sí,sí,1.0,377,377,sí,el embargo se practicará en el siguiente orden
-EjecucionYRemate.lean,146,cogep,30,sí,sí,1.0,390,390,sí,hasta antes del cierre del remate puede la o el ejecutado liberar los bienes consignando el valor que corresponda a la d
-EjecucionYRemate.lean,153,cogep,35,sí,sí,1.0,399,399,sí,el aviso del remate deberá ser publicado en la plataforma única de la página web del consejo de la judicatura con el tér
-EjecucionYRemate.lean,159,cogep,41,sí,sí,1.0,399,399,sí,en el remate en línea las o los postores deberán entregar mediante depósito bancario o transferencia bancaria electrónic
-EjecucionYRemate.lean,175,cogep,34,sí,sí,1.0,404,404,sí,la o el acreedor puede hacer postura con la misma libertad que cualquier otra persona y si no hay tercerías coadyuvantes
-EjecucionYRemate.lean,177,cogep,30,sí,sí,1.0,404,404,sí,las o los trabajadores pueden hacer postura con la misma libertad que cualquier otra persona e imputarla al valor de su
-EjecucionYRemate.lean,179,cogep,28,sí,sí,1.0,404,404,sí,si el avalúo de los bienes embargados es superior al valor del crédito materia de la ejecución consignará el 10 de lo qu
-EjecucionYRemate.lean,213,cogep,39,sí,no,1.0,400,400,sí,las posturas presentadas para primer y segundo señalamiento no podrán ser inferiores al 100 del avalúo pericial efectuad
-EjecucionYRemate.lean,243,cogep,44,sí,sí,1.0,401,401,sí,en el remate de bienes inmuebles no se admitirán posturas en que se fije plazos que excedan de cinco años contados desde
-EjecucionYRemate.lean,245,cogep,34,sí,sí,1.0,401,401,sí,en el remate de bienes muebles todo pago se hará al contado sin que puedan admitirse ofertas a plazo a menos que la o el
-EjecucionYRemate.lean,260,cogep,17,sí,sí,1.0,402,402,sí,se notificará dentro de las cuarenta y ocho horas siguientes al de la realización de la audiencia
-EjecucionYRemate.lean,261,cogep,27,sí,sí,1.0,402,402,sí,la corte provincial fallará en el término de quince días sin ninguna tramitación por el mérito del proceso y de su fallo
-EjecucionYRemate.lean,270,cogep,26,sí,sí,1.0,407 408,407,sí,dentro del término de diez días de ejecutoriado el auto de calificación de posturas a la o al postor preferente consigna
-EjecucionYRemate.lean,272,cogep,15,sí,sí,1.0,407 408,408,sí,para que consigne en el término de diez días la cantidad ofrecida y así sucesivamente
-EjecucionYRemate.lean,276,cogep,35,sí,sí,1.0,409,409,sí,se llama quiebra del remate la diferencia entre el precio aceptado por la o el postor cuya oferta se declaró preferente
-EjecucionYRemate.lean,282,cogep,32,sí,sí,1.0,408,408,sí,pagará las costas y la quiebra del remate ocasionadas por la falta de pago con la cantidad que haya consignado al tiempo
-EjecucionYRemate.lean,301,cogep,47,sí,sí,1.0,412,412,sí,de la cantidad que se consigne por el precio de la cosa rematada se pagará a la o al acreedor inmediatamente los valores
-EjecucionYRemate.lean,330,cogep,14,sí,sí,1.0,413,413,sí,serán apelables exclusivamente el auto de calificación de postura y el auto de adjudicación
+EjecucionYRemate.lean,78,cogep,24,sí,sí,1.0,366 372,372,sí,pagar o cumplir con la obligación en el término de cinco días bajo prevención que de no hacerlo se procederá a la ejecuc
+EjecucionYRemate.lean,80,cogep,8,sí,sí,1.0,366 372,366,sí,lo entregue en el término de cinco días
+EjecucionYRemate.lean,96,cogep,19,sí,no,1.0,373,373,sí,excepción de existencia de convenio arbitral para los casos del artículo 363 numerales 3 4 6 7 y 10
+EjecucionYRemate.lean,101,cogep,22,sí,sí,1.0,373,373,sí,la o el deudor únicamente podrá oponerse al mandamiento de ejecución dentro del término de cinco días señalados en el ar
+EjecucionYRemate.lean,102,cogep,32,sí,sí,1.0,373,373,sí,la causa que se invoque deberá estar debidamente justificada así como el hecho de haberse producido luego de la ejecutor
+EjecucionYRemate.lean,115,cogep,11,sí,sí,1.0,375 379,375,sí,deberá llevarse a cabo en el término máximo de quince días
+EjecucionYRemate.lean,116,cogep,19,sí,sí,1.0,375 379,379,sí,en el término de tres días o en la audiencia de ejecución la o el notificado podrá oponerse fundadamente
+EjecucionYRemate.lean,120,cogep,20,sí,sí,1.0,393,393,sí,por una sola vez un nuevo día y hora para llevarla a cabo en un término máximo de diez días
+EjecucionYRemate.lean,128,cogep,9,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,del dinero de propiedad de la o del deudor
+EjecucionYRemate.lean,130,cogep,11,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los bienes hipotecados prendados o gravados con otra garantía real
+EjecucionYRemate.lean,132,cogep,10,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los bienes sobre los cuales se dictó providencia preventiva
+EjecucionYRemate.lean,134,cogep,10,sí,sí,1.0,363 366 372 373 375 377 379 390 393 399 404 495,377,sí,de los demás bienes que señale la o el acreedor
+EjecucionYRemate.lean,138,cogep,8,sí,sí,1.0,377,377,sí,el embargo se practicará en el siguiente orden
+EjecucionYRemate.lean,170,cogep,30,sí,sí,1.0,390,390,sí,hasta antes del cierre del remate puede la o el ejecutado liberar los bienes consignando el valor que corresponda a la d
+EjecucionYRemate.lean,177,cogep,35,sí,sí,1.0,399,399,sí,el aviso del remate deberá ser publicado en la plataforma única de la página web del consejo de la judicatura con el tér
+EjecucionYRemate.lean,183,cogep,41,sí,sí,1.0,399,399,sí,en el remate en línea las o los postores deberán entregar mediante depósito bancario o transferencia bancaria electrónic
+EjecucionYRemate.lean,199,cogep,34,sí,sí,1.0,404,404,sí,la o el acreedor puede hacer postura con la misma libertad que cualquier otra persona y si no hay tercerías coadyuvantes
+EjecucionYRemate.lean,201,cogep,30,sí,sí,1.0,404,404,sí,las o los trabajadores pueden hacer postura con la misma libertad que cualquier otra persona e imputarla al valor de su
+EjecucionYRemate.lean,203,cogep,28,sí,sí,1.0,404,404,sí,si el avalúo de los bienes embargados es superior al valor del crédito materia de la ejecución consignará el 10 de lo qu
+EjecucionYRemate.lean,237,cogep,39,sí,no,1.0,400,400,sí,las posturas presentadas para primer y segundo señalamiento no podrán ser inferiores al 100 del avalúo pericial efectuad
+EjecucionYRemate.lean,267,cogep,44,sí,sí,1.0,401,401,sí,en el remate de bienes inmuebles no se admitirán posturas en que se fije plazos que excedan de cinco años contados desde
+EjecucionYRemate.lean,269,cogep,34,sí,sí,1.0,401,401,sí,en el remate de bienes muebles todo pago se hará al contado sin que puedan admitirse ofertas a plazo a menos que la o el
+EjecucionYRemate.lean,284,cogep,17,sí,sí,1.0,402,402,sí,se notificará dentro de las cuarenta y ocho horas siguientes al de la realización de la audiencia
+EjecucionYRemate.lean,285,cogep,27,sí,sí,1.0,402,402,sí,la corte provincial fallará en el término de quince días sin ninguna tramitación por el mérito del proceso y de su fallo
+EjecucionYRemate.lean,294,cogep,26,sí,sí,1.0,407 408,407,sí,dentro del término de diez días de ejecutoriado el auto de calificación de posturas a la o al postor preferente consigna
+EjecucionYRemate.lean,296,cogep,15,sí,sí,1.0,407 408,408,sí,para que consigne en el término de diez días la cantidad ofrecida y así sucesivamente
+EjecucionYRemate.lean,300,cogep,35,sí,sí,1.0,409,409,sí,se llama quiebra del remate la diferencia entre el precio aceptado por la o el postor cuya oferta se declaró preferente
+EjecucionYRemate.lean,306,cogep,32,sí,sí,1.0,408,408,sí,pagará las costas y la quiebra del remate ocasionadas por la falta de pago con la cantidad que haya consignado al tiempo
+EjecucionYRemate.lean,325,cogep,47,sí,sí,1.0,412,412,sí,de la cantidad que se consigne por el precio de la cosa rematada se pagará a la o al acreedor inmediatamente los valores
+EjecucionYRemate.lean,354,cogep,14,sí,sí,1.0,413,413,sí,serán apelables exclusivamente el auto de calificación de postura y el auto de adjudicación
 FormasDeConclusion.lean,18,cogep,13,sí,sí,1.0,236,236,sí,la parte actora podrá retirar su demanda antes que esta haya sido citada
 FormasDeConclusion.lean,18,cogep,12,sí,no,1.0,236,236,sí,la misma demanda podrá ser retirada hasta un máximo de dos ocasiones
 FormasDeConclusion.lean,30,cogep,27,sí,sí,1.0,237 239,237,sí,en cualquier estado del proceso antes de la sentencia de primera instancia la parte actora podrá desistir de su pretensi
@@ -6589,21 +6590,22 @@ Iva.lean,23,lrti,10,sí,no,1.0,65,65,sí,la tarifa del impuesto al valor agregad
 Iva.lean,26,lrti,21,sí,no,1.0,65,65,sí,en ningún caso la tarifa podrá ser inferior al 13 ni mayor al 15 salvo las excepciones previstas en esta ley
 Iva.lean,50,lrti,18,sí,no,1.0,innumerado-tras-55-1,innumerado-tras-55-1,sí,la tarifa del impuesto al valor agregado será del 5 en las transferencias locales de materiales de construcción
 Iva.lean,54,lrti,22,sí,no,1.0,innumerado-tras-65-1,innumerado-tras-65-1,sí,podrá reducir al 8 la tarifa general del impuesto al valor agregado para la prestación de los servicios definidos como a
-Iva.lean,67,lrti,5,sí,no,1.0,58 65,65,sí,excepciones previstas en esta ley
-Iva.lean,111,lrti,11,sí,no,1.0,58,58,sí,del precio así establecido sólo podrán deducirse los valores correspondientes a
-Iva.lean,147,lrti,40,sí,no,1.0,66,66,sí,la proporción del iva pagado en compras de bienes o servicios susceptibles de ser utilizado mensualmente como crédito tr
-Iva.lean,183,lrti,18,sí,no,1.0,66,66,sí,que podrá ser usado hasta en cinco 5 años contados desde la fecha de exigibilidad de la declaración
-Iva.lean,198,lrti,46,sí,no,1.0,67,67,sí,los sujetos pasivos que exclusivamente transfieran bienes o presten servicios gravados con tarifa cero o no gravados así
-Iva.lean,211,lrti,45,sí,no,1.0,67,67,sí,declararán el impuesto de las operaciones que realicen mensualmente dentro del mes siguiente de realizadas salvo de aque
-Iva.lean,232,lrti,19,sí,no,1.0,68 69,68,sí,del impuesto liquidado se deducirá el valor del crédito tributario de que trata el artículo 66 de esta ley
-Iva.lean,233,lrti,26,sí,no,1.0,68 69,69,sí,si la declaración arrojare saldo a favor del sujeto pasivo dicho saldo será considerado crédito tributario que se hará e
-Iva.lean,235,lrti,19,sí,no,1.0,68 69,69,sí,se afectarán con las retenciones practicadas al sujeto pasivo y el crédito tributario del mes anterior si lo hubiere
-Iva.lean,258,lrti,11,sí,no,1.0,69,69,sí,hasta dentro de cinco años contados desde la fecha de pago
-Iva.lean,265,lrti,39,sí,no,1.0,innumerado-tras-74-1,74 innumerado-tras-74-1,sí,la base imponible máxima de consumo mensual a la que se aplicará el valor a devolver podrá ser de hasta dos salarios bás
-Iva.lean,297,lrti,27,sí,no,1.0,innumerado-tras-74-1,innumerado-tras-74-1,sí,las personas adultas mayores tendrán derecho a la devolución del iva pagado en la adquisición de bienes y servicios de p
-Iva.lean,305,lrti,10,sí,no,1.0,innumerado-tras-74-1,74 innumerado-tras-74-1,sí,se cobrará una multa del 100 adicional sobre dichos valores
-Iva.lean,316,lrti,13,sí,no,1.0,74,74,sí,en un tiempo no mayor a noventa 90 días de presentada su solicitud
-Iva.lean,317,lrti,6,sí,no,1.0,74,74,sí,se reconocerán los respectivos intereses legales
+Iva.lean,59,lrti,20,sí,no,1.0,innumerado-tras-65-1,innumerado-tras-65-1,sí,y los días sábado y domingo que los preceden o siguen sin superar en cada año 12 días en total
+Iva.lean,77,lrti,5,sí,no,1.0,58 65,65,sí,excepciones previstas en esta ley
+Iva.lean,131,lrti,11,sí,no,1.0,58,58,sí,del precio así establecido sólo podrán deducirse los valores correspondientes a
+Iva.lean,167,lrti,40,sí,no,1.0,66,66,sí,la proporción del iva pagado en compras de bienes o servicios susceptibles de ser utilizado mensualmente como crédito tr
+Iva.lean,203,lrti,18,sí,no,1.0,66,66,sí,que podrá ser usado hasta en cinco 5 años contados desde la fecha de exigibilidad de la declaración
+Iva.lean,218,lrti,46,sí,no,1.0,67,67,sí,los sujetos pasivos que exclusivamente transfieran bienes o presten servicios gravados con tarifa cero o no gravados así
+Iva.lean,231,lrti,45,sí,no,1.0,67,67,sí,declararán el impuesto de las operaciones que realicen mensualmente dentro del mes siguiente de realizadas salvo de aque
+Iva.lean,252,lrti,19,sí,no,1.0,68 69,68,sí,del impuesto liquidado se deducirá el valor del crédito tributario de que trata el artículo 66 de esta ley
+Iva.lean,253,lrti,26,sí,no,1.0,68 69,69,sí,si la declaración arrojare saldo a favor del sujeto pasivo dicho saldo será considerado crédito tributario que se hará e
+Iva.lean,255,lrti,19,sí,no,1.0,68 69,69,sí,se afectarán con las retenciones practicadas al sujeto pasivo y el crédito tributario del mes anterior si lo hubiere
+Iva.lean,278,lrti,11,sí,no,1.0,69,69,sí,hasta dentro de cinco años contados desde la fecha de pago
+Iva.lean,285,lrti,39,sí,no,1.0,innumerado-tras-74-1,74 innumerado-tras-74-1,sí,la base imponible máxima de consumo mensual a la que se aplicará el valor a devolver podrá ser de hasta dos salarios bás
+Iva.lean,317,lrti,27,sí,no,1.0,innumerado-tras-74-1,innumerado-tras-74-1,sí,las personas adultas mayores tendrán derecho a la devolución del iva pagado en la adquisición de bienes y servicios de p
+Iva.lean,325,lrti,10,sí,no,1.0,innumerado-tras-74-1,74 innumerado-tras-74-1,sí,se cobrará una multa del 100 adicional sobre dichos valores
+Iva.lean,336,lrti,13,sí,no,1.0,74,74,sí,en un tiempo no mayor a noventa 90 días de presentada su solicitud
+Iva.lean,337,lrti,6,sí,no,1.0,74,74,sí,se reconocerán los respectivos intereses legales
 LrtiPagosIvaIce.lean,25,lrti,32,sí,no,1.0,13,13,sí,las comisiones por exportaciones que consten en el respectivo contrato y las pagadas para la promoción del turismo recep
 LrtiPagosIvaIce.lean,36,lrti,33,sí,no,1.0,13,13,sí,el 75 de las primas de cesión o reaseguros contratados con sociedades que no tengan establecimiento permanente o represe
 LrtiPagosIvaIce.lean,40,lrti,11,sí,no,1.0,13,13,sí,se retendrá en la fuente sobre el 100 de las primas
