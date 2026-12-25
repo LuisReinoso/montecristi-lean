@@ -360,6 +360,11 @@ Notas sobre el texto:
   regir, así que una cita del texto anterior falla. Las citas de esos artículos se apoyan en la
   transcripción, no en un consolidado; cuando salga uno hay que compararlas con él y borrar el
   archivo. Los artículos nuevos tienen fila en el ledger.
+- **Otras tres leyes de 2026.** También son posteriores a la copia de Lexis y se publicaron como imagen:
+  R.O.-3S. 305, 15-VI-2026 (salud mental, arts. 13 y 14: Art. 54, letras w y x); R.O.-3S. 375, 23-IX-2026
+  (educación ambiental, art. 4: Arts. 41, 54 y 64); y R.O.-7S. 382, 2-X-2026 (reclutamiento de niñas, niños y
+  adolescentes, arts. 24 a 26: Art. 54, letras j, n, q y t, Art. 434.2 nuevo y Art. 545.1). Están en
+  `data/reformas/cootad.txt`. Ninguna trae una cifra, un plazo o una mayoría que calcular.
 - **Ley de Plusvalía.** Agregó los Arts. 526.1 y 561.1 a 561.18 y reformó el 197 y el 526 (R.O.-S. 913,
   30-XII-2016). La [ley derogatoria](https://www.asambleanacional.gob.ec/es/system/files/ro-derog-plusv-ro-206-2s-22-03-2018.pdf)
   (R.O.-2S. 206, 22-III-2018) la derogó entera, sin nombrar los artículos del COOTAD. Lexis conserva
