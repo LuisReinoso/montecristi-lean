@@ -74,12 +74,12 @@ tiempo con mayoría absoluta; una ratificación que no reúne esos votos se
 trata como si la Asamblea no hubiera decidido (I-19). -/
 def textoTrasObjecionParcial : DecisionParcial → TextoPublicado
   | .ratificar dia votos miembros =>
-      if dia ≤ plazoObjecion && mayoriaAbsoluta votos miembros then .original else .conObjecion
+      if dia ≤ plazoObjecion && mayoriaDeLaAsamblea votos miembros then .original else .conObjecion
   | _ => .conObjecion
 
 /-- Sin mayoría absoluta de los miembros se publica el texto del Presidente. -/
 theorem sin_mayoria_gana_la_objecion (dia votos miembros : Nat)
-    (h : mayoriaAbsoluta votos miembros = false) :
+    (h : mayoriaDeLaAsamblea votos miembros = false) :
     textoTrasObjecionParcial (.ratificar dia votos miembros) = .conObjecion := by
   simp [textoTrasObjecionParcial, h]
 
@@ -92,11 +92,11 @@ theorem tarde_gana_la_objecion (dia votos miembros : Nat) (h : plazoObjecion < d
 
 /-- Los votos que superan una objeción total superan una parcial: dos
 tercios de los miembros son mayoría absoluta. -/
-theorem total_pide_mas_que_parcial (dias votos miembros : Nat) (hm : 0 < miembros)
+theorem total_pide_mas_que_parcial (dias votos miembros : Nat) (hm : 4 ≤ miembros)
     (h : ratificaTrasObjecionTotal dias votos miembros = true) :
     textoTrasObjecionParcial (.ratificar 1 votos miembros) = .original := by
   simp [ratificaTrasObjecionTotal] at h
-  have := dos_tercios_es_mayoria votos miembros hm h.2
+  have := dos_tercios_es_mayoria_de_la_asamblea votos miembros hm h.2
   simp [textoTrasObjecionParcial, plazoObjecion, this]
 
 /-! ## Art. 133: leyes orgánicas y ordinarias -/
@@ -125,7 +125,7 @@ def esOrganica : MateriaLey → Bool
 /-- Art. 133: la expedición, reforma, derogación e interpretación de las leyes
 orgánicas "requerirán mayoría absoluta de los miembros de la Asamblea Nacional".
 El texto no fija la mayoría de las leyes ordinarias (I-26). -/
-def aprobaLeyOrganica (votos miembros : Nat) : Bool := mayoriaAbsoluta votos miembros
+def aprobaLeyOrganica (votos miembros : Nat) : Bool := mayoriaDeLaAsamblea votos miembros
 
 /-- Art. 133: "Las demás serán leyes ordinarias, que no podrán modificar ni
 prevalecer sobre una ley orgánica." Una ley puede modificar a otra si es
@@ -144,8 +144,8 @@ theorem solo_otra_es_ordinaria (m : MateriaLey) (h : esOrganica m = false) :
     m = .otra := by
   cases m <;> simp_all [esOrganica]
 
-example : aprobaLeyOrganica 75 151 = false := by decide
-example : aprobaLeyOrganica 76 151 = true := by decide
+example : aprobaLeyOrganica 76 151 = false := by decide
+example : aprobaLeyOrganica 77 151 = true := by decide
 example : puedeModificar .otra .partidosYElectoral = false := by decide
 example : puedeModificar .partidosYElectoral .otra = true := by decide
 

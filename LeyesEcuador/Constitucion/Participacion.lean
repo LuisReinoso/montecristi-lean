@@ -133,7 +133,7 @@ def apruebaEnmienda (votos miembros : Nat) : Bool := alMenos 2 3 votos miembros
 
 /-- Art. 442: la reforma parcial puede iniciarse "mediante resolución
 aprobada por la mayoría de los integrantes de la Asamblea Nacional". -/
-def iniciaReformaParcial (votos miembros : Nat) : Bool := mayoriaAbsoluta votos miembros
+def iniciaReformaParcial (votos miembros : Nat) : Bool := mayoriaDeLaAsamblea votos miembros
 
 /-- Art. 444: la consulta para una constituyente la pueden pedir "las dos
 terceras partes de la Asamblea Nacional". -/
@@ -141,10 +141,10 @@ def asambleaPideConstituyente (votos miembros : Nat) : Bool := alMenos 2 3 votos
 
 /-- La Asamblea que puede aprobar una enmienda puede también iniciar una
 reforma parcial. -/
-theorem enmienda_basta_para_reforma (votos miembros : Nat) (hm : 0 < miembros)
+theorem enmienda_basta_para_reforma (votos miembros : Nat) (hm : 4 ≤ miembros)
     (h : apruebaEnmienda votos miembros = true) :
     iniciaReformaParcial votos miembros = true :=
-  dos_tercios_es_mayoria votos miembros hm h
+  dos_tercios_es_mayoria_de_la_asamblea votos miembros hm h
 
 /-- Arts. 442 y 444: en el referéndum se aprueba con "la mitad más uno de los
 votos válidos". Se lee como más de la mitad (I-17). -/

@@ -8,12 +8,12 @@ Autor: Daniel Sánchez
 Cuántos votos son una mayoría simple, una absoluta y una calificada, y cuántos
 asambleístas hacen falta para que el Pleno sesione.
 
-La Constitución pide a veces la mayoría absoluta de los miembros sin definirla, y
-`Constitucion.mayoriaAbsoluta` la lee como más de la mitad: 76 de 151. Esta ley
-la define como la mitad más uno y manda subir al entero siguiente cuando la
+La Constitución pide a veces la mayoría absoluta de los miembros sin definirla. Esta
+ley la define como la mitad más uno y manda subir al entero siguiente cuando la
 cuenta no es exacta. La mitad de 151 más uno es 76,5, y la mayoría absoluta sube
-a 77 votos (I-2601). Los demás módulos de la ley usan estas definiciones y
-comparan con las de la Constitución.
+a 77 votos (I-2601). `Constitucion.mayoriaDeLaAsamblea` usa la misma cuenta. Los
+demás órganos siguen con `Constitucion.mayoriaAbsoluta`, más de la mitad, que con
+151 integrantes daría 76.
 -/
 
 namespace LeyesEcuador.FuncionLegislativa
@@ -72,7 +72,13 @@ theorem calificada_iff_entero_superior (v n : Nat) :
 
 /-! ## Comparación con la Constitución -/
 
-/-- La mayoría absoluta de esta ley siempre alcanza para la de la Constitución. -/
+/-- La mayoría absoluta de esta ley es la que el modelo de la Constitución usa para la Asamblea. -/
+theorem absolutaLofl_es_la_de_la_constitucion (v n : Nat) :
+    absolutaLofl v n = mayoriaDeLaAsamblea v n := by
+  rw [Bool.eq_iff_iff, absolutaLofl_iff]
+  simp only [mayoriaDeLaAsamblea, decide_eq_true_eq]
+
+/-- La mayoría absoluta de esta ley es siempre más de la mitad de los integrantes. -/
 theorem absolutaLofl_es_absoluta (v n : Nat) (h : absolutaLofl v n = true) :
     mayoriaAbsoluta v n = true := by
   rw [absolutaLofl_iff] at h
@@ -95,8 +101,8 @@ theorem iguales_si_son_pares (v k : Nat) :
   simp only [mayoriaAbsoluta, decide_eq_true_eq]
   omega
 
-/-- La otra lectura del numeral 2: redondear la mitad hacia abajo y sumar uno. Es
-la de la Constitución, "más de la mitad", para cualquier número de integrantes. -/
+/-- La lectura que se descartó para el numeral 2: redondear la mitad hacia abajo y sumar uno. Es
+más de la mitad, para cualquier número de integrantes. -/
 theorem lectura_alternativa_es_mas_de_la_mitad (v n : Nat) :
     n / 2 + 1 ≤ v ↔ mayoriaAbsoluta v n = true := by
   simp only [mayoriaAbsoluta, decide_eq_true_eq]

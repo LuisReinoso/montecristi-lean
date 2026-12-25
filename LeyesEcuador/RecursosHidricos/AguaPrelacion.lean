@@ -196,8 +196,8 @@ def desplazaSegunLaLetra (hayDeficit loPide conforme : Bool) (vigente solicitant
     Bool :=
   hayDeficit && loPide && conforme && prevaleceSobre vigente solicitante
 
-/-- El mismo literal leído con el orden constitucional: el que cede es el titular del destino de
-menor rango (I-2903). -/
+/-- El mismo literal leído con el orden constitucional, que es la regla del modelo: el que cede es el
+titular del destino de menor rango (I-2903). -/
 def desplazaSegunLaPrelacion (hayDeficit loPide conforme : Bool)
     (vigente solicitante : UsoDelAgua) : Bool :=
   hayDeficit && loPide && conforme && prevaleceSobre solicitante vigente

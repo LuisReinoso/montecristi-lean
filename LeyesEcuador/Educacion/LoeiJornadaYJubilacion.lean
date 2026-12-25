@@ -134,8 +134,9 @@ def salariosPorJubilacionDocente (aniosDeServicio : Nat) : Nat :=
 theorem jubilacion_docente_igual_losep (n : Nat) :
     salariosPorJubilacionDocente n = LOSEP.salariosPorJubilacion n := rfl
 
-/-- Compensación con el salario básico que se le entregue. La LOEI no fija el año del salario básico: el
-modelo usa el vigente al jubilarse y deja abierta la otra lectura (I-2314). -/
+/-- Compensación con el salario básico que se le entregue. La disposición no dice de qué año es ese salario.
+Lo dice la ley que la interpreta (R.O.-S. 407, 16-I-2019, artículo 1): el vigente en la fecha en que se presentó
+la solicitud de jubilación (I-2314). -/
 def compensacionDocente (salarioBasicoVigente : Centavos) (aniosDeServicio : Nat) : Centavos :=
   salariosPorJubilacionDocente aniosDeServicio * salarioBasicoVigente
 
@@ -144,8 +145,9 @@ compensación de esa ley. -/
 theorem con_salario_de_2015_es_la_losep (s : Centavos) (n : Nat) :
     compensacionDocente s n = LOSEP.compensacionPorJubilacion s n := rfl
 
-/-- Con treinta años de servicio, el tope es de US$ 72.300 con el salario de 2026 y de US$ 53.100 con el
-de 2015. Las dos lecturas difieren en US$ 19.200. -/
+/-- Con treinta años de servicio, a quien presenta la solicitud en 2026 le corresponden US$ 72.300. Con el
+salario de 2015, que el Art. 129 de la LOSEP fija para los demás servidores, serían US$ 53.100: US$ 19.200
+menos. -/
 theorem diferencia_por_el_salario_de_2015 :
     (Acuerdos.salarioBasico 2026).map (compensacionDocente · 30) = some (usd 72300) ∧
       compensacionDocente (usd 354) 30 = usd 53100 := by decide

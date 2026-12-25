@@ -205,15 +205,15 @@ def cargoConstitucional : CargoLofl → CargoJuicio
   | .otraDelArt131 => .otro
 
 /-- Toda censura válida con esta ley alcanza los votos que pide la Constitución. -/
-theorem censura_alcanza_art131 (c : CargoLofl) (m : Bool) (v n : Nat) (hn : 0 < n)
+theorem censura_alcanza_art131 (c : CargoLofl) (m : Bool) (v n : Nat) (hn : 4 ≤ n)
     (h : censuraAutoridad c m v n = true) :
     votosParaCensurar (cargoConstitucional c) v n = true := by
   simp only [censuraAutoridad, Bool.and_eq_true] at h
   cases c
   · exact h.2
-  · exact dos_tercios_es_mayoria v n hn h.2
+  · exact dos_tercios_es_mayoria_de_la_asamblea v n hn h.2
   · exact h.2
-  · exact absolutaLofl_es_absoluta v n h.2
+  · exact (absolutaLofl_es_la_de_la_constitucion v n).symm.trans h.2
 
 /-- La ley protege más a quien dirige una secretaría nacional: con 80 votos de 151, la Constitución
 leída a la letra la censura y esta ley no. -/

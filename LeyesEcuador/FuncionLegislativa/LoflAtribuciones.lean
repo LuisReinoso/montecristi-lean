@@ -99,11 +99,11 @@ theorem incapacidad_como_la_constitucion (v p n : Nat) :
   simp [mayoriaArt9, alcanzaMayoria, calificada, declaracionValida, requiereDosTercios]
 
 /-- Quien reúne los votos de esta ley para elegir a la Vicepresidencia reúne los del Art. 150 de la
-Constitución. Al revés puede faltar un voto (`difieren_solo_por_un_voto`). -/
+Constitución (I-2601). -/
 theorem vicepresidencia_alcanza_constitucion (v p n : Nat)
     (h : alcanzaMayoria (mayoriaArt9 .elegirVicepresidencia) v p n = true) :
     eligeVicepresidenciaPorVoto v n = true :=
-  absolutaLofl_es_absoluta v n h
+  (absolutaLofl_es_la_de_la_constitucion v n).symm.trans h
 
 /-! ## Art. 9, numeral 21: comparecencias con fines informativos -/
 

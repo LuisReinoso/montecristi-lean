@@ -127,11 +127,24 @@ def defensaAdmitida : CasoDeOposicion → Defensa → Bool
   | _, _ => false
 
 /-- El Art. 48 admite oponer a la venta un contrato registrado ante notario (Art. 29); el Art. 31
-solo respeta el de escritura pública inscrita en el Registro de la Propiedad. Las dos reglas no
-calzan (I-3322). -/
+solo respeta el de escritura pública inscrita en el Registro de la Propiedad. -/
 theorem oposicion_mas_amplia_que_el_respeto :
     defensaAdmitida .traspaso .contratoConformeAlArt29 = true ∧
       respetadoPorElTitulo false false = false := by decide
+
+/-- Qué contrato resiste la venta. El de escritura pública inscrita se respeta siempre (Art. 31). El
+registrado ante notario resiste si el inquilino lo opone al desahucio (Art. 48): sin ese efecto, la
+defensa que el artículo admite no serviría de nada (I-3322). -/
+def resisteLaVenta (escrituraPublica inscrita conformeAlArt29 seOpuso : Bool) : Bool :=
+  respetadoPorElTitulo escrituraPublica inscrita ||
+    (conformeAlArt29 && seOpuso && defensaAdmitida .traspaso .contratoConformeAlArt29)
+
+/-- El inquilino con contrato registrado ante notario que no se opone pierde esa protección; el de la
+escritura inscrita no la pierde. -/
+theorem quien_no_se_opone_pierde_la_defensa (n o : Bool) :
+    resisteLaVenta false false true true = true ∧ resisteLaVenta false false true false = false ∧
+      resisteLaVenta true true n o = true := by
+  cases n <;> cases o <;> decide
 
 /-! ## Arts. 19 y 50: prescripción -/
 

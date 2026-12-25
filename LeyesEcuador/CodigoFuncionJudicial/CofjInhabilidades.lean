@@ -11,8 +11,8 @@ Quién no puede entrar a la Función Judicial, quién tiene que cambiar de unida
 tres formas de salir contra la propia voluntad: cesación, remoción y destitución.
 
 El Código da dos fechas distintas para la renuncia de un juez que quiere ser candidato: seis meses antes
-de la elección (Arts. 16 y 98) o seis meses antes de inscribirse (Art. 120). La segunda llega antes
-(I-2518).
+de la elección (Arts. 16 y 98) o seis meses antes de inscribirse (Art. 120). La segunda llega antes. El
+modelo aplica la primera, `juezPuedeSerCandidato` (I-2518).
 -/
 
 namespace LeyesEcuador.CodigoFuncionJudicial
@@ -144,8 +144,8 @@ theorem art120_es_mas_estricto (r i e : Fecha) (hie : i.noDespues e = true)
   simp only [renunciaATiempoArt120, juezPuedeSerCandidato, Fecha.noDespues, decide_eq_true_eq] at *
   omega
 
-/-- Al revés no vale: con elección el 14 de febrero de 2027 e inscripción el 1 de octubre de 2026, quien
-renunció el 1 de agosto de 2026 cumple el Art. 16 y no el Art. 120. -/
+/-- Al revés no vale, y por eso importa cuál se aplica: el modelo sigue los Arts. 16 y 98 (I-2518). Con
+elección el 14 de febrero de 2027 e inscripción el 1 de octubre de 2026, quien renunció el 1 de agosto de 2026 cumple el Art. 16 y no el Art. 120. -/
 theorem los_dos_plazos_chocan :
     juezPuedeSerCandidato (some ⟨2026, 8, 1⟩) ⟨2027, 2, 14⟩ = true ∧
       renunciaATiempoArt120 ⟨2026, 8, 1⟩ ⟨2026, 10, 1⟩ = false := by decide

@@ -34,7 +34,8 @@ def interrumpeElReceso (convocaLaPresidencia : Bool) (firmantes miembros : Nat) 
 theorem peticion_como_art123 (f n : Nat) (h : interrumpeElReceso false f n = true) :
     peticionConvoca f n false = true := by
   have h' : absolutaLofl f n = true := by simpa [interrumpeElReceso] using h
-  simp [peticionConvoca, absolutaLofl_es_absoluta f n h']
+  rw [absolutaLofl_es_la_de_la_constitucion] at h'
+  simp [peticionConvoca, h']
 
 /-- Art. 126: la Presidencia de la Asamblea convoca a sesiones extraordinarias "por sí o a petición
 de la mayoría de sus miembros, o de la Presidenta o Presidente de la República", con "veinticuatro
