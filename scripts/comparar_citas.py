@@ -89,6 +89,7 @@ norms = {
         "propiedad-horizontal-edicioneslegales-2025.pdf",
     ),
     "cona": ("Ninez", "cona-edicioneslegales-2026.pdf"),
+    "coa": ("COA", "coa-edicioneslegales-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código

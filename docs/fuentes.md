@@ -1333,6 +1333,62 @@ Son del texto publicado o de la digitalización. No se corrigen en las citas; se
   servidora"), 269, 269.1 ("prívación") y 270 ("entorne").
 - El Art. 158.4 dice "su informe" y el Registro Oficial, "el informe".
 
+## Código Orgánico Administrativo (COA)
+
+R.O.-2S. 31, 7-VII-2017. Tiene 344 artículos. La copia que se cita es la de Ediciones Legales, que ya
+trae el texto que puso la Corte Constitucional en el Art. 281.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Defensoría Pública (se cita) | 13-I-2026 | <https://biblioteca.defensoria.gob.ec/handle/37000/4259> |
+| Lexis, publicado por el Cuerpo de Bomberos de Quito (contraste) | 13-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/coa26.pdf> |
+
+El archivo local es `data/raw/comparacion/coa-edicioneslegales-2026.pdf`. Las dos copias tienen los
+mismos 344 artículos. Aparte de encabezados, notas y erratas, solo difieren en los Arts. 45 y 281.
+
+### Reformas
+
+| Publicación | Artículos |
+|-------------|-----------|
+| R.O.-S. 111, 31-XII-2019 | 275 y 281 |
+| R.O.-2S. 245, 7-II-2023 | 207 |
+| R.O.-4S. 268, 14-III-2023 | 137 |
+| R.O.-2S. 496, 9-II-2024 | 251 |
+| R.O.-S. 525, 25-III-2024 | 277, 296 y 302 |
+| R.O.-6S. 142, 13-X-2025 | 274, 275, 276 y 278 |
+
+Las demás reformas que lista la copia tocan disposiciones generales. La del R.O.-6S. 142 se leyó con
+OCR en el Registro Oficial (págs. 55 a 57) y coincide con la copia. La repetición "facilidades de pago
+de pago" del Art. 276, número 4, viene del Registro Oficial. Las otras se conocen por las notas de la
+copia.
+
+### Sentencias de la Corte Constitucional
+
+| Sentencia | Publicación | Efecto |
+|-----------|-------------|--------|
+| 29-21-IN/24 | R.O. E.C. 512, 25-II-2025 | Condiciona el Art. 45: no se suprimen por decreto entidades creadas por la Constitución o la ley |
+| 52-25-IN/25 | R.O. E.C. 96, 3-X-2025 | Anula la Ley de Integridad Pública, que había agregado un inciso al Art. 45 |
+| 40-21-IN/25 | R.O. E.C. 149, 13-I-2026 | Sustituye el cuarto inciso del Art. 281: la garantía que levanta las cautelares es por el valor del título y sus intereses hasta la emisión |
+| 71-22-IN/26 | R.O. E.C. 240, 15-V-2026 | Desestima la demanda contra los veinticuatro meses del Art. 277. No cambia el texto |
+
+La 29-21-IN/24, la 40-21-IN/25 y la decisión de la 71-22-IN/26 se leyeron en el Registro Oficial. La
+52-25-IN/25 se conoce por la nota de la copia. La de Lexis todavía imprime el inciso anulado del Art.
+45 y el cuarto inciso anterior del Art. 281.
+
+### Después del 13 de enero de 2026
+
+El 25-XII-2026 se buscó "Código Orgánico Administrativo" en las leyes de 2026 disponibles del Registro
+Oficial, con OCR cuando venían en imagen: números 223, 229, 234, 236, 261, 290, 298, 305, 316, 320, 323,
+329, 336, 343, 347, 359, 360, 375, 380, 382, 392, 405, 407, 425 y 433. Varias remiten al COA y ninguna
+lo reforma. En la Asamblea hay un proyecto de reforma al COA presentado el 31-VII-2026, según el
+resultado de una búsqueda; no se abrió el texto.
+
+### Errores de la copia
+
+El Art. 124 tiene las palabras desordenadas en su última frase, el Art. 137 tiene partida la frase
+"realizados de forma verbal" y el encabezado del Art. 201 está mezclado con el texto. Hay erratas
+menores en los Arts. 232, 251, 266, 277, 282, 285, 303 y 311. No se cita ninguna de esas frases.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

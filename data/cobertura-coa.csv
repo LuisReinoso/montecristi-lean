@@ -1,0 +1,345 @@
+articulo,estado,archivo,nota
+1,sin_regla,,"Objeto del Código, sin condición que calcular"
+2,sin_regla,,"Remite a los principios de la Constitución, los tratados y el Código"
+3,sin_regla,,"Principio de eficacia enunciado como mandato general, sin medida ni consecuencia"
+4,sin_regla,,"Principio de eficiencia enunciado como mandato general, sin medida ni consecuencia"
+5,sin_regla,,"Principio de calidad enunciado como mandato general, sin medida ni consecuencia"
+6,sin_regla,,"Principio de jerarquía enunciado como mandato general, sin medida ni consecuencia"
+7,sin_regla,,"Principio de desconcentración enunciado como mandato general, sin medida ni consecuencia"
+8,sin_regla,,"Principio de descentralización enunciado como mandato general, sin medida ni consecuencia"
+9,sin_regla,,"Principio de coordinación enunciado como mandato general, sin medida ni consecuencia"
+10,sin_regla,,"Principio de participación enunciado como mandato general, sin medida ni consecuencia"
+11,sin_regla,,"Principio de planificación enunciado como mandato general, sin medida ni consecuencia"
+12,sin_regla,,"Principio de transparencia enunciado como mandato general, sin medida ni consecuencia"
+13,sin_regla,,"Principio de evaluación enunciado como mandato general, sin medida ni consecuencia"
+14,sin_regla,,"Principio de juridicidad enunciado como mandato general, sin medida ni consecuencia"
+15,sin_regla,,Principio de responsabilidad; las reglas que lo desarrollan están en los Arts. 330 a 344
+16,sin_regla,,"Principio de proporcionalidad enunciado como mandato general, sin medida ni consecuencia"
+17,sin_regla,,"Principio de buena fe enunciado como mandato general, sin medida ni consecuencia"
+18,sin_regla,,"Principio de interdicción de la arbitrariedad enunciado como mandato general, sin medida ni consecuencia"
+19,sin_regla,,"Principio de imparcialidad e independencia enunciado como mandato general, sin medida ni consecuencia"
+20,sin_regla,,"Principio de control enunciado como mandato general, sin medida ni consecuencia"
+21,sin_regla,,"Principio de ética y probidad enunciado como mandato general, sin medida ni consecuencia"
+22,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Seguridad jurídica y confianza legítima
+23,sin_regla,,Principio de racionalidad: exige motivar; los requisitos de la motivación están en el Art. 100
+24,sin_regla,,"Principio de protección de la intimidad enunciado como mandato general, sin medida ni consecuencia"
+25,sin_regla,,"Principio de lealtad institucional enunciado como mandato general, sin medida ni consecuencia"
+26,sin_regla,,"Principio de corresponsabilidad y complementariedad enunciado como mandato general, sin medida ni consecuencia"
+27,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Protección a terceros y grupos: efectos de la intervención
+28,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Principio de colaboración
+29,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Principio de tipicidad
+30,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Principio de irretroactividad
+31,sin_regla,,"Enuncia el derecho a la buena administración, sin condición que calcular"
+32,sin_regla,,Enuncia el derecho de petición; los tiempos de respuesta están en los Arts. 203 y 207
+33,sin_regla,,Enuncia el derecho al debido procedimiento
+34,sin_regla,,Derecho de acceso a los servicios públicos y su definición
+35,sin_regla,,"Deber de remover obstáculos, sin medida"
+36,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Restricciones sobre requisitos formales
+37,sin_regla,,Deber de servir al interés general y promover derechos
+38,sin_regla,,Deber general de solidaridad de las personas
+39,sin_regla,,Deber de cumplir el ordenamiento y las decisiones de la autoridad
+40,sin_regla,,Deber de no abusar del derecho; no fija consecuencia
+41,sin_regla,,"Deber de colaborar con la administración, en los casos que prevea otra norma"
+42,sin_regla,,Ámbito material: lista de asuntos a los que se aplica el Código
+43,sin_regla,,Ámbito subjetivo y definiciones de administración y persona
+44,sin_regla,,Define administración pública por remisión a la Constitución
+45,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,"Administración pública central, con la condición de la sentencia 29-21-IN/24"
+46,sin_regla,,Personalidad jurídica del Estado; remite a la Constitución y la ley
+47,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Representación legal de las administraciones públicas
+48,sin_regla,,"Asigna la representación judicial al Procurador General, según la ley"
+49,sin_regla,,Definición de órgano y entidad administrativa
+50,sin_regla,,Definición de órgano y entidad administrativa
+51,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Requisitos mínimos para la creación de órganos y entidades administrativos
+52,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Duplicación de competencias
+53,sin_regla,,Remite a la regulación específica de cada órgano colegiado
+54,formalizado,LeyesEcuador/COA/CoaOrganosColegiados.lean,Integración de los órganos colegiados
+55,formalizado,LeyesEcuador/COA/CoaOrganosColegiados.lean,Competencias de los órganos colegiados
+56,sin_regla,,Cargos que debe tener un órgano colegiado; las funciones las fija su acto de creación
+57,sin_regla,,Lista de derechos y deberes de los miembros; las reglas de voto están en los Arts. 58 a 60
+58,formalizado,LeyesEcuador/COA/CoaOrganosColegiados.lean,Quorum de instalación y decisorio
+59,formalizado,LeyesEcuador/COA/CoaOrganosColegiados.lean,Convocatoria
+60,formalizado,LeyesEcuador/COA/CoaOrganosColegiados.lean,Excepción a los requisitos de instalación
+61,sin_regla,,Cómo se dejan constancias de las sesiones
+62,formalizado,LeyesEcuador/COA/CoaOrganosColegiados.lean,Actas de los órganos colegiados
+63,formalizado,LeyesEcuador/COA/CoaOrganosColegiados.lean,Votos y su motivación
+64,sin_regla,,"Permite sesionar por medios electrónicos, sin condiciones"
+65,sin_regla,,Definición de competencia
+66,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Distribución de competencias asignadas a las administraciones públicas
+67,sin_regla,,La competencia incluye lo necesario para cumplir la función; lo juzga la autoridad
+68,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Transferencia de la competencia
+69,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Delegación de competencias
+70,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Contenido de la delegación
+71,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Efectos de la delegación
+72,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Prohibición de delegación
+73,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Extinción de la delegación
+74,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Delegación excepcional a privados
+75,sin_regla,,Contenido del proyecto de interés público de la gestión delegada
+76,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Delegación de gestión por contrato
+77,formalizado,LeyesEcuador/COA/CoaCompetencia.lean,Gestión a sectores estratégicos o servicios públicos
+78,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Avocación por el superior
+79,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Avocación por el delegante
+80,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Impugnación del acto de avocación
+81,sin_regla,,Permite la suplencia; la regulan los instrumentos de cada entidad
+82,sin_regla,,Permite la subrogación solo en los casos que diga otra ley
+83,sin_regla,,Definición de descentralización
+84,sin_regla,,Definición de desconcentración
+85,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Procedimiento para la resolución de conflictos de competencia
+86,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Causas de excusa y recusación
+87,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Término para resolver la excusa
+88,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Término para resolver la recusación
+89,sin_regla,,Lista de las actuaciones administrativas
+90,sin_regla,,Permite el gobierno electrónico si se respetan los principios
+91,sin_regla,,Definición de sede electrónica y quién responde por ella
+92,sin_regla,,Lista de información que se publica en medios electrónicos
+93,sin_regla,,Lista de medios para los servicios electrónicos
+94,sin_regla,,Uso de firma electrónica
+95,sin_regla,,Fines de los archivos públicos
+96,sin_regla,,Lista de derechos sobre los documentos archivados
+97,sin_regla,,Quién certifica copias
+98,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Acto administrativo
+99,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Requisitos de validez del acto administrativo
+100,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Motivación del acto administrativo
+101,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Eficacia del acto administrativo
+102,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Retroactividad del acto administrativo favorable
+103,sin_regla,,Lista de formas en que se extingue un acto; cada una se desarrolla en su propio artículo
+104,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,El acto vale mientras no se declare su nulidad
+105,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Causales de nulidad del acto administrativo
+106,sin_regla,,Vías para pedir la nulidad; las causas y efectos están en los Arts. 105 y 107
+107,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Efectos de la declaración de nulidad
+108,sin_regla,,Deber de no ejecutar un acto declarado nulo
+109,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Nulidad parcial y conversión
+110,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Reglas generales de convalidación
+111,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Improcedencia y anulación del acto administrativo con vicios subsanables
+112,sin_regla,,"Momento procesal en que cabe convalidar, sin tiempo"
+113,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Procedimiento para la declaración de convalidación e impugnación
+114,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Convalidación por preclusión
+115,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Revocatoria de actos favorables: lesividad
+116,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Caducidad de la potestad revocatoria
+117,sin_regla,,Asigna la revocatoria a la máxima autoridad y remite al procedimiento ordinario
+118,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Revocatoria de actos desfavorables: procedencia
+119,sin_regla,,Asigna la revocatoria a la máxima autoridad y remite al procedimiento ordinario
+120,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Acto de simple administración
+121,sin_regla,,Forma de las instrucciones internas
+122,sin_regla,,Función y alcance de los dictámenes e informes
+123,sin_regla,,Función y alcance de los dictámenes e informes
+124,sin_regla,,"Contenido de los dictámenes e informes, sin consecuencia por faltar"
+125,sin_regla,,Define el contrato administrativo y remite a la ley de la materia
+126,sin_regla,,Permite mediación y arbitraje según la cláusula del contrato
+127,sin_regla,,Definición de hecho administrativo
+128,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Acto normativo de carácter administrativo
+129,sin_regla,,"Reconoce la potestad reglamentaria del Presidente, según la Constitución"
+130,sin_regla,,Asigna la competencia normativa interna a la máxima autoridad; los límites están en el Art. 131
+131,formalizado,LeyesEcuador/COA/CoaActoAdministrativo.lean,Prohibiciones a los actos normativos
+132,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean,Revisión de oficio
+133,formalizado,LeyesEcuador/COA/CoaConvalidacionYRevocatoria.lean LeyesEcuador/COA/CoaTerminosYPlazos.lean,"Aclaraciones, rectificaciones y subsanaciones"
+134,sin_regla,,Ámbito del procedimiento administrativo
+135,sin_regla,,Asigna la dirección del procedimiento
+136,sin_regla,,Formularios y modelos de uso obligatorio
+137,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Actuaciones orales y audiencias
+138,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Razón de recepción
+139,sin_regla,,Impulso de oficio; no fija tiempos propios
+140,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Subsanaciones
+141,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean LeyesEcuador/COA/CoaTerminosYPlazos.lean,Prohibición de subsanación
+142,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Orden de despacho
+143,sin_regla,,Permite una solicitud única cuando las pretensiones son similares
+144,formalizado,LeyesEcuador/COA/CoaAvocacionYExcusa.lean,Acumulación objetiva y disgregación de asuntos
+145,sin_regla,,Forma y cuidado del expediente
+146,sin_regla,,Forma y cuidado del expediente
+147,sin_regla,,Forma y cuidado del expediente
+148,sin_regla,,Copias y archivos públicos
+149,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Persona interesada
+150,sin_regla,,Capacidad para comparecer; remite a la capacidad legal
+151,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Terceros interesados
+152,sin_regla,,Representación por cualquier medio válido
+153,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Falta de acreditación de la representación
+154,sin_regla,,"Efecto de revocar la representación, desde que se recibe"
+155,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Representación otorgada
+156,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Renuncia de la representación
+157,formalizado,LeyesEcuador/COA/CoaSolicitudes.lean,Representante común
+158,formalizado,LeyesEcuador/COA/CoaTerminosYPlazos.lean,Reglas básicas
+159,formalizado,LeyesEcuador/COA/CoaTerminosYPlazos.lean,Cómputo de términos
+160,formalizado,LeyesEcuador/COA/CoaTerminosYPlazos.lean,Cómputo de plazos
+161,formalizado,LeyesEcuador/COA/CoaTerminosYPlazos.lean,Ampliación de términos o plazos
+162,formalizado,LeyesEcuador/COA/CoaTerminosYPlazos.lean,Suspensión del cómputo de plazos y términos en el procedimiento
+163,formalizado,LeyesEcuador/COA/CoaTerminosYPlazos.lean,Tramitación abreviada
+164,formalizado,LeyesEcuador/COA/CoaNotificacion.lean,Notificación
+165,sin_regla,,Forma y constancia de la notificación personal
+166,formalizado,LeyesEcuador/COA/CoaNotificacion.lean,Notificación por boletas
+167,formalizado,LeyesEcuador/COA/CoaNotificacion.lean,Notificación a través de uno de los medios de comunicación
+168,formalizado,LeyesEcuador/COA/CoaNotificacion.lean,Forma de ejecutar la notificación a través de uno de los medios de comunicación
+169,sin_regla,,"Forma de notificar en el extranjero, por carteles en el consulado"
+170,formalizado,LeyesEcuador/COA/CoaNotificacion.lean,Notificación a pluralidad de interesados
+171,sin_regla,,Responsabilidad personal de quien notifica
+172,formalizado,LeyesEcuador/COA/CoaNotificacion.lean,Comparecencia
+173,formalizado,LeyesEcuador/COA/CoaNotificacion.lean,Término de notificación
+174,sin_regla,,Comunicación entre órganos
+175,sin_regla,,Permite actuaciones previas; sus tiempos están en los Arts. 178 y 179
+176,sin_regla,,Fines de las actuaciones previas
+177,sin_regla,,Quién dispone las actuaciones previas
+178,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Actuaciones previas: informe y observaciones
+179,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Caducidad de las actuaciones previas
+180,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean LeyesEcuador/COA/CoaTerminosYPlazos.lean,Medidas provisionales de protección
+181,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Procedencia de las medidas provisionales
+182,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Medidas provisionales prohibidas
+183,sin_regla,,"Formas de iniciar el procedimiento, sin condición que calcular"
+184,sin_regla,,"Formas de iniciar el procedimiento, sin condición que calcular"
+185,sin_regla,,Contenido de la orden superior y de la petición razonada
+186,sin_regla,,Contenido de la orden superior y de la petición razonada
+187,sin_regla,,Definición y contenido de la denuncia
+188,sin_regla,,Permite iniciar por medios electrónicos
+189,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Medidas cautelares
+190,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Procedencia de las medidas cautelares
+191,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Modificación o revocatoria de las medidas cautelares
+192,sin_regla,,Permite ejecutar medidas cautelares sin notificación previa
+193,sin_regla,,Finalidad de la prueba y remisión al régimen común
+194,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Oportunidad de la prueba
+195,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Cargas probatorias
+196,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Regla de contradicción
+197,sin_regla,,Reglas de conducción del contrainterrogatorio
+198,sin_regla,,Permite la prueba de oficio
+199,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Medios de prueba
+200,formalizado,LeyesEcuador/COA/CoaActuacionesPreviasYPrueba.lean,Gastos de la práctica de la prueba
+201,sin_regla,,Lista de formas de terminar el procedimiento; cada una se desarrolla en su propio artículo
+202,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Obligación de resolver
+203,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Plazo de resolución
+204,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Ampliación extraordinaria del plazo para resolver
+205,sin_regla,,"Contenido del acto que resuelve, sin consecuencia por faltar"
+206,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Resoluciones en situaciones de emergencia
+207,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Silencio administrativo
+208,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,La falta de resolución en procedimientos de oficio
+209,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,La falta de resolución en procedimientos promovidos por la persona interesada
+210,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Resolución expresa posterior ante el silencio administrativo
+211,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Desistimiento
+212,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Abandono
+213,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Caducidad del procedimiento de oficio
+214,sin_regla,,Reconoce que la declaración de caducidad se puede impugnar
+215,sin_regla,,"Terminación por causa imprevista, que juzga la autoridad"
+216,formalizado,LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Terminación convencional
+217,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Qué se puede impugnar y elección de la vía judicial
+218,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Efectos de la no impugnación del acto administrativo
+219,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Clases de recursos
+220,sin_regla,,Lista de requisitos del escrito; el tiempo para completarlos está en el Art. 221
+221,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Subsanación
+222,sin_regla,,Permite alegar defectos de trámite
+223,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Resolución de la impugnación
+224,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Término para apelar
+225,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Nuevos hechos o documentos
+226,sin_regla,,Permite alegar nulidad en la apelación
+227,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Nulidad del procedimiento
+228,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Nulidad del acto administrativo
+229,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean LeyesEcuador/COA/CoaSancionador.lean LeyesEcuador/COA/CoaSilencioYCaducidad.lean,Suspensión del acto administrativo
+230,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Resolución del recurso de apelación
+231,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Apelación en contratación pública
+232,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Causas del recurso extraordinario de revisión y sus tiempos
+233,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Admisión del recurso de revisión
+234,formalizado,LeyesEcuador/COA/CoaRecursosAdministrativos.lean,Término para resolver la revisión
+235,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Ejercicio de la ejecución forzosa
+236,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Medio menos gravoso y entrada al domicilio
+237,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Medios de ejecución forzosa
+238,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Ejecución sobre el patrimonio
+239,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Ejecución sustitutoria
+240,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Multas compulsorias; la clausura no se modela aparte
+241,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Compulsión sobre las personas
+242,sin_regla,,Criterios de organización de los servicios públicos
+243,sin_regla,,Asigna la potestad de reestructurar procedimientos
+244,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Caducidad de la potestad sancionadora
+245,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Prescripción del ejercicio de la potestad sancionadora
+246,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Prescripción de la sanción por falta de resolución o por el tiempo desde que causa estado
+247,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Plazo para la prescripción cuando el acto ha causado estado
+248,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Garantías del procedimiento
+249,sin_regla,,Deber de colaborar con la inspección; remite a otras normas
+250,sin_regla,,Cómo se inicia el procedimiento sancionador
+251,sin_regla,,"Contenido mínimo del acto de inicio, sin consecuencia por faltar"
+252,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Notificación del acto de iniciación
+253,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Reconocimiento de responsabilidad y pago voluntario
+254,sin_regla,,Deber de comunicar indicios de otra infracción
+255,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Actuaciones de instrucción
+256,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Carga de la prueba en el procedimiento sancionador
+257,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Dictamen
+258,formalizado,LeyesEcuador/COA/CoaSancionador.lean,"Modificación de los hechos, calificación, sanción o responsabilidad"
+259,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Prohibición de concurrencia de sanciones
+260,formalizado,LeyesEcuador/COA/CoaSancionador.lean,Contenido de la resolución sancionadora y desde cuándo se ejecuta
+261,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Titular de la potestad de ejecución coactiva y competencias
+262,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Procedimiento coactivo
+263,formalizado,LeyesEcuador/COA/CoaRemate.lean,Impugnación judicial de los actos de la coactiva
+264,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Régimen general de distribución de competencias
+265,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Liquidación de intereses y multas
+266,sin_regla,,Lista de fuentes de las obligaciones que se cobran
+267,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Condición para el ejercicio de la potestad de ejecución coactiva
+268,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Requisitos de los títulos de crédito
+269,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Reclamación sobre títulos de crédito
+270,sin_regla,,Remisión a las reglas de la etapa de apremio
+271,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Requerimiento de pago voluntario
+272,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Orden de cobro
+273,formalizado,LeyesEcuador/COA/CoaFacilidadesDePago.lean,Competencia para otorgar facilidades de pago
+274,formalizado,LeyesEcuador/COA/CoaFacilidadesDePago.lean,Oportunidad para solicitar facilidades de pago
+275,formalizado,LeyesEcuador/COA/CoaFacilidadesDePago.lean,Garantía y garante en la petición de facilidades
+276,formalizado,LeyesEcuador/COA/CoaFacilidadesDePago.lean,Restricciones para la concesión de facilidades de pago
+277,formalizado,LeyesEcuador/COA/CoaFacilidadesDePago.lean,Plazos en las facilidades de pago
+278,formalizado,LeyesEcuador/COA/CoaFacilidadesDePago.lean,Efectos de la solicitud de facilidades de pago
+279,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Orden de pago inmediato
+280,sin_regla,,Remite al régimen general de notificación
+281,formalizado,LeyesEcuador/COA/CoaCobroCoactivo.lean,Medidas cautelares
+282,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Orden de embargo
+283,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Prelación del embargo
+284,sin_regla,,Forma del embargo de muebles e inventario
+285,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Embargo de bienes inmuebles o derechos reales
+286,sin_regla,,Forma del embargo de acciones y participaciones
+287,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Embargo de créditos
+288,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Embargo de dinero y valores
+289,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Embargo de Activos de Unidad Productiva
+290,sin_regla,,Deber de auxilio de la fuerza pública
+291,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Descerrajamiento y allanamiento
+292,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Preferencia de embargo
+293,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Subsistencia y cancelación de embargos
+294,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Embargos preferentes entre administraciones públicas
+295,formalizado,LeyesEcuador/COA/CoaRemate.lean,Procedimientos de remate
+296,sin_regla,,"Avalúo con peritos según normas técnicas, sin medida"
+297,formalizado,LeyesEcuador/COA/CoaEmbargo.lean LeyesEcuador/COA/CoaTerminosYPlazos.lean,Plazo del informe pericial
+298,formalizado,LeyesEcuador/COA/CoaEmbargo.lean,Determinación del avalúo
+299,sin_regla,,Venta de valores por una casa de valores sorteada
+300,sin_regla,,Remate en plataforma informática y por lotes
+301,formalizado,LeyesEcuador/COA/CoaRemate.lean,Posturas del remate
+302,formalizado,LeyesEcuador/COA/CoaRemate.lean,Requisitos de la postura
+303,formalizado,LeyesEcuador/COA/CoaRemate.lean,Formas de pago
+304,formalizado,LeyesEcuador/COA/CoaRemate.lean,Prohibición de intervenir en el remate
+305,formalizado,LeyesEcuador/COA/CoaRemate.lean,Derecho preferente de los acreedores
+306,formalizado,LeyesEcuador/COA/CoaRemate.lean,Calificación de las posturas
+307,sin_regla,,"Desempate de posturas en la audiencia, a criterio del órgano ejecutor"
+308,formalizado,LeyesEcuador/COA/CoaRemate.lean,Postura del acreedor y los trabajadores
+309,sin_regla,,"Retasa o embargo de otros bienes a pedido de la parte acreedora, sin medida"
+310,formalizado,LeyesEcuador/COA/CoaRemate.lean,Nulidad del remate
+311,formalizado,LeyesEcuador/COA/CoaRemate.lean,Adjudicación
+312,formalizado,LeyesEcuador/COA/CoaRemate.lean,No consignación del valor ofrecido
+313,formalizado,LeyesEcuador/COA/CoaRemate.lean,Quiebra del remate
+314,sin_regla,,Protocolización e inscripción de la adjudicación
+315,sin_regla,,Entrega de los bienes rematados
+316,formalizado,LeyesEcuador/COA/CoaRemate.lean,Calificación definitiva e impugnación judicial
+317,formalizado,LeyesEcuador/COA/CoaRemate.lean,Pago a la o al acreedor
+318,formalizado,LeyesEcuador/COA/CoaRemate.lean,Régimen de recursos
+319,formalizado,LeyesEcuador/COA/CoaRemate.lean,Preferencia para la venta
+320,formalizado,LeyesEcuador/COA/CoaRemate.lean,Venta a terceros
+321,formalizado,LeyesEcuador/COA/CoaRemate.lean,Dación en pago y transferencia gratuita
+322,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Insolvencia o quiebra de la o del deudor
+323,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Tercerías coadyuvantes
+324,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Tercerías excluyentes
+325,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Efectos de la tercería excluyente
+326,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Rechazo o aceptación de la tercería excluyente
+327,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Oposición de la o del deudor
+328,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Excepciones
+329,formalizado,LeyesEcuador/COA/CoaTerceriasYExcepciones.lean,Oportunidad de la demanda de excepciones
+330,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Responsabilidad extracontractual
+331,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Requisitos de la responsabilidad extracontractual
+332,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Responsabilidad por falta o deficiencia en la provisión de un servicio público o cualquier otra prestación
+333,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Responsabilidad por acciones u omisiones de servidores públicos
+334,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Daño calificado
+335,sin_regla,,El nexo causal se funda en hechos probados; lo juzga la autoridad
+336,sin_regla,,"Formas de reparación, a criterio de la autoridad"
+337,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Eximentes de responsabilidad
+338,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Carga de la prueba
+339,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Responsabilidad concurrente de las administraciones públicas
+340,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Oportunidad para la reclamación
+341,sin_regla,,Remite al procedimiento ordinario y permite ir directo a juicio
+342,sin_regla,,"Contenido del reclamo, sin consecuencia por faltar"
+343,sin_regla,,"Contenido de la resolución, sin consecuencia por faltar"
+344,formalizado,LeyesEcuador/COA/CoaResponsabilidad.lean,Acción judicial de repetición

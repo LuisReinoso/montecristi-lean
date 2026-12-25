@@ -422,6 +422,21 @@
     "referencias": []
   },
   {
+    "clave": "coa",
+    "nombre": "Código Orgánico Administrativo",
+    "corto": "Código Administrativo",
+    "detalle": "Registro Oficial Segundo Suplemento 31, 7 de julio de 2017, con sus reformas hasta el 13 de enero de 2026",
+    "carpeta": "COA",
+    "norma_citas": "coa",
+    "prefijos": [
+      "COA"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-coa.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
