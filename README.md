@@ -6,11 +6,11 @@ Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/).
 Página del proyecto: <https://danielstats.io/montecristi/>. La Constitución se redactó en
 Montecristi y es la base de todo el ordenamiento; por eso el proyecto empieza por ella y lleva su nombre.
 
-Cubre la Constitución de 2008, el Código del Trabajo y otras dieciocho leyes; el avance de
+Cubre la Constitución de 2008, el Código del Trabajo y otras veinticinco leyes; el avance de
 cada una está en `data/cobertura-<norma>.csv`.
 
 *English summary: a Lean 4 formalization of Ecuadorian law, starting with the
-2008 Constitution, the Labour Code and eighteen other laws. Each article becomes a definition that
+2008 Constitution, the Labour Code and twenty-five other laws. Each article becomes a definition that
 computes what the law says, plus theorems that Lean checks: bounds,
 monotonicity, and conformity of the Labour Code with the Constitution.*
 
@@ -127,6 +127,13 @@ LeyesEcuador/
 ├── LOGJCC/                         LOGJCC: 10 módulos
 ├── LOSEP/                          LOSEP: 10 módulos
 ├── LOPDP/                          Protección de Datos: 4 módulos
+├── Ninez/                          Niñez y Adolescencia: 18 módulos
+├── PropiedadHorizontal/            Propiedad Horizontal: 3 módulos
+├── Inquilinato/                    Inquilinato: 6 módulos
+├── PoderDeMercado/                 Poder de Mercado: 11 módulos
+├── IdentidadCivil/                 Ley de Identidad y Datos Civiles: 11 módulos
+├── EducacionSuperior/              Educación Superior: 9 módulos
+├── Contraloria/                    Contraloría General del Estado: 11 módulos
 ├── ContratacionPublica/            Contratación Pública: 12 módulos
 ├── LeyCompanias/                   Ley de Compañías: 25 módulos
 ├── LeySeguridadSocial/             Ley de Seguridad Social: 11 módulos
@@ -200,7 +207,7 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 |-------|----------:|------------:|----------:|---------:|----------:|------:|
 | Código Civil | 2.428 | 820 | 1.567 | 41 | 0 | 1.318 |
 | COGEP | 443 | 143 | 300 | 0 | 0 | 260 |
-| COIP | 838 | 614 | 215 | 9 | 0 | 1.303 |
+| COIP | 838 | 614 | 215 | 9 | 0 | 1.304 |
 | Código Monetario | 579 | 291 | 257 | 31 | 0 | 645 |
 | COPLAFIP | 234 | 133 | 96 | 5 | 0 | 310 |
 | COOTAD | 649 | 195 | 360 | 94 | 0 | 385 |
@@ -209,16 +216,23 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 106 |
 | LOGJCC | 202 | 95 | 107 | 0 | 0 | 197 |
 | Personas con Discapacidad | 144 | 44 | 100 | 0 | 0 | 105 |
-| LOSEP | 173 | 90 | 82 | 1 | 0 | 222 |
+| LOSEP | 173 | 90 | 82 | 1 | 0 | 223 |
 | Ley de Compañías | 723 | 376 | 324 | 23 | 0 | 680 |
 | LRTI | 229 | 92 | 99 | 38 | 0 | 268 |
 | Botellas Plásticas | 13 | 5 | 8 | 0 | 0 | 7 |
 | Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 248 |
 | Protección de Datos | 77 | 13 | 10 | 0 | 54 | 53 |
 | Contratación Pública | 122 | 88 | 34 | 0 | 0 | 228 |
+| Contraloría General del Estado | 108 | 76 | 31 | 1 | 0 | 183 |
+| Educación Superior | 235 | 118 | 105 | 12 | 0 | 284 |
+| Ley de Identidad y Datos Civiles | 114 | 68 | 45 | 1 | 0 | 154 |
+| Poder de Mercado | 96 | 74 | 16 | 6 | 0 | 236 |
+| Inquilinato | 71 | 49 | 12 | 10 | 0 | 150 |
+| Propiedad Horizontal | 25 | 20 | 5 | 0 | 0 | 47 |
+| Niñez y Adolescencia | 504 | 231 | 195 | 78 | 0 | 432 |
 
-Suman 8.149 artículos: 3.505 formalizados, 4.163 sin regla, 427 derogados y 54
-pendientes, con 6.915 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 9.302 artículos: 4.141 formalizados, 4.572 sin regla, 535 derogados y 54
+pendientes, con 8.403 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 
