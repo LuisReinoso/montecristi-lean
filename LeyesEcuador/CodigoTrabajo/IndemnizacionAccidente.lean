@@ -386,10 +386,10 @@ def numeral4 (a : Aspirante) : Bool :=
 
 /-- Numeral 5: "Las hermanas casadas, así como las solteras, que no hubieren
 vivido a cargo del trabajador cuando menos el año anterior a la fecha de su
-fallecimiento". La condición se aplica solo a las solteras (I-268). -/
+fallecimiento". La condición se aplica a las casadas y a las solteras (I-268). -/
 def numeral5 (a : Aspirante) : Bool :=
   decide (a.vinculo = .hermano) && !a.esVaron
-    && (a.casado || decide (a.diasACargoDelTrabajadorEnElAnioPrevio < 365))
+    && decide (a.diasACargoDelTrabajadorEnElAnioPrevio < 365)
 
 /-- Numeral 6: "Los nietos que subsistieren a expensas de su padre". -/
 def numeral6 (a : Aspirante) : Bool :=
@@ -413,6 +413,14 @@ theorem hijo_y_hija_en_igualdad_de_condiciones :
     sinDerechoALaIndemnizacion (descendienteDeVeinte true) = true ∧
       sinDerechoALaIndemnizacion (descendienteDeVeinte false) = false := by
   decide
+
+/-- La hermana casada que vivió a cargo del trabajador el último año conserva el derecho; la que
+no, lo pierde. -/
+example :
+    sinDerechoALaIndemnizacion { descendienteDeVeinte false with
+      vinculo := .hermano, casado := true, diasACargoDelTrabajadorEnElAnioPrevio := 365 } = false ∧
+    sinDerechoALaIndemnizacion { descendienteDeVeinte false with
+      vinculo := .hermano, casado := true } = true := by decide
 
 /-- Un varón mayor de sesenta años y sin bienes sí conserva el derecho. -/
 example : sinDerechoALaIndemnizacion

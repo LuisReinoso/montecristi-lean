@@ -18,8 +18,8 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 7.894 citas: 509 de la Constitución, 793 del Código
-del Trabajo y 6.592 de las otras 16 leyes (el detalle por ley está en la
+El informe contiene 7.891 citas: 509 de la Constitución, 793 del Código
+del Trabajo y 6.589 de las otras 16 leyes (el detalle por ley está en la
 cobertura del README). Los controles de cobertura de las 18 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
@@ -43,7 +43,7 @@ apoyan en una transcripción revisada contra la imagen, no en un consolidado (ve
 
 El 24 de diciembre de 2026 se volvieron a bajar los consolidados de las 17 normas y se
 compararon todas las citas; el 25, tras la revisión del código, se repitió la comparación:
-7.894 de 7.894 en el texto vigente y en su artículo. La columna
+7.891 de 7.891 en el texto vigente y en su artículo. La columna
 `en_original` del Código del Trabajo, el COIP y el COGEP viene de la corrida anterior, porque
 su texto original no estaba en ese entorno.
 
@@ -64,11 +64,12 @@ impuesto a las botellas plásticas, que el proyecto formalizaba con la regla ven
 El 24 y el 25 de diciembre de 2026, 20 agentes leyeron los módulos, los scripts y la página contra
 los textos legales, y otros 5 intentaron refutar cada hallazgo. De 228 hallazgos quedaron 221
 confirmados, 6 dudosos y uno refutado. Los 221 están corregidos. Donde la corrección dependía de una
-lectura del texto, la lectura quedó anotada como abierta en `docs/interpretaciones.md`. Los dudosos
-no cambiaron el código y también quedaron abiertos: CRE 114 (I-267, reelección tras las elecciones de
-los Arts. 130 y 148), CT 378 (I-268, numeral 5), COIP 685 y 720 (I-544, Fuerzas Armadas en las
-cárceles), COOTAD 526.1 (I-741, actualización que baja el valor), COOTAD 16 y 78 (I-742, silencio en
-la segunda revisión) y LODC 85 (I-1317, peritaje en el exterior).
+lectura del texto, la lectura quedó anotada en `docs/interpretaciones.md`. Los seis
+dudosos y otras doce lecturas se decidieron el 25 de diciembre a pedido del titular. Siete decisiones
+cambiaron el código: la reelección (I-267), las hermanas casadas (I-268), la compra de renuncia
+obligatoria (I-917), la reincidencia en faltas leves (I-916), los tres meses de aportes para la atención
+médica (I-826), la hipoteca frente a una entidad suspendida (I-1461) y el Art. 526.1 del COOTAD, que
+salió del modelo porque está derogado (I-741).
 
 ## Citas y reformas
 

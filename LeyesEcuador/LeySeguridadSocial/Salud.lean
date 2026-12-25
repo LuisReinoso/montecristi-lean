@@ -55,10 +55,10 @@ inductive PrestacionDeSalud where
 contingencia de enfermedad"; "Doce (12) imposiciones mensuales ininterrumpidas,
 anteriores al parto, para contingencia de maternidad"; y "Seis (6)
 imposiciones mensuales ininterrumpidas, para el subsidio monetario de
-enfermedad". Aplica el Art. 107; la Disposición General Tercera habla de tres
-meses para los beneficios de salud (I-826). -/
+enfermedad". Para la atención médica por enfermedad rigen los tres meses de la Disposición
+General Tercera (R.O.-S. 323, 18-XI-2010), que es posterior y que el IESS aplica (I-826). -/
 def imposicionesRequeridas : PrestacionDeSalud → Nat
-  | .asistenciaPorEnfermedad => 6
+  | .asistenciaPorEnfermedad => 3
   | .asistenciaPorMaternidad => 12
   | .subsidioPorEnfermedad => 6
 
@@ -75,14 +75,20 @@ def derechoAPrestacionDeSalud (p : PrestacionDeSalud) (imposicionesIninterrumpid
     (p == .asistenciaPorEnfermedad && accidenteOEmergencia && mesesDesdeElCese == 0) ||
     (imposicionesRequeridas p ≤ imposicionesIninterrumpidas && mesesDesdeElCese ≤ 2)
 
-/-- La maternidad pide el doble de espera que la enfermedad. -/
-theorem maternidad_doble_espera :
-    imposicionesRequeridas .asistenciaPorMaternidad =
-      2 * imposicionesRequeridas .asistenciaPorEnfermedad := rfl
+/-- El subsidio pide el doble de espera que la atención médica, y la maternidad, el doble que el
+subsidio. -/
+theorem esperas_se_duplican :
+    imposicionesRequeridas .subsidioPorEnfermedad =
+        2 * imposicionesRequeridas .asistenciaPorEnfermedad ∧
+      imposicionesRequeridas .asistenciaPorMaternidad =
+        2 * imposicionesRequeridas .subsidioPorEnfermedad := ⟨rfl, rfl⟩
 
-/-- Con seis imposiciones hay asistencia por enfermedad pero no por
-maternidad. -/
-example : derechoAPrestacionDeSalud .asistenciaPorEnfermedad 6 0 false false = true := by decide
+/-- Con tres imposiciones hay atención médica por enfermedad, pero no subsidio. -/
+example : derechoAPrestacionDeSalud .asistenciaPorEnfermedad 3 0 false false = true ∧
+    derechoAPrestacionDeSalud .asistenciaPorEnfermedad 2 0 false false = false ∧
+    derechoAPrestacionDeSalud .subsidioPorEnfermedad 3 0 false false = false := by decide
+
+/-- Con seis imposiciones todavía no hay asistencia por maternidad. -/
 example : derechoAPrestacionDeSalud .asistenciaPorMaternidad 6 0 false false = false := by decide
 
 /-- Recién afiliado, solo un accidente o una emergencia da derecho a atención. -/

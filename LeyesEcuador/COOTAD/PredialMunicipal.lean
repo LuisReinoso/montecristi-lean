@@ -303,21 +303,4 @@ example : multaCatastralValida true (usd 60) (usd 480) = true := by decide
 mes". -/
 def informacionCatastralATiempo (diaDelMes : Nat) : Bool := 1 ≤ diaDelMes && diaDelMes ≤ 10
 
-/-- Art. 526.1: deben actualizar los avalúos "a un valor comprendido entre el
-setenta por ciento (70%) y el cien por ciento (100%) del valor del avalúo
-comercial solicitado por la institución financiera", "siempre y cuando dicho
-valor sea mayor al avalúo registrado en su catastro." Si el avalúo actualizado
-es válido. "Dicho valor" se lee como el avalúo comercial (I-741). -/
-def avaluoActualizadoValido (avaluoCatastral valorDeReferencia nuevoAvaluo : Nat) : Bool :=
-  if avaluoCatastral < valorDeReferencia then
-    valorDeReferencia * 70 ≤ nuevoAvaluo * 100 && nuevoAvaluo ≤ valorDeReferencia
-  else nuevoAvaluo == avaluoCatastral
-
-/-- Art. 526.1: "El plazo para la notificación y entrega del certificado de
-actualización del avalúo catastral no podrá ser mayor a cinco (5) días hábiles
-a partir de la fecha de presentación de la solicitud." Pasado el plazo, el
-registrador inscribe sin el certificado. -/
-def registradorPuedeInscribirSinCertificado (diasHabilesDesdeLaSolicitud : Nat) : Bool :=
-  5 < diasHabilesDesdeLaSolicitud
-
 end LeyesEcuador.COOTAD
