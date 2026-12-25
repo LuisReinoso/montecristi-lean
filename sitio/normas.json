@@ -452,6 +452,21 @@
     "referencias": []
   },
   {
+    "clave": "cofj",
+    "nombre": "Código Orgánico de la Función Judicial",
+    "corto": "Función Judicial",
+    "detalle": "Suplemento del Registro Oficial 544, 9 de marzo de 2009; última reforma del 11 de noviembre de 2026",
+    "carpeta": "CodigoFuncionJudicial",
+    "norma_citas": "cofj",
+    "prefijos": [
+      "COFJ"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-cofj.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

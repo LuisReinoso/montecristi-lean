@@ -1,0 +1,371 @@
+articulo,estado,archivo,nota
+1,sin_regla,,Definición: la potestad emana del pueblo
+2,sin_regla,,Ámbito del Código
+3,sin_regla,,Políticas de justicia
+4,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+5,sin_regla,,Principio: aplicación directa de la Constitución
+6,sin_regla,,Principio: interpretación integral de la Constitución
+7,sin_regla,,Principio: jurisdicción y competencia nacen de la ley
+8,sin_regla,,Principio de independencia
+9,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+10,sin_regla,,Principios de unidad jurisdiccional y gradualidad
+11,sin_regla,,Principio de especialidad
+12,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+13,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+14,sin_regla,,Autonomía económica y presupuesto; sin cifra
+15,sin_regla,,Principio de responsabilidad; las reglas están en los Arts. 32 a 34
+16,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+17,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+18,sin_regla,,Principio: el sistema procesal es un medio
+19,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+20,sin_regla,,Principio de celeridad
+21,sin_regla,,Principio de probidad
+22,sin_regla,,Principio de acceso a la justicia
+23,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+23.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,"Agregado por el Art. 60 de la ley del R.O.-7S. 382, 2-X-2026; no está en la copia consolidada"
+24,sin_regla,,Principio de interculturalidad
+25,sin_regla,,Principio de seguridad jurídica
+26,sin_regla,,Principio de buena fe procesal; remite a la ley la sanción
+27,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+28,sin_regla,,Obligación de administrar justicia; sin condición que calcular
+29,sin_regla,,Regla de interpretación procesal
+30,sin_regla,,Deber de colaboración con la justicia
+31,sin_regla,,Los actos administrativos se impugnan ante los jueces
+32,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+33,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,Condicionado por la sentencia 10-09-IN/22
+34,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjPrincipios.lean,
+35,sin_regla,,Fundamento de las carreras
+36,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+36.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+37,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+38,sin_regla,,Quiénes integran la Función Judicial
+39,sin_regla,,Remite a la Constitución
+40,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+41,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+42,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+43,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+44,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+45,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+46,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+47,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+48,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+49,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+50,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+51,sin_regla,,Resolución que inicia el concurso
+52,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+53,sin_regla,,Nulidad del concurso; depende de una anomalía importante
+54,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+55,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+56,sin_regla,,Perfiles de fiscales y defensores
+57,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+58,sin_regla,,Publicación de la convocatoria
+59,sin_regla,,Contenido de la convocatoria
+60,sin_regla,,Trámite de calificación de postulantes
+61,sin_regla,,Clases de pruebas
+62,sin_regla,,Qué evalúan las pruebas teóricas
+63,sin_regla,,Qué evalúan las pruebas prácticas
+64,sin_regla,,Qué evalúan las pruebas psicológicas
+65,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+66,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+67,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+68,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+69,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+70,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+71,sin_regla,,Diploma del curso
+72,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+73,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+74,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+75,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConcursos.lean,
+76,derogado,,
+77,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+78,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+79,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+80,sin_regla,,Finalidad de la Escuela
+81,sin_regla,,Sede de la Escuela
+82,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+83,sin_regla,,Atribuciones del Consejo Directivo
+84,sin_regla,,Atribuciones de la dirección de la Escuela
+85,sin_regla,,Formación en Fiscalía y Defensoría
+85.1,sin_regla,,Los cursos se valoran; sin puntaje
+85.2,sin_regla,,Organización de los cursos
+86,sin_regla,,Formación continua
+87,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+88,sin_regla,,Evaluación periódica; el plazo está en los Arts. 87 y 89.1
+89,sin_regla,,Normas técnicas de evaluación
+89.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+90,sin_regla,,Estabilidad; ver Art. 136
+90.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,"Inciso agregado por el Art. 31 de la ley del R.O.-8S. 407, 11-XI-2026"
+91,sin_regla,,"Criterios de remuneración, sin cifra"
+92,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+93,sin_regla,,Horas suplementarias; remite a los recargos de ley
+94,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+95,sin_regla,,Estímulos que fija el Director General
+96,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjLicencias.lean,
+97,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjLicencias.lean,
+98,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjLicencias.lean,
+99,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjLicencias.lean,
+100,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjLicencias.lean,
+101,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+102,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+103,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCarrera.lean,
+104,sin_regla,,Responsabilidad administrativa independiente de la civil y la penal
+105,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+106,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+107,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,"Numeral 15 de la ley del R.O.-8S. 347, 14-VIII-2026"
+108,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,Numeral 11 repuesto tras la sentencia 52-25-IN/25 (I-2540)
+109,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,Numeral 7 condicionado por la sentencia 3-19-CN/20 (I-2540)
+109.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+109.2,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+109.3,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+109.4,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+110,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+111,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+112,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+112.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+113,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+114,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+114.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+115,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+116,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+117,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+118,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+119,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjDisciplina.lean,
+120,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+121,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+122,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+123,sin_regla,,Independencia externa e interna
+124,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+125,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjErrorInexcusable.lean,
+126,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+127,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+128,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjInhabilidades.lean,
+129,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+130,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+131,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+132,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+133,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+134,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+135,sin_regla,,Exención de cargos públicos
+136,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+137,sin_regla,,Convocatoria a concurso por vacante
+138,sin_regla,,Fórmula de las sentencias
+139,sin_regla,,Impulso del proceso
+140,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+141,sin_regla,,Todo tribunal tiene ponente
+142,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+142.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+143,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+144,sin_regla,,Cumplimiento de exhortos
+145,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+146,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+147,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+147.1,sin_regla,,Sistema de coordinación de audiencias
+148,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+149,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjFacultades.lean,
+150,sin_regla,,Definición de jurisdicción
+151,sin_regla,,Ámbito de la jurisdicción
+152,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+153,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+154,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+155,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,Distrito y provincia con la misma extensión (I-2524)
+156,sin_regla,,Definición de competencia
+157,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+158,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+159,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+160,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+160.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+161,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+162,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+163,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+164,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+165,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+166,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+167,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+168,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+169,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+170,sin_regla,,Lista de órganos jurisdiccionales
+171,sin_regla,,Unidad judicial con varios jueces
+172,sin_regla,,Sede de la Corte Nacional
+173,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,Igual al Art. 182 de la Constitución
+173.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,Sin prórroga del cargo (I-2526)
+173.2,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+174,sin_regla,,Reemplazo por conjuez con sorteo
+175,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,Igual al Art. 183 de la Constitución
+176,sin_regla,,"Concursos con anticipación, sin plazo"
+177,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+178,sin_regla,,Estructura de la Corte Nacional
+179,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+180,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+181,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+182,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+183,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+184,sin_regla,,Competencia general de las salas; ver Arts. 185 a 191
+185,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+186,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+187,derogado,,
+188,derogado,,
+189,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+190,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+191,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+192,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+193,sin_regla,,Fuero por delitos en el extranjero; remite al Art. 192
+194,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+195,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+196,sin_regla,,Sorteos públicos
+197,sin_regla,,Publicación de los fallos
+198,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+199,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+200,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+201,sin_regla,,Funciones de los conjueces
+202,sin_regla,,Funciones del presidente de sala; la triple reiteración está en el Art. 182
+203,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+204,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteNacional.lean,
+205,sin_regla,,Remite a las reglas de la Corte Nacional
+206,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+207,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,Sin la frase que anuló la sentencia 10-09-IN/22 (I-2538)
+208,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+209,sin_regla,,El Consejo distribuye la competencia de las salas
+210,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+211,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+212,sin_regla,,Atribuciones del presidente de corte provincial
+213,sin_regla,,El Consejo fija el número de jueces
+214,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+215,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+216,sin_regla,,Tribunales contencioso administrativos; sede que fija el Consejo
+217,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+218,sin_regla,,Tribunales contencioso tributarios; sede que fija el Consejo
+219,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+220,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+221,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+222,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+223,sin_regla,,Reemplazo por sorteo en el tribunal penal
+224,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+225,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+226,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+227,derogado,,
+228,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+229,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+230,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+230.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,Condicionado por la sentencia 9-22-IN/22; sin el conflicto armado interno (sentencia 51-25-IN/25)
+230.2,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+230.3,sin_regla,,Sala especializada que conoce las apelaciones del Art. 230.1
+231,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+232,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+233,sin_regla,,Judicatura de familia en cada cantón
+234,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+235,sin_regla,,Oficina técnica
+236,sin_regla,,Instalaciones
+237,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+238,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+239,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+240,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+241,sin_regla,,Especialización de juzgados civiles
+242,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean,
+243,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+244,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+245,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+246,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjMaterias.lean,
+247,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+248,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+249,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+250,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+251,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean,
+252,derogado,,
+253,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjCompetencia.lean LeyesEcuador/CodigoFuncionJudicial/CofjCorteProvincialYPaz.lean LeyesEcuador/CodigoFuncionJudicial/CofjJusticiaIndigena.lean,
+254,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+255,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+256,sin_regla,,Sede del Consejo
+257,derogado,,
+258,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+259,sin_regla,,La Asamblea puede fiscalizar a los vocales
+260,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+261,sin_regla,,Estructura del Consejo
+262,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+263,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+264,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+265,derogado,,
+266,derogado,,
+267,derogado,,
+268,derogado,,
+269,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,Numeral 5 condicionado por la sentencia 10-09-IN/22
+269.1,derogado,,Agregado por la Ley Orgánica de Integridad Pública y derogado por la sentencia 52-25-IN/25
+270,derogado,,
+271,derogado,,
+272,derogado,,
+273,derogado,,
+274,derogado,,
+275,derogado,,
+276,derogado,,
+277,derogado,,
+278,derogado,,
+279,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+280,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjConsejo.lean,
+281,sin_regla,,Naturaleza de la Fiscalía
+282,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+283,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+284,sin_regla,,Atribuciones del Fiscal General
+285,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+286,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+287,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+288,sin_regla,,Atribuciones del Defensor Público General
+288.1,sin_regla,,Quiénes son servidores de la Defensoría
+289,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+290,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+291,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+292,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+293,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+294,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+295,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAutonomos.lean,
+296,sin_regla,,Definición del notariado
+297,sin_regla,,Régimen legal
+298,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+299,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+300,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+301,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+301.1,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+301.2,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+302,sin_regla,,El personal de las notarías se rige por el Código del Trabajo; ver Art. 44
+303,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+304,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,Dos lecturas de los tramos (I-2533) y tabla del Consejo de 2026 (I-2539)
+305,sin_regla,,Tarifas gratuitas cuando la ley lo diga
+306,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+307,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjNotarias.lean,
+308,sin_regla,,Nombramiento de auxiliares
+309,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+310,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+311,sin_regla,,Intervención del depositario
+312,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+313,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+314,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+315,sin_regla,,Empleados del depositario; Código del Trabajo
+316,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+317,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+318,sin_regla,,Modelo de justicia abierta
+319,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAuxiliares.lean,
+320,sin_regla,,Participación ciudadana
+321,sin_regla,,Colaboración de organizaciones sociales
+322,derogado,,Derogado; sin encabezado en la copia
+323,sin_regla,,La abogacía como función social
+324,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,Condicionado por la sentencia 78-22-IN/26
+325,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+326,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+327,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+328,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+329,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,Numeral 2 reformado el 11-XI-2026 y numeral 3 modulado por la sentencia 78-23-IN/26
+330,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+331,sin_regla,,Derechos del abogado
+332,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,Condicionado por la sentencia 78-22-IN/26
+333,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+334,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+335,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+336,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,Condicionado por la sentencia 10-09-IN/22
+337,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+338,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+339,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+340,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+341,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+342,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjAbogacia.lean,
+343,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjJusticiaIndigena.lean,
+344,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjJusticiaIndigena.lean,
+345,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjJusticiaIndigena.lean,
+346,formalizado,LeyesEcuador/CodigoFuncionJudicial/CofjJusticiaIndigena.lean,

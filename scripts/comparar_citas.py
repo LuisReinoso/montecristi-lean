@@ -91,6 +91,7 @@ norms = {
     "cona": ("Ninez", "cona-edicioneslegales-2026.pdf"),
     "coa": ("COA", "coa-edicioneslegales-2026.pdf"),
     "lofl": ("FuncionLegislativa", "lofl-edicioneslegales-2026.pdf"),
+    "cofj": ("CodigoFuncionJudicial", "cofj-edicioneslegales-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -213,6 +214,10 @@ for norm, file_name in current_files.items():
             lambda m: f"Art. {m[1]}-{m[2].upper()}.-",
             current,
         )
+    # La copia del COFJ escribe "Art. 114. 1.- " y "Art.- 224.- ".
+    if norm == "cofj":
+        current = current.replace("Art. 114. 1.-", "Art. 114.1.-")
+        current = current.replace("Art.- 224.-", "Art. 224.-")
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )

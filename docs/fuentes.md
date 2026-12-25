@@ -1439,6 +1439,60 @@ tramitan unificados en comisión, según notas de la Asamblea Nacional
 (<https://www.asambleanacional.gob.ec/es/node/112747>,
 <https://www.asambleanacional.gob.ec/es/node/118320>). No se encontró ninguno publicado como ley.
 
+## Código Orgánico de la Función Judicial
+
+R.O.-S. 544, 9-III-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por el Consejo de la Judicatura | R.O. E.C. 189, 26-III-2026 | <https://www.funcionjudicial.gob.ec/resources/pdf/codigoorganicodelafuncionjudicial.pdf> |
+
+Solo se leyó una copia consolidada. Tres leyes de 2026 reformaron el Código después de esa fecha. Se publicaron
+como imagen, se leyeron con OCR y se cotejaron con la página. Sus textos están en `data/reformas/cofj.txt`:
+
+- **R.O.-8S. 347, 14-VIII-2026** (agilización de la adopción, Art. 2). Agregó el numeral 15 del Art. 107.
+- **R.O.-7S. 382, 2-X-2026** (reclutamiento de niñas, niños y adolescentes, Art. 60). Agregó el Art. 23.1.
+- **R.O.-8S. 407, 11-XI-2026** (Ley Antimafias, Arts. 31 y 32). Agregó un inciso al Art. 90.1 y sustituyó el numeral 2 del
+  Art. 329.
+
+Reformas que más cambian los artículos formalizados:
+
+- **R.O.-2S. 490, 13-VII-2011.** Cambió la integración y las atribuciones del Consejo de la Judicatura.
+- **R.O.-S. 180, 10-II-2014 (COIP) y R.O.-S. 506, 22-V-2015 (COGEP).** Cambiaron la competencia penal, los conjueces y las
+  notarías.
+- **R.O.-S. 345, 8-XII-2020.** Sustituyó las infracciones de los Arts. 107 y 108, agregó los Arts. 109.1 a 109.4 sobre error
+  inexcusable, los Arts. 173.1 y 173.2, y los jueces especializados de los Arts. 230.1 a 230.3.
+- **R.O.-S. 279, 29-III-2023.** Reformó el tribunal penal (Arts. 222 y 223) y agregó el Art. 109, numeral 19.
+
+Sentencias de la Corte Constitucional. De todas se leyó la decisión:
+
+- [3-19-CN/20](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOiczOGJiNmFhZC1lNmNmLTRmMDItOTQyZi1kMjc1YzMwM2U1NTUucGRmJ30=).
+  Condicionó el Art. 109, numeral 7: no hay sumario sin una declaración judicial previa y motivada.
+- [35-12-IN/20](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxYjllNWIzZi1kZmVlLTRjYjktOWY5MS1kODQ3ZDMyYjdkZTgucGRmJ30=).
+  Cambió una frase del primer inciso del Art. 304 y dejó en pie los tramos de la participación del Estado.
+- [10-09-IN y acumulados/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkY2M0OTIwNy1iODlkLTQ4OWYtOThjZC0yZjMxMDUxN2I5MjAucGRmJ30=).
+  Condicionó los Arts. 33, 269 numeral 5 y 336, y quitó del Art. 207.3 la categoría que se pedía a los jueces de carrera
+  (I-2535 e I-2538).
+- [9-22-IN/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidmYzlhYzUyNS1mODZmLTRkOTItODAzOS01MTYxYTJiNDg5ODAucGRmJ30=).
+  Condicionó el Art. 230.1 a los delitos del párrafo 97 de la sentencia y a los parámetros del Art. 369 del COIP.
+- 51-25-IN/25 y 52-25-IN/25 (R.O. E.C. 96, 3-X-2025). Anularon la Ley de Solidaridad Nacional, con efecto retroactivo, y la Ley de Integridad
+  Pública, que habían cambiado los Arts. 108, 109 y 230.1 y agregado el Art. 269.1 (I-2540).
+- [78-23-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxMjI0YmY4ZC05MDM3LTQ0ZmYtOWQ4YS0zZGNlZjM5YzhmMjYucGRmJ30=).
+  Exceptuó del Art. 329, numeral 3, a los abogados en interdicción por insolvencia fortuita.
+- [78-22-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicyOWRhZGQ2OS0xMWY0LTQyNmMtYWJkZi1hYzgyMWQ2Y2EzMTkucGRmJ30=)
+  (R.O. E.C. 296, 27-VIII-2026). Condicionó los Arts. 324 y 332: vale el título extranjero inscrito como tercer nivel en Derecho.
+
+Resolución [056-2026](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzM3MzYyNTctMDNjNi00MDAxLWFkNTMtOTk0OWE4Y2MzYzA2LnBkZiJ9)
+del Consejo de la Judicatura (R.O.-5S. 268, 20-IV-2026). Fija la tabla de la participación del Estado en los ingresos notariales, que el
+Art. 304 deja en manos del Consejo. Reemplazó a la de la
+[Resolución 005-2023](https://www.funcionjudicial.gob.ec/resources/pdf/resoluciones/2023/005-2023.pdf) (I-2539). No se cita entre comillas.
+
+Notas sobre la copia:
+
+- El Art. 322 no tiene encabezado. Según una nota de la copia, el Código Orgánico Administrativo (R.O.-2S. 31, 7-VII-2017)
+  derogó tácitamente los Arts. 318 a 322; la reforma de 2020 volvió a escribir los Arts. 318 a 321.
+- El título del Art. 230.1 conserva la mención al conflicto armado interno, que ya no está en el texto.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

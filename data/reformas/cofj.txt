@@ -1,0 +1,36 @@
+# Reformas de 2026 al Código Orgánico de la Función Judicial
+# El consolidado de Ediciones Legales llega al R.O. E.C. 189, 26-III-2026. Después reforman el
+# Código la Ley Orgánica Reformatoria para la Agilización de la Adopción (R.O.-8S. 347,
+# 14-VIII-2026, Art. 2), la ley contra el reclutamiento de niñas, niños y adolescentes
+# (R.O.-7S. 382, 2-X-2026, Art. 60) y la Ley Antimafias (R.O.-8S. 407, 11-XI-2026, Arts. 31 y 32).
+# Las tres ediciones se publicaron como imagen: transcripción con OCR (Tesseract) revisada contra
+# las páginas. Las páginas son las del PDF. Formato en scripts/articulos_citas.py (read_reforms).
+
+== 23.1 | agrega | R.O.-7S. 382, 2-X-2026, pp. 49 y 50
+Principio del interés superior del niño en el ámbito judicial. - En todas las actuaciones de la
+administración de justicia que involucren a niñas, niños y adolescentes se garantizará la aplicación
+obligatoria del principio del interés superior del niño, con enfoque interseccional y atención a las
+situaciones de vulnerabilidad. Para el efecto, las y los operadores de justicia actuarán de manera
+especializada y adoptarán las medidas necesarias para garantizar la protección integral de sus
+derechos, de conformidad con la Constitución y la ley.
+
+== 90.1 | reforma | R.O.-8S. 407, 11-XI-2026, pp. 29 y 30
+Cuando, de acuerdo con el perfil de riesgo, se determine que la amenaza contra una jueza o un juez
+está relacionada con el conocimiento de causas vinculadas con delincuencia organizada, se dispondrá,
+mediante decisión motivada y por el tiempo necesario, medidas de protección que restrinjan el acceso
+público a sus datos personales de localización y contacto, así como a los datos biométricos cuya
+divulgación pueda comprometer su seguridad. Estas medidas podrán comprender los datos de localización
+y contacto de sus familiares cuando la evaluación del perfil de riesgo lo determine. Estas medidas no
+impedirán que las partes procesales conozcan la identidad, cargo y competencia de la jueza o del
+juez.
+
+== 107 | reforma | R.O.-8S. 347, 14-VIII-2026, p. 9
+15. Incumplir injustificadamente los plazos o términos establecidos en la ley para la tramitación de
+los procesos de medidas judiciales de protección, privación de patria potestad, declaratoria de
+adoptabilidad y juicio de adopción, en los que están involucrados los derechos de las niñas, niños y
+adolescentes.
+
+== 329 | reforma | R.O.-8S. 407, 11-XI-2026, p. 30
+- quita: Los que han sido inhabilitados para ejercer la abogacía por sentencia judicial | por el tiempo de la condena
+2. Quienes hayan sido inhabilitados para ejercer la abogacía mediante sentencia ejecutoriada, durante
+el periodo de inhabilitación dispuesto en ella.
