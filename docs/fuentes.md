@@ -237,9 +237,17 @@ Ley 2001-55, R.O.-S. 465, 30-XI-2001.
 |-------------------|----------------|--------|
 | Lexis, publicado por el IESS | 26-VI-2025 | <https://www.iess.gob.ec/documents/10162/34738848/12.+Ley+de+Seguridad+Social> |
 
-Se bajó el 12 de diciembre de 2026 (PDF generado el 5-VIII-2025). Solo se leyó esta copia. No
-se pudo descartar una reforma posterior: la Ley de Fortalecimiento y Sostenibilidad Crediticia
-(octubre de 2025) habría reformado artículos de esta ley.
+Se bajó el 12 de diciembre de 2026 (PDF generado el 5-VIII-2025).
+
+La Ley de Fortalecimiento y Sostenibilidad Crediticia
+([R.O.-5S. 136, 1-X-2025](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiODAwYzEzYTktNmU1My00MDA2LTg2YzctYjk4NzQ1MWRlYzlkLnBkZiJ9),
+disposición reformatoria segunda) reformó los Arts. 27, 28, 28.1, 32, 37, 45, 113, 142, 163 y 169.
+El director general y los provinciales ya no tienen período fijo. La edición está en imagen; se
+transcribió en `data/reformas/ley-seguridad-social.txt`, salvo el inciso del Art. 28.1. Hay
+demandas contra esa ley en la Corte Constitucional; no se encontró sentencia hasta el 25-XII-2026.
+
+El Art. 109 lo derogó la ley del R.O.-3S. 68 (26-VI-2025), que la Corte declaró inconstitucional
+(52-25-IN/25), y otra vez la reforma a la ley de contratación pública (R.O.-4S. 140, 7-X-2025).
 
 Notas sobre el texto:
 
@@ -265,6 +273,20 @@ R.O.-S. 180, 10-II-2014. El texto base está en `data/raw/registro-oficial/coip.
 |-------------------|----------------|--------|
 | Ediciones Legales, publicado por la Defensoría Pública | 2-X-2026 (R.O.-7S. 382) | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3817/19/C%c3%b3digo%20Org%c3%a1nico%20Integral%20Penal%2c%20COIP......pdf> |
 | Lexis, publicado por la Presidencia de la República | 26-II-2024 | <https://www.presidencia.gob.ec/wp-content/uploads/2024/04/CODIGO_ORGANICO_INTEGRAL_PENAL_COIP.pdf> |
+
+La copia de Ediciones Legales es anterior a dos leyes de noviembre de 2026:
+
+| Ley | Registro Oficial | Qué cambia |
+|-----|------------------|------------|
+| Trata de personas | [R.O.-6S. 405, 9-XI-2026](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMWJjMzM4ZDAtOGNlZC00NmUxLWI1ZmYtNzEyYmE4ZTExNzFmLnBkZiJ9) | Arts. 91, 92 y un 163.2 nuevo |
+| Ley Antimafias | [R.O.-8S. 407, 11-XI-2026](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDhmODk3ZDktMTRhNC00YTM1LWEyN2EtZGMxOWI2ZjU1Y2UyLnBkZiJ9) | Arts. 20, 47, 55, 59, 65, 69, 262, 264 a 267, 369, 417, 444, 459, 523, 534, 536, 557 y 630; 17 artículos nuevos y un 267.1 con otro contenido |
+
+Las dos rigen desde su publicación. Su texto está en `data/reformas/coip.txt`; el del R.O.-8S. 407 se
+publicó como imagen y se transcribió. No se encontró otra copia con la que compararlo. Las dos agregan
+un Art. 163.2 distinto (matrimonio forzoso y desplazamiento forzado) y no se encontró una fe de
+erratas: el ledger les da una sola fila. Las penas nuevas rigen para hechos posteriores; para los
+anteriores, el modelo ya no da la pena que regía. El 17 de diciembre de 2026 la prensa informó que la
+Asamblea aprobó otra reforma al COIP; hasta el 24 no estaba en el Registro Oficial.
 
 Las citas se comparan con la copia de Ediciones Legales, la más reciente que se encontró en un
 sitio del Estado. La copia de Lexis del SERCOP (2026) no respondió desde este entorno. La de la
@@ -349,6 +371,9 @@ Notas sobre el texto:
   dentro del Art. 476. El ledger les da una fila propia.
 - **Art. 192.** El inciso primero (21 % de ingresos permanentes y 10 % de no permanentes) es el que
   sustituyó la ley del R.O.-6S. 229 (23-II-2026).
+- **Transitorias de la ley del R.O.-6S. 229.** La primera aplica la regla del Art. 198.1 por etapas:
+  65 % en 2026, 68 % en 2027 y 70 % desde 2028. La tercera hace que los GAD obligados empiecen 2027
+  con el presupuesto codificado de 2026. Lexis las trae al final del COOTAD.
 ## Ley Orgánica del Servicio Público (LOSEP)
 
 R.O.-2S. 294, 6-X-2010.
@@ -427,6 +452,12 @@ Notas sobre el texto:
 - La Resolución 10 de la Corte Constitucional (R.O.-S. 529, 13-III-2025) ordena usar "persona con
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
+
+La Ley Reformatoria a la Codificación de la Ley de Inquilinato (R.O.-7S. 433, 21-XII-2026), publicada
+como imagen y leída con OCR, no reforma el Código Civil. Se aplica en los perímetros urbanos y deja al
+Código Civil como ley supletoria (Art. 2). Fija un desahucio de noventa días y una duración mínima de
+dos años con excepciones (Arts. 28 y 33), distintos de los plazos de los Arts. 1892, 1897 y 1917. La
+Ley de Inquilinato no se formaliza.
 
 ## Ley Orgánica de Defensa del Consumidor
 
@@ -558,7 +589,10 @@ reforma del 11-II-2026 y del 30-VII-2026
 (<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-DE-COMPANIAS.pdf>),
 pero el servidor cortó la conexión y no se pudieron bajar. La reforma del 11-II-2026 (Ley Orgánica
 del Deporte, R.O.-6S. 223) agrega al Art. 143 la sociedad anónima deportiva, según la copia de
-Ediciones Legales. No se pudo comprobar qué cambió la reforma del 30-VII-2026.
+Ediciones Legales. El 30-VII-2026 (R.O. E.C. 280) se publicó la sentencia 89-22-IN/26, que condiciona
+el Art. 317: cuando el Estado toma las acciones de una compañía de economía mixta con plazo vencido,
+los accionistas privados conservan el derecho de separación y el pago de sus acciones. Es la única
+novedad de esa fecha que se encontró. El Art. 317 no se formaliza.
 
 Notas sobre el texto:
 
@@ -611,6 +645,9 @@ Notas:
   texto nuevo está transcrito en `data/reformas/cogep.txt` y se cita en
   `COGEPAccionesTributarias.lean` y `COGEPCitacionPruebaYEjecucion.lean`. No se encontró otra copia
   con la que compararlo.
+- **Art. 363, numeral 5.** La Corte Constitucional lo condicionó en la
+  [sentencia 6-22-IN/25](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoidHJhbWl0ZSIsInV1aWQiOiJjMjc2ZmIzMi0wYTlkLTQxOWItODY1OC03NTIwMjI1ZWZiZDcucGRmIn0=)
+  (R.O.-S. 47, 7-VII-2025): el laudo arbitral extranjero se ejecuta sin homologación.
 - No se pudo descartar otra reforma entre septiembre y diciembre de 2026.
 - El COGEP no fija un plazo de prescripción para la ejecución de la sentencia. Solo regula el
   efecto de la citación sobre la prescripción (Arts. 64 y 358).
@@ -702,6 +739,17 @@ Difirió el efecto al 31-XII-2023, lo amplió al 31-XII-2024 y negó otra amplia
   Corte no dijo si el anterior vuelve a regir. Pasa lo mismo con el Art. 71, que esa ley eliminó, y
   con el innumerado sobre las formas de imposición del ICE, que agregó tras el 75. Ningún módulo los usa.
 
+### IVA de 8 % para turismo: volvió el tope de 12 días
+
+La Ley de Áreas Protegidas (R.O.-4S. 80, 14-VII-2025) quitó del innumerado tras el Art. 65 el tope de
+12 días al año. La Corte Constitucional declaró inconstitucional esa reforma en la
+[sentencia 94-25-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOiczNDA0NjlmOS0wNjMwLTRlNzctODA0MC00ZTBmMzQwM2YzODYucGRmJ30=)
+(26-XI-2026), con efectos a futuro, y dijo que vuelve el texto anterior (párr. 87). Ese texto se leyó
+en dos copias de Lexis anteriores a la reforma
+([marzo de 2024](https://gadbulan.gob.ec/azuay/wp-content/uploads/2024/06/Ley-de-Regimen-Tributario-Interno-LRTI-mar-2024.pdf)
+y [junio de 2024](https://kva.com.ec/wp-content/uploads/2024/09/LRTI-14-06-2024.pdf)), que coinciden.
+No se encontró la edición del Registro Oficial que publica la sentencia.
+
 ## Impuesto Redimible a las Botellas Plásticas (Decreto-Ley 877)
 
 | Texto | Publicación | Enlace |
@@ -739,7 +787,13 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   10-XII-2024), declarado inconstitucional con efecto retroactivo (R.O. Edición Constitucional 8,
   27-III-2025). Lexis los deja sin texto; el ledger los marca derogados.
 - En diciembre de 2026 la Asamblea tramitaba otro proyecto de reforma del código (informe para
-  primer debate de junio de 2026). No se encontró una reforma publicada después del 13-X-2025.
+  primer debate de junio de 2026). Según la prensa la aprobó el 21-XII-2026; al 24 de diciembre no
+  estaba en el Registro Oficial.
+- La Ley Orgánica de Educación Financiera (R.O.-4S. 298, 4-VI-2026) reformó el Art. 18, numeral 4, y
+  agregó el Art. 152.3. Ninguno trae una regla que se calcule. El texto está en
+  `data/reformas/comf.txt`.
+- Los porcentajes de la regla de respaldo (Art. 33) se exigen desde 2040, según la disposición
+  transitoria quincuagésima tercera del código.
 - En el texto vigente quedan nombres anteriores de la Junta ("Junta de Política y Regulación
   Monetaria", "Junta de Política y Regulación Financiera"). La nota general de Lexis, con base en
   el artículo 1, numeral 49 de la ley del R.O.-6S. 142, manda entenderlos como la Junta de
@@ -759,8 +813,11 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   3-V-2021 (I-1448). El Art. 441.1 habla de las "prohibiciones determinadas en el artículo 412", que
   no las tiene (I-1456).
 - El Art. 419 (ley del R.O.-S. 443, 3-V-2021) deja a los bancos invertir en finanzas tecnológicas y
-  el Art. 439.3 (R.O.-S. 215, 22-XII-2022) les prohíbe tener capital de las compañías que prestan esos
-  servicios (I-1457).
+  el Art. 439.3 (R.O.-S. 215, 22-XII-2022) les prohibía tener capital de las compañías que prestan esos
+  servicios. La sentencia
+  [6-23-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicwNWY0YmIyMS01Njg4LTQ2OWMtYjNjZS1lNWQ4YmU4NDc4NzcucGRmJ30=)
+  (19-XI-2026) expulsó el Art. 439.3 con efectos hacia el futuro. La Corte la notificó el 24-XII-2026;
+  no se encontró su publicación en el Registro Oficial (I-1463).
 
 
 ## Código Orgánico de Planificación y Finanzas Públicas (COPLAFIP)
@@ -810,8 +867,10 @@ de Lexis en un sitio del Estado. La de gob.ec
 (<https://www.gob.ec/regulaciones/ley-organica-personas-discapacidad>) no se pudo bajar. Las dos
 ediciones del Registro Oficial se bajaron del sitio del Registro Oficial para confirmar las citas.
 
-La sentencia 4-23-IN/26 de la Corte Constitucional (27-VIII-2026) trata la constancia de la
-discapacidad en la cédula (Art. 110). No se revisó su texto; el Art. 110 no se formaliza.
+La sentencia 4-23-IN/26 de la Corte Constitucional (R.O. E.C. 341, 23-XI-2026) agrega excepciones a
+los Arts. 110 y 111 sobre la constancia de la discapacidad en la cédula, para quien prefiera
+ocultarla. Difiere sus efectos seis meses desde la publicación: hasta el 23 de mayo de 2027 rige el
+texto original. Ninguno de los dos se formaliza.
 
 En el R.O.-4S. 73, el Art. 82 remite a los bienes "del 1 al 8 del artículo 99" y el Art. 93 al
 "artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 (16-VII-2025,

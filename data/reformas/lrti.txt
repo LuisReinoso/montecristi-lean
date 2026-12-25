@@ -3,7 +3,14 @@
 # 25-II-2022), mantuvo su vigencia hasta el 31-XII-2024 (auto 58-11-IN/23) y negó otra ampliación
 # (auto 58-11-IN/24, 19-XII-2024). El consolidado conserva ese texto con una nota.
 # Aquí solo se quita lo que ninguna ley posterior sustituyó.
+# Además, el innumerado tras el Art. 65: la sentencia 94-25-IN/26 (26-XI-2026) quitó la reforma de la
+# Ley de Áreas Protegidas (R.O.-4S. 80, 14-VII-2025) y volvió el texto del R.O.-S. 525, 25-III-2024.
 # Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== innumerado-tras-65-1 | reforma | sentencia 94-25-IN/26; texto del R.O.-S. 525, 25-III-2024, Art. 13
+- quita: durante los feriados nacionales o locales, y los días | que los preceden o siguen.
+durante los feriados nacionales o locales, y los días sábado y domingo que los preceden o siguen, sin
+superar en cada año 12 días en total.
 
 == innumerado-tras-66-3 | elimina | auto 58-11-IN/24
 

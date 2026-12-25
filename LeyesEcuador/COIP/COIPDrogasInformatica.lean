@@ -85,7 +85,9 @@ def traficoVariasSustancias (penas : List Nat) : Nat := concursoIdeal penas
 
 /-- Es la regla del concurso ideal (Art. 21), y nunca da más que acumular. -/
 theorem varias_sustancias_sin_acumular (penas : List Nat) (h : masGrave penas ≤ penaMaxima) :
-    traficoVariasSustancias penas ≤ concursoReal penas := ideal_no_supera_real penas h
+    traficoVariasSustancias penas ≤ concursoReal penas [] := by
+  have := ideal_no_supera_real penas [] (by simpa using h)
+  simpa [traficoVariasSustancias, concursoIdeal] using this
 
 /-- Las escalas crecen, y entre la mediana y la alta hay un salto de doce años. -/
 theorem escalas_crecen :

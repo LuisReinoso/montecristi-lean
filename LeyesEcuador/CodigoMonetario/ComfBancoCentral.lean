@@ -172,7 +172,11 @@ def diaLimiteProformaBCE : Nat := diaLimitePresupuestoBCE - 15
 /-- La proforma vence el 15 de noviembre. -/
 theorem proforma_hasta_el_15 : diaLimiteProformaBCE = 15 := rfl
 
-/-! ## Art. 33: regla de respaldo -/
+/-! ## Art. 33: regla de respaldo
+
+Las funciones de cobertura miden si las reservas alcanzan. La disposición transitoria
+quincuagésima tercera hace exigibles los porcentajes desde 2040; `cumpleReglaDeRespaldo` lo
+recoge. -/
 
 /-- Pasivos de los tres primeros sistemas del balance del Banco Central. -/
 structure SistemasBCE where
@@ -226,10 +230,30 @@ theorem remanente_exacto {r : Nat} {s : SistemasBCE} (h : cubreTercerSistema r s
   simp only [remanenteParaCuartoSistema]
   omega
 
+/-- Año desde el que se exigen los porcentajes del Art. 33 (transitoria quincuagésima tercera). -/
+def anioDeLaReglaDeRespaldo : Nat := 2040
+
+/-- Art. 33, con su transitoria: desde 2040 hay que cubrir los tres sistemas; antes, la falta de
+cobertura no incumple la regla. -/
+def cumpleReglaDeRespaldo (anio reservas : Nat) (s : SistemasBCE) : Bool :=
+  decide (anio < anioDeLaReglaDeRespaldo) || cubreTercerSistema reservas s
+
+/-- Antes de 2040 los porcentajes no se exigen, cualquiera sea la reserva. -/
+theorem sin_exigencia_antes_de_2040 {a : Nat} (h : a < 2040) (r : Nat) (s : SistemasBCE) :
+    cumpleReglaDeRespaldo a r s = true := by
+  simp [cumpleReglaDeRespaldo, anioDeLaReglaDeRespaldo, h]
+
+/-- Desde 2040 cumplir la regla es cubrir los tres sistemas. -/
+theorem exigencia_desde_2040 {a : Nat} (h : 2040 ≤ a) (r : Nat) (s : SistemasBCE) :
+    cumpleReglaDeRespaldo a r s = cubreTercerSistema r s := by
+  have h' : ¬ a < 2040 := by omega
+  simp [cumpleReglaDeRespaldo, anioDeLaReglaDeRespaldo, h']
+
 /-- Art. 128: "Las operaciones de redescuento se podrán realizar cuando se haya
 cumplido la regla de respaldo y únicamente con la liquidez en el cuarto
 sistema una vez cubiertos los tres primeros." La liquidez propia del Cuarto
-Sistema se recibe como dato (I-1409). -/
+Sistema se recibe como dato (I-1409). El modelo exige la cobertura en cualquier año; si antes de
+2040 la condición se da por cumplida está abierto en I-1464. -/
 def redescuentoPermitido (reservas liquidezPropiaCuarto monto : Nat) (s : SistemasBCE) :
     Bool :=
   cubreTercerSistema reservas s &&

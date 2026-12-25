@@ -78,14 +78,27 @@ structure PedidoSustitucion where
   /-- Art. 536: no cabe la sustitución "en los delitos de peculado, sobreprecios en contratación
   pública o actos de corrupción en el sector privado." -/
   delitoExcluido : Bool
+  /-- "han variado o desaparecido las circunstancias que justificaron su imposición" (Art. 536). -/
+  cambiaronLasCircunstancias : Bool
+  /-- Los riesgos pueden controlarse con medidas menos gravosas. -/
+  riesgosControlables : Bool
   deriving Repr, DecidableEq
 
 /-- Art. 536: "La prisión preventiva podrá ser sustituida por las medidas cautelares establecidas en
 el presente Código."
 
-La regla vigente: solo pesa la lista de delitos. Las prohibiciones por la pena mayor a cinco años y
-por la reincidencia fueron declaradas inconstitucionales (sentencias 8-20-CN/21 y 49-21-CN/25). -/
-def sustitucionProcede (p : PedidoSustitucion) : Bool := !p.delitoExcluido
+Art. 536: "La sustitución de la prisión preventiva procederá cuando la o el juzgador verifique que han
+variado o desaparecido las circunstancias que justificaron su imposición y que los riesgos procesales
+pueden ser suficientemente controlados mediante medidas cautelares menos gravosas."
+
+Las prohibiciones por la pena mayor a cinco años y por la reincidencia fueron declaradas
+inconstitucionales (sentencias 8-20-CN/21 y 49-21-CN/25). -/
+def sustitucionProcede (p : PedidoSustitucion) : Bool :=
+  !p.delitoExcluido && p.cambiaronLasCircunstancias && p.riesgosControlables
+
+/-- La regla que quedó tras las dos sentencias y hasta el 11 de noviembre de 2026: solo pesaba la lista
+de delitos. -/
+def sustitucionTrasLasSentencias (p : PedidoSustitucion) : Bool := !p.delitoExcluido
 
 /-- Art. 536, texto anterior a las dos sentencias: "No cabe la sustitución en las infracciones
 sancionadas con pena privativa de libertad superior a cinco años, ni en los delitos de peculado,
@@ -96,17 +109,24 @@ cautelar cuando se trate de un caso de reincidencia." -/
 def sustitucionAntesDeLasSentencias (p : PedidoSustitucion) : Bool :=
   !p.delitoExcluido && decide (p.penaMaximaDias ≤ anios 5) && !p.reincidente
 
-/-- Las sentencias solo ampliaron la sustitución: lo que cabía antes sigue cabiendo. -/
+/-- Las sentencias solo ampliaron la sustitución: lo que cabía antes siguió cabiendo. -/
 theorem sentencias_amplian_sustitucion (p : PedidoSustitucion)
-    (h : sustitucionAntesDeLasSentencias p = true) : sustitucionProcede p = true := by
+    (h : sustitucionAntesDeLasSentencias p = true) : sustitucionTrasLasSentencias p = true := by
   simp only [sustitucionAntesDeLasSentencias, Bool.and_eq_true] at h
   exact h.1.1
 
-/-- En un homicidio, o con reincidencia, el juez ya puede sustituir la prisión preventiva; en un
-peculado, no. -/
-example : sustitucionProcede ⟨homicidio.max, true, false⟩ = true ∧
-    sustitucionAntesDeLasSentencias ⟨homicidio.max, false, false⟩ = false ∧
-    sustitucionProcede ⟨anios 5, false, true⟩ = false := by decide
+/-- La ley del R.O.-8S. 407 solo agregó requisitos. -/
+theorem reforma_restringe_sustitucion (p : PedidoSustitucion) (h : sustitucionProcede p = true) :
+    sustitucionTrasLasSentencias p = true := by
+  simp only [sustitucionProcede, Bool.and_eq_true] at h
+  exact h.1.1
+
+/-- En un homicidio, o con reincidencia, el juez puede sustituir la prisión preventiva si cambiaron las
+circunstancias y los riesgos se controlan; en un peculado, no. -/
+example : sustitucionProcede ⟨homicidio.max, true, false, true, true⟩ = true ∧
+    sustitucionProcede ⟨homicidio.max, true, false, false, true⟩ = false ∧
+    sustitucionAntesDeLasSentencias ⟨homicidio.max, false, false, true, true⟩ = false ∧
+    sustitucionProcede ⟨anios 5, false, true, true, true⟩ = false := by decide
 
 /-! ## Arts. 544 y 547: caución -/
 
@@ -202,11 +222,25 @@ theorem reparto_comiso_completo (v : Nat) :
 
 example : repartoComiso 100003 = ⟨60003, 20000, 20000⟩ := by decide
 
-/-- Art. 557, numeral 12: "En caso de que hubiera transcurrido un año desde la suspensión del proceso
-por la falta de comparecencia del procesado al juicio, los bienes incautados podrán ser enajenados
-anticipadamente." -/
-def enajenacionPorAusencia (diasDesdeLaSuspension : Nat) : Bool :=
-  decide (anios 1 ≤ diasDesdeLaSuspension)
+/-- Art. 557.2: la venta anticipada de bienes incautados requiere autorización del juez, "quien resolverá
+en audiencia mediante decisión motivada, en el término máximo de tres días". Días hábiles. La venta por
+un año de ausencia del procesado, del Art. 557.12 anterior, ya no existe. -/
+def terminoVentaAnticipada : Nat := 3
+
+/-- Art. 557.5: si nadie reclama un bien, los avisos se publican "Transcurridos noventa días desde la
+incautación de un bien". Son "tres avisos, en días distintos, dentro del término de treinta días". -/
+def cabenAvisos (diasDesdeLaIncautacion : Nat) (titularComparecio : Bool) : Bool :=
+  !titularComparecio && decide (90 ≤ diasDesdeLaIncautacion)
+
+/-- Art. 557.5: "Si dentro del término de treinta días contado desde la última publicación ninguna
+persona comparece acreditando derechos sobre el bien, la o el juzgador, mediante decisión motivada,
+podrá autorizar su venta anticipada". Los días son hábiles. -/
+def puedeVenderseNoReclamado (avisos diasHabilesDesdeElUltimo : Nat) (alguienComparecio : Bool) : Bool :=
+  decide (3 ≤ avisos) && decide (30 ≤ diasHabilesDesdeElUltimo) && !alguienComparecio
+
+example : cabenAvisos 89 false = false ∧ cabenAvisos 90 false = true ∧
+    puedeVenderseNoReclamado 3 30 false = true ∧ puedeVenderseNoReclamado 2 30 false = false := by
+  decide
 
 /-! ## Arts. 558 y 558.1: medidas de protección -/
 

@@ -127,7 +127,7 @@ innumerado-tras-63-1,sin_regla,,Retención de IVA en asociaciones público-priva
 innumerado-tras-63-2,sin_regla,,Retención de IVA en ventas de derivados de petróleo
 64,sin_regla,,Obligación de facturar
 65,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Tarifa de 13 % y rango de 13 % a 15 % por decreto
-innumerado-tras-65-1,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Tarifa de 8 % para turismo en feriados por decreto
+innumerado-tras-65-1,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,"Tarifa de 8 % para turismo en feriados por decreto, hasta 12 días al año (sentencia 94-25-IN/26)"
 66,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Proporción del crédito tributario y plazo de cinco años (I-302)
 innumerado-tras-66-1,formalizado,LeyesEcuador/RegimenTributario/LrtiPagosIvaIce.lean,IVA no compensado de materiales de construcción: gasto solo en el ejercicio del pago
 innumerado-tras-66-2,sin_regla,,Crédito tributario por el IVA de tricimotos; condiciones en el reglamento

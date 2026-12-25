@@ -318,13 +318,26 @@ egreso es un par (grupo del clasificador, monto). -/
 def egresosNoFinancieros (egresos : List (Nat × Centavos)) : Centavos :=
   ((egresos.filter (fun e => !grupoExcluido e.1)).map Prod.snd).sum
 
+/-- Porcentaje mínimo de la regla según el año. La transitoria primera de la ley del R.O.-6S. 229
+(23-II-2026) la aplica por etapas: 65 % en 2026, contado desde el 1 de junio, 68 % en 2027 y 70 %
+desde 2028. La regla no existía antes de 2026. -/
+def porcentajeAsignacionMinima (anio : Nat) : Nat :=
+  if anio ≤ 2026 then 65 else if anio = 2027 then 68 else 70
+
+/-- Desde 2028 rige el 70 % del Art. 198.1. -/
+theorem asignacion_plena_desde_2028 {anio : Nat} (h : 2028 ≤ anio) :
+    porcentajeAsignacionMinima anio = 70 := by
+  have h1 : ¬ anio ≤ 2026 := by omega
+  have h2 : ¬ anio = 2027 := by omega
+  simp [porcentajeAsignacionMinima, h1, h2]
+
 /-- Art. 198.1: "deberán destinar al menos el setenta por ciento (70%) del
 presupuesto institucional anual codificado de egresos no financieros a gasto no
 permanente de inversión, mantenimiento y reposición de infraestructura". Se
-compara sin redondear. -/
-def cumpleReglaAsignacionMinima (egresos : List (Nat × Centavos)) (gastoComputable : Centavos) :
-    Bool :=
-  egresosNoFinancieros egresos * 70 ≤ gastoComputable * 100
+compara sin redondear, con el porcentaje del año (`porcentajeAsignacionMinima`). -/
+def cumpleReglaAsignacionMinima (anio : Nat) (egresos : List (Nat × Centavos))
+    (gastoComputable : Centavos) : Bool :=
+  egresosNoFinancieros egresos * porcentajeAsignacionMinima anio ≤ gastoComputable * 100
 
 /-- Pagar deuda (grupo 96) no cambia los egresos no financieros. -/
 theorem amortizacion_no_cuenta (egresos : List (Nat × Centavos)) (m : Centavos) :
@@ -332,10 +345,24 @@ theorem amortizacion_no_cuenta (egresos : List (Nat × Centavos)) (m : Centavos)
   simp [egresosNoFinancieros, grupoExcluido]
 
 /-- Con egresos de personal (grupo 51) por 30 y de obra pública (grupo 75) por
-70, más 50 de deuda (grupo 96), la regla se cumple con 70 de gasto computable
-y no con 69. -/
-example : cumpleReglaAsignacionMinima [(51, 30), (75, 70), (96, 50)] 70 = true := by decide
-example : cumpleReglaAsignacionMinima [(51, 30), (75, 70), (96, 50)] 69 = false := by decide
+70, más 50 de deuda (grupo 96), en 2028 la regla se cumple con 70 de gasto
+computable y no con 69. En 2027 basta 68 y en 2026, 65. -/
+example : cumpleReglaAsignacionMinima 2028 [(51, 30), (75, 70), (96, 50)] 70 = true := by decide
+example : cumpleReglaAsignacionMinima 2028 [(51, 30), (75, 70), (96, 50)] 69 = false := by decide
+example : cumpleReglaAsignacionMinima 2027 [(51, 30), (75, 70), (96, 50)] 68 = true := by decide
+example : cumpleReglaAsignacionMinima 2027 [(51, 30), (75, 70), (96, 50)] 67 = false := by decide
+example : cumpleReglaAsignacionMinima 2026 [(51, 30), (75, 70), (96, 50)] 65 = true := by decide
+example : cumpleReglaAsignacionMinima 2026 [(51, 30), (75, 70), (96, 50)] 64 = false := by decide
+
+/-- El porcentaje exigido nunca baja: quien cumple en un año cumple con el de los anteriores. -/
+theorem cumplir_despues_cumple_antes {a b : Nat} (h : a ≤ b) (es : List (Nat × Centavos))
+    (g : Centavos) (hb : cumpleReglaAsignacionMinima b es g = true) :
+    cumpleReglaAsignacionMinima a es g = true := by
+  have hp : porcentajeAsignacionMinima a ≤ porcentajeAsignacionMinima b := by
+    unfold porcentajeAsignacionMinima; repeat' split
+    all_goals omega
+  simp only [cumpleReglaAsignacionMinima, decide_eq_true_eq] at *
+  exact Nat.le_trans (Nat.mul_le_mul_left _ hp) hb
 
 /-! ## Arts. 198.4 y 198.5: publicación y seguimiento trimestral -/
 

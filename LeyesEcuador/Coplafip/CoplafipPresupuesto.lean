@@ -64,6 +64,21 @@ def presupuestoProrrogado : SectorProrrogado → CodificadoQueRige
   | .restoDelPresupuesto => .finDelAnioAnterior
   | _ => .inicioDelAnioAnterior
 
+/-- El Art. 107 en los GAD, con la excepción de un solo año: la transitoria tercera de la ley del
+R.O.-6S. 229 (23-II-2026) no aplica este artículo en 2027 a los obligados a la regla de asignación
+mínima, que empiezan con el codificado al 31 de diciembre de 2026. -/
+def presupuestoInicialDelGAD (obligadoALaRegla : Bool) (anio : Nat) : CodificadoQueRige :=
+  if obligadoALaRegla && anio == 2027 then .finDelAnioAnterior
+  else presupuestoProrrogado .gobiernoAutonomo
+
+/-- Fuera de 2027 rige la regla general del Art. 107. -/
+theorem excepcion_solo_en_2027 (o : Bool) {a : Nat} (h : a ≠ 2027) :
+    presupuestoInicialDelGAD o a = .inicioDelAnioAnterior := by
+  simp [presupuestoInicialDelGAD, presupuestoProrrogado, h]
+
+example : presupuestoInicialDelGAD true 2027 = .finDelAnioAnterior ∧
+    presupuestoInicialDelGAD false 2027 = .inicioDelAnioAnterior := by decide
+
 /-- Monto prorrogado, dados los dos codificados. -/
 def montoProrrogado (s : SectorProrrogado) (codificadoInicio codificadoFin : Nat) : Nat :=
   match presupuestoProrrogado s with

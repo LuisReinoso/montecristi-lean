@@ -85,7 +85,7 @@ articulo,estado,archivo,nota
 84,sin_regla,,patente municipal: descuento sin cifra
 85,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"exención de tasas notariales, consulares y de registro civil"
 86,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,50 % en espectáculos (I-1613)
-87,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"50 % en transporte nacional; piso literal en rutas internacionales (I-1613, I-1614)"
+87,formalizado,LeyesEcuador/Discapacidades/LopdBeneficios.lean,"50 % en transporte nacional; piso literal en rutas internacionales (I-1613, I-1614, I-1623)"
 88,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,tope FOB de 60 o 120 salarios básicos
 89,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,"autorización en treinta días, hasta tres años de antigüedad, nueva exención a los cinco años"
 90,formalizado,LeyesEcuador/Discapacidades/LopdVehiculos.lean,"compra local: vehículo nuevo, treinta días, cinco años"
@@ -108,8 +108,8 @@ articulo,estado,archivo,nota
 107,sin_regla,,proceso de calificación: normativa del ente de salud
 108,formalizado,LeyesEcuador/Discapacidades/LopdCalificacion.lean,"niveles, quién pide la calificación, término de 30 + 15 días (I-1604)"
 109,sin_regla,,inactivación o rectificación de la calificación
-110,sin_regla,,constancia en la cédula (ver sentencia 4-23-IN/26)
-111,sin_regla,,la cédula como documento habilitante
+110,sin_regla,,constancia en la cédula; la sentencia 4-23-IN/26 agrega una excepción desde el 23-V-2027
+111,sin_regla,,la cédula como documento habilitante; la sentencia 4-23-IN/26 agrega una excepción desde el 23-V-2027
 112,sin_regla,,registro nacional
 113,sin_regla,,registro de organizaciones
 114,sin_regla,,interconexión de bases de datos

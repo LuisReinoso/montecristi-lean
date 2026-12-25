@@ -18,7 +18,7 @@ articulo,estado,archivo,nota
 17,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"solo son delito los tipos del Código, salvo niñez y adolescencia y consumidores"
 18,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,"la infracción pide conducta típica, antijurídica y culpable a la vez"
 19,formalizado,LeyesEcuador/COIP/Penas.lean,delitos y contravenciones
-20,formalizado,LeyesEcuador/COIP/Penas.lean,"concurso real: suma, doble de la más grave y cuarenta años (I-503)"
+20,formalizado,LeyesEcuador/COIP/Penas.lean,"concurso real: suma, doble de la más grave y cuarenta años; sesenta con tres o más delitos dolosos (I-503, I-545)"
 21,formalizado,LeyesEcuador/COIP/Penas.lean,concurso ideal: la pena más grave
 22,sin_regla,,describe la acción u omisión relevante y prohíbe castigar la identidad o la peligrosidad; si hay peligro o lesión lo aprecia el juez
 23,formalizado,LeyesEcuador/COIP/COIPParteGeneral.lean,no impedir lo que se debe impedir equivale a causarlo; se usa en la omisión dolosa
@@ -49,26 +49,27 @@ articulo,estado,archivo,nota
 44,formalizado,LeyesEcuador/COIP/Penas.lean,"atenuantes y agravantes: mínimo menos un tercio, máximo más un tercio (I-505)"
 45,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"seis atenuantes de la persona natural y cuatro de la jurídica, contadas para el Art. 44; numeral 8 sin texto"
 46,formalizado,LeyesEcuador/COIP/Penas.lean,atenuante trascendental: un tercio de la pena
-47,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,lista de agravantes; el numeral 20 inconstitucional y los 25 y 26 derogados no cuentan para el Art. 44
+47,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,lista de agravantes; el numeral 20 inconstitucional y el 26 derogado no cuentan para el Art. 44; numeral 25 nuevo (R.O.-8S. 407)
 48,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,nueve agravantes específicas que cuentan solo en delitos sexuales y contra la integridad o la libertad personal
+48.1,sin_regla,,agravantes específicas del desplazamiento y del confinamiento forzados; sin cifra
 49,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,cuándo responde la persona jurídica y once requisitos del sistema de integridad
 50,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,la responsabilidad de la persona jurídica no depende de la suerte de la natural
 51,sin_regla,,define la pena y exige ley previa y sentencia ejecutoriada; el efecto de la ejecutoria se modela en los Arts. 56 y 72
 52,sin_regla,,"fines de la pena: prevención general, desarrollo de la persona condenada y reparación"
 53,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,ninguna pena sobre el tope legal ni sin tiempo fijo (I-535)
 54,sin_regla,,"criterios para individualizar la pena (circunstancias, víctima, participación); el peso de cada uno lo da el juez dentro del rango"
-55,formalizado,LeyesEcuador/COIP/Penas.lean LeyesEcuador/COIP/Multas.lean,acumulación hasta cuarenta años y multas hasta el doble de la máxima
+55,formalizado,LeyesEcuador/COIP/Penas.lean LeyesEcuador/COIP/Multas.lean,acumulación hasta cuarenta o sesenta años y multas hasta el doble de la máxima
 56,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"interdicción mientras dura la pena, salvo disponer por causa de muerte"
 57,formalizado,LeyesEcuador/COIP/Penas.lean,reincidencia: máximo más un tercio
 58,formalizado,LeyesEcuador/COIP/Penas.lean,tres clases de pena
-59,formalizado,LeyesEcuador/COIP/Penas.lean,cuarenta años; descuento de la prisión preventiva
+59,formalizado,LeyesEcuador/COIP/Penas.lean,"cuarenta años, sesenta en la acumulación; descuento de la prisión preventiva"
 60,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"catorce penas no privativas; tres dependen del tránsito, la extranjería o la lista de delitos"
 61,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,expulsión y prohibición de retorno por diez años; quince días para resolver; matrimonio de dos años
 61.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 62,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,tratamiento obligatorio en delitos sexuales contra mujeres o menores de dieciocho
 63,formalizado,LeyesEcuador/COIP/Multas.lean,"servicio comunitario: 240, 180 y 120 horas; tres horas diarias y quince semanales (I-507)"
 64,sin_regla,,quien recibe la prohibición no ejerce patria potestad ni guardas por el tiempo que diga la sentencia; el artículo no fija duración
-65,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"inhabilitación por el tiempo del tipo, por el de la pena o por el doble para funcionarios"
+65,formalizado,LeyesEcuador/COIP/COIPPenasMedidas.lean,"inhabilitación por el tiempo del tipo, por el de la pena, por el doble para funcionarios o por el mínimo del tipo para profesionales del crimen organizado"
 66,sin_regla,,"obliga a permanecer en el domicilio o lugar señalado, con las condiciones que ponga la sentencia"
 67,sin_regla,,la suspensión de la licencia dura lo que diga cada infracción de tránsito; las cifras están en los Arts. 376 a 392
 68,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,pérdida de derechos de participación desde el fin de la pena; diez a veinticinco años en corrupción
@@ -85,6 +86,7 @@ articulo,estado,archivo,nota
 77.1,sin_regla,,la reparación transformadora busca un efecto correctivo; su contenido lo decide el juez según la gravedad del caso
 78,sin_regla,,"cinco formas de reparación no excluyentes (restitución, rehabilitación, indemnización, satisfacción, no repetición); el monto lo fija el juez"
 78.1,sin_regla,,"medidas de reparación que el juez ""podrá"" dar en femicidio y violencia de género; la lista no excluye otras"
+78.2,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,reparación en hidrocarburos: cantidad por el doble del precio más el subsidio
 79,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,genocidio: 26 a 30 años
 80,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,etnocidio: 16 a 19 años
 81,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,exterminio: 26 a 30 años
@@ -98,7 +100,7 @@ articulo,estado,archivo,nota
 89,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,lesa humanidad: 26 a 30 años
 90,sin_regla,,la persona jurídica responsable de la Sección Primera se extingue; sanción sin cifra
 91,sin_regla,,define la trata y las formas de explotación; la pena está en el Art. 92
-92,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,trata: 16 a 30 años en cuatro escalones
+92,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,trata: 19 a 35 años en cuatro escalones (R.O.-6S. 405)
 93,sin_regla,,no punibilidad de la víctima de trata; regla de exclusión sin cifra
 94,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,persona jurídica por trata: multa de 100 a 1000 salarios básicos y extinción
 95,formalizado,LeyesEcuador/COIP/COIPGravesViolaciones.lean,extracción de órganos: 7 a 26 años según el caso; inhabilitación del profesional de la salud
@@ -174,6 +176,8 @@ articulo,estado,archivo,nota
 162,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,"secuestro extorsivo: 13 a 16 años; agravado, máximo más un tercio; con muerte, 26 a 30 años; más de ocho días"
 163,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,simulación de secuestro: 6 meses a 2 años
 163.1,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,"desaparición involuntaria: 7 a 10, 10 a 13 o 22 a 26 años"
+163.2,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,"dos artículos con el mismo número: matrimonio forzoso (3 a 5 o 5 a 7 años, R.O.-6S. 405) y desplazamiento forzado (7 a 10, R.O.-8S. 407)"
+163.3,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,confinamiento forzado: 5 a 7 años
 164,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,inseminación no consentida: 5 a 7 o 7 a 10 años
 165,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,privación de la capacidad de reproducción: 7 a 10 o 10 a 13 años
 166,formalizado,LeyesEcuador/COIP/COIPLibertadSexual.lean,"acoso sexual: 1 a 5 o 3 a 5 años, máximo y aumento de un tercio (I-506)"
@@ -286,13 +290,14 @@ articulo,estado,archivo,nota
 259,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,atenuante ambiental: rebaja de hasta un cuarto de la pena
 260,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,"minería ilegal: 16 a 20, 13 a 16, 22 a 26 o 26 a 30 años con multa de 1000 a 1500 salarios básicos"
 261,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,financiamiento de minería ilegal: 3 a 5 años
-262,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,paralización del servicio de combustibles: 6 meses a 1 año
+262,formalizado,LeyesEcuador/COIP/COIPAmbiente.lean,"paralización del servicio de combustibles: 1 a 3, 3 a 5 o 5 a 7 años"
 263,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,adulteración de combustibles: 1 a 3 años
-264,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"comercio ilegal de combustibles por escala: 2 a 6 meses, 6 meses a 1 año, 1 a 3 o 3 a 5 años"
-265,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,combustibles en zonas fronterizas: las penas del Art. 264
-266,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,sustracción de hidrocarburos: 5 a 7 años
-267,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,persona jurídica en hidrocarburos: 500 a 1000 salarios básicos
-267.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
+264,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"comercio ilegal de combustibles por escala: 1 a 3, 3 a 5, 5 a 7 o 7 a 10 años"
+264.1,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,contravención por debajo de la mínima escala: treinta días
+265,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"combustibles en zonas fronterizas: 3 a 5, 5 a 7, 7 a 10 o 10 a 13 años"
+266,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"sustracción de hidrocarburos por escala: 3 a 5, 5 a 7, 7 a 10 o 10 a 13 años"
+267,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,persona jurídica en hidrocarburos: 500 a 1000 salarios básicos y clausura de 30 a 180 días o definitiva
+267.1,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,información para delitos hidrocarburíferos: 3 a 5 años; el texto de 2025 cayó con la sentencia 51-25-IN/25 y el vigente es del R.O.-8S. 407
 268,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"prevaricato de jueces: 5 a 7 años, multa de 20 a 30 salarios básicos e inhabilitación de 12 meses; 7 a 10 años"
 269,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,prevaricato de abogados: 1 a 3 años
 270,formalizado,LeyesEcuador/COIP/COIPJusticiaAdministracion.lean,"perjurio y falso testimonio: 3 a 5 o 1 a 3 años; en causa penal, 7 a 10 o 5 a 7"
@@ -401,8 +406,11 @@ articulo,estado,archivo,nota
 366,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"diecinueve a veintidós; veintidós a veintiséis; con muerte veintiséis a treinta; desde la cárcel, máximo más un tercio"
 367,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis; multa del duplo de los fondos; inhabilitación por el doble
 368,derogado,,derogado; solo queda la nota de la reforma o la sentencia
-369,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis y colaboradores diez a trece; delitos listados veintiséis a treinta y diecinueve a veintidós
+369,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,"delincuencia organizada por rol: 10 a 13, 22 a 26 o 26 a 30 años; con delitos listados, 19 a 22, 26 a 30 o 30 a 34"
 369.1,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,veintidós a veintiséis años
+369.2,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,captación de adultos: 10 a 13 o 13 a 16 años
+369.3,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,infraestructura para el grupo: 10 a 13 o 13 a 16 años
+369.4,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,pertenencia funcional: 13 a 16 o 22 a 26 años
 370,formalizado,LeyesEcuador/COIP/COIPSeguridadTerrorismo.lean,tres a cinco años; fin de menos de cinco años (I-524)
 370.1,formalizado,LeyesEcuador/COIP/COIPTransito.lean,"siete a diez y multa de 200 a 500 SBU; uso delictivo, diez a trece y 600 SBU; servidores, máximo más un tercio"
 371,sin_regla,,definición: las infracciones de tránsito son culposas; no fija pena ni plazo
@@ -451,7 +459,7 @@ articulo,estado,archivo,nota
 414,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,sin sentencia civil firme no empieza el proceso que depende de una cuestión prejudicial
 415,formalizado,LeyesEcuador/COIP/COIPAgravantesOportunidad.lean,acción privada; lesiones de hasta treinta días salvo violencia intrafamiliar y tránsito
 416,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,cinco causas de extinción de la acción; la voluntad de la víctima solo cuenta en la acción privada
-417,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"máximo de la pena con piso de cinco años, seis meses, dos años, tres meses y un año (I-508)"
+417,formalizado,LeyesEcuador/COIP/Prescripcion.lean,"máximo de la pena con piso de cinco años, seis meses, dos años, tres meses y un año (I-508); mitad más en terrorismo y delincuencia organizada"
 418,formalizado,LeyesEcuador/COIP/Prescripcion.lean,extinción por pago del máximo de la multa
 419,formalizado,LeyesEcuador/COIP/Prescripcion.lean,interrupción por otro proceso iniciado antes del vencimiento (I-509)
 420,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,prescripción calculada partícipe por partícipe
@@ -481,7 +489,7 @@ articulo,estado,archivo,nota
 441,formalizado,LeyesEcuador/COIP/COIPCompetenciaDenuncia.lean,parientes que cuentan como víctimas: segundo grado de consanguinidad o primero de afinidad en línea recta
 442,sin_regla,,la Fiscalía dirige la investigación e informa a la víctima de sus derechos
 443,sin_regla,,"atribuciones de la Fiscalía: sistemas de investigación y de protección, fiscales especializados y extinción de dominio"
-444,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,doce horas de retención; clausura de treinta más treinta días; destino final en tres meses o un año
+444,formalizado,LeyesEcuador/COIP/COIPAcusacionDiligencias.lean,doce horas de retención; clausura de treinta más treinta días; destino final en tres meses o un año; tres días para inspeccionar carga perecible
 445,sin_regla,,"sistema de protección de víctimas y testigos a cargo de la Fiscalía; el ""peligro"" que da acceso lo valora el fiscal"
 446,sin_regla,,las entidades públicas y privadas afines deben coordinar con el sistema de protección; dice quién suple al personal especializado
 447,sin_regla,,manda regular por normativa interna el sistema de protección de víctimas y testigos
@@ -548,6 +556,7 @@ articulo,estado,archivo,nota
 491,sin_regla,,define la cooperación eficaz; el piso de la pena está en el Art. 493
 492,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la pena del cooperador no pasa del acuerdo y se reduce después de individualizarla
 493,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,pena del cooperador no menor del veinte por ciento del mínimo; diez por ciento con la cúpula
+493.1,formalizado,LeyesEcuador/COIP/COIPEvidenciasCooperacion.lean,"cooperación reforzada: siete por ciento del mínimo, nunca menos de un año"
 494,sin_regla,,"medidas de protección para el cooperador y su familia, según el riesgo que valore la autoridad"
 495,formalizado,LeyesEcuador/COIP/COIPTecnicasTestimonio.lean,la información del informante no prueba ni basta para detener
 496,sin_regla,,permite investigaciones conjuntas con otros países contra la delincuencia transnacional
@@ -593,7 +602,7 @@ articulo,estado,archivo,nota
 534,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,requisitos de la prisión preventiva: acción pública y pena superior a un año
 534.1,derogado,,derogado; solo queda la nota de la reforma o la sentencia
 535,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,tras la caducidad no se ordena de nuevo
-536,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"sustitución excluida solo en peculado, sobreprecios y corrupción privada, tras las sentencias 8-20-CN/21 y 49-21-CN/25"
+536,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"sustitución excluida solo en peculado, sobreprecios y corrupción privada, tras las sentencias 8-20-CN/21 y 49-21-CN/25; exige que cambien las circunstancias y se controlen los riesgos"
 537,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"arresto domiciliario: embarazo y 90 o 180 días tras el parto, 65 años (Art. 38.7 de la Constitución, I-513)"
 538,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,la caución admisible y rendida suspende la prisión preventiva
 539,formalizado,LeyesEcuador/COIP/MedidasCautelares.lean,"improcedencia: acción privada, contravención, pena hasta un año"
@@ -617,7 +626,15 @@ articulo,estado,archivo,nota
 554,sin_regla,,"las medidas reales cubren ""valores suficientes"" que el juez fija con equidad, sin fórmula"
 555,formalizado,LeyesEcuador/COIP/COIPCautelaresAudiencias.lean,al ir a juicio se retiene el valor de la multa más la reparación
 556,sin_regla,,"prohibición temporal de mover fondos y bienes, hasta la decisión definitiva; no fija un tope de tiempo"
-557,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"cuenta de bienes comisados: 60, 20 y 20 por ciento (I-530); venta anticipada tras un año de ausencia"
+557,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"cuenta de bienes comisados: 60, 20 y 20 por ciento (I-530)"
+557.1,sin_regla,,régimen especial de administración de bienes incautados; sin cifra
+557.2,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,venta anticipada: el juez resuelve en tres días hábiles
+557.3,sin_regla,,identificación de vehículos incautados; el término de treinta días es para un trámite que depende de pericias
+557.4,sin_regla,,destino de los frutos de los bienes incautados; sin cifra
+557.5,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"bienes no reclamados: noventa días, tres avisos y treinta días hábiles"
+557.6,sin_regla,,productos hidrocarburíferos incautados: los dispone EP Petroecuador por orden del juez
+557.7,sin_regla,,custodia especializada de bienes incautados; sin cifra
+557.8,sin_regla,,inversiones del dinero incautado; sin cifra
 558,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,parte policial en 24 horas; pensión provisional si no tiene otra
 558.1,formalizado,LeyesEcuador/COIP/COIPCaucionProteccion.lean,"apoyo de subsistencia a hijos menores de 21 años, con discapacidad o dependientes"
 559,sin_regla,,el juez puede ordenar dispositivos electrónicos para cumplir medidas de protección o en favor de la víctima

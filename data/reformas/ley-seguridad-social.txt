@@ -1,0 +1,92 @@
+# Reformas a la Ley de Seguridad Social que el consolidado (26-VI-2025) no recoge
+# Ley de Fortalecimiento y Sostenibilidad Crediticia, R.O.-5S. 136, 1-X-2025, disposición
+# reformatoria segunda, publicada como imagen. Transcripción leída en las páginas 11 a 16 del PDF.
+# No incluye el literal c, que sustituye un inciso del Art. 28.1: ningún módulo usa ese artículo.
+# Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 27 | reforma | R.O.-5S. 136, reformatoria segunda, a, p. 11
+- quita: La designación del Director General, Subdirector General | con la finalización del período del Presidente de la República;
+La designación y remoción del Director General, Subdirector General, de los miembros de la Comisión
+Nacional de Apelaciones, del Director Actuarial, del Auditor Interno, del Director de la
+Administradora del Seguro General de Salud Individual y Familiar, del Director de la Administradora
+del Sistema de Pensiones, del Director del Seguro Social Campesino, y del Director del Seguro General
+de Riesgos del Trabajo. Las designaciones que corresponden a la atribución del Consejo Directivo no
+se considerarán terminadas con la finalización del período del Presidente de la República; Sin
+perjuicio del periodo por el cual han sido designados, el Director General, Subdirector General y
+demás directores indicados podrán ser removidos, en cualquier momento, por disposición del Consejo
+Directivo;
+
+== 28 | reforma | R.O.-5S. 136, reformatoria segunda, b, p. 11
+- quita: Un vocal en representación de la Función Ejecutiva, quien será elegido | de manera directa el primero de la terna.
+Un vocal en representación de la Función Ejecutiva, quien será designado por el Presidente de la
+República mediante Decreto Ejecutivo.
+
+== 32 | sustituye | R.O.-5S. 136, reformatoria segunda, d, pp. 12 y 13
+ATRIBUCIONES Y DEBERES.- El Director General es funcionario de libre nombramiento y remoción,
+designado por el Consejo Directivo, con los siguientes deberes y atribuciones:
+a) Representar judicial y extrajudicialmente al Instituto;
+b) Ejercer la jurisdicción coactiva de que se halla investido el IESS para el cobro de aportes y
+contribuciones, fondos de reserva, intereses, multas, descuentos, responsabilidades patronales,
+créditos y obligaciones a favor de sus empresas, y remate de bienes embargados;
+c) Ejecutar y hacer cumplir las resoluciones del Consejo Directivo;
+d) Designar y remover en cualquier momento a los directores provinciales de cada una de las
+circunscripciones territoriales del Instituto;
+e) Supervisar la actuación de los directores de las administradoras de seguros;
+f) Autorizar los actos, contratos, transferencias de dominio, y toda operación económica y
+financiera del Instituto sometida a su aprobación, hasta la cuantía que fijarán las disposiciones
+generales del presupuesto del IESS;
+g) Nombrar, promover, sancionar y remover al personal del Instituto, de conformidad con las leyes y
+reglamentos sobre la materia;
+h) Formular la proforma presupuestaria anual del Instituto y someterla a los trámites de ley previos
+a su aprobación por el Consejo Directivo;
+i) Mantener informado al Consejo Directivo de la marcha del Instituto y de la situación actual de
+cada una de las administradoras de seguros; y,
+j) Los demás que señale esta Ley y su Reglamento General.
+El Director General actuará como secretario en las sesiones del Consejo Directivo, con derecho a
+voz, y no tendrá voto.
+
+== 37 | sustituye | R.O.-5S. 136, reformatoria segunda, e, p. 13
+DESIGNACIÓN Y REQUISITOS.- El Director Provincial es funcionario de libre nombramiento y remoción en
+cualquier momento, nombrado por el Director General. Deberá ser ciudadano en goce de los derechos
+políticos, acreditará título profesional y ejercicio con probidad notoria de la profesión o la
+docencia universitaria o algún cargo de responsabilidad directiva en actividades privadas o públicas,
+en los cinco (5) años anteriores a su nominación. No podrá ejercer otro cargo o función, privada o
+pública, excepto la docencia universitaria.
+
+== 45 | reforma | R.O.-5S. 136, reformatoria segunda, f, p. 14
+- quita: El Director Actuarial será designado por el Consejo Directivo para | requisitos establecidos en el Reglamento.
+El Director Actuarial será designado por el Consejo Directivo de acuerdo con los requisitos
+establecidos en el Reglamento. El Director Actuarial será un funcionario de libre nombramiento y
+remoción.
+
+== 113 | sustituye | R.O.-5S. 136, reformatoria segunda, g, p. 14
+AUTORIDAD RESPONSABLE.- La autoridad responsable de la gestión de la Administradora del Seguro
+General de Salud será el Director, funcionario de libre nombramiento y remoción, designado por el
+Consejo Directivo del IESS. Deberá acreditar título profesional y amplios conocimientos y experiencia
+en economía, derecho o administración de servicios de salud o prestación de servicios de salud, u
+otros afines. Sin perjuicio de la posibilidad de remoción, el Director de la Administradora podrá ser
+destituido por las mismas causales señaladas en el artículo 34 de esta Ley para el Director General.
+
+== 142 | sustituye | R.O.-5S. 136, reformatoria segunda, h, p. 15
+AUTORIDAD RESPONSABLE.- La autoridad responsable de la gestión de la Administradora del Seguro Social
+Campesino será el Director, funcionario de libre nombramiento y remoción, designado por el Consejo
+Directivo del IESS. Deberá acreditar título profesional y amplios conocimientos y experiencia en
+economía, derecho, administración, desarrollo comunitario, servicios de salud pública, prestación de
+servicios de salud, u otros afines. Sin perjuicio de la posibilidad de remoción, el Director de la
+Administradora podrá ser destituido por las mismas causales señaladas en el artículo 34 de esta Ley
+para el Director General.
+
+== 163 | sustituye | R.O.-5S. 136, reformatoria segunda, i, p. 15
+AUTORIDAD RESPONSABLE.- La autoridad responsable de la gestión de la Administradora del Seguro
+General de Riesgos del Trabajo será el Director, funcionario de libre nombramiento y remoción,
+designado por el Consejo Directivo del IESS. Deberá acreditar título profesional y amplios
+conocimientos y experiencia en economía, derecho, administración, medicina ocupacional, actividades
+de seguros, u otros afines. Sin perjuicio de la posibilidad de remoción, el Director de la
+Administradora podrá ser destituido por las mismas causales señaladas en el artículo 34 de esta Ley
+para el Director General.
+
+== 169 | sustituye | R.O.-5S. 136, reformatoria segunda, j, pp. 15 y 16
+AUTORIDAD RESPONSABLE.- La autoridad responsable de la gestión de la Administradora del Seguro
+General de Pensiones será el Director, funcionario de libre nombramiento y remoción, designado por el
+Consejo Directivo del IESS. Deberá acreditar título profesional y amplios conocimientos y experiencia
+en matemática actuarial, economía, finanzas, políticas públicas, u otras afines.

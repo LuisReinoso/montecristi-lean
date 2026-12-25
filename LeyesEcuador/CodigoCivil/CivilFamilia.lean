@@ -88,7 +88,11 @@ ambos padres "culpados de un delito a que se aplique la pena de cuatro años de
 reclusión, u otra de igual o mayor gravedad." Meses de la pena. -/
 def emancipacionPorPena (mesesDePenaDeAmbos : Nat) : Bool := decide (48 ≤ mesesDePenaDeAmbos)
 
-/-! ## Arts. 314, 316, 318, 319 y 321: adopción -/
+/-! ## Arts. 314, 316, 318, 319 y 321: adopción
+
+Estas reglas y la del Art. 326 son las del texto del Código Civil. El Código de la Niñez y
+Adolescencia (R.O. 737, 3-I-2003) regula la adopción con otras edades y otros requisitos, y el Art. 4
+del Código Civil da paso a las leyes especiales. Qué texto rige está abierto en I-1542. -/
 
 /-- Art. 314: "Sólo para los efectos de la adopción se tendrá como menor de
 edad al que no cumple 21 años." -/

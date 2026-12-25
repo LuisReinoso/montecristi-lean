@@ -92,6 +92,14 @@ Art. 444, numeral 16: para las muestras biológicas, "el fiscal dispondrá en el
 el destino final de estas muestras". -/
 def plazoDestinoFinal (interesPericial : Bool) : Nat := if interesPericial then anios 1 else meses 3
 
+/-- Art. 444, numeral 18: la inspección de una carga perecible inmovilizada "se practicará dentro del plazo
+máximo de tres días contado desde la fecha en la que se ejecute la inmovilización."
+
+Art. 444, numeral 18: "Vencido el plazo, la inmovilización solo podrá mantenerse mediante decisión
+judicial motivada, a solicitud de la o el fiscal". -/
+def puedeSeguirInmovilizada (diasInmovilizada : Nat) (decisionJudicial : Bool) : Bool :=
+  decide (diasInmovilizada ≤ 3) || decisionJudicial
+
 /-! ## Arts. 460 a 466: diligencias -/
 
 /-- Art. 460, numeral 1: se puede impedir que alguien entre o salga del lugar "por un máximo de ocho

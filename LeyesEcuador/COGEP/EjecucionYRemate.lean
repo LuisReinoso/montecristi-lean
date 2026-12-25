@@ -27,6 +27,8 @@ inductive TituloDeEjecucion where
   | actaDeMediacion
   | prendaOReservaDeDominio
   | extranjeroHomologado
+  /-- Laudo arbitral expedido en el extranjero: no necesita homologación. -/
+  | laudoExtranjero
   | transaccionAprobada
   | transaccionSinProceso
   | conciliacionParcial
@@ -42,12 +44,34 @@ def TituloDeEjecucion.numeral : TituloDeEjecucion → Nat
   | .actaDeMediacion => 3
   | .prendaOReservaDeDominio => 4
   | .extranjeroHomologado => 5
+  | .laudoExtranjero => 5
   | .transaccionAprobada => 6
   | .transaccionSinProceso => 7
   | .conciliacionParcial => 8
   | .ordenDePagoMonitoria => 9
   | .hipoteca => 10
   | .otroDeLaLey => 11
+
+/-- Documentos expedidos en el extranjero que trata el numeral 5. -/
+inductive DocumentoExtranjero where
+  | sentencia
+  | laudoArbitral
+  | actaDeMediacion
+  deriving Repr, DecidableEq
+
+/-- Art. 363, numeral 5: si un documento extranjero es título de ejecución. La sentencia y el acta de
+mediación necesitan homologación. El laudo no: la Corte Constitucional condicionó el numeral en ese
+sentido (sentencia 6-22-IN/25, R.O.-S. 47, 7-VII-2025). -/
+def extranjeroEsTitulo (d : DocumentoExtranjero) (homologado : Bool) : Option TituloDeEjecucion :=
+  match d, homologado with
+  | .laudoArbitral, _ => some .laudoExtranjero
+  | _, true => some .extranjeroHomologado
+  | _, false => none
+
+/-- Sin homologación, el laudo es el único documento extranjero que se ejecuta. -/
+theorem sin_homologar_solo_el_laudo (d : DocumentoExtranjero) :
+    (extranjeroEsTitulo d false).isSome = true ↔ d = .laudoArbitral := by
+  cases d <;> simp [extranjeroEsTitulo]
 
 /-! ## Arts. 366, 372, 373, 375 y 379: mandamiento y oposición -/
 

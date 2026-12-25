@@ -24,10 +24,13 @@ inductive AgravanteGeneral where
   deriving Repr, DecidableEq
 
 /-- El numeral 20 (aprehensiones previas en delito flagrante) fue declarado inconstitucional por la
-sentencia 53-20-IN/21, y los numerales 25 y 26 los derogó la sentencia 51-25-IN/25. Los demás
-están vigentes. -/
+sentencia 53-20-IN/21, y los numerales 25 y 26 de 2025 cayeron con la sentencia 51-25-IN/25. La ley
+del R.O.-8S. 407 (11-XI-2026) agregó otro numeral 25.
+
+Art. 47, numeral 25: "Aprovecharse de la situación de desplazamiento interno forzado o de
+confinamiento forzado en que se encuentre la víctima para cometer la infracción". -/
 def AgravanteGeneral.vigente : AgravanteGeneral → Bool
-  | .n20 | .n25 | .n26 => false
+  | .n20 | .n26 => false
   | _ => true
 
 /-- Número de agravantes vigentes en una lista, para el Art. 44. -/
@@ -46,10 +49,10 @@ tipo. -/
 theorem numeral_20_no_agrava (r : Rango) : penaConAgravantes r 0 [.n20] = r := by
   simp [penaConAgravantes, agravantesVigentes, AgravanteGeneral.vigente, penaSegunCircunstancias]
 
-/-- Veinticuatro numerales siguen vigentes. -/
-theorem veinticuatro_vigentes :
+/-- Veinticinco numerales están vigentes. -/
+theorem veinticinco_vigentes :
     agravantesVigentes [.n1, .n2, .n3, .n4, .n5, .n6, .n7, .n8, .n9, .n10, .n11, .n12, .n13, .n14,
-      .n15, .n16, .n17, .n18, .n19, .n20, .n21a, .n21b, .n22, .n23, .n24, .n25, .n26] = 24 := by
+      .n15, .n16, .n17, .n18, .n19, .n20, .n21a, .n21b, .n22, .n23, .n24, .n25, .n26] = 25 := by
   decide
 
 /-! ## Arts. 61 y 68: expulsión y derechos de participación -/

@@ -107,14 +107,19 @@ meses, contados desde que la infracción se comete. De haberse iniciado el proce
 contravención, la prescripción operará en el plazo de un año, contados desde el inicio del
 procedimiento."
 
-Plazo en días. `procesoIniciado` dice desde dónde se cuenta: la comisión, el inicio de la
+Art. 417, numeral 7: "En los delitos de terrorismo, financiación del terrorismo y delincuencia
+organizada, el ejercicio público de la acción prescribirá" en "el tiempo equivalente al máximo de la pena
+privativa de libertad prevista para la conducta atribuida, aumentada en la mitad", haya o no proceso.
+
+Plazo en días. `crimenOrganizado` marca los delitos del numeral 7. `procesoIniciado` dice desde dónde se cuenta: la comisión, el inicio de la
 instrucción, la citación de la querella o el inicio del procedimiento. -/
 def plazoPrescripcionAccion (i : Infraccion) (a : Accion) (procesoIniciado : Bool)
-    (penaMaximaDias : Nat) : Nat :=
+    (penaMaximaDias : Nat) (crimenOrganizado : Bool := false) : Nat :=
   match i, a, procesoIniciado with
   | .contravencion, _, false => meses 3
   | .contravencion, _, true => anios 1
-  | .delito, .publica, _ => max penaMaximaDias (anios 5)
+  | .delito, .publica, _ =>
+    max (if crimenOrganizado then penaMaximaDias + penaMaximaDias / 2 else penaMaximaDias) (anios 5)
   | .delito, .privada, false => meses 6
   | .delito, .privada, true => anios 2
 
@@ -124,20 +129,31 @@ def accionPrescrita (c : Categoria) (plazo diasTranscurridos : Nat) : Bool :=
   !imprescriptible c && decide (plazo < diasTranscurridos)
 
 /-- La acción pública por un delito nunca prescribe en menos de cinco años, haya o no proceso. -/
-theorem accion_publica_al_menos_cinco_anios (p : Nat) (iniciado : Bool) :
-    anios 5 ≤ plazoPrescripcionAccion .delito .publica iniciado p := by
+theorem accion_publica_al_menos_cinco_anios (p : Nat) (iniciado crimen : Bool) :
+    anios 5 ≤ plazoPrescripcionAccion .delito .publica iniciado p crimen := by
   cases iniciado <;> simp only [plazoPrescripcionAccion] <;> omega
 
-/-- Por encima de cinco años, el plazo es el máximo de la pena del tipo. -/
+/-- Por encima de cinco años, el plazo es el máximo de la pena del tipo, salvo en los delitos del
+numeral 7. -/
 theorem accion_publica_igual_al_maximo {p : Nat} (h : anios 5 ≤ p) (iniciado : Bool) :
     plazoPrescripcionAccion .delito .publica iniciado p = p := by
-  cases iniciado <;> simp only [plazoPrescripcionAccion] <;> omega
+  cases iniciado <;> simp only [plazoPrescripcionAccion, Bool.false_eq_true, reduceIte] <;> omega
+
+/-- En los delitos del numeral 7 se suma la mitad: constituir un grupo de delincuencia organizada
+(veintidós a veintiséis años) prescribe a los treinta y nueve años. -/
+example : plazoPrescripcionAccion .delito .publica false (anios 26) true = anios 39 := by decide
+
+/-- El numeral 7 nunca acorta el plazo. -/
+theorem crimen_organizado_no_acorta (p : Nat) (iniciado : Bool) :
+    plazoPrescripcionAccion .delito .publica iniciado p ≤
+      plazoPrescripcionAccion .delito .publica iniciado p true := by
+  cases iniciado <;> simp only [plazoPrescripcionAccion, Bool.false_eq_true, reduceIte] <;> omega
 
 /-- A más pena, más plazo. -/
-theorem accion_publica_monotona {p q : Nat} (h : p ≤ q) (iniciado : Bool) :
-    plazoPrescripcionAccion .delito .publica iniciado p ≤
-      plazoPrescripcionAccion .delito .publica iniciado q := by
-  cases iniciado <;> simp only [plazoPrescripcionAccion] <;> omega
+theorem accion_publica_monotona {p q : Nat} (h : p ≤ q) (iniciado crimen : Bool) :
+    plazoPrescripcionAccion .delito .publica iniciado p crimen ≤
+      plazoPrescripcionAccion .delito .publica iniciado q crimen := by
+  cases iniciado <;> cases crimen <;> simp only [plazoPrescripcionAccion, Bool.false_eq_true, reduceIte] <;> omega
 
 /-- El asesinato prescribe a los treinta años; el homicidio, a los trece; un delito de uno a tres
 años, a los cinco. -/
@@ -240,8 +256,10 @@ theorem pena_prescribe_despues_de_cumplirse (d : Nat) : d ≤ plazoPrescripcionP
   simp only [plazoPrescripcionPena]
   omega
 
-/-- La pena más larga posible (cuarenta años, Art. 59) prescribe a los sesenta años. -/
-example : plazoPrescripcionPena .privativa penaMaxima = anios 60 := by decide
+/-- La pena más larga por un solo delito (cuarenta años, Art. 59) prescribe a los sesenta años; la
+acumulada de sesenta, a los noventa. -/
+example : plazoPrescripcionPena .privativa penaMaxima = anios 60 ∧
+    plazoPrescripcionPena .privativa penaMaximaAcumulada = anios 90 := by decide
 
 /-- Sin declaración no hay prescripción, pase el tiempo que pase. -/
 theorem sin_declaracion_no_prescribe (c : Categoria) (plazo dias : Nat) :

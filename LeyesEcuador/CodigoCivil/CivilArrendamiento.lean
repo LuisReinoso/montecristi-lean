@@ -15,6 +15,12 @@ Lean prueba, entre otras cosas, que el desahucio general del Art. 1892 y el
 de casas y almacenes del Art. 1917 piden la misma anticipación, que la rebaja
 por reparaciones no pasa de la renta (Art. 1869) y que las penas de las dos
 partes por no presentarse al transporte no suman más que el flete (Art. 1954).
+
+En los perímetros urbanos rige primero la Ley de Inquilinato, que toma al Código
+Civil como ley supletoria (R.O.-7S. 433, 21-XII-2026). Allí el desahucio se
+notifica con noventa días y el arrendatario tiene derecho a dos años de duración
+mínima, salvo excepciones. Los plazos de los Arts. 1892, 1897 y 1917 que siguen
+son los del Código Civil.
 -/
 
 namespace LeyesEcuador.CodigoCivil.Arrendamiento

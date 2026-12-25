@@ -98,13 +98,13 @@ theorem seguridad_solo_suma (es : List Egreso) (ps : List ProgramaDeSeguridad) :
   simp [gastoComputable]
 
 /-- Un municipio con 45 en personal, 65 en obra pública y 0 en seguridad no llega
-al 70 %; si además gasta 40 en un programa de seguridad que cumple las
+al 70 % que rige desde 2028; si además gasta 40 en un programa de seguridad que cumple las
 condiciones, sí. El programa entra como egreso del grupo 73. -/
 example :
     let obra : Egreso := ⟨75, 1, 1, 65, true⟩
     let programa : ProgramaDeSeguridad := ⟨40, true, true, true, 0⟩
-    cumpleReglaAsignacionMinima [(51, 45), (75, 65)] (gastoComputable [obra] []) = false ∧
-      cumpleReglaAsignacionMinima [(51, 45), (75, 65), (73, 40)]
+    cumpleReglaAsignacionMinima 2028 [(51, 45), (75, 65)] (gastoComputable [obra] []) = false ∧
+      cumpleReglaAsignacionMinima 2028 [(51, 45), (75, 65), (73, 40)]
         (gastoComputable [obra] [programa]) = true := by decide
 
 /-- Destino de un recurso (Art. 219). -/
