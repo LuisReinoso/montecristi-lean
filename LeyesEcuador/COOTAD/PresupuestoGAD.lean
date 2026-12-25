@@ -40,22 +40,34 @@ example : diaDelAnio 12 31 = 365 := by decide
 /-- Art. 216: "El ejercicio financiero de los gobiernos autónomos
 descentralizados se iniciará el primero de enero y terminará el treinta y uno
 de diciembre de cada año". "No podrá mantenerse ni prorrogarse la vigencia del
-presupuesto del año anterior." Un presupuesto solo rige en su propio año, con una excepción: la
-transitoria tercera de la ley del R.O.-6S. 229 (23-II-2026) hace que los GAD obligados a la regla de
-asignación mínima (Art. 198.1) empiecen 2027 con el presupuesto codificado al 31 de diciembre de
-2026. La relación con el Art. 107 del COPLAFIP está en I-743. -/
-def presupuestoRige (obligadoALaRegla : Bool) (anioDelPresupuesto anioEnCurso : Nat) : Bool :=
+presupuesto del año anterior." Un presupuesto solo rige en su propio año, con dos excepciones. En los
+años en que toman posesión nuevas autoridades, el Art. 107 del COPLAFIP prorroga el anterior hasta
+aprobar el nuevo (I-743). Y la transitoria tercera de la ley del R.O.-6S. 229 (23-II-2026) hace que
+los GAD obligados a la regla de asignación mínima (Art. 198.1) empiecen 2027 con el presupuesto
+codificado al 31 de diciembre de 2026. -/
+def presupuestoRige (obligadoALaRegla anioDePosesion : Bool)
+    (anioDelPresupuesto anioEnCurso : Nat) : Bool :=
   anioDelPresupuesto == anioEnCurso
+    || (anioDePosesion && anioDelPresupuesto + 1 == anioEnCurso)
     || (obligadoALaRegla && anioDelPresupuesto == 2026 && anioEnCurso == 2027)
 
-/-- Fuera de 2026, el presupuesto no pasa al año siguiente. -/
+/-- Sin nuevas autoridades, y fuera de 2026, el presupuesto no pasa al año siguiente. -/
 theorem no_se_prorroga (o : Bool) {a : Nat} (h : a ≠ 2026) :
-    presupuestoRige o a (a + 1) = false := by
+    presupuestoRige o false a (a + 1) = false := by
   simp [presupuestoRige, h]
 
-/-- El de 2026 sí pasa a 2027, solo para los GAD obligados a la regla. -/
-example : presupuestoRige true 2026 2027 = true := by decide
-example : presupuestoRige false 2026 2027 = false := by decide
+/-- El año de la posesión rige el del año anterior, nunca uno más viejo. -/
+theorem se_prorroga_un_solo_anio (o : Bool) (a : Nat) :
+    presupuestoRige o true a (a + 1) = true ∧ presupuestoRige o true a (a + 2) = false := by
+  constructor
+  · simp [presupuestoRige]
+  · simp only [presupuestoRige, Bool.or_eq_false_iff, Bool.and_eq_false_iff, beq_eq_false_iff_ne]
+    omega
+
+/-- El de 2026 pasa a 2027 en los GAD obligados a la regla; en los demás, solo si hay posesión. -/
+example : presupuestoRige true false 2026 2027 = true ∧
+    presupuestoRige false false 2026 2027 = false ∧
+    presupuestoRige false true 2026 2027 = true := by decide
 
 /-! ## Arts. 233 a 248: el calendario -/
 

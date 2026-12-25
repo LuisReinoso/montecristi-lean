@@ -298,7 +298,8 @@ def mesesSinGozar (c : Clase) (hoy ultimoGoce : Nat) (actoContrario : Option Nat
 
 /-- Art. 929: se extingue por la resolución del derecho del que la constituyó, "Por la llegada del día o el cumplimiento de
 la condición", "Por la confusión, o sea la reunión perfecta e irrevocable de ambos predios en manos de un mismo dueño", "Por
-la renuncia del dueño del predio dominante" y "Por haberse dejado de gozar diez años." -/
+la renuncia del dueño del predio dominante" y "Por haberse dejado de gozar diez años." A las de agua se
+les aplica la Ley de Recursos Hídricos (`Acueducto.extinguidaPorLaLeyDeAguas`, I-1543). -/
 def extinguida (v : Vigencia) : Bool :=
   v.resueltoElDerechoDelConstituyente || v.llegoElDiaOLaCondicion || v.confusion || v.renunciaDelDominante ||
     decide (120 ≤ v.mesesSinGozar)

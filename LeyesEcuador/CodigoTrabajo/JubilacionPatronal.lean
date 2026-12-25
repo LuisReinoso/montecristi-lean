@@ -168,14 +168,16 @@ def fondoGlobalExtingueLaObligacion (actaAnteNotarioOAutoridad : Bool) : Bool :=
 empleador tendrá derecho a que del fondo de jubilación formado de acuerdo con
 la regla 1, se le rebaje la suma total que hubiere depositado en el Instituto
 Ecuatoriano de Seguridad Social en concepto de aporte del empleador o por
-fondo de reserva del mismo." La rebaja no deja el haber bajo cero (I-139).
+fondo de reserva del mismo." La rebaja no deja el haber bajo cero (I-139). Solo se
+rebaja el fondo de reserva, no el aporte del empleador: es el precedente obligatorio
+de la Corte Nacional (Resolución 16-2025, R.O.-6S. 159, 7-XI-2025; I-273).
 
 Art. 216, último inciso: "En todo caso se tomarán en cuenta para la rebaja del haber
 individual de jubilación, los valores que por fondos de reserva hubiese legalmente
 depositado el empleador o entregado al trabajador." -/
-def haberNetoDelAfiliado (haber depositadoEnIess fondosEntregadosAlTrabajador : Centavos) :
+def haberNetoDelAfiliado (haber fondoDepositadoEnIess fondosEntregadosAlTrabajador : Centavos) :
     Centavos :=
-  haber - (depositadoEnIess + fondosEntregadosAlTrabajador)
+  haber - (fondoDepositadoEnIess + fondosEntregadosAlTrabajador)
 
 /-- Da lo mismo depositar el fondo de reserva o entregarlo cada mes al trabajador. -/
 example : haberNetoDelAfiliado (usd 12500) (usd 5000) 0 = usd 7500 ∧

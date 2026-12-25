@@ -402,7 +402,9 @@ colectiva en el sector público prevista en el presente Título, se aplica
 de las enmiendas constitucionales en el Registro Oficial Suplemento No. 653 de
 21 de diciembre de 2015, tenían la calidad de trabajadores en el sector
 público, siempre y cuando no hubieren cambiado con posterioridad su régimen."
-Recibe la fecha desde la que la persona era trabajadora del sector público. -/
+Recibe la fecha desde la que la persona era trabajadora del sector público. El
+artículo se aplica como está, aunque la Corte Constitucional anuló en 2018 las
+enmiendas que nombra (I-274). -/
 def negociacionColectivaPublicaAplica (fechaDeIngresoComoTrabajador : Nat)
     (cambioDeRegimen : Bool) : Bool :=
   decide (fechaDeIngresoComoTrabajador < fechaDeLasEnmiendasDe2015) && !cambioDeRegimen

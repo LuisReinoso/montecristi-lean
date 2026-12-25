@@ -202,11 +202,11 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Código Monetario | 579 | 291 | 257 | 31 | 0 | 645 |
 | COPLAFIP | 234 | 133 | 96 | 5 | 0 | 310 |
 | COOTAD | 649 | 195 | 360 | 94 | 0 | 385 |
-| Código Tributario | 415 | 150 | 151 | 114 | 0 | 236 |
+| Código Tributario | 415 | 150 | 151 | 114 | 0 | 235 |
 | Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 345 |
 | Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 106 |
 | LOGJCC | 202 | 95 | 107 | 0 | 0 | 197 |
-| Personas con Discapacidad | 144 | 44 | 100 | 0 | 0 | 104 |
+| Personas con Discapacidad | 144 | 44 | 100 | 0 | 0 | 105 |
 | LOSEP | 173 | 90 | 82 | 1 | 0 | 222 |
 | Ley de Compañías | 723 | 376 | 324 | 23 | 0 | 680 |
 | LRTI | 229 | 92 | 99 | 38 | 0 | 268 |

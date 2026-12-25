@@ -246,7 +246,7 @@ innumerado-tras-156-5,sin_regla,,derecho a conocer los resultados y a su confide
 213,formalizado,LeyesEcuador/CodigoTrabajo/FondoReservaDisponibilidad.lean,el trabajador puede pactar un porcentaje mayor al 10 %
 214,sin_regla,,reglamento del Presidente para operaciones de descuento de títulos hipotecarios
 215,sin_regla,,remite a las normas del IESS para trabajadores aún no incorporados
-216,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,"25 años de servicio, haber individual, pensión mínima y tope, piso del fondo global, rebaja por lo depositado en el IESS; I-136 a I-139"
+216,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,"25 años de servicio, haber individual, pensión mínima y tope, piso del fondo global, rebaja por el fondo de reserva; I-136 a I-139, I-273"
 217,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,pensión a los herederos durante un año; I-140
 218,sin_regla,,la tabla de coeficientes es un anexo del Registro Oficial que el texto no trae; I-138
 219,formalizado,LeyesEcuador/CodigoTrabajo/JubilacionPatronal.lean,las pensiones jubilares no pagan impuesto
@@ -557,7 +557,7 @@ innumerado-tras-346-3,sin_regla,,Remite a las normas y procedimientos generales 
 517,sin_regla,,atribuciones de los presidentes de los tribunales
 518,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,requisitos del Director Regional y del secretario
 519,sin_regla,,planteamiento de reclamaciones y comparecencia para conciliar
-520,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,multas por no comparecer: tope del Art. 628 según la instancia
+520,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,"multas por no comparecer según la instancia, con los montos de I-272"
 521,sin_regla,,"fallos contradictorios; nombra el CONESUP, organismo extinto"
 522,formalizado,LeyesEcuador/CodigoTrabajo/AutoridadesTrabajo.lean,plazos de dos días para apelar y para fallar honorarios
 523,sin_regla,,delito de concusión en los honorarios
@@ -666,7 +666,7 @@ innumerado-tras-557-1,derogado,,
 625,sin_regla,,"jueces como inspectores donde no los hay, sin cifra"
 626,sin_regla,,demandas individuales por otros conceptos
 627,sin_regla,,"las sanciones se imponen en acta, previa audiencia"
-628,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,"topes de multas: 200 dólares el Director Regional, 50 jueces e inspectores; I-227"
+628,formalizado,LeyesEcuador/CodigoTrabajo/Sanciones.lean,"multas de 3 a 20 salarios básicos el Director Regional y hasta 3 jueces e inspectores (precedente 03-2017); el texto dice 200 y 50 dólares; I-272"
 629,sin_regla,,"recursos contra multas, sin cifra"
 630,sin_regla,,"procedimiento coactivo; cita el Código de Procedimiento Civil, derogado"
 631,sin_regla,,"competencia para imponer sanciones, enumeración"

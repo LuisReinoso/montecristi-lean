@@ -10,9 +10,11 @@ que se aplican a quien no comparece ante un tribunal (Art. 520), la multa a un
 inspector que se extralimita (Art. 547) y la multa por temeridad o mala fe en
 un juicio, medida en remuneraciones básicas (Art. 588).
 
-Las cifras en dólares están como dice el texto. Lexis trae una nota (que no es
-ley) según la cual el Art. 628 fue reformado tácitamente. Esa lectura no se
-modela: ver I-227.
+El Art. 628 conserva topes de 200 y 50 dólares. La Corte Nacional declaró en un
+precedente obligatorio (Resolución 03-2017, R.O.-S. 962, 14-III-2017) que se
+aplican las multas del Mandato Constituyente 8, Art. 7, medidas en salarios
+básicos unificados. El modelo sigue el precedente (I-272) y guarda las cifras
+del texto para compararlas.
 -/
 
 namespace LeyesEcuador.CodigoTrabajo
@@ -20,33 +22,57 @@ namespace LeyesEcuador.CodigoTrabajo
 
 /-! ## Art. 628: topes generales -/
 
-/-- Art. 628: "el Director Regional del Trabajo podrá imponer multas de hasta doscientos dólares de los Estados Unidos de América" -/
-def multaMaximaDirectorRegional : Centavos := usd 200
+/-- Art. 628: "el Director Regional del Trabajo podrá imponer multas de hasta doscientos dólares de los Estados Unidos de América". Cifra del texto, desplazada (I-272). -/
+def topeDelTextoDirectorRegional : Centavos := usd 200
 
-/-- Art. 628: "Los jueces y los inspectores del trabajo podrán imponer multas hasta de cincuenta dólares de los Estados Unidos de América." -/
-def multaMaximaJuezOInspector : Centavos := usd 50
+/-- Art. 628: "Los jueces y los inspectores del trabajo podrán imponer multas hasta de cincuenta dólares de los Estados Unidos de América." Cifra del texto, desplazada (I-272). -/
+def topeDelTextoJuezOInspector : Centavos := usd 50
 
-/-- Art. 628: el Director Regional puede imponer más que un juez o un inspector. -/
-theorem director_puede_mas : multaMaximaJuezOInspector < multaMaximaDirectorRegional := by
-  decide
+/-- Multa del Director Regional cuando no hay sanción especial: de tres a veinte
+salarios básicos (Mandato Constituyente 8, Art. 7; I-272). `sbu` es el salario
+básico del año. -/
+def multaMinimaDirectorRegional (sbu : Centavos) : Centavos := 3 * sbu
 
-/-- Art. 628 frente a la nota de Lexis (I-227): si el tope del Director Regional
-fuera entre tres y veinte salarios básicos de 2026 (US$ 482), el mínimo de ese
-tope (US$ 1.446) superaría los US$ 200 que dice el texto. No pueden valer a la vez. -/
-theorem tope_del_texto_no_es_el_de_la_nota : ¬ (3 * usd 482 ≤ multaMaximaDirectorRegional) := by
+def multaMaximaDirectorRegional (sbu : Centavos) : Centavos := 20 * sbu
+
+/-- Multa de los jueces y los inspectores: hasta tres salarios básicos (Mandato
+Constituyente 8, Art. 7; I-272). -/
+def multaMaximaJuezOInspector (sbu : Centavos) : Centavos := 3 * sbu
+
+def multaDirectorRegionalValida (sbu monto : Centavos) : Bool :=
+  decide (multaMinimaDirectorRegional sbu ≤ monto) &&
+    decide (monto ≤ multaMaximaDirectorRegional sbu)
+
+/-- En 2026 (US$ 482) el Director Regional multa entre US$ 1.446 y US$ 9.640. -/
+example : multaMinimaDirectorRegional (usd 482) = usd 1446 ∧
+    multaMaximaDirectorRegional (usd 482) = usd 9640 ∧
+    multaDirectorRegionalValida (usd 482) (usd 200) = false := by decide
+
+/-- La multa más baja del Director Regional es la más alta de un juez o un inspector. -/
+theorem director_empieza_donde_acaba_el_juez (sbu : Centavos) :
+    multaMinimaDirectorRegional sbu = multaMaximaJuezOInspector sbu := rfl
+
+/-- El Director Regional puede imponer más que un juez o un inspector. -/
+theorem director_puede_mas (sbu : Nat) (h : 0 < sbu) :
+    multaMaximaJuezOInspector sbu < multaMaximaDirectorRegional sbu := by
+  show 3 * sbu < 20 * sbu
+  omega
+
+/-- Las dos reglas no caben juntas: en 2026 el mínimo del precedente supera el
+tope que dice el Art. 628. -/
+theorem tope_del_texto_no_alcanza_el_minimo :
+    topeDelTextoDirectorRegional < multaMinimaDirectorRegional (usd 482) := by
   decide
 
 /-! ## Art. 520: comparecencia ante tribunales -/
 
-/-- Art. 520: "pudiendo éstos imponer una multa en el monto previsto en el artículo 628 de este Código, para los inspectores de trabajo, si se tratare de tribunales de primera instancia, y en el monto previsto para el Director Regional del Trabajo, al tratarse de tribunales de segunda instancia" -/
-def multaMaximaPorComparecencia (segundaInstancia : Bool) : Centavos :=
-  if segundaInstancia then multaMaximaDirectorRegional else multaMaximaJuezOInspector
+/-- Art. 520: "pudiendo éstos imponer una multa en el monto previsto en el artículo 628 de este Código, para los inspectores de trabajo, si se tratare de tribunales de primera instancia, y en el monto previsto para el Director Regional del Trabajo, al tratarse de tribunales de segunda instancia". Los montos son los que hoy se aplican en lugar del Art. 628 (I-272). -/
+def multaMaximaPorComparecencia (sbu : Centavos) (segundaInstancia : Bool) : Centavos :=
+  if segundaInstancia then multaMaximaDirectorRegional sbu else multaMaximaJuezOInspector sbu
 
-/-- Art. 520: en segunda instancia el tope es el del Director Regional. -/
-example : multaMaximaPorComparecencia true = usd 200 := by decide
-
-/-- Art. 520: en primera instancia el tope es el de los inspectores. -/
-example : multaMaximaPorComparecencia false = usd 50 := by decide
+/-- Con el salario básico de 2026: US$ 9.640 en segunda instancia y US$ 1.446 en primera. -/
+example : multaMaximaPorComparecencia (usd 482) true = usd 9640 ∧
+    multaMaximaPorComparecencia (usd 482) false = usd 1446 := by decide
 
 /-! ## Art. 547: inspector que se extralimita -/
 

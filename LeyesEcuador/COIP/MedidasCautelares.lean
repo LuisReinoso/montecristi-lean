@@ -205,19 +205,18 @@ def prisionCaducada (penaMaximaDias diasPreso : Nat) (t : TiempoExcluido)
 
 /-- Sin recusaciones negadas ni extradición, la caducidad del COIP es la del Art. 77.9 de la
 Constitución. -/
-theorem caducada_como_art77 (d dias demora : Nat) :
-    prisionCaducada d dias ⟨demora, 0, 0⟩ false =
-      Constitucion.prisionCaducada (claseDelito d) dias demora := by
+theorem caducada_como_art77 (d dias demora : Nat) (s : Bool) :
+    prisionCaducada d dias ⟨demora, 0, 0⟩ s =
+      Constitucion.prisionCaducada (claseDelito d) dias demora s := by
   simp [prisionCaducada, Constitucion.prisionCaducada, caducidad_como_art77]
 
 /-- El COIP nunca hace caducar la orden antes que la Constitución: solo excluye más días. -/
 theorem coip_no_acorta_el_plazo (d dias : Nat) (t : TiempoExcluido) (s : Bool)
     (h : prisionCaducada d dias t s = true) :
-    Constitucion.prisionCaducada (claseDelito d) dias t.demoraDelProcesado = true := by
+    Constitucion.prisionCaducada (claseDelito d) dias t.demoraDelProcesado s = true := by
   rw [← caducada_como_art77]
-  simp only [prisionCaducada, Bool.and_eq_true, Bool.not_eq_true', decide_eq_true_eq,
-    Bool.not_false, Bool.true_and] at h ⊢
-  omega
+  simp only [prisionCaducada, Bool.and_eq_true, Bool.not_eq_true', decide_eq_true_eq] at h ⊢
+  exact ⟨h.1, by omega⟩
 
 /-- Un delito de tres a cinco años: la orden caduca al día 181. Uno de cinco a siete años, al día
 366. -/

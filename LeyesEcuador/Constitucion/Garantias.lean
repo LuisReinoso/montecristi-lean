@@ -35,13 +35,48 @@ def habeasEnPlazo (horasHastaAudiencia horasHastaResolucion : Nat) : Bool :=
 example : habeasEnPlazo 24 24 = true := by decide
 example : habeasEnPlazo 25 0 = false := by decide
 
+/-- Por qué está privada de la libertad la persona, cuando la privación es legal. -/
+inductive TituloDePrivacion where
+  /-- Prisión preventiva u otra medida cautelar. -/
+  | medidaCautelar
+  /-- Cumplimiento de una pena con sentencia ejecutoriada. -/
+  | condena
+  deriving Repr, DecidableEq
+
+/-- Cuándo la tortura lleva a la libertad si la privación es legal, según la sentencia 365-18-JH/21
+(I-269). Con una medida cautelar, el juez la ordena si es la medida adecuada para proteger la
+integridad. Con una condena, dicta medidas de protección y solo en casos excepcionales cambia la pena
+por una alternativa. Los dos juicios se reciben como datos. -/
+def libertadPorTortura (t : TituloDePrivacion) (esLaMedidaAdecuada casoExcepcional : Bool) : Bool :=
+  match t with
+  | .medidaCautelar => esLaMedidaAdecuada
+  | .condena => esLaMedidaAdecuada && casoExcepcional
+
 /-- Art. 89: "En caso de privación ilegítima o arbitraria, se dispondrá la libertad". También:
 "En caso de verificarse cualquier forma de tortura, trato inhumano, cruel o degradante se
-dispondrá la libertad de la víctima". -/
-def ordenaLibertad (ilegitimaOArbitraria torturaOTratoInhumano : Bool) : Bool :=
-  ilegitimaOArbitraria || torturaOTratoInhumano
+dispondrá la libertad de la víctima". Si la privación es legal, la segunda regla se aplica con los
+criterios de la Corte Constitucional (I-269). -/
+def ordenaLibertad (ilegitimaOArbitraria torturaOTratoInhumano : Bool) (t : TituloDePrivacion)
+    (esLaMedidaAdecuada casoExcepcional : Bool) : Bool :=
+  ilegitimaOArbitraria ||
+    (torturaOTratoInhumano && libertadPorTortura t esLaMedidaAdecuada casoExcepcional)
 
-theorem privacion_legitima_sin_tortura_no_libera : ordenaLibertad false false = false := rfl
+theorem privacion_legitima_sin_tortura_no_libera (t : TituloDePrivacion) (a e : Bool) :
+    ordenaLibertad false false t a e = false := rfl
+
+/-- La privación ilegítima libera siempre, haya o no tortura. -/
+theorem privacion_ilegitima_libera (tortura : Bool) (t : TituloDePrivacion) (a e : Bool) :
+    ordenaLibertad true tortura t a e = true := rfl
+
+/-- La tortura por sí sola no obliga a liberar: falta el juicio sobre la medida adecuada. -/
+theorem tortura_no_libera_por_si_sola (t : TituloDePrivacion) (e : Bool) :
+    ordenaLibertad false true t false e = false := by
+  cases t <;> rfl
+
+/-- Lo que libera a una persona condenada también liberaría a una procesada. -/
+theorem condena_es_mas_exigente (a e : Bool) (h : libertadPorTortura .condena a e = true) :
+    libertadPorTortura .medidaCautelar a e = true := by
+  cases a <;> simp_all [libertadPorTortura]
 
 /-- Art. 86, numeral 3: "Se presumirán ciertos los fundamentos alegados por la persona
 accionante cuando la entidad pública requerida no demuestre lo contrario o no suministre

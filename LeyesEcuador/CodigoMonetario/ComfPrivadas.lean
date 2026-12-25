@@ -345,9 +345,9 @@ def subsidiariaPuedeInvertir : DestinoDeInversion → Bool
 
 /-- Cuánto puede invertir un banco en empresas de finanzas tecnológicas. Art. 419: "hasta el 1% de su
 patrimonio en entidades de finanzas tecnológicas". La sentencia 6-23-IN/26 expulsó el Art. 439.3, que
-prohibía a los bancos tener capital de las compañías de servicios financieros tecnológicos. Si el cupo
-también alcanza a esas compañías está abierto en I-1463; la inversión sigue sujeta a las
-autorizaciones y controles que correspondan. -/
+prohibía a los bancos tener capital de las compañías de servicios financieros tecnológicos. El cupo
+también alcanza a esas compañías (I-1463); la inversión sigue sujeta a las autorizaciones y controles
+que correspondan. -/
 def cupoFintech (patrimonio : Nat) : Nat := porcentaje 1 patrimonio
 
 example : cupoFintech (usd 80000000) = usd 800000 := by decide
