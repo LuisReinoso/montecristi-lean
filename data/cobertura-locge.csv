@@ -1,0 +1,109 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto de la ley
+2,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,entidades financieras con acciones del Estado fuera del control
+3,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,cuándo un recurso deja de ser público
+4,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,entidades privadas y delegatarias
+5,sin_regla,,fines del sistema de control
+6,sin_regla,,componentes del sistema: control interno y externo
+7,sin_regla,,normas que dicta la Contraloría
+8,sin_regla,,gestiones que se examinan
+9,sin_regla,,concepto y elementos del control interno
+10,sin_regla,,clases de actividades institucionales
+11,sin_regla,,normas de control interno que se deben tener en cuenta
+12,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,"control previo, continuo y posterior"
+13,sin_regla,,finalidad de la contabilidad gubernamental
+14,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,informe previo y pago de los auditores internos
+15,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,prohibiciones de los auditores internos
+16,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,plan anual hasta el 30 de septiembre
+17,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,remisión de informes internos en ocho días de término
+18,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,la auditoría no modifica resoluciones que definieron una situación
+18.1,sin_regla,,"la Contraloría hace los controles que considere necesarios a la contratación pública; texto del R.O.-4S. 140, 7-X-2025"
+19,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,examen especial posterior a la ejecución
+20,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,opinión en la auditoría financiera
+21,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,la auditoría de gestión no lleva opinión
+22,sin_regla,,"facultad de auditar estudios ambientales, con remisión a una ley derogada"
+23,sin_regla,,objeto de la auditoría de obras
+23.1,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,auditoría forense preventiva en cualquier momento
+23.2,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,auditoría forense detectiva obligatoria con indicios
+23.3,sin_regla,,objeto de la auditoría informática
+24,sin_regla,,planificación y evaluación de la auditoría
+25,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,impedimentos del auditor
+26,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,término de 180 días para el informe y de 30 para aprobarlo
+27,sin_regla,,normas técnicas de la auditoría ambiental
+28,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,auditoría por compañías privadas
+29,sin_regla,,naturaleza de la Contraloría
+30,sin_regla,,fuentes de financiamiento; texto anterior a la Ley Orgánica de Integridad Pública
+31,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean LeyesEcuador/Contraloria/ContraloriaCobro.lean,"declaraciones patrimoniales, consultas, títulos incobrables y medidas cautelares; los demás numerales listan atribuciones"
+32,sin_regla,,remite el período y los requisitos del Contralor a la Constitución
+innumerado-tras-32-1,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean,organismos que el Contralor no puede integrar
+33,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean,subrogación del Contralor
+34,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean,inhabilidades para ser Contralor
+35,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean,cargos de libre remoción
+36,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean,delegación sin nueva delegación
+37,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean,decisiones sobre el personal
+38,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,presunción de legitimidad
+39,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,potestad exclusiva y requisitos de la determinación
+40,sin_regla,,deber general de diligencia; el grado de culpa está en el Art. 42
+41,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,órdenes superiores
+42,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,culpa leve
+43,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,pago indebido: principal y subsidiario
+44,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,responsabilidad solidaria
+45,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,causales de responsabilidad administrativa
+46,formalizado,LeyesEcuador/Contraloria/ContraloriaSanciones.lean,multa de una a veinte remuneraciones y destitución
+47,formalizado,LeyesEcuador/Contraloria/ContraloriaSanciones.lean,multa a terceros de diez a quinientos dólares
+48,formalizado,LeyesEcuador/Contraloria/ContraloriaSanciones.lean,quién sanciona y plazo para resolver
+49,formalizado,LeyesEcuador/Contraloria/ContraloriaSanciones.lean,término para impugnar la destitución
+50,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,la sanción no cierra la acción penal
+51,formalizado,LeyesEcuador/Contraloria/ContraloriaSanciones.lean,quién recauda las multas
+52,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,requisitos de la responsabilidad civil culposa
+53,formalizado,LeyesEcuador/Contraloria/ContraloriaGlosas.lean,"glosa, orden de reintegro y reconsideración"
+54,sin_regla,,"deberes de quienes dirigen la contratación, sin una condición propia"
+55,derogado,,"derogado por el R.O.-2S. 496, 9-II-2024"
+56,formalizado,LeyesEcuador/Contraloria/ContraloriaGlosas.lean,plazo de 180 días para resolver la glosa
+57,formalizado,LeyesEcuador/Contraloria/ContraloriaCobro.lean,cobro exclusivo por la Contraloría
+57.1,formalizado,LeyesEcuador/Contraloria/ContraloriaCobro.lean,retención al contratista deudor
+58,formalizado,LeyesEcuador/Contraloria/ContraloriaCobro.lean,cuándo una resolución queda ejecutoriada
+59,formalizado,LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,rectificación de errores de cálculo
+60,formalizado,LeyesEcuador/Contraloria/ContraloriaRevision.lean,causales de revisión
+61,formalizado,LeyesEcuador/Contraloria/ContraloriaRevision.lean,plazo y calificación del recurso de revisión
+62,formalizado,LeyesEcuador/Contraloria/ContraloriaRevision.lean LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,efectos de conceder la revisión
+63,formalizado,LeyesEcuador/Contraloria/ContraloriaCobro.lean LeyesEcuador/Contraloria/ContraloriaRevision.lean,fallo de la revisión y ejecutoria
+64,formalizado,LeyesEcuador/Contraloria/ContraloriaRevision.lean,cuándo no procede la revisión
+65,formalizado,LeyesEcuador/Contraloria/ContraloriaPenal.lean,camino del informe con indicios penales
+66,formalizado,LeyesEcuador/Contraloria/ContraloriaPenal.lean,indicios que encuentra la auditoría interna
+66.1,formalizado,LeyesEcuador/Contraloria/ContraloriaPenal.lean,bienes en paraísos fiscales
+67,formalizado,LeyesEcuador/Contraloria/ContraloriaPenal.lean,otros indicios penales
+68,formalizado,LeyesEcuador/Contraloria/ContraloriaPenal.lean,liquidación de daños sin acusación particular
+69,formalizado,LeyesEcuador/Contraloria/ContraloriaRevision.lean,actos que se pueden impugnar
+70,sin_regla,,"remite los términos de la demanda a la Ley de la Jurisdicción Contencioso Administrativa, hoy el COGEP"
+71,formalizado,LeyesEcuador/Contraloria/ContraloriaRevision.lean LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,"caducidad de siete años, un año y tres años"
+72,formalizado,LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,la caducidad se declara de oficio
+73,formalizado,LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,prescripción de diez años
+74,formalizado,LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,interrupción de la prescripción
+75,formalizado,LeyesEcuador/Contraloria/ContraloriaResponsabilidad.lean,responsabilidad de quien deja caducar o prescribir
+76,formalizado,LeyesEcuador/Contraloria/ContraloriaColaboracion.lean,entrega de información pedida por escrito
+innumerado-tras-76-1,formalizado,LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,destrucción de información clasificada
+77,sin_regla,,lista de atribuciones de las autoridades
+78,sin_regla,,contenido de las regulaciones de la Contraloría
+79,sin_regla,,deberes del personal de auditoría
+80,sin_regla,,otros organismos de control informan a la Contraloría
+81,formalizado,LeyesEcuador/Contraloria/ContraloriaColaboracion.lean,información de las instituciones financieras
+82,formalizado,LeyesEcuador/Contraloria/ContraloriaCaducidad.lean,conservación de registros por cinco años
+83,sin_regla,,desconcentración
+84,formalizado,LeyesEcuador/Contraloria/ContraloriaCobro.lean,inicio de los intereses
+85,formalizado,LeyesEcuador/Contraloria/ContraloriaRevision.lean,denegación tácita
+86,sin_regla,,responsabilidad por ejercicio indebido del control; remite los plazos a la ley
+87,formalizado,LeyesEcuador/Contraloria/ContraloriaColaboracion.lean,nombres reservados
+88,formalizado,LeyesEcuador/Contraloria/ContraloriaColaboracion.lean,"acceso a la información, destitución y multa"
+89,formalizado,LeyesEcuador/Contraloria/ContraloriaAuditoria.lean,quién firma los informes
+90,formalizado,LeyesEcuador/Contraloria/ContraloriaGlosas.lean,notificación e inicio del plazo
+91,formalizado,LeyesEcuador/Contraloria/ContraloriaColaboracion.lean,discrepancias en el informe
+92,formalizado,LeyesEcuador/Contraloria/ContraloriaOrganizacion.lean,recomendaciones obligatorias
+93,formalizado,LeyesEcuador/Contraloria/ContraloriaColaboracion.lean,patrocinio de un abogado
+94,formalizado,LeyesEcuador/Contraloria/ContraloriaColaboracion.lean,acción popular
+95,sin_regla,,facultad de dictar regulaciones
+96,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,delegatarias de servicios públicos
+97,formalizado,LeyesEcuador/Contraloria/ContraloriaAmbito.lean,contratación de las entidades privadas
+98,sin_regla,,examen anual de la reserva internacional
+99,sin_regla,,derogatorias
+100,sin_regla,,reformas a otras leyes

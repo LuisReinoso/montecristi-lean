@@ -949,6 +949,86 @@ compararon palabra por palabra con el OCR del R.O.-4S. 140 y no hay diferencias 
 - El Art. 68 remite al "artículo 58.3", de la numeración anterior, y el Art. 72 al "artículo precedente", que hoy
   trata de otra cosa (I-2113). Son errores de la ley, no de la copia.
 
+## Ley Orgánica de la Contraloría General del Estado (LOCGE)
+
+Ley 2002-73, Suplemento del R.O. 595, 12-VI-2002.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL | 1-VII-2026 | <https://www.dspace.espol.edu.ec/bitstream/123456789/69289/1/LEY_ORG%c3%81NICA_DE_LA_CONTRALOR%c3%8dA_GENERAL_DEL_ESTADO_1-07-2026.pdf> |
+
+El archivo local es `data/raw/comparacion/locge-edicioneslegales-2026.pdf`. Es la única copia
+consolidada que se leyó: la de Lexis del SERCOP (última reforma 13-X-2025) y la del Ministerio del
+Trabajo no se pudieron bajar el 25-XII-2026 (la conexión se corta).
+
+El ledger tiene 108 filas: los Arts. 1 a 100, seis artículos con punto (18.1, 23.1, 23.2, 23.3, 57.1 y
+66.1) y dos innumerados, tras los Arts. 32 y 76. Coincide con los encabezados del PDF. El Art. 55 está
+derogado (R.O.-2S. 496, 9-II-2024). Las disposiciones transitorias y finales no tienen fila.
+
+### Reformas de 2023 a 2026
+
+| Reforma | Artículos | Se comparó con el Registro Oficial |
+|---------|-----------|-----|
+| R.O.-2S. 245, 7-II-2023 | 45, numeral 14 (transparencia) | sí |
+| R.O.-2S. 496, 9-II-2024 | 18.1, 55 (derogado) y 90 | no |
+| R.O.-4S. 610, 29-VII-2024, vigente desde el 29-VII-2025 | 23.1 a 23.3, 31 (numerales 38 y 39) y 66.1 | sí |
+| R.O.-3S. 68, 26-VI-2025 (Ley Orgánica de Integridad Pública) | 18.1, 30, 31.25, 39 y 57.1 | sí; anulada |
+| R.O.-4S. 140, 7-X-2025 | 18.1, 31.25 y 57.1 | sí (OCR) |
+| R.O.-6S. 142, 13-X-2025 | 2, inciso final | sí (OCR) |
+| R.O.-5S. 316, 1-VII-2026 | innumerado tras el 76 | sí (OCR) |
+
+La Ley Orgánica de Integridad Pública cayó con la sentencia 52-25-IN/25 (R.O. Constitucional 96,
+3-X-2025). La ley del 7-X-2025 volvió a poner los Arts. 18.1, 31.25 y 57.1, pero no los Arts. 30 y 39,
+que en el consolidado tienen otra vez el texto anterior. Ese texto anterior no se comparó con una copia
+previa a junio de 2025.
+
+Se buscaron reformas posteriores al 1-VII-2026 en las ediciones del Registro Oficial reunidas para el
+proyecto (octubre a diciembre de 2026 casi completas, y suplementos de julio a septiembre). No se
+encontró ninguna.
+
+### Precedentes de la Corte Nacional de Justicia
+
+Se leyeron en el sitio de la Corte Nacional.
+
+| Resolución | Artículo | Punto |
+|------------|----------|-------|
+| 10-2021, R.O.-S. 556, 12-X-2021 | 26 | El término es fatal; el informe aprobado tarde es nulo. |
+| 12-2021, R.O.-4S. 573, 9-XI-2021 | 56 | Los 180 días son fatales; caduca la competencia para determinar. |
+| 08-2022, R.O.-2S. 216, 23-XII-2022 | 71 | Los siete años corren solo desde que se hicieron las actividades o actos. |
+| 13-2024, R.O.-2S. 631, 28-VIII-2024 | 48 | Los 60 días son perentorios, para la destitución y para la multa. |
+
+El consolidado trae notas con la 10-2021, la 12-2021 y la 13-2024. No menciona la 08-2022.
+
+### Sentencias de la Corte Constitucional
+
+No se encontró una sentencia que anule un artículo de esta ley.
+
+- **003-09-SIN-CC** (R.O.-S. 644, 29-VII-2009): interpreta el Art. 3. La concesión no transfiere el
+  dominio.
+- **003-17-SIN-CC**: niega la demanda contra el literal a del Art. 30.
+- **5-13-IN/19** (2-VII-2019): la acción penal por peculado y enriquecimiento ilícito no necesita un
+  informe previo de la Contraloría. El Art. 581.1 del COIP hoy dice lo mismo para los delitos contra la
+  administración pública.
+- **55-21-IN/25**: desestima la demanda contra el informe de pertinencia del Art. 18.1. Ese texto ya no
+  rige.
+- **2818-22-EP/26** (16-IV-2026): acepta el caso de una autoridad elegida y destituida, porque los jueces
+  no revisaron si la sanción tenía base legal clara. No anula ningún artículo. Ver I-2810.
+- **45-21-IN/26** (17-XII-2026): desestima la demanda contra el inciso tercero del Art. 71. La falta de
+  resolución de un recurso en un año deja firme la resolución original y no viola el derecho de petición.
+  Lee los Arts. 71 y 85 como complementarios (párrafo 32).
+
+### Remisiones a normas derogadas
+
+El Art. 65 remite al Código Penal y al Código de Procedimiento Penal; la Reformatoria Primera del COIP
+cambió esos nombres por el del COIP. El Art. 70 remite a la Ley de la Jurisdicción Contencioso
+Administrativa; la Reformatoria Primera del COGEP la cambió por el COGEP. El Art. 97 remite a las leyes de
+Contratación Pública y de Consultoría, derogadas en 2008.
+
+### Errores de la copia
+
+El Art. 45 tiene dos numerales con el número 14. No es un error de la copia: la nota del editor dice que
+así salió en el Registro Oficial. El Art. 57 dice "beneficiaría" por "beneficiaria".
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

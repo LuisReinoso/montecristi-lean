@@ -317,6 +317,21 @@
     "referencias": []
   },
   {
+    "clave": "locge",
+    "nombre": "Ley Orgánica de la Contraloría General del Estado",
+    "corto": "Contraloría General del Estado",
+    "detalle": "Suplemento del Registro Oficial 595, 12 de junio de 2002, con sus reformas hasta el 1 de julio de 2026",
+    "carpeta": "Contraloria",
+    "norma_citas": "locge",
+    "prefijos": [
+      "Contraloria"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-locge.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
