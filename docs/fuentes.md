@@ -1273,6 +1273,66 @@ gastos comunes (Art. 31). Lo reformó el Decreto 462 (R.O.-4S. 339, 3-VIII-2026)
 bienes comunes no indispensables a quien está en mora, con aviso previo de cinco días, y confirma que la
 mora impide votar. Se leyó con OCR; no se transcribió.
 
+## Código de la Niñez y Adolescencia
+
+Ley 2002-100, R.O. 737, 3-I-2003.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Defensoría del Pueblo | R.O.-8S. 347, 14-VIII-2026 | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3820/7/C%c3%b3digo%20de%20la%20Ni%c3%b1ez%20y%20Adolescencia%2c%20CNA.pdf> |
+
+El archivo local es `data/raw/comparacion/cona-edicioneslegales-2026.pdf` (132 páginas). Las copias
+que se encontraron en otros sitios del Estado son anteriores.
+
+El 2 de octubre de 2026 el código cambió otra vez (R.O.-7S. 382, ley contra el reclutamiento de
+niñas, niños y adolescentes, Arts. 4 a 23). La copia todavía no trae ese cambio. La edición del
+Registro Oficial está en imagen; se leyó con OCR y se revisó contra las páginas 17 a 29. La
+transcripción está en `data/reformas/cona.txt`: agrega los Arts. 30.1, 47.1, 47.2, 67.1, 74.1, 74.2 y
+192.1, y reforma los Arts. 30, 50, 57, 192, 193, 206, 211, 217, 317, 391, 396, 424 y 425.
+
+### Reformas revisadas
+
+| Reforma | Registro Oficial | Qué cambió | Cómo se revisó |
+|---------|------------------|------------|----------------|
+| Ley de alimentos | R.O.-S. 643, 28-VII-2009 | Sustituye los Arts. 126 a 147 por 45 artículos sin número | Notas de la copia |
+| COIP | R.O.-S. 180, 10-II-2014 | Libros Cuarto y Quinto | Los Arts. 334-A, 343, 347, 385 y 388 se compararon palabra por palabra con el COIP |
+| COGEP | R.O.-S. 506, 22-V-2015 | Deroga los Arts. 271 a 283, 292 y 293 y el trámite de alimentos | Notas de la copia |
+| Integridad Pública | R.O.-3S. 68, 26-VI-2025 | Arts. 331, 334-A, 342, 343, 347, 371, 385 y 388 | Inconstitucional, ver abajo |
+| Agilización de la adopción | R.O.-8S. 347, 14-VIII-2026 | Adoptabilidad y adopción | Los plazos de los Arts. 158, 158.5, 162, 168.1 a 168.4, 174, 176, 179 y 270 se compararon con la imagen del Registro Oficial |
+| Reclutamiento | R.O.-7S. 382, 2-X-2026 | Ver arriba | Imagen del Registro Oficial |
+
+La Asamblea aprobó otra reforma el 22 de diciembre de 2026, sobre tenencia, boletas de apremio y
+pensiones, según la prensa. No aparece publicada hasta el R.O. 436, del 24 de diciembre. Cuando se
+publique habrá que revisar los módulos de patria potestad y de alimentos.
+
+### Sentencias de la Corte Constitucional
+
+| Sentencia | Artículo | Efecto en el modelo |
+|-----------|----------|---------------------|
+| 28-15-IN/21 (R.O. E.C. 262, 17-I-2022) | 106 | Quita la preferencia por la madre. La copia imprime las dos frases en negrita, con una nota |
+| 52-25-IN/25 (R.O. E.E. 96, 3-X-2025) | 331 y otros siete | Declara inconstitucional la Ley de Integridad Pública y ordena, para este código, "restituir de inmediato el estándar previo" |
+| 9-17-CN/19 (9-VII-2019) | 357 | Quien tramitó la instrucción o la evaluación no puede llevar el juicio |
+| 71-23-IN/26 (21-V-2026) | 110 | Agrega la autorización de salida para personas refugiadas en reasentamiento |
+| 109-21-IN/26 (27-VIII-2026) | 153.4 y 159.6 | Desestima la demanda; la regla de las parejas sigue |
+| 012-17-SIN-CC (10-V-2017) | innumerados 24, 25 y 27 | Sin prohibición de salida ni apremio personal para obligados subsidiarios |
+| 048-13-SCN-CC (4-IX-2013) | innumerado 15 | El ingreso se toma sin el aporte al IESS |
+| 200-12-JH/21 (1-XII-2021) | 125 | El apremio por retención indebida es el último recurso |
+
+De las sentencias 15-19-CN/22, 47-21-CN/26, 50-14-IN/22, 513-20-JH/26, 239-17-EP/22, 6-17-IN/25,
+80-24-IS/26 y 83-15-IN/21 solo se leyó el resumen de la ficha. Ninguna se usa en el modelo.
+
+### Errores de la copia
+
+Son del texto publicado o de la digitalización. No se corrigen en las citas; se cita otra parte.
+
+- Remisiones rotas: el Art. 149 remite a los Arts. 129 y 131, derogados; el 182 se remite a sí mismo;
+  el 178 al numeral 3 del 115; el 251 al 53, y la regla está en el 54; el 285 al 277 y el 286 al 131,
+  derogados.
+- Letras mal reconocidas: Arts. 37 ("escola]?"), 113 ("jueza c juez", "certiñcado"), 158.1 ("e1 caso",
+  "adaptabilidad"), 158.4 ("adapción"), 158.5 ("Prccedimiento"), 168.4 ("motivarón"), 252 ("de ia
+  servidora"), 269, 269.1 ("prívación") y 270 ("entorne").
+- El Art. 158.4 dice "su informe" y el Registro Oficial, "el informe".
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

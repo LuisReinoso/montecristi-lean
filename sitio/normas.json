@@ -407,6 +407,21 @@
     "referencias": []
   },
   {
+    "clave": "cona",
+    "nombre": "Código de la Niñez y Adolescencia",
+    "corto": "Niñez y Adolescencia",
+    "detalle": "Ley 2002-100, Registro Oficial 737, 3 de enero de 2003, con sus reformas hasta el 2 de octubre de 2026",
+    "carpeta": "Ninez",
+    "norma_citas": "cona",
+    "prefijos": [
+      "CONA"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-cona.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

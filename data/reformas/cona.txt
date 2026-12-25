@@ -1,0 +1,322 @@
+# Reformas del 2 de octubre de 2026 al Código de la Niñez y Adolescencia
+# R.O.-7S. 382, 2-X-2026, Ley Orgánica Reformatoria para la Prevención y Erradicación del
+# Reclutamiento, Uso o Utilización de Niñas, Niños y Adolescentes, Arts. 4 a 23, publicada como
+# imagen. La copia de Ediciones Legales llega al R.O.-8S. 347, 14-VIII-2026.
+# Transcripción: OCR (Tesseract, 200 ppp) revisada a mano contra las páginas 17 a 29 del PDF.
+# Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 30 | reforma | R.O.-7S. 382, 2-X-2026, Art. 4, p. 17
+15. Prestar atención especializada en salud mental y tratamiento integral
+de adicciones, mediante equipos multidisciplinarios de profesionales de la
+salud, de conformidad con la normativa, lineamientos y protocolos emitidos
+por el ente rector de salud pública.
+La atención proporcionada considerará la salud física y mental, el entorno
+familiar y el contexto social de las y los usuarios, mediante un abordaje
+integral e interdisciplinario que garantice la protección de sus derechos, el
+respeto a la dignidad humana, el interés superior del niño, la
+confidencialidad y la no discriminación. Los servicios estarán orientados a
+su recuperación y estabilización, así como a su reinserción familiar,
+comunitaria y social.
+
+== 30.1 | agrega | R.O.-7S. 382, 2-X-2026, Art. 5, p. 18
+Derecho a la reintegración. - Las niñas, niños y
+adolescentes que hayan concluido procesos de intervención, atención o
+tratamiento tendrán derecho a su reinserción educativa, familiar,
+comunitaria y social, de acuerdo con sus necesidades y circunstancias
+particulares.
+El Estado garantizará el ejercicio efectivo de este derecho mediante
+acciones orientadas a la continuidad de su protección integral, la
+restitución de sus derechos, su recuperación e inclusión social y el
+fortalecimiento de su proyecto de vida, de conformidad con el principio del
+interés superior del niño y demás principios previstos en la Constitución
+de la República y este Código.
+
+== 47.1 | agrega | R.O.-7S. 382, 2-X-2026, Art. 6, p. 18
+Derecho a la protección en entornos digitales. - Las
+niñas, niños y adolescentes tienen derecho a desarrollarse y ejercer sus
+derechos en entornos digitales seguros, libres de violencia, explotación y
+otras formas de vulneración de sus derechos.
+El Estado adoptará medidas pertinentes para prevenir y proteger a las
+niñas, niños y adolescentes frente al reclutamiento, uso o utilización a
+través de medios o entornos digitales, entre ellas, el bloqueo temporal de
+accesos a direcciones IP, dominios, URL y demás identificadores digitales
+que contengan o difundan contenidos destinados a promover dichas
+conductas, de conformidad con la ley.
+
+== 47.2 | agrega | R.O.-7S. 382, 2-X-2026, Art. 7, p. 19
+Deber de cuidado y supervisión en entornos digitales.
+- Los progenitores o representantes legales de las niñas, niños y
+adolescentes tienen el deber de orientar, acompañar y supervisar, de
+acuerdo con su grado de desarrollo y madurez, el uso de dispositivos
+electrónicos, plataformas digitales, redes sociales, videojuegos y demás
+entornos digitales, con el fin de proteger su desarrollo integral y prevenir
+situaciones de riesgo, violencia, explotación, reclutamiento, uso o
+utilización.
+Cuando el incumplimiento de este deber genere una amenaza o vulneración
+de los derechos de las niñas, niños y adolescentes, se adoptarán las
+medidas de protección previstas en este Código, de conformidad con el
+procedimiento establecido para el efecto.
+
+== 50 | sustituye | R.O.-7S. 382, 2-X-2026, Art. 8, p. 19
+Derecho a la integridad personal. - Las niñas, niños y
+adolescentes tienen derecho a la integridad personal, que comprende las
+dimensiones física, psíquica, moral, sexual, cultural y afectiva.
+Se prohíbe someterlos a tortura, tratos crueles, inhumanos o degradantes,
+así como a cualquier forma de violencia o explotación que afecte su
+dignidad, desarrollo integral o ejercicio de sus derechos.
+
+== 57 | sustituye | R.O.-7S. 382, 2-X-2026, Art. 9, pp. 19 a 21
+Derecho a la protección especial en casos de desastres,
+conflictos armados y contextos de violencia. - Las niñas, niños y
+adolescentes tienen derecho a protección especial en casos de desastres
+naturales, conflictos armados internos o internacionales y en situaciones
+de violencia generadas por grupos de delincuencia organizada o cualquier
+estructura que constituya una amenaza para la soberanía nacional, la
+seguridad integral del Estado, el orden público, la paz social y la seguridad
+ciudadana.
+Esta protección comprenderá, entre otras, las siguientes medidas:
+1. En casos de desastres naturales o conflictos armados internos o
+internacionales, el Estado garantizará, de manera prioritaria, la
+evacuación de las zonas afectadas, así como el acceso a alojamiento,
+alimentación, atención integral de salud, y demás acciones necesarias
+para garantizar su protección integral.
+2. En situaciones de violencia generada por grupos de delincuencia
+organizada o cualquier estructura que constituya una amenaza para la
+soberanía nacional, la seguridad integral del Estado, el orden público, la
+paz social y la seguridad ciudadana, el Estado adoptará las medidas
+necesarias para prevenir, proteger, atender y reparar integralmente a las
+niñas, niños y adolescentes que sean víctimas o se encuentren en riesgo
+de reclutamiento, uso o utilización. Para el efecto, garantizará su acceso
+preferente a los servicios necesarios para la restitución de sus derechos
+y su reintegración familiar, comunitaria y social.
+En los conflictos armados, el Estado garantizará la protección de las niñas,
+niños y adolescentes de conformidad con las normas del Derecho
+Internacional Humanitario y los instrumentos internacionales de derechos
+humanos aplicables, y adoptará las medidas necesarias para su
+recuperación e inclusión familiar, comunitaria y social.
+Se prohíbe el reclutamiento, uso o utilización, directa o indirecta, de niñas,
+niños y adolescentes en hostilidades armadas o en actividades vinculadas
+con la delincuencia organizada.
+
+== 67.1 | agrega | R.O.-7S. 382, 2-X-2026, Art. 10, pp. 21 y 22
+Definiciones de reclutamiento, uso o utilización de
+niñas, niños y adolescentes. - Para efectos de la aplicación de este Código
+y de las medidas de protección, se entenderá por:
+1. Reclutamiento: La captación, incorporación, enrolamiento o
+vinculación de niñas, niños y adolescentes a grupos de delincuencia
+organizada o cualquier estructura que constituya una amenaza para la
+soberanía nacional, la seguridad integral del Estado, el orden público, la
+paz social o la seguridad ciudadana, con el propósito de que sean
+instrumentalizados en la participación de actividades u operaciones
+ilícitas. Constituyen elementos del reclutamiento, entre otros, la
+sujeción u obediencia a la estructura criminal, la restricción de la
+autonomía de la niña, niño o adolescente, la ruptura o el debilitamiento
+significativo de sus vínculos familiares o comunitarios.
+2. Uso: Instrumentalización o participación indirecta u ocasional, de
+niñas, niños y adolescentes en cualquier actividad realizada por o en
+beneficio de grupos de delincuencia organizada o cualquier estructura
+que constituya una amenaza para la soberanía nacional, la seguridad
+integral del Estado, el orden público, la paz social o la seguridad
+ciudadana, sin que se requiera su incorporación o vinculación en dicha
+estructura.
+3. Utilización: Participación directa y permanente de niñas, niños y
+adolescentes en cualquier actividad ilícita, realizada por o en beneficio
+de grupos de delincuencia organizada o cualquier estructura que
+constituya una amenaza para la soberanía nacional, la seguridad
+integral del Estado, el orden público, la paz social o la seguridad
+ciudadana. La utilización puede ocurrir sin que la niña, niño o
+adolescente sea apartado de su entorno familiar, escolar o comunitario,
+como factor estratégico para los fines delictivos.
+Bajo ninguna circunstancia se reconocerá la existencia de consentimiento
+por parte de niñas, niños y adolescentes respecto de su reclutamiento, uso
+o utilización.
+
+== 74.1 | agrega | R.O.-7S. 382, 2-X-2026, Art. 11, pp. 22 y 23
+Mecanismo de Coordinación y Articulación para la
+prevención y erradicación del reclutamiento, uso o utilización de
+niñas, niños y adolescentes. - Créese el Mecanismo Permanente de
+Coordinación y Articulación para la prevención y erradicación del
+reclutamiento, uso o utilización de niñas, niños y adolescentes, cuya
+finalidad es formular, conocer, implementar y ejecutar políticas públicas,
+planes, programas, proyectos y estrategias para prevenir y erradicar el
+fenómeno del reclutamiento, uso o utilización de niñas, niños y
+adolescentes, por parte de grupos de delincuencia organizada o de
+cualquier estructura que constituya una amenaza para la soberanía
+nacional, la seguridad integral del Estado, el orden público, la paz social y
+la seguridad ciudadana, con el objetivo de promover la protección integral
+frente a situaciones de violencia.
+Su conformación y atribuciones serán reguladas mediante el Decreto
+Ejecutivo correspondiente.
+
+== 74.2 | agrega | R.O.-7S. 382, 2-X-2026, Art. 11, p. 23
+Factores de riesgo asociados al reclutamiento, uso o
+utilización de niñas, niños y adolescentes. - Se reconoce que el consumo
+problemático de sustancias catalogadas sujetas a fiscalización, la deserción
+escolar y riesgos en el entorno digital constituyen algunos de los factores
+de riesgo estructural que pueden facilitar el reclutamiento, uso o utilización
+de niñas, niños y adolescentes.
+El Estado, a través de las entidades competentes del Sistema Nacional
+Descentralizado de Protección Integral de Niñez y Adolescencia, adoptará
+medidas integrales, articuladas y diferenciadas de prevención, atención,
+protección, reintegración y seguimiento, orientadas a abordar dichos
+factores de riesgo conforme al principio del interés superior del niño, la
+protección integral, la no criminalización y la restitución de derechos.
+
+== 192 | reforma | R.O.-7S. 382, 2-X-2026, Art. 12, p. 23
+- quita: 1. Organismos de definición, planificación | b) Los Concejos Cantonales de la Niñez y Adolescencia;
+1. Organismos de rectoría, definición, planificación, control y evaluación
+de políticas, que son:
+a) A la entidad encargada de inclusión, equidad social y desarrollo
+humano le corresponde la rectoría de las políticas, planificación,
+regulación, gestión y control del Sistema Nacional Descentralizado de
+Protección Integral de la Niñez y Adolescencia, la cual coordinará con el
+Consejo Nacional para la Igualdad Intergeneracional y con los Consejos
+Cantonales de Protección de Derechos, o los que hagan sus veces.
+
+== 192.1 | agrega | R.O.-7S. 382, 2-X-2026, Art. 13, p. 24
+Interoperabilidad de registros institucionales. - El
+ente rector del Sistema Nacional Descentralizado de Protección Integral de
+la Niñez y Adolescencia coordinará la interoperabilidad e interconexión de
+los registros institucionales existentes, con la finalidad de garantizar la
+continuidad de la atención, el seguimiento de las medidas de protección y
+la evaluación de las políticas públicas destinadas a prevenir y atender el
+riesgo o la condición de víctima de reclutamiento, uso o utilización de
+niñas, niños y adolescentes.
+El tratamiento e intercambio de información se sujetará a la normativa
+vigente en materia de protección de datos personales y se limitará a la
+información estrictamente necesaria para el cumplimiento de las
+finalidades previstas en este artículo. Las entidades competentes
+garantizarán la confidencialidad, integridad, seguridad y acceso restringido
+a la información.
+Los datos personales, incluidos aquellos relativos a la salud, violencia o
+consumo problemático de sustancias, no podrán ser utilizados para
+criminalizar, estigmatizar o sancionar a niñas, niños y adolescentes, ni
+para finalidades incompatibles con su protección integral y su interés
+superior.
+La información utilizada con fines estadísticos, de planificación o de
+evaluación de políticas públicas deberá ser anonimizada.
+
+== 193 | reforma | R.O.-7S. 382, 2-X-2026, Arts. 14 y 15, pp. 24 y 25
+y niñas, niños y adolescentes víctimas de reclutamiento, uso o utilización,
+incluida cualquier forma de participación en actividades vinculadas con
+grupos de delincuencia organizada o con las estructuras que constituyan
+una amenaza para la soberanía nacional, la seguridad integral del Estado,
+el orden público, la paz social y la seguridad ciudadana.
+
+El diseño de estas políticas incorporará un enfoque de desarrollo y
+fortalecerá los programas obligatorios de educación y orientación familiar
+dirigidos a madres, padres y representantes legales, con el objeto de
+proporcionar información, acompañamiento y herramientas que permitan
+identificar y prevenir oportunamente situaciones de riesgo en el entorno
+familiar y social de las niñas, niños y adolescentes.
+
+== 206 | reforma | R.O.-7S. 382, 2-X-2026, Art. 16, p. 25
+- quita: h) Las demás que | señale la ley.
+h) Registrar y reportar al ente rector del Sistema Nacional Descentralizado
+de Protección Integral de la Niñez y Adolescencia, en el plazo máximo de
+cuarenta y ocho horas, las alertas sobre el reclutamiento, uso o utilización
+de niñas, niños y adolescentes con fines delictivos; y
+i) Las demás que señale la ley.
+
+== 211 | reforma | R.O.-7S. 382, 2-X-2026, Art. 17, pp. 25 y 26
+- quita: k) Poner en conocimiento | situación de amenaza o violación de derechos;
+k) Poner en conocimiento de la autoridad competente las situaciones de
+amenaza o vulneración de derechos, con especial atención a los casos de
+reclutamiento, uso o utilización de niñas, niños y adolescentes con fines
+delictivos, y notificar simultáneamente al ente rector del Sistema Nacional
+Descentralizado de Protección Integral de la Niñez y Adolescencia para la
+activación de las medidas de protección correspondientes;
+
+== 217 | reforma | R.O.-7S. 382, 2-X-2026, Art. 18, p. 26
+7. La adopción de medidas especializadas de protección para las niñas,
+niños y adolescentes que se encuentren en riesgo o sean víctimas de
+reclutamiento, uso o utilización por parte de estructuras de delincuencia
+organizada o de todas las estructuras que constituyan una amenaza para
+la soberanía nacional, la seguridad integral del Estado, el orden público, la
+paz social y la seguridad ciudadana, incluidas aquellas destinadas a
+prevenir y atender los factores de vulnerabilidad asociados a estas
+conductas.
+8. La adopción de medidas reforzadas de protección para las niñas, niños
+y adolescentes que proporcionen información o rindan declaración o
+testimonio sobre hechos relacionados con su reclutamiento, uso o
+utilización destinadas a garantizar su seguridad, la reserva de su identidad
+y datos personales, el acompañamiento psicológico, social y jurídico
+especializado y la no revictimización. Cuando exista riesgo para su
+integridad o la de su núcleo familiar, se adoptarán medidas de protección
+física y reubicación temporal, de conformidad con la normativa aplicable.
+En el marco de investigaciones penales, estas medidas se coordinarán con
+el Sistema Nacional de Protección y Asistencia a Víctimas, Testigos y otros
+participantes en el proceso penal.
+
+== 317 | reforma | R.O.-7S. 382, 2-X-2026, Art. 19, pp. 26 y 27
+La garantía de reserva prevista en este artículo no impedirá el
+cumplimiento de requerimientos judiciales o fiscales debidamente
+motivados, ni el acceso a la información estrictamente necesaria para
+garantizar el acceso a la justicia, el debido proceso, el derecho a la defensa
+o la protección integral de las víctimas, de conformidad con la Constitución
+y la ley.
+La autoridad competente adoptará las medidas de sigilo, reserva del
+expediente y protección de datos necesarias para resguardar la identidad e
+integridad de las niñas, niños y adolescentes.
+
+== 391 | reforma | R.O.-7S. 382, 2-X-2026, Art. 20, p. 27
+Todas las instituciones que forman parte del Directorio del Organismo
+Técnico de Rehabilitación Social y de Atención Integral a Adolescentes
+Infractores y del Sistema de Protección Integral de Niñas, Niños y
+Adolescentes coordinarán y articularán con la entidad encargada de la
+atención integral a personas adultas privadas de libertad y adolescentes
+infractores, la ejecución de planes, programas, proyectos y acciones
+destinados a garantizar la aplicación de las medidas socioeducativas, así
+como la reintegración y el seguimiento posterior a dichas medidas,
+conforme a sus respectivas competencias.
+
+== 396 | sustituye | R.O.-7S. 382, 2-X-2026, Art. 21, pp. 27 y 28
+Seguridad interna y externa de los centros de adolescentes
+infractores. - La seguridad interna y externa de los Centros de
+Adolescentes Infractores estará a cargo del Organismo Técnico del Sistema
+Nacional de Rehabilitación Social y de Atención Integral a Adolescentes
+Infractores, a través de personal profesional especializado perteneciente al
+Cuerpo de Seguridad y Vigilancia Penitenciaria.
+En casos de motines o graves alteraciones del orden que pongan en peligro
+inminente la vida o integridad de las personas, intervendrá el grupo
+especializado del Cuerpo de Seguridad y Vigilancia Penitenciaria. Cuando
+sus capacidades sean superadas, el Organismo Técnico solicitará la
+intervención de las unidades especializadas de la Policía Nacional, por el
+tiempo estrictamente necesario para restablecer el orden.
+El Organismo Técnico del Sistema Nacional de Rehabilitación Social y de
+Atención Integral a Adolescentes Infractores coordinará con el centro de
+formación penitenciaria la implementación de programas de formación
+especializada y capacitación continua para el personal de seguridad
+asignado a los Centros de Adolescentes Infractores. Asimismo, regulará los
+procesos de formación, ingreso, permanencia, ascenso, régimen
+disciplinario y evaluación del desempeño de dicho personal.
+El personal de seguridad asignado a los Centros de Adolescentes
+Infractores cumplirá jornadas especiales de trabajo, de conformidad con la
+normativa aplicable.
+
+== 424 | sustituye | R.O.-7S. 382, 2-X-2026, Art. 22, pp. 28 y 29
+Corresponsabilidad del Estado y de la sociedad. - El Estado
+y la sociedad son corresponsables de la prevención y la erradicación de la
+delincuencia juvenil y del reclutamiento, uso o utilización de niñas, niños
+y adolescentes. El Estado, a través de la entidad rectora del Sistema
+Nacional Descentralizado de Protección Integral de la Niñez y Adolescencia,
+es responsable de definir y ejecutar políticas, planes, programas y acciones
+destinadas a garantizar la formación integral de niñas, niños y
+adolescentes, prevenir la comisión de infracciones penales, así como el
+reclutamiento, uso o utilización de niñas, niños y adolescentes con fines
+delictivos.
+
+== 425 | sustituye | R.O.-7S. 382, 2-X-2026, Art. 23, p. 29
+Supervisión y evaluación. - La entidad rectora del Sistema
+Nacional Descentralizado de Protección Integral a la Niñez y Adolescencia
+supervisará y evaluará el cumplimiento de las políticas, planes, programas
+y acciones previstas en el artículo anterior, con especial atención a aquellas
+destinadas a prevenir el reclutamiento, uso o utilización de niñas, niños y
+adolescentes por parte de grupos de delincuencia organizada o cualquier
+estructura que constituya una amenaza para la soberanía nacional, la
+seguridad integral del Estado, el orden público, la paz social y la seguridad
+ciudadana.
+Para el cumplimiento de esta atribución, coordinará con los entes rectores
+en materia de seguridad ciudadana, protección interna y orden público,
+salud y educación, así como con las demás entidades competentes, en el
+ámbito de sus respectivas competencias.

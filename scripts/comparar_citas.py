@@ -88,17 +88,21 @@ norms = {
         "PropiedadHorizontal",
         "propiedad-horizontal-edicioneslegales-2025.pdf",
     ),
+    "cona": ("Ninez", "cona-edicioneslegales-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
 # Tributario, el COGEP derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015).
 # En la Ley de Compañías, los Arts. 423 a 428 se derogaron sin dejar encabezados.
 # En el COOTAD, los Arts. 364 a 413 se derogaron sin dejar encabezados.
+# En el Código de la Niñez, la ley de alimentos sustituyó los Arts. 126 a 147 por
+# artículos sin número (R.O.-S. 643, 28-VII-2009).
 max_gaps = {
     "ley-seguridad-social": 20,
     "codigo-tributario": 55,
     "ley-companias": 7,
     "cootad": 51,
+    "cona": 23,
 }
 # Artículos del texto que el ledger cuenta dentro de otro (docs/fuentes.md).
 grouped_articles = {
@@ -193,6 +197,19 @@ for norm, file_name in current_files.items():
         current = re.sub(r"\bArt\. \(\.\.\.\)(?!\.\s?-)\.?", "Art. (...).- ", current)
         current = re.sub(
             r"\bArt\. (\d+(?:\.\d+)?)\.(?=\s?[A-ZÁÉÍÓÚÑ(])", r"Art. \1.- ", current
+        )
+    # El Código de la Niñez de Ediciones Legales escribe "Art. 82.Edad mínima",
+    # "Art. ... (1).-", "Art.- 158.3.-", "Art 168.4.-", "Art. 424- " y las letras
+    # en minúscula ("Art. 305-a.-").
+    if norm == "cona":
+        current = re.sub(r"\bArt\.? ?-? (?=\d+(?:\.\d+)?\.)", "Art. ", current)
+        current = re.sub(r"\bArt\. (\d+)\.(?=[A-Z])", r"Art. \1.- ", current)
+        current = re.sub(r"\bArt\. \.\.\. \(\d+\)\.\s?-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\. 424- ", "Art. 424.- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+)-([a-e])\.\s?-",
+            lambda m: f"Art. {m[1]}-{m[2].upper()}.-",
+            current,
         )
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
