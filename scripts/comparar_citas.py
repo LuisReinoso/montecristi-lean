@@ -90,6 +90,7 @@ norms = {
     ),
     "cona": ("Ninez", "cona-edicioneslegales-2026.pdf"),
     "coa": ("COA", "coa-edicioneslegales-2026.pdf"),
+    "lofl": ("FuncionLegislativa", "lofl-edicioneslegales-2026.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -246,6 +247,13 @@ for norm, file_name in current_files.items():
             current,
             flags=re.DOTALL,
         )
+    # La copia de la LOFL trae tres encabezados irregulares ("Art. 95.1: Solicitud",
+    # "Art. 95.2. Calificación", "Art.- 127.1.- Sesiones virtuales").
+    if norm == "lofl":
+        current = re.sub(
+            r"\bArt\.-? (95\.1|95\.2|127\.1)(?::|\.-?)", r"Art. \1.-", current
+        )
+
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.
     current = re.sub(

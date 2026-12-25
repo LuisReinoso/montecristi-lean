@@ -1389,6 +1389,56 @@ El Art. 124 tiene las palabras desordenadas en su última frase, el Art. 137 tie
 "realizados de forma verbal" y el encabezado del Art. 201 está mezclado con el texto. Hay erratas
 menores en los Arts. 232, 251, 266, 277, 282, 285, 303 y 311. No se cita ninguna de esas frases.
 
+## Ley Orgánica de la Función Legislativa
+
+Ley s/n, R.O.-S. 642, 27-VII-2009. La reforma más amplia es la del R.O.-S. 326, 10-XI-2020.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por el INAMHI | 13-X-2025 | <https://www.inamhi.gob.ec/Lotaip/Juridico/2026/CompletosSinConcordancias_LEY_ORGANICA_DE_LA_FUNCION_LEGISLATIVA_LOF.pdf> |
+
+El archivo local es `data/raw/comparacion/lofl-edicioneslegales-2026.pdf` (115 páginas). Solo se
+leyó una copia consolidada.
+
+Reformas que la copia anota: R.O. 63, 10-XI-2009; R.O.-S. 130, 28-I-2020; R.O.-S. 326, 10-XI-2020;
+R.O.-S. 443, 3-V-2021; R.O.-4S. 584, 21-VI-2024; R.O.-3S. 68, 26-VI-2025; R.O.-6S. 142, 13-X-2025.
+
+Sentencias de la Corte Constitucional que anota:
+
+- **001-12-SIN-CC** (R.O.-S. 670, 27-III-2012). Declaró inconstitucional el inciso segundo del
+  Art. 63, que enviaba las reformas de esta ley directamente al Registro Oficial, sin sanción
+  presidencial. La copia todavía lo imprime, con una nota. `data/reformas/lofl.txt` lo quita. Se
+  leyó la decisión.
+- **009-13-SIN-CC** (R.O.-3S. 93, 2-X-2013). Cambió el Art. 72. La copia recoge el cambio.
+- **009-15-SIN-CC** (R.O.-S. 504, 20-V-2015). Trata del tercer inciso del Art. 75 anterior, que la
+  reforma de 2020 sustituyó. Se leyó la ficha del buscador de la Corte, no la decisión.
+- **52-25-IN/25** (R.O. E.C. 96, 3-X-2025). Afectó la reforma del Art. 9, numeral 24, del R.O.-3S. 68.
+  El R.O.-6S. 142 sustituyó después el numeral.
+
+Notas sobre artículos formalizados:
+
+- **Art. 9, numeral 24.** Rige el texto de la disposición reformatoria quinta de la ley del R.O.-6S.
+  142, 13-X-2025, que habla de una sola Junta. Se leyó en la edición, que está en imagen, y coincide
+  con la copia. Los Arts. 95.1 a 95.6 todavía hablan de dos juntas (I-2622).
+- **Un numeral sobre la UAFE que nunca rigió.** La ley contra el lavado de activos (R.O.-4S. 610,
+  29-VII-2024) agregaba un numeral 24 al Art. 9 desde el 29-VII-2025. La Ley Orgánica de Inteligencia
+  (R.O.-4S. 57, 11-VI-2025), disposición derogatoria tercera, lo derogó antes de esa fecha. La copia
+  hace bien en no imprimirlo.
+- **Art. 64.** Pide mayoría calificada para ratificar un proyecto ante una objeción parcial. El Art.
+  138 de la Constitución, enmendado en el R.O.-3S. 568, 30-V-2024, pide mayoría absoluta (I-2612).
+
+Errores de la copia o del texto:
+
+- Al final del Art. 101 la copia imprime un resto de la ley reformatoria ("Artículo 89.- En el
+  artículo 103"). No es parte del artículo.
+- El Art. 83, numeral 3, remite a un literal b del numeral 2 que no existe.
+- La numeración pasa del Art. 109.15 al 109.17.
+
+Un proyecto de reforma fue objetado totalmente por la Presidencia de la República y otros dos se
+tramitan unificados en comisión, según notas de la Asamblea Nacional
+(<https://www.asambleanacional.gob.ec/es/node/112747>,
+<https://www.asambleanacional.gob.ec/es/node/118320>). No se encontró ninguno publicado como ley.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

@@ -437,6 +437,21 @@
     "referencias": []
   },
   {
+    "clave": "lofl",
+    "nombre": "Ley Orgánica de la Función Legislativa",
+    "corto": "Función Legislativa",
+    "detalle": "Registro Oficial Suplemento 642, 27 de julio de 2009, con sus reformas hasta el 13 de octubre de 2025",
+    "carpeta": "FuncionLegislativa",
+    "norma_citas": "lofl",
+    "prefijos": [
+      "LOFL"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lofl.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

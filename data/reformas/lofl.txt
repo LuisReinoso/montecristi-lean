@@ -1,0 +1,8 @@
+# Ley Orgánica de la Función Legislativa: texto que la copia imprime y ya no rige.
+# La sentencia 001-12-SIN-CC (6-III-2012, R.O.-S. 670, 27-III-2012) expulsó el inciso segundo del
+# Art. 63, que mandaba al Registro Oficial, sin pasar por la Presidencia de la República, las leyes
+# que reformaran esta ley. La copia de Ediciones Legales lo conserva. Formato en
+# scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 63 | reforma | R.O.-S. 670, 27-III-2012, sentencia 001-12-SIN-CC, decisión
+- quita: Los proyectos de ley que aprueben, modifiquen | Registro Oficial para su publicación.
