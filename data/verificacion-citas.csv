@@ -4274,13 +4274,13 @@ CivilFamilia.lean,68,codigo-civil,12,sí,no,1.0,295 296,296,sí,subsidiariamente
 CivilFamilia.lean,75,codigo-civil,11,sí,no,1.0,310,310,sí,1 por la muerte del padre cuando no existe la madre
 CivilFamilia.lean,76,codigo-civil,17,sí,no,1.0,310,310,sí,3 por la sentencia que da la posesión de los bienes del padre o madre ausente y
 CivilFamilia.lean,87,codigo-civil,22,sí,no,1.0,311,311,sí,culpados de un delito a que se aplique la pena de cuatro años de reclusión u otra de igual o mayor gravedad
-CivilFamilia.lean,93,codigo-civil,19,sí,no,1.0,314,314,sí,sólo para los efectos de la adopción se tendrá como menor de edad al que no cumple 21 años
-CivilFamilia.lean,97,codigo-civil,18,sí,no,1.0,316 318 319,316,sí,que sea mayor de treinta años y tenga por los menos catorce años más que el menor adoptado
-CivilFamilia.lean,100,codigo-civil,9,sí,no,1.0,316 318 319,318,sí,una diferencia de edad de cuarenta años como mínimo
-CivilFamilia.lean,101,codigo-civil,8,sí,no,1.0,316 318 319,319,sí,se tomará en cuenta la edad del marido
-CivilFamilia.lean,131,codigo-civil,10,sí,no,1.0,321,321,sí,si el menor fuere adulto se requerirá su expreso consentimiento
-CivilFamilia.lean,132,codigo-civil,26,sí,no,1.0,321,321,sí,si el menor tuviere más de diez y ocho años no será necesaria la autorización de sus padres naturales siendo suficiente
-CivilFamilia.lean,150,codigo-civil,28,sí,no,1.0,326,326,sí,con uno o más menores adoptados exclusivamente la herencia se dividirá en dos partes iguales una para dicho padre o padr
+CivilFamilia.lean,97,codigo-civil,19,sí,no,1.0,314,314,sí,sólo para los efectos de la adopción se tendrá como menor de edad al que no cumple 21 años
+CivilFamilia.lean,101,codigo-civil,18,sí,no,1.0,316 318 319,316,sí,que sea mayor de treinta años y tenga por los menos catorce años más que el menor adoptado
+CivilFamilia.lean,104,codigo-civil,9,sí,no,1.0,316 318 319,318,sí,una diferencia de edad de cuarenta años como mínimo
+CivilFamilia.lean,105,codigo-civil,8,sí,no,1.0,316 318 319,319,sí,se tomará en cuenta la edad del marido
+CivilFamilia.lean,135,codigo-civil,10,sí,no,1.0,321,321,sí,si el menor fuere adulto se requerirá su expreso consentimiento
+CivilFamilia.lean,136,codigo-civil,26,sí,no,1.0,321,321,sí,si el menor tuviere más de diez y ocho años no será necesaria la autorización de sus padres naturales siendo suficiente
+CivilFamilia.lean,154,codigo-civil,28,sí,no,1.0,326,326,sí,con uno o más menores adoptados exclusivamente la herencia se dividirá en dos partes iguales una para dicho padre o padr
 CivilFianza.lean,9,codigo-civil,19,sí,no,1.0,1527 1611 2238 2245 2246 2266 2269 2271 2304,2245,sí,el fiador no puede obligarse a más de lo que debe el deudor principal pero puede obligarse a menos
 CivilFianza.lean,28,codigo-civil,23,sí,no,1.0,2246,2246,sí,la fianza que excede bajo cualquiera de los respectos indicados en el inciso primero deberá reducirse a los términos de
 CivilFianza.lean,39,codigo-civil,11,sí,no,1.0,2266,2266,sí,no podrá reconvenir al fiador sino por la parte no pagada
@@ -7534,13 +7534,13 @@ LopdBeneficios.lean,147,lopd,33,sí,no,1.0,83,83,sí,esta exención se aplicará
 LopdBeneficios.lean,188,lopd,33,sí,no,1.0,85,85,sí,las personas con discapacidad se encuentran exentas del pago de las tasas o tarifas por servicios notariales consulares
 LopdBeneficios.lean,194,lopd,30,sí,no,1.0,86,86,sí,las personas con discapacidad tendrán una exoneración del cincuenta por ciento en las tarifas de los espectáculos cultur
 LopdBeneficios.lean,201,lopd,42,sí,no,1.0,87,87,sí,las personas con discapacidad pagarán una tarifa preferencial del cincuenta por ciento de la tarifa regular en los servi
-LopdBeneficios.lean,222,lopd,38,sí,no,1.0,87,87,sí,en el caso del transporte aéreo en rutas internacionales la tarifa aplicable será la prevista en la ley los acuerdos y l
-LopdBeneficios.lean,256,lopd,19,sí,no,1.0,97,97,sí,el servicio de telefonía fija estará considerado dentro de las tarifas populares y de conformidad con la regulación vige
-LopdBeneficios.lean,263,lopd,24,sí,no,1.0,97,97,sí,los descuentos se aplicarán únicamente para el inmueble donde fije su domicilio permanente la persona con discapacidad y
-LopdBeneficios.lean,282,lopd,23,sí,no,1.0,98,98,sí,tendrán una exoneración del cincuenta por ciento del valor del consumo mensual de energía eléctrica agua potable y alcan
-LopdBeneficios.lean,301,lopd,26,sí,no,1.0,41,41,sí,la persona con discapacidad tendrá un descuento del veinticinco por ciento del valor total del curso de formación contin
-LopdBeneficios.lean,310,lopd,43,sí,no,1.0,63,63,sí,el banco del instituto ecuatoriano de seguridad social otorgará créditos hipotecarios con la reducción del cincuenta por
-LopdBeneficios.lean,324,lopd,55,sí,no,1.0,69,69,sí,que al menos el cuatro por ciento de unidades por cooperativa de transporte público urbano intracantonal intercantonal i
+LopdBeneficios.lean,222,lopd,38,sí,no,1.0,87 127,87,sí,en el caso del transporte aéreo en rutas internacionales la tarifa aplicable será la prevista en la ley los acuerdos y l
+LopdBeneficios.lean,258,lopd,19,sí,no,1.0,97,97,sí,el servicio de telefonía fija estará considerado dentro de las tarifas populares y de conformidad con la regulación vige
+LopdBeneficios.lean,265,lopd,24,sí,no,1.0,97,97,sí,los descuentos se aplicarán únicamente para el inmueble donde fije su domicilio permanente la persona con discapacidad y
+LopdBeneficios.lean,284,lopd,23,sí,no,1.0,98,98,sí,tendrán una exoneración del cincuenta por ciento del valor del consumo mensual de energía eléctrica agua potable y alcan
+LopdBeneficios.lean,303,lopd,26,sí,no,1.0,41,41,sí,la persona con discapacidad tendrá un descuento del veinticinco por ciento del valor total del curso de formación contin
+LopdBeneficios.lean,312,lopd,43,sí,no,1.0,63,63,sí,el banco del instituto ecuatoriano de seguridad social otorgará créditos hipotecarios con la reducción del cincuenta por
+LopdBeneficios.lean,326,lopd,55,sí,no,1.0,69,69,sí,que al menos el cuatro por ciento de unidades por cooperativa de transporte público urbano intracantonal intercantonal i
 LopdCalificacion.lean,30,lopd,27,sí,no,1.0,108,108,sí,la calificación determinará la condición de discapacidad su tipo y únicamente con fines de medidas afirmativas se expres
 LopdCalificacion.lean,52,lopd,5,sí,no,1.0,7 8 9,7 8 9 58,sí,grave muy grave o completa
 LopdCalificacion.lean,60,lopd,19,sí,no,1.0,13,13,sí,las medidas de acción afirmativa previstas en esta ley se aplicarán en cuanto la persona presente una discapacidad moder

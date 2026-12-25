@@ -223,12 +223,14 @@ theorem espectaculo_mitad (t : Nat) : 2 * tarifaDeEspectaculo t ≤ t + 1 := by
 tarifa aplicable será la prevista en la Ley, los acuerdos y los convenios
 respectivos, la misma que no será menor al veinticinco por ciento de la tarifa
 regular." Leída al pie de la letra, es un piso para la tarifa y no un
-descuento mínimo (I-1614). -/
+descuento mínimo (I-1614). La Ley Orgánica de Aviación Civil, Art. 127
+(R.O.-6S. 382, 2-X-2026), da el cincuenta por ciento de descuento en todas las
+tarifas aéreas; si alcanza a estas rutas está abierto en I-1623. -/
 def tarifaInternacionalAdmisible (tarifa tarifaRegular : Centavos) : Bool :=
   alMenos 25 100 tarifa tarifaRegular
 
-/-- Al pie de la letra, cobrar la tarifa regular completa cumple la regla: no
-garantiza ningún descuento. -/
+/-- Al pie de la letra, cobrar la tarifa regular completa cumple la regla de
+este artículo: por sí solo no garantiza ningún descuento. -/
 theorem tarifa_regular_admisible (t : Nat) : tarifaInternacionalAdmisible t t = true := by
   simp only [tarifaInternacionalAdmisible, alMenos, decide_eq_true_eq]
   omega

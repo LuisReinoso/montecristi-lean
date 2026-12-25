@@ -583,7 +583,10 @@ reforma del 11-II-2026 y del 30-VII-2026
 (<https://portal.compraspublicas.gob.ec/sercop/wp-content/uploads/2026/08/LEY-DE-COMPANIAS.pdf>),
 pero el servidor cortó la conexión y no se pudieron bajar. La reforma del 11-II-2026 (Ley Orgánica
 del Deporte, R.O.-6S. 223) agrega al Art. 143 la sociedad anónima deportiva, según la copia de
-Ediciones Legales. No se pudo comprobar qué cambió la reforma del 30-VII-2026.
+Ediciones Legales. El 30-VII-2026 (R.O. E.C. 280) se publicó la sentencia 89-22-IN/26, que condiciona
+el Art. 317: cuando el Estado toma las acciones de una compañía de economía mixta con plazo vencido,
+los accionistas privados conservan el derecho de separación y el pago de sus acciones. Es la única
+novedad de esa fecha que se encontró. El Art. 317 no se formaliza.
 
 Notas sobre el texto:
 
@@ -849,8 +852,10 @@ de Lexis en un sitio del Estado. La de gob.ec
 (<https://www.gob.ec/regulaciones/ley-organica-personas-discapacidad>) no se pudo bajar. Las dos
 ediciones del Registro Oficial se bajaron del sitio del Registro Oficial para confirmar las citas.
 
-La sentencia 4-23-IN/26 de la Corte Constitucional (27-VIII-2026) trata la constancia de la
-discapacidad en la cédula (Art. 110). No se revisó su texto; el Art. 110 no se formaliza.
+La sentencia 4-23-IN/26 de la Corte Constitucional (R.O. E.C. 341, 23-XI-2026) agrega excepciones a
+los Arts. 110 y 111 sobre la constancia de la discapacidad en la cédula, para quien prefiera
+ocultarla. Difiere sus efectos seis meses desde la publicación: hasta el 23 de mayo de 2027 rige el
+texto original. Ninguno de los dos se formaliza.
 
 En el R.O.-4S. 73, el Art. 82 remite a los bienes "del 1 al 8 del artículo 99" y el Art. 93 al
 "artículo 98". El consolidado dice 96 y 95. La fe de erratas del R.O.-4S. 85 (16-VII-2025,
