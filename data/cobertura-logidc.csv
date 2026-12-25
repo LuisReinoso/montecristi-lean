@@ -1,0 +1,115 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto
+2,sin_regla,,ámbito de aplicación
+3,sin_regla,,objetivos
+4,sin_regla,,principios; la unicidad del número está en el Art. 87
+5,sin_regla,,naturaleza y encargo del Registro Civil
+6,sin_regla,,atribuciones del ente rector
+7,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,quién emite los pasaportes ordinarios (num. 3.1); las demás atribuciones no tienen regla computable
+8,sin_regla,,perfil y designación del Director; no hay cifra que calcular
+9,sin_regla,,atribuciones del Director
+10,sin_regla,,lista de hechos y actos que se inscriben
+11,sin_regla,,"obligatoriedad general; los plazos están en los Arts. 19, 31 y 68"
+12,sin_regla,,autoridad competente por circunscripción; el lugar del hecho está en los Arts. 33 y 69
+13,sin_regla,,el derecho a pedir la inscripción no prescribe: no hay plazo que calcular
+14,sin_regla,,valor probatorio de los certificados
+15,sin_regla,,fe pública
+16,sin_regla,,los datos son rectificables; las vías están en los Arts. 76 y 80
+17,formalizado,LeyesEcuador/IdentidadCivil/IdentidadModificaciones.lean,prevalencia del último registro; un hecho inscrito dos veces sigue el Art. 83
+18,sin_regla,,automatización de procesos
+19,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,treinta días para notificar; tres en nacimientos y defunciones
+20,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,vínculo con el Ecuador para homologar
+21,sin_regla,,certificaciones
+22,sin_regla,,reconstrucción de inscripciones; los requisitos van al Reglamento
+23,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,"apostilla, firma del cónsul o certificación de cancillería"
+24,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,validez de la traducción
+25,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,inscripción fuera de plazo (I-3201)
+26,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,mismos requisitos más la búsqueda de duplicados
+27,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,nacido vivo; se compara con el Art. 60 del Código Civil
+28,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,quién firma el informe; dos testigos fuera de un establecimiento
+29,sin_regla,,asignación del número único al nacer; su exclusividad está en el Art. 87
+30,sin_regla,,lista de datos mínimos de la inscripción
+31,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,"tres días, noventa días y vía judicial para mayores de 18 (I-3201 a I-3203)"
+32,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,"quién está obligado, en orden"
+33,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,autoridad según el lugar; tercer grado de descendencia (I-3210)
+34,sin_regla,,inscripción en el Ecuador de lo que no se inscribió ante el cónsul; remite a requisitos de otra norma
+35,formalizado,LeyesEcuador/IdentidadCivil/IdentidadFiliacion.lean,"comparecencia, vínculo registrado y prueba materna (I-3212)"
+36,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNombres.lean,"dos nombres simples o uno compuesto (I-3204, I-3205)"
+37,formalizado,LeyesEcuador/IdentidadCivil/IdentidadApellidos.lean,"orden de los apellidos; sentencias 42-21-CN/22 y 6-17-IN/25 (efecto diferido) (I-3206, I-3207)"
+38,sin_regla,,remite a la ley del país de los padres
+39,formalizado,LeyesEcuador/IdentidadCivil/IdentidadFiliacion.lean,adopción por el cónyuge de la madre
+40,sin_regla,,inscripción de hijos de personas privadas de la libertad; requisitos en el Reglamento
+41,sin_regla,,progenitor con discapacidad mental actúa por su representante; requisitos en el Reglamento
+42,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,huella y dos testigos
+43,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNacimiento.lean,quién inscribe el nacimiento de una persona fallecida
+44,sin_regla,,uso obligatorio de los nombres inscritos
+45,formalizado,LeyesEcuador/IdentidadCivil/IdentidadFiliacion.lean,la inscripción como reconocimiento
+46,formalizado,LeyesEcuador/IdentidadCivil/IdentidadFiliacion.lean,"sentencia, nueva inscripción y parejas de distinto sexo (I-3213)"
+47,formalizado,LeyesEcuador/IdentidadCivil/IdentidadApellidos.lean,"orden de los apellidos del adoptado, igual al del Art. 37"
+48,formalizado,LeyesEcuador/IdentidadCivil/IdentidadFiliacion.lean,quién acepta el reconocimiento
+49,sin_regla,,reconocimiento en el acto del matrimonio; requisitos en el Reglamento
+50,sin_regla,,reconocimiento post mórtem; remite a la ley de la materia y al Reglamento
+51,formalizado,LeyesEcuador/IdentidadCivil/IdentidadFiliacion.lean,quién consiente el reconocimiento por una persona extranjera
+52,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,matrimonio ante el Registro Civil y ante el cónsul; sentencia 10-18-CN/19
+53,sin_regla,,matrimonio por poder especial; requisitos en el Reglamento
+54,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,registro del matrimonio celebrado ante autoridad extranjera
+55,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,quién pide el matrimonio in extremis
+56,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,la unión de hecho cambia el estado civil al registrarse
+57,sin_regla,,competencia para inscribir uniones de hecho
+58,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,registro de la unión de hecho efectuada en el exterior
+59,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,treinta días para remitir la unión de hecho
+60,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,uniones que no se inscriben
+61,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,"término de la unión, según el Art. 226 del Código Civil"
+62,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,estado civil al terminar la unión
+63,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,treinta días para notificar la terminación
+64,formalizado,LeyesEcuador/IdentidadCivil/IdentidadDefuncion.lean,inhumación después de notificar
+65,sin_regla,,lista de documentos fuente de la defunción
+66,formalizado,LeyesEcuador/IdentidadCivil/IdentidadDefuncion.lean,médico o dos testigos
+67,formalizado,LeyesEcuador/IdentidadCivil/IdentidadDefuncion.lean,"quién declara, en orden (I-3215)"
+68,formalizado,LeyesEcuador/IdentidadCivil/IdentidadDefuncion.lean,48 horas (I-3214)
+69,formalizado,LeyesEcuador/IdentidadCivil/IdentidadExterior.lean,autoridad según el lugar de la muerte
+70,formalizado,LeyesEcuador/IdentidadCivil/IdentidadDefuncion.lean,muerte presunta con sentencia ejecutoriada
+71,sin_regla,,desastres y otros casos sin identificación; requisitos en el Reglamento
+72,formalizado,LeyesEcuador/IdentidadCivil/IdentidadDefuncion.lean,defunción fetal: primero se inscribe
+73,sin_regla,,definición del Registro Personal Único
+74,sin_regla,,composición del Registro Personal Único
+75,formalizado,LeyesEcuador/IdentidadCivil/IdentidadResidencia.lean,quién accede a los datos
+75.1,sin_regla,,definición del registro único de residencia
+75.2,formalizado,LeyesEcuador/IdentidadCivil/IdentidadResidencia.lean,residencia principal y secundarias
+75.3,formalizado,LeyesEcuador/IdentidadCivil/IdentidadResidencia.lean,quién registra su residencia y la de otros
+75.4,formalizado,LeyesEcuador/IdentidadCivil/IdentidadResidencia.lean,treinta días hábiles
+75.5,sin_regla,,valor probatorio y uso del registro de residencia
+75.6,sin_regla,,custodia del registro de residencia
+75.7,sin_regla,,remisión de datos para el censo
+75.8,derogado,,"sanción por no registrar la residencia; derogado por el Art. 22 de la Ley Reformatoria (R.O.-S. 517, 13-III-2024)"
+76,formalizado,LeyesEcuador/IdentidadCivil/IdentidadModificaciones.lean,cuándo la rectificación es judicial
+77,formalizado,LeyesEcuador/IdentidadCivil/IdentidadModificaciones.lean,firma omitida
+78,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNombres.lean,cambio de nombres por voluntad propia
+78.1,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNombres.lean,"rectificación de nombres, una vez"
+79,formalizado,LeyesEcuador/IdentidadCivil/IdentidadApellidos.lean,"posesión notoria: dos años, cinco o toda la vida (I-3209)"
+79.1,formalizado,LeyesEcuador/IdentidadCivil/IdentidadApellidos.lean,dos medios de prueba
+79.2,formalizado,LeyesEcuador/IdentidadCivil/IdentidadNombres.lean,"rectificación de apellidos, una vez"
+80,formalizado,LeyesEcuador/IdentidadCivil/IdentidadModificaciones.lean,corrección administrativa
+81,sin_regla,,asiento de las sentencias
+82,formalizado,LeyesEcuador/IdentidadCivil/IdentidadModificaciones.lean,nulidad judicial
+83,formalizado,LeyesEcuador/IdentidadCivil/IdentidadModificaciones.lean,inscripciones repetidas (I-3227)
+84,formalizado,LeyesEcuador/IdentidadCivil/IdentidadModificaciones.lean,omisión de datos esenciales
+85,sin_regla,,definición de la cédula
+86,sin_regla,,carácter único y validez de la cédula
+87,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean,número único y exclusivo
+88,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean,diez años de vigencia
+89,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean LeyesEcuador/IdentidadCivil/IdentidadMultas.lean,"un año para actualizar y 5 % del salario básico; con la disposición general tercera de la reforma de 2024 (I-3216, I-3217)"
+90,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean LeyesEcuador/IdentidadCivil/IdentidadMultas.lean,"treinta días para renovar; uno por mil diario con tope (I-3220, I-3221)"
+91,sin_regla,,duplicado por pérdida o robo; remite al Reglamento
+92,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean,causas de invalidez
+93,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean,quién debe tener cédula (I-3218)
+94,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean,rectificación de sexo o género y mención de la discapacidad; sentencias 4-24-CN/26 y 4-23-IN/26 (efecto diferido)
+95,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean,cuándo pueden exigir la partida
+96,formalizado,LeyesEcuador/IdentidadCivil/IdentidadResidencia.lean,consulta para identificar a una persona (I-3223)
+97,formalizado,LeyesEcuador/IdentidadCivil/IdentidadCedula.lean,"identidad ficticia, comparada con el Art. 484 del COIP"
+98,sin_regla,,cobro de tarifas
+99,sin_regla,,facultad de fijar tarifas
+100,sin_regla,,exenciones según la ley
+101,sin_regla,,remite el régimen disciplinario a la LOSEP
+102,formalizado,LeyesEcuador/IdentidadCivil/IdentidadMultas.lean,"1 % del salario básico por día, sin tope (I-3222)"
+103,formalizado,LeyesEcuador/IdentidadCivil/IdentidadUniones.lean,destitución por omitir requisitos

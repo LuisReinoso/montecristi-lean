@@ -81,6 +81,7 @@ norms = {
     "losncp": ("ContratacionPublica", "losncp-edicioneslegales-2025.pdf"),
     "locge": ("Contraloria", "locge-edicioneslegales-2026.pdf"),
     "loes": ("EducacionSuperior", "loes-lexis-unemi-2026.pdf"),
+    "logidc": ("IdentidadCivil", "logidc-lexis-cc-2024.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código

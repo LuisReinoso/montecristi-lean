@@ -1,0 +1,14 @@
+# Disposición general tercera de la Ley Orgánica Reformatoria a la LOGIDC
+# R.O.-S. 517, 13-III-2024, p. 40 de la edición. El consolidado de Lexis recoge los artículos que esa
+# ley cambió, pero no sus disposiciones generales. La tercera regula la actualización del documento
+# de identidad después de cambiar nombres o apellidos y se agrega al Art. 89, que trata esa
+# actualización; el Art. 89 no cambia. Transcripción del texto de la edición oficial, que es PDF con
+# texto. Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 89 | reforma | R.O.-S. 517, disposición general tercera, p. 40
+TERCERA.- Toda persona que haya obtenido un cambio o rectificación en sus nombres y/o apellidos
+deberá proceder a actualizar su documento de identificación en un plazo de 30 días, so pena de que
+de oficio la autoridad de identificación deje sin efecto el cambio o modificación, no pudiendo
+volver a solicitarlo. En caso de no ser posible la actualización del documento de identificación,
+será válido por un plazo máximo de 60 días el certificado de identificación que el Registro Civil
+deberá elaborar para el efecto.

@@ -389,3 +389,14 @@ import LeyesEcuador.EducacionSuperior.LoesCalidad
 import LeyesEcuador.EducacionSuperior.LoesCreacion
 import LeyesEcuador.EducacionSuperior.LoesOrganismos
 import LeyesEcuador.EducacionSuperior.LoesIntervencionYSanciones
+import LeyesEcuador.IdentidadCivil.IdentidadNacimiento
+import LeyesEcuador.IdentidadCivil.IdentidadNombres
+import LeyesEcuador.IdentidadCivil.IdentidadApellidos
+import LeyesEcuador.IdentidadCivil.IdentidadFiliacion
+import LeyesEcuador.IdentidadCivil.IdentidadExterior
+import LeyesEcuador.IdentidadCivil.IdentidadUniones
+import LeyesEcuador.IdentidadCivil.IdentidadDefuncion
+import LeyesEcuador.IdentidadCivil.IdentidadResidencia
+import LeyesEcuador.IdentidadCivil.IdentidadModificaciones
+import LeyesEcuador.IdentidadCivil.IdentidadCedula
+import LeyesEcuador.IdentidadCivil.IdentidadMultas

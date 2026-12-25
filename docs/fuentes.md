@@ -1087,6 +1087,72 @@ no rige desde el COIP. El Art. 196 termina con los literales w y x, que no sigue
 Para la I-2417 se leyeron los reglamentos de gratuidad de la UNEMI y de la UNACH, y una resolución
 de la ESPE de 2021 que cita el Art. 11 del reglamento del CES. El reglamento del CES no se abrió.
 
+## Ley Orgánica de Gestión de la Identidad y Datos Civiles (LOGIDC)
+
+R.O.-2S. 684, 4-II-2016.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Corte Constitucional | 13-III-2024 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2VzY3JpdG8nLCB1dWlkOic2YjE1YjFjOC1hNDQ1LTQxMjEtOGFmMC01YWIxOTk4NTI5ZmQucGRmJ30=> |
+| Lexis, publicado por el Registro Civil | 13-III-2024 | <https://www.registrocivil.gob.ec/wp-content/uploads/downloads/2024/08/2024_LEY_ORGANICA_DE_GESTION_DE_LA_IDENTIDAD_Y_DATOS_CIVILES_13-03-24.pdf> |
+
+El archivo local es `data/raw/comparacion/logidc-lexis-cc-2024.pdf`. Las dos copias tienen el mismo
+número de líneas, palabras y caracteres. Tiene 114 artículos: del 1 al 103, los 75.1 a 75.8, el 78.1,
+el 79.1 y el 79.2.
+
+Reformas: R.O.-S. 790, 5-VII-2016 (registro de residencia); R.O.-S. 345, 8-XII-2020 (Art. 7);
+R.O.-S. 517, 13-III-2024 (36 artículos). La última se leyó en la edición oficial
+(<https://www.registrocivil.gob.ec/wp-content/uploads/downloads/2024/03/RO_LEY_REFORMATORIA_LOGIDAC.pdf>),
+y el texto de los Arts. 25, 31, 78, 78.1, 79, 79.1, 79.2, 80 y 89 del consolidado coincide con ella. La
+edición original de 2016 no se pudo descargar.
+
+El consolidado tiene dos diferencias con la reforma de 2024:
+
+- No recoge sus disposiciones generales. La tercera da 30 días para actualizar el documento de
+  identidad después de cambiar nombres o apellidos, y está en `data/reformas/logidc.txt`, junto al
+  Art. 89.
+- Conserva la disposición transitoria séptima, que la reforma derogó. Trata de la sanción del Art.
+  75.8, también derogado.
+
+Se buscaron reformas posteriores en los índices mensuales del Registro Oficial de abril de 2024 al
+14-XII-2026 y en los suplementos con leyes, hasta el 24-XII-2026. No apareció ninguna que cambie esta
+ley. Veintinueve leyes de ese período están publicadas en imagen y se leyeron con OCR buscando el
+nombre de la ley y el del Registro Civil; en la mayoría solo las diez últimas páginas, donde van las
+disposiciones reformatorias. Dos leyes agregan reglas cercanas fuera de esta:
+
+- El R.O.-3S. 588, 27-VI-2024, agregó al Art. 570 del COIP la consulta a los hijos de víctimas de
+  femicidio sobre su apellido.
+- El R.O.-8S. 347, 14-VIII-2026, sustituyó el Art. 176 del Código de la Niñez y Adolescencia: el
+  Registro Civil inscribe la adopción en el término de tres días desde que se le notifica la
+  sentencia. No cambió los Arts. 46 y 47 de la LOGIDC.
+
+La Resolución 010-DIGERCIC-CGAJ-DPyN-2026 (R.O.-S. 436, 24-XII-2026), que reforma la 009 (R.O.-S. 434,
+22-XII-2026), reconoce de manera temporal las cédulas expiradas de las personas afectadas por el
+fenómeno de El Niño en todo el país, mientras dure el estado de emergencia nacional declarado el
+13-XII-2026 por noventa días. No se formaliza.
+
+Sentencias leídas (parte resolutiva y efectos):
+
+| Sentencia | Artículos | Qué decide | Publicación |
+|-----------|-----------|------------|-------------|
+| [008-17-SCN-CC](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonZGE5NTMyNjktYzRiMi00ZTEzLThhZWEtMGQ2ZjFhNTI2ZmQ5LnBkZid9) | 37 | agregó la frase del desacuerdo sobre el orden de los apellidos; el consolidado ya la recoge | R.O.-S. 34, 14-III-2018 (según Lexis) |
+| [133-17-SEP-CC](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonYmNkNjgyN2QtMDdkMi00YmFiLWIxMTktMWEyOTVjNzZmNTFmLnBkZid9) | 94 | ordenó legislar la rectificación de sexo o género; antecede a la reforma de 2024 | no se verificó |
+| [184-18-SEP-CC](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonYmRhM2VkZTYtYmRmNS00ZDI5LTk0OWMtMGM5M2ZhNjg3NjEwLnBkZid9) | 32, 35 | no puede negarse la inscripción con doble filiación materna o paterna por falta de ley | no se verificó |
+| [10-18-CN/19](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonOTMxZjRkMjgtNGI1NC00ZjI1LWJmOTMtYWRiYWIxMDAwM2RmLnBkZid9) | 52 | el matrimonio es entre dos personas; el consolidado ya lo recoge | R.O.-S. 96, 8-VII-2019 (según Lexis) |
+| [11-18-CN/19](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonMjc0YTAyODYtZGIwZi00NzI4LWI5YWYtNTNmNTU5OGJhZmQ5LnBkZid9) | 52 | el Art. 67 de la Constitución admite el matrimonio de parejas del mismo sexo | R.O.-S. 96, 8-VII-2019 (según Lexis) |
+| [42-21-CN/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidjNTdkMmJkYS01MzYzLTQwMGYtOWM0NC1lMWU4ZGY2OWJmMDIucGRmJ30=) | 37 | un juez puede cambiar el orden de los apellidos de una persona menor de edad por afectación a su integridad psíquica; efecto en casos análogos | R.O. E.C. 15, 14-III-2022 |
+| [6-17-IN/25](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidlZTg1YjAwZC0wNzI1LTQxOTAtOTkxZi03OTgzZTJkODEzMTAucGRmJ30=) | 37, 46, 47, 94 | inconstitucional el Art. 37, con efecto diferido hasta que la Asamblea legisle (la decisión nombra el artículo entero; los párrafos 108 y 110, su inciso segundo); los Arts. 46, 47 y 94 no son contrarios a la Constitución | R.O. E.C. 176, 9-III-2026 |
+| [4-24-CN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxMzQ3N2ViNi1hNDBjLTRlYTItOGEzZS1jMDM5MjUyNmZkNGMucGRmJ30=) | 94 | los adolescentes pueden rectificar la mención de género con sus representantes e informes psicosociales; efecto en casos análogos | R.O. E.C. 183, 25-III-2026 |
+| [1313-19-JP/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidlY2EzYWUyYi1hOWYyLTQzY2QtYjQ1My1lNjM3MTYyZDY4YzEucGRmJ30=) | 94 | aplica la 4-24-CN/26 a otro caso | R.O. E.C. 239, 15-V-2026 |
+| [4-23-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicyOTMzODZjYi1jN2Y0LTQ4ODItYjllOS1lZWQ4MzQzM2ZhMTEucGRmJ30=) | 94.17 | la discapacidad consta en la cédula salvo que el titular pida ocultarla; efecto diferido seis meses | R.O. E.C. 341, 23-XI-2026 |
+| [806-24-JP/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidiNWRmYmQ0YS1jNzY4LTQwZWUtOWVlNi1kYzAxZDI4MWRmZWEucGRmJ30=) | 35, 80 | filiación por voluntad procreacional en reproducción asistida; efecto en casos análogos | no se encontró la edición |
+
+Los seis meses de la 4-23-IN/26 vencen el 23 de mayo de 2027. El texto nuevo del Art. 94, numeral 17,
+rige desde el día siguiente (Código Civil, Art. 34).
+
+El Reglamento de la ley (Decreto 294, R.O.-2S. 579, 14-VI-2024, reformado por el Decreto 462,
+R.O.-4S. 690, 25-XI-2024) consta en los índices, no se leyó y no se formaliza.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

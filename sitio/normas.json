@@ -347,6 +347,21 @@
     "referencias": []
   },
   {
+    "clave": "logidc",
+    "nombre": "Ley Orgánica de Gestión de la Identidad y Datos Civiles",
+    "corto": "Ley de Identidad y Datos Civiles",
+    "detalle": "Registro Oficial Segundo Suplemento 684, 4 de febrero de 2016, con sus reformas hasta el Suplemento 517, 13 de marzo de 2024",
+    "carpeta": "IdentidadCivil",
+    "norma_citas": "logidc",
+    "prefijos": [
+      "LOGIDC"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-logidc.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
