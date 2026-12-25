@@ -82,17 +82,20 @@ def docentePuedeRetirarseConCompensacion (requisitosDeJubilacion quiereRetirarse
   requisitosDeJubilacion && quiereRetirarse
 
 /-- Si el docente de una institución pública sale por edad: la regla general
-del Art. 81 de la LOSEP lo ordena a los setenta años, pero el Art. 70 dice que
-las instituciones "no podrán obligar a ningún docente a acogerse a la
+del Art. 81 de la LOSEP lo ordena a los setenta años y su último inciso lo deja
+como excepción en la educación superior. El Art. 70 no admite excepciones: las
+instituciones "no podrán obligar a ningún docente a acogerse a la
 jubilación por razones de edad" (I-2403). -/
-def docenteDebeRetirarsePorEdad (edad : Nat) (requisitosDeJubilacion : Bool) : Bool :=
-  LOSEP.retiroObligatorio edad requisitosDeJubilacion &&
+def docenteDebeRetirarsePorEdad (edad : Nat) (requisitosDeJubilacion casoExcepcional : Bool) :
+    Bool :=
+  LOSEP.retiroObligatorioSegunInstitucion edad requisitosDeJubilacion true casoExcepcional &&
     medidaPorEdadPermitida .obligarAJubilarse
 
-/-- Las dos leyes chocan para un docente de setenta años con requisitos: la
-regla general de la LOSEP manda retirarlo y la LOES lo impide. -/
-theorem docente_no_se_retira_por_edad (edad : Nat) (r : Bool) :
-    docenteDebeRetirarsePorEdad edad r = false ∧ LOSEP.retiroObligatorio 70 true = true := by
+/-- Las dos leyes chocan solo en el caso excepcional: con setenta años y requisitos,
+la LOSEP permite retirar al docente y la LOES lo impide. -/
+theorem docente_no_se_retira_por_edad (edad : Nat) (r e : Bool) :
+    docenteDebeRetirarsePorEdad edad r e = false ∧
+      LOSEP.retiroObligatorioSegunInstitucion 70 true true true = true := by
   constructor
   · simp [docenteDebeRetirarsePorEdad, medidaPorEdadPermitida]
   · decide
