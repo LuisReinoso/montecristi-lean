@@ -3,7 +3,7 @@ import LeyesEcuador.Constitucion.FuncionEjecutiva
 import LeyesEcuador.Constitucion.Participacion
 
 /-!
-# Elecciones, partidos y revocatoria del mandato (Constitución, Arts. 105, 106, 107, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222 y 224)
+# Elecciones, partidos y revocatoria del mandato (Constitución, Arts. 105, 106, 107, 109, 110, 112, 113, 114, 117, 143, 218, 220, 222, 223 y 224)
 
 Autor: Daniel Sánchez
 
@@ -331,7 +331,12 @@ example : puedeSerCandidato magistradoRenunciado = true := by decide
 example : puedeSerCandidato magistradoEnFuncion = false := by decide
 
 /-- Art. 117: "Se prohíbe realizar reformas legales en materia electoral durante el
-año anterior a la celebración de elecciones." Un año son 365 días (I-02). -/
+año anterior a la celebración de elecciones." Un año son 365 días (I-02).
+
+La función cubre solo el inciso primero. El segundo prevé un caso aparte: si una declaratoria de
+inconstitucionalidad afecta el proceso, "el Consejo Nacional Electoral propondrá a la Función
+Legislativa un proyecto de ley para que ésta lo considere en un plazo no mayor de treinta días".
+Ese proyecto no está en el modelo. -/
 def reformaElectoralPermitida (diasHastaLaEleccion : Nat) : Bool := 365 < diasHastaLaEleccion
 
 theorem un_anio_antes_no_se_reforma : reformaElectoralPermitida 365 = false := by decide
@@ -447,5 +452,20 @@ def promocionIgualitaria : List Nat → Bool
 example : promocionIgualitaria [30, 30, 30] = true := by decide
 example : promocionIgualitaria [30, 30, 29] = false := by decide
 
-end LeyesEcuador.Constitucion
+/-! ## Art. 223: publicidad de los organismos electorales -/
 
+/-- Lo que hace un organismo electoral. -/
+inductive ActuacionElectoral where
+  | acto
+  | sesion
+  deriving Repr, DecidableEq
+
+/-- Art. 223: "Los actos y las sesiones de los organismos electorales serán públicos." -/
+def actuacionElectoralPublica (_a : ActuacionElectoral) (_excepcionEnLaLey : Bool) : Bool := true
+
+/-- A diferencia de los juicios (Art. 168, numeral 5), que la ley puede exceptuar, el Art. 223 no
+prevé excepciones. -/
+theorem publicidad_electoral_sin_excepcion (a : ActuacionElectoral) (e : Bool) :
+    actuacionElectoralPublica a e = true := rfl
+
+end LeyesEcuador.Constitucion

@@ -233,7 +233,11 @@ def plazoDelObligatorioValido (meses : Nat) : Bool := meses ≤ 24
 antes de tres meses de su expiración, la mayoría de empleadores o
 trabajadores, computada según el artículo 252, no expresare su voluntad de dar
 por terminado el contrato." La mayoría "computada según el artículo 252" es la
-de dos terceras partes, de empleadores o de trabajadores (I-147). -/
+de dos terceras partes, de empleadores o de trabajadores (I-147).
+
+`empleadoresQueTerminan` y `trabajadoresQueTerminan` cuentan solo a quienes
+expresaron su voluntad antes de los tres últimos meses del plazo: una
+manifestación posterior no impide la prórroga. -/
 def seProrrogaElObligatorio (empleadoresQueTerminan empleadoresTotal trabajadoresQueTerminan
     trabajadoresTotal : Nat) : Bool :=
   !(alMenos 2 3 empleadoresQueTerminan empleadoresTotal ||

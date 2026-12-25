@@ -36,7 +36,9 @@ del empleador". El depósito mensual procede solo con las dos condiciones
 def fondoSeDepositaEnIess (afiliado decidioNoRecibirMensual : Bool) : Bool :=
   afiliado && decidioNoRecibirMensual
 
-/-- Sin afiliación no hay depósito en el IESS. -/
+/-- Según la regla general del Art. 201, sin afiliación no hay depósito en el IESS. La
+excepción de los trabajadores agrícolas (Art. 202, inciso segundo) está en
+`empleadorAgricolaDeposita`. -/
 theorem sin_afiliacion_no_se_deposita (d : Bool) : fondoSeDepositaEnIess false d = false := by
   simp [fondoSeDepositaEnIess]
 
@@ -52,9 +54,12 @@ theorem pago_mensual_directo_no_se_deposita (a : Bool) :
 Ecuatoriano de Seguridad Social ni en los casos previstos en el artículo 200,
 el empleador le entregará directamente al separarse del servicio el
 trabajador reclamante" el fondo. Procede la entrega directa si no está
-afiliado y no hay retención ni compensación del Art. 200. -/
-def entregaDirectaDelFondo (afiliado retencionOCompensacionArt200 : Bool) : Bool :=
-  !afiliado && !retencionOCompensacionArt200
+afiliado y no hay retención ni compensación del Art. 200. Al trabajador agrícola
+sin sistema obligatorio no se le entrega: el empleador sigue depositando (Art. 202,
+inciso segundo). -/
+def entregaDirectaDelFondo
+    (afiliado retencionOCompensacionArt200 agricolaSinSistemaObligatorio : Bool) : Bool :=
+  !afiliado && !retencionOCompensacionArt200 && !agricolaSinSistemaObligatorio
 
 /-- Interés del seis por ciento anual sobre un fondo devengado, contado desde
 que se causó. Art. 202: "además de los intereses del seis por ciento anual
@@ -88,15 +93,18 @@ theorem interes_anual_le_seis_por_ciento (m : Nat) :
 
 /-- Art. 202: el trabajador recibe "el valor total de su fondo de reserva,
 además de los intereses", "siempre que el trabajador no hubiere hecho uso
-anticipado de ellos en la forma que la ley lo permite". Se entrega el fondo
-que no se usó por anticipado, con sus intereses. -/
-def valorDeLaEntregaDirecta (fondo usadoPorAnticipado : Centavos)
-    (dias : Nat) : Centavos :=
-  (fondo - usadoPorAnticipado) + interesDelFondo (fondo - usadoPorAnticipado) dias
+anticipado de ellos en la forma que la ley lo permite". `fondosNoUsados` trae cada
+fondo anual que no se usó por anticipado, con los días desde que se causó. -/
+def valorDeLaEntregaDirecta (fondosNoUsados : List (Centavos × Nat)) : Centavos :=
+  (fondosNoUsados.map (·.1)).sum + interesTotalDeLosFondos fondosNoUsados
 
 /-- Quien usó todo el fondo por anticipado no recibe nada. -/
-theorem entrega_sin_saldo (f : Centavos) (d : Nat) : valorDeLaEntregaDirecta f f d = 0 := by
-  simp [valorDeLaEntregaDirecta, interesDelFondo]
+theorem entrega_sin_saldo : valorDeLaEntregaDirecta [] = 0 := rfl
+
+/-- Cuatro fondos de US$ 482 causados tres, dos, uno y cero años antes de la salida:
+US$ 1.928 más US$ 173,52 de intereses. -/
+example : valorDeLaEntregaDirecta
+    [(usd 482, 3 * 365), (usd 482, 2 * 365), (usd 482, 365), (usd 482, 0)] = 210152 := by decide
 
 /-- Art. 202: "mientras se establezca el sistema obligatorio de seguridad
 social para los trabajadores agrícolas, los empleadores continuarán
@@ -138,7 +146,8 @@ def basePorPromedioDeTresAnios (anioMenosDos anioMenosUno ultimoAnio : Centavos)
 
 /-- El promedio queda entre el menor y el mayor de los tres años. -/
 theorem promedio_tres_anios_acotado (a b c : Nat) :
-    basePorPromedioDeTresAnios a b c ≤ max a (max b c) := by
+    min a (min b c) ≤ basePorPromedioDeTresAnios a b c ∧
+      basePorPromedioDeTresAnios a b c ≤ max a (max b c) := by
   simp only [basePorPromedioDeTresAnios, Centavos]
   omega
 
@@ -245,33 +254,39 @@ diez por ciento, se destinará a reducir su deuda hipotecaria o pago de
 dividendos". Art. 213: el diez por ciento es "sin perjuicio de que el
 trabajador pueda estipular contractualmente, de estimarlo conveniente a sus
 intereses, un porcentaje mayor". Porcentaje del fondo que reduce la deuda,
-sin pasar del cien por ciento. Si la deuda es menor que esa parte, el texto no dice qué pasa con el resto (I-135). -/
+sin pasar del cien por ciento. Si la deuda es menor que esa parte, el sobrante se
+entrega al trabajador (I-135). -/
 def porcentajeQueReduceLaDeuda (pactado : Option Nat) : Nat :=
   match pactado with
   | none => 10
   | some p => min 100 (max 10 p)
 
 /-- Parte del fondo que se destina a reducir la deuda. -/
-def parteParaLaDeuda (fondo : Centavos) (pactado : Option Nat) : Centavos :=
-  porcentaje (porcentajeQueReduceLaDeuda pactado) fondo
+def parteParaLaDeuda (deuda fondo : Centavos) (pactado : Option Nat) : Centavos :=
+  min deuda (porcentaje (porcentajeQueReduceLaDeuda pactado) fondo)
 
 /-- Art. 212: "la otra, equivalente al noventa por ciento, se entregará al
 trabajador, según lo prescribe este Código." Lo que queda tras la parte de la
 deuda. -/
-def parteEntregadaAlTrabajador (fondo : Centavos) (pactado : Option Nat) : Centavos :=
-  fondo - parteParaLaDeuda fondo pactado
+def parteEntregadaAlTrabajador (deuda fondo : Centavos) (pactado : Option Nat) : Centavos :=
+  fondo - parteParaLaDeuda deuda fondo pactado
 
 /-- Sin pacto, US$ 1.000 de fondo dan US$ 100 para la deuda y US$ 900 para el
 trabajador. -/
-example : parteParaLaDeuda (usd 1000) none = usd 100 := by decide
+example : parteParaLaDeuda (usd 50000) (usd 1000) none = usd 100 := by decide
 
-example : parteEntregadaAlTrabajador (usd 1000) none = usd 900 := by decide
+example : parteEntregadaAlTrabajador (usd 50000) (usd 1000) none = usd 900 := by decide
+
+/-- Con una deuda de US$ 50, solo eso va a la deuda. -/
+example : parteParaLaDeuda (usd 50) (usd 1000) none = usd 50 ∧
+    parteEntregadaAlTrabajador (usd 50) (usd 1000) none = usd 950 := by decide
 
 /-- Las dos partes suman el fondo. -/
-theorem partes_suman_el_fondo (f : Nat) (p : Option Nat) :
-    parteParaLaDeuda f p + parteEntregadaAlTrabajador f p = f := by
-  have h : (parteParaLaDeuda f p : Nat) ≤ f := by
-    unfold parteParaLaDeuda porcentaje
+theorem partes_suman_el_fondo (d f : Nat) (p : Option Nat) :
+    parteParaLaDeuda d f p + parteEntregadaAlTrabajador d f p = f := by
+  have h : (parteParaLaDeuda d f p : Nat) ≤ f := by
+    refine Nat.le_trans (Nat.min_le_right _ _) ?_
+    unfold porcentaje
     apply Nat.div_le_of_le_mul
     have : porcentajeQueReduceLaDeuda p ≤ 100 := by
       unfold porcentajeQueReduceLaDeuda
@@ -290,9 +305,10 @@ theorem pacto_no_baja_del_diez (p : Nat) : 10 ≤ porcentajeQueReduceLaDeuda (so
 
 /-- Con un pacto, la parte de la deuda es al menos la que da el diez por
 ciento. -/
-theorem parte_con_pacto_ge_sin_pacto (f : Centavos) (p : Nat) :
-    parteParaLaDeuda f none ≤ parteParaLaDeuda f (some p) := by
-  unfold parteParaLaDeuda porcentaje
+theorem parte_con_pacto_ge_sin_pacto (d f : Nat) (p : Nat) :
+    parteParaLaDeuda d f none ≤ parteParaLaDeuda d f (some p) := by
+  refine Nat.le_min.mpr ⟨Nat.min_le_left _ _, Nat.le_trans (Nat.min_le_right _ _) ?_⟩
+  unfold porcentaje
   apply Nat.div_le_div_right
   apply Nat.mul_le_mul_left
   have := pacto_no_baja_del_diez p

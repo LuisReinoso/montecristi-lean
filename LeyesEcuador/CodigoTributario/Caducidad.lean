@@ -94,19 +94,21 @@ caducidad, el acto de determinación deberá ser notificado al contribuyente
 dentro de los pertinentes plazos previstos por el artículo precedente."
 
 Último día para notificar el acto de determinación, dada una orden que surte
-efecto. -/
+efecto y que se notificó antes de que la facultad caducara. -/
 def finConOrden (feriados : List Fecha) (o : ObjetoDeDeterminacion) (notificacionOrden : Fecha) :
     Fecha :=
   let fin := finDeCaducidad feriados o
   let tope := vencimientoEnAnios feriados notificacionOrden 1
   if fin.noDespues tope then tope else fin
 
-/-- Último día para notificar la determinación, haya orden o no. -/
+/-- Último día para notificar la determinación, haya orden o no. Una orden
+notificada cuando la facultad ya caducó no la revive. -/
 def finEfectivo (feriados : List Fecha) (o : ObjetoDeDeterminacion)
     (orden : Option (Fecha × Fecha × Nat)) : Fecha :=
   match orden with
   | some (notificacion, inicio, suspension) =>
-    if ordenSurteEfecto feriados notificacion inicio suspension then
+    if notificacion.noDespues (finDeCaducidad feriados o)
+        && ordenSurteEfecto feriados notificacion inicio suspension then
       finConOrden feriados o notificacion
     else finDeCaducidad feriados o
   | none => finDeCaducidad feriados o
@@ -124,12 +126,20 @@ theorem orden_no_acorta (fer : List Fecha) (o : ObjetoDeDeterminacion) (n : Fech
   · simp [h]
   · simp [h]
 
-/-- Si al notificarse la orden faltaba menos de un año, el plazo termina, a lo
-sumo, un año después de la orden. -/
-theorem orden_en_el_ultimo_anio (fer : List Fecha) (o : ObjetoDeDeterminacion) (n : Fecha)
+/-- Si al notificarse la orden la facultad seguía viva y faltaba menos de un año,
+el plazo termina un año después de la orden. -/
+theorem orden_en_el_ultimo_anio (fer : List Fecha) (o : ObjetoDeDeterminacion) (n i : Fecha) (s : Nat)
+    (hn : n.noDespues (finDeCaducidad fer o) = true) (hs : ordenSurteEfecto fer n i s = true)
     (h : (finDeCaducidad fer o).clave ≤ (vencimientoEnAnios fer n 1).clave) :
-    finConOrden fer o n = vencimientoEnAnios fer n 1 := by
+    finEfectivo fer o (some (n, i, s)) = vencimientoEnAnios fer n 1 := by
+  simp only [finEfectivo, hn, hs, Bool.and_self, if_true]
   simp [finConOrden, Fecha.noDespues, h]
+
+/-- Una orden notificada después de la caducidad no cambia nada. -/
+theorem orden_posterior_no_revive (fer : List Fecha) (o : ObjetoDeDeterminacion) (n i : Fecha)
+    (s : Nat) (h : n.noDespues (finDeCaducidad fer o) = false) :
+    finEfectivo fer o (some (n, i, s)) = finDeCaducidad fer o := by
+  simp [finEfectivo, h]
 
 /-- Una orden que no surte efecto no interrumpe la caducidad. -/
 theorem orden_tardia_no_interrumpe (fer : List Fecha) (o : ObjetoDeDeterminacion)

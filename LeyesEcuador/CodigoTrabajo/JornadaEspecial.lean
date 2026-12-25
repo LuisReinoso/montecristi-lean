@@ -195,8 +195,9 @@ theorem suma_le_seis_por_dias (l : List Nat) (h : ∀ x ∈ l, x ≤ 6) :
         List.length_cons]
       omega
 
-/-- La jornada del Art. 48 suma a lo sumo treinta horas semanales: es la misma
-jornada del adolescente del Art. 136 (seis horas diarias y treinta semanales). -/
+/-- Toda semana válida según el Art. 48 lo es también según el Art. 136 (seis horas
+diarias y treinta semanales). Al revés no: el Art. 48 agrega el máximo de cinco días,
+así que una semana de un adolescente debe cumplir las dos reglas. -/
 theorem art48_conforme_art136 (semana : List Nat)
     (h : jornadaAdolescenteArt48 semana = true) :
     jornadaAdolescenteValida semana = true := by
@@ -206,6 +207,9 @@ theorem art48_conforme_art136 (semana : List Nat)
   simp only [jornadaAdolescenteValida, Bool.and_eq_true, List.all_eq_true,
     decide_eq_true_eq]
   exact ⟨h.1, by omega⟩
+
+example : jornadaAdolescenteValida [5, 5, 5, 5, 5, 5] = true ∧
+    jornadaAdolescenteArt48 [5, 5, 5, 5, 5, 5] = false := by decide
 
 example : jornadaAdolescenteArt48 [6, 6, 6, 6, 6, 0, 0] = true := by decide
 example : jornadaAdolescenteArt48 [6, 6, 6, 6, 6, 6, 0] = false := by decide
@@ -230,8 +234,8 @@ def pagoHoraNocturna (valorHora : Centavos) : Centavos :=
 theorem once_horas_nocturnas :
     ((List.range 24).filter esHoraNocturna).length = 11 := by decide
 
-/-- La hora nocturna vale más que la diurna y menos que la suplementaria del
-Art. 55 hasta las 24H00. -/
+/-- La hora nocturna nunca vale menos que la diurna ni más que la suplementaria
+del Art. 55 hasta las 24H00. -/
 theorem nocturna_entre_diurna_y_suplementaria (valorHora : Centavos) :
     valorHora ≤ pagoHoraNocturna valorHora ∧
       pagoHoraNocturna valorHora ≤ pagoHoraSuplementaria valorHora .hasta24 := by

@@ -180,6 +180,12 @@ inductive DecisionImpugnada where
   | sentencia (enAbreviado : Bool)
   | prisionPreventiva (enCargosOInstruccion : Bool)
   | negativaDeSuspensionCondicional
+  /-- Art. 670, incidentes de la ejecución de la pena: "Contra la resolución procederá el recurso de
+  apelación". -/
+  | incidenteDeEjecucion
+  /-- Art. 644: la sentencia de una contravención de tránsito se apela "únicamente si la pena es
+  privativa de libertad". -/
+  | sentenciaDeTransito (penaPrivativaDeLibertad : Bool)
   | otra
   deriving Repr, DecidableEq
 
@@ -189,12 +195,14 @@ Art. 653, numeral 5: "De la resolución que conceda o niegue la prisión prevent
 dictada en la formulación de cargos o durante la instrucción fiscal."
 
 Art. 652, numeral 1: las decisiones "serán impugnables solo en los casos y formas expresamente determinados en este
-Código", así que lo que no está en la lista no se apela. -/
+Código", así que lo que ni el Art. 653 ni otro artículo del Código permite no se apela; `otra` es ese caso. -/
 def apelable : DecisionImpugnada → Bool
   | .prescripcionDeAccionOPena | .sentencia _ | .negativaDeSuspensionCondicional => true
   | .autoDeNulidad enRecurso => !enRecurso
   | .sobreseimiento acuso => acuso
   | .prisionPreventiva temprana => temprana
+  | .incidenteDeEjecucion => true
+  | .sentenciaDeTransito prision => prision
   | .otra => false
 
 /-- Art. 656: la casación "procederá contra las sentencias, cuando se haya violado la ley, ya por contravenir

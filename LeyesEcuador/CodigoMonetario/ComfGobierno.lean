@@ -153,7 +153,9 @@ def sinCargoFinancieroReciente : Option Nat → Bool
   | some meses => decide (24 ≤ meses)
 
 /-- Art. 14, numeral 13: la declaración juramentada incluye la "declaración de
-no adeudar más de dos pensiones alimenticias". -/
+no adeudar más de dos pensiones alimenticias". Comprueba solo el contenido de esa
+declaración. El numeral 11 pide además "No encontrarse en mora del pago" de pensiones
+alimenticias, y el modelo recibe ese hecho ya calificado (I-1462). -/
 def pensionesEnRegla (pensionesAdeudadas : Nat) : Bool := decide (pensionesAdeudadas ≤ 2)
 
 /-- Los requisitos con número del Art. 14 (numerales 3, 4, 6, 7 y 13). Los

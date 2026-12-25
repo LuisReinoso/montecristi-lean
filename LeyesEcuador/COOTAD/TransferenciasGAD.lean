@@ -16,7 +16,8 @@ sanción del Art. 198.6 tampoco baja de él.
 El dinero va en centavos y los porcentajes se redondean hacia abajo (I-01),
 salvo donde se dice otra cosa. El inciso primero del Art. 192 y los Arts. 198.1
 a 198.6 son los que dejó la ley del R.O.-6S. 229 (23-II-2026). El Art. 198.2
-(gasto computable) lo cambió la reforma del 9-XII-2026 y no se formaliza aquí.
+(gasto computable), que cambió la reforma del 9-XII-2026, está en
+`CootadReformaGestion.lean`.
 -/
 
 namespace LeyesEcuador.COOTAD
@@ -258,9 +259,17 @@ example : promedioUltimosTresAnios [10, 20, 30, 40] = 30 := by decide
 (30%) de gastos permanentes, y un mínimo del setenta por ciento (70%) de gastos
 no permanentes". El modelo lee los porcentajes sobre la transferencia: lo que se
 gasta en gasto permanente no pasa del 30 % y lo que va a gasto no permanente es
-al menos el 70 % (I-706). -/
-def destinoGeneralValido (transferencia gastoPermanente gastoNoPermanente : Centavos) : Bool :=
-  gastoPermanente * 100 ≤ transferencia * 30 && transferencia * 70 ≤ gastoNoPermanente * 100
+al menos el 70 % (I-706). Además: "Las transferencias provenientes del diez por ciento
+(10%) de los ingresos no permanentes del Presupuesto General del Estado, deberán
+financiar egresos no permanentes." El gasto permanente solo puede salir del resto. -/
+def destinoGeneralValido (transferencia deIngresosNoPermanentes gastoPermanente
+    gastoNoPermanente : Centavos) : Bool :=
+  gastoPermanente * 100 ≤ transferencia * 30 && transferencia * 70 ≤ gastoNoPermanente * 100 &&
+    gastoPermanente ≤ transferencia - deIngresosNoPermanentes
+
+/-- De 100, con 80 de ingresos no permanentes, no se pueden gastar 30 en gasto permanente. -/
+example : destinoGeneralValido 100 80 30 70 = false ∧ destinoGeneralValido 100 80 20 80 = true := by
+  decide
 
 /-- Art. 198, inciso segundo: "cuya transferencia por ingresos permanentes y no
 permanentes sea inferior a quinientos setenta salarios básicos unificados del

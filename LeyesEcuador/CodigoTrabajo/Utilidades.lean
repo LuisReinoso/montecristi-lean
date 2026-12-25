@@ -131,12 +131,12 @@ def exoneradoDePagarUtilidades (esArtesano esOperarioOAprendiz : Bool) : Bool :=
 /-- Art. 102: "La participación en las utilidades líquidas de las empresas, que
 perciban los trabajadores, no se considerarán como parte de la remuneración
 para los efectos de pago de aportes al Instituto Ecuatoriano de Seguridad
-Social, ni para la determinación del fondo de reserva y jubilación." -/
-def utilidadesComputanPara : Efecto → Bool
-  | .aporteIess => false
-  | .fondoDeReserva => false
-  | .jubilacion => false
-  | _ => true
+Social, ni para la determinación del fondo de reserva y jubilación."
+
+Tampoco cuentan para las indemnizaciones ni las vacaciones (Arts. 95 y 71), ni pagan
+impuesto a la renta. Art. 108: "no está sujeta a gravamen tributario de ninguna
+clase". -/
+def utilidadesComputanPara : Efecto → Bool := fun _ => false
 
 /-- Las utilidades no cuentan para los tres efectos del Art. 102. -/
 theorem utilidades_no_computan_art102 :

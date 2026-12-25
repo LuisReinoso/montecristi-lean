@@ -78,6 +78,29 @@
     ]
   },
   {
+    "tipo": "abierto",
+    "norma": "cootad",
+    "articulos": "Arts. 57 y 62.1, reformados en 2026",
+    "titulo": "¿Pierde el cargo un alcalde con licencia médica de cien días?",
+    "citas": [
+      "La ausencia temporal del alcalde no podrá exceder de noventa (90) días continuos."
+    ],
+    "texto": [
+      "El concejo puede prorrogar sin tope la licencia por enfermedad catastrófica. La reforma de diciembre de 2026 vuelve definitiva toda ausencia de más de noventa días y solo exceptúa las medidas de protección. El texto no dice cuál de las dos reglas gana. El proyecto aplica la nueva: pasados los noventa días pierde el cargo, aunque el concejo haya dado la licencia (I-737)."
+    ]
+  },
+  {
+    "tipo": "abierto",
+    "norma": "codigo-tributario",
+    "articulos": "Art. 145, numeral 3, reformado en 2026",
+    "titulo": "Un plazo que, leído al pie de la letra, se reabre",
+    "citas": [],
+    "texto": [
+      "Después de treinta días el recurso de revisión ya no procede, \"siempre que hasta entonces no hubieren transcurrido cinco (5) años\". Leído así, quien llegó tarde podría volver a pedirlo al cumplirse los cinco años. El modelo toma los cinco años como tope (I-423)."
+    ],
+    "teorema": "lectura_literal_reabre_a_los_cinco_anios"
+  },
+  {
     "tipo": "teorema",
     "norma": "constitucion",
     "articulos": "Art. 65",
@@ -91,13 +114,24 @@
   {
     "tipo": "teorema",
     "norma": "constitucion",
-    "articulos": "Arts. 66, 328 y 371",
-    "titulo": "La pensión alimenticia es la única excepción",
+    "articulos": "Art. 66",
+    "titulo": "Solo la pensión alimenticia permite prisión por deudas",
     "citas": [],
     "texto": [
-      "Es la única deuda que permite prisión, y la única que permite embargar a la vez el sueldo y una pensión del IESS."
+      "Es la única obligación cuyo incumplimiento permite prisión."
     ],
     "teorema": "unica_excepcion_es_alimentos"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Arts. 328 y 371",
+    "titulo": "Los alimentos embargan el sueldo y la pensión",
+    "citas": [],
+    "texto": [
+      "La pensión alimenticia permite embargar tanto el sueldo como una prestación del IESS."
+    ],
+    "teorema": "alimentos_embargan_sueldo_y_prestacion"
   },
   {
     "tipo": "teorema",
@@ -120,5 +154,60 @@
       "Se aplica el instrumento internacional solo si da más que la Constitución, así que la persona nunca recibe menos."
     ],
     "teorema": "tratado_no_restringe"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "constitucion",
+    "articulos": "Art. 118",
+    "titulo": "Contar aparte a Guayaquil suma uno o dos escaños",
+    "citas": [],
+    "texto": [
+      "Guayas elige 24 asambleístas con el Censo 2022. Si Guayaquil se contara aparte, como Quito, la provincia tendría 25 o 26, sea cual sea la población del cantón."
+    ],
+    "teorema": "guayaquil_aparte_suma_uno_o_dos"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "cootad",
+    "articulos": "Arts. 39.1, 52.1, 62.1, 71.1 y 92.1",
+    "titulo": "Sesionar por videollamada no detiene los noventa días",
+    "citas": [],
+    "texto": [
+      "Desde diciembre de 2026 la ausencia de más de noventa días seguidos es definitiva. Lo que la autoridad haga a distancia no cambia la cuenta, salvo por una medida de protección."
+    ],
+    "teorema": "lo_telematico_no_cuenta"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "codigo-tributario",
+    "articulos": "Art. 22",
+    "titulo": "El fisco paga el mismo interés que cobra por la mora",
+    "citas": [],
+    "texto": [
+      "La Ley de Integridad Pública había bajado a la mitad el interés por pagos en exceso. La Corte Constitucional la dejó sin vigencia en octubre de 2025 y volvió la tasa completa, igual a la de la mora. Los meses entre el 26 de junio y el 3 de octubre de 2025 conservan la mitad. Y si la deuda la determinó la administración, cobra 1,3 veces la tasa."
+    ],
+    "teorema": "fisco_y_contribuyente_pagan_igual"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "codigo-tributario",
+    "articulos": "Art. 164",
+    "titulo": "Para prohibir la salida del país hace falta un juez",
+    "citas": [],
+    "texto": [
+      "El funcionario que cobra puede ordenar por sí mismo el secuestro o la retención de bienes. Desde la sentencia 8-19-CN/22 de la Corte Constitucional, la prohibición de ausentarse del país la dicta un tribunal."
+    ],
+    "teorema": "solo_el_arraigo_pide_juez"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "codigo-tributario",
+    "articulos": "Art. 145 e innumerado tras el 86",
+    "titulo": "Una suma mal hecha se corrige aunque ya no quepa la revisión",
+    "citas": [],
+    "texto": [
+      "El recurso de revisión por error evidente se cierra al año. Desde octubre de 2026 los errores de cálculo se corrigen mientras corre la prescripción. A los dos años el recurso ya no procede y la corrección sí."
+    ],
+    "teorema": "corregir_dura_mas_que_revisar"
   }
 ]

@@ -262,9 +262,10 @@ def plazoAutorizacionFuero : Nat := 30
 
 /-- Art. 128: "Durante los periodos de receso se suspenderá el decurso del plazo
 mencionado." `diasTranscurridos` cuenta desde la solicitud y `diasDeReceso` son
-los que cayeron en receso. -/
+los que cayeron en receso. El día treinta todavía es del plazo: la autorización
+se entiende concedida desde el siguiente. -/
 def autorizacionTacita (diasTranscurridos diasDeReceso : Nat) : Bool :=
-  plazoAutorizacionFuero ≤ diasTranscurridos - diasDeReceso
+  plazoAutorizacionFuero < diasTranscurridos - diasDeReceso
 
 /-- Un día de receso no cuenta para el plazo: sea cual sea la cantidad de días
 en receso, el resultado es el que daría el plazo sin ellos. -/
@@ -272,9 +273,10 @@ theorem receso_no_cuenta (dias receso : Nat) :
     autorizacionTacita (dias + receso) receso = autorizacionTacita dias 0 := by
   simp [autorizacionTacita]
 
-example : autorizacionTacita 30 0 = true := by decide
-example : autorizacionTacita 30 5 = false := by decide
-example : autorizacionTacita 35 5 = true := by decide
+example : autorizacionTacita 30 0 = false := by decide
+example : autorizacionTacita 31 0 = true := by decide
+example : autorizacionTacita 35 5 = false := by decide
+example : autorizacionTacita 36 5 = true := by decide
 
 /-- Art. 128: "Solo se les podrá privar de libertad en caso de delito flagrante
 o sentencia ejecutoriada." -/
@@ -417,13 +419,14 @@ example : eligeVicepresidenciaPorVoto 76 151 = true := by decide
 /-! ## Art. 127: prohibiciones a asambleístas -/
 
 /-- Art. 127: los asambleístas "no podrán" desempeñar otra función pública o privada (salvo la
-docencia universitaria si el horario lo permite), ofrecer o administrar recursos del Presupuesto
-General del Estado, gestionar nombramientos, percibir dietas ajenas, aceptar nombramientos
+docencia universitaria si el horario lo permite), ofrecer, tramitar, recibir o administrar recursos
+del Presupuesto General del Estado, "salvo los destinados al funcionamiento administrativo de la
+Asamblea Nacional", gestionar nombramientos, percibir dietas ajenas, aceptar nombramientos
 remunerados, integrar directorios estatales o celebrar contratos con el sector público. "Quien
 incumpla alguna de estas prohibiciones perderá la calidad de asambleísta". -/
-def perdioCalidadAsambleista (otraFuncionNoDocente recursosPGE gestionaNombramientos dietasAjenas
-    nombramientoRemunerado directorioEstatal contratoSectorPublico : Bool) : Bool :=
-  otraFuncionNoDocente || recursosPGE || gestionaNombramientos || dietasAjenas
+def perdioCalidadAsambleista (otraFuncionNoDocente recursosPGEAjenosALaAsamblea gestionaNombramientos
+    dietasAjenas nombramientoRemunerado directorioEstatal contratoSectorPublico : Bool) : Bool :=
+  otraFuncionNoDocente || recursosPGEAjenosALaAsamblea || gestionaNombramientos || dietasAjenas
     || nombramientoRemunerado || directorioEstatal || contratoSectorPublico
 
 /-- Sin ninguna de las siete prohibiciones el asambleísta conserva el cargo. -/

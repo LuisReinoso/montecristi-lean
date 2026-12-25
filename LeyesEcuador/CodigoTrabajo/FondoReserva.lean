@@ -86,7 +86,8 @@ theorem unir_el_tiempo_no_baja_el_fondo (r : Centavos) (a b : Nat) :
   exact Nat.mul_le_mul_right r (by omega)
 
 /-- Tres años de servicio, una separación y otros tres años dan más fondo
-que cada tramo por separado: uno por tramo (dos en total) contra cuatro. -/
+que cada tramo por separado: dos por tramo (cuatro en total) contra
+cinco. -/
 example : fondoDeReserva (usd 482) (3 * 365) + fondoDeReserva (usd 482) (3 * 365) <
     fondoTrasUnirElTiempo (usd 482) (3 * 365) (3 * 365) := by decide
 

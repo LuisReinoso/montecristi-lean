@@ -12,13 +12,21 @@ from pathlib import Path
 heading_pattern = re.compile(
     r"\bArt\. (?:(\d+(?:\.\d+)?(?:-?[A-Z])?)\.|\(\.\.\.\)\.|\.\.\.(?:\s*\.)?)\s?-"
 )
-unnumbered_id = re.compile(r"\binnumerado-tras-\d+(?:\.\d+)?-\d+\b")
+unnumbered_id = re.compile(r"\binnumerado-tras-\d+(?:\.\d+)?(?:-?[A-Z])?-\d+\b")
+
+# Las sentencias que Lexis copia después de un artículo no son ley.
+rulings_heading = "JURISPRUDENCIA:"
 
 
 def split_labor_articles(text: str, max_gap: int = 5) -> dict[str, str]:
     """Conserva los identificadores del ledger y la tolerancia de cinco artículos
     (o `max_gap`, si la norma tiene un título derogado sin encabezados)."""
     articles = {}
+
+    def add(key: str, body: str) -> None:
+        body = body.partition(rulings_heading)[0]
+        articles[key] = articles.get(key, "") + " " + body
+
     current = "0"
     base = 0
     ordinal = 0
@@ -39,11 +47,11 @@ def split_labor_articles(text: str, max_gap: int = 5) -> dict[str, str]:
             ordinal += 1
             next_key = f"innumerado-tras-{current}-{ordinal}"
         if key is not None:
-            articles[key] = articles.get(key, "") + " " + text[start : match.start()]
+            add(key, text[start : match.start()])
         key = next_key
         start = match.end()
     if key is not None:
-        articles[key] = articles.get(key, "") + " " + text[start:]
+        add(key, text[start:])
     return articles
 
 
@@ -74,6 +82,70 @@ def to_words(text: str) -> str:
     """Texto en minúsculas, sin puntuación ni cortes de palabra."""
     text = re.sub(r"-\s*\n\s*", "", text.lower())
     return " ".join(re.findall(r"[0-9a-záéíóúñü]+", text))
+
+
+def contains(words: str, text: str) -> bool:
+    """Palabras enteras: "embargable" no está en "inembargable" ni "18" en "180"."""
+    return f" {words} " in f" {text} "
+
+
+def read_reforms(path: Path) -> list[dict]:
+    """Lee data/reformas/<norma>.txt: artículos de una reforma que el consolidado
+    todavía no recoge. Cada bloque empieza con "== id | operación | fuente" y la
+    operación es sustituye, agrega, reforma o elimina. En una reforma parcial, cada línea
+    "- quita: inicio | fin" marca el tramo del consolidado que dejó de regir."""
+    blocks = re.split(r"^== ", path.read_text(encoding="utf-8"), flags=re.MULTILINE)
+    reforms = []
+    for block in blocks[1:]:
+        heading, _, body = block.partition("\n")
+        article, operation, source = (part.strip() for part in heading.split(" | "))
+        removed = re.findall(r"^- quita: (.+) \| (.+)$", body, flags=re.MULTILINE)
+        text = re.sub(r"^- quita: .*\n", "", body, flags=re.MULTILINE)
+        reforms.append(
+            {
+                "articulo": article,
+                "operacion": operation,
+                "fuente": source,
+                "quita": [(to_words(start), to_words(end)) for start, end in removed],
+                "texto": to_words(text),
+            }
+        )
+    return reforms
+
+
+def apply_reforms(
+    current: str, articles: dict[str, str], reforms: list[dict]
+) -> tuple[str, dict[str, str]]:
+    """Pone las reformas sobre el consolidado, en palabras: quita lo que dejó de
+    regir y agrega lo nuevo, tanto en el texto corrido como en cada artículo. El
+    separador evita que una cita cruce del texto viejo al nuevo."""
+    articles = dict(articles)
+    for reform in reforms:
+        key = reform["articulo"]
+        old = articles.get(key, "").strip()
+        if reform["operacion"] == "agrega":
+            if old:
+                raise ValueError(f"Art. {key}: el consolidado ya lo trae")
+        elif not old:
+            raise ValueError(f"Art. {key}: no está en el consolidado")
+        cuts = [old] if reform["operacion"] in ("sustituye", "elimina") else []
+        for start, end in reform["quita"]:
+            begin = old.find(start)
+            finish = old.find(end, begin)
+            if begin < 0 or finish < 0:
+                raise ValueError(f"Art. {key}: no se encontró el tramo {start!r}")
+            cuts.append(old[begin : finish + len(end)])
+        for cut in cuts:
+            if cut not in current:
+                raise ValueError(f"Art. {key}: el tramo no está en el texto corrido")
+            current = current.replace(cut, "|", 1)
+            old = old.replace(cut, "|", 1)
+        if reform["operacion"] == "elimina":
+            del articles[key]
+            continue
+        current = f"{current} | {reform['texto']}"
+        articles[key] = f"{old} | {reform['texto']}".strip(" |")
+    return current, articles
 
 
 def collect_quotes(source: str):

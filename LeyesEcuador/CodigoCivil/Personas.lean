@@ -131,7 +131,8 @@ theorem habil_para_contratar_iff (e : Nat) :
     · intro _
       simp [habilParaContratar]
   · have : ¬ 18 ≤ e := fun h' => hc (h.mpr (by simp [esMayorDeEdad, h']))
-    simp only [hc, decide_false, habilParaContratar, Bool.false_or, decide_eq_true_eq]
+    simp only [hc, decide_false, habilParaContratar, Bool.false_or, Bool.and_eq_true, decide_eq_true_eq]
+    omega
 
 /-- Constitución, Art. 62: quien vota obligatoriamente es mayor de edad según
 el Art. 21. -/
@@ -153,22 +154,24 @@ theorem adolescente_vota_facultativamente (el : Elector) (hg : el.enGoceDerechos
 /-- Art. 62: "Se presume de derecho que la concepción ha precedido al
 nacimiento no menos de ciento ochenta días cabales, y no más de trescientos,
 contados hacia atrás, desde la media noche en que principie el día del
-nacimiento." Los días se numeran como en `Fecha.ordinal`. -/
+nacimiento." Los días se numeran como en `Fecha.ordinal`. Los 180 días cabales
+terminan al empezar el día del nacimiento, así que el último día posible es el 181
+anterior. -/
 def concepcionPosible (diaDeNacimiento diaDeConcepcion : Nat) : Bool :=
-  decide (diaDeConcepcion + 180 ≤ diaDeNacimiento) &&
+  decide (diaDeConcepcion + 180 < diaDeNacimiento) &&
     decide (diaDeNacimiento ≤ diaDeConcepcion + 300)
 
 set_option maxRecDepth 4000 in
-/-- La época de la concepción abarca 121 días. -/
-theorem epoca_de_concepcion_121_dias :
-    ((List.range 301).filter (concepcionPosible 300)).length = 121 := by decide
+/-- La época de la concepción abarca 120 días. -/
+theorem epoca_de_concepcion_120_dias :
+    ((List.range 301).filter (concepcionPosible 300)).length = 120 := by decide
 
-/-- Nacido el 1 de enero de 2026, pudo ser concebido entre el 7 de marzo y el 5
+/-- Nacido el 1 de enero de 2026, pudo ser concebido entre el 7 de marzo y el 4
 de julio de 2025. -/
 example : concepcionPosible (Fecha.ordinal ⟨2026, 1, 1⟩) (Fecha.ordinal ⟨2025, 3, 7⟩) = true ∧
     concepcionPosible (Fecha.ordinal ⟨2026, 1, 1⟩) (Fecha.ordinal ⟨2025, 3, 6⟩) = false ∧
-    concepcionPosible (Fecha.ordinal ⟨2026, 1, 1⟩) (Fecha.ordinal ⟨2025, 7, 5⟩) = true ∧
-    concepcionPosible (Fecha.ordinal ⟨2026, 1, 1⟩) (Fecha.ordinal ⟨2025, 7, 6⟩) = false := by
+    concepcionPosible (Fecha.ordinal ⟨2026, 1, 1⟩) (Fecha.ordinal ⟨2025, 7, 4⟩) = true ∧
+    concepcionPosible (Fecha.ordinal ⟨2026, 1, 1⟩) (Fecha.ordinal ⟨2025, 7, 5⟩) = false := by
   decide
 
 /-! ## Arts. 67, 68 y 69: muerte presunta -/
@@ -239,11 +242,17 @@ theorem diez_anios_definitiva (a : Nat) (p : Bool) {m c : Nat} (hm : 120 ≤ m) 
 
 /-- Art. 67, numeral 5: "El juez fijará como día presuntivo de la muerte, el
 último del primer año, contado desde la fecha de las últimas noticias". Se
-cuenta con el Art. 33. -/
-def diaPresuntivoDeLaMuerte (ultimasNoticias : Fecha) : Fecha :=
-  finPlazoAnios ultimasNoticias 1
+cuenta con el Art. 33. Numeral 6: si hubo un peligro, "fijará el juez como día
+presuntivo de la muerte, el de la acción de guerra, naufragio o peligro". Si ese día
+no se conoce, el juez fija el término medio de la época y el modelo lo recibe como
+dato. -/
+def diaPresuntivoDeLaMuerte (ultimasNoticias : Fecha) (diaDelPeligro : Option Fecha) : Fecha :=
+  match diaDelPeligro with
+  | some d => d
+  | none => finPlazoAnios ultimasNoticias 1
 
-example : diaPresuntivoDeLaMuerte ⟨2020, 3, 10⟩ = ⟨2021, 3, 10⟩ := by decide
+example : diaPresuntivoDeLaMuerte ⟨2020, 3, 10⟩ none = ⟨2021, 3, 10⟩ := by decide
+example : diaPresuntivoDeLaMuerte ⟨2020, 3, 10⟩ (some ⟨2020, 3, 10⟩) = ⟨2020, 3, 10⟩ := by decide
 
 /-- Tres años y medio sin noticias, con 60 años de edad: posesión
 provisional. Con 82 años: definitiva. -/

@@ -60,7 +60,7 @@ structure RelacionDelAuditor where
 
 /-- Art. 328: no pueden auditar los empleados y asesores de la compañía, sus administradores y socios, "El cónyuge, conviviente
 legalmente reconocido o cualquier pariente dentro del cuarto grado de consanguinidad o segundo de afinidad" de estos, la firma
-en la que ellos tengan "el cincuenta y uno por ciento o más" o la administren, quien no tenga domicilio o sucursal en el país,
+en la que ellos sean dueños "del cincuenta y uno por ciento o más" o la administren, quien no tenga domicilio o sucursal en el país,
 ni los funcionarios de la Superintendencia "durante los siguientes cinco años de su desvinculación", con sus parientes. -/
 def puedeSerAuditorExterno (r : RelacionDelAuditor) : Bool :=
   !r.trabajaParaLaCompania && !r.administradorOSocio &&

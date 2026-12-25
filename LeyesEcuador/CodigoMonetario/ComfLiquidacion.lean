@@ -136,8 +136,7 @@ example : balanceEnLiquidacion ⟨100, 130⟩ 80 (trasLaExclusion true 10) = ⟨
 causa de las obligaciones contraídas con anterioridad a la fecha en que se resolvió la
 suspensión de operaciones", "excepto las hipotecas constituidas por la institución financiera
 a favor de terceros, en garantía de operaciones hasta por el monto, por persona natural o
-jurídica, equivalente a doscientos salarios básicos unificados". Art. 297: tampoco proceden
-"acciones administrativas o judiciales sobre los activos". Monto garantizado a esa persona. -/
+jurídica, equivalente a doscientos salarios básicos unificados". Monto garantizado a esa persona. -/
 def accionPermitida (suspendida obligacionAnterior esHipotecaDeTercero : Bool)
     (monto salarioBasico : Nat) : Bool :=
   !suspendida || !obligacionAnterior ||
@@ -149,6 +148,15 @@ example : accionPermitida true true true (usd 96400) (usd 482) = true ∧
 
 /-- Un acreedor común no puede demandar, por pequeña que sea la deuda. -/
 theorem acreedor_comun_no_demanda (m s : Nat) : accionPermitida true true false m s = false := rfl
+
+/-- Art. 297: "No podrán iniciarse o proseguirse acciones administrativas o judiciales sobre
+los activos de la entidad financiera cuyas operaciones hayan sido suspendidas". No distingue la
+fecha de la obligación ni repite la excepción de las hipotecas del Art. 313 (I-1461). -/
+def accionSobreActivosPermitida (suspendida : Bool) : Bool := !suspendida
+
+/-- Una obligación posterior a la suspensión se puede demandar, pero no sobre los activos. -/
+example : accionPermitida true false false 1 1 = true ∧ accionSobreActivosPermitida true = false := by
+  decide
 
 /-- Contra quién puede ir un acreedor de la entidad inviable. -/
 inductive DemandadoPorAcreedor where

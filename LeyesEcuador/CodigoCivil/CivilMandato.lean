@@ -46,9 +46,13 @@ theorem entrega_lo_obtenido_mas_la_diferencia (d o : Nat) :
 
 /-- Art. 2050: "Colocándolos a mayor interés que el designado por el mandante,
 deberá abonárselo íntegramente, salvo que se le haya autorizado para apropiarse
-el exceso." Tasa que se abona al mandante. -/
+el exceso." Si la colocó a menos, "le será imputable la diferencia" (Art. 2051).
+Tasa que se abona al mandante. -/
 def tasaParaElMandante (designada obtenida : Nat) (autorizadoAApropiarse : Bool) : Nat :=
-  if autorizadoAApropiarse then min designada obtenida else obtenida
+  if autorizadoAApropiarse then designada else max designada obtenida
+
+example : tasaParaElMandante 800 600 false = 800 ∧ tasaParaElMandante 800 900 false = 900 ∧
+    tasaParaElMandante 800 900 true = 800 := by decide
 
 /-- Art. 2060: "Debe al mandante los intereses corrientes de los dineros de éste
 que haya empleado en utilidad propia." -/

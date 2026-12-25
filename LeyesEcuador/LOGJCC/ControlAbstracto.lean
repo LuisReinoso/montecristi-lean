@@ -46,7 +46,9 @@ cualquier momento." Numeral 2: "Por razones de forma, las acciones pueden ser in
 dentro del año siguiente a su entrada en vigencia." Art. 138: "La acción de
 inconstitucionalidad puede ser solicitada en cualquier tiempo a partir de la expedición del
 acto." Art. 106, numeral 6: "la demanda de inconstitucionalidad debe ser interpuesta dentro de
-los treinta días siguientes a su entrada en vigencia." Art. 110, numeral 3: la aprobación de un
+los treinta días siguientes a su entrada en vigencia." Art. 106: las enmiendas y reformas por
+referendo se demandan "únicamente por vicios de procedimiento ocurridos con posterioridad a la
+convocatoria respectiva"; las demás, "por vicios de forma y procedimiento". Art. 110, numeral 3: la aprobación de un
 tratado puede demandarse "dentro del plazo de dos meses siguientes a su expedición, únicamente
 por vicios formales y procedimentales"; numeral 4: el tratado sin aprobación "podrán ser
 demandados dentro del plazo de seis meses siguientes a su suscripción."
@@ -58,7 +60,8 @@ def demandaATiempo (o : ObjetoDeLaDemanda) (v : Vicio) (dias meses : Nat) : Bool
   | .normaGeneral, .fondo => true
   | .normaGeneral, .forma => dentroDe 12 meses
   | .actoNormativoNoParlamentario, _ => true
-  | .reformaConstitucional, _ => dentroDe 30 dias
+  | .reformaConstitucional, .forma => dentroDe 30 dias
+  | .reformaConstitucional, .fondo => false
   | .aprobacionDeTratado, .forma => dentroDe 2 meses
   | .aprobacionDeTratado, .fondo => false
   | .tratadoSinAprobacion, _ => dentroDe 6 meses
@@ -68,6 +71,9 @@ theorem fondo_no_caduca (d m : Nat) : demandaATiempo .normaGeneral .fondo d m = 
 
 /-- Una reforma constitucional tiene el plazo más corto: a los 31 días ya no se puede demandar. -/
 example : demandaATiempo .reformaConstitucional .forma 31 1 = false := by decide
+
+/-- El contenido de una reforma no se demanda por esta vía. -/
+example : demandaATiempo .reformaConstitucional .fondo 10 0 = false := by decide
 
 /-- El vicio de forma de una ley caduca al año, pero el de un acto normativo no parlamentario
 no caduca (I-1111). -/

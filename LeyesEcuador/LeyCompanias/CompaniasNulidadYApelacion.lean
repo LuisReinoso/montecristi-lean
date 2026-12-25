@@ -118,6 +118,8 @@ structure ViciosDeLaResolucion where
   infringeLosArticulosDeLaJunta : Bool := false
   faltaElQuorum : Bool := false
   objetoIlicitoOImposible : Bool := false
+  /-- Art. 247, numeral 5: "Cuando fueren incompatibles con la naturaleza de la compañía anónima". -/
+  incompatibleConLaNaturalezaDeLaAnonima : Bool := false
   violaLaProteccionDeAcreedores : Bool := false
   comisariosNoConvocados : Bool := false
   otroMotivoLegal : Bool := false
@@ -136,7 +138,7 @@ convocatoria a los comisarios si es que, por disposición estatutaria, se hubier
 creación, excepto en los casos de los Arts. 212, 213, inciso segundo, 238 y 238.1". -/
 def resolucionNula (v : ViciosDeLaResolucion) (j : JuntaYComisarios) : Bool :=
   v.fueraDeLaFinalidadSocial || v.infringeLosArticulosDeLaJunta || v.faltaElQuorum ||
-    v.objetoIlicitoOImposible || v.violaLaProteccionDeAcreedores ||
+    v.objetoIlicitoOImposible || v.incompatibleConLaNaturalezaDeLaAnonima || v.violaLaProteccionDeAcreedores ||
     (v.comisariosNoConvocados && j.estatutoCreaComisarios && !j.juntaExceptuada) ||
     v.otroMotivoLegal
 

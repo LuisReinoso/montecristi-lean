@@ -134,7 +134,8 @@ aplicarán las sanciones previstas en el artículo 152 reducidas en un cuarto de
 prevista en cada caso." El cuarto del mínimo se resta a los dos extremos (I-525).
 
 Art. 379: "Serán sancionadas además con reducción de diez puntos en su licencia." -/
-def lesionesTransito (r : Rango) : Rango := ⟨r.min - r.min / 4, r.max - r.min / 4⟩
+def lesionesTransito (r : Rango) : Rango :=
+  ⟨3 * r.min / 4, r.max - (r.min - 3 * r.min / 4)⟩
 
 def puntosLesionesTransito : Nat := 10
 
@@ -152,11 +153,17 @@ theorem lesiones_transito_entre (r : Rango) (h : r.bienFormado = true) :
     lesionesCulposas r ≤ (lesionesTransito r).min ∧ (lesionesTransito r).max ≤ r.max ∧
       (lesionesTransito r).bienFormado = true := by
   simp only [Rango.bienFormado, decide_eq_true_eq] at h
-  refine ⟨?_, ?_, ?_⟩ <;> simp [lesionesCulposas, lesionesTransito, Rango.bienFormado] <;> omega
+  refine ⟨?_, ?_, decide_eq_true ?_⟩
+  · show r.min / 4 ≤ 3 * r.min / 4
+    omega
+  · show r.max - (r.min - 3 * r.min / 4) ≤ r.max
+    omega
+  · show 3 * r.min / 4 ≤ r.max - (r.min - 3 * r.min / 4)
+    omega
 
 /-- Una lesión de treinta y uno a noventa días de incapacidad (uno a tres años en el Art. 152)
-queda en 274 días a 2 años y 274 días en tránsito. -/
-example : lesionesTransito (rangoAnios 1 3) = ⟨274, 1004⟩ := by decide
+queda en 273 días a 2 años y 273 días en tránsito. -/
+example : lesionesTransito (rangoAnios 1 3) = ⟨273, 1003⟩ := by decide
 
 /-- Art. 380: los daños materiales de más de dos y hasta seis salarios básicos se sancionan "con
 multa de dos salarios básicos unificados del trabajador en general y reducción de seis puntos en su
@@ -171,13 +178,15 @@ básicos unificados del trabajador en general y reducción de nueve puntos en su
 Art. 380: con la licencia suspendida, "será sancionada con multa de siete salarios básicos unificados
 del trabajador en general."
 
-El costo de los daños va en porcentaje de un salario básico. Los daños de hasta dos salarios básicos
-son la contravención del Art. 387, numeral 1. -/
+El costo de los daños va en porcentaje de un salario básico. Los daños inferiores a dos
+salarios básicos son la contravención del Art. 387, numeral 1. Los de exactamente dos no caen en
+ninguno de los dos artículos. Con la licencia suspendida los incisos nombran solo la multa, así que
+no se restan puntos (I-543). -/
 def danosMateriales (costo : Nat) (licenciaSuspendida : Bool) : Option SancionTransito :=
   if costo ≤ 200 then none
   else if costo ≤ 600 then
-    some ⟨⟨0, 0⟩, if licenciaSuspendida then 500 else 200, 6⟩
-  else some ⟨⟨0, 0⟩, if licenciaSuspendida then 700 else 400, 9⟩
+    some (if licenciaSuspendida then ⟨⟨0, 0⟩, 500, 0⟩ else ⟨⟨0, 0⟩, 200, 6⟩)
+  else some (if licenciaSuspendida then ⟨⟨0, 0⟩, 700, 0⟩ else ⟨⟨0, 0⟩, 400, 9⟩)
 
 /-- Art. 380: "Si la persona se encontrare en estado de embriaguez o bajo los efectos de sustancias
 estupefacientes, psicotrópicas o preparados que las contengan, se impondrá la pena establecida para
@@ -189,7 +198,7 @@ def danosMaterialesEbrio (s : SancionTransito) : SancionTransito :=
 /-- Exactamente dos salarios básicos de daño no llegan al Art. 380; seis todavía son el primer
 inciso. -/
 example : danosMateriales 200 false = none ∧ danosMateriales 600 false = some ⟨⟨0, 0⟩, 200, 6⟩ ∧
-    danosMateriales 601 true = some ⟨⟨0, 0⟩, 700, 9⟩ := by decide
+    danosMateriales 601 true = some ⟨⟨0, 0⟩, 700, 0⟩ := by decide
 
 /-- Art. 381: el exceso de pasajeros en transporte público "será sancionada con pena privativa de
 libertad de seis meses a un año, suspensión de la licencia de conducir por el mismo plazo." -/

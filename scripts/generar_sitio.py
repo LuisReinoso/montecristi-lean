@@ -45,6 +45,21 @@ declaration_pattern = re.compile(
     re.DOTALL | re.MULTILINE,
 )
 
+
+def statement(body: str) -> str:
+    """El enunciado de un teorema: lo que va antes del primer ":=" que no está
+    dentro de un paréntesis o una llave ({ p with edad := 30 })."""
+    depth = 0
+    for i, char in enumerate(body):
+        if char in "({[⟨":
+            depth += 1
+        elif char in ")}]⟩":
+            depth -= 1
+        elif depth == 0 and body.startswith(":=", i):
+            return body[:i]
+    return body
+
+
 # %% 1. Read inputs
 template = (site_dir / "plantilla.html").read_text(encoding="utf-8")
 laws = json.loads((site_dir / "normas.json").read_text(encoding="utf-8"))
@@ -73,13 +88,10 @@ for law in laws:
         title = re.search(r"^# (.+)$", source, re.MULTILINE)
         declarations = list(declaration_pattern.finditer(source))
 
-        # El enunciado de un teorema es lo que va antes de ":=".
         theorems = [
             {
                 "nombre": match["body"].split()[0],
-                "enunciado": (
-                    "theorem" + match["body"].split(":=")[0].rstrip()
-                ).strip(),
+                "enunciado": ("theorem" + statement(match["body"]).rstrip()).strip(),
                 "doc": " ".join((match["doc"] or "").split()),
             }
             for match in declarations

@@ -1,4 +1,5 @@
 import LeyesEcuador.COIP.COIPPropiedadSalud
+import LeyesEcuador.Constitucion.Salud
 
 /-!
 # Desatención de salud, drogas y sistemas informáticos (COIP, Arts. 218 a 234)
@@ -116,6 +117,14 @@ def tenenciaPunible (propositoDeComercializar cannabisTerapeuticoConDiagnostico 
 /-- Sin propósito de comercializar no hay delito. -/
 theorem sin_proposito_no_hay_trafico (c : Bool) : tenenciaPunible false c = false := rfl
 
+/-- El Art. 220 respeta el Art. 364 de la Constitución: si la tenencia es punible, la conducta es
+tráfico y no consumo. -/
+theorem tenencia_punible_conforme_364 (proposito cannabis : Bool)
+    (h : tenenciaPunible proposito cannabis = true) :
+    Constitucion.criminalizacionPermitida
+      (if proposito then .trafico else .consumoOcasional) = true := by
+  cases proposito <;> cases cannabis <;> simp_all [tenenciaPunible] <;> decide
+
 /-- Art. 221: quien financie u organice la producción o el tráfico "será sancionada con pena
 privativa de libertad de dieciséis a diecinueve años y multa de seiscientos a mil doscientos
 salarios básicos unificados del trabajador en general." -/
@@ -140,10 +149,10 @@ def prescripcionInjustificada (grupoProtegido : Bool) : Rango :=
 /-- Art. 225: poner sustancias para incriminar a otra persona "será sancionada con pena privativa
 de libertad de cinco a siete años."
 
-Art. 225: si lo hace un servidor público, "será sancionada con el máximo de la pena privativa de
-libertad." -/
-def incriminacionMalaFe (servidorPublico : Bool) : Rango :=
-  if servidorPublico then ⟨anios 7, anios 7⟩ else rangoAnios 5 7
+Art. 225: si quien lo hace "es servidor público o finge cumplir órdenes de autoridad competente, será
+sancionada con el máximo de la pena privativa de libertad." -/
+def incriminacionMalaFe (servidorPublicoOFingeOrdenes : Bool) : Rango :=
+  if servidorPublicoOFingeOrdenes then ⟨anios 7, anios 7⟩ else rangoAnios 5 7
 
 /-- Sembrar droga para incriminar pesa como la mediana escala del tráfico. -/
 theorem incriminar_como_mediana_escala : incriminacionMalaFe false = Escala.mediana.pena := rfl

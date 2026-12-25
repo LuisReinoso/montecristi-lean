@@ -30,7 +30,11 @@ def mesesTopeDeSuspension : Nat := 60
 `suspendidos` meses en que la acción no corrió, dice si ya prescribió.
 Para plazos de tres años o más, prescribe cuando el tiempo que cuenta llega al
 plazo, o al cumplirse cinco años desde la terminación. Para plazos menores, el
-texto no prevé suspensión y prescribe al cumplirse el plazo (I-233). -/
+texto no prevé suspensión y prescribe al cumplirse el plazo (I-233).
+
+Un mes cuenta como transcurrido solo después de la media noche del día en que se
+cumple (Código Civil, Arts. 33 y 34): el mismo día del aniversario la demanda
+todavía llega a tiempo y han transcurrido 35 meses completos, no 36. -/
 def accionPrescrita (plazo transcurridos suspendidos : Nat) : Bool :=
   if mesesPrescripcionGeneral ≤ plazo then
     decide (mesesTopeDeSuspension ≤ transcurridos) || decide (plazo ≤ transcurridos - suspendidos)

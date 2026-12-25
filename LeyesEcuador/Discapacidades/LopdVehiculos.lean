@@ -88,8 +88,16 @@ example : antiguedadAdmisible 2023 2026 = true ∧ antiguedadAdmisible 2022 2026
 transcurridos cinco años, contados a partir del levante de la declaración
 aduanera de importación". El Art. 90 cuenta los cinco años "a partir de la
 compra local", y el Art. 88 permite importar "por una sola vez cada cinco
-años". Meses desde el levante o la compra. -/
-def nuevaExencionPermitida (mesesDesdeLaAnterior : Nat) : Bool := decide (60 ≤ mesesDesdeLaAnterior)
+años". Meses desde el levante o la compra. Art. 89: antes de los cinco años cabe otra si el
+vehículo "haya sufrido un siniestro que signifique su pérdida total" y "previo el pago de los
+tributos proporcionales por el tiempo que falte para completar el plazo de cinco años"
+(`tributosProporcionales`). -/
+def nuevaExencionPermitida (mesesDesdeLaAnterior : Nat) (perdidaTotalConTributosPagados : Bool) :
+    Bool :=
+  decide (60 ≤ mesesDesdeLaAnterior) || perdidaTotalConTributosPagados
+
+example : nuevaExencionPermitida 24 false = false ∧ nuevaExencionPermitida 24 true = true := by
+  decide
 
 /-! ## Tributos proporcionales -/
 
@@ -170,7 +178,7 @@ example : transferenciaPermitida .imposibilidadEconomica 12 = true ∧
 cinco años contados desde la fecha de levante de la importación o
 adquisición". Es la misma espera que para una nueva exención. -/
 theorem espera_tras_imposibilidad (m : Nat) :
-    nuevaExencionPermitida m = decide (60 ≤ m) := rfl
+    nuevaExencionPermitida m false = decide (60 ≤ m) := by simp [nuevaExencionPermitida]
 
 /-- Art. 92: las autoridades levantan la prohibición de enajenar "en un plazo
 máximo de sesenta días contados desde que se efectúe la solicitud". -/

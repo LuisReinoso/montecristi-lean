@@ -43,7 +43,11 @@ def fiadorSigueObligado (seAmplioElPlazo accedio : Bool) : Bool := !seAmplioElPl
 podrá reconvenirse a los deudores solidarios o subsidiarios, sino cuando expire
 el plazo primitivamente estipulado." Días desde el contrato. -/
 def puedeReconvenirAlCodeudor (dias plazoPrimitivo _plazoReducido : Nat) : Bool :=
-  decide (plazoPrimitivo ≤ dias)
+  decide (plazoPrimitivo < dias)
+
+/-- El último día del plazo primitivo todavía no se puede. -/
+example : puedeReconvenirAlCodeudor 90 90 60 = false ∧ puedeReconvenirAlCodeudor 91 90 60 = true := by
+  decide
 
 /-! ## Art. 1672: compensación -/
 

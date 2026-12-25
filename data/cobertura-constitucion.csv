@@ -3,7 +3,7 @@ articulo,estado,archivo,nota
 2,sin_regla,,declaración o principio
 3,sin_regla,,declaración o principio
 4,sin_regla,,declaración o principio
-5,sin_regla,,prohibición sin condición
+5,formalizado,FuerzasArmadas.lean,bases militares extranjeras y cesión de bases nacionales (I-261)
 6,formalizado,Nacionalidad.lean,
 7,formalizado,Nacionalidad.lean,
 8,formalizado,Nacionalidad.lean,
@@ -16,7 +16,7 @@ articulo,estado,archivo,nota
 15,sin_regla,,declaración o principio
 16,sin_regla,,declaración o principio
 17,sin_regla,,pluralidad en la comunicación sin cifra ni condición computable
-18,sin_regla,,declaración o principio
+18,formalizado,Garantias.lean,reserva de información y violación de derechos humanos (I-260)
 19,sin_regla,,declaración o principio
 20,sin_regla,,declaración o principio
 21,sin_regla,,declaración o principio
@@ -39,7 +39,7 @@ articulo,estado,archivo,nota
 38,formalizado,AdultosMayores.lean,arresto domiciliario y centros adecuados
 39,sin_regla,,derechos de jóvenes sin edad definida en el texto ni condición computable
 40,sin_regla,,acciones del Estado sin cifra ni condición
-41,sin_regla,,declaración o principio
+41,formalizado,Garantias.lean,sin sanción penal por ingreso o permanencia irregular de solicitantes de asilo o refugio
 42,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 43,sin_regla,,derechos de embarazadas y lactancia sin cifra ni condición computable
 44,sin_regla,,declaración o principio
@@ -51,8 +51,8 @@ articulo,estado,archivo,nota
 50,sin_regla,,declaración o principio
 51,formalizado,Garantias.lean,"asistencia humanitaria preferente, privados de libertad y acceso a la información"
 52,sin_regla,,derechos de consumidores sin cifra ni condición computable
-53,sin_regla,,deberes de servicios públicos sin cifra; la regla de responsabilidad remite a la ley
-54,sin_regla,,declaración o principio
+53,formalizado,ServicioPublico.lean,responsabilidad civil del Estado por los servicios (I-262)
+54,formalizado,ServicioPublico.lean,responsabilidad de proveedores
 55,sin_regla,,declaración o principio
 56,sin_regla,,declaración o principio
 57,formalizado,Propiedad.lean,numeral 4
@@ -85,7 +85,7 @@ articulo,estado,archivo,nota
 84,formalizado,Garantias.lean,garantía normativa
 85,sin_regla,,declaración o principio
 86,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
-87,sin_regla,,declaración o principio
+87,formalizado,Garantias.lean,cuándo se pueden ordenar medidas cautelares
 88,formalizado,Garantias.lean,procedencia de la acción de protección
 89,formalizado,Garantias.lean,hábeas corpus: plazos y presunción de ciertos hechos
 90,formalizado,Garantias.lean,convocatoria por lugar desconocido
@@ -97,7 +97,7 @@ articulo,estado,archivo,nota
 96,sin_regla,,declaración o principio
 97,sin_regla,,"facultades de las organizaciones, sin cifra ni condición"
 98,sin_regla,,declaración o principio
-99,sin_regla,,declaración o principio
+99,formalizado,Garantias.lean,cuándo procede la acción ciudadana
 100,formalizado,Participacion.lean,
 101,formalizado,Participacion.lean,silla vacía
 102,sin_regla,,derecho de presentar propuestas sin cifra ni condición
@@ -157,16 +157,16 @@ articulo,estado,archivo,nota
 156,sin_regla,,declaración o principio
 157,formalizado,FuncionEjecutiva.lean,consejos de igualdad: integración paritaria
 158,sin_regla,,declaración o principio
-159,sin_regla,,declaración o principio
+159,formalizado,FuerzasArmadas.lean,quién responde por una orden
 160,formalizado,FuerzasArmadas.lean,jurisdicción y actividades económicas de las Fuerzas Armadas
-161,sin_regla,,declaración o principio
+161,formalizado,FuerzasArmadas.lean,servicio cívico-militar voluntario y sin alto riesgo
 162,formalizado,FuerzasArmadas.lean,jurisdicción y actividades económicas de las Fuerzas Armadas
 163,sin_regla,,declaración o principio
 164,formalizado,EstadoExcepcion.lean,
 165,formalizado,EstadoExcepcion.lean,derechos suspendibles y uso de fondos en el estado de excepción
 166,formalizado,EstadoExcepcion.lean,
 167,sin_regla,,declaración o principio
-168,sin_regla,,declaración o principio
+168,formalizado,FuncionJudicial.lean,"unidad jurisdiccional, gratuidad y publicidad de los juicios (numerales 3 a 5)"
 169,sin_regla,,declaración o principio
 170,sin_regla,,lista de criterios sin cifra; remite a la formación y evaluación periódicas
 171,formalizado,FuncionJudicial.lean,validez de las decisiones indígenas y control de constitucionalidad
@@ -221,13 +221,13 @@ articulo,estado,archivo,nota
 220,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 221,formalizado,Elecciones.lean,última instancia del Tribunal Contencioso Electoral
 222,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
-223,sin_regla,,declaración o principio
+223,formalizado,Elecciones.lean,actos y sesiones electorales públicos
 224,formalizado,Elecciones.lean,"CNE y TCE: integración, renovación y designación"
 225,formalizado,ServicioPublico.lean,sector público: cuatro categorías
 226,formalizado,ServicioPublico.lean,principio de legalidad
 227,sin_regla,,declaración o principio
 228,formalizado,ServicioPublico.lean,concurso y destitución de la nominadora
-229,sin_regla,,declaración o principio
+229,formalizado,ServicioPublico.lean,quién es servidor público y régimen de los obreros
 230,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 231,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
 232,formalizado,ServicioPublico.lean,"servicio público: cargos múltiples, declaración patrimonial y control"
@@ -320,7 +320,7 @@ articulo,estado,archivo,nota
 319,sin_regla,,declaración o principio
 320,sin_regla,,declaración o principio
 321,sin_regla,,declaración o principio
-322,sin_regla,,declaración o principio
+322,formalizado,Propiedad.lean,apropiación de conocimientos colectivos y recursos genéticos
 323,formalizado,Propiedad.lean,
 324,sin_regla,,declaración o principio
 325,sin_regla,,declaración o principio
@@ -362,7 +362,7 @@ articulo,estado,archivo,nota
 361,sin_regla,,rectoría de la autoridad sanitaria sin cifra ni condición
 362,formalizado,Salud.lean,gratuidad de los servicios estatales
 363,sin_regla,,responsabilidades del Estado sin cifra ni condición
-364,sin_regla,,declaración o principio
+364,formalizado,Salud.lean,no criminalización de los consumidores (I-263)
 365,formalizado,Salud.lean,prohibición de negar atención de emergencia (I-258)
 366,formalizado,Salud.lean,apoyo a instituciones autónomas y privadas
 367,sin_regla,,declaración o principio
@@ -400,7 +400,7 @@ articulo,estado,archivo,nota
 399,sin_regla,,declaración o principio
 400,sin_regla,,declaración o principio
 401,formalizado,Ambiente.lean,transgénicos y biotecnologías riesgosas
-402,sin_regla,,declaración o principio
+402,formalizado,Propiedad.lean,derechos sobre derivados del conocimiento colectivo
 403,sin_regla,,"prohibición de cláusulas que ""menoscaben"" sin estándar medible"
 404,sin_regla,,declaración o principio
 405,formalizado,Ambiente.lean,extranjeros en áreas protegidas

@@ -106,9 +106,10 @@ Social dentro del plazo máximo de noventa días, contados a partir de la fecha 
 retención, será sancionada con pena privativa de libertad de uno a tres años." -/
 def retencionAportes : Rango := rangoAnios 1 3
 
-/-- Hay delito si pasan más de noventa días desde la retención sin depositar (I-508). -/
-def retencionAportesPunible (diasDesdeLaRetencion : Nat) (depositado : Bool) : Bool :=
-  !depositado && decide (90 < diasDesdeLaRetencion)
+/-- Hay delito si pasan más de noventa días desde la retención sin depositar (I-508). Depositar
+después de los noventa días no borra el delito. -/
+def retencionAportesPunible (diasDesdeLaRetencion : Nat) (depositadoDentroDelPlazo : Bool) : Bool :=
+  !depositadoDentroDelPlazo && decide (90 < diasDesdeLaRetencion)
 
 example : retencionAportesPunible 90 false = false ∧ retencionAportesPunible 91 false = true := by
   decide
@@ -133,10 +134,11 @@ dentro del término de cuarenta y ocho horas después de haber sido notificada."
 def faltaAfiliacion : Rango := ⟨3, 7⟩
 
 /-- La contravención exige las dos cosas: más de treinta días sin afiliar y más de cuarenta y ocho
-horas sin pagar desde la notificación (I-508). -/
+horas sin pagar desde la notificación (I-508). Afiliar después de los treinta días no evita la
+sanción; solo la evita pagar dentro de las cuarenta y ocho horas. -/
 def faltaAfiliacionPunible (diasDesdeElPrimerDia horasDesdeLaNotificacion : Nat)
-    (afiliado pagado : Bool) : Bool :=
-  !afiliado && decide (30 < diasDesdeElPrimerDia) && !pagado && decide (48 < horasDesdeLaNotificacion)
+    (afiliadoDentroDelPlazo pagado : Bool) : Bool :=
+  !afiliadoDentroDelPlazo && decide (30 < diasDesdeElPrimerDia) && !pagado && decide (48 < horasDesdeLaNotificacion)
 
 /-- Si paga dentro de las cuarenta y ocho horas, no hay pena aunque no haya afiliado a tiempo. -/
 theorem pagar_a_tiempo_evita_la_pena (d h : Nat) (hh : h ≤ 48) :

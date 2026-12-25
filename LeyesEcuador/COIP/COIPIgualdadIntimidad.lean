@@ -125,15 +125,21 @@ def calumnia : Rango := ⟨meses 6, anios 2⟩
 
 /-- Art. 182: "No será responsable de calumnias quien probare la veracidad de las imputaciones."
 La prueba de la verdad no se admite si el delito imputado terminó en inocencia, sobreseimiento o
-archivo. -/
-def calumniaPunible (pruebaVeracidad imputacionYaJuzgadaInocente retractacionAntesDeEjecutoria :
-    Bool) : Bool :=
-  !(pruebaVeracidad && !imputacionYaJuzgadaInocente) && !retractacionAntesDeEjecutoria
+archivo.
+
+Art. 182: la retractación antes de la sentencia ejecutoriada libera "siempre que la publicación de la
+retractación se haga a costa del responsable, se cumpla en el mismo medio y con las mismas
+características en que se difundió la imputación." -/
+def calumniaPunible (pruebaVeracidad imputacionYaJuzgadaInocente retractacionAntesDeEjecutoria
+    publicadaASuCostaEnElMismoMedio : Bool) : Bool :=
+  !(pruebaVeracidad && !imputacionYaJuzgadaInocente) &&
+    !(retractacionAntesDeEjecutoria && publicadaASuCostaEnElMismoMedio)
 
 /-- Si el delito imputado ya terminó en inocencia, probar la veracidad no salva; retractarse a
-tiempo, sí. -/
+tiempo y publicarlo en el mismo medio, sí. -/
 theorem calumnia_sobre_inocente :
-    calumniaPunible true true false = true ∧ calumniaPunible true true true = false := by decide
+    calumniaPunible true true false false = true ∧ calumniaPunible true true true false = true ∧
+      calumniaPunible true true true true = false := by decide
 
 /-- Art. 183: quien coarte por medios violentos la libertad de expresión "será sancionada con pena
 privativa de libertad de seis meses a dos años." -/

@@ -391,17 +391,22 @@ example : 31 + 28 + 1 = 60 ∧ 31 + 28 + 31 = 90 := ⟨rfl, rfl⟩
 /-- Art. 129: "Si hubiere más de dos gerentes o administradores, las resoluciones de
 éstos se tomarán por mayoría de votos, a no ser que en el contrato social se
 establezca obligatoriedad de obrar conjuntamente, en cuyo caso se requerirá
-unanimidad para las resoluciones." Con uno o dos la ley no fija regla. -/
+unanimidad para las resoluciones." Con dos que deban obrar de consuno, el Art. 142
+remite a la regla de la anónima. Art. 267: "la oposición de uno de ellos impedirá la
+consumación de los actos o contratos". Con uno, o con dos que no obran conjuntamente, la
+ley no fija regla. -/
 def resolucionDeAdministradores (obrarConjuntamente : Bool) (aFavor administradores : Nat) :
     Option Bool :=
   if 2 < administradores then
     some (if obrarConjuntamente then decide (administradores ≤ aFavor)
       else mayoriaAbsoluta aFavor administradores)
+  else if administradores = 2 && obrarConjuntamente then some (decide (2 ≤ aFavor))
   else none
 
 example : resolucionDeAdministradores false 2 3 = some true := by decide
 example : resolucionDeAdministradores true 2 3 = some false := by decide
 example : resolucionDeAdministradores false 1 2 = none := by decide
+example : resolucionDeAdministradores true 1 2 = some false := by decide
 
 /-- Art. 133: si presentada la renuncia "no se reúna la junta de socios dentro de 15 días,
 el administrador renunciante podrá presentar una constancia de recepción de su

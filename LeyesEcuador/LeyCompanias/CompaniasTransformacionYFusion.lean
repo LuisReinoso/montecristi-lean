@@ -38,7 +38,7 @@ social"; una persona jurídica de otra naturaleza, "las dos terceras partes de l
 derechos de propiedad". Hacia una SAS o desde ella van los dos tercios de su sección. La anónima, la comandita por acciones y la economía
 mixta no tienen mayoría especial: deciden como la anónima. El 75 % de los socios se cuenta por personas (I-1243). -/
 def transformacionAprobada (o : OrigenDeLaTransformacion) (haciaSAS : Bool) (v : VotosDeTransformacion) : Bool :=
-  if haciaSAS then transformacionEnSASAprobada false v.capitalAFavor v.capitalSocial
+  if haciaSAS then transformacionEnSASAprobada true false v.capitalAFavor v.capitalSocial
   else match o with
     | .compania .nombreColectivo | .compania .comanditaSimple => alMenos 3 4 v.sociosAFavor v.socios
     | .compania .responsabilidadLimitada => alMenos 3 4 v.capitalAFavor v.capitalSocial

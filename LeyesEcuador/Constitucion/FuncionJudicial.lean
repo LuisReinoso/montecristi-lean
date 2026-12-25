@@ -1,7 +1,7 @@
 import LeyesEcuador.Constitucion.Organismos
 
 /-!
-# Función Judicial (Constitución, Arts. 77, 171, 172, 176, 179 a 187, 189, 190, 193, 195, 196, 200, 215 y 216)
+# Función Judicial (Constitución, Arts. 77, 168, 171, 172, 176, 179 a 187, 189, 190, 193, 195, 196, 200, 215 y 216)
 
 Autor: Daniel Sánchez
 
@@ -496,5 +496,32 @@ def puedePatrocinar : AccionPatrocinable → Bool
 
 /-- La acción extraordinaria de protección (Art. 94) no está en la lista. -/
 theorem extraordinaria_no_listada : puedePatrocinar .otra = false := rfl
+
+/-! ## Art. 168: principios de la administración de justicia -/
+
+/-- Art. 168, numeral 3: "ninguna autoridad de las demás funciones del Estado podrá desempeñar
+funciones de administración de justicia ordinaria, sin perjuicio de las potestades
+jurisdiccionales reconocidas por la Constitución." -/
+def puedeAdministrarJusticia (esDeLaFuncionJudicial potestadReconocidaEnLaConstitucion : Bool) :
+    Bool :=
+  esDeLaFuncionJudicial || potestadReconocidaEnLaConstitucion
+
+theorem otra_funcion_sin_potestad_no_juzga : puedeAdministrarJusticia false false = false := rfl
+
+/-- Art. 168, numeral 4: "El acceso a la administración de justicia será gratuito. La ley
+establecerá el régimen de costas procesales." Lo gratuito es el acceso; las costas son aparte. -/
+def pagoPorAccederALaJusticia (_cuantia : Nat) : Nat := 0
+
+theorem acceso_gratuito_sin_importar_la_cuantia (a b : Nat) :
+    pagoPorAccederALaJusticia a = pagoPorAccederALaJusticia b := rfl
+
+/-- Art. 168, numeral 5: "En todas sus etapas, los juicios y sus decisiones serán públicos, salvo
+los casos expresamente señalados en la ley." La etapa no es una condición. -/
+def juicioEsPublico (excepcionExpresaEnLaLey : Bool) : Bool := !excepcionExpresaEnLaLey
+
+/-- Un juez no puede cerrar una audiencia por su sola decisión: hace falta la ley. -/
+theorem sin_ley_el_juicio_es_publico : juicioEsPublico false = true := rfl
+
+example : juicioEsPublico true = false := by decide
 
 end LeyesEcuador.Constitucion

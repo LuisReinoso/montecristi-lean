@@ -237,24 +237,31 @@ example : cuotaSeDepositaEnElJuzgado false 91 = true := by decide
 el lapso de nueve meses desde que se inscribió la resolución respectiva en el
 Registro Mercantil, la Superintendencia podrá cancelar la inscripción de la
 compañía en el Registro Mercantil, salvo que el representante legal a cargo de
-la liquidación o el liquidador, justificadamente, soliciten una prórroga." -/
-def superintendenciaPuedeCancelar (terminado prorrogaSolicitada : Bool) (meses : Nat) : Bool :=
-  !terminado && !prorrogaSolicitada && decide (9 ≤ meses)
+la liquidación o el liquidador, justificadamente, soliciten una prórroga." Sin pasivos no hay espera: "En el caso de que la compañía no
+cuente con pasivos, la Superintendencia, de oficio o a petición de parte, deberá emitir
+una resolución de cancelación." -/
+def superintendenciaPuedeCancelar (sinPasivos terminado prorrogaSolicitada : Bool)
+    (meses : Nat) : Bool :=
+  !terminado && (sinPasivos || (!prorrogaSolicitada && decide (9 ≤ meses)))
 
-example : superintendenciaPuedeCancelar false false 9 = true := by decide
-example : superintendenciaPuedeCancelar false true 12 = false := by decide
+example : superintendenciaPuedeCancelar false false false 9 = true := by decide
+example : superintendenciaPuedeCancelar false false true 12 = false := by decide
+example : superintendenciaPuedeCancelar true false false 2 = true := by decide
 
 /-! ## Reactivación (Art. 414.1) -/
 
 /-- Art. 414.1: "Cualquiera que haya sido la causa de disolución, la compañía
 puede reactivarse hasta antes de que se cancele su inscripción en el Registro
 Mercantil, siempre que se hubiere solucionado la causa que motivó su
-disolución." -/
-def puedeReactivarse (inscripcionCancelada causaSolucionada : Bool) : Bool :=
-  !inscripcionCancelada && causaSolucionada
+disolución." Si la disolución de oficio vino de un informe de inspección o control, "se
+tendrá que contar con un informe favorable del área pertinente". -/
+def puedeReactivarse (inscripcionCancelada causaSolucionada disueltaPorInforme
+    informeFavorable : Bool) : Bool :=
+  !inscripcionCancelada && causaSolucionada && (!disueltaPorInforme || informeFavorable)
 
 /-- Una vez cancelada la inscripción, ya no hay reactivación. -/
-theorem cancelada_no_se_reactiva (c : Bool) : puedeReactivarse true c = false := rfl
+theorem cancelada_no_se_reactiva (c d i : Bool) :
+    puedeReactivarse true c d i = false := by simp [puedeReactivarse]
 
 /-! ## Prescripción (Arts. 420 y 421) -/
 

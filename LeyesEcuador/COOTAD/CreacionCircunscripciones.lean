@@ -12,8 +12,8 @@ el Código repite una regla de la Constitución (Arts. 244, 245, 247 y 257) se
 prueba igual a ella.
 
 Los requisitos de creación de cantones (Art. 22) y de parroquias rurales (Art.
-26) fueron sustituidos por la ley del R.O.-3S. 425 (9-XII-2026), que no está en
-la copia de Lexis, y no se formalizan.
+26), que sustituyó la ley del R.O.-3S. 425 (9-XII-2026), están en
+`CootadReformaTerritorio.lean`.
 -/
 
 namespace LeyesEcuador.COOTAD
@@ -162,9 +162,9 @@ población nacional podrán constituir un distrito metropolitano autónomo". -/
 def puedeConstituirDistrito (habitantes poblacionNacional : Nat) (conurbacion : Bool) : Bool :=
   conurbacion && 7 * poblacionNacional < 100 * habitantes
 
-/-- Con conurbación, el Art. 74 es el Art. 247 de la Constitución. -/
-theorem distrito_es_la_regla_constitucional (h n : Nat) :
-    puedeConstituirDistrito h n true = puedeFormarDistritoMetropolitano h n := by
+/-- El Art. 74 es el Art. 247 de la Constitución. -/
+theorem distrito_es_la_regla_constitucional (h n : Nat) (c : Bool) :
+    puedeConstituirDistrito h n c = puedeFormarDistritoMetropolitano h n c := by
   simp [puedeConstituirDistrito, puedeFormarDistritoMetropolitano]
 
 /-- Art. 75: la iniciativa "se iniciará con la resolución o resoluciones

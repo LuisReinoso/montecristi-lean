@@ -110,7 +110,9 @@ def consultaATiempo (diasConvocatoria diasVotacion : Nat) : Bool :=
 
 /-- Art. 200: el Consejo verifica los respaldos de la revocatoria "en un
 término de quince días" y el proceso se realiza "máximo en los sesenta días
-siguientes". -/
+siguientes". `diasVerificacion` va en días hábiles, porque es un término y mide la verificación de
+respaldos; `diasVotacion`, en días corridos. Por eso el total de 75 días de la consulta no se
+aplica a la revocatoria. -/
 def revocatoriaATiempo (diasVerificacion diasVotacion : Nat) : Bool :=
   diasVerificacion ≤ 15 && diasVotacion ≤ 60
 
@@ -118,10 +120,6 @@ def revocatoriaATiempo (diasVerificacion diasVotacion : Nat) : Bool :=
 theorem consulta_en_75_dias (c v : Nat) (h : consultaATiempo c v = true) : c + v ≤ 75 := by
   simp only [consultaATiempo, Bool.and_eq_true, decide_eq_true_eq] at h
   omega
-
-/-- La revocatoria tiene los mismos plazos que la consulta. -/
-theorem revocatoria_como_consulta (d v : Nat) :
-    revocatoriaATiempo d v = consultaATiempo d v := rfl
 
 /-- Art. 190: desde la notificación a la Asamblea "empezará a correr el plazo
 de un año para que se trate el proyecto de reforma constitucional". -/
@@ -213,9 +211,11 @@ total de la región diga sí: 900 de 1000 y 400 de 1000 suman 1300 de 2000. -/
 example : apruebaEstatutoRegional [(900, 1000), (400, 1000)] = false := by decide
 example : mayoriaAbsoluta (900 + 400) (1000 + 1000) = true := by decide
 
-/-- Art. 196: las autoridades de la nueva región se eligen "en los siguientes
-cuarenta y cinco días posteriores a la proclamación de los resultados". -/
-def eleccionRegionalATiempo (dias : Nat) : Bool := dias ≤ 45
+/-- Art. 196: para las autoridades de la nueva región "se convocará a elecciones en los siguientes
+cuarenta y cinco días posteriores a la proclamación de los resultados". El plazo es para convocar,
+no para votar. -/
+def convocatoriaRegionalATiempo (diasHastaLaConvocatoria : Nat) : Bool :=
+  diasHastaLaConvocatoria ≤ 45
 
 /-! ## Revocatoria del mandato -/
 

@@ -62,8 +62,11 @@ example : partePorSalida 1000 1 4 = 250 := by decide
 /-- Art. 32: "el empleador no podrá despedir a uno o más trabajadores del
 equipo y, en caso de hacerlo, se considerará como despido de todo el grupo y
 pagará las indemnizaciones correspondientes a todos y cada uno de sus
-integrantes." Hay excepción: si hay "indisciplina o desobediencia graves", el
-empleador "notificará al jefe o representante del equipo para la sustitución
+integrantes." Hay excepción en tres casos: "indisciplina o desobediencia
+graves a los reglamentos internos legalmente aprobados", "falta de probidad o
+conducta inmoral del trabajador" e "injurias graves irrogadas al empleador, su
+cónyuge, conviviente en unión de hecho, ascendientes o descendientes o a su
+representante". En ellos el empleador "notificará al jefe o representante del equipo para la sustitución
 del trabajador". Sin causa grave se pagan tantas indemnizaciones como
 integrantes; con causa grave, ninguna. -/
 def indemnizacionesPorDespido (integrantes : Nat) (causaGrave : Bool) : Nat :=

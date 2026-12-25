@@ -18,9 +18,9 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 7.662 citas: 479 de la Constitución, 780 del Código
-del Trabajo y 6.403 de las otras 15 leyes (el detalle por ley está en la
-cobertura del README). Los controles de ambas normas
+El informe contiene 7.891 citas: 509 de la Constitución, 793 del Código
+del Trabajo y 6.589 de las otras 15 leyes (el detalle por ley está en la
+cobertura del README). Los controles de cobertura de las 17 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
 usa el CSV del repositorio y textos ficticios. Para verificar el texto
@@ -32,6 +32,42 @@ nombra su comentario (o, si el comentario no nombra ninguno, alguno de los
 que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
+
+Tres normas tienen reformas posteriores a su consolidado, publicadas como imagen: el
+COOTAD (R.O.-3S. 425, 9-XII-2026) y el Código Tributario (R.O.-9S. 392, 19-X-2026, que también
+cambia cinco artículos del COGEP). Los artículos que se citan están transcritos en `data/reformas/<norma>.txt`, con su página. El
+script quita del consolidado lo que dejó de regir y pone lo nuevo; si no encuentra el tramo
+que debe quitar, o si el consolidado ya trae el artículo nuevo, se detiene. Esas citas se
+apoyan en una transcripción revisada contra la imagen, no en un consolidado (ver
+`docs/fuentes.md`).
+
+El 24 de diciembre de 2026 se volvieron a bajar los consolidados de las 17 normas y se
+compararon todas las citas; el 25, tras la revisión del código, se repitió la comparación:
+7.891 de 7.891 en el texto vigente y en su artículo. La columna
+`en_original` del Código del Trabajo, el COIP y el COGEP viene de la corrida anterior, porque
+su texto original no estaba en ese entorno.
+
+Desde el 25 de diciembre la comparación es por palabras enteras ("embargable" ya no pasa por
+"inembargable") y no cuenta como ley las sentencias que Lexis copia tras cada artículo. Para los
+Arts. 79 y 86 de la Constitución, `data/reformas/constitucion-2008.txt` quita el texto anterior a
+2024, que Lexis conserva como cuerpo del artículo. El script avisa si un artículo del texto vigente
+no tiene fila en su ledger.
+
+Queda un caso abierto: en los Arts. 73 y 118 de la LRTI la copia trae el texto sustituido en 2011 y
+el anterior, por la Sentencia 58-11-IN/22, y no se ha comprobado cuál rige. Ningún módulo los cita.
+
+## Revisión del código
+
+El 24 y el 25 de diciembre de 2026, 20 agentes leyeron los módulos, los scripts y la página contra
+los textos legales, y otros 5 intentaron refutar cada hallazgo. De 228 hallazgos quedaron 221
+confirmados, 6 dudosos y uno refutado. Los 221 están corregidos, salvo el caso
+abierto de la LRTI que se cuenta arriba. Donde la corrección dependía de una
+lectura del texto, la lectura quedó anotada como abierta en `docs/interpretaciones.md`. Los dudosos
+no cambiaron el código: CRE 114 (reelección tras las elecciones de los Arts. 130 y 148), CT 378
+(numeral 5), COIP 685 y 720 (Fuerzas Armadas en las cárceles), COOTAD 526.1 (actualización que baja
+el valor), COOTAD 16 y 78 (silencio en la segunda revisión) y LODC 85 (peritaje en el exterior).
+
+## Citas y reformas
 
 Las citas aparecen palabra por palabra en el texto vigente, cada una en
 el artículo que dice citar (`data/verificacion-citas.csv`). Ninguna quedó
@@ -55,8 +91,8 @@ de la reforma:
 ## Prueba de mutación del verificador
 
 `scripts/mutar_citas.py` toma las citas de los módulos constitucionales que
-aparecen en el texto vigente. Quita una palabra, invierte dos, inserta «no»
-o cambia un número cuando hay uno en el diccionario. Busca el texto alterado
+aparecen en el texto vigente. Quita una palabra, invierte dos, inserta «no»,
+corta el principio de una palabra o cambia un número cuando hay uno en el diccionario. Busca el texto alterado
 en toda la Constitución.
 
 Para cambiar la atribución parte del primer artículo citado que contiene la
@@ -64,8 +100,8 @@ frase. Elige el siguiente artículo existente que el comentario no nombra y
 vuelve al primero al llegar al final. Si no hay otro, omite esa prueba. El
 destino puede contener la misma frase. En ese caso la mutación sobrevive.
 
-Tras fusionar los PRs #10 a #15, el [informe](../data/mutacion-citas.csv)
-registra 476 citas y 2.019 mutaciones. Se detectan 2.017 y sobreviven dos.
+Al 25-XII-2026, el [informe](../data/mutacion-citas.csv)
+registra 506 citas y 2.646 mutaciones. Se detectan 2.644 y sobreviven dos.
 
 - Una frase del Art. 35 también aparece en el Art. 36.
 - Al cambiar «tercera» por «cuarta» en una cita del Art. 129 se obtiene una
@@ -318,19 +354,19 @@ Hay cuatro, para revisar a mano (`data/fallas/codigo-trabajo.csv`):
 
 ## Cobertura de la Constitución
 
-`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 255 formalizados, 189 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
+`data/cobertura-constitucion.csv` clasifica los 444 artículos. Al cierre de la lectura completa: 140 formalizados, 200 sin regla y 104 pendientes (computables claros, por formalizar). Hoy: 270 formalizados, 174 sin regla y 0 pendientes. `scripts/cobertura_constitucion.py`
 cuenta el ledger y confirma que cada formalizado aparece en el texto que cita
 su módulo. Las citas de los módulos están en el texto vigente y ninguna
 queda fuera de su artículo.
 
-**Formalizados (255):** 6–8, 11, 28, 35–38, 42, 46–47, 49, 51, 57, 61–68, 76–77, 79–80, 84, 86, 88–94, 100–101, 103–110, 112–115, 117–140, 142–154, 157, 160, 162, 164–166, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–222, 224–226, 228, 230–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 266–267, 269, 271, 273–274, 279–280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 323, 326–328, 330, 332, 339, 345, 348, 352–356, 362, 365–366, 369–374, 376, 378–379, 389–390, 396–398, 401, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.
+**Formalizados (270):** 5–8, 11, 18, 28, 35–38, 41–42, 46–47, 49, 51, 53–54, 57, 61–68, 76–77, 79–80, 84, 86–94, 99–101, 103–110, 112–115, 117–140, 142–154, 157, 159–162, 164–166, 168, 171–172, 174, 176, 179–190, 192–193, 195–196, 200, 202–203, 205–210, 212–213, 215–216, 218–226, 228–233, 235–238, 240, 243–247, 249, 251–258, 261–264, 266–267, 269, 271, 273–274, 279–280, 286–301, 303, 305, 307–309, 311–313, 315–316, 318, 322–323, 326–328, 330, 332, 339, 345, 348, 352–356, 362, 364–366, 369–374, 376, 378–379, 389–390, 396–398, 401–402, 405, 407–408, 411, 417–420, 422, 424–426, 428–429, 431–438, 440–442, 444.
 
-**Sin regla (189):** principios, declaraciones de derechos sin condición
+**Sin regla (174):** principios, declaraciones de derechos sin condición
 computable, y los artículos que son solo organización o remisión a la ley.
 
 **Reclasificados de pendiente a sin regla (16):**
 
-- 17, 39, 43, 52, 53, 57, 69, 81, 97: derechos o deberes declarativos, sin
+- 17, 39, 43, 52, 57, 69, 81, 97: derechos o deberes declarativos, sin
   cifra ni condición computable. El Art. 39 no define la edad de los jóvenes.
 - 125: delega en la ley el número y la composición de las comisiones.
 - 199: el número de notarías y las tasas las fija el Consejo; sin cifra.
@@ -342,6 +378,13 @@ Los Arts. 37, 147, 154, 212 y 219 estuvieron en esta lista y luego se
 formalizaron: el 37 por la gratuidad de la salud y las rebajas, y las listas de
 atribuciones con el mismo criterio que las competencias (261–264 y 267).
 
+
+**Reclasificados de sin regla a formalizado (15), 24-XII-2026:** 5, 18, 41, 53, 54, 87, 99, 159,
+161, 168, 223, 229, 322, 364 y 402. Se releyeron los 189 artículos sin regla contra el texto
+vigente. Estos quince fijan una prohibición, una responsabilidad o una procedencia con una condición
+que se puede comprobar, el mismo criterio de los Arts. 51, 76 y 91. Los otros 174 enuncian
+principios, objetivos o deberes generales, o remiten a la ley. Las lecturas nuevas son I-260 a I-263,
+decididas el mismo día a pedido del titular, junto con I-422 a I-425 e I-735 a I-740.
 
 **Interpretaciones abiertas nuevas:** I-25 a I-47, todas en estado "Abierta"
 (`docs/interpretaciones.md`). Cubren los Arts. 122, 133, 222, 224, 145, 146,

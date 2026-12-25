@@ -107,7 +107,7 @@ theorem ley_cumple_la_constitucion (a n : Nat) (h : tramiteHabeasEnPlazo a true 
   simp [Constitucion.habeasEnPlazo, Constitucion.horasParaAudiencia,
     Constitucion.horasParaResolver, ha]
 
-/-- El hábeas corpus es cuatro veces más rápido que la acción de protección hasta la sentencia
+/-- El hábeas corpus es tres veces más rápido que la acción de protección hasta la sentencia
 escrita: dos días frente a seis (`horasMaximasPrimeraInstancia`). -/
 theorem habeas_mas_rapido :
     (horasHastaAudienciaHC + horasParaNotificarHC) * 3 = horasMaximasPrimeraInstancia := rfl
@@ -148,11 +148,11 @@ theorem no_presentar_libera (a : AudienciaHabeas) (h : a.personaPresentada = fal
     disponeLibertad a = true := by
   simp [disponeLibertad, privacionArbitraria, h]
 
-/-- La ley amplía la regla del Art. 89 de la Constitución, que ordena la libertad ante una
-privación ilegítima o arbitraria: la tortura también libera, aunque la privación sea legítima. -/
-theorem ley_amplia_la_constitucion (a : AudienciaHabeas)
-    (h : Constitucion.ordenaLibertad (privacionArbitraria a) = true) : disponeLibertad a = true := by
-  simp_all [disponeLibertad, Constitucion.ordenaLibertad]
+/-- La ley repite las dos causas de libertad del Art. 89 de la Constitución: la privación
+ilegítima o arbitraria y la tortura. -/
+theorem ley_coincide_con_la_constitucion (a : AudienciaHabeas) :
+    disponeLibertad a = Constitucion.ordenaLibertad (privacionArbitraria a) a.tortura := by
+  simp [disponeLibertad, Constitucion.ordenaLibertad, Bool.or_comm]
 
 example : disponeLibertad ⟨true, true, true, true, false, false, false, false⟩ = true := rfl
 

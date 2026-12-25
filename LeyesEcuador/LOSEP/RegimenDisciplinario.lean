@@ -47,7 +47,8 @@ def gravedad : Sancion → Nat
 amonestación verbal, amonestación escrita o sanción pecuniaria
 administrativa o multa." Y: "Las faltas graves darán lugar a la imposición de
 sanciones de suspensión o destitución, previo el correspondiente sumario
-administrativo." -/
+administrativo." Aplica solo el Art. 42; el Art. 43 agrega para la multa la reincidencia
+(`correspondeMulta`, I-916). -/
 def sancionAdmisible (f : Falta) (s : Sancion) (huboSumario : Bool) : Bool :=
   match f with
   | .leve => decide (gravedad s ≤ 2)
@@ -65,7 +66,7 @@ theorem sin_sumario_no_hay_grave (s : Sancion) : sancionAdmisible .grave s false
   simp [sancionAdmisible]
 
 /-- Art. 42: "La reincidencia del cometimiento de faltas leves se considerará
-falta grave." Clase de la falta según las faltas leves anteriores. -/
+falta grave." Clase de la falta según las faltas leves anteriores (I-916). -/
 def claseDeLaFalta (esGraveEnSi : Bool) (faltasLevesAnteriores : Nat) : Falta :=
   if esGraveEnSi || 0 < faltasLevesAnteriores then .grave else .leve
 
@@ -76,8 +77,12 @@ def correspondeAmonestacionEscrita (verbalesEnElMes : Nat) : Bool :=
   decide (2 ≤ verbalesEnElMes)
 
 /-- Art. 43: "La sanción pecuniaria administrativa o multa no excederá el
-monto del diez por ciento de la remuneración". Tope de la multa. -/
+monto del diez por ciento de la remuneración, y se impondrá por reincidencia en
+faltas leves en el cumplimiento de sus deberes." Tope de la multa. -/
 def multaMaxima (remuneracion : Centavos) : Centavos := porcentaje 10 remuneracion
+
+/-- Art. 43: la multa supone al menos una falta leve anterior (I-916). -/
+def correspondeMulta (faltasLevesAnteriores : Nat) : Bool := decide (1 ≤ faltasLevesAnteriores)
 
 def multaValida (multa remuneracion : Centavos) : Bool :=
   decide (multa ≤ multaMaxima remuneracion)

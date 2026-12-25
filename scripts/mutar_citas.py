@@ -4,7 +4,7 @@
 # Purpose: Comprobar que comparar_citas.py detecta una cita alterada. Toma
 #          cada cita de los módulos de la Constitución, le aplica un cambio
 #          pequeño (quitar una palabra, invertir dos, negar, cambiar un
-#          número, atribuirla al artículo siguiente) y la vuelve a buscar con
+#          número, cortar una palabra, atribuirla al artículo siguiente) y la vuelve a buscar con
 #          las mismas reglas. Una mutación que el verificador no detecta
 #          "sobrevive": o el cambio produce otro texto que también está en la
 #          Constitución, o el verificador tiene un punto ciego.
@@ -20,7 +20,7 @@ from collections import Counter
 from io import StringIO
 from pathlib import Path
 
-from articulos_citas import cited_articles
+from articulos_citas import cited_articles, contains
 
 logging.basicConfig(level=logging.INFO, format="%(message)s")
 logger = logging.getLogger("mutar_citas")
@@ -72,6 +72,11 @@ def mutants(words: str) -> list[tuple[str, str]]:
         ),
         ("negar", " ".join(tokens[:middle] + ["no"] + tokens[middle:])),
     ]
+    # Quitar el principio de una palabra: "inembargable" pasa a "embargable".
+    long_words = [i for i, t in enumerate(tokens) if len(t) > 4]
+    if long_words:
+        i = long_words[0]
+        out.append(("cortar_palabra", " ".join([tokens[i][2:], *tokens[i + 1 :]])))
     numbers = [i for i, t in enumerate(tokens) if t in number_swaps]
     if numbers:
         i = numbers[0]
@@ -124,7 +129,11 @@ checker = checker_path.read_text(encoding="utf-8")
 namespace: dict = {"__file__": str(checker_path)}
 exec(compile(checker[: checker.index("# %% 3.")], str(checker_path), "exec"), namespace)  # noqa: S102
 sources = namespace["sources"][norm]
-quotes = [q for q in namespace["quotes"] if q[1] == norm and q[3] in sources["vigente"]]
+quotes = [
+    q
+    for q in namespace["quotes"]
+    if q[1] == norm and contains(q[3], sources["vigente"])
+]
 
 # %% 2. Mutate each quote
 rows = []
@@ -138,7 +147,7 @@ for file_name, _, line, words, comment, header_text in quotes:
                 "archivo": file_name,
                 "linea": line,
                 "operador": operator,
-                "detectada": "no" if mutant in sources["vigente"] else "sí",
+                "detectada": "no" if contains(mutant, sources["vigente"]) else "sí",
                 "mutacion": mutant[:120].rstrip(),
             }
         )
@@ -146,7 +155,7 @@ for file_name, _, line, words, comment, header_text in quotes:
     # El destino se elige sin excluir coincidencias. Si también contiene la
     # frase, el verificador acepta la nueva atribución y la mutación sobrevive.
     body = re.sub(r"^art \d+ ", "", words)
-    found = {n for n, text in sources["articulos"].items() if body in text}
+    found = {n for n, text in sources["articulos"].items() if contains(body, text)}
     target = next_article(claimed, found, sources["articulos"])
     if target is not None:
         mutated_claim = namespace["cited_articles"](f"Art. {target}")

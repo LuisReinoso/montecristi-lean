@@ -1,7 +1,7 @@
 import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
-# Interés por mora, recargo y remisión (Código Tributario, Arts. 21, 49.1 y 90)
+# Interés por mora, recargo y remisión (Código Tributario, Arts. 21, 22, 49.1 y 90)
 
 Autor: Daniel Sánchez
 
@@ -13,6 +13,11 @@ administración determina la obligación, la tasa sube a 1,3 veces (Art. 21) y l
 obligación lleva un recargo del 20 % (Art. 90). Quien paga todo en siete días
 desde la notificación del acto determinativo obtiene la remisión del 75 % de
 intereses y multas, sin recargo (Art. 49.1).
+
+Cuando es el fisco el que debe, por un pago en exceso, el interés corre a la
+misma tasa activa (Art. 22). La Ley Orgánica de Integridad Pública lo había
+bajado a la mitad; la sentencia 52-25-IN/25 la dejó sin vigencia y volvió a
+regir el texto anterior.
 
 El interés es simple: cada mes se calcula sobre el capital adeudado, sin
 capitalizar los intereses anteriores, y se redondea hacia abajo una sola vez
@@ -104,6 +109,54 @@ example : interesDeMora (usd 10000) [1050, 1050, 1140] = 27000 := by decide
 /-- La misma deuda, si la determinó la administración, causa US$ 351,00. -/
 example : interesTrasDeterminacion (usd 10000) [1050, 1050, 1140] = 35100 := by decide
 
+/-! ## Art. 22: interés a cargo del fisco -/
+
+/-- Un mes de interés a favor del contribuyente: la tasa anual, en centésimas de
+punto, y si cae en la vigencia de la Ley Orgánica de Integridad Pública (del
+26-VI-2025 a la publicación de la sentencia, el 3-X-2025). -/
+structure MesAFavor where
+  tasa : Nat
+  bajoIntegridadPublica : Bool
+  deriving DecidableEq, Repr
+
+/-- Tasa por dos, para no perder el medio punto de la mitad. -/
+def MesAFavor.dobleTasa (m : MesAFavor) : Nat :=
+  if m.bajoIntegridadPublica then m.tasa else 2 * m.tasa
+
+/-- Art. 22: "Los créditos contra el sujeto activo, por el pago de tributos en
+exceso o indebidamente, generarán el interés equivalente a la tasa activa
+referencial para noventa días establecida por el Banco Central del Ecuador,
+señalado en el artículo anterior desde la fecha en que se presentó la respectiva
+solicitud de devolución del pago en exceso o del reclamo por pago indebido."
+
+La sentencia 52-25-IN/25 rige hacia el futuro: los meses en que rigió la Ley de
+Integridad Pública conservan la mitad de la tasa (I-424). -/
+def interesAFavorDelContribuyente (credito : Centavos) (meses : List MesAFavor) : Centavos :=
+  credito * (meses.map (·.dobleTasa)).sum / 240000
+
+/-- Fuera de esos meses el fisco paga por lo que debe lo mismo que cobra por la
+mora. -/
+theorem fisco_y_contribuyente_pagan_igual (c : Centavos) (tasas : List Nat) :
+    interesAFavorDelContribuyente c (tasas.map (⟨·, false⟩)) = interesDeMora c tasas := by
+  have h : ((tasas.map (⟨·, false⟩ : Nat → MesAFavor)).map (·.dobleTasa)).sum
+      = 2 * tasas.sum := by
+    induction tasas with
+    | nil => rfl
+    | cons t ts ih =>
+      simp only [List.map_cons, List.sum_cons, MesAFavor.dobleTasa, Bool.false_eq_true,
+        ite_false] at ih ⊢
+      omega
+  simp only [interesAFavorDelContribuyente, interesDeMora, h]
+  rw [show c * (2 * tasas.sum) = 2 * (c * tasas.sum) by
+    rw [Nat.mul_left_comm], show 240000 = 2 * 120000 from rfl]
+  exact Nat.mul_div_mul_left _ _ (by decide)
+
+/-- US$ 10.000 pagados en exceso, doce meses al 9 %: US$ 900 con el texto que rige
+y US$ 450 si todos los meses hubieran caído en la ley declarada inconstitucional. -/
+example : interesAFavorDelContribuyente (usd 10000) (List.replicate 12 ⟨900, false⟩) = usd 900 ∧
+    interesAFavorDelContribuyente (usd 10000) (List.replicate 12 ⟨900, true⟩) = usd 450 := by
+  decide
+
 /-! ## Art. 90: recargo del 20 % -/
 
 /-- Art. 90: "La obligación tributaria así determinada causará un recargo del
@@ -127,7 +180,7 @@ example : recargoPorDeterminacion (usd 5000) (usd 1000) = usd 800 := by decide
 structure Determinacion where
   /-- Tributo adeudado, en centavos, ya imputados los pagos previos. -/
   tributo : Nat
-  /-- Intereses, en centavos. -/
+  /-- Intereses, en centavos, liquidados hasta el día del pago. -/
   intereses : Nat
   /-- Multas, en centavos. -/
   multas : Nat
@@ -149,7 +202,9 @@ notificación del acto determinativo." Los siete días son hábiles (Art. 12). -
 def pagoConRemision (feriados : List Fecha) (notificacion pago : Fecha) : Bool :=
   pago.noDespues (vencimientoEnDias feriados notificacion 7)
 
-/-- Lo que paga quien cancela todo el día `pago`. -/
+/-- Lo que paga quien cancela todo el día `pago`. Los intereses de `d` vienen ya
+liquidados hasta ese día: siguen corriendo por cada mes de retraso hasta el pago
+(Art. 21) y esta función no los actualiza. -/
 def totalAPagar (feriados : List Fecha) (notificacion pago : Fecha) (d : Determinacion) :
     Centavos :=
   if pagoConRemision feriados notificacion pago then totalConRemision d else totalConRecargo d

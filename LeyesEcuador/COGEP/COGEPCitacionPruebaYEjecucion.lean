@@ -97,13 +97,16 @@ theorem espera_dentro_del_termino (cal : Calendario) {d u a : Nat}
   enTermino_mono_dias cal (by omega) h
 
 /-- Art. 59: la citación a una comunidad no organizada como persona jurídica se hace "a tres
-miembros de la comunidad que sean reconocidos como sus dirigentes". Además, "se entregará copias en
+miembros de la comunidad que sean reconocidos como sus dirigentes y por carteles que se fijarán en los
+lugares más frecuentados". Además, "se entregará copias en
 el idioma de la comunidad". -/
-def citacionAComunidadValida (dirigentesCitados : Nat) (copiasEnSuIdioma : Bool) : Bool :=
-  decide (3 ≤ dirigentesCitados) && copiasEnSuIdioma
+def citacionAComunidadValida (dirigentesCitados : Nat) (cartelesFijados copiasEnSuIdioma : Bool) :
+    Bool :=
+  decide (3 ≤ dirigentesCitados) && cartelesFijados && copiasEnSuIdioma
 
-example : citacionAComunidadValida 3 true = true ∧ citacionAComunidadValida 2 true = false ∧
-    citacionAComunidadValida 3 false = false := by decide
+example : citacionAComunidadValida 3 true true = true ∧
+    citacionAComunidadValida 2 true true = false ∧ citacionAComunidadValida 3 false true = false ∧
+    citacionAComunidadValida 3 true false = false := by decide
 
 /-! ## Art. 96: sentencia de expropiación -/
 
@@ -238,9 +241,9 @@ término para demandar será de sesenta días a partir del día siguiente al que
 acto administrativo tributario". Numeral 6: "se propondrán en el plazo de tres años desde que se
 produjo el pago o desde la determinación".
 
-El inciso que la Ley Orgánica Reformatoria al Código Tributario (R.O.-9S. 392, 19-X-2026) agregó al
-numeral 5 da tres años, desde la expedición o publicación del acto, para la acción del Art. 320,
-numeral 2. La copia de Lexis es anterior; ese inciso se leyó con OCR (ver `docs/fuentes.md`). -/
+Inciso agregado al numeral 5 por el R.O.-9S. 392 (19-X-2026): "En el caso de la acción prevista en
+el artículo 320 numeral 2 del Código Orgánico General de Procesos, el tiempo para presentar la
+demanda es de tres (3) años contados desde su expedición o publicación, según corresponda." -/
 def tiempoParaDemandar : AccionContenciosa → TiempoParaDemandar
   | .subjetiva => .termino 90
   | .objetiva => .plazo 3
@@ -370,19 +373,23 @@ inductive Parentesco where
 /-- Art. 175, numeral 1: el declarante puede negarse a responder la pregunta que "Pueda acarrearle
 responsabilidad penal personal, a su cónyuge o conviviente en unión de hecho o a sus familiares
 comprendidos" "dentro del cuarto grado de consanguinidad o segundo de afinidad". `none` es la
-responsabilidad propia. -/
-def puedeNegarseAResponder : Option Parentesco → Bool
-  | none => true
-  | some .conyugeOConviviente => true
-  | some (.consanguinidad g) => decide (1 ≤ g) && decide (g ≤ 4)
-  | some (.afinidad g) => decide (1 ≤ g) && decide (g ≤ 2)
+responsabilidad propia. La regla no vale para todas las preguntas: "excepto las que se refieran a
+cuestiones de estado civil o de familia". -/
+def puedeNegarseAResponder (sobreEstadoCivilOFamilia : Bool) (p : Option Parentesco) : Bool :=
+  !sobreEstadoCivilOFamilia && match p with
+    | none => true
+    | some .conyugeOConviviente => true
+    | some (.consanguinidad g) => decide (1 ≤ g) && decide (g ≤ 4)
+    | some (.afinidad g) => decide (1 ≤ g) && decide (g ≤ 2)
+
+example : puedeNegarseAResponder true none = false := by decide
 
 /-- Un primo hermano (cuarto grado de consanguinidad) está protegido; un cuñado (segundo de
 afinidad) también; el concuñado o el hijo de un primo, no. -/
-example : puedeNegarseAResponder (some (.consanguinidad 4)) = true ∧
-    puedeNegarseAResponder (some (.afinidad 2)) = true ∧
-    puedeNegarseAResponder (some (.afinidad 3)) = false ∧
-    puedeNegarseAResponder (some (.consanguinidad 5)) = false := by decide
+example : puedeNegarseAResponder false (some (.consanguinidad 4)) = true ∧
+    puedeNegarseAResponder false (some (.afinidad 2)) = true ∧
+    puedeNegarseAResponder false (some (.afinidad 3)) = false ∧
+    puedeNegarseAResponder false (some (.consanguinidad 5)) = false := by decide
 
 /-! ## Arts. 343 y 344: inventario solemne -/
 

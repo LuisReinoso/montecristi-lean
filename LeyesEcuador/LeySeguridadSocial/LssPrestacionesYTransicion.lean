@@ -57,29 +57,33 @@ mismo quien tenía "cincuenta (50) o más años de edad". Art. 228: quien tenía
 "cuarenta (40) o más años de edad" sigue el Capítulo Tres, "salvo que optaren
 por el régimen mixto" "dentro del plazo de ciento ochenta (180) días". Art. 172:
 el régimen mixto comprende a los "menores de cuarenta (40) años de edad a la
-fecha de vigencia de la presente Ley". `diasHastaLaOpcion` es `none` si no optó.
--/
-def regimenDePensiones (requisitosCompletos : Bool) (edadALaVigencia : Nat)
+fecha de vigencia de la presente Ley" "y a las personas de cualquier edad que, con
+posterioridad a la fecha de aplicación de este sistema de pensiones, ingresaren por
+primera vez al mercado de trabajo". Los Arts. 226 a 228 son solo para quien ya estaba
+afiliado. `diasHastaLaOpcion` es `none` si no optó. -/
+def regimenDePensiones (yaAfiliadoALaVigencia requisitosCompletos : Bool) (edadALaVigencia : Nat)
     (diasHastaLaOpcion : Option Nat) : RegimenDePensiones :=
-  if requisitosCompletos || 50 ≤ edadALaVigencia then .transicionConDerecho
+  if !yaAfiliadoALaVigencia then .mixto
+  else if requisitosCompletos || 50 ≤ edadALaVigencia then .transicionConDerecho
   else if 40 ≤ edadALaVigencia then
     match diasHastaLaOpcion with
     | some d => if d ≤ 180 then .mixto else .transicionCuarentaACuarentaYNueve
     | none => .transicionCuarentaACuarentaYNueve
   else .mixto
 
-example : regimenDePensiones false 45 (some 180) = .mixto := rfl
-example : regimenDePensiones false 45 (some 181) = .transicionCuarentaACuarentaYNueve := rfl
-example : regimenDePensiones false 39 none = .mixto := rfl
+example : regimenDePensiones true false 45 (some 180) = .mixto := rfl
+example : regimenDePensiones true false 45 (some 181) = .transicionCuarentaACuarentaYNueve := rfl
+example : regimenDePensiones true false 39 none = .mixto := rfl
+example : regimenDePensiones false false 45 none = .mixto := rfl
 
 /-- Art. 170: la cesantía se cubre con póliza de seguro colectivo (literal a)
 para los "menores de cuarenta (40) años" y quienes de cuarenta a cuarenta y
 nueve "ejerciten la opción por el sistema mixto"; los demás, por la prestación
 de los Arts. 283 y 284 (literal b). Es la misma división del régimen de
 pensiones. -/
-def cesantiaPorPoliza (requisitosCompletos : Bool) (edadALaVigencia : Nat)
+def cesantiaPorPoliza (yaAfiliadoALaVigencia requisitosCompletos : Bool) (edadALaVigencia : Nat)
     (diasHastaLaOpcion : Option Nat) : Bool :=
-  regimenDePensiones requisitosCompletos edadALaVigencia diasHastaLaOpcion == .mixto
+  regimenDePensiones yaAfiliadoALaVigencia requisitosCompletos edadALaVigencia diasHastaLaOpcion == .mixto
 
 /-! ## Art. 187: inactividad compensada -/
 

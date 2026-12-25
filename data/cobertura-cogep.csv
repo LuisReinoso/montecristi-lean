@@ -96,7 +96,7 @@ articulo,estado,archivo,nota
 92,sin_regla,,congruencia de las sentencias
 93,formalizado,LeyesEcuador/COGEP/Terminos.lean,
 94,sin_regla,,contenido de las resoluciones de fondo dictadas en audiencia
-95,sin_regla,,contenido de la sentencia; el R.O.-8S. 347 (14-VIII-2026) agregó un inciso que este texto vigente no trae
+95,sin_regla,,"contenido de la sentencia, con el inciso sobre versión adaptada que agregó el R.O.-8S. 347 (14-VIII-2026)"
 96,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,expropiación total si el resto baja del 15 % por extensión o precio; el precio va al acreedor hasta su crédito
 97,sin_regla,,las sentencias solo obligan a las partes
 98,sin_regla,,la sentencia fija los daños y perjuicios o las bases para liquidarlos
@@ -322,9 +322,9 @@ innumerado-tras-133-1,sin_regla,,providencias preventivas en propiedad intelectu
 317,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,consignación del 10 % para suspender la coactiva; treinta días de inactividad terminan las excepciones
 318,sin_regla,,reglas de domicilio en el contencioso tributario
 319,sin_regla,,"acciones de impugnación, directas (otras acciones desde el R.O.-9S. 392) y especiales"
-320,sin_regla,,nueve acciones de impugnación; el R.O.-9S. 392 (19-X-2026) eliminó el numeral 8
-321,sin_regla,,"acciones directas de pago indebido, en exceso o debido; el R.O.-9S. 392 cambia el nombre a otras acciones"
-322,sin_regla,,doce acciones especiales en procedimiento sumario; el R.O.-9S. 392 quitó la salvedad del numeral 1
+320,formalizado,LeyesEcuador/COGEP/COGEPAccionesTributarias.lean,impugnaciones en procedimiento ordinario; el R.O.-9S. 392 (19-X-2026) eliminó el numeral 8
+321,formalizado,LeyesEcuador/COGEP/COGEPAccionesTributarias.lean,pago indebido o en exceso en procedimiento ordinario; el R.O.-9S. 392 las llama otras acciones
+322,formalizado,LeyesEcuador/COGEP/COGEPAccionesTributarias.lean,acciones especiales en procedimiento sumario; incluye todas las excepciones a la coactiva desde el R.O.-9S. 392
 323,sin_regla,,varias resoluciones o prescripciones en una demanda si son del mismo sujeto y administración
 324,formalizado,LeyesEcuador/COGEP/COGEPCitacionPruebaYEjecucion.lean,caución del 10 % rendida en veinticinco días para suspender el acto tributario
 325,formalizado,LeyesEcuador/COGEP/FormasDeConclusion.lean,

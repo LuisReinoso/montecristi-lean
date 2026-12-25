@@ -228,15 +228,23 @@ example : pagoDelEmpleadorEnLicencia (usd 800) (usd 600) = usd 200 := by decide
 por un año a consecuencia de enfermedad que, según el certificado médico, se
 origine en el embarazo o en el parto, y la incapacite para trabajar, no podrá
 darse por terminado el contrato de trabajo por esa causa." Un año tiene 365
-días (I-02). -/
-def terminacionProhibidaPorEnfermedadDelEmbarazo (diasDeAusencia : Nat) : Bool :=
-  decide (diasDeAusencia ≤ 365)
+días (I-02).
+
+Art. 154: "Lo dispuesto en el inciso anterior no comprende a las excepciones
+puntualizadas en el artículo 14 de este Código." -/
+def terminacionProhibidaPorEnfermedadDelEmbarazo (diasDeAusencia : Nat)
+    (contratoDelArt14 : Bool) : Bool :=
+  decide (diasDeAusencia ≤ 365) && !contratoDelArt14
+
+example : terminacionProhibidaPorEnfermedadDelEmbarazo 100 false = true := by decide
+example : terminacionProhibidaPorEnfermedadDelEmbarazo 100 true = false := by decide
 
 /-- Art. 154: "No se pagará la remuneración por el tiempo que exceda de las
 doce semanas fijadas en el artículo precedente, sin perjuicio de que por
 contratos colectivos de trabajo se señale un período mayor." Semanas de
 ausencia que se pagan, con el período mayor que haya pactado el contrato
-colectivo (si no hay, cero). -/
+colectivo (si no hay, cero). La regla tampoco alcanza a los contratos del
+Art. 14. -/
 def semanasPagadasPorEnfermedad (semanasDeAusencia periodoColectivo : Nat) : Nat :=
   min semanasDeAusencia (max 12 periodoColectivo)
 

@@ -13,8 +13,8 @@ los cinco días de defensa en el procedimiento sumario (Art. 363).
 
 La multa general por contravenciones (Art. 349) y la de faltas reglamentarias
 (primer innumerado tras el Art. 351) las cambió la reforma del R.O.-9S. 392
-(19-X-2026) a un rango en remuneraciones básicas, que el consolidado de Lexis
-todavía no recoge; quedan pendientes.
+(19-X-2026) a un rango en remuneraciones básicas: están en
+`CTribRevisionYMultas.lean`.
 
 Los tres meses de clausura son meses calendario (Art. 12) y el modelo los
 cuenta desde el día en que empieza la clausura (I-410).

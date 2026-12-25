@@ -245,15 +245,18 @@ Art. 278: "y cuando haya reducción del resultado operacional, o pérdida econó
 con el ejercicio económico anterior, en más del 25% sin justificación alguna de por medio".
 
 Las dos señales numéricas, con los valores de dos ejercicios en centavos; el resto (beneficio
-propio, falta de justificación) se recibe como dato. -/
-def senalesPeculadoEmpresaPublica (ingresoAnterior ingresoActual resultadoAnterior
-    resultadoActual : Nat) : Bool :=
+propio, falta de justificación) se recibe como dato. Una pérdida se escribe con signo negativo. -/
+def senalesPeculadoEmpresaPublica (ingresoAnterior ingresoActual : Nat)
+    (resultadoAnterior resultadoActual : Int) : Bool :=
   decide (10 * ingresoAnterior < 100 * (ingresoAnterior - ingresoActual)) &&
-    decide (25 * resultadoAnterior < 100 * (resultadoAnterior - resultadoActual))
+    decide (25 * (resultadoAnterior.natAbs : Int) < 100 * (resultadoAnterior - resultadoActual))
 
 /-- Ingresos que caen de 100 a 89 y resultado que cae de 100 a 74: las dos señales. -/
 example : senalesPeculadoEmpresaPublica 100 89 100 74 = true ∧
     senalesPeculadoEmpresaPublica 100 90 100 74 = false := by decide
+
+/-- La pérdida que crece de 1 a 5 también es señal. -/
+example : senalesPeculadoEmpresaPublica 100 80 (-1) (-5) = true := by decide
 
 /-- Art. 279: el incremento patrimonial injustificado "superior a cuatrocientos salarios básicos
 unificados del trabajador en general, serán sancionados con pena privativa de libertad de siete a

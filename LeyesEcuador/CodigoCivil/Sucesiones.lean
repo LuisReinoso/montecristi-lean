@@ -163,15 +163,26 @@ iguales entre los sobrinos (I-1512). -/
 def cuotaDeCadaSobrino (porcion sobrinos : Nat) : Nat :=
   (porcion - cuotaDelEstado porcion sobrinos) / sobrinos
 
-/-- Con uno, dos o tres sobrinos, el Estado recibe lo mismo que cada sobrino;
-con cuatro o más, cada sobrino recibe menos que el Estado. Se prueba con una
-porción divisible entre 12. -/
+/-- Con uno, dos o tres sobrinos, el Estado recibe lo mismo que cada sobrino. Se
+prueba con una porción divisible entre 12. -/
 theorem estado_como_un_sobrino (k : Nat) :
     cuotaDeCadaSobrino (12 * k) 1 = cuotaDelEstado (12 * k) 1 ∧
       cuotaDeCadaSobrino (12 * k) 2 = cuotaDelEstado (12 * k) 2 ∧
       cuotaDeCadaSobrino (12 * k) 3 = cuotaDelEstado (12 * k) 3 := by
   simp only [cuotaDeCadaSobrino, cuotaDelEstado]
   refine ⟨?_, ?_, ?_⟩ <;> simp <;> omega
+
+/-- Con cuatro o más sobrinos, cada uno recibe menos que el Estado. -/
+theorem con_cuatro_sobrinos_menos_que_el_estado (k n : Nat) (hk : 0 < k) (hn : 4 ≤ n) :
+    cuotaDeCadaSobrino (12 * k) n < cuotaDelEstado (12 * k) n := by
+  have h0 : n ≠ 0 := by omega
+  have h1 : n ≠ 1 := by omega
+  have h2 : n ≠ 2 := by omega
+  simp only [cuotaDeCadaSobrino, cuotaDelEstado, h0, h1, h2, ite_false]
+  have h3 : 12 * k / 4 = 3 * k := by omega
+  rw [h3, Nat.div_lt_iff_lt_mul (by omega)]
+  have : 3 * k * 4 ≤ 3 * k * n := Nat.mul_le_mul_left _ hn
+  omega
 
 /-- Más sobrinos nunca dan al Estado una cuota mayor. -/
 theorem cuota_estado_decrece (p : Nat) {n m : Nat} (hn : 0 < n) (h : n ≤ m) :

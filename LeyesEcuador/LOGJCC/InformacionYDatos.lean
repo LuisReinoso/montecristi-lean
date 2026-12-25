@@ -49,18 +49,18 @@ theorem reserva_no_cierra_la_accion (a b c : Bool) :
 
 /-- Art. 47: "No se podrá acceder a información pública que tenga el carácter de confidencial o
 reservada, declarada en los términos establecidos por la ley". Una reserva declarada en los
-términos de la ley es la que la Constitución hace oponible: declarada antes de la petición y
-por autoridad competente (Art. 91; I-1108). -/
+términos de la ley es la que la Constitución hace oponible: declarada antes de la petición,
+por autoridad competente y de acuerdo con la ley (Art. 91; I-1108). -/
 def accesoPermitido (reservadaOConfidencial declaradaAntesDeLaPeticion
-    porAutoridadCompetente : Bool) : Bool :=
+    porAutoridadCompetente deAcuerdoConLaLey : Bool) : Bool :=
   !(reservadaOConfidencial && Constitucion.reservaOponible declaradaAntesDeLaPeticion
-    porAutoridadCompetente)
+    porAutoridadCompetente deAcuerdoConLaLey)
 
 /-- Una reserva declarada después de la petición no impide el acceso. -/
-theorem reserva_tardia_no_impide (c : Bool) : accesoPermitido true false c = true := by
+theorem reserva_tardia_no_impide (c l : Bool) : accesoPermitido true false c l = true := by
   cases c <;> rfl
 
-example : accesoPermitido true true true = false := rfl
+example : accesoPermitido true true true true = false := rfl
 
 /-! ## Art. 49: objeto del hábeas data -/
 

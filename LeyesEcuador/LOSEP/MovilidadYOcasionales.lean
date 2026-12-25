@@ -227,30 +227,39 @@ el servicio que exige el Art. 30. -/
 theorem art73_cubre_art30 (t : Nat) : servicioTrasComision t ≤ lapsoDeTransmision t := by
   simp only [servicioTrasComision, lapsoDeTransmision]; omega
 
-/-- Art. 74: el servidor que cese sin cumplir el Art. 73, o que repruebe,
-reintegrará "el valor total o la parte proporcional de lo invertido en su
+/-- Art. 74: el servidor que cese "en los casos previstos en las letras a), d), f) e i) del
+artículo 47 de esta ley" (renuncia, pérdida de los derechos de ciudadanía, destitución y retiro
+voluntario con indemnización) sin cumplir el Art. 73, o que repruebe, reintegrará "el valor total o la parte proporcional de lo invertido en su
 formación o capacitación, en un plazo no mayor a 60 días". La parte
 proporcional se calcula sobre el lapso que faltó cumplir (I-914). -/
-def valorAReintegrar (invertido : Centavos) (reprobo : Bool) (lapsoDebido lapsoCumplido : Nat) :
-    Centavos :=
-  if reprobo || lapsoDebido = 0 then invertido
+def valorAReintegrar (invertido : Centavos) (causaDelArt74 reprobo : Bool)
+    (lapsoDebido lapsoCumplido : Nat) : Centavos :=
+  if reprobo then invertido
+  else if !causaDelArt74 then 0
+  else if lapsoDebido = 0 then invertido
   else invertido * (lapsoDebido - min lapsoCumplido lapsoDebido) / lapsoDebido
 
-theorem reintegro_no_excede (i : Centavos) (r : Bool) (d c : Nat) :
-    valorAReintegrar i r d c ≤ i := by
+theorem reintegro_no_excede (i : Centavos) (c74 r : Bool) (d c : Nat) :
+    valorAReintegrar i c74 r d c ≤ i := by
   unfold valorAReintegrar
   split
   · exact Nat.le_refl i
-  · rename_i h
-    have hd : 0 < d := by
-      cases r <;> simp_all
-      omega
-    have hle : i * (d - min c d) ≤ i * d := Nat.mul_le_mul_left i (by omega)
-    exact Nat.le_trans (Nat.div_le_div_right hle) (by rw [Nat.mul_div_cancel i hd]; exact Nat.le_refl i)
+  · split
+    · exact Nat.zero_le i
+    · split
+      · exact Nat.le_refl i
+      · rename_i h
+        have hd : 0 < d := Nat.pos_of_ne_zero h
+        have hle : i * (d - min c d) ≤ i * d := Nat.mul_le_mul_left i (by omega)
+        exact Nat.le_trans (Nat.div_le_div_right hle)
+          (by rw [Nat.mul_div_cancel i hd]; exact Nat.le_refl i)
 
 def reintegroEnPlazo (dias : Nat) : Bool := decide (dias ≤ 60)
 
-example : valorAReintegrar (usd 3000) false 36 12 = usd 2000 := by decide
-example : valorAReintegrar (usd 3000) true 36 12 = usd 3000 := by decide
+example : valorAReintegrar (usd 3000) true false 36 12 = usd 2000 := by decide
+example : valorAReintegrar (usd 3000) true true 36 12 = usd 3000 := by decide
+
+/-- A quien se le suprime el puesto no debe reintegrar nada. -/
+example : valorAReintegrar (usd 3000) false false 36 12 = 0 := by decide
 
 end LeyesEcuador.LOSEP

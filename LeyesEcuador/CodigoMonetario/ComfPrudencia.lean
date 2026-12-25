@@ -338,13 +338,14 @@ inductive AlcanceDeResponsabilidad where
 /-- Art. 238: en la liquidación forzosa de una entidad privada, el accionista con
 propiedad patrimonial con influencia responde con su patrimonio personal "en caso de
 que hayan incurrido en culpa grave o dolo y culpa leve"; basta una de las tres
-(I-1438). Quienes "ejerzan la administración de la entidad financiera privada" y los
-administradores responden por todo el déficit "aun por culpa levísima". -/
-def alcanceDeResponsabilidad (liquidacionForzosaPrivada conInfluencia administra : Bool)
+(I-1438). Quienes "ejerzan la administración de la entidad financiera privada" y "los
+administradores de las entidades del sistema financiero nacional", también las que no
+son privadas, responden por todo el déficit "aun por culpa levísima". -/
+def alcanceDeResponsabilidad (liquidacionForzosa entidadPrivada conInfluencia administra : Bool)
     (c : Conducta) : AlcanceDeResponsabilidad :=
-  if !liquidacionForzosaPrivada then .susAcciones
+  if !liquidacionForzosa then .susAcciones
   else if administra && c != .ninguna then .todoElDeficitSolidario
-  else if conInfluencia && c != .ninguna && c != .culpa .levisima then .patrimonioPersonal
+  else if entidadPrivada && conInfluencia && c != .ninguna && c != .culpa .levisima then .patrimonioPersonal
   else .susAcciones
 
 /-- Lo que se le puede cobrar a una persona por un déficit. Con el patrimonio
@@ -356,15 +357,20 @@ def cobroPorDeficit (a : AlcanceDeResponsabilidad) (acciones deficit : Nat) : Na
 
 /-- La culpa levísima separa a los dos: el administrador responde y el accionista
 con influencia que no administra, no. -/
-example : alcanceDeResponsabilidad true true true (.culpa .levisima) = .todoElDeficitSolidario ∧
-    alcanceDeResponsabilidad true true false (.culpa .levisima) = .susAcciones := by decide
+example : alcanceDeResponsabilidad true true true true (.culpa .levisima) = .todoElDeficitSolidario ∧
+    alcanceDeResponsabilidad true true true false (.culpa .levisima) = .susAcciones := by decide
 
-example : alcanceDeResponsabilidad true true false (.culpa .leve) = .patrimonioPersonal := by decide
+/-- El administrador de una cooperativa liquidada responde igual. -/
+example : alcanceDeResponsabilidad true false false true .dolo = .todoElDeficitSolidario := by decide
 
-/-- Un accionista pequeño que no administra nunca arriesga más que sus acciones. -/
-theorem accionista_comun_limitado (l : Bool) (c : Conducta) (a d : Nat) :
-    cobroPorDeficit (alcanceDeResponsabilidad l false false c) a d ≤ a := by
-  have : alcanceDeResponsabilidad l false false c = .susAcciones := by cases l <;> rfl
+example : alcanceDeResponsabilidad true true true false (.culpa .leve) = .patrimonioPersonal := by decide
+
+/-- Un accionista pequeño que no administra, ni es vinculado o funcionario incurso en los
+actos del Art. 305, no arriesga más que sus acciones. -/
+theorem accionista_comun_limitado (l p : Bool) (c : Conducta) (a d : Nat) :
+    cobroPorDeficit (alcanceDeResponsabilidad l p false false c) a d ≤ a := by
+  have : alcanceDeResponsabilidad l p false false c = .susAcciones := by
+    cases l <;> cases p <;> rfl
   rw [this]
   exact Nat.min_le_left _ _
 

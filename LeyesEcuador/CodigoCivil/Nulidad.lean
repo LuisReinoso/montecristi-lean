@@ -37,6 +37,8 @@ inductive Vicio where
   /-- Cualquier otro vicio, incluida la falta de un requisito exigido por la
   calidad o estado de las personas. -/
   | otro
+  /-- Art. 1463: la incapacidad relativa que alcanza a "las personas jurídicas". -/
+  | incapacidadDePersonaJuridica
   deriving Repr, DecidableEq
 
 /-- Clase de nulidad. -/
@@ -97,11 +99,15 @@ día en que ésta hubiere cesado; y en el caso de error o de dolo, desde el día
 la celebración del acto o contrato." "Cuando la nulidad proviene de una
 incapacidad legal, se contará el cuadrienio desde el día en que haya cesado
 esta incapacidad." Para otros vicios relativos se toma la celebración
-(I-1517). -/
+(I-1517). "A las personas jurídicas que, por asimilación a los menores, tengan
+derecho para pedir la declaración de nulidad, les correrá el cuadrienio desde la
+fecha del contrato." -/
 def inicioDelCuadrienio : Vicio → InicioDelCuadrienio
   | .fuerza => .ceseDeLaViolencia
   | .incapacidad _ => .ceseDeLaIncapacidad
   | _ => .celebracion
+
+example : inicioDelCuadrienio .incapacidadDePersonaJuridica = .celebracion := rfl
 
 /-- ¿Puede pedirse todavía la rescisión? Meses desde el inicio del cuadrienio. -/
 def rescisionOportuna (mesesDesdeElInicio : Nat) : Bool := decide (mesesDesdeElInicio < 48)

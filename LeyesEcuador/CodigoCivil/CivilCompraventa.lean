@@ -40,7 +40,8 @@ def ventaNulaPorParentesco (entreConyuges entrePadreEHijo : Bool) (edadDelHijo :
 
 /-- Art. 1742: cada contratante puede retractarse, "el que ha dado las arras,
 perdiéndolas; y el que las ha recibido, restituyéndolas dobladas." Lo que
-cuesta retractarse a cada uno. -/
+pierde quien las dio o lo que restituye quien las recibió. De lo restituido, la
+mitad ya era del otro: a los dos les cuesta un tanto de las arras. -/
 def costoDeRetractarse (arras : Nat) (dioLasArras : Bool) : Nat :=
   if dioLasArras then arras else 2 * arras
 
@@ -114,8 +115,14 @@ def aumentoNaturalAbonado (aumento precio : Nat) (malaFe : Bool) : Nat :=
 theorem aumento_tope (a p : Nat) : aumentoNaturalAbonado a p false ≤ p / 4 := Nat.min_le_right _ _
 
 /-- Art. 1796: "La acción de saneamiento por evicción prescribe en cuatro
-años". Meses desde la sentencia de evicción o desde la restitución. -/
-def saneamientoPorEviccionVigente (meses : Nat) : Bool := decide (meses < 48)
+años; mas por lo tocante a la sola restitución del precio, prescribe según las
+reglas generales." La regla general de la acción ordinaria son diez años (Art.
+2415). Meses desde la sentencia de evicción o desde la restitución. -/
+def saneamientoPorEviccionVigente (meses : Nat) (soloRestitucionDelPrecio : Bool) : Bool :=
+  decide (meses < if soloRestitucionDelPrecio then 120 else 48)
+
+example : saneamientoPorEviccionVigente 60 false = false := by decide
+example : saneamientoPorEviccionVigente 60 true = true := by decide
 
 /-! ## Arts. 1806, 1809 y 1810: vicios redhibitorios -/
 
@@ -173,6 +180,11 @@ def mesesDeRetroventa (pactado : Nat) : Nat := min pactado 48
 
 theorem comisorio_y_retroventa_cuatro_anios (p : Nat) :
     mesesDelPactoComisorio (some p) = mesesDeRetroventa p := rfl
+
+/-- Ninguno de los dos pactos pasa de cuatro años. -/
+theorem pactos_hasta_cuatro_anios (p : Option Nat) (q : Nat) :
+    mesesDelPactoComisorio p ≤ 48 ∧ mesesDeRetroventa q ≤ 48 :=
+  ⟨Nat.min_le_right _ _, Nat.min_le_right _ _⟩
 
 /-- Art. 1825: el comprador tiene derecho a "noticia anticipada, que no bajará
 de seis meses para los bienes raíces, ni de quince días para las cosas

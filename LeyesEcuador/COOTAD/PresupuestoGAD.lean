@@ -14,6 +14,10 @@ cierre y liquidación.
 Las fechas se cuentan como día del año en un año de 365 días: el orden de los
 plazos es el mismo en un año bisiesto (I-709). "Antes del" excluye el día
 nombrado y "hasta el" lo incluye.
+
+Si el último día cae en fin de semana o descanso obligatorio, el plazo pasa al
+siguiente día hábil (Disposición General Sexta). `prorroga` son los días que
+faltan hasta ese día hábil: cero si el vencimiento ya es hábil.
 -/
 
 namespace LeyesEcuador.COOTAD
@@ -99,16 +103,23 @@ def etapasEnOrden : List EtapaPresupuesto :=
     anteproyecto, proyectoDefinitivo, informeDeLaComision, aprobacion, veto,
     pronunciamientoSobreElVeto]
 
-/-- Una etapa se cumple a tiempo si ocurre a más tardar su último día. -/
-def etapaATiempo (e : EtapaPresupuesto) (diaDelAnio : Nat) : Bool := diaDelAnio ≤ ultimoDia e
+/-- Una etapa se cumple a tiempo si ocurre a más tardar su último día, o el
+siguiente día hábil si ese no lo es. -/
+def etapaATiempo (e : EtapaPresupuesto) (diaDelAnio prorroga : Nat) : Bool :=
+  diaDelAnio ≤ ultimoDia e + prorroga
 
 /-- Los plazos de la ley están en orden: cada etapa vence antes que la
 siguiente. -/
 theorem calendario_ordenado :
     (etapasEnOrden.map ultimoDia).Pairwise (· < ·) := by decide
 
-example : etapaATiempo .proyectoDefinitivo (diaDelAnio 10 31) = true := by decide
-example : etapaATiempo .planOperativoAnual (diaDelAnio 9 10) = false := by decide
+example : etapaATiempo .proyectoDefinitivo (diaDelAnio 10 31) 0 = true := by decide
+example : etapaATiempo .planOperativoAnual (diaDelAnio 9 10) 0 = false := by decide
+
+/-- El 31 de octubre de 2026 es sábado: el proyecto se puede presentar el lunes 2 de
+noviembre, no el martes 3. -/
+example : etapaATiempo .proyectoDefinitivo (diaDelAnio 11 2) 2 = true ∧
+    etapaATiempo .proyectoDefinitivo (diaDelAnio 11 3) 2 = false := by decide
 
 /-- Art. 248: "la máxima autoridad del ejecutivo lo sancionará dentro del plazo
 de tres días y entrará en vigencia, indefectiblemente, a partir del primero de
@@ -185,15 +196,15 @@ inductive OrigenDelPresupuesto where
   | proyectoDelEjecutivoPorVencimiento
   deriving Repr, DecidableEq
 
-def origenDelPresupuesto (diaDeAprobacion : Option Nat) : OrigenDelPresupuesto :=
+def origenDelPresupuesto (diaDeAprobacion : Option Nat) (prorroga : Nat) : OrigenDelPresupuesto :=
   match diaDeAprobacion with
-  | some d => if d ≤ ultimoDia .aprobacion then .aprobadoPorElLegislativo
+  | some d => if d ≤ ultimoDia .aprobacion + prorroga then .aprobadoPorElLegislativo
               else .proyectoDelEjecutivoPorVencimiento
   | none => .proyectoDelEjecutivoPorVencimiento
 
 /-- Aprobar tarde equivale a no aprobar. -/
-theorem aprobar_tarde (d : Nat) (h : ultimoDia .aprobacion < d) :
-    origenDelPresupuesto (some d) = .proyectoDelEjecutivoPorVencimiento := by
+theorem aprobar_tarde (d p : Nat) (h : ultimoDia .aprobacion + p < d) :
+    origenDelPresupuesto (some d) p = .proyectoDelEjecutivoPorVencimiento := by
   simp only [origenDelPresupuesto]
   split
   · omega
@@ -206,20 +217,23 @@ hubiere pronunciado sobre las observaciones de la máxima autoridad ejecutiva,
 éstas se entenderán aprobadas." Resultado del veto: `true` si queda el texto del
 legislativo, `false` si quedan las observaciones del ejecutivo. Los dos tercios
 se cuentan sobre los miembros, no sobre los presentes (I-711). -/
-def prevaleceElLegislativo (diaDelPronunciamiento : Option Nat)
+def prevaleceElLegislativo (diaDelPronunciamiento : Option Nat) (prorroga : Nat)
     (votosPorRechazar miembros : Nat) : Bool :=
   match diaDelPronunciamiento with
-  | some d => decide (d ≤ ultimoDia .pronunciamientoSobreElVeto)
+  | some d => decide (d ≤ ultimoDia .pronunciamientoSobreElVeto + prorroga)
       && alMenos 2 3 votosPorRechazar miembros
   | none => false
 
 /-- Si el legislativo calla, ganan las observaciones del ejecutivo. -/
-theorem silencio_aprueba_el_veto (v m : Nat) : prevaleceElLegislativo none v m = false := rfl
+theorem silencio_aprueba_el_veto (p v m : Nat) : prevaleceElLegislativo none p v m = false := rfl
 
 /-- Con quince concejales hacen falta diez votos para rechazar el veto. -/
-example : prevaleceElLegislativo (some (diaDelAnio 12 18)) 10 15 = true := by decide
-example : prevaleceElLegislativo (some (diaDelAnio 12 18)) 9 15 = false := by decide
-example : prevaleceElLegislativo (some (diaDelAnio 12 21)) 15 15 = false := by decide
+example : prevaleceElLegislativo (some (diaDelAnio 12 18)) 0 10 15 = true := by decide
+example : prevaleceElLegislativo (some (diaDelAnio 12 18)) 0 9 15 = false := by decide
+example : prevaleceElLegislativo (some (diaDelAnio 12 21)) 0 15 15 = false := by decide
+
+/-- El 20 de diciembre de 2026 es domingo: el lunes 21 todavía es a tiempo. -/
+example : prevaleceElLegislativo (some (diaDelAnio 12 21)) 1 15 15 = true := by decide
 
 /-! ## Art. 249: grupos de atención prioritaria -/
 

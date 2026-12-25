@@ -11,8 +11,8 @@ Autor: Daniel Sánchez
 Los montos están en centavos y cada división se redondea hacia abajo (I-01).
 
 Lean prueba, entre otras cosas, que la renuncia al plazo del Art. 1513 en el
-mutuo a interés coincide con el Art. 2107, que el codeudor solidario que paga
-recupera de cada uno a lo más su cuota (Art. 1538) y que con la rebaja del Art.
+mutuo a interés coincide con el Art. 2107, que, sin codeudores insolventes, el
+codeudor solidario que paga recupera de cada uno exactamente su cuota (Art. 1538) y que con la rebaja del Art.
 1560 nunca se cobra más que el doble de la obligación principal.
 -/
 
@@ -35,14 +35,15 @@ def exigibleAntesDelPlazo (quiebraOInsolvencia caucionesDisminuidasPorSuCulpa re
 /-- Art. 1513: "El deudor puede renunciar el plazo, a menos que el testador
 haya dispuesto, o las partes estipulado lo contrario, o que la anticipación del
 pago acarree al acreedor un perjuicio que por medio del plazo se propuso
-manifiestamente evitar". "En el contrato de mutuo a interés se observará lo
+manifiestamente evitar, o cuando quiera hacerse el pago por consignación." "En el contrato de mutuo a interés se observará lo
 dispuesto en el Art. 2107." -/
-def puedeRenunciarElPlazo (prohibido perjuicioQueElPlazoEvita mutuoConIntereses : Bool) : Bool :=
-  !prohibido && !perjuicioQueElPlazoEvita && puedePagarAntes mutuoConIntereses
+def puedeRenunciarElPlazo (prohibido perjuicioQueElPlazoEvita pagoPorConsignacion
+    mutuoConIntereses : Bool) : Bool :=
+  !prohibido && !perjuicioQueElPlazoEvita && !pagoPorConsignacion && puedePagarAntes mutuoConIntereses
 
-theorem mutuo_a_interes_como_art2107 (p q : Bool) :
-    puedeRenunciarElPlazo p q true = false := by
-  cases p <;> cases q <;> rfl
+theorem mutuo_a_interes_como_art2107 (p q c : Bool) :
+    puedeRenunciarElPlazo p q c true = false := by
+  cases p <;> cases q <;> cases c <;> rfl
 
 /-! ## Arts. 1519, 1520 y 1525: obligaciones alternativas y de género -/
 
@@ -64,18 +65,27 @@ inductive Debe where
   /-- Art. 1520: "Si con culpa del deudor, estará éste obligado a pagar el
   precio de cualquiera de las cosas". -/
   | unPrecio
+  /-- Art. 1518: "podrá el acreedor, a su arbitrio, pedir el precio de esta cosa y la
+  indemnización de perjuicios, o cualquiera de las cosas restantes." -/
+  | precioYPerjuiciosOLasQueSubsisten (n : Nat)
   deriving Repr, DecidableEq
 
-/-- Arts. 1519 y 1520. -/
-def debeEnLaAlternativa (cosas : List EstadoDeLaCosa) : Debe :=
+/-- Arts. 1519 y 1520. Art. 1518: la opción del acreedor existe "si la elección
+corresponde al acreedor, y alguna de las cosas que alternativamente se le deben
+perece por culpa del deudor". -/
+def debeEnLaAlternativa (eligeElAcreedor : Bool) (cosas : List EstadoDeLaCosa) : Debe :=
   let quedan := (cosas.filter (· == .subsiste)).length
-  if 0 < quedan then .lasQueSubsisten quedan
+  if 0 < quedan && eligeElAcreedor && cosas.any (· == .perecioConCulpa) then
+    .precioYPerjuiciosOLasQueSubsisten quedan
+  else if 0 < quedan then .lasQueSubsisten quedan
   else if cosas.any (· == .perecioConCulpa) then .unPrecio
   else .nada
 
-example : debeEnLaAlternativa [.perecioSinCulpa, .subsiste] = .lasQueSubsisten 1 ∧
-    debeEnLaAlternativa [.perecioSinCulpa, .perecioSinCulpa] = .nada ∧
-    debeEnLaAlternativa [.perecioConCulpa, .perecioSinCulpa] = .unPrecio := by decide
+example : debeEnLaAlternativa false [.perecioSinCulpa, .subsiste] = .lasQueSubsisten 1 ∧
+    debeEnLaAlternativa false [.perecioSinCulpa, .perecioSinCulpa] = .nada ∧
+    debeEnLaAlternativa false [.perecioConCulpa, .perecioSinCulpa] = .unPrecio ∧
+    debeEnLaAlternativa true [.perecioConCulpa, .subsiste] = .precioYPerjuiciosOLasQueSubsisten 1 := by
+  decide
 
 /-- Art. 1525: el deudor de género "queda libre de ella, entregando cualquier
 individuo del género, con tal que sea de calidad a lo menos mediana."
@@ -109,7 +119,11 @@ con todos sus privilegios y seguridades; pero limitada, respecto de cada uno
 de los codeudores, a la parte o cuota que tenga este codeudor en la deuda."
 "La parte o cuota del codeudor insolvente se reparte entre los demás a
 prorrata de las suyas". Lo que puede cobrar a un codeudor solvente, con
-cuotas iguales: su cuota más su parte de las cuotas de los insolventes. -/
+cuotas iguales: su cuota más su parte de las cuotas de los insolventes.
+
+`deudores` e `insolventes` cuentan solo a quienes concernía el negocio. Si concernía
+"solamente a alguno o algunos de los deudores solidarios", "los otros codeudores serán
+considerados como fiadores" y no tienen cuota. -/
 def cobroAlCodeudor (deuda deudores insolventes : Nat) : Nat :=
   let cuota := deuda / deudores
   cuota + cuota * insolventes / (deudores - insolventes)

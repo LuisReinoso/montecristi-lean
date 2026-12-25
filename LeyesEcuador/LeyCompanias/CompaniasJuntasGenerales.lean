@@ -284,8 +284,20 @@ def informacionSePuedeNegar (juicioDelAdministrador : Bool) (capitalSolicitante 
   juicioDelAdministrador && !alMenos 1 2 capitalSolicitante capitalPagado
 
 /-- Art. 248: el accionista "podrá pedir que el conocimiento de ellos se
-difiera por hasta tres días." -/
-def diferimientoPermitido (dias : Nat) : Bool := decide (dias ≤ 3)
+difiera por hasta tres días." Art. 248: "Esta petición solo la podrá hacer el
+accionista que haya solicitado información de manera previa" y no haya tenido
+respuesta, salvo que la pida la mitad del capital pagado concurrente. Art. 248:
+"Si se pidiere término más largo, la moción deberá contar con la mayoría de votos
+del capital social pagado concurrente." -/
+def diferimientoPermitido (dias : Nat) (pidioInformacionSinRespuesta : Bool)
+    (capitalQuePide capitalAFavor capitalConcurrente : Nat) : Bool :=
+  (pidioInformacionSinRespuesta || alMenos 1 2 capitalQuePide capitalConcurrente) &&
+    (decide (dias ≤ 3) || mayoriaAbsoluta capitalAFavor capitalConcurrente)
+
+example : diferimientoPermitido 3 true 1 0 100 = true ∧
+    diferimientoPermitido 3 false 1 0 100 = false ∧
+    diferimientoPermitido 4 true 1 51 100 = true ∧
+    diferimientoPermitido 4 true 1 50 100 = false := by decide
 
 example : pedidoDeInformacionATiempo 3 = true := by decide
 example : pedidoDeInformacionATiempo 2 = false := by decide

@@ -1,12 +1,13 @@
 import LeyesEcuador.Basico
 
 /-!
-# Tierras comunitarias, expropiación y suelo (Constitución, Arts. 57, 323 y 376)
+# Tierras comunitarias, expropiación y suelo (Constitución, Arts. 57, 322, 323, 376 y 402)
 
 Autor: Daniel Sánchez
 
 Qué no se puede hacer con las tierras comunitarias, cuándo es válida una expropiación y qué
-beneficio por cambio de uso del suelo queda prohibido.
+beneficio por cambio de uso del suelo queda prohibido. También qué no admite propiedad
+intelectual.
 -/
 
 namespace LeyesEcuador.Constitucion
@@ -74,5 +75,41 @@ example : beneficioPorCambioDeUsoProhibido .rustico .urbano true = true := by de
 example : beneficioPorCambioDeUsoProhibido .publico .privado true = true := by decide
 example : beneficioPorCambioDeUsoProhibido .urbano .rustico true = false := by decide
 example : beneficioPorCambioDeUsoProhibido .rustico .urbano false = false := by decide
+
+/-! ## Arts. 322 y 402: lo que no admite propiedad -/
+
+/-- Sobre qué se pide un derecho de propiedad intelectual u otra apropiación. -/
+inductive ObjetoDeApropiacion where
+  | obraOInvencionPropia
+  | conocimientoColectivo
+  | recursoGenetico
+  | derivadoDeConocimientoColectivo
+  deriving Repr, DecidableEq
+
+/-- Art. 322: "Se reconoce la propiedad intelectual de acuerdo con las condiciones que señale la
+ley. Se prohíbe toda forma de apropiación de conocimientos colectivos, en el ámbito de las
+ciencias, tecnologías y saberes ancestrales."
+
+Art. 322: "Se prohíbe también la apropiación sobre los recursos genéticos que contienen la
+diversidad biológica y la agro-biodiversidad."
+
+Art. 402: "Se prohíbe el otorgamiento de derechos, incluidos los de propiedad intelectual, sobre
+productos derivados o sintetizados, obtenidos a partir del conocimiento colectivo asociado a la
+biodiversidad nacional." -/
+def apropiacionPermitida (o : ObjetoDeApropiacion) (cumpleLaLey : Bool) : Bool :=
+  match o with
+  | .obraOInvencionPropia => cumpleLaLey
+  | _ => false
+
+/-- Transformar el conocimiento colectivo en un producto nuevo no lo vuelve apropiable: el
+Art. 402 cierra la vía que el Art. 322 no nombra. -/
+theorem sintetizar_no_abre_la_apropiacion (l : Bool) :
+    apropiacionPermitida .derivadoDeConocimientoColectivo l
+      = apropiacionPermitida .conocimientoColectivo l := rfl
+
+/-- Ninguna ley puede autorizar las tres apropiaciones prohibidas. -/
+theorem solo_lo_propio_es_apropiable (o : ObjetoDeApropiacion) (l : Bool)
+    (h : apropiacionPermitida o l = true) : o = .obraOInvencionPropia ∧ l = true := by
+  cases o <;> simp_all [apropiacionPermitida]
 
 end LeyesEcuador.Constitucion

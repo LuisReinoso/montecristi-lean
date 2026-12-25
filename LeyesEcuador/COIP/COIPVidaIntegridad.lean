@@ -74,7 +74,7 @@ Art. 148: "Si los medios empleados no han tenido efecto, se sancionará como ten
 def abortoNoConsentido : Rango := rangoAnios 5 7
 
 /-- La tentativa de aborto no consentido, sobre el máximo: de veintiocho meses a cuatro años y
-casi siete meses (Art. 39). -/
+casi ocho meses (Art. 39). -/
 example : penaTentativa abortoNoConsentido.max = ⟨851, 1703⟩ := by decide
 
 /-- Art. 149: "La persona que haga abortar a una mujer que ha consentido en ello, será sancionada

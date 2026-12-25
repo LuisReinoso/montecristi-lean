@@ -224,7 +224,7 @@ def salarioMinimoVitalGeneral : Centavos := usd 4
 theorem salario_minimo_vital_cuatro_dolares : salarioMinimoVitalGeneral = 400 := rfl
 
 /-- El salario mínimo vital es referencial: está muy por debajo del básico de
-cualquier año fijado por acuerdo ministerial. -/
+2026 (US$ 482). -/
 theorem vital_menor_que_basico_2026 :
     salarioMinimoVitalGeneral < usd 482 := by decide
 

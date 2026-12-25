@@ -178,15 +178,16 @@ inductive Separacion where
 
 Art. 14: quien recibió compensación por retiro voluntario reingresa "si
 devolviere el valor de la indemnización percibida", y en la compra de
-renuncia "deberá devolver en forma previa la totalidad de la indemnización
-percibida". Y: "Las ex servidoras o los ex servidores que habiendo renunciado
+renuncia "para reingresar al sector público, a cualquier puesto, deberá devolver en
+forma previa la totalidad de la indemnización percibida". Y: "Las ex servidoras o los ex servidores que habiendo renunciado
 voluntariamente no recibieron indemnización alguna podrán reingresar al
 sector público."
 
 Art. 14: no devuelve nada quien reingresa "únicamente a cargos de
 nombramiento provisional y a cargos o funciones de libre nombramiento y
 remoción establecidos en esta ley", ni quien vuelve a la docencia
-universitaria o la investigación. -/
+universitaria o la investigación. El modelo aplica esa exención también a la compra de
+renuncia (I-917). -/
 def devolucionParaReingresar (s : Separacion) (puestoExento : Bool)
     (indemnizacion ultimaRemuneracion : Centavos) (mesesSinServicio : Nat) : Centavos :=
   if puestoExento then 0 else

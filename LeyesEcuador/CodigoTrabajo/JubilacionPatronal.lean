@@ -96,7 +96,12 @@ def pisoDePensionJubilar (dobleJubilacion : Bool) : Centavos :=
 /-- Art. 216, numeral 2: "En ningún caso la pensión mensual de jubilación
 patronal será mayor que la remuneración básica unificada media del último
 año". La pensión que dan los coeficientes (dato, I-138) se sube hasta el piso
-y se baja hasta el tope. -/
+y se baja hasta el tope.
+
+Art. 216, numeral 2: "Exceptuase de esta disposición, a los municipios y consejos
+provinciales del país que conforman el régimen seccional autónomo", que regulan la
+jubilación patronal con ordenanzas. El modelo no trata aparte a esos empleadores
+(I-265). -/
 def pensionMensualJubilar (pensionPorCoeficientes remuneracionBasicaMedia : Centavos)
     (dobleJubilacion : Bool) : Centavos :=
   min (max pensionPorCoeficientes (pisoDePensionJubilar dobleJubilacion))
@@ -163,24 +168,33 @@ def fondoGlobalExtingueLaObligacion (actaAnteNotarioOAutoridad : Bool) : Bool :=
 empleador tendrá derecho a que del fondo de jubilación formado de acuerdo con
 la regla 1, se le rebaje la suma total que hubiere depositado en el Instituto
 Ecuatoriano de Seguridad Social en concepto de aporte del empleador o por
-fondo de reserva del mismo." La rebaja no deja el haber bajo cero (I-139). -/
-def haberNetoDelAfiliado (haber depositadoEnIess : Centavos) : Centavos :=
-  haber - depositadoEnIess
+fondo de reserva del mismo." La rebaja no deja el haber bajo cero (I-139).
+
+Art. 216, último inciso: "En todo caso se tomarán en cuenta para la rebaja del haber
+individual de jubilación, los valores que por fondos de reserva hubiese legalmente
+depositado el empleador o entregado al trabajador." -/
+def haberNetoDelAfiliado (haber depositadoEnIess fondosEntregadosAlTrabajador : Centavos) :
+    Centavos :=
+  haber - (depositadoEnIess + fondosEntregadosAlTrabajador)
+
+/-- Da lo mismo depositar el fondo de reserva o entregarlo cada mes al trabajador. -/
+example : haberNetoDelAfiliado (usd 12500) (usd 5000) 0 = usd 7500 ∧
+    haberNetoDelAfiliado (usd 12500) 0 (usd 5000) = usd 7500 := by decide
 
 /-- La rebaja nunca aumenta el haber. -/
-theorem haber_neto_le (h d : Centavos) : haberNetoDelAfiliado h d ≤ h := by
+theorem haber_neto_le (h d e : Centavos) : haberNetoDelAfiliado h d e ≤ h := by
   unfold haberNetoDelAfiliado
-  exact Nat.sub_le h d
+  exact Nat.sub_le h (d + e)
 
-/-- Si el empleador depositó en el IESS el fondo de reserva completo, el
+/-- Si el empleador depositó en el IESS o entregó el fondo de reserva completo, el
 literal a) del haber queda cancelado: el haber neto no pasa de la suma por
 remuneración. -/
 theorem fondo_depositado_cancela_el_literal_a (f : Centavos) (rs : List Centavos)
-    (a : Nat) (hd : Centavos) (h : f ≤ hd) :
-    haberNetoDelAfiliado (haberIndividualDeJubilacion f rs a) hd ≤
+    (a : Nat) (hd he : Centavos) (h : f ≤ hd + he) :
+    haberNetoDelAfiliado (haberIndividualDeJubilacion f rs a) hd he ≤
       sumaPorRemuneracion rs a := by
   unfold haberNetoDelAfiliado haberIndividualDeJubilacion
-  exact Nat.sub_le_of_le_add (Nat.add_comm hd _ ▸ Nat.add_le_add_right h _)
+  exact Nat.sub_le_of_le_add (Nat.add_comm (hd + he) _ ▸ Nat.add_le_add_right h _)
 
 /-! ## Art. 217: herederos -/
 

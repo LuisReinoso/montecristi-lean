@@ -29,12 +29,18 @@ def terminoImpugnacionRetencion : Nat := 3
 caducarán en el término de quince días de ordenadas o de que se hizo exigible la obligación. En
 este caso, la o el solicitante pagará los daños y perjuicios ocasionados." `diaDeLaOrden` es el
 día en que empieza a correr el término: el de la orden o, si la obligación se hizo exigible
-después, el de la exigibilidad (`inicioDeLaCaducidad`, I-613). -/
+después, el de la exigibilidad (`inicioDeLaCaducidad`, I-613). El mismo día de la orden, o antes de
+que la deuda sea exigible, no hay caducidad. -/
 def providenciaCaduca (cal : Calendario) (diaDeLaOrden : Nat) (demandaPropuesta : Option Nat)
     (hoy : Nat) : Bool :=
-  match demandaPropuesta with
-  | some d => !enTermino cal 15 diaDeLaOrden d && !enTermino cal 15 diaDeLaOrden hoy
-  | none => !enTermino cal 15 diaDeLaOrden hoy
+  decide (diaDeLaOrden < hoy) && !enTermino cal 15 diaDeLaOrden hoy &&
+    match demandaPropuesta with
+    | some d => decide (diaDeLaOrden < d) && !enTermino cal 15 diaDeLaOrden d
+    | none => true
+
+/-- Con la deuda exigible el día 7, el día 3 nada ha caducado; ni si se demandó el mismo día 7. -/
+example : providenciaCaduca (semanaHabil []) 7 none 3 = false ∧
+    providenciaCaduca (semanaHabil []) 7 (some 7) 60 = false := by decide
 
 /-- Art. 133: el término corre "de ordenadas o de que se hizo exigible la obligación". Si la
 obligación se hace exigible después de la orden, corre desde la exigibilidad (I-613). -/
@@ -164,7 +170,9 @@ def apremioQueCorresponde (admisible : Bool) : ConductaDelAlimentante → Apremi
   | .incumpleElCompromiso => if admisible then .parcial else .ninguno
   | _ => if admisible then .total else .ninguno
 
-/-- Contra un garante nunca hay apremio personal, haga lo que haga. -/
+/-- Contra un obligado subsidiario o garante de la pensión no hay apremio personal (Art. 137). Es
+distinto quien garantiza para que cese el apremio del deudor. Art. 138: "podrá ser sometido a los
+mismos apremios que la o el deudor principal". El modelo no lo trata como garante del Art. 137. -/
 theorem garante_sin_apremio (d : Bool) (c : ConductaDelAlimentante) :
     apremioQueCorresponde (apremioPersonalAdmisible true d) c = .ninguno := by
   cases c <;> rfl
@@ -174,10 +182,12 @@ theorem garante_sin_apremio (d : Bool) (c : ConductaDelAlimentante) :
 /-- Art. 139: la orden de apremio personal cesa cuando "Transcurra el término de treinta días desde
 la fecha en que se emitió la providencia y no se haya hecho efectiva, dejando a salvo que la o el
 juzgador emita nuevamente la orden." También cesa si se conduce a la persona ante el juez o se
-cumple la obligación. -/
+cumple la obligación. La orden vale desde el mismo día en que se emite. -/
 def ordenDeApremioVigente (cal : Calendario) (emision hoy : Nat)
     (conducidaAnteElJuez obligacionCumplida : Bool) : Bool :=
-  !conducidaAnteElJuez && !obligacionCumplida && enTermino cal 30 emision hoy
+  !conducidaAnteElJuez && !obligacionCumplida && (hoy == emision || enTermino cal 30 emision hoy)
+
+example : ordenDeApremioVigente (semanaHabil []) 0 0 false false = true := by decide
 
 /-- Art. 138: la prohibición de salida y el apremio personal "podrán cesar si la o el obligado
 rinde garantía real o personal estimada suficiente por la o el juzgador." "Los demás apremios e

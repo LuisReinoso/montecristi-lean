@@ -43,7 +43,8 @@ def duracionMaximaAprendizajeMeses (adolescente artesanal : Bool) : Nat :=
   let art168 := if artesanal then 24 else 6
   if adolescente then art168 else min 12 art168
 
-/-- El contrato dura a lo sumo lo que permite la ley. -/
+/-- El contrato dura a lo sumo lo que permite la ley. El mes empezado cuenta como mes
+entero: seis meses y un día son siete. -/
 def duracionValida (adolescente artesanal : Bool) (meses : Nat) : Bool :=
   decide (meses ≤ duracionMaximaAprendizajeMeses adolescente artesanal)
 
@@ -74,7 +75,8 @@ example : remuneracionMinimaAprendiz (usd 482) = 38560 := by decide
 
 /-- Art. 168: "Si al vencimiento del plazo de seis meses o dos años, según el
 caso, se mantuviere la relación laboral, se convertirá en contrato por tiempo
-indefinido." -/
+indefinido." El mes empezado cuenta como mes entero: seis meses y un día son
+siete. -/
 def contratoPasaAIndefinido (mesesDeRelacion limiteMeses : Nat) : Bool :=
   decide (limiteMeses < mesesDeRelacion)
 

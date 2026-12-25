@@ -43,7 +43,7 @@ def presentacionAlRegistroCompleta (copias : Nat) (designacion nombramientos : B
 
 /-- Art. 205: "Los promotores están obligados a convocar una junta general en el plazo
 máximo de seis meses contados a partir de la fecha del otorgamiento de la escritura de
-promoción". -/
+promoción". El mes empezado cuenta como mes entero (I-1227). -/
 def juntaConstitutivaConvocadaATiempo (mesesDesdeLaPromocion : Nat) : Bool :=
   decide (mesesDesdeLaPromocion ≤ 6)
 
@@ -168,7 +168,7 @@ def responsabilidadPorAvaluoPrescrita (aniosDesdeElAporte : Nat) : Bool :=
 
 /-- Art. 163: "El plazo para pagar el capital insoluto, que deberá integrarse en un plazo no
 mayor a veinticuatro meses, se contará a partir de la inscripción del documento de
-constitución en el Registro Mercantil." -/
+constitución en el Registro Mercantil." El mes empezado cuenta como mes entero (I-1227). -/
 def saldoDeAnonimaATiempo (mesesDesdeLaInscripcion : Nat) : Bool :=
   decide (mesesDesdeLaInscripcion ≤ 24)
 

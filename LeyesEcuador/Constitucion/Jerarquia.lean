@@ -117,7 +117,13 @@ def constitucion : Norma :=
 Devuelve `none` cuando estos dos artículos no deciden el conflicto: normas del
 mismo rango, o dos tratados de derechos humanos. Esos casos se resuelven con
 otros criterios (norma posterior, norma especial, competencia) que todavía no
-están formalizados. -/
+están formalizados.
+
+Art. 425, inciso tercero: "La jerarquía normativa considerará, en lo que
+corresponda, el principio de competencia, en especial la titularidad de las
+competencias exclusivas de los gobiernos autónomos descentralizados." El modelo
+no aplica este inciso: entre rangos distintos supone que no está en juego una
+competencia exclusiva de un gobierno autónomo (I-264). -/
 def prevaleciente (a b : Norma) : Option Norma :=
   match a.ddhhMasFavorable, b.ddhhMasFavorable with
   | true, false => some a
@@ -139,7 +145,8 @@ theorem prevaleciente_comm (a b : Norma) :
   exact absurd h2 (Rango.superior_asimetrico h1)
 
 /-- Entre normas de rango distinto, y sin tratados de derechos humanos de por
-medio, el conflicto siempre tiene solución. -/
+medio, el conflicto siempre tiene solución. Supone que no está en juego una
+competencia exclusiva de un gobierno autónomo (I-264). -/
 theorem prevaleciente_existe (a b : Norma) (h : a.rango ≠ b.rango)
     (ha : a.ddhhMasFavorable = false) (hb : b.ddhhMasFavorable = false) :
     ∃ n, prevaleciente a b = some n := by
@@ -188,19 +195,21 @@ en tres casos: "Tratados internacionales, previamente a su ratificación por par
 de la Asamblea Nacional", las consultas populares y las objeciones de
 inconstitucionalidad del Presidente. -/
 structure CasosDictamen where
-  tratado : Bool
+  tratadoQueApruebaLaAsamblea : Bool
   convocatoriaConsulta : Bool
   objecionPresidencial : Bool
   deriving Repr
 
 def requiereDictamenCC (c : CasosDictamen) : Bool :=
-  c.tratado || c.convocatoriaConsulta || c.objecionPresidencial
+  c.tratadoQueApruebaLaAsamblea || c.convocatoriaConsulta || c.objecionPresidencial
 
-/-- Un tratado que el Art. 419 no somete a la Asamblea igual pasa por la Corte:
-el Art. 438 pide dictamen de todo tratado antes de su ratificación. -/
-example : requiereAprobacionAsamblea
-    ⟨false, false, false, false, false, false, false, false⟩ = false ∧
-      requiereDictamenCC ⟨true, false, false⟩ = true := by decide
+/-- Un tratado que el Art. 419 no somete a la Asamblea no necesita el dictamen previo
+del Art. 438, numeral 1. La LOGJCC (Arts. 109 y 110) permite demandarlo dentro de los
+seis meses siguientes a su suscripción. -/
+example :
+    let c : CasosTratado := ⟨false, false, false, false, false, false, false, false⟩
+    requiereAprobacionAsamblea c = false ∧
+      requiereDictamenCC ⟨requiereAprobacionAsamblea c, false, false⟩ = false := by decide
 
 example : requiereAprobacionAsamblea
     ⟨false, false, false, false, false, true, false, false⟩ = true := by decide

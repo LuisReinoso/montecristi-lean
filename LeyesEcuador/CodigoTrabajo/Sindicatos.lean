@@ -37,10 +37,13 @@ def puedeAfiliarseAlSindicato (edad : Nat) : Bool := 14 < edad
 /-- Quien puede afiliarse puede además celebrar contratos de trabajo por sí
 mismo (Art. 35): el texto no deja afiliado a quien no podría ser trabajador. -/
 theorem afiliable_es_habil_para_contratar (edad : Nat) (capacidadCivil : Bool)
-    (h : puedeAfiliarseAlSindicato edad = true) :
+    (h : puedeAfiliarseAlSindicato edad = true)
+    (h18 : edad < 18 ∨ capacidadCivil = true) :
     habilParaContratar edad capacidadCivil = true := by
   simp only [puedeAfiliarseAlSindicato, decide_eq_true_eq] at h
-  exact quince_anios_habil edad capacidadCivil (by omega)
+  rcases h18 with h18 | h18
+  · exact quince_anios_habil edad capacidadCivil (by omega) h18
+  · simp [habilParaContratar, h18]
 
 /-! ## Art. 443: fundadores -/
 
@@ -136,7 +139,8 @@ los estatutos."
 Último día de protección, contado desde el día de la notificación: el de la
 integración de la primera directiva, con tope de treinta días; si el
 Ministerio no registró dentro de los treinta días, cinco días después de la
-aprobación de los estatutos (I-204). -/
+aprobación de los estatutos (I-204). Con `none`, los estatutos todavía no se
+aprueban y el resultado es provisional: vale solo dentro de los treinta días. -/
 def ultimoDiaDeProteccion (notificacion primeraDirectiva : Nat)
     (aprobacionDeEstatutos : Option Nat) : Nat :=
   match aprobacionDeEstatutos with
@@ -146,10 +150,16 @@ def ultimoDiaDeProteccion (notificacion primeraDirectiva : Nat)
   | none => min primeraDirectiva (notificacion + 30)
 
 /-- Está protegido el trabajador el día `dia` si ya se notificó al inspector y
-no pasó el último día de protección. -/
+no pasó el último día de protección. Pasados los treinta días sin registro, la
+protección sigue mientras la aprobación esté pendiente. -/
 def protegidoContraElDespido (notificacion primeraDirectiva : Nat)
     (aprobacionDeEstatutos : Option Nat) (dia : Nat) : Bool :=
-  notificacion ≤ dia && dia ≤ ultimoDiaDeProteccion notificacion primeraDirectiva aprobacionDeEstatutos
+  decide (notificacion ≤ dia) &&
+    (decide (dia ≤ ultimoDiaDeProteccion notificacion primeraDirectiva aprobacionDeEstatutos)
+      || (aprobacionDeEstatutos.isNone && decide (notificacion + 30 < dia)))
+
+/-- El día 40, sin registro todavía, el trabajador sigue protegido. -/
+example : protegidoContraElDespido 0 100 none 40 = true := by decide
 
 /-- Si el Ministerio registra los estatutos dentro de los treinta días, la
 protección nunca pasa de treinta días desde la notificación. -/

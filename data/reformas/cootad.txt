@@ -1,0 +1,663 @@
+# Ley Orgánica Reformatoria al COOTAD
+# R.O.-3S. 425, 9-XII-2026, publicada en el Registro Oficial como imagen.
+# Transcripción de los artículos que el proyecto cita: lectura con OCR (Tesseract, 300 ppp)
+# revisada a mano contra las páginas. Las páginas son las del PDF. El texto es del Registro
+# Oficial. Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 22 | sustituye | R.O.-3S. 425, art. 1, pp. 8 a 10
+Requisitos. - La creación de un cantón estará sujeta al cumplimiento de los siguientes requisitos:
+a) Una población residente en el territorio del futuro cantón de al menos cincuenta mil (50.000)
+habitantes, de los cuales, al menos doce mil (12.000) deberán estar domiciliados en la futura
+cabecera cantonal;
+b) Delimitación física del territorio cantonal de manera detallada, que incluya la descripción de
+los accidentes geográficos existentes;
+c) La existencia de un centro urbano que sirva de cabecera cantonal y que la parroquia o parroquias
+rurales que promueven el proceso tengan al menos diez (10) años de creación;
+d) Informes técnicos favorables del gobierno provincial respectivo y del organismo nacional de
+planificación sobre la viabilidad de la creación del cantón;
+e) Informe técnico del organismo nacional responsable de los límites internos sobre la delimitación
+territorial y factibilidad física, e informe previo no vinculante de los gobiernos autónomos
+descentralizados municipales involucrados; y,
+f) La decisión favorable de la ciudadanía que va a conformar el nuevo cantón, expresada a través de
+consulta popular convocada por el organismo electoral nacional, de conformidad con la Constitución
+de la República y la ley.
+Se exceptúa del requisito de población previsto en la letra a) a los territorios ubicados en la
+franja fronteriza y en las provincias amazónicas, cuya población domiciliada no podrá ser inferior a
+diez mil (10.000) habitantes.
+Se exceptúan también del requisito poblacional de la letra a) a aquellas parroquias rurales que
+acrediten, de manera concurrente:
+a) Una población residente mínima de veinte mil (20.000) habitantes, certificada por el Instituto
+Nacional de Estadística y Censos (INEC) sobre la base del último censo de población;
+b) Al menos doscientos (200) años de parroquialización y existencia documentada como unidad
+territorial con anterioridad al 13 de mayo de 1830, validada por el Archivo Nacional o las entidades
+públicas patrimoniales competentes; y,
+c) Continuidad histórica y cultural vinculada a un pueblo o cultura ancestral, sustentada en
+informes técnicos emitidos o validados por el Instituto Nacional de Patrimonio Cultural y el Consejo
+Nacional para la Igualdad de Pueblos y Nacionalidades.
+Las parroquias rurales que se encuentren comprendidas en esta condición especial podrán promover su
+proceso de cantonización sin necesidad de cumplir con el requisito mínimo de cincuenta mil (50.000)
+habitantes, siempre que acrediten el cumplimiento de los requisitos establecidos en las letras b),
+c), d), e) y f) de este artículo, incluida la realización de la consulta popular y la expedición de
+la correspondiente ley de creación del cantón, por iniciativa del Presidente de la República.
+Para determinar el requisito de población en el cantón se considerará el último censo de población.
+
+== 26 | sustituye | R.O.-3S. 425, art. 2, pp. 10 y 11
+Requisitos. - La creación de una parroquia rural estará sujeta al cumplimiento estricto de los
+siguientes requisitos:
+a) Población residente no menor a diez mil (10.000) habitantes, de los cuales por lo menos dos mil
+(2.000) deberán estar domiciliados en la cabecera de la nueva parroquia;
+b) Delimitación física del territorio parroquial rural de manera detallada, que incluya la
+descripción de los accidentes geográficos existentes, y que no implique conflicto con parroquias
+existentes;
+c) Cuando la iniciativa sea de la ciudadanía de la parroquia rural, la solicitud deberá estar
+firmada por al menos el diez por ciento (10%) de los ciudadanos de la futura parroquia, mayores de
+dieciocho (18) años;
+d) Informe técnico del gobierno cantonal o distrital correspondiente;
+e) Informe técnico favorable emitido por el organismo responsable de los límites internos, sobre los
+límites y requisitos de extensión de la nueva circunscripción; y,
+f) Informe técnico favorable del organismo responsable de estadísticas y censos, sobre el requisito
+poblacional.
+En cantones amazónicos y en cantones ubicados en la franja fronteriza, por razones de interés
+nacional como la creación de fronteras vivas, necesidades del desarrollo territorial y densidad
+poblacional debidamente justificadas, el requisito de población para la creación de parroquias
+rurales será de dos mil (2.000) habitantes en el territorio de la futura parroquia rural.
+En los cantones conformados mayoritariamente por población indígena, afroecuatoriana y/o montubia,
+se podrán crear parroquias rurales con un mínimo de cinco mil (5.000) habitantes.
+Para las parroquias que tienen límites con otro país se requerirá, además, el informe técnico del
+ministerio encargado de la defensa nacional y/o de las relaciones exteriores.
+Para la creación de parroquias rurales que se encuentren ubicadas en zonas no delimitadas y cuya
+pertenencia territorial se hubiera resuelto mediante consulta popular, el requisito de población
+residente será de al menos cinco mil (5.000) habitantes, como un régimen específico para atender
+dicha realidad jurídica excepcional.
+
+== 33 | reforma | R.O.-3S. 425, art. 4, p. 14
+- quita: Los integrantes del consejo regional serán elegidos | circunscripción territorial regional
+Los integrantes del consejo regional serán elegidos por votación popular para un período de cuatro
+años, de acuerdo con los requisitos previstos en la ley que regule el sistema electoral. En la
+elección de los consejeros o consejeras regionales se observará la proporcionalidad de la población
+urbana y rural, y la paridad y alternabilidad entre mujeres y hombres prevista en la Constitución de
+la República del Ecuador, así como la representación de las provincias que conforman la respectiva
+circunscripción territorial regional.
+
+== 39.1 | agrega | R.O.-3S. 425, art. 5, p. 14
+Límite de la ausencia temporal del gobernador regional. - La ausencia temporal del gobernador
+regional no podrá exceder de noventa (90) días continuos. Transcurrido dicho plazo, la ausencia
+temporal se convierte en ausencia definitiva por ministerio de la ley, sin necesidad de declaratoria
+o resolución previa del consejo regional. Configurada la ausencia definitiva, operarán, de forma
+inmediata, las reglas de subrogación, reemplazo o sucesión previstas en este Código.
+Para efectos de lo previsto en este artículo, la realización de actuaciones mediante medios
+telemáticos, electrónicos o mecanismos de comunicación a distancia no interrumpirá el cómputo del
+plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca a medidas de
+protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
+continuo de las atribuciones inherentes al cargo.
+
+== 42 | reforma | R.O.-3S. 425, art. 7, p. 15
+- quita: Planificar, construir y mantener el sistema vial | no incluya las zonas urbanas;
+b) Planificar, construir y mantener el sistema vial de ámbito provincial que no incluya las zonas
+urbanas, en concordancia con la categorización de la Red Vial Provincial establecida en la Ley
+Orgánica del Sistema Nacional de Infraestructura Vial del Transporte Terrestre.
+La delimitación y el ejercicio de esta competencia observarán, en todos los casos, la distribución
+de competencias establecida en la Constitución de la República del Ecuador, la ley que regule el
+sistema nacional de infraestructura vial, la ley que regule el transporte terrestre, tránsito y
+seguridad vial, y las resoluciones emitidas por el organismo rector de la regulación, planificación,
+coordinación, gestión y control de la asignación y transferencia de las competencias.
+
+== 50 | reforma | R.O.-3S. 425, art. 8 y 9, pp. 15 y 16
+- quita: Coordinar un plan de seguridad ciudadana acorde | la ciudadanía y la Policía Nacional;
+sin perjuicio de las atribuciones y de la asignación presupuestaria correspondientes a la
+viceprefecta o viceprefecto;
+n) Dirigir, en el ámbito de las competencias constitucionales y legales del gobierno autónomo
+descentralizado provincial, la formulación, implementación y actualización del Plan Provincial de
+Seguridad y Convivencia Ciudadana; representar al gobierno autónomo descentralizado provincial en el
+Consejo de Seguridad Provincial, de conformidad con la normativa expedida por el ente rector de la
+seguridad ciudadana, protección interna y orden público; disponer el seguimiento y la evaluación de
+las acciones y compromisos que correspondan al gobierno autónomo descentralizado provincial; y
+presentar anualmente al consejo provincial un informe sobre el cumplimiento de las acciones que le
+correspondan en el marco del referido Plan.
+
+== 52 | sustituye | R.O.-3S. 425, art. 10, pp. 16 y 17
+Atribuciones de la viceprefecta o viceprefecto. - Son atribuciones de la viceprefecta o
+viceprefecto:
+1. Subrogar a la prefecta o prefecto en caso de ausencia temporal mayor a tres días y reemplazarlo
+en caso de ausencia definitiva, de conformidad con este Código;
+2. Integrar el consejo provincial con derecho a voz y voto;
+3. Cumplir las funciones, representaciones y áreas de gestión delegadas expresamente por la prefecta
+o prefecto, en el marco de las competencias provinciales y en armonía con el plan de trabajo
+presentado e inscrito por el binomio provincial ante la autoridad electoral;
+4. Las atribuciones propias de las y los consejeros provinciales previstas en este Código;
+5. Las viceprefectas o viceprefectos no podrán pronunciarse en su calidad de consejeros o consejeras
+sobre la legalidad de los actos o contratos que hayan ejecutado en ejercicio de sus funciones
+delegadas como ejecutivos. Las resoluciones que el órgano legislativo adopte contraviniendo esta
+disposición serán nulas; y,
+6. Las demás atribuciones que prevean la Constitución de la República del Ecuador y la ley.
+
+== 52.1 | agrega | R.O.-3S. 425, art. 11, p. 17
+Límite de la ausencia temporal del prefecto. - La ausencia temporal del prefecto no podrá exceder de
+noventa (90) días continuos.
+Transcurrido dicho plazo, la ausencia temporal se convierte en ausencia definitiva por ministerio de
+la ley, sin necesidad de declaratoria o resolución previa del consejo provincial. Configurada la
+ausencia definitiva, operarán, de forma inmediata, las reglas de subrogación, reemplazo o sucesión
+previstas en este Código.
+Para efectos de lo previsto en este artículo, la realización de actuaciones mediante medios
+telemáticos, electrónicos o mecanismos de comunicación a distancia no interrumpirá el cómputo del
+plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca a medidas de
+protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
+continuo de las atribuciones inherentes al cargo.
+
+== 55 | reforma | R.O.-3S. 425, art. 14, pp. 18 y 19
+ñ) Contribuir, en el ámbito de sus competencias constitucionales y legales, al despliegue de
+infraestructura de telecomunicaciones, mediante mecanismos de coordinación y cooperación con el ente
+rector y el ente de regulación y control de las telecomunicaciones, de conformidad con la política
+pública y la normativa técnica nacional aplicable, sin perjuicio de las competencias exclusivas en
+materia de ordenamiento territorial, uso y gestión del suelo y administración del espacio público;
+
+== 57 | reforma | R.O.-3S. 425, art. 16, pp. 20 y 21
+- quita: El ejercicio de la facultad normativa en las materias | ordenanzas cantonales, acuerdos y resoluciones;
+- quita: Fiscalizar la gestión del alcalde | de acuerdo al presente Código;
+a) Ejercer la facultad normativa en las materias de competencia del gobierno autónomo
+descentralizado municipal, mediante la expedición de ordenanzas cantonales, acuerdos y resoluciones,
+con conocimiento de las iniciativas presentadas por sus integrantes, individualmente o a través de
+los grupos políticos representados en el concejo municipal, así como de aquellas presentadas por la
+ciudadanía, de conformidad con los requisitos y procedimientos establecidos en la Constitución de la
+República, la ley y la normativa cantonal correspondiente;
+d) Expedir acuerdos o resoluciones, en el ámbito de competencia del gobierno autónomo
+descentralizado municipal, para regular temas institucionales específicos o reconocer derechos
+particulares;
+m) Fiscalizar la gestión del alcalde o alcaldesa, de la administración municipal, de las empresas
+públicas municipales y de las demás entidades adscritas o vinculadas al gobierno autónomo
+descentralizado municipal, de conformidad con la Constitución de la República, este Código y sus
+respectivos regímenes jurídicos.
+Para el efecto, podrá requerir la documentación e información pertinente, así como disponer la
+comparecencia de las autoridades y funcionarios responsables ante el concejo municipal, en los
+términos previstos en la ley y la normativa cantonal, con observancia de las garantías del debido
+proceso. El ejercicio de esta atribución de fiscalización política será independiente y se
+distinguirá de las competencias de control gubernamental atribuidas a la Contraloría General del
+Estado, conforme al ordenamiento jurídico vigente;
+En materias relacionadas con sectores estratégicos, cuya administración, regulación, control y
+gestión corresponden de manera exclusiva al Estado central de conformidad con la Constitución de la
+República y la ley, las actuaciones del concejo municipal se ejercerán en estricta observancia y
+coordinación con las políticas públicas, regulación y normativa sectorial nacional, sin atribuirse
+potestades reservadas al Gobierno Central ni interferir en su ejercicio.
+
+== 58 | sustituye | R.O.-3S. 425, art. 17, pp. 21 y 22
+Atribuciones y deberes de las concejalas y los concejales municipales. - Las concejalas y los
+concejales municipales serán responsables ante la ciudadanía y las autoridades competentes por sus
+acciones u omisiones en el cumplimiento de sus atribuciones, estarán obligados a rendir cuentas a
+sus mandantes y gozarán de fuero de corte provincial. Tienen las siguientes atribuciones y deberes:
+a) Intervenir con voz y voto en las sesiones y deliberaciones del concejo municipal y de las
+comisiones que integren;
+b) Presentar proyectos de ordenanzas y resoluciones en el ámbito de las competencias del gobierno
+autónomo descentralizado municipal;
+c) Participar en el Consejo Cantonal de Planificación y presentar propuestas, planes, programas y
+proyectos de interés cantonal para su consideración en los instrumentos de planificación y en la
+elaboración de la proforma presupuestaria, de conformidad con la normativa aplicable;
+d) Ejercer la fiscalización de la gestión del alcalde o alcaldesa, de la administración municipal,
+de las empresas públicas municipales y de las demás entidades adscritas o vinculadas al gobierno
+autónomo descentralizado municipal, de conformidad con sus respectivos regímenes jurídicos. Para el
+efecto, podrán solicitar y acceder oportunamente a la información, expedientes y documentos
+institucionales necesarios para el ejercicio de esta atribución, con observancia de las garantías
+del debido proceso y sin perjuicio de las competencias de control externo de la Contraloría General
+del Estado;
+e) Cumplir una jornada de trabajo de cuarenta (40) horas semanales, de conformidad con la ley, que
+incluya un horario permanente de atención ciudadana en despacho, y asistir puntualmente a las
+sesiones del concejo municipal y de las comisiones que integren; y,
+f) Las demás que establezcan la ley y las ordenanzas municipales.
+
+== 60 | reforma | R.O.-3S. 425, art. 18, pp. 22 a 24
+- quita: Elaborar el plan operativo anual y la correspondiente | concejo municipal para su aprobación;
+- quita: Coordinar con la Policía Nacional, la comunidad | seguridad y convivencia ciudadana;
+- quita: Dirigir y supervisar las actividades de la municipalidad | funcionamiento de los distintos departamentos;
+- quita: Presentar al concejo y a la ciudadanía en general | planes y programas aprobados por el concejo;
+g) Elaborar el plan operativo anual y la correspondiente proforma presupuestaria institucional,
+conforme al plan cantonal de desarrollo y de ordenamiento territorial, observando los procedimientos
+participativos señalados en este Código. Para el efecto, dispondrá la evaluación técnica y
+presupuestaria de las propuestas presentadas por las concejalas y los concejales municipales, así
+como de las iniciativas ciudadanas que correspondan, y emitirá una respuesta motivada sobre su
+viabilidad. La proforma presupuestaria institucional será sometida a consideración del concejo
+municipal para su aprobación;
+q) Dirigir la formulación, implementación, actualización y evaluación del Plan Cantonal de Seguridad
+y Convivencia Ciudadana, así como la ejecución de las políticas, programas y acciones de prevención
+de la violencia y reducción de factores de riesgo, en el ámbito de las competencias del gobierno
+autónomo descentralizado municipal; presidir el Consejo de Seguridad Ciudadana Municipal y
+coordinar, en el ámbito de sus competencias, con la Policía Nacional, el ente rector de la seguridad
+ciudadana, protección interna y orden público, las instituciones desconcentradas del Gobierno
+Central, los gobiernos autónomos descentralizados parroquiales rurales, la comunidad y demás actores
+relacionados con la materia, sin perjuicio de las competencias exclusivas del Estado central en
+materia de protección interna y orden público; y disponer el seguimiento de las acciones y
+compromisos municipales, cuyos resultados se incorporarán a los mecanismos de rendición de cuentas
+previstos en este Código;
+w) Dirigir, supervisar y evaluar la gestión administrativa municipal, la ejecución de las obras
+públicas y la prestación de los servicios municipales, así como disponer las medidas correctivas
+necesarias para garantizar el cumplimiento de los planes, programas y presupuestos aprobados, de
+conformidad con la Constitución de la República del Ecuador y la ley;
+y) Presentar anualmente al concejo municipal y a la ciudadanía un informe escrito de rendición de
+cuentas sobre la gestión administrativa, presupuestaria y financiera, la ejecución de obras públicas
+y la prestación de servicios municipales, que detalle los recursos utilizados, el cumplimiento de
+las metas e indicadores establecidos en los planes y programas aprobados, así como las medidas
+adoptadas respecto de las observaciones formuladas en ejercicio de las atribuciones de
+fiscalización, de conformidad con la Constitución de la República del Ecuador y la ley.
+
+== 62.1 | agrega | R.O.-3S. 425, art. 19, p. 24
+Límite de la ausencia temporal del alcalde. - La ausencia temporal del alcalde no podrá exceder de
+noventa (90) días continuos. Transcurrido dicho plazo, la ausencia temporal se convierte en ausencia
+definitiva por ministerio de la ley, sin necesidad de declaratoria o resolución previa del concejo
+municipal.
+Configurada la ausencia definitiva, operarán, de forma inmediata, las reglas de subrogación,
+reemplazo o sucesión previstas en este Código.
+Para efectos de lo previsto en este artículo, la realización de actuaciones mediante medios
+telemáticos, electrónicos o mecanismos de comunicación a distancia no interrumpirá el cómputo del
+plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca a medidas de
+protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
+continuo de las atribuciones inherentes al cargo.
+
+== 70 | reforma | R.O.-3S. 425, art. 22, p. 28
+- quita: Coordinar un plan de seguridad ciudadana, acorde | la ciudadanía y la Policía Nacional;
+n) Dirigir la formulación, implementación, actualización y supervisión de las acciones parroquiales
+de prevención de la violencia, reducción de factores de riesgo y fortalecimiento de la seguridad y
+convivencia ciudadana, en el ámbito de las competencias del gobierno autónomo descentralizado
+parroquial rural; presidir y coordinar el funcionamiento del Comité de Seguridad Ciudadana
+Parroquial, de conformidad con la normativa emitida por el ente rector de la seguridad ciudadana,
+protección interna y orden público; articular las necesidades y acciones preventivas del territorio
+parroquial con el Plan Cantonal de Seguridad y Convivencia Ciudadana; disponer el seguimiento de los
+compromisos y acciones que correspondan al gobierno parroquial rural; y presentar anualmente el
+informe de cumplimiento correspondiente, sin perjuicio de la competencia exclusiva del Estado
+central en materia de protección interna y orden público;
+
+== 71.1 | agrega | R.O.-3S. 425, art. 23, pp. 28 y 29
+Límite de la ausencia temporal del presidente de la junta parroquial rural. - La ausencia temporal
+del presidente de la junta parroquial rural no podrá exceder de noventa (90) días continuos.
+Transcurrido dicho plazo, la ausencia temporal se convierte en ausencia definitiva por ministerio de
+la ley, sin necesidad de declaratoria o resolución previa de la junta parroquial rural.
+Configurada la ausencia definitiva, operarán, de forma inmediata, las reglas de reemplazo,
+subrogación o sucesión previstas en este Código.
+Para efectos de lo previsto en este artículo, la realización de actuaciones mediante medios
+telemáticos, electrónicos o mecanismos de comunicación a distancia no interrumpirá el cómputo del
+plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca a medidas de
+protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
+continuo de las atribuciones inherentes al cargo.
+
+== 87 | reforma | R.O.-3S. 425, art. 25, pp. 29 y 30
+- quita: Ejercer la facultad normativa en las materias | expedición de ordenanzas metropolitanas, acuerdos y resoluciones;
+- quita: Fiscalizar la gestión del alcalde | de acuerdo con lo previsto en este Código;
+a) Ejercer la facultad normativa en las materias de competencia del gobierno autónomo
+descentralizado metropolitano, mediante la expedición de ordenanzas, acuerdos y resoluciones, con
+conocimiento de las iniciativas presentadas por sus integrantes, individualmente o a través de los
+grupos políticos representados en el concejo metropolitano, así como de aquellas presentadas por la
+ciudadanía, de conformidad con los requisitos y procedimientos establecidos en la Constitución de la
+República, la ley y la normativa metropolitana correspondiente;
+l) Fiscalizar la gestión del alcalde o alcaldesa metropolitana, de la administración metropolitana,
+de las empresas públicas metropolitanas y de las demás entidades adscritas o vinculadas al gobierno
+autónomo descentralizado metropolitano, de conformidad con la Constitución de la República, este
+Código y sus respectivos regímenes jurídicos. Para el efecto, podrá requerir la documentación e
+información pertinente, así como disponer la comparecencia de las autoridades y funcionarios
+responsables ante el concejo metropolitano, en los términos previstos en la ley y la normativa
+metropolitana, con observancia de las garantías del debido proceso. El ejercicio de esta atribución
+de fiscalización política será independiente y se distinguirá de las competencias de control
+gubernamental atribuidas a la Contraloría General del Estado.
+
+== 88 | sustituye | R.O.-3S. 425, art. 26, pp. 30 y 31
+Atribuciones y deberes de las concejalas y los concejales metropolitanos. - Las concejalas y los
+concejales metropolitanos serán responsables ante la ciudadanía y las autoridades competentes por
+sus acciones u omisiones en el cumplimiento de sus atribuciones, estarán obligados a rendir cuentas
+a sus mandantes y gozarán de fuero de corte provincial. Tienen las siguientes atribuciones y
+deberes:
+a) Intervenir con voz y voto en las sesiones y deliberaciones del concejo metropolitano y de las
+comisiones que integren;
+b) Presentar proyectos de ordenanzas metropolitanas y resoluciones en el ámbito de las competencias
+del gobierno autónomo descentralizado metropolitano;
+c) Participar en el Consejo Metropolitano de Planificación y presentar propuestas, planes, programas
+y proyectos de interés metropolitano para su consideración en los instrumentos de planificación y en
+la elaboración de la proforma presupuestaria, de conformidad con la normativa aplicable;
+d) Ejercer la fiscalización de la gestión del alcalde o alcaldesa metropolitana, de la
+administración metropolitana, de las empresas públicas metropolitanas y de las demás entidades
+adscritas o vinculadas al gobierno autónomo descentralizado metropolitano, de conformidad con sus
+respectivos regímenes jurídicos. Para el efecto, podrán solicitar y acceder oportunamente a la
+información, expedientes y documentos institucionales necesarios para el ejercicio de esta
+atribución, con observancia de las garantías del debido proceso y sin perjuicio de las competencias
+de control externo de la Contraloría General del Estado;
+e) Cumplir una jornada de trabajo de cuarenta (40) horas semanales, de conformidad con la ley, que
+incluya un horario permanente de atención ciudadana en despacho, y asistir puntualmente a las
+sesiones del concejo metropolitano y de las comisiones que integren; y,
+f) Las demás que establezcan la ley, las ordenanzas metropolitanas y demás normativa aplicable.
+
+== 90 | reforma | R.O.-3S. 425, art. 27, pp. 32 y 33
+- quita: Elaborar el plan operativo anual y la correspondiente | concejo metropolitano para su aprobación;
+- quita: Coordinar con la Policía Nacional, la comunidad | seguridad y convivencia ciudadana;
+- quita: Presentar ante el concejo, y a la ciudadanía en general | aprobados por el concejo metropolitano;
+- quita: Las demás atribuciones que prevean la ley | y el estatuto de autonomía.
+h) Elaborar el plan operativo anual y la correspondiente proforma presupuestaria institucional,
+conforme al plan metropolitano de desarrollo y de ordenamiento territorial, observando los
+procedimientos participativos señalados en este Código.
+Para el efecto, dispondrá la evaluación técnica y presupuestaria de las propuestas presentadas por
+las concejalas y los concejales metropolitanos, así como de las iniciativas ciudadanas que
+correspondan, y emitirá una respuesta motivada sobre su viabilidad. La proforma presupuestaria
+institucional será sometida a consideración del concejo metropolitano para su aprobación;
+u) Dirigir la formulación, implementación, actualización y evaluación del Plan Metropolitano de
+Seguridad y Convivencia Ciudadana, en concordancia con el Plan Nacional de Seguridad Ciudadana y la
+política nacional vigente, así como la ejecución de las políticas, programas y acciones de
+prevención de la violencia y reducción de factores de riesgo, en el ámbito de las competencias del
+gobierno autónomo descentralizado metropolitano; presidir el Consejo de Seguridad Ciudadana
+Metropolitano y coordinar, en el ámbito de sus competencias, con la Policía Nacional, el ente rector
+de la seguridad ciudadana, protección interna y orden público, las instituciones desconcentradas del
+Gobierno Central, los gobiernos autónomos descentralizados parroquiales rurales, la comunidad y
+demás actores relacionados con la materia, sin perjuicio de las competencias exclusivas del Estado
+central en materia de protección interna y orden público; y disponer el seguimiento de las acciones
+y compromisos metropolitanos, cuyos resultados se incorporarán a los mecanismos de rendición de
+cuentas previstos en este Código;
+v) Presentar anualmente al concejo metropolitano y a la ciudadanía un informe escrito de rendición
+de cuentas sobre la gestión administrativa, presupuestaria y financiera, la ejecución de obras
+públicas y la prestación de servicios metropolitanos, que detalle los recursos utilizados, el
+cumplimiento de las metas e indicadores establecidos en los planes y programas aprobados, así como
+las medidas adoptadas respecto de las observaciones formuladas en ejercicio de las atribuciones de
+fiscalización, de conformidad con la Constitución de la República del Ecuador y la ley;
+cc) Dirigir, supervisar y evaluar la gestión administrativa metropolitana, la ejecución de obras
+públicas y la prestación de los servicios metropolitanos, así como disponer las medidas correctivas
+necesarias para garantizar el cumplimiento de los planes, programas y presupuestos aprobados, de
+conformidad con la Constitución de la República del Ecuador y la ley; y,
+dd) Las demás atribuciones que prevean la ley y las ordenanzas metropolitanas.
+
+== 92.1 | agrega | R.O.-3S. 425, art. 28, pp. 33 y 34
+Límite de la ausencia temporal del alcalde metropolitano. -La ausencia temporal del alcalde
+metropolitano no podrá exceder de noventa (90) días continuos. Transcurrido dicho plazo, la ausencia
+temporal se convierte en ausencia definitiva por ministerio de la ley, sin necesidad de declaratoria
+o resolución previa del concejo metropolitano. Configurada la ausencia definitiva, operarán, de
+forma inmediata, las reglas de subrogación, reemplazo o sucesión previstas en este Código.
+Para efectos de lo previsto en este artículo, la realización de actuaciones mediante medios
+telemáticos, electrónicos o mecanismos de comunicación a distancia no interrumpirá el cómputo del
+plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca a medidas de
+protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
+continuo de las atribuciones inherentes al cargo.
+
+== 129 | reforma | R.O.-3S. 425, art. 30, pp. 34 y 35
+Para la delimitación y el ejercicio de la competencia de vialidad provincial prevista en la letra b)
+del artículo 42 de este Código, los gobiernos autónomos descentralizados provinciales considerarán
+la clasificación y delimitación del suelo urbano y rural establecida en los correspondientes planes
+de ordenamiento territorial y planes de uso y gestión del suelo (PUGS) emitidos por los gobiernos
+autónomos descentralizados municipales y metropolitanos, en concordancia con la Ley Orgánica del
+Sistema Nacional de Infraestructura Vial del Transporte Terrestre, la Ley Orgánica de Transporte
+Terrestre, Tránsito y Seguridad Vial y las resoluciones emitidas por el Consejo Nacional de
+Competencias.
+Cuando la continuidad de una vía del sistema provincial requiera la intervención o mantenimiento de
+tramos que pertenezcan al sistema vial urbano, los gobiernos autónomos descentralizados provinciales
+y municipales o metropolitanos establecerán los mecanismos de coordinación o delegación
+interinstitucional correspondientes, sin que ello altere la titularidad de sus respectivas
+competencias constitucionales y legales.
+
+== 198.2 | reforma | R.O.-3S. 425, art. 31, pp. 35 y 36
+Los gobiernos autónomos descentralizados provinciales y municipales también podrán computar, para el
+cumplimiento de la regla de asignación mínima prioritaria, los recursos destinados a la ejecución de
+programas y proyectos de prevención de la violencia, reducción de factores de riesgo y
+fortalecimiento de la seguridad y convivencia ciudadana, siempre que dichos programas y proyectos se
+enmarquen en sus competencias constitucionales y legales, estén contemplados en sus instrumentos de
+planificación y presupuestos institucionales, y cuenten con objetivos, productos e indicadores de
+cumplimiento verificables. Para este efecto, no podrán computar los gastos ordinarios de
+funcionamiento administrativo, las remuneraciones del personal permanente ni las transferencias
+destinadas al financiamiento de gastos corrientes de otras instituciones públicas.
+
+== 219 | reforma | R.O.-3S. 425, art. 32, p. 36
+Los gobiernos autónomos descentralizados destinarán recursos a la seguridad y convivencia ciudadana
+de conformidad con el diagnóstico territorial, el Plan de Seguridad y Convivencia Ciudadana
+aprobado, el plan operativo anual, el presupuesto institucional y las competencias constitucionales
+y legales correspondientes a cada nivel de gobierno. Los gobiernos autónomos descentralizados
+ejecutarán las acciones de cooperación e inversión destinadas a apoyar a la Policía Nacional y demás
+instituciones competentes en materia de seguridad mediante convenios interinstitucionales que
+contemplen mecanismos de seguimiento y evaluación de resultados, en observancia de los principios
+constitucionales de coordinación y complementariedad, sin perjuicio de las competencias propias de
+cada nivel de gobierno.
+
+== 278.1 | agrega | R.O.-3S. 425, art. 34, p. 37
+Fomento de la contratación y empleo local. - Los gobiernos autónomos descentralizados provinciales,
+municipales, metropolitanos y parroquiales rurales garantizarán, en los procesos de contratación
+pública que ejecuten, que al menos el ochenta por ciento (80 %) de los servicios contratados y de la
+mano de obra empleada provenga de la respectiva circunscripción territorial, salvo que exista una
+justificación técnica motivada, de conformidad con lo establecido en el artículo 37 de la Ley
+Orgánica del Sistema Nacional de Contratación Pública.
+La aplicación de este incentivo observará los principios de legalidad, trato justo, concurrencia,
+transparencia e interdicción de la arbitrariedad, así como las disposiciones de la Ley Orgánica del
+Sistema Nacional de Contratación Pública, su Reglamento General y la normativa que expida para el
+efecto el Servicio Nacional de Contratación Pública (SERCOP).
+
+== 278.2 | agrega | R.O.-3S. 425, art. 35, pp. 37 y 38
+Contratación de servicios de consultoría. - Los gobiernos autónomos descentralizados contratarán
+servicios de consultoría únicamente cuando estos respondan a necesidades técnicas, científicas,
+tecnológicas o profesionales especializadas que no puedan ser atendidas adecuadamente con el talento
+humano, los conocimientos, los equipos o los recursos tecnológicos disponibles en la institución.
+Previo al inicio del procedimiento de contratación, en la emisión del informe de necesidad, la
+entidad contratante, además de los requisitos que dispone la Ley Orgánica del Sistema Nacional de
+Contratación Pública y su Reglamento General, deberá justificar técnicamente las razones por las
+cuales no es posible satisfacer la contratación mediante las capacidades institucionales existentes.
+El procedimiento contará con la certificación de la unidad responsable de la administración del
+talento humano, respecto de la indisponibilidad de personal permanente con las competencias
+requeridas, y de las unidades técnicas correspondientes, cuando se trate de equipos o recursos
+tecnológicos.
+No podrán contratarse consultorías para la ejecución de actividades administrativas ordinarias,
+elaboración de informes recurrentes, cumplimiento de funciones permanentes de las dependencias
+institucionales o realización de trabajos que puedan ser ejecutados por servidores o trabajadores de
+la entidad con los recursos disponibles.
+La contratación de consultorías deberá observar los principios de necesidad, eficiencia, economía y
+demás principios establecidos en la normativa aplicable, así como las disposiciones de la
+legislación nacional de contratación pública y las regulaciones emitidas por el Servicio Nacional de
+Contratación Pública.
+
+== 316 | reforma | R.O.-3S. 425, art. 36, pp. 38 y 39
+- quita: Las sesiones de los distintos niveles | setenta y dos horas de anticipación.
+Las sesiones de los órganos legislativos de los gobiernos autónomos descentralizados, en todos sus
+niveles, serán públicas y se transmitirán en vivo a través de las plataformas digitales
+institucionales, garantizando el acceso libre y gratuito de la ciudadanía, excepto cuando se traten
+asuntos que involucren información reservada o confidencial, o datos personales cuya divulgación se
+encuentre restringida por la ley. En estos casos, los órganos legislativos adoptarán las medidas
+necesarias para garantizar la protección de dicha información, de conformidad con la normativa
+aplicable.
+Los gobiernos autónomos descentralizados difundirán públicamente las convocatorias a las sesiones,
+con la anticipación prevista en este Código para cada clase de sesión, a través de sus medios
+digitales institucionales, e indicarán la fecha, hora, lugar de celebración y orden del día, a fin
+de facilitar la asistencia y participación ciudadana.
+Los gobiernos autónomos descentralizados publicarán y mantendrán disponibles las grabaciones de las
+sesiones en sus plataformas digitales institucionales, con observancia de las disposiciones legales
+relativas a la protección de datos personales y al acceso a la información pública. Cuando las
+grabaciones contengan información reservada o confidencial, las entidades deberán adoptar las
+medidas necesarias para impedir su divulgación.
+Estas disposiciones se aplicarán sin perjuicio de los mecanismos de participación ciudadana
+previstos en la Constitución de la República y la ley.
+Los consejos y concejos podrán sesionar fuera de la sede del respectivo gobierno autónomo
+descentralizado, cuando lo consideren necesario, previa convocatoria de su máxima autoridad
+ejecutiva, realizada con al menos setenta y dos horas de anticipación.
+
+== 317 | reforma | R.O.-3S. 425, art. 37, pp. 39 y 40
+- quita: Las juntas parroquiales rurales procederán a posesionar | designado previamente por el ejecutivo de este nivel de gobierno.
+Las juntas parroquiales rurales procederán a posesionar como presidenta o presidente a la o el vocal
+más votado en el proceso electoral respectivo. La vicepresidenta o vicepresidente será elegido de
+entre sus integrantes, mediante el voto favorable de la mayoría absoluta de los miembros de la junta
+parroquial rural, observando obligatoriamente el principio de paridad de género respecto de quien
+ejerza la presidencia. Para esta elección serán elegibles las y los vocales del género distinto al
+de la presidenta o presidente, sin que el orden de votación obtenido en el proceso electoral
+constituya un requisito para su designación. En caso de empate entre las candidaturas, se realizará
+una nueva votación; de persistir el empate, se preferirá a quien haya obtenido una mayor votación en
+el proceso electoral.
+Excepcionalmente, cuando la totalidad de las y los vocales electos de la junta parroquial rural
+pertenezca al mismo género que quien ejerza la presidencia, la vicepresidencia corresponderá a la o
+el vocal que le siga en el orden de votación obtenido en el respectivo proceso electoral. Las y los
+demás vocales serán posesionados conforme al orden de votación obtenido en el proceso electoral.
+La junta parroquial rural también posesionará a la secretaria o secretario y a la tesorera o
+tesorero, o a quien ejerza ambas funciones, según la capacidad financiera y las necesidades
+institucionales, previa designación de la máxima autoridad ejecutiva del gobierno autónomo
+descentralizado parroquial rural.
+
+== 327 | reforma | R.O.-3S. 425, art. 38, pp. 40 y 41
+- quita: En lo posible, cada concejal | dirección de las mismas.
+Cada concejal o concejala municipal o metropolitana, consejero o consejera provincial o regional
+integrará obligatoriamente al menos una comisión permanente, respetando los principios de paridad de
+género, equidad generacional e interculturalidad en su conformación y dirección. Las y los
+integrantes de las comisiones permanentes serán designados para un período de dos (2) años, pudiendo
+ser nuevamente designados, sin perjuicio de las modificaciones justificadas que resuelva el
+respectivo órgano legislativo, de conformidad con su normativa interna.
+Las comisiones permanentes sesionarán de conformidad con la periodicidad y los procedimientos
+establecidos en la normativa del respectivo gobierno autónomo descentralizado, atendiendo a la
+naturaleza de sus funciones y a los asuntos sometidos a su conocimiento. Sus presidentas o
+presidentes deberán convocarlas oportunamente para garantizar la tramitación de los proyectos,
+solicitudes e iniciativas que les sean remitidos, dentro de los plazos establecidos en la normativa
+correspondiente.
+
+== 333 | reforma | R.O.-3S. 425, art. 39, p. 41
+i) Incumplir injustificadamente, por acción u omisión, las obligaciones que le correspondan en el
+ámbito de sus competencias respecto de la gestión de obras públicas paralizadas, suspendidas o
+inconclusas, incluidas aquellas contratadas o iniciadas por administraciones anteriores, cuando
+dicho incumplimiento comprometa gravemente la prestación de servicios públicos o genere un perjuicio
+económico comprobado.
+Esta causal se configurará únicamente cuando se acredite que la autoridad, contando con las
+competencias y condiciones jurídicas, técnicas y presupuestarias necesarias, omitió
+injustificadamente adoptar las medidas que legalmente correspondían para atender la situación de la
+obra y que exista una relación causal directa entre dicha omisión y el perjuicio producido.
+No se configurará esta causal cuando la paralización, suspensión o falta de continuidad de la obra
+responda a circunstancias debidamente justificadas mediante informes técnicos, jurídicos o
+financieros emitidos por las unidades competentes, o a causas no imputables a la autoridad.
+
+== 363 | sustituye | R.O.-3S. 425, art. 40, pp. 42 y 43
+Acceso a servicios públicos electrónicos y administración digital. - Los gobiernos autónomos
+descentralizados, en todos sus niveles, y sus empresas públicas garantizarán a la ciudadanía el
+acceso a servicios públicos electrónicos, mediante portales web institucionales y plataformas
+digitales que permitan presentar peticiones, propuestas y denuncias ciudadanas; iniciar, tramitar y
+concluir procedimientos administrativos; consultar su estado y acceder a las actuaciones y
+documentos que correspondan; recibir notificaciones y resoluciones; obtener certificados y
+comprobantes; y consultar y pagar electrónicamente los impuestos, tasas, contribuciones especiales
+de mejoras, tarifas y demás obligaciones económicas administradas por dichas entidades, cumpliendo
+los requisitos establecidos por la administración competente, de conformidad con la Constitución de
+la República del Ecuador y la ley.
+La implementación y prestación de los servicios públicos electrónicos se desarrollará de forma
+complementaria y sin perjuicio de mantener activos los canales de atención presencial, a fin de
+garantizar el acceso efectivo a los servicios públicos, especialmente para personas adultas mayores,
+personas con discapacidad y habitantes de zonas con limitaciones de conectividad, en observancia de
+los principios de accesibilidad, equidad e igualdad de oportunidades.
+Para el cumplimiento de esta obligación, deberán implementar y mantener operativos, directamente o
+mediante plataformas tecnológicas compartidas o consorciadas, al menos los siguientes servicios:
+a) Una ventanilla electrónica para la recepción de peticiones, propuestas y demás comunicaciones
+dirigidas a la institución, que genere automáticamente una constancia de recepción con fecha, hora y
+número de trámite;
+b) Sistemas electrónicos para la presentación, sustanciación y seguimiento de trámites y
+procedimientos administrativos de su competencia, que permitan a las personas interesadas consultar
+su estado, acceder a las actuaciones que legalmente les correspondan y recibir las notificaciones
+electrónicas;
+c) Una ventanilla electrónica para la recepción de denuncias ciudadanas sobre presuntas infracciones
+administrativas, incumplimiento de ordenanzas y otras actuaciones sujetas al control de la
+respectiva entidad, garantizando, cuando sea solicitada, la reserva de identidad de la persona
+denunciante;
+d) Mecanismos electrónicos que permitan el pago de impuestos, tasas, contribuciones especiales de
+mejoras y demás obligaciones económicas administradas por los gobiernos autónomos descentralizados y
+sus empresas públicas, con generación de comprobantes electrónicos y mecanismos de consulta de
+obligaciones y pagos realizados; y,
+e) Canales electrónicos de información, consultas y atención ciudadana, que permitan acceder a los
+requisitos, costos, plazos, procedimientos y servicios institucionales.
+Los documentos, solicitudes, peticiones y demás actuaciones presentadas mediante los canales
+electrónicos institucionales tendrán los mismos efectos jurídicos que los documentos físicos, de
+conformidad con la legislación aplicable.
+Ninguna entidad podrá exigir la presentación física de documentos o requisitos que hayan sido
+recibidos válidamente por medios electrónicos, salvo disposición legal expresa.
+Los gobiernos autónomos descentralizados y sus empresas públicas garantizarán la seguridad de la
+información, la protección de datos personales, la accesibilidad de las plataformas y la
+interoperabilidad de sus sistemas, de conformidad con la normativa nacional vigente.
+
+== 363.1 | agrega | R.O.-3S. 425, art. 41, p. 44
+Permisos para infraestructura de telecomunicaciones. - Los gobiernos autónomos descentralizados
+municipales y metropolitanos, en el ejercicio de sus competencias, establecerán procedimientos
+simplificados, unificados y digitalizados para la obtención de las licencias, permisos y
+autorizaciones relacionados con la ubicación, construcción, instalación y modificación de
+infraestructura física de telecomunicaciones. Para el efecto, garantizarán que los requisitos sean
+claros, proporcionales y estén previamente establecidos en la normativa local aplicable.
+Las solicitudes deberán resolverse y notificarse dentro del término máximo de treinta (30) días,
+contado a partir de la fecha de recepción de la solicitud por la unidad administrativa competente
+para su tramitación, de conformidad con las reglas previstas en el Código Orgánico Administrativo.
+El incumplimiento de este término producirá los efectos jurídicos del silencio administrativo
+positivo establecidos en el Código Orgánico Administrativo, sin perjuicio de las responsabilidades
+administrativas, civiles o disciplinarias que correspondan a los servidores públicos responsables.
+En ningún caso la aplicación del silencio administrativo positivo permitirá la ubicación de
+infraestructura en zonas declaradas de riesgo no mitigable, áreas protegidas, bienes pertenecientes
+al patrimonio cultural o áreas en las que se contravenga la normativa ambiental nacional o los
+planes de uso y gestión del suelo (PUGS).
+
+== 445 | sustituye | R.O.-3S. 425, art. 42, pp. 44 y 45
+Venta directa de bienes inmuebles municipales a arrendatarios y posesionarios. - Cuando el gobierno
+autónomo descentralizado municipal o metropolitano sea propietario de bienes inmuebles, se podrá
+realizar la venta directa sin necesidad de subasta a favor de los siguientes beneficiarios:
+a) Arrendatarios: A favor de las personas arrendatarias que hayan cumplido estrictamente con las
+cláusulas de los respectivos contratos, especialmente con la obligatoriedad de edificación cuando
+corresponda, sujetando la venta a los valores de mercado o avalúo catastral a la fecha en que deba
+efectuarse la adjudicación, de conformidad con la ordenanza respectiva.
+b) Posesionarios de buena fe en asentamientos humanos de hecho: A favor de las personas
+posesionarias de buena fe que formen parte de asentamientos humanos de hecho y consolidados de
+interés social, que acrediten una ocupación pacífica, pública e ininterrumpida por un plazo mínimo
+de cinco (5) años previos a la solicitud, de conformidad con la ordenanza correspondiente.
+Para la procedencia de la venta directa en cualquiera de los supuestos previstos en este artículo,
+la unidad administrativa competente en materia de ordenamiento territorial y regularización de la
+propiedad emitirá previamente los informes técnicos, sociales, financieros y jurídicos
+correspondientes, en los que se determinará la viabilidad del proceso y el avalúo del bien de
+conformidad con la normativa local.
+Se prohíbe de forma expresa la venta directa o adjudicación de inmuebles ubicados en zonas de riesgo
+no mitigable, áreas protegidas, reservas naturales, zonas de recarga hídrica, franjas de protección
+de ríos y quebradas, o predios destinados según los instrumentos de planificación a equipamiento
+comunitario, servicios públicos, áreas verdes y bienes del patrimonio cultural.
+Tampoco podrán beneficiarse de la venta directa las autoridades, concejalas, concejales o servidores
+públicos del respectivo gobierno autónomo descentralizado, ni sus cónyuges, convivientes en unión de
+hecho o parientes dentro del cuarto grado de consanguinidad o segundo de afinidad, bajo sanción de
+nulidad absoluta del acto de transferencia y responsabilidad administrativa, civil o penal a que
+hubiere lugar.
+
+== 498 | sustituye | R.O.-3S. 425, art. 43, pp. 46 y 47
+Estímulos tributarios. - Con la finalidad de estimular el desarrollo del turismo, la construcción,
+la industria, el comercio, el despliegue de infraestructura y servicios de telecomunicaciones y
+conectividad digital, u otras actividades productivas, culturales, educativas, deportivas, de
+beneficencia, así como las que protejan y defiendan el medio ambiente, los concejos municipales o
+metropolitanos, mediante ordenanza, podrán establecer estímulos tributarios de hasta el cincuenta
+por ciento (50%) del valor de los tributos de los que sean sujetos pasivos, establecidos en este
+Código.
+Los concejos municipales y metropolitanos podrán establecer estímulos tributarios para nuevas
+inversiones destinadas a ampliar la infraestructura, cobertura y calidad de los servicios de
+telecomunicaciones y conectividad digital, priorizando las zonas rurales, urbano-marginales, de
+frontera y de difícil acceso, dentro del límite señalado en el inciso anterior.
+La concesión de los estímulos tributarios previstos en este artículo estará condicionada a una
+evaluación previa de costo-beneficio y de impacto fiscal favorable, emitida por la unidad financiera
+del respectivo gobierno autónomo descentralizado. La ordenanza contendrá criterios objetivos de
+evaluación vinculados al monto de la inversión efectivamente realizada, las metas de ampliación de
+cobertura territorial y el beneficio social para la población.
+Los estímulos establecidos en este artículo tendrán carácter general para quienes cumplan las
+condiciones, y se otorgarán por un plazo máximo de hasta diez (10) años improrrogables.
+En caso de que los beneficiarios incumplan total o parcialmente las metas de inversión, plazos o
+condiciones de cobertura establecidas en la ordenanza respectiva, la administración tributaria
+municipal revocará el beneficio otorgado y exigirá la restitución inmediata del cien por ciento
+(100%) de los valores exonerados o deducidos, con los respectivos intereses de mora y recargos
+legalmente aplicables.
+En la Circunscripción Territorial Especial Amazónica y en las zonas de frontera, los estímulos
+establecidos en el presente artículo podrán ser aplicados a favor de las personas naturales o
+jurídicas que mantengan las actividades señaladas o realicen incrementos de capital superiores al
+treinta por ciento (30%) sobre el mismo.
+
+== 569 | sustituye | R.O.-3S. 425, art. 44, p. 47
+Objeto y determinación oportuna de las contribuciones especiales de mejoras. - El objeto de la
+contribución especial de mejoras es el beneficio real o presuntivo proporcionado a las propiedades
+inmuebles por la construcción de cualquier obra pública municipal o metropolitana. Los concejos
+municipales o distritales podrán disminuir o exonerar el pago de la contribución especial de mejoras
+en consideración de la situación social y económica de los contribuyentes.
+La determinación, liquidación, emisión y notificación de los títulos de crédito por concepto de
+contribución especial de mejoras se efectuarán de forma obligatoria dentro del plazo máximo de doce
+(12) meses contados a partir de la fecha de suscripción del acta de recepción definitiva de la obra
+pública, o de la terminación de los tramos o partes susceptibles de cobro independiente.
+El incumplimiento de este plazo dará lugar a la determinación de las responsabilidades
+administrativas, civiles o penales a que hubiere lugar en contra de las y los servidores públicos
+responsables del retardo u omisión, de conformidad con la ley. La facultad determinadora de la
+administración tributaria municipal se regirá por los plazos de caducidad previstos en el Código
+Tributario.
+
+== 592.1 | agrega | R.O.-3S. 425, art. 45, p. 48
+Determinación oportuna y cobro por tramos de las contribuciones especiales de mejoras. - Los
+gobiernos autónomos descentralizados municipales y metropolitanos deberán realizar oportunamente las
+actuaciones técnicas, administrativas y tributarias necesarias para la determinación, liquidación y
+notificación de las contribuciones especiales de mejoras derivadas de la ejecución de obras
+públicas.
+Para el efecto, dentro del plazo máximo de doce (12) meses contados desde la recepción definitiva de
+la obra, o desde la terminación de los tramos o partes susceptibles de cobro independiente conforme
+a este Código, la administración tributaria municipal o metropolitana deberá efectuar las
+actuaciones de determinación y notificación correspondientes, de conformidad con la normativa
+tributaria y las respectivas ordenanzas.
+El incumplimiento injustificado de este plazo dará lugar a la determinación de las responsabilidades
+administrativas, civiles o penales que correspondan a las y los servidores públicos omisos, conforme
+a la ley, sin que por sí solo produzca la caducidad de la facultad determinadora, la cual se regirá
+por las disposiciones del Código Tributario.

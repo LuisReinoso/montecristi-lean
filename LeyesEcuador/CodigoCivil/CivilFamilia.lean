@@ -14,9 +14,8 @@ cumplidos; en la adopción, el "mayor de treinta años" del Art. 316 y el "más
 de diez y ocho años" del Art. 321 se leen como años cumplidos (I-1520).
 
 Lean prueba, entre otras cosas, que la emancipación legal por edad coincide
-con la mayoría de edad del Art. 21, que el adoptante siempre es mayor de edad
-(Art. 316) y que con la dispensa del Art. 318 la diferencia de edad exigida
-es mayor que la general.
+con la mayoría de edad del Art. 21 y que el adoptante siempre es mayor de edad
+(Art. 316).
 -/
 
 namespace LeyesEcuador.CodigoCivil.Familia

@@ -149,11 +149,11 @@ example : puedeDemandarConflicto false 15 = false ∧ puedeDemandarConflicto fal
   ⟨rfl, rfl⟩
 
 /-- Art. 164, numeral 2: el juez remite el expediente y su informe, "para lo cual tendrá un
-término de cinco días desde el momento en que el interesado hizo la solicitud." Numeral 3: si no
-lo hace, el afectado acude a la Corte "dentro de los diez días siguientes al vencimiento del
+término de cinco días desde el momento en que el interesado hizo la solicitud." Numeral 3: si se
+rehúsa "o lo haga fuera del término establecido en el numeral anterior", el afectado acude a la Corte "dentro de los diez días siguientes al vencimiento del
 término señalado". -/
-def puedeAcudirDirectamente (juezRemitio : Bool) (diasDesdeLaSolicitud : Nat) : Bool :=
-  !juezRemitio && 5 < diasDesdeLaSolicitud && diasDesdeLaSolicitud ≤ 5 + 10
+def puedeAcudirDirectamente (remitioEnTermino : Bool) (diasDesdeLaSolicitud : Nat) : Bool :=
+  !remitioEnTermino && 5 < diasDesdeLaSolicitud && diasDesdeLaSolicitud ≤ 5 + 10
 
 /-- La ventana para acudir directamente es del día 6 al 15. -/
 example : puedeAcudirDirectamente false 5 = false ∧ puedeAcudirDirectamente false 6 = true

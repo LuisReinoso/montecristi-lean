@@ -15,8 +15,9 @@ miembros de los órganos legislativos.
 El quórum del Art. 320 es la `mayoriaAbsoluta` de
 `Asamblea.lean`, y el voto dirimente del Art. 321 es el de los Arts. 252 y 253
 de la Constitución (`resuelveConDirimente` en `Territorio.lean`): aquí se
-prueban las dos igualdades. Los Arts. 316 y 317 (clases de sesiones y sesión
-inaugural) los reformó la ley del 9-XII-2026 y no se formalizan.
+prueban las dos igualdades. Los Arts. 316 y 317 (publicidad de las sesiones y
+sesión inaugural), que reformó la ley del 9-XII-2026, están en
+`CootadReformaAutoridades.lean`.
 -/
 
 namespace LeyesEcuador.COOTAD
@@ -247,7 +248,8 @@ def plazoDelTCE : Nat := 10
 que falte más de un año para la terminación del período", el Consejo Nacional
 Electoral convoca "dentro del plazo máximo de treinta días" a elecciones; si
 falta un año o menos, el consejo provincial designa a los reemplazos entre sus
-miembros. Meses que faltan, contados en meses calendario (I-717). -/
+miembros. Meses que faltan, contados en meses calendario; un mes empezado
+cuenta como mes entero: doce meses y medio son trece (I-717). -/
 def hayNuevaEleccion (mesesQueFaltanDelPeriodo : Nat) : Bool := 12 < mesesQueFaltanDelPeriodo
 
 example : hayNuevaEleccion 13 = true := by decide

@@ -233,6 +233,7 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 231,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
 232,sin_regla,,beneficios del Seguro Social y subsidio familiar para quienes viven en unión de hecho; los montos están en otras leyes
 233,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,
+233A,formalizado,LeyesEcuador/CodigoCivil/UnionDeHecho.lean,quiénes impugnan la paternidad o maternidad y en qué plazo
 234,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 235,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 236,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
@@ -242,6 +243,8 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 240,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 241,derogado,,"Derogado por la ley del R.O.-S. 526, 19-VI-2015"
 242,sin_regla,,presunción de paternidad durante el juicio e indemnización a cargo de la madre
+242A,sin_regla,,es nula la inscripción de un reconocimiento que contradiga una filiación existente
+242B,sin_regla,,reconocimiento del hijo fallecido sin derechos en su sucesión intestada
 243,formalizado,LeyesEcuador/CodigoCivil/CivilFamilia.lean,
 244,sin_regla,,asignación para la subsistencia de la madre del póstumo
 245,sin_regla,,el juez decide por ADN a qué matrimonio pertenece el hijo
@@ -1517,7 +1520,7 @@ innumerado-tras-36-1,sin_regla,,define el abuso del derecho por exceso irrazonab
 1515,sin_regla,,define la obligación alternativa
 1516,sin_regla,,el deudor paga una cosa entera y elige salvo pacto
 1517,sin_regla,,el acreedor demanda bajo la alternativa
-1518,sin_regla,,enajenación o pérdida de una cosa alternativa según quién elige
+1518,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,opción del acreedor si una cosa alternativa perece por culpa del deudor
 1519,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
 1520,formalizado,LeyesEcuador/CodigoCivil/CivilObligaciones.lean,
 1521,sin_regla,,define la obligación facultativa

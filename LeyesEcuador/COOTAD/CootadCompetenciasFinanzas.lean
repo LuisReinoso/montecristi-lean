@@ -72,7 +72,8 @@ example : comisionDeCosteoParitaria 3 2 = false := by decide
 
 /-- Art. 139: "Es obligación de dichos gobiernos actualizar cada dos años los
 catastros y la valoración de la propiedad urbana y rural." Si la actualización
-está al día, con los años desde la última. -/
+está al día, con los años desde la última. Un año empezado cuenta como año entero:
+dos años y once meses son tres. -/
 def catastroAlDia (aniosDesdeLaUltimaActualizacion : Nat) : Bool :=
   aniosDesdeLaUltimaActualizacion ≤ 2
 
@@ -81,7 +82,8 @@ def catastroAlDia (aniosDesdeLaUltimaActualizacion : Nat) : Bool :=
 /-- Art. 154, literal e): "En el plazo máximo de tres meses contados desde la
 publicación en el Registro Oficial de la resolución, los ministerios
 correspondientes de la Función Ejecutiva realizarán la entrega efectiva de los
-recursos materiales y tecnológicos". -/
+recursos materiales y tecnológicos". Un mes empezado cuenta como mes entero: tres
+meses y veinte días son cuatro. -/
 def entregaDeRecursosATiempo (mesesDesdeLaPublicacion : Nat) : Bool :=
   mesesDesdeLaPublicacion ≤ 3
 
@@ -92,12 +94,15 @@ casos: a) Por omisión del ejercicio de una o más competencias o la prestación
 de uno o más servicios del titular; b) Por ineficacia en el ejercicio de la
 competencia o la prestación del servicio, debidamente comprobada por el Consejo
 Nacional de Competencias; y, c) Por solicitud, expresa y voluntaria, del propio
-gobierno autónomo descentralizado." -/
+gobierno autónomo descentralizado." Además: "El Consejo Nacional de Competencias
+adicionalmente, podrá también autorizar intervenciones parciales para la adecuada
+prestación y complementación de los servicios públicos." -/
 inductive CausaDeIntervencion where
   | omision
   | ineficaciaComprobada
   | solicitudDelGAD
   | emergenciaDeclarada
+  | parcialParaComplementarServicios
   | otra
   deriving Repr, DecidableEq
 
@@ -122,10 +127,11 @@ veinticinco por ciento (25%) de la remuneración básica unificada de la máxima
 autoridad." -/
 def remisionesPresupuestariasAlAnio : Nat := 4
 
-def sancionPorNoRemitir (remuneracionBasicaUnificada : Centavos) : Centavos :=
-  porcentaje 25 remuneracionBasicaUnificada
+def sancionPorNoRemitir (remuneracionDeLaMaximaAutoridad : Centavos) : Centavos :=
+  porcentaje 25 remuneracionDeLaMaximaAutoridad
 
-example : sancionPorNoRemitir (usd 482) = 12050 := by decide
+/-- Una máxima autoridad que gana US$ 5.000 paga US$ 1.250. -/
+example : sancionPorNoRemitir (usd 5000) = usd 1250 := by decide
 
 /-! ## Art. 169: beneficios tributarios -/
 

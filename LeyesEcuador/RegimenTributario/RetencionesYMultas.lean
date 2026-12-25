@@ -251,17 +251,19 @@ def multaFuncionarioEnRango (reincidencia : Bool) (multa : Nat) : Bool :=
 sólo en el caso de que tales correcciones impliquen un mayor valor a pagar por concepto de
 impuesto, anticipos o retención y que se realicen antes de que se hubiese iniciado la
 determinación correspondiente." Los errores que no cambian el impuesto o favorecen al
-contribuyente se enmiendan con una sustitutiva "dentro del año siguiente a la presentación de la
+contribuyente se enmiendan, "siempre que con anterioridad no se hubiere establecido y notificado el
+error por la administración", con una sustitutiva "dentro del año siguiente a la presentación de la
 declaración"; si lo pide la administración, "hasta dentro de los seis años siguientes". Los años
 van en meses (I-302). -/
-def correccionAdmitida (mayorValorAPagar determinacionIniciada pedidaPorElSri : Bool)
+def correccionAdmitida (mayorValorAPagar determinacionIniciada pedidaPorElSri errorYaNotificado : Bool)
     (mesesDesdeLaDeclaracion : Nat) : Bool :=
   if mayorValorAPagar then !determinacionIniciada
   else if pedidaPorElSri then decide (mesesDesdeLaDeclaracion ≤ 72)
-  else decide (mesesDesdeLaDeclaracion ≤ 12)
+  else !errorYaNotificado && decide (mesesDesdeLaDeclaracion ≤ 12)
 
-example : correccionAdmitida false false false 13 = false := by decide
-example : correccionAdmitida false false true 60 = true := by decide
+example : correccionAdmitida false false false false 13 = false := by decide
+example : correccionAdmitida false false false true 6 = false := by decide
+example : correccionAdmitida false false true false 60 = true := by decide
 
 /-! ## Art. 113: recaudación no consignada -/
 

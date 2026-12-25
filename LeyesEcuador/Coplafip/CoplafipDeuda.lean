@@ -205,13 +205,16 @@ Nacional de Contratación Pública". -/
 def exentoDeContratacionPublica (esDeDeuda indispensableParaLaOperacion : Bool) : Bool :=
   !esDeDeuda && indispensableParaLaOperacion
 
-/-- Art. 137: la información declarada secreta conserva ese carácter "hasta que culmine la operación
-respectiva. Inmediatamente después, toda la información será publicada." -/
-def informacionReservada (declaradaSecreta operacionCulminada : Bool) : Bool :=
-  declaradaSecreta && !operacionCulminada
+/-- Art. 137: la información declarada secreta conserva ese carácter "hasta que se proporcione la
+información previa a la subasta o transacción respectiva en el mercado de valores en el caso de
+colocación y recompra, o hasta que culmine la operación respectiva. Inmediatamente después, toda la
+información será publicada." -/
+def informacionReservada (declaradaSecreta esColocacionORecompra informacionPreviaEntregada
+    operacionCulminada : Bool) : Bool :=
+  declaradaSecreta && !operacionCulminada && !(esColocacionORecompra && informacionPreviaEntregada)
 
 /-- Terminada la operación no queda nada reservado. -/
-theorem reserva_termina (d : Bool) : informacionReservada d true = false := by
-  cases d <;> rfl
+theorem reserva_termina (d e i : Bool) : informacionReservada d e i true = false := by
+  simp [informacionReservada]
 
 end LeyesEcuador.Coplafip

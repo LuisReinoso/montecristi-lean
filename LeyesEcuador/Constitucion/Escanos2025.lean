@@ -109,4 +109,21 @@ theorem partir_no_resta (a b : Nat) :
 128 provinciales; los seis del exterior los fija la ley. -/
 example : integrantesArt118 (censo2022.map (·.2)) = 143 := by decide
 
+/-- Guayaquil no es distrito metropolitano y se cuenta dentro de Guayas. Si se contara aparte,
+Guayas pasaría de 24 escaños a 25 o 26, sea cual sea la población del cantón. El teorema no usa la
+población de Guayaquil porque las publicaciones del INEC consultadas (Reporte Técnico y
+presentación nacional del Censo 2022) solo llegan a provincia. -/
+theorem guayaquil_aparte_suma_uno_o_dos (guayaquil resto : Nat)
+    (h : guayaquil + resto = 4391923) :
+    asambleistasProvinciales guayaquil + asambleistasProvinciales resto = 25 ∨
+      asambleistasProvinciales guayaquil + asambleistasProvinciales resto = 26 := by
+  unfold asambleistasProvinciales
+  split <;> split <;> omega
+
+/-- Con 2.746.403 habitantes serían 25. Es la población cantonal más alta del Censo 2022 en el
+Cuaderno de Trabajo 20 del INEC (junio de 2025, Apéndice C), que no nombra el cantón; El Universo,
+citando al INEC, da la misma cifra para Guayaquil. -/
+example : asambleistasProvinciales 2746403 + asambleistasProvinciales (4391923 - 2746403) = 25 := by
+  decide
+
 end LeyesEcuador.Constitucion

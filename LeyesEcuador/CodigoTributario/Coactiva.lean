@@ -1,7 +1,7 @@
 import LeyesEcuador.CodigoTributario.PlazosTributarios
 
 /-!
-# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 157, 161, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
+# Títulos de crédito, coactiva y remate (Código Tributario, Arts. 151, 157, 161, 164, 169, 171, 176, 177, 181, 183 a 186, 188 a 192, 196, 197, 201 a 203, 207 y 209)
 
 Autor: Daniel Sánchez
 
@@ -52,12 +52,12 @@ def primerDiaDeEmbargo (feriados : List Fecha) (citacion : Fecha) : Fecha :=
   primerDiaParaEjecutar feriados limiteDeProrroga
     (diaSiguiente (vencimientoEnDias feriados citacion diasParaPagarODimitir))
 
-/-- Si el auto de pago se cita el último día del plazo de pago voluntario, los
-dos plazos seguidos vencen el día hábil 28 desde la notificación del título, y
-desde el día siguiente puede embargarse. -/
+/-- El auto de pago solo se dicta "Vencido el plazo para el pago" (Art. 161). Si se
+cita el primer día hábil siguiente, los veinte días vencen el día hábil 29 desde la
+notificación del título, y desde el día siguiente puede embargarse. -/
 theorem del_titulo_al_embargo (fer : List Fecha) (n : Fecha) :
-    primerDiaDeEmbargo fer (vencimientoEnDias fer n diasParaPagarElTitulo) =
-      primerDiaParaEjecutar fer limiteDeProrroga (diaSiguiente (vencimientoEnDias fer n 28)) := by
+    primerDiaDeEmbargo fer (vencimientoEnDias fer n (diasParaPagarElTitulo + 1)) =
+      primerDiaParaEjecutar fer limiteDeProrroga (diaSiguiente (vencimientoEnDias fer n 29)) := by
   simp only [primerDiaDeEmbargo, plazos_seguidos, diasParaPagarElTitulo, diasParaPagarODimitir]
 
 set_option maxRecDepth 4000 in
@@ -65,6 +65,47 @@ set_option maxRecDepth 4000 in
 vencen el viernes 4 de diciembre y el embargo puede practicarse desde el sábado
 5. -/
 example : primerDiaDeEmbargo [] ⟨2026, 11, 6⟩ = ⟨2026, 12, 5⟩ := by decide
+
+/-! ## Art. 164: medidas precautelatorias -/
+
+/-- Medidas para asegurar el cobro. -/
+inductive MedidaPrecautelatoria where
+  | secuestro
+  | retencion
+  | prohibicionDeEnajenar
+  /-- Arraigo o prohibición de ausentarse del país. -/
+  | arraigo
+  deriving Repr, DecidableEq
+
+/-- Quién dicta una medida. -/
+inductive QuienDictaLaMedida where
+  | ejecutor
+  | tribunal
+  deriving Repr, DecidableEq
+
+/-- Art. 164: "El ejecutor podrá ordenar, en el mismo auto de pago o posteriormente, el secuestro, la
+reteción o la prohibición de enajenar bienes." Y "El arraigo o prohibición de ausentarse del país
+podrá ser solicitada por el funcionario ejecutor ante la autoridad judicial competente".
+
+La segunda frase la puso la Corte Constitucional en la sentencia 8-19-CN/22, que quitó al ejecutor
+la potestad de dictar el arraigo. -/
+def MedidaPrecautelatoria.laDicta : MedidaPrecautelatoria → QuienDictaLaMedida
+  | .arraigo => .tribunal
+  | _ => .ejecutor
+
+/-- La única medida que necesita un juez es la que limita a la persona y no a sus bienes. -/
+theorem solo_el_arraigo_pide_juez (m : MedidaPrecautelatoria) :
+    m.laDicta = .tribunal ↔ m = .arraigo := by
+  cases m <;> decide
+
+/-- Art. 164: el coactivado hace cesar las medidas "garantizando la totalidad del saldo de la
+obligación". -/
+def cesanLasMedidas (saldo garantia : Nat) : Bool := decide (saldo ≤ garantia)
+
+/-- Una garantía parcial no levanta las medidas. -/
+theorem garantia_parcial_no_basta {s g : Nat} (h : g < s) : cesanLasMedidas s g = false := by
+  simp only [cesanLasMedidas, decide_eq_false_iff_not]
+  omega
 
 /-! ## Arts. 169, 171, 176, 189, 191, 192, 201, 202 y 209: plazos breves -/
 
@@ -269,8 +310,12 @@ intervalos de un minuto". -/
 def pregonesDeLaUltimaPostura : Nat := 3
 
 /-- Art. 190: "En caso de igualdad de ofertas, se decidirá por la suerte". La
-mejor oferta de la subasta, si es única; `none` si hay empate y decide el
-sorteo. -/
+oferta más alta, si es única, entre ofertas con las mismas condiciones de pago;
+`none` si hay empate y decide el sorteo.
+
+El modelo compara solo la cantidad. El Art. 191 manda elegir la mejor postura
+"prefiriendo la que satisfaga de contado el crédito del coactivante", y eso queda
+fuera de esta función. -/
 def mejorOfertaUnica (ofertas : List Nat) : Option Nat :=
   let m := ofertas.foldl max 0
   if ofertas.count m = 1 then some m else none

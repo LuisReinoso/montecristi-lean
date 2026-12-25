@@ -10,10 +10,81 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
-from articulos_citas import cited_articles, split_labor_articles
+from articulos_citas import (
+    apply_reforms,
+    cited_articles,
+    contains,
+    read_reforms,
+    split_labor_articles,
+)
+
+REFORMA = """# Encabezado
+== 1 | reforma | R.O. 1, art. 1, p. 1
+- quita: en seis | meses.
+en ciento veinte días.
+
+== 2 | sustituye | R.O. 1, art. 2, p. 1
+texto nuevo del artículo dos
+
+== 2.1 | agrega | R.O. 1, art. 3, p. 2
+artículo agregado
+"""
+
+
+class ReformTests(unittest.TestCase):
+    def leer(self, text: str) -> list[dict]:
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "norma.txt"
+            path.write_text(text, encoding="utf-8")
+            return read_reforms(path)
+
+    def test_lo_nuevo_reemplaza_a_lo_anterior(self):
+        articles = {"1": "se devuelve en seis meses y con interés", "2": "texto viejo"}
+        current = "art 1 " + articles["1"] + " art 2 " + articles["2"]
+        current, articles = apply_reforms(current, articles, self.leer(REFORMA))
+        self.assertNotIn("seis meses", current)
+        self.assertNotIn("texto viejo", current)
+        self.assertIn("y con interés", articles["1"])
+        self.assertIn("ciento veinte días", articles["1"])
+        self.assertEqual(articles["2"], "texto nuevo del artículo dos")
+        self.assertEqual(articles["2.1"], "artículo agregado")
+
+    def test_lo_eliminado_ya_no_se_puede_citar(self):
+        reforms = self.leer("== 2 | elimina | R.O. 1, p. 1\n")
+        current, articles = apply_reforms(
+            "uno dos tres cuatro", {"1": "uno dos", "2": "tres cuatro"}, reforms
+        )
+        self.assertNotIn("tres cuatro", current)
+        self.assertNotIn("2", articles)
+        self.assertEqual(articles["1"], "uno dos")
+
+    def test_avisa_si_el_consolidado_ya_cambio(self):
+        with self.assertRaises(ValueError):
+            apply_reforms("", {"1": "en ciento veinte días"}, self.leer(REFORMA))
+        with self.assertRaises(ValueError):
+            apply_reforms("", {"2.1": "ya está"}, self.leer(REFORMA)[2:])
 
 
 class ArticleTests(unittest.TestCase):
+    def test_una_cita_se_busca_por_palabras_enteras(self):
+        self.assertTrue(
+            contains("será inembargable", "la remuneración será inembargable")
+        )
+        self.assertFalse(contains("embargable", "la remuneración será inembargable"))
+        self.assertFalse(contains("plazo de 18", "en el plazo de 180 días"))
+
+    def test_una_sentencia_copiada_no_es_ley(self):
+        text = "Art. 1.- regla JURISPRUDENCIA: opinión de una parte Art. 2.- otra"
+        articles = split_labor_articles(text)
+        self.assertNotIn("opinión", articles["1"])
+        self.assertIn("otra", articles["2"])
+
+    def test_un_innumerado_tras_un_articulo_con_letra(self):
+        self.assertEqual(
+            cited_articles("`innumerado-tras-40A-1`", labor=True),
+            {"innumerado-tras-40A-1"},
+        )
+
     def test_numeral_constitucional_y_articulo_laboral(self):
         self.assertEqual(cited_articles("Art. 77.1"), {77})
         self.assertEqual(

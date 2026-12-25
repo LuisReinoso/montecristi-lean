@@ -37,12 +37,13 @@ open Constitucion
 trabajadores de una entidad o empresa sin ningún tipo de discriminación sean o
 no sindicalizados." Art. 247: "Los contratos colectivos de trabajo no amparan
 a los representantes y funcionarios con nivel directivo o administrativo de
-las entidades con finalidad social o pública". Ampara a quien no es de nivel
-directivo o administrativo de una entidad pública o con finalidad social, sea o
-no sindicalizado. -/
-def amparadoPorContratoColectivo (_sindicalizado directivoOAdministrativoDeEntidadPublica : Bool) :
+las entidades con finalidad social o pública o de aquellas, que total o
+parcialmente, se financien con impuestos, tasas o subvenciones fiscales o
+municipales." Ampara a quien no es de nivel directivo o administrativo de una de
+esas entidades, sea o no sindicalizado. -/
+def amparadoPorContratoColectivo (_sindicalizado directivoDeEntidadDelArt247 : Bool) :
     Bool :=
-  !directivoOAdministrativoDeEntidadPublica
+  !directivoDeEntidadDelArt247
 
 /-- La sindicalización no cambia el amparo. -/
 theorem amparo_no_depende_de_sindicalizacion (s₁ s₂ d : Bool) :
@@ -51,7 +52,7 @@ theorem amparo_no_depende_de_sindicalizacion (s₁ s₂ d : Bool) :
 /-- Todo trabajador común queda amparado, sindicalizado o no. -/
 theorem trabajador_comun_amparado (s : Bool) : amparadoPorContratoColectivo s false = true := rfl
 
-/-- Los directivos de la entidad pública no quedan amparados. -/
+/-- Los directivos de una entidad del Art. 247 no quedan amparados. -/
 theorem directivo_no_amparado (s : Bool) : amparadoPorContratoColectivo s true = false := rfl
 
 /-! ## Art. 221: con quién se celebra -/

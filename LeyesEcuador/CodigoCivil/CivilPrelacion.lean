@@ -134,12 +134,13 @@ def numero : Primera → Nat
   | .subsistencia => 9
 
 /-- Art. 2374, numeral 3: "Si la enfermedad hubiera durado más de seis meses, fijará el juez según las circunstancias, la cantidad hasta la cual se
-extienda la preferencia". -/
-def gastoDeEnfermedadPreferente (gasto meses fijadoPorElJuez : Nat) : Nat :=
-  if 6 < meses then min gasto fijadoPorElJuez else gasto
+extienda la preferencia". Meses completos de enfermedad y si pasó algún día más. -/
+def gastoDeEnfermedadPreferente (gasto mesesCompletos : Nat) (algunDiaMas : Bool) (fijadoPorElJuez : Nat) : Nat :=
+  if decide (6 < mesesCompletos) || (mesesCompletos == 6 && algunDiaMas) then min gasto fijadoPorElJuez else gasto
 
-example : gastoDeEnfermedadPreferente (usd 9000) 6 (usd 4000) = usd 9000 ∧
-    gastoDeEnfermedadPreferente (usd 9000) 7 (usd 4000) = usd 4000 := by decide
+example : gastoDeEnfermedadPreferente (usd 9000) 6 false (usd 4000) = usd 9000 ∧
+    gastoDeEnfermedadPreferente (usd 9000) 6 true (usd 4000) = usd 4000 ∧
+    gastoDeEnfermedadPreferente (usd 9000) 7 false (usd 4000) = usd 4000 := by decide
 
 /-- Art. 2374, numeral 9: solo los "últimos tres meses", y el juez puede "tasar este cargo, si le pareciere exagerado." Suministros por mes, del más
 reciente al más antiguo. -/

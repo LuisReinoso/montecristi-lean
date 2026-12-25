@@ -87,7 +87,7 @@ example : remuneracionMensualADestajo [usd 300, usd 450, usd 600] = usd 450 := b
 menos de veinticinco años de trabajo, continuada o interrumpidamente,
 adicionalmente tendrá derecho a la parte proporcional de la jubilación
 patronal, de acuerdo con las normas de este Código." Solo se decide si hay
-derecho; el monto lo fija el Art. 216, que no está formalizado. -/
+derecho; el monto lo fija el Art. 216 (`JubilacionPatronal.lean`). -/
 def derechoAParteProporcionalDeJubilacion (diasDeServicio : Nat) : Bool :=
   decide (20 * 365 ≤ diasDeServicio) && decide (diasDeServicio < 25 * 365)
 

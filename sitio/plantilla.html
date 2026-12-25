@@ -263,7 +263,7 @@
   .modulos summary .archivo { color: var(--muted); font-size: 0.82rem; }
   .modulos summary .conteo { color: var(--muted); font-size: 0.85rem; white-space: nowrap; }
   @media (max-width: 700px) {
-    .modulos summary { grid-template-columns: 1fr; gap: 2px; }
+    .modulos summary { grid-template-columns: minmax(0, 1fr); gap: 2px; overflow-wrap: anywhere; }
     .modulos summary .conteo { white-space: normal; }
   }
   .teoremas { padding: 0 16px 14px; }
@@ -692,7 +692,8 @@
     const citas = (h.citas || []).map(c => `<blockquote>"${escapar(c)}"</blockquote>`).join("");
     const textos = h.texto.map(t => `<p>${escapar(t)}</p>`).join("");
     const codigo = h.enunciado ? `<pre>${lean(h.enunciado)}</pre>` : "";
-    return `<div class="tarjeta"><div class="art">${escapar(h.articulos)}</div><h3>${escapar(h.titulo)}</h3>${citas}${textos}${codigo}</div>`;
+    const ley = datos.normas.find(n => n.clave === h.norma);
+    return `<div class="tarjeta"><div class="art">${ley ? escapar(ley.corto) + ", " : ""}${escapar(h.articulos)}</div><h3>${escapar(h.titulo)}</h3>${citas}${textos}${codigo}</div>`;
   }
   $("#abiertos").innerHTML = datos.hallazgos.filter(h => h.tipo === "abierto").map(tarjeta).join("");
   $("#teoremas").innerHTML = datos.hallazgos.filter(h => h.tipo === "teorema").map(tarjeta).join("");

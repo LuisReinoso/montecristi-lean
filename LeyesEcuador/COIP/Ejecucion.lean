@@ -78,13 +78,15 @@ def accedeSemiabierto (penaImpuesta cumplida : Nat) (delitoExcluido riesgoAlto :
   Constitucion.alMenos 60 100 cumplida penaImpuesta && !delitoExcluido && !riesgoAlto
 
 /-- Art. 699: "Para acceder a este régimen se requiere el cumplimiento de por lo menos el 80 % de
-la pena." Tampoco acceden quienes se fugaron o intentaron fugarse. -/
-def accedeAbierto (penaImpuesta cumplida : Nat) (fuga delitoExcluido riesgoAlto : Bool) : Bool :=
-  Constitucion.alMenos 80 100 cumplida penaImpuesta && !fuga && !delitoExcluido && !riesgoAlto
+la pena." Tampoco acceden quienes se fugaron o intentaron fugarse. Art. 699, numeral 1: "o aquellas
+sancionadas con la revocatoria del régimen semiabierto". -/
+def accedeAbierto (penaImpuesta cumplida : Nat) (fuga revocadoElSemiabierto delitoExcluido
+    riesgoAlto : Bool) : Bool :=
+  Constitucion.alMenos 80 100 cumplida penaImpuesta && !(fuga || revocadoElSemiabierto) && !delitoExcluido && !riesgoAlto
 
 /-- Quien puede pasar al régimen abierto cumple también lo que pide el semiabierto. -/
-theorem abierto_incluye_semiabierto (p c : Nat) (f e r : Bool)
-    (h : accedeAbierto p c f e r = true) : accedeSemiabierto p c e r = true := by
+theorem abierto_incluye_semiabierto (p c : Nat) (f rv e r : Bool)
+    (h : accedeAbierto p c f rv e r = true) : accedeSemiabierto p c e r = true := by
   simp only [accedeAbierto, accedeSemiabierto, Constitucion.alMenos, Bool.and_eq_true,
     Bool.not_eq_true', decide_eq_true_eq] at h ⊢
   exact ⟨⟨by omega, h.1.2⟩, h.2⟩
@@ -92,7 +94,8 @@ theorem abierto_incluye_semiabierto (p c : Nat) (f e r : Bool)
 /-- Con diez años de pena, el semiabierto llega a los seis años y el abierto a los ocho. -/
 example : accedeSemiabierto (anios 10) (anios 6) false false = true := by decide
 example : accedeSemiabierto (anios 10) (anios 6 - 1) false false = false := by decide
-example : accedeAbierto (anios 10) (anios 8) false false false = true := by decide
+example : accedeAbierto (anios 10) (anios 8) false false false false = true := by decide
+example : accedeAbierto (anios 10) (anios 8) false true false false = false := by decide
 
 /-- Los días de prisión preventiva cuentan para el porcentaje (Art. 59): quien pasó un año preso
 antes de una condena de cinco, llega al semiabierto tras dos años más. -/

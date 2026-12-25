@@ -14,7 +14,7 @@ El Art. 373 de la Constitución crea el seguro social campesino
 mismas prestaciones de salud que al seguro general (Art. 131) con el mismo
 tiempo de espera (Art. 132 contra Art. 107).
 
-El "salario mínimo de aportación" es dato del año (I-816). Los porcentajes se
+El "salario mínimo de aportación" y su fracción son datos (I-816). Los porcentajes se
 redondean hacia abajo (I-01).
 -/
 
@@ -32,18 +32,21 @@ Si un porcentaje, en décimas de punto, cabe en ese rango. -/
 def aporteCampesinoValido (porcentajeEnDecimas : Nat) : Bool :=
   20 ≤ porcentajeEnDecimas && porcentajeEnDecimas ≤ 30
 
-/-- Aporte mensual de la familia con un porcentaje en décimas de punto. -/
-def aporteCampesino (salarioMinimoDeAportacion : Centavos) (porcentajeEnDecimas : Nat) :
+/-- Aporte mensual de la familia: el porcentaje, en décimas de punto, sobre la fracción
+del salario mínimo de aportación. Art. 15: esa fracción va "en la forma que definirá el
+Reglamento General de esta Ley", y llega como dato. -/
+def aporteCampesino (fraccionDelSalarioMinimo : Centavos) (porcentajeEnDecimas : Nat) :
     Centavos :=
-  salarioMinimoDeAportacion * porcentajeEnDecimas / 1000
+  fraccionDelSalarioMinimo * porcentajeEnDecimas / 1000
 
-/-- Un aporte válido nunca pasa del 3 % del salario mínimo de aportación. -/
+/-- Un aporte válido nunca pasa del 3 % de esa fracción. -/
 theorem aporte_campesino_le (s : Nat) {p : Nat} (h : aporteCampesinoValido p = true) :
     aporteCampesino s p ≤ s * 30 / 1000 := by
   simp only [aporteCampesinoValido, Bool.and_eq_true, decide_eq_true_eq] at h
   exact Nat.div_le_div_right (Nat.mul_le_mul_left s h.2)
 
-example : aporteCampesino (usd 482) 25 = 1205 := by decide
+/-- Con una fracción de US$ 100 y el 2,5 %, el aporte es de US$ 2,50. -/
+example : aporteCampesino (usd 100) 25 = 250 := by decide
 
 /-! ## Arts. 128, 131 y 132: beneficiarios y salud -/
 
@@ -70,12 +73,13 @@ def derechoSaludCampesino (maternidad : Bool) (imposiciones mesesDesdeElCese : N
 
 /-- Art. 131: el seguro campesino da "las mismas prestaciones del Seguro
 General de Salud Individual y Familiar". Y con el mismo tiempo de espera: el
-Art. 132 pide lo mismo que el Art. 107. -/
+Art. 132 pide lo mismo que el Art. 107, fuera de accidentes y emergencias. -/
 theorem campesino_misma_espera (i m : Nat) (j : Bool) :
-    derechoSaludCampesino false i m j = derechoAPrestacionDeSalud .asistenciaPorEnfermedad i m j ∧
+    derechoSaludCampesino false i m j = derechoAPrestacionDeSalud .asistenciaPorEnfermedad i m j false ∧
       derechoSaludCampesino true i m false =
-        derechoAPrestacionDeSalud .asistenciaPorMaternidad i m false := by
-  exact ⟨rfl, rfl⟩
+        derechoAPrestacionDeSalud .asistenciaPorMaternidad i m false false := by
+  cases j <;> simp [derechoSaludCampesino, derechoAPrestacionDeSalud, imposicionesRequeridas] <;>
+    first | exact ⟨rfl, rfl⟩ | rfl
 
 /-- Las contingencias de salud del seguro campesino están cubiertas por el
 Art. 373 de la Constitución. -/

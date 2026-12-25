@@ -86,8 +86,16 @@ def parteDelUsufructuario (frutos cuota sumaDeCuotas : Nat) : Nat := frutos * cu
 
 /-- Art. 794: entre varios usufructuarios hay derecho de acrecer "y durará la totalidad del usufructo hasta la expiración
 del derecho del último de los usufructuarios." Art. 763: entre fiduciarios "habrá entre ellos derecho de acrecer, según lo
-dispuesto para el usufructo". Días en que expira el derecho de cada uno. -/
+dispuesto para el usufructo". Días en que expira el derecho de cada uno. Rige si el constituyente no dispuso
+otra cosa (ver `finDeLaParte`). -/
 def finDeLaTotalidad (fines : List Nat) : Nat := fines.foldl max 0
+
+/-- Art. 794: "Lo cual se entiende si el constituyente no hubiere dispuesto que, terminado un usufructo parcial, se
+consolide con la propiedad." Día en que el propietario recupera la parte de quien tenía derecho hasta el día `propio`. -/
+def finDeLaParte (fines : List Nat) (propio : Nat) (consolidaCadaParte : Bool) : Nat :=
+  if consolidaCadaParte then propio else finDeLaTotalidad fines
+
+example : finDeLaParte [100, 250, 80] 80 true = 80 ∧ finDeLaParte [100, 250, 80] 80 false = 250 := by decide
 
 example : finDeLaTotalidad [100, 250, 80] = 250 := by decide
 

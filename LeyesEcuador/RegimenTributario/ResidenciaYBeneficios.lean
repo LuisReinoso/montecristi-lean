@@ -140,9 +140,13 @@ example : relacionadaPorParentesco false (some 2) none = true := by decide
 
 /-- Art. 5: "Los ingresos de la sociedad conyugal serán imputados a cada uno de los cónyuges en
 partes iguales, excepto los provenientes del trabajo en relación de dependencia o como resultado
-de su actividad profesional, arte u oficio, que serán atribuidos al cónyuge que los perciba." -/
-def ingresoImputado (ingresosConyugales trabajoPropio : Nat) : Nat :=
-  ingresosConyugales / 2 + trabajoPropio
+de su actividad profesional, arte u oficio, que serán atribuidos al cónyuge que los perciba." Y: "las rentas originadas en las actividades empresariales
+serán atribuibles al cónyuge que ejerza la administración empresarial, si el otro obtiene rentas
+provenientes del trabajo, profesión u oficio o de otra fuente." `atribuidoAlConyuge` reúne lo que va
+entero a ese cónyuge: su trabajo, esas rentas empresariales y las de sus bienes propios por
+convenio. `ingresosConyugales` no lo incluye. -/
+def ingresoImputado (ingresosConyugales atribuidoAlConyuge : Nat) : Nat :=
+  ingresosConyugales / 2 + atribuidoAlConyuge
 
 /-- Los dos cónyuges no reciben más que el total. -/
 theorem imputacion_no_duplica (c t₁ t₂ : Nat) :

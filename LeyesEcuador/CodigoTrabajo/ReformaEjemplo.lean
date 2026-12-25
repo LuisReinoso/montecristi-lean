@@ -14,7 +14,7 @@ Un conflicto no se cuenta: se exhibe. Si la reforma deja a una persona con menos
 de lo que le daba la norma vigente, el teorema `*_no_conforme` da los días de
 servicio donde ocurre.
 
-La lectura de qué exige la Constitución está en I-259 y sigue abierta.
+La lectura de qué exige la Constitución está decidida en I-259.
 -/
 
 namespace LeyesEcuador.CodigoTrabajo
@@ -45,9 +45,10 @@ theorem tope_doce_no_conforme : ¬ ReformaConforme 12 := by
   intro h
   exact absurd (h (13 * 365)) (by decide)
 
-/-- Una reforma de rango de ley ordinaria que no es conforme carece de eficacia:
-entre ella y la Constitución se aplica la Constitución (Arts. 424 y 425). -/
-theorem reforma_no_conforme_cede :
+/-- Recuerda la jerarquía (Arts. 424 y 425): en un conflicto entre la Constitución y una
+norma con el rango del Código, se aplica la Constitución. Que haya conflicto lo prueba
+`tope_doce_no_conforme`; este teorema no depende de la reforma. -/
+theorem la_constitucion_prevalece_sobre_la_reforma :
     prevaleciente constitucion codigoTrabajo = some constitucion :=
   constitucion_prevalece_codigo
 

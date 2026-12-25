@@ -53,9 +53,9 @@ theorem piso_del_abreviado (r : Rango) (s : Nat) (h : minimoReducido r ≤ s) :
 example : abreviadoProcede homicidio.max false = false := by decide
 example : abreviadoProcede (anios 10) false = true := by decide
 
-/-- En un delito de siete a diez años, el abreviado no puede bajar de 1704 días (unos cuatro años
+/-- En un delito de siete a diez años, el abreviado no puede bajar de 1703 días (unos cuatro años
 y ocho meses). -/
-example : minimoReducido ⟨anios 7, anios 10⟩ = 1704 := by decide
+example : minimoReducido ⟨anios 7, anios 10⟩ = 1703 := by decide
 
 /-! ## Art. 640: procedimiento directo -/
 

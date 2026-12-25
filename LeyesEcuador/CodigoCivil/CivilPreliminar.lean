@@ -23,9 +23,13 @@ namespace LeyesEcuador.CodigoCivil.Preliminar
 /-! ## Arts. 5 y 6: promulgación y vigencia -/
 
 /-- Art. 6: "Podrá sin embargo, en la misma ley, designarse un plazo especial para
-su vigencia a partir de su promulgación." Día en que empieza a regir. -/
+su vigencia a partir de su promulgación." Día en que empieza a regir. El plazo corre
+completo hasta la media noche de su último día (Arts. 33 y 34) y no cuenta el día de
+la promulgación (I-1503): la ley rige desde el día siguiente. -/
 def vigenteDesde (promulgacion : Nat) (plazoEspecial : Option Nat) : Nat :=
-  promulgacion + plazoEspecial.getD 0
+  match plazoEspecial with
+  | none => promulgacion
+  | some n => promulgacion + n + 1
 
 /-- Art. 5: "La ley no obliga sino en virtud de su promulgación por el Presidente
 de la República." La fecha de promulgación es la del Registro Oficial; si no hay
@@ -37,11 +41,13 @@ def obliga (promulgacion plazoEspecial : Option Nat) (hoy : Nat) : Bool :=
 
 theorem no_obliga_antes_de_promulgarse {p hoy : Nat} (e : Option Nat) (h : hoy < p) :
     obliga (some p) e hoy = false := by
-  have : ¬ p + e.getD 0 ≤ hoy := by omega
-  simp [obliga, vigenteDesde, this]
+  have h1 : p ≤ vigenteDesde p e := by
+    cases e <;> simp only [vigenteDesde] <;> omega
+  have h2 : ¬ vigenteDesde p e ≤ hoy := by omega
+  simp [obliga, h2]
 
-example : obliga (some 100) none 100 = true ∧ obliga (some 100) (some 30) 129 = false ∧
-    obliga (some 100) (some 30) 130 = true := by decide
+example : obliga (some 100) none 100 = true ∧ obliga (some 100) (some 30) 130 = false ∧
+    obliga (some 100) (some 30) 131 = true := by decide
 
 /-! ## Art. 7: conflicto entre leyes sucesivas -/
 
