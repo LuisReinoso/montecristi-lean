@@ -1,0 +1,36 @@
+# Reformas a la LOSNCP hechas por la Ley Orgánica Reformatoria al COOTAD
+# R.O.-3S. 425, 9-XII-2026, disposiciones reformatorias primera a tercera, publicada como imagen.
+# Transcripción: lectura con OCR (Tesseract) revisada a mano contra las páginas. Las páginas son las
+# del PDF. El texto es del Registro Oficial. Formato en scripts/articulos_citas.py (read_reforms).
+# Fuente: docs/fuentes.md.
+
+== 35.1 | agrega | R.O.-3S. 425, reformatoria primera, pp. 53 y 54
+Márgenes de preferencia territorial. - El Servicio Nacional de Contratación Pública (SERCOP)
+incorporará en los modelos obligatorios de pliegos aplicables a los gobiernos autónomos
+descentralizados provinciales, municipales, metropolitanos y parroquiales rurales, incentivos de
+puntuación preferencial y márgenes de preferencia a favor de los proveedores locales y de aquellos
+oferentes que garanticen que al menos el ochenta por ciento (80%) de los servicios contratados y de
+la mano de obra empleada provenga de la respectiva circunscripción territorial, salvo que exista una
+justificación técnica debidamente motivada, de conformidad con lo dispuesto en el artículo 278.1 del
+Código Orgánico de Organización Territorial, Autonomía y Descentralización y el artículo 37 de esta
+Ley.
+
+== 71 | reforma | R.O.-3S. 425, reformatoria segunda, p. 54
+Se exceptúan del procedimiento de pública subasta o remate las transferencias de dominio de bienes
+inmuebles de dominio privado de los gobiernos autónomos descentralizados municipales y
+metropolitanos que se realicen mediante venta directa a favor de: a) personas arrendatarias que
+hayan cumplido estrictamente con sus contratos de conformidad con la ordenanza respectiva; o, b)
+personas posesionarias de buena fe para la regularización de asentamientos humanos de hecho y
+consolidados de interés social, de conformidad con las condiciones, requisitos y procedimientos
+establecidos en el artículo 445 del Código Orgánico de Organización Territorial, Autonomía y
+Descentralización y las ordenanzas locales correspondientes.
+
+== 107 | reforma | R.O.-3S. 425, reformatoria tercera, p. 54
+En el caso de obras públicas de los gobiernos autónomos descentralizados provinciales, municipales,
+metropolitanos y parroquiales rurales que hayan sido objeto de evaluación técnica, jurídica y
+financiera conforme al artículo 274.1 del Código Orgánico de Organización Territorial, Autonomía y
+Descentralización, y cuya terminación contractual se hubiera declarado de conformidad con esta Ley,
+la entidad contratante podrá proceder a la contratación inmediata y directa del saldo pendiente de
+ejecución de la obra, bajo el procedimiento expedito que determine el Reglamento General y las
+regulaciones del SERCOP, garantizando los principios de eficiencia, transparencia y calidad del
+gasto público.

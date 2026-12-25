@@ -360,6 +360,11 @@ Notas sobre el texto:
   regir, así que una cita del texto anterior falla. Las citas de esos artículos se apoyan en la
   transcripción, no en un consolidado; cuando salga uno hay que compararlas con él y borrar el
   archivo. Los artículos nuevos tienen fila en el ledger.
+- **Otras tres leyes de 2026.** También son posteriores a la copia de Lexis y se publicaron como imagen:
+  R.O.-3S. 305, 15-VI-2026 (salud mental, arts. 13 y 14: Art. 54, letras w y x); R.O.-3S. 375, 23-IX-2026
+  (educación ambiental, art. 4: Arts. 41, 54 y 64); y R.O.-7S. 382, 2-X-2026 (reclutamiento de niñas, niños y
+  adolescentes, arts. 24 a 26: Art. 54, letras j, n, q y t, Art. 434.2 nuevo y Art. 545.1). Están en
+  `data/reformas/cootad.txt`. Ninguna trae una cifra, un plazo o una mayoría que calcular.
 - **Ley de Plusvalía.** Agregó los Arts. 526.1 y 561.1 a 561.18 y reformó el 197 y el 526 (R.O.-S. 913,
   30-XII-2016). La [ley derogatoria](https://www.asambleanacional.gob.ec/es/system/files/ro-derog-plusv-ro-206-2s-22-03-2018.pdf)
   (R.O.-2S. 206, 22-III-2018) la derogó entera, sin nombrar los artículos del COOTAD. Lexis conserva
@@ -457,7 +462,7 @@ La Ley Reformatoria a la Codificación de la Ley de Inquilinato (R.O.-7S. 433, 2
 como imagen y leída con OCR, no reforma el Código Civil. Se aplica en los perímetros urbanos y deja al
 Código Civil como ley supletoria (Art. 2). Fija un desahucio de noventa días y una duración mínima de
 dos años con excepciones (Arts. 28 y 33), distintos de los plazos de los Arts. 1892, 1897 y 1917. La
-Ley de Inquilinato no se formaliza.
+Ley de Inquilinato tiene su propia sección en este documento.
 
 ## Ley Orgánica de Defensa del Consumidor
 
@@ -903,6 +908,854 @@ El 25-XII-2026 se buscó en la web y en el buscador de la Corte Constitucional: 
 ni una sentencia que cambie los artículos formalizados.
 
 
+## Ley Orgánica del Sistema Nacional de Contratación Pública
+
+R.O.-S. 395, 4-VIII-2008. Los 121 artículos de hoy son los que puso la ley reformatoria del
+R.O.-4S. 140, 7-X-2025, más el Art. 35.1 y dos incisos de diciembre de 2026.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Ediciones Legales, publicado por la ESPE | R.O.-4S. 140, 7-X-2025 | <https://usgn.espe.edu.ec/wp-content/uploads/2026/01/1.-Ley-Organica-del-Sistema-Nacional-de-Contratacion-Publica.pdf> |
+| Ley Orgánica Reformatoria a la LOSNCP, R.O.-4S. 140 (imagen) | 7-X-2025 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNjU4MDg5ZDYtZmJlZC00NDk0LTkyZjktZDZhYjk5NWMzYTkyLnBkZiJ9> |
+| Fe de erratas, R.O.-7S. 141 | 8-X-2025 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTBiMmIyZjAtYThhOS00ZDY1LWE1ZDYtZDVjMjAwNjZkNTUyLnBkZiJ9> |
+| Ley Orgánica Reformatoria al COOTAD, R.O.-3S. 425 (imagen) | 9-XII-2026 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZDQ1OTgxMTQtOTYwOS00ZWVkLWJkOGEtODZlYmQzM2MxOGFmLnBkZiJ9> |
+
+El archivo local es `data/raw/comparacion/losncp-edicioneslegales-2025.pdf`. Los Arts. 1 a 121 de la copia se
+compararon palabra por palabra con el OCR del R.O.-4S. 140 y no hay diferencias de texto.
+
+### Qué texto rige
+
+- La Ley Orgánica de Integridad Pública (R.O.-3S. 68, 26-VI-2025) reformó esta ley. La sentencia 52-25-IN/25
+  (R.O. E.C. 96, 3-X-2025) la declaró inconstitucional.
+- Cuatro días después, el R.O.-4S. 140 sustituyó todo el articulado. La fe de erratas corrige la numeración de
+  dos artículos de la ley reformatoria y la fecha de aprobación, no el texto de la LOSNCP.
+- La Ley Reformatoria del COOTAD agregó el Art. 35.1 y un inciso a los Arts. 71 y 107. La copia no los trae: están
+  transcritos en `data/reformas/losncp.txt`, revisados contra las páginas 53 y 54 de la edición.
+- El R.O.-6S. 142 (13-X-2025) reforma el Código Monetario, no esta ley.
+- Transitoria primera del R.O.-4S. 140: los procedimientos y contratos anteriores, también los que empezaron con
+  la Ley de Integridad Pública, siguen con la norma de la fecha en que empezaron. El modelo cubre solo el texto
+  de hoy.
+- Las disposiciones generales y transitorias no están en el ledger. El Reglamento (Decreto 193, R.O.-9S. 153,
+  28-X-2025) tampoco: donde la Ley le deja una cifra, entra como dato.
+
+### Corte Constitucional
+
+- Sentencia 36-22-IN/26, 19-II-2026 (R.O. E.C. 189, 26-III-2026): <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTJmNjE5NWUtNzg4ZS00ZThjLWIzM2MtOWZlMTUwY2NkNGViLnBkZiJ9>. Desestima la
+  demanda. Dice que el Art. 63 de hoy reproduce el anterior Art. 58.2 (párr. 23) y que la restricción de impugnar
+  solo el precio ya se examinó en la sentencia 2-14-IN/21 (párrs. 31 y 32).
+- La misma sentencia recuerda que la 87-20-IN/23 anuló la frase del anterior Art. 95 que cerraba las acciones
+  constitucionales contra la terminación unilateral (párr. 35). El texto de hoy no la repite.
+- En la búsqueda de la Corte no apareció una sentencia que anule artículos del texto de octubre de 2025.
+
+### Errores del texto
+
+- La copia corta palabras con "¬" y escribe "Art. 89- Devolución" sin punto; `scripts/comparar_citas.py` lo corrige
+  solo para esta norma. Dice "precio jijo" por "precio fijo" (Art. 99).
+- El Art. 68 remite al "artículo 58.3", de la numeración anterior, y el Art. 72 al "artículo precedente", que hoy
+  trata de otra cosa (I-2113). Son errores de la ley, no de la copia.
+
+## Ley Orgánica de la Contraloría General del Estado (LOCGE)
+
+Ley 2002-73, Suplemento del R.O. 595, 12-VI-2002.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la ESPOL | 1-VII-2026 | <https://www.dspace.espol.edu.ec/bitstream/123456789/69289/1/LEY_ORG%c3%81NICA_DE_LA_CONTRALOR%c3%8dA_GENERAL_DEL_ESTADO_1-07-2026.pdf> |
+
+El archivo local es `data/raw/comparacion/locge-edicioneslegales-2026.pdf`. Es la única copia
+consolidada que se leyó: la de Lexis del SERCOP (última reforma 13-X-2025) y la del Ministerio del
+Trabajo no se pudieron bajar el 25-XII-2026 (la conexión se corta).
+
+El ledger tiene 108 filas: los Arts. 1 a 100, seis artículos con punto (18.1, 23.1, 23.2, 23.3, 57.1 y
+66.1) y dos innumerados, tras los Arts. 32 y 76. Coincide con los encabezados del PDF. El Art. 55 está
+derogado (R.O.-2S. 496, 9-II-2024). Las disposiciones transitorias y finales no tienen fila.
+
+### Reformas de 2023 a 2026
+
+| Reforma | Artículos | Se comparó con el Registro Oficial |
+|---------|-----------|-----|
+| R.O.-2S. 245, 7-II-2023 | 45, numeral 14 (transparencia) | sí |
+| R.O.-2S. 496, 9-II-2024 | 18.1, 55 (derogado) y 90 | no |
+| R.O.-4S. 610, 29-VII-2024, vigente desde el 29-VII-2025 | 23.1 a 23.3, 31 (numerales 38 y 39) y 66.1 | sí |
+| R.O.-3S. 68, 26-VI-2025 (Ley Orgánica de Integridad Pública) | 18.1, 30, 31.25, 39 y 57.1 | sí; anulada |
+| R.O.-4S. 140, 7-X-2025 | 18.1, 31.25 y 57.1 | sí (OCR) |
+| R.O.-6S. 142, 13-X-2025 | 2, inciso final | sí (OCR) |
+| R.O.-5S. 316, 1-VII-2026 | innumerado tras el 76 | sí (OCR) |
+
+La Ley Orgánica de Integridad Pública cayó con la sentencia 52-25-IN/25 (R.O. Constitucional 96,
+3-X-2025). La ley del 7-X-2025 volvió a poner los Arts. 18.1, 31.25 y 57.1, pero no los Arts. 30 y 39,
+que en el consolidado tienen otra vez el texto anterior. Ese texto anterior no se comparó con una copia
+previa a junio de 2025.
+
+Se buscaron reformas posteriores al 1-VII-2026 en las ediciones del Registro Oficial reunidas para el
+proyecto (octubre a diciembre de 2026 casi completas, y suplementos de julio a septiembre). No se
+encontró ninguna.
+
+### Precedentes de la Corte Nacional de Justicia
+
+Se leyeron en el sitio de la Corte Nacional.
+
+| Resolución | Artículo | Punto |
+|------------|----------|-------|
+| 10-2021, R.O.-S. 556, 12-X-2021 | 26 | El término es fatal; el informe aprobado tarde es nulo. |
+| 12-2021, R.O.-4S. 573, 9-XI-2021 | 56 | Los 180 días son fatales; caduca la competencia para determinar. |
+| 08-2022, R.O.-2S. 216, 23-XII-2022 | 71 | Los siete años corren solo desde que se hicieron las actividades o actos. |
+| 13-2024, R.O.-2S. 631, 28-VIII-2024 | 48 | Los 60 días son perentorios, para la destitución y para la multa. |
+
+El consolidado trae notas con la 10-2021, la 12-2021 y la 13-2024. No menciona la 08-2022.
+
+### Sentencias de la Corte Constitucional
+
+No se encontró una sentencia que anule un artículo de esta ley.
+
+- **003-09-SIN-CC** (R.O.-S. 644, 29-VII-2009): interpreta el Art. 3. La concesión no transfiere el
+  dominio.
+- **003-17-SIN-CC**: niega la demanda contra el literal a del Art. 30.
+- **5-13-IN/19** (2-VII-2019): la acción penal por peculado y enriquecimiento ilícito no necesita un
+  informe previo de la Contraloría. El Art. 581.1 del COIP hoy dice lo mismo para los delitos contra la
+  administración pública.
+- **55-21-IN/25**: desestima la demanda contra el informe de pertinencia del Art. 18.1. Ese texto ya no
+  rige.
+- **2818-22-EP/26** (16-IV-2026): acepta el caso de una autoridad elegida y destituida, porque los jueces
+  no revisaron si la sanción tenía base legal clara. No anula ningún artículo. Ver I-2810.
+- **45-21-IN/26** (17-XII-2026): desestima la demanda contra el inciso tercero del Art. 71. La falta de
+  resolución de un recurso en un año deja firme la resolución original y no viola el derecho de petición.
+  Lee los Arts. 71 y 85 como complementarios (párrafo 32).
+
+### Remisiones a normas derogadas
+
+El Art. 65 remite al Código Penal y al Código de Procedimiento Penal; la Reformatoria Primera del COIP
+cambió esos nombres por el del COIP. El Art. 70 remite a la Ley de la Jurisdicción Contencioso
+Administrativa; la Reformatoria Primera del COGEP la cambió por el COGEP. El Art. 97 remite a las leyes de
+Contratación Pública y de Consultoría, derogadas en 2008.
+
+### Errores de la copia
+
+El Art. 45 tiene dos numerales con el número 14. No es un error de la copia: la nota del editor dice que
+así salió en el Registro Oficial. El Art. 57 dice "beneficiaría" por "beneficiaria".
+
+## Ley Orgánica de Educación Superior (LOES)
+
+Suplemento del R.O. 298, 12-X-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la UNEMI | 14-VIII-2026 | <https://www.unemi.edu.ec/wp-content/uploads/2026/09/LEY-ORGANICA-DE-EDUCACION-SUPERIOR.pdf> |
+
+La copia se guarda como `loes-lexis-unemi-2026.pdf`. Se contrastó con otras tres copias: la de
+Ediciones Legales que publica el ISTIA (9-IV-2026), la de Lexis que publica la UTPL (14-V-2025) y la
+del CES (2-VIII-2018).
+
+El ledger tiene 235 filas: los Arts. 1 a 211 y veinticuatro artículos con punto (6.1 a 207.2). Doce
+están derogados desde la reforma del R.O.-S. 297, 2-VIII-2018. El Art. 124.1 no está en la copia. Las
+disposiciones generales y transitorias no tienen fila.
+
+Reformas leídas en el Registro Oficial:
+
+| Edición | Qué cambió |
+|---------|------------|
+| R.O.-7S. 38, 14-V-2025 | Art. 70, último inciso; 150.1; 183, literal k |
+| R.O.-2S. 261, 9-IV-2026 | Art. 80, literal d; 94, tercer inciso |
+| R.O.-8S. 347, 14-VIII-2026 | Art. 30, numeral 3; 77, segundo inciso |
+| R.O.-3S. 375, 23-IX-2026 | Art. 13, literal m; agrega el 124.1 |
+| R.O.-7S. 382, 2-X-2026 | Art. 77, segundo inciso; agrega el literal l a los Arts. 86 y 183 |
+
+Las dos últimas son posteriores a la copia. Están en `data/reformas/loes.txt`, transcritas con OCR y
+revisadas contra las páginas (las ediciones son imagen). La del R.O.-7S. 38 y la del R.O.-8S. 347
+también se leyeron con OCR. La ley del R.O.-3S. 375 da seis meses al CES para adecuar su normativa.
+
+Después del 14 de agosto se revisaron los índices mensuales del Registro Oficial de agosto a
+noviembre de 2026 y las leyes publicadas en diciembre hasta el 24. No se encontró otra reforma. La
+Asamblea archivó un proyecto de reforma integral el 26-III-2026 y tramita otro, que no es ley.
+
+Sentencias de la Corte Constitucional:
+
+| Sentencia | Artículos | Resultado |
+|-----------|-----------|-----------|
+| 14-11-IN/20, 22-I-2020 (R.O.-S. 39, 18-II-2020) | 57, 60 | Inconstitucionales los porcentajes de 25 % y 35 %; fija el texto vigente |
+| 12-11-IN/20, 29-VII-2020 (R.O.-S. 90, 23-X-2020) | 42, 43 | Constitucionalidad condicionada; niega lo pedido sobre los Arts. 48, 51, 53, 68, 73 y 89 |
+| 7-17-IN/22, 27-I-2022 | 169, literal o | Constitucional si se respeta el debido proceso |
+| 6-15-IN/20, 22-I-2020 | 41 | Desestimada |
+| 19-11-IN/20, 6-II-2020 | 25 | Desestimada; la norma ya había cambiado en 2018 |
+| 14-21-IN/21, 24-XI-2021 | 55 | Desestimada; sigue el voto desde el segundo año |
+| 59-17-IN/22, 1-VI-2022 | 104 | Desestimada |
+| 35-17-IN/22, 14-XII-2022 | 168 | Desestimada |
+| 12-22-IN/25, 22-V-2025 | 161 | Desestimada |
+
+De la 14-11-IN/20 se leyó la decisión. Las demás se conocen por la ficha del buscador de la Corte y
+por las notas de Lexis.
+
+En los Arts. 57 y 60 la copia trae también el texto anterior a la sentencia 14-11-IN/20;
+`scripts/comparar_citas.py` lo quita. El Art. 209 remite al "artículo 563 del Código Penal", que ya
+no rige desde el COIP. El Art. 196 termina con los literales w y x, que no siguen a su literal e.
+
+Para la I-2417 se leyeron los reglamentos de gratuidad de la UNEMI y de la UNACH, y una resolución
+de la ESPE de 2021 que cita el Art. 11 del reglamento del CES. El reglamento del CES no se abrió.
+
+## Ley Orgánica de Gestión de la Identidad y Datos Civiles (LOGIDC)
+
+R.O.-2S. 684, 4-II-2016.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Corte Constitucional | 13-III-2024 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J2VzY3JpdG8nLCB1dWlkOic2YjE1YjFjOC1hNDQ1LTQxMjEtOGFmMC01YWIxOTk4NTI5ZmQucGRmJ30=> |
+| Lexis, publicado por el Registro Civil | 13-III-2024 | <https://www.registrocivil.gob.ec/wp-content/uploads/downloads/2024/08/2024_LEY_ORGANICA_DE_GESTION_DE_LA_IDENTIDAD_Y_DATOS_CIVILES_13-03-24.pdf> |
+
+El archivo local es `data/raw/comparacion/logidc-lexis-cc-2024.pdf`. Las dos copias tienen el mismo
+número de líneas, palabras y caracteres. Tiene 114 artículos: del 1 al 103, los 75.1 a 75.8, el 78.1,
+el 79.1 y el 79.2.
+
+Reformas: R.O.-S. 790, 5-VII-2016 (registro de residencia); R.O.-S. 345, 8-XII-2020 (Art. 7);
+R.O.-S. 517, 13-III-2024 (36 artículos). La última se leyó en la edición oficial
+(<https://www.registrocivil.gob.ec/wp-content/uploads/downloads/2024/03/RO_LEY_REFORMATORIA_LOGIDAC.pdf>),
+y el texto de los Arts. 25, 31, 78, 78.1, 79, 79.1, 79.2, 80 y 89 del consolidado coincide con ella. La
+edición original de 2016 no se pudo descargar.
+
+El consolidado tiene dos diferencias con la reforma de 2024:
+
+- No recoge sus disposiciones generales. La tercera da 30 días para actualizar el documento de
+  identidad después de cambiar nombres o apellidos, y está en `data/reformas/logidc.txt`, junto al
+  Art. 89.
+- Conserva la disposición transitoria séptima, que la reforma derogó. Trata de la sanción del Art.
+  75.8, también derogado.
+
+Se buscaron reformas posteriores en los índices mensuales del Registro Oficial de abril de 2024 al
+14-XII-2026 y en los suplementos con leyes, hasta el 24-XII-2026. No apareció ninguna que cambie esta
+ley. Veintinueve leyes de ese período están publicadas en imagen y se leyeron con OCR buscando el
+nombre de la ley y el del Registro Civil; en la mayoría solo las diez últimas páginas, donde van las
+disposiciones reformatorias. Dos leyes agregan reglas cercanas fuera de esta:
+
+- El R.O.-3S. 588, 27-VI-2024, agregó al Art. 570 del COIP la consulta a los hijos de víctimas de
+  femicidio sobre su apellido.
+- El R.O.-8S. 347, 14-VIII-2026, sustituyó el Art. 176 del Código de la Niñez y Adolescencia: el
+  Registro Civil inscribe la adopción en el término de tres días desde que se le notifica la
+  sentencia. No cambió los Arts. 46 y 47 de la LOGIDC.
+
+La Resolución 010-DIGERCIC-CGAJ-DPyN-2026 (R.O.-S. 436, 24-XII-2026), que reforma la 009 (R.O.-S. 434,
+22-XII-2026), reconoce de manera temporal las cédulas expiradas de las personas afectadas por el
+fenómeno de El Niño en todo el país, mientras dure el estado de emergencia nacional declarado el
+13-XII-2026 por noventa días. No se formaliza.
+
+Sentencias leídas (parte resolutiva y efectos):
+
+| Sentencia | Artículos | Qué decide | Publicación |
+|-----------|-----------|------------|-------------|
+| [008-17-SCN-CC](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonZGE5NTMyNjktYzRiMi00ZTEzLThhZWEtMGQ2ZjFhNTI2ZmQ5LnBkZid9) | 37 | agregó la frase del desacuerdo sobre el orden de los apellidos; el consolidado ya la recoge | R.O.-S. 34, 14-III-2018 (según Lexis) |
+| [133-17-SEP-CC](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonYmNkNjgyN2QtMDdkMi00YmFiLWIxMTktMWEyOTVjNzZmNTFmLnBkZid9) | 94 | ordenó legislar la rectificación de sexo o género; antecede a la reforma de 2024 | no se verificó |
+| [184-18-SEP-CC](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonYmRhM2VkZTYtYmRmNS00ZDI5LTk0OWMtMGM5M2ZhNjg3NjEwLnBkZid9) | 32, 35 | no puede negarse la inscripción con doble filiación materna o paterna por falta de ley | no se verificó |
+| [10-18-CN/19](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonOTMxZjRkMjgtNGI1NC00ZjI1LWJmOTMtYWRiYWIxMDAwM2RmLnBkZid9) | 52 | el matrimonio es entre dos personas; el consolidado ya lo recoge | R.O.-S. 96, 8-VII-2019 (según Lexis) |
+| [11-18-CN/19](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUyMDIzJywgdXVpZDonMjc0YTAyODYtZGIwZi00NzI4LWI5YWYtNTNmNTU5OGJhZmQ5LnBkZid9) | 52 | el Art. 67 de la Constitución admite el matrimonio de parejas del mismo sexo | R.O.-S. 96, 8-VII-2019 (según Lexis) |
+| [42-21-CN/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidjNTdkMmJkYS01MzYzLTQwMGYtOWM0NC1lMWU4ZGY2OWJmMDIucGRmJ30=) | 37 | un juez puede cambiar el orden de los apellidos de una persona menor de edad por afectación a su integridad psíquica; efecto en casos análogos | R.O. E.C. 15, 14-III-2022 |
+| [6-17-IN/25](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidlZTg1YjAwZC0wNzI1LTQxOTAtOTkxZi03OTgzZTJkODEzMTAucGRmJ30=) | 37, 46, 47, 94 | inconstitucional el Art. 37, con efecto diferido hasta que la Asamblea legisle (la decisión nombra el artículo entero; los párrafos 108 y 110, su inciso segundo); los Arts. 46, 47 y 94 no son contrarios a la Constitución | R.O. E.C. 176, 9-III-2026 |
+| [4-24-CN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxMzQ3N2ViNi1hNDBjLTRlYTItOGEzZS1jMDM5MjUyNmZkNGMucGRmJ30=) | 94 | los adolescentes pueden rectificar la mención de género con sus representantes e informes psicosociales; efecto en casos análogos | R.O. E.C. 183, 25-III-2026 |
+| [1313-19-JP/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidlY2EzYWUyYi1hOWYyLTQzY2QtYjQ1My1lNjM3MTYyZDY4YzEucGRmJ30=) | 94 | aplica la 4-24-CN/26 a otro caso | R.O. E.C. 239, 15-V-2026 |
+| [4-23-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicyOTMzODZjYi1jN2Y0LTQ4ODItYjllOS1lZWQ4MzQzM2ZhMTEucGRmJ30=) | 94.17 | la discapacidad consta en la cédula salvo que el titular pida ocultarla; efecto diferido seis meses | R.O. E.C. 341, 23-XI-2026 |
+| [806-24-JP/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidiNWRmYmQ0YS1jNzY4LTQwZWUtOWVlNi1kYzAxZDI4MWRmZWEucGRmJ30=) | 35, 80 | filiación por voluntad procreacional en reproducción asistida; efecto en casos análogos | no se encontró la edición |
+
+Los seis meses de la 4-23-IN/26 vencen el 23 de mayo de 2027. El texto nuevo del Art. 94, numeral 17,
+rige desde el día siguiente (Código Civil, Art. 34).
+
+El Reglamento de la ley (Decreto 294, R.O.-2S. 579, 14-VI-2024, reformado por el Decreto 462,
+R.O.-4S. 690, 25-XI-2024) consta en los índices, no se leyó y no se formaliza.
+
+## Ley Orgánica de Regulación y Control del Poder de Mercado
+
+R.O.-S. 555, 13-X-2011.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por la Superintendencia de Competencia Económica | 24-VII-2026 | <https://www.sce.gob.ec/sitio/wp-content/uploads/2026/11/401-01-3.1-LORCPM-JULIO-2026.pdf> |
+| Lexis, publicado por la Superintendencia de Competencia Económica | 22-I-2024 | <https://www.sce.gob.ec/sitio/wp-content/uploads/2025/02/LEY-ORGA%CC%81NICA-DE-REGULACIO%CC%81N-Y-CONTROL-DEL-PODER-DE-MERCADO-Lexis-22-01-2024.pdf> |
+
+Las citas se comparan con la copia de 2026 (`lorcpm-lexis-sce-2026.pdf`), corregida en el Art. 80 con
+`data/reformas/lorcpm.txt`.
+
+Reformas y sentencias que cambian el texto que se usa:
+
+- **R.O.-S. 311, 16-V-2023** (primer suplemento). Su Disposición Reformatoria Segunda tiene 25
+  numerales. Cambia el nombre de la Superintendencia; sustituye los Arts. 2, 11, 13, 29, 30, 58 y
+  80, el inciso primero del Art. 9 y el segundo del Art. 36; pasa la prueba, la audiencia y las
+  medidas preventivas al órgano de resolución (Arts. 59, 60 y 62); cambia la multa por no dar
+  información (Art. 79), y agrega los Arts. 27.2, 56.1 y 64.1. Deroga los Arts. 10 y 66.
+- **R.O.-3S. 113, 29-VIII-2025** (Ley Orgánica de Regulación contra la Competencia Desleal).
+  Sustituye los Arts. 1 y 37. Deroga los Arts. 25, 26, 27 y 27.2, el inciso final del Art. 28 y las
+  letras a), b), i) y j) del numeral 1 y c) del numeral 2 del Art. 78.
+- **Sentencia 43-24-IN/26, R.O. E.C. 276, 24-VII-2026.** Declara inconstitucionales por la forma, con
+  efecto retroactivo, los numerales 6, 7, 20 y 23 de la Reformatoria Segunda de 2023 (Arts. 9, 11,
+  78 y 80), porque lo publicado no era el texto de la objeción presidencial. El auto de aclaración,
+  en la misma edición, dice en su párrafo 24 que "no se dispuso que normas derogadas cobren
+  nuevamente vigencia".
+- **R.O.-7S. 333, 24-VII-2026.** La Presidencia publica los textos que rigen en lugar de los anulados.
+  Está en imagen (páginas 4 a 8) y se leyó con OCR; el Art. 80 se revisó contra las páginas. Los
+  Arts. 9 y 11 de la copia de Lexis coinciden con esa edición.
+- **Sentencia 53-11-IN/21, R.O. E.C. 6, 25-II-2022.** El Art. 28 es constitucional solo con la
+  interpretación que fija el decisorio 2. Desestima las demandas contra los Arts. 32, 33 y 35.
+
+La Corte desestimó las demandas contra el Art. 46 (año sin ejercer en la materia, sentencia
+16-21-IN/25) y el Art. 69 (caución del cincuenta por ciento, sentencia 88-21-IN/25). De esas dos se
+leyó solo la ficha de la Corte.
+
+Errores de la copia de 2026:
+
+- **Art. 80.** Imprime el texto anulado, que da la metodología de cálculo a la Superintendencia,
+  aunque su propia nota dice que se envió otro. En el texto que rige la metodología es de la Junta de
+  Regulación.
+- **Art. 78, numeral 1, letra i).** La copia la da por derogada, sin mencionar que el R.O.-7S. 333
+  publicó un texto para ella (I-3001).
+
+Remisiones que la ley dejó desactualizadas: el Art. 64.1 nombra el Art. 27 y la letra a) del
+Art. 78.1, ya derogados; el Art. 67 nombra el recurso de reposición, derogado en 2023; el Art. 81.d
+remite a la letra g) del Art. 78.1 cuando describe la h); y el Art. 18 remite al artículo anterior,
+que solo calcula el volumen de negocios.
+
+No están en la ley, y el modelo los recibe como dato: el monto del Art. 16, letra a), los criterios
+de la regla de mínimis (Art. 13) y el monto de las ayudas del Art. 34. Los fija la Junta de
+Regulación.
+
+No se halló una reforma posterior al 24-VII-2026 en las ediciones del Registro Oficial de julio a
+diciembre de 2026 que se pudieron leer.
+
+## Ley de Inquilinato
+
+Codificación, R.O. 196, 1-XI-2000.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado en gob.ec | 30-XII-2016 | <https://www.gob.ec/sites/default/files/regulations/2025-03/LEY_DE_INQUILINATO_2016.pdf> |
+
+Las citas se comparan con esa copia (`inquilinato-edicioneslegales-2025.pdf`; el año es el de la carga
+en gob.ec) y con `data/reformas/inquilinato.txt`, que transcribe la reforma de 2026. En los artículos
+que la reforma no sustituyó, una copia de Lexis de 2022 trae el mismo texto, salvo tildes, una
+letra en el Art. 14 y "notaria" por "notaría" en el Art. 29.
+
+Reformas:
+
+- **R.O.-S. 506, 22-V-2015** (COGEP, disposición reformatoria décima). No derogó la parte procesal: la
+  reescribió. Sustituye el inciso tercero del Art. 19 y los Arts. 29, 42, 43, 45, 46, 48 y 51, y reforma
+  el Art. 47. Las controversias pasan al procedimiento sumario. La copia de Ediciones Legales cita esta
+  edición como "R.O. 509-S" en varias notas; es la 506.
+- **R.O.-6S. 913, 30-XII-2016.** Reforma el Art. 47: la declaración juramentada se hace "en cualquier
+  momento ante Notario".
+- **R.O.-7S. 433, 21-XII-2026** (Ley Reformatoria a la Codificación de la Ley de Inquilinato), publicada
+  como imagen. Sustituye los Arts. 1 a 7, 11, 12, 18, 22, 23, 26 a 28, 33, 36, 39 a 41, 50 y 56 y el
+  primer párrafo del Art. 42; agrega un inciso al Art. 17 y los Arts. 27.1 a 27.7, 33.1 y 46.1; deroga
+  los Arts. 24, 25, 38, 43, 44, 54, 55, 57, 60 y 62. Su disposición general primera cambia "Juez de
+  Inquilinato" por "juez competente" en toda la ley, lo que toca los Arts. 14, 19, 45 y 53. El texto se
+  leyó con OCR a dos resoluciones y se revisó contra las páginas 9 a 30 del PDF.
+
+Sentencias de la Corte Constitucional:
+
+- **007-15-SCN-CC, 3-VI-2015.** Condiciona la consignación del Art. 42: primero se admite la apelación y
+  después el tribunal superior ordena consignar, en un término de hasta quince días (I-3321).
+- **64-20-EP/24, 3-X-2024.** Aplica esa condición al Art. 42 con el texto del COGEP y deja sin efecto los
+  autos que negaron la apelación por falta de consignación.
+- **003-16-SCN-CC, 22-III-2016.** Niega la consulta sobre el inciso final del Art. 48.
+
+## Ley de Propiedad Horizontal
+
+Codificación 2005-013, R.O. 119, 6-X-2005.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado en gob.ec | 27-IX-2011 | <https://www.gob.ec/sites/default/files/regulations/2025-11/Documento_Ley-propiedad-horizontal.pdf> |
+| Lexis, publicado por la EPMHV de Quito | 27-IX-2011 | <https://epmhv.quito.gob.ec/wp-content/uploads/2026/02/Ley-de-propiedad-horizontal.pdf> |
+
+Las citas se comparan con la copia de Ediciones Legales
+(`propiedad-horizontal-edicioneslegales-2025.pdf`). Las dos copias coinciden palabra por palabra en los
+artículos. No se encontró una reforma de la ley posterior al 27-IX-2011.
+
+- **R.O.-S. 543, 27-IX-2011.** Sustituye los Arts. 1, 2, 3 y 13, reforma los Arts. 5, 7, 10, 11 y 12, y
+  agrega un artículo después del 10 y otro después del 23.
+- **R.O.-S. 506, 22-V-2015** (COGEP, disposición reformatoria primera, numeral 2). En todas las leyes
+  cambia "juicio verbal sumario" por "procedimiento sumario". Toca el Art. 7. Ninguna de las dos copias
+  lo recoge; está en `data/reformas/propiedad-horizontal.txt`.
+
+El Reglamento General (Decreto 1229, R.O. 270, 6-IX-1999) fija lo que la ley no dice y no se formaliza:
+votos según la alícuota (Arts. 34 y 39), convocatoria con ocho días hábiles (Art. 37), quórum de más del
+50 % de las alícuotas en primera convocatoria y con los presentes en la segunda (Art. 39), decisiones por
+más de la mitad de los votos de los concurrentes (Art. 42) y un fondo de reserva de al menos el 5 % de los
+gastos comunes (Art. 31). Lo reformó el Decreto 462 (R.O.-4S. 339, 3-VIII-2026), que restringe el uso de
+bienes comunes no indispensables a quien está en mora, con aviso previo de cinco días, y confirma que la
+mora impide votar. Se leyó con OCR; no se transcribió.
+
+## Código de la Niñez y Adolescencia
+
+Ley 2002-100, R.O. 737, 3-I-2003.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Defensoría del Pueblo | R.O.-8S. 347, 14-VIII-2026 | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3820/7/C%c3%b3digo%20de%20la%20Ni%c3%b1ez%20y%20Adolescencia%2c%20CNA.pdf> |
+
+El archivo local es `data/raw/comparacion/cona-edicioneslegales-2026.pdf` (132 páginas). Las copias
+que se encontraron en otros sitios del Estado son anteriores.
+
+El 2 de octubre de 2026 el código cambió otra vez (R.O.-7S. 382, ley contra el reclutamiento de
+niñas, niños y adolescentes, Arts. 4 a 23). La copia todavía no trae ese cambio. La edición del
+Registro Oficial está en imagen; se leyó con OCR y se revisó contra las páginas 17 a 29. La
+transcripción está en `data/reformas/cona.txt`: agrega los Arts. 30.1, 47.1, 47.2, 67.1, 74.1, 74.2 y
+192.1, y reforma los Arts. 30, 50, 57, 192, 193, 206, 211, 217, 317, 391, 396, 424 y 425.
+
+### Reformas revisadas
+
+| Reforma | Registro Oficial | Qué cambió | Cómo se revisó |
+|---------|------------------|------------|----------------|
+| Ley de alimentos | R.O.-S. 643, 28-VII-2009 | Sustituye los Arts. 126 a 147 por 45 artículos sin número | Notas de la copia |
+| COIP | R.O.-S. 180, 10-II-2014 | Libros Cuarto y Quinto | Los Arts. 334-A, 343, 347, 385 y 388 se compararon palabra por palabra con el COIP |
+| COGEP | R.O.-S. 506, 22-V-2015 | Deroga los Arts. 271 a 283, 292 y 293 y el trámite de alimentos | Notas de la copia |
+| Integridad Pública | R.O.-3S. 68, 26-VI-2025 | Arts. 331, 334-A, 342, 343, 347, 371, 385 y 388 | Inconstitucional, ver abajo |
+| Agilización de la adopción | R.O.-8S. 347, 14-VIII-2026 | Adoptabilidad y adopción | Los plazos de los Arts. 158, 158.5, 162, 168.1 a 168.4, 174, 176, 179 y 270 se compararon con la imagen del Registro Oficial |
+| Reclutamiento | R.O.-7S. 382, 2-X-2026 | Ver arriba | Imagen del Registro Oficial |
+
+La Asamblea aprobó otra reforma el 22 de diciembre de 2026, sobre tenencia, boletas de apremio y
+pensiones, según la prensa. No aparece publicada hasta el R.O. 436, del 24 de diciembre. Cuando se
+publique habrá que revisar los módulos de patria potestad y de alimentos.
+
+### Sentencias de la Corte Constitucional
+
+| Sentencia | Artículo | Efecto en el modelo |
+|-----------|----------|---------------------|
+| 28-15-IN/21 (R.O. E.C. 262, 17-I-2022) | 106 | Quita la preferencia por la madre. La copia imprime las dos frases en negrita, con una nota |
+| 52-25-IN/25 (R.O. E.E. 96, 3-X-2025) | 331 y otros siete | Declara inconstitucional la Ley de Integridad Pública y ordena, para este código, "restituir de inmediato el estándar previo" |
+| 9-17-CN/19 (9-VII-2019) | 357 | Quien tramitó la instrucción o la evaluación no puede llevar el juicio |
+| 71-23-IN/26 (21-V-2026) | 110 | Agrega la autorización de salida para personas refugiadas en reasentamiento |
+| 109-21-IN/26 (27-VIII-2026) | 153.4 y 159.6 | Desestima la demanda; la regla de las parejas sigue |
+| 012-17-SIN-CC (10-V-2017) | innumerados 24, 25 y 27 | Sin prohibición de salida ni apremio personal para obligados subsidiarios |
+| 048-13-SCN-CC (4-IX-2013) | innumerado 15 | El ingreso se toma sin el aporte al IESS |
+| 200-12-JH/21 (1-XII-2021) | 125 | El apremio por retención indebida es el último recurso |
+
+De las sentencias 15-19-CN/22, 47-21-CN/26, 50-14-IN/22, 513-20-JH/26, 239-17-EP/22, 6-17-IN/25,
+80-24-IS/26 y 83-15-IN/21 solo se leyó el resumen de la ficha. Ninguna se usa en el modelo.
+
+### Errores de la copia
+
+Son del texto publicado o de la digitalización. No se corrigen en las citas; se cita otra parte.
+
+- Remisiones rotas: el Art. 149 remite a los Arts. 129 y 131, derogados; el 182 se remite a sí mismo;
+  el 178 al numeral 3 del 115; el 251 al 53, y la regla está en el 54; el 285 al 277 y el 286 al 131,
+  derogados.
+- Letras mal reconocidas: Arts. 37 ("escola]?"), 113 ("jueza c juez", "certiñcado"), 158.1 ("e1 caso",
+  "adaptabilidad"), 158.4 ("adapción"), 158.5 ("Prccedimiento"), 168.4 ("motivarón"), 252 ("de ia
+  servidora"), 269, 269.1 ("prívación") y 270 ("entorne").
+- El Art. 158.4 dice "su informe" y el Registro Oficial, "el informe".
+
+## Código Orgánico Administrativo (COA)
+
+R.O.-2S. 31, 7-VII-2017. Tiene 344 artículos. La copia que se cita es la de Ediciones Legales, que ya
+trae el texto que puso la Corte Constitucional en el Art. 281.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Defensoría Pública (se cita) | 13-I-2026 | <https://biblioteca.defensoria.gob.ec/handle/37000/4259> |
+| Lexis, publicado por el Cuerpo de Bomberos de Quito (contraste) | 13-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/coa26.pdf> |
+
+El archivo local es `data/raw/comparacion/coa-edicioneslegales-2026.pdf`. Las dos copias tienen los
+mismos 344 artículos. Aparte de encabezados, notas y erratas, solo difieren en los Arts. 45 y 281.
+
+### Reformas
+
+| Publicación | Artículos |
+|-------------|-----------|
+| R.O.-S. 111, 31-XII-2019 | 275 y 281 |
+| R.O.-2S. 245, 7-II-2023 | 207 |
+| R.O.-4S. 268, 14-III-2023 | 137 |
+| R.O.-2S. 496, 9-II-2024 | 251 |
+| R.O.-S. 525, 25-III-2024 | 277, 296 y 302 |
+| R.O.-6S. 142, 13-X-2025 | 274, 275, 276 y 278 |
+
+Las demás reformas que lista la copia tocan disposiciones generales. La del R.O.-6S. 142 se leyó con
+OCR en el Registro Oficial (págs. 55 a 57) y coincide con la copia. La repetición "facilidades de pago
+de pago" del Art. 276, número 4, viene del Registro Oficial. Las otras se conocen por las notas de la
+copia.
+
+### Sentencias de la Corte Constitucional
+
+| Sentencia | Publicación | Efecto |
+|-----------|-------------|--------|
+| 29-21-IN/24 | R.O. E.C. 512, 25-II-2025 | Condiciona el Art. 45: no se suprimen por decreto entidades creadas por la Constitución o la ley |
+| 52-25-IN/25 | R.O. E.C. 96, 3-X-2025 | Anula la Ley de Integridad Pública, que había agregado un inciso al Art. 45 |
+| 40-21-IN/25 | R.O. E.C. 149, 13-I-2026 | Sustituye el cuarto inciso del Art. 281: la garantía que levanta las cautelares es por el valor del título y sus intereses hasta la emisión |
+| 71-22-IN/26 | R.O. E.C. 240, 15-V-2026 | Desestima la demanda contra los veinticuatro meses del Art. 277. No cambia el texto |
+
+La 29-21-IN/24, la 40-21-IN/25 y la decisión de la 71-22-IN/26 se leyeron en el Registro Oficial. La
+52-25-IN/25 se conoce por la nota de la copia. La de Lexis todavía imprime el inciso anulado del Art.
+45 y el cuarto inciso anterior del Art. 281.
+
+### Después del 13 de enero de 2026
+
+El 25-XII-2026 se buscó "Código Orgánico Administrativo" en las leyes de 2026 disponibles del Registro
+Oficial, con OCR cuando venían en imagen: números 223, 229, 234, 236, 261, 290, 298, 305, 316, 320, 323,
+329, 336, 343, 347, 359, 360, 375, 380, 382, 392, 405, 407, 425 y 433. Varias remiten al COA y ninguna
+lo reforma. En la Asamblea hay un proyecto de reforma al COA presentado el 31-VII-2026, según el
+resultado de una búsqueda; no se abrió el texto.
+
+### Errores de la copia
+
+El Art. 124 tiene las palabras desordenadas en su última frase, el Art. 137 tiene partida la frase
+"realizados de forma verbal" y el encabezado del Art. 201 está mezclado con el texto. Hay erratas
+menores en los Arts. 232, 251, 266, 277, 282, 285, 303 y 311. No se cita ninguna de esas frases.
+
+## Ley Orgánica de la Función Legislativa
+
+Ley s/n, R.O.-S. 642, 27-VII-2009. La reforma más amplia es la del R.O.-S. 326, 10-XI-2020.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por el INAMHI | 13-X-2025 | <https://www.inamhi.gob.ec/Lotaip/Juridico/2026/CompletosSinConcordancias_LEY_ORGANICA_DE_LA_FUNCION_LEGISLATIVA_LOF.pdf> |
+
+El archivo local es `data/raw/comparacion/lofl-edicioneslegales-2026.pdf` (115 páginas). Solo se
+leyó una copia consolidada.
+
+Reformas que la copia anota: R.O. 63, 10-XI-2009; R.O.-S. 130, 28-I-2020; R.O.-S. 326, 10-XI-2020;
+R.O.-S. 443, 3-V-2021; R.O.-4S. 584, 21-VI-2024; R.O.-3S. 68, 26-VI-2025; R.O.-6S. 142, 13-X-2025.
+
+Sentencias de la Corte Constitucional que anota:
+
+- **001-12-SIN-CC** (R.O.-S. 670, 27-III-2012). Declaró inconstitucional el inciso segundo del
+  Art. 63, que enviaba las reformas de esta ley directamente al Registro Oficial, sin sanción
+  presidencial. La copia todavía lo imprime, con una nota. `data/reformas/lofl.txt` lo quita. Se
+  leyó la decisión.
+- **009-13-SIN-CC** (R.O.-3S. 93, 2-X-2013). Cambió el Art. 72. La copia recoge el cambio.
+- **009-15-SIN-CC** (R.O.-S. 504, 20-V-2015). Trata del tercer inciso del Art. 75 anterior, que la
+  reforma de 2020 sustituyó. Se leyó la ficha del buscador de la Corte, no la decisión.
+- **52-25-IN/25** (R.O. E.C. 96, 3-X-2025). Afectó la reforma del Art. 9, numeral 24, del R.O.-3S. 68.
+  El R.O.-6S. 142 sustituyó después el numeral.
+
+Notas sobre artículos formalizados:
+
+- **Art. 9, numeral 24.** Rige el texto de la disposición reformatoria quinta de la ley del R.O.-6S.
+  142, 13-X-2025, que habla de una sola Junta. Se leyó en la edición, que está en imagen, y coincide
+  con la copia. Los Arts. 95.1 a 95.6 todavía hablan de dos juntas (I-2622).
+- **Un numeral sobre la UAFE que nunca rigió.** La ley contra el lavado de activos (R.O.-4S. 610,
+  29-VII-2024) agregaba un numeral 24 al Art. 9 desde el 29-VII-2025. La Ley Orgánica de Inteligencia
+  (R.O.-4S. 57, 11-VI-2025), disposición derogatoria tercera, lo derogó antes de esa fecha. La copia
+  hace bien en no imprimirlo.
+- **Art. 64.** Pide mayoría calificada para ratificar un proyecto ante una objeción parcial. El Art.
+  138 de la Constitución, enmendado en el R.O.-3S. 568, 30-V-2024, pide mayoría absoluta (I-2612).
+
+Errores de la copia o del texto:
+
+- Al final del Art. 101 la copia imprime un resto de la ley reformatoria ("Artículo 89.- En el
+  artículo 103"). No es parte del artículo.
+- El Art. 83, numeral 3, remite a un literal b del numeral 2 que no existe.
+- La numeración pasa del Art. 109.15 al 109.17.
+
+Un proyecto de reforma fue objetado totalmente por la Presidencia de la República y otros dos se
+tramitan unificados en comisión, según notas de la Asamblea Nacional
+(<https://www.asambleanacional.gob.ec/es/node/112747>,
+<https://www.asambleanacional.gob.ec/es/node/118320>). No se encontró ninguno publicado como ley.
+
+## Código Orgánico de la Función Judicial
+
+R.O.-S. 544, 9-III-2009.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por el Consejo de la Judicatura | R.O. E.C. 189, 26-III-2026 | <https://www.funcionjudicial.gob.ec/resources/pdf/codigoorganicodelafuncionjudicial.pdf> |
+
+Solo se leyó una copia consolidada. Tres leyes de 2026 reformaron el Código después de esa fecha. Se publicaron
+como imagen, se leyeron con OCR y se cotejaron con la página. Sus textos están en `data/reformas/cofj.txt`:
+
+- **R.O.-8S. 347, 14-VIII-2026** (agilización de la adopción, Art. 2). Agregó el numeral 15 del Art. 107.
+- **R.O.-7S. 382, 2-X-2026** (reclutamiento de niñas, niños y adolescentes, Art. 60). Agregó el Art. 23.1.
+- **R.O.-8S. 407, 11-XI-2026** (Ley Antimafias, Arts. 31 y 32). Agregó un inciso al Art. 90.1 y sustituyó el numeral 2 del
+  Art. 329.
+
+Reformas que más cambian los artículos formalizados:
+
+- **R.O.-2S. 490, 13-VII-2011.** Cambió la integración y las atribuciones del Consejo de la Judicatura.
+- **R.O.-S. 180, 10-II-2014 (COIP) y R.O.-S. 506, 22-V-2015 (COGEP).** Cambiaron la competencia penal, los conjueces y las
+  notarías.
+- **R.O.-S. 345, 8-XII-2020.** Sustituyó las infracciones de los Arts. 107 y 108, agregó los Arts. 109.1 a 109.4 sobre error
+  inexcusable, los Arts. 173.1 y 173.2, y los jueces especializados de los Arts. 230.1 a 230.3.
+- **R.O.-S. 279, 29-III-2023.** Reformó el tribunal penal (Arts. 222 y 223) y agregó el Art. 109, numeral 19.
+
+Sentencias de la Corte Constitucional. De todas se leyó la decisión:
+
+- [3-19-CN/20](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOiczOGJiNmFhZC1lNmNmLTRmMDItOTQyZi1kMjc1YzMwM2U1NTUucGRmJ30=).
+  Condicionó el Art. 109, numeral 7: no hay sumario sin una declaración judicial previa y motivada.
+- [35-12-IN/20](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxYjllNWIzZi1kZmVlLTRjYjktOWY5MS1kODQ3ZDMyYjdkZTgucGRmJ30=).
+  Cambió una frase del primer inciso del Art. 304 y dejó en pie los tramos de la participación del Estado.
+- [10-09-IN y acumulados/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkY2M0OTIwNy1iODlkLTQ4OWYtOThjZC0yZjMxMDUxN2I5MjAucGRmJ30=).
+  Condicionó los Arts. 33, 269 numeral 5 y 336, y quitó del Art. 207.3 la categoría que se pedía a los jueces de carrera
+  (I-2535 e I-2538).
+- [9-22-IN/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidmYzlhYzUyNS1mODZmLTRkOTItODAzOS01MTYxYTJiNDg5ODAucGRmJ30=).
+  Condicionó el Art. 230.1 a los delitos del párrafo 97 de la sentencia y a los parámetros del Art. 369 del COIP.
+- 51-25-IN/25 y 52-25-IN/25 (R.O. E.C. 96, 3-X-2025). Anularon la Ley de Solidaridad Nacional, con efecto retroactivo, y la Ley de Integridad
+  Pública, que habían cambiado los Arts. 108, 109 y 230.1 y agregado el Art. 269.1 (I-2540).
+- [78-23-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxMjI0YmY4ZC05MDM3LTQ0ZmYtOWQ4YS0zZGNlZjM5YzhmMjYucGRmJ30=).
+  Exceptuó del Art. 329, numeral 3, a los abogados en interdicción por insolvencia fortuita.
+- [78-22-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicyOWRhZGQ2OS0xMWY0LTQyNmMtYWJkZi1hYzgyMWQ2Y2EzMTkucGRmJ30=)
+  (R.O. E.C. 296, 27-VIII-2026). Condicionó los Arts. 324 y 332: vale el título extranjero inscrito como tercer nivel en Derecho.
+
+Resolución [056-2026](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzM3MzYyNTctMDNjNi00MDAxLWFkNTMtOTk0OWE4Y2MzYzA2LnBkZiJ9)
+del Consejo de la Judicatura (R.O.-5S. 268, 20-IV-2026). Fija la tabla de la participación del Estado en los ingresos notariales, que el
+Art. 304 deja en manos del Consejo. Reemplazó a la de la
+[Resolución 005-2023](https://www.funcionjudicial.gob.ec/resources/pdf/resoluciones/2023/005-2023.pdf) (I-2539). No se cita entre comillas.
+
+Notas sobre la copia:
+
+- El Art. 322 no tiene encabezado. Según una nota de la copia, el Código Orgánico Administrativo (R.O.-2S. 31, 7-VII-2017)
+  derogó tácitamente los Arts. 318 a 322; la reforma de 2020 volvió a escribir los Arts. 318 a 321.
+- El título del Art. 230.1 conserva la mención al conflicto armado interno, que ya no está en el texto.
+
+## Ley Orgánica de Participación Ciudadana
+
+Ley s/n, R.O.-S. 175, 20-IV-2010.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, publicado por la Superintendencia de Ordenamiento Territorial | 21-VI-2024 | <https://www.sot.gob.ec/wp-content/uploads/2024/11/16.-Ley-Organica-de-Participacion-Ciudadana.pdf> |
+| Copia del Tribunal Contencioso Electoral, usada solo para comparar | 7-II-2023 | <https://www.tce.gob.ec/wp-content/uploads/2023/08/Ley-Organica-Participacion-Ciudadana.pdf> |
+
+El archivo local es `data/raw/comparacion/lopc-edicioneslegales-2024.pdf`. No se encontró una copia
+de Lexis.
+
+Reformas confirmadas en el Registro Oficial:
+
+| Edición | Qué cambió |
+|---------|------------|
+| R.O. 445, 11-V-2011, Art. 2 | Revocatoria: Arts. 25, 26 (primer inciso) y 27, y un innumerado tras el 25 y otro tras el 26 |
+| R.O.-2S. 245, 7-II-2023, reformatoria quinta | Art. 34: inhabilita a las organizaciones que incumplen la LOTAIP |
+| R.O.-4S. 584, 21-VI-2024 (en imagen, leído con OCR) | Arts. 4, 36, 40, 44, 45, 74.1, 75, 76, 77 y 87 |
+| R.O.-3S. 112, 28-VIII-2025, reformatoria segunda (Ley Orgánica de Transparencia Social) | Arts. 30, 33 y 36 y cinco innumerados tras el 36 |
+
+La última es posterior a la copia. Su texto está en `data/reformas/lopc.txt`. La reforma de 2020 al
+Código de la Democracia (R.O.-S. 134, 3-II-2020) no aparece entre las fuentes de esta ley.
+
+Un error de la copia: el Art. 26 aparece sin su segundo inciso, que pide el 15 % del registro
+nacional para revocar a la Presidencia. La ley de 2011 manda sustituir solo "el primer inciso del
+artículo 26" y el segundo está en el R.O.-S. 175. Se agregó en `data/reformas/lopc.txt` (I-2701). La
+copia de 2015 de Ediciones Legales publicada por ETAPA tampoco lo trae.
+
+La ley tiene dos Títulos IV en el Registro Oficial; la copia lo advierte y conserva la numeración.
+
+Sentencias de la Corte Constitucional leídas:
+
+| Sentencia | Efecto |
+|-----------|--------|
+| 001-11-SIO-CC (R.O.-S. 378, 4-II-2011) | Suspendió las revocatorias hasta que la Asamblea las regulara; de ahí la reforma de 2011 |
+| 019-15-SIN-CC, 24-VI-2015 | Negó la demanda contra la escala del Art. 26: el 10 % de la Constitución es un piso |
+| 38-14-AN/20 (R.O. E.C. 61, 4-VIII-2020) | Quitó "empezar a" del Art. 10: en 180 días hay que decidir. La copia ya lo recoge |
+| 1-18-IP/24, 21-II-2024 | Art. 9: la inadmisión solo puede fundarse en requisitos de la ley |
+| 1149-19-JP/21, 10-XI-2021 | Consulta ambiental: consulta el Estado, a toda comunidad que pueda ser afectada |
+| 273-19-JP/22, 27-I-2022, y 1296-19-JP/25, 13-XI-2025 | Art. 83 en la consulta previa sin consentimiento: motivación reforzada |
+| 22-18-IN/21, 8-IX-2021, y 51-23-IN/23, 9-XI-2023 | El Art. 184 del Código del Ambiente no reemplaza la consulta previa; el Decreto 754 es inconstitucional por reserva de ley, con efectos diferidos |
+
+Hay demandas contra la Ley Orgánica de Transparencia Social (118-25-IN y 159-25-IN). No se encontró
+sentencia ni suspensión hasta el 25-XII-2026.
+
+Para buscar reformas posteriores se revisaron los índices mensuales del Registro Oficial de julio de
+2024 a diciembre de 2026 y los suplementos de diciembre de 2026 hasta el 24. En las leyes publicadas
+desde el 28-VIII-2025 que esos índices listan (las que están en imagen, con OCR) no aparece otra reforma a
+esta ley. No se leyeron nueve leyes en imagen de julio de 2024 a mayo de 2025, anteriores a la
+última reforma.
+
+## Ley Orgánica de Recursos Hídricos, Usos y Aprovechamiento del Agua
+
+Ley s/n, R.O.-2S. 305, 6-VIII-2014. No tiene reformas.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Ediciones Legales, publicado por el municipio de Antonio Ante | No reformado | <https://www.antonioante.gob.ec/AntonioAnte/wp-content/documentos/BaseLegal20260305/LEY_ORGANICA_DE_RECURSOS_H%C3%8DDRICOS_APROVECHAMIENTO_%20AGUA.pdf> |
+| Edición de la Asamblea Nacional (texto del R.O.-2S. 305) | 6-VIII-2014 | <https://www.asambleanacional.gob.ec/sites/default/files/recuros-hidricos-ocr_0.pdf> |
+
+El archivo local es `data/raw/comparacion/lorhuaa-edicioneslegales-2026.pdf`. La carpeta del municipio lleva
+la fecha 5-III-2026. De la edición de la Asamblea se comprobaron los plazos y las cifras de los Arts. 19, 46,
+87, 102, 125, 132, 141, 161 y 162 y de las transitorias, y la palabra "inferior" del Art. 126, literal d).
+
+### Vigencia: sentencia 45-15-IN/22
+
+Sentencia de 12-I-2022, R.O. E.C. 34, 6-V-2022, leída completa el 25-XII-2026:
+<https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkMjZkZDQ3ZC03NzQyLTRhMzQtOGFmOS1hY2M2OWY4NGEyYTYucGRmJ30=>.
+
+- Declara inconstitucionales por la forma la ley y su reglamento (Decreto Ejecutivo 650), por defectos de la
+  consulta prelegislativa (Constitución, Art. 57, numeral 17). No analiza el fondo de los artículos (párr. 83).
+- Las dos normas siguen vigentes hasta que se apruebe una nueva ley (decisión 2 y párr. 97). No hay fecha fija.
+- El plazo de doce meses desde la publicación es del Presidente de la República, para elaborar y presentar el
+  proyecto. Venció el 6-V-2023. A la Asamblea Nacional la sentencia no le fijó plazo.
+- Mientras rija, la ley se interpreta de la manera más favorable a los derechos (párr. 100).
+
+Después de la sentencia, la Asamblea archivó dos proyectos de reforma: uno por 133 votos en 2022
+(<https://www.asambleanacional.gob.ec/es/noticia/79795-asamblea-trabajara-en-un-nuevo-proyecto-de-ley-de>) y otro
+por 140 votos el 8-XII-2026
+(<https://www.asambleanacional.gob.ec/es/noticia/120971-pleno-archivo-propuesta-de-reformas-sobre>). Su lista de
+leyes aprobadas no trae una nueva ley de aguas hasta el 11-XI-2026. La Corte aplicó el Art. 59 como derecho
+vigente en la sentencia 7-23-EI/26 (párr. 70; R.O. E.C. 367, 14-XII-2026).
+
+### Cantidad vital de agua
+
+La fija un acuerdo ministerial: 200 litros por habitante y día (Acuerdo 2017-1523, R.O. 41, 21-VII-2017) y 121
+litros desde el R.O.-3S. 726, 21-I-2025 (Acuerdo MAATE-MAATE-2024-0083-A). Se abrió la edición de 2025; el
+acuerdo de 2017 se conoce por lo que esa edición transcribe. No se citan entre comillas en los módulos.
+
+### Remisiones
+
+Los Arts. 124 y 157 remiten al Estatuto del Régimen Jurídico Administrativo de la Función Ejecutiva. El Código
+Orgánico Administrativo derogó las disposiciones sobre procedimiento administrativo (derogatorias Primera y
+Novena); ver la I-2925.
+
+### Errores de la copia
+
+- Los encabezados de los Arts. 48, 61 y 75 no llevan punto ("Art. 48-"). Se corrigen al leer el archivo.
+- Las disposiciones generales, transitorias y derogatorias quedan dentro del Art. 163 al separar los artículos.
+
+### Reformas posteriores a la copia
+
+Se bajaron 87 leyes de la lista de leyes aprobadas de la Asamblea (diciembre de 2021 a 11-XI-2026) y se buscó en
+ellas el nombre de esta ley: ninguna la reforma. Catorce están publicadas en imagen y se leyeron con OCR el
+25-XII-2026, solo para esa búsqueda.
+
+## Ley Orgánica de Transporte Terrestre, Tránsito y Seguridad Vial (LOTTTSV)
+
+R.O.-S. 398, 7-VIII-2008. El COIP (R.O.-S. 180, 10-II-2014) derogó las infracciones de los Arts. 106 a 146 y el
+procedimiento; hoy están en sus Arts. 371 a 392. La ley del R.O.-S. 512, 10-VIII-2021, sustituyó la mayor parte
+del articulado.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Lexis, publicado por el Cuerpo de Bomberos de Quito | R.O.-4S. 140, 7-X-2025 | <https://lotaip.bomberosquito.gob.ec/transparencia/2026/archivos/lotttsv26.pdf> |
+| Ley Orgánica Reformatoria a la LOTTTSV, R.O.-7S. 380 (imagen) | 30-IX-2026 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNzExODE4Y2QtMmFlNy00NWE0LWIyZDMtNWU4ZTUwYjlhNTMxLnBkZiJ9> |
+| Ley de Ciberseguridad, R.O.-5S. 290 (Art. 12) | 22-V-2026 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTU2YzBiOTQtNzU3ZC00YzQ3LTk2NTItMTJiNjFkZGZiMDQzLnBkZiJ9> |
+
+El archivo local es `data/raw/comparacion/lotttsv-lexis-bomberosquito-2026.pdf` (SHA-256 empieza por
+`ce53a097b801ed30`).
+
+### Qué texto rige
+
+- La reforma del 30-IX-2026 tiene 78 artículos y rige desde su publicación. La copia de Lexis no la trae: está
+  transcrita en `data/reformas/lotttsv.txt` con OCR. Se compararon con la imagen las páginas 13, 14, 16, 20, 23,
+  24, 48, 50, 59, 60, 64, 68, 69, 70 y 84; las demás solo se leyeron en el OCR.
+- La Ley de Ciberseguridad agregó un inciso al Art. 64B. La reforma de septiembre sustituyó el artículo entero y
+  el inciso quedó sin objeto.
+- La Ley de Integridad Pública (R.O.-3S. 68, 26-VI-2025) agregó una letra al Art. 30.3A. La sentencia
+  52-25-IN/25 (R.O. E.C. 96, 3-X-2025) la declaró inconstitucional, el R.O.-4S. 140 la volvió a poner y la reforma
+  de 2026 la eliminó.
+- El Decreto Ley 477 (R.O.-5S. 700, 10-XII-2024) cambió los Arts. 30.3A, 30.4 y 179B. Lexis anota que la Corte lo declaró
+  inconstitucional con efecto retroactivo (R.O.-S. 8, 27-III-2025).
+- Después del 30-IX-2026 se buscó el nombre de la ley en el OCR de las leyes publicadas hasta el 24-XII-2026
+  (entre ellas la del COOTAD, R.O.-3S. 425, 9-XII-2026, que solo la menciona). No se encontró otra reforma.
+- La reforma de 2026 también cambió el COIP (Arts. 388.10, 389.13 a 15 y 392.16).
+
+### Sentencias
+
+- 18-11-IN/25: solo cambia el Art. 386.3 del COIP; no anula nada vigente de esta ley.
+- 83-15-IN/21: desestimó la acción contra los Arts. 147 y 148.
+- 71-14-CN/19: la notificación de una fotomulta tiene que ser efectiva. El Art. 179B recoge esa regla.
+- 106-20-IN/24: trata del Art. 386 del COIP.
+
+### Cómo se numeró
+
+- "Art. 49A.1" a "49A.5" son `innumerado-tras-49A-1` a `-5`; "214.z.1" es `innumerado-tras-214Z-7`; "30-1A", "64.c"
+  y similares son 30.1A, 64C.
+- Los Arts. 106 a 146 y 153 a 159 se derogaron sin dejar encabezado y no tienen fila.
+- La reforma deroga el "artículo 86.b": es el Art. 86B, porque el 86 no tiene letras.
+- Las disposiciones generales y transitorias no están en el ledger. La Trigésima Cuarta (pronto pago) se
+  formalizó y va en la fila del Art. 240B, donde queda al partir el texto.
+- El Reglamento no está formalizado. Los tipos de licencia, los rangos moderados de velocidad y la duración de los
+  títulos habilitantes salen de él o de la Agencia: entran como dato o quedan fuera.
+
+## Ley Orgánica de Movilidad Humana
+
+R.O.-S. 938, 6-II-2017.
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Ediciones Legales, en el repositorio de la ESPOL | R.O.-7S. 151, 24-X-2025 | <https://dspace.espol.edu.ec/bitstream/123456789/66942/1/LEY_ORG%c3%81NICA_DE_MOVILIDAD_HUMANA_LOMH_OCTUBRE.pdf> |
+
+Solo se leyó una copia consolidada. Se comparó con la edición oficial de la última ley reformatoria, publicada
+por la [Asamblea Nacional](https://www.asambleanacional.gob.ec/es/system/files/ro_ley_ref_a_la_ley_de_movilidad.pdf)
+en imágenes y leída con OCR. No hay diferencias de fondo.
+
+Reformas que más cambian los artículos formalizados:
+
+- **R.O.-3S. 386, 5-II-2021.** Eliminó los Arts. 61, 78 y 83 a 89 (comunidad suramericana).
+- **R.O.-4S. 268, 14-III-2023.** Dio plazos de caducidad y prescripción a la inadmisión y a la deportación
+  (Arts. 136A, 138, 138B y 145A).
+- **R.O.-3S. 582, 19-VI-2024.** Reformó los derechos de las personas retornadas y de quienes viven en el exterior.
+- **R.O.-7S. 151, 24-X-2025.** Sustituyó o cambió, entre otros, los Arts. 38, 40, 56, 56A, 103, 108, 109, 111,
+  137, 140, 141, 143, 143A, 147 y 170, y agregó los Arts. 105A, 105B, 112A, 141A y 141B.
+
+El Capítulo VI (Arts. 117 a 122, trata y tráfico) está derogado por la ley del R.O.-2S. 252, 16-II-2023. La copia
+no trae esos artículos.
+
+Sentencias de la Corte Constitucional:
+
+- **13-17-IN/24** (R.O. E.C. 508, 13-II-2025). Condicionó los Arts. 52, 64 numeral 4 y 143, declaró
+  inconstitucional el inciso segundo del Art. 144 y dio un texto al Art. 108: revocar el refugio por una condena
+  exige un delito grave que sea una amenaza para la comunidad. La ley de octubre de 2025 corrigió el Art. 144 y
+  volvió a escribir el Art. 108 sin esa condición (I-3117).
+- **51-25-IN/25** y **52-25-IN/25** (R.O. E.C. 96, 3-X-2025). Dejaron sin efecto las reformas de la Ley de
+  Solidaridad Nacional y de la Ley de Integridad Pública. La ley de octubre de 2025 reguló de nuevo parte de esas materias.
+- **71-23-IN/26** (21-V-2026). Trata la autorización judicial de salida de niñas y niños refugiados. No cambia las
+  palabras del Art. 130.
+- **94-25-IN/26** (26-XI-2026). Anuló hacia el futuro las reformas que hizo la Ley de Áreas Protegidas. El Art. 56
+  mantiene el texto que le dio la ley de octubre de 2025, por ser posterior.
+
+Reformas posteriores: se buscó "movilidad humana" en las leyes que descargamos de la lista de la Asamblea Nacional
+posteriores al 24-X-2025, con OCR en las publicadas como imagen. Ninguna reforma esta ley. El proyecto unificado de
+reforma pasó el primer debate el 27-X-2026.
+
+Errores de la copia que no se citan: "retomada" por "retornada", "artículo 141.13" por "141.B" (Art. 143,
+numeral 11), "Punciones Judicial" por "Funciones Judicial" (Art. 152), "número familiar" por "núcleo familiar"
+(Art. 15), "jitera del país" por "fuera del país" (Art. 111), "salados" por "salarios", "mulla" por "multa" y
+"uisa" por "visa" (Art. 170).
+
+## Ley Orgánica de Educación Intercultural (LOEI)
+
+Codificación de la Ley Orgánica de Educación Intercultural, R.O.-5S. 689, 22-XI-2024. Tiene 227
+artículos numerados de nuevo y deroga la ley original (R.O.-2S. 417, 31-III-2011), la reforma del R.O.-S.
+434, 19-IV-2021, y la del R.O.-S. 115, 28-VII-2022 (derogatorias décima, décima quinta y vigésima). Un
+artículo citado con el número de 2011 o de 2021 no tiene el mismo número en este proyecto.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Consolidado de Ediciones Legales, publicado en gob.ec | R.O.-5S. 689, 22-XI-2024 | <https://www.gob.ec/sites/default/files/regulations/2025-02/codificado_de_la_ley_org%C3%A1nica_de_educaci%C3%B3n_intercultural.pdf> |
+
+Las citas se comparan con esa copia (`loei-edicioneslegales-2025.pdf`) y con `data/reformas/loei.txt`.
+
+Reformas posteriores a la copia, leídas en la edición oficial:
+
+- **R.O.-5S. 290, 22-V-2026** (Ley Orgánica para el Fortalecimiento de la Ciberseguridad, Art. 9, pp. 55
+  a 57). Reforma los Arts. 6, 13 y 14 y agrega el 13.1.
+- **R.O.-4S. 298, 4-VI-2026** (Ley Orgánica de Educación Financiera, reformatoria primera, pp. 19 y 20).
+  Reforma los Arts. 9, 14, 17 y 29.
+- **R.O.-3S. 305, 15-VI-2026** (Ley Orgánica de Promoción, Prevención y Atención Psicológica para Niñas,
+  Niños y Adolescentes, Art. 12, p. 15). Agrega al Art. 13 la materia obligatoria Psicoeducación, con la
+  letra pp, que ya estaba ocupada (I-2304). La transitoria primera da doce meses para el cronograma y los
+  contenidos. Publicada como imagen.
+- **R.O.-3S. 375, 23-IX-2026** (Ley Orgánica Reformatoria de Diversos Cuerpos Legales para el
+  Fortalecimiento de la Educación Ambiental para el Desarrollo Sostenible, Art. 2, pp. 13 a 19). Sustituye
+  los Arts. 1 y 134, reforma los Arts. 6, 9, 13, 26, 28 y 48 y agrega los Arts. 228 a 231. La disposición
+  final segunda pide al menos un proyecto anual por institución. Publicada como imagen.
+- **R.O.-7S. 382, 2-X-2026** (Ley Orgánica Reformatoria para la Prevención y Erradicación del
+  Reclutamiento, Uso o Utilización de Niñas, Niños y Adolescentes, Arts. 39 a 49, pp. 39 a 44). Sustituye
+  el Art. 109, reforma los Arts. 13, 14, 18, 20, 25, 29, 112, 119 y 122 y agrega el 108.1. Publicada como
+  imagen.
+
+Las tres ediciones en imagen se leyeron con OCR y se revisaron contra la página. En las demás leyes
+publicadas entre el 22-XI-2024 y el 24-XII-2026 que se descargaron se buscó "intercultural" y "LOEI", en el
+texto o en OCR, y no apareció otra reforma. Es una búsqueda de palabras, no una lectura completa.
+
+Sentencias de la Corte Constitucional leídas:
+
+- **32-21-IN/21 y acumulado** (2021). Examinó la reforma del R.O.-S. 434. Encontró vicios de trámite en el
+  régimen especial de jubilación (Arts. 368 y 369 de la Constitución) y en el aumento salarial (Arts. 286 y
+  287), los suspendió y dio a la Asamblea la oportunidad de corregirlos.
+- **2-22-OP/22** (20-V-2022). Rechazó la objeción total del Presidente a los textos corregidos, que se
+  publicaron en el R.O.-S. 115.
+- **32-21-IN/22** (21-VII-2022). Desestimó los cargos sobre salarios, porque el vicio se corrigió, y rechazó
+  por falta de objeto los de la jubilación especial, que la Asamblea eliminó. La Codificación recoge los
+  textos corregidos: ningún artículo quedó anulado ni condicionado por este caso.
+- **58-21-IN/24** (8-II-2024). Desestimó la demanda contra el antiguo Art. 76, que pone a la Universidad
+  Nacional de Educación bajo la dirección de la Autoridad Educativa. Hoy es el Art. 144.
+- **120-26-IN/26** (10-IX-2026). Anuló los Arts. 1, 2 y 5 del Acuerdo MINEDEC-MINEDEC-2026-00045-A por
+  reserva de ley. No cambia la ley.
+
+La copia tiene errores de digitalización ("de ¡a siguiente manera" en el Art. 192, "0" por "o" en los Arts.
+17 y 182). También omite la tabla del Art. 192 con el reparto de la jornada (seis horas y dos horas
+diarias), que está en la p. 170 del Registro Oficial. La tabla se transcribió en `data/reformas/loei.txt`.
+Las disposiciones generales y transitorias se citan con el Art. 227, porque la copia las trae después.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en
@@ -924,5 +1777,5 @@ los módulos y el verificador no las compara. Leídas el 24 y el 25 de diciembre
 | Sentencia 3-21-IN/26 | I-1722 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxNDllNDVkNC03MTJjLTQyNzktYjlmZC1lMDI0NWNhYzA5MzEucGRmJ30=> |
 
 La ley del R.O.-8S. 347 está publicada en imagen y se leyó con OCR. No cambió el Art. 157 ni los
-numerales 4, 5 y 6 del Art. 159. La sentencia 45-15-IN/22 se conoce por la nota de la copia de la Ley de
-Recursos Hídricos.
+numerales 4, 5 y 6 del Art. 159. La sentencia 45-15-IN/22 se leyó completa;
+ver la sección de la Ley de Recursos Hídricos.

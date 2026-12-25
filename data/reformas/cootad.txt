@@ -1,6 +1,8 @@
-# Ley Orgánica Reformatoria al COOTAD
-# R.O.-3S. 425, 9-XII-2026, publicada en el Registro Oficial como imagen.
-# Transcripción de los artículos que el proyecto cita: lectura con OCR (Tesseract, 300 ppp)
+# Reformas al COOTAD posteriores a la copia de Lexis: ley reformatoria del
+# R.O.-3S. 425, 9-XII-2026, y artículos sobre el COOTAD de las leyes del R.O.-3S. 305,
+# 15-VI-2026, del R.O.-3S. 375, 23-IX-2026, y del R.O.-7S. 382, 2-X-2026. Todas se publicaron
+# como imagen.
+# Transcripción: lectura con OCR (Tesseract, 300 ppp)
 # revisada a mano contra las páginas. Las páginas son las del PDF. El texto es del Registro
 # Oficial. Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
 
@@ -91,6 +93,14 @@ plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca
 protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
 continuo de las atribuciones inherentes al cargo.
 
+== 41 | reforma | R.O.-3S. 375, 23-IX-2026, art. 4, num. 1, p. 20
+- quita: Las demás establecidas en la Ley | establecidas en la Ley
+m) Promover y desarrollar, en el ámbito de sus competencias, programas de educación ambiental y
+desarrollo sostenible, en coordinación con los demás Gobiernos Autónomos Descentralizados, las
+autoridades competentes y los actores de su circunscripción territorial, articulados con la
+planificación provincial y de conformidad con la normativa ambiental vigente; y,
+n) Las demás establecidas en la Ley.
+
 == 42 | reforma | R.O.-3S. 425, art. 7, p. 15
 - quita: Planificar, construir y mantener el sistema vial | no incluya las zonas urbanas;
 b) Planificar, construir y mantener el sistema vial de ámbito provincial que no incluya las zonas
@@ -143,6 +153,62 @@ telemáticos, electrónicos o mecanismos de comunicación a distancia no interru
 plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca a medidas de
 protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
 continuo de las atribuciones inherentes al cargo.
+
+== 54 | reforma | R.O.-3S. 305, 15-VI-2026, art. 13, p. 16; R.O.-3S. 375, 23-IX-2026, art. 4, num. 2, p. 21; R.O.-7S. 382, 2-X-2026, art. 24, pp. 29 a 31
+- quita: Implementar los sistemas de protección integral del cantón que aseguren | gobiernos autónomos parroquiales y provinciales
+- quita: Crear y coordinar los consejos de seguridad ciudadana municipal, con la participación técnica | Plan Nacional de seguridad ciudadana
+- quita: Promover y patrocinar las culturas, las artes, actividades deportivas | de la colectividad del cantón
+- quita: Implementar planes y programas destinados a la prevención integral | en el marco de la política nacional
+- quita: Las demás establecidas en la ley | establecidas en la ley
+j) Implementar los sistemas de protección integral del cantón que
+garanticen el ejercicio y la exigibilidad de los derechos reconocidos en la
+Constitución de la República y en los instrumentos internacionales, para
+lo cual se conformarán los consejos cantonales, las juntas cantonales y las
+redes de protección de derechos de los grupos de atención prioritaria. En
+materia de protección de niñas, niños y adolescentes, los gobiernos
+autónomos descentralizados coordinarán con el Sistema Nacional
+Descentralizado de Protección Integral a la Niñez y Adolescencia y, para la
+atención en las zonas rurales, con los gobiernos autónomos
+descentralizados parroquiales rurales y provinciales.
+n) Crear y coordinar los consejos de seguridad ciudadana municipal, de
+conformidad con los lineamientos y con la participación del ente rector en
+materia de seguridad ciudadana, protección interna y orden público, la
+Policía Nacional, la comunidad, las organizaciones barriales, la academia y
+demás organismos relacionados. Estos consejos formularán la
+planificación de la política local, cuya validación técnica, ejecución y
+evaluación de resultados se coordinarán con el ente rector en materia de
+seguridad ciudadana, protección interna y orden público. En el marco de
+esta planificación y de acuerdo con la realidad cantonal, los consejos
+impulsarán la conformación de mesas técnicas para abordar situaciones
+de especial riesgo, con énfasis en la prevención del reclutamiento, uso o
+utilización de niñas, niños y adolescentes con fines delictivos. Asimismo,
+podrán suscribir convenios de colaboración en materia de seguridad
+ciudadana, en el ámbito de sus competencias, previa coordinación con la
+Policía Nacional de la respectiva jurisdicción y de conformidad con el Plan
+Nacional de Seguridad Ciudadana.
+q) Promover y patrocinar las culturas, las artes y las actividades deportivas
+y recreativas en beneficio de la colectividad del cantón. En este ámbito,
+implementará programas y espacios orientados al desarrollo integral, la
+convivencia y la prevención de la violencia y de actividades delictivas, entre
+ellos, aquellos destinados a prevenir el reclutamiento, uso o utilización de
+niñas, niños y adolescentes y favorecer la reintegración familiar, social y
+comunitaria de quienes hayan sido víctimas de estas conductas.
+t) Implementar planes, programas y proyectos destinados a la prevención
+integral del fenómeno socioeconómico de las drogas, de conformidad con la
+normativa aplicable y en el marco de la política nacional. Asimismo,
+implementará progresivamente, mediante el uso de la infraestructura y
+capacidades existentes, mecanismos para la evaluación, diagnóstico y
+derivación prioritaria a la Autoridad Sanitaria Nacional de niñas, niños y
+adolescentes que presenten consumo problemático de sustancias
+catalogadas sujetas a fiscalización o se encuentren en riesgo de
+reclutamiento, uso o utilización.
+w) Diseñar e implementar programas comunitarios de prevención psicosocial y promoción de la salud
+mental dirigidos a la población de cantón, en coordinación con la Autoridad Sanitaria Nacional.
+x) Promover y desarrollar, en el ámbito de sus competencias, programas de educación ambiental y
+desarrollo sostenible, en coordinación con los demás Gobiernos Autónomos Descentralizados, las
+autoridades competentes y los actores de su circunscripción territorial, articulados con la
+planificación cantonal y de conformidad con la normativa ambiental vigente; y
+y) Las demás establecidas en la Ley.
 
 == 55 | reforma | R.O.-3S. 425, art. 14, pp. 18 y 19
 ñ) Contribuir, en el ámbito de sus competencias constitucionales y legales, al despliegue de
@@ -249,6 +315,16 @@ telemáticos, electrónicos o mecanismos de comunicación a distancia no interru
 plazo de ausencia temporal, salvo cuando la reincorporación presencial obedezca a medidas de
 protección dispuestas por autoridad competente, siempre que se garantice el ejercicio efectivo y
 continuo de las atribuciones inherentes al cargo.
+
+== 64 | reforma | R.O.-3S. 375, 23-IX-2026, art. 4, num. 3, p. 21
+- quita: Las demás que determine la Ley | determine la Ley
+o) Promover y desarrollar, en el ámbito de sus competencias, programas y acciones de educación
+ambiental y desarrollo sostenible, con enfoque territorial, intercultural, participativo y
+comunitario, en coordinación con los demás Gobiernos Autónomos Descentralizados, las autoridades
+competentes y los actores de su circunscripción territorial. Estos programas y acciones se
+articularán con la planificación parroquial y se ejecutarán de conformidad con la normativa
+ambiental vigente; y,
+p) Las demás que determine la Ley.
 
 == 70 | reforma | R.O.-3S. 425, art. 22, p. 28
 - quita: Coordinar un plan de seguridad ciudadana, acorde | la ciudadanía y la Policía Nacional;
@@ -574,6 +650,24 @@ infraestructura en zonas declaradas de riesgo no mitigable, áreas protegidas, b
 al patrimonio cultural o áreas en las que se contravenga la normativa ambiental nacional o los
 planes de uso y gestión del suelo (PUGS).
 
+== 434.2 | agrega | R.O.-7S. 382, 2-X-2026, art. 25, pp. 31 y 32
+Recuperación y preservación de los espacios públicos. - Los gobiernos autónomos descentralizados, en el ámbito de sus
+competencias, adoptarán las medidas necesarias para recuperar y
+preservar los espacios públicos como entornos seguros y protectores, con
+especial atención a la prevención de la vinculación de niñas, niños y
+adolescentes con actividades delictivas, incluido su reclutamiento, uso o
+utilización con fines delictivos.
+Los gobiernos autónomos descentralizados, a través de ordenanzas,
+adoptarán medidas para prevenir, en los espacios públicos ubicados en los
+perímetros o entornos de las instituciones educativas, la existencia de
+manifestaciones o representaciones que promuevan, hagan apología o
+incentiven actividades delictivas o el reclutamiento, uso o utilización de
+niñas, niños y adolescentes.
+Se exceptúan de lo dispuesto en este artículo las expresiones con fines
+culturales, artísticos, periodísticos, académicos, científicos, históricos,
+educativos o museográficos, así como aquellas relacionadas con las
+actuaciones de las autoridades competentes.
+
 == 445 | sustituye | R.O.-3S. 425, art. 42, pp. 44 y 45
 Venta directa de bienes inmuebles municipales a arrendatarios y posesionarios. - Cuando el gobierno
 autónomo descentralizado municipal o metropolitano sea propietario de bienes inmuebles, se podrá
@@ -631,6 +725,22 @@ jurídicas que mantengan las actividades señaladas o realicen incrementos de ca
 treinta por ciento (30%) sobre el mismo.
 
 == 526.1 | elimina | Ley Derogatoria de la Ley de Plusvalía, R.O.-2S. 206, 22-III-2018, art. 1
+
+== 545.1 | sustituye | R.O.-7S. 382, 2-X-2026, art. 26, p. 32
+Seguridad en espectáculos públicos. - En la realización de
+espectáculos públicos y eventos de concentración masiva, los gobiernos
+autónomos descentralizados municipales y metropolitanos tendrán la
+facultad de realizar aforos y verificar el cumplimiento de las normas de
+seguridad aplicables, para lo cual expedirán las correspondientes
+ordenanzas.
+Las ordenanzas establecerán medidas de prevención y control, con especial
+atención a la prevención de la vinculación de niñas, niños y adolescentes
+con actividades delictivas, incluido su reclutamiento, uso o utilización con
+fines delictivos, así como de la promoción, apología o glorificación de
+actividades delictivas en estos eventos. Estas medidas se aplicarán sin
+perjuicio de las competencias de la Policía Nacional y demás autoridades
+competentes y con observancia de los principios de legalidad, necesidad y
+proporcionalidad.
 
 == 569 | sustituye | R.O.-3S. 425, art. 44, p. 47
 Objeto y determinación oportuna de las contribuciones especiales de mejoras. - El objeto de la

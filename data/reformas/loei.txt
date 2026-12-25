@@ -1,0 +1,326 @@
+# Reformas a la Codificación de la Ley Orgánica de Educación Intercultural (R.O.-5S. 689,
+# 22-XI-2024) posteriores a la copia de Ediciones Legales:
+# 1. Ley Orgánica para el Fortalecimiento de la Ciberseguridad, R.O.-5S. 290, 22-V-2026, Art. 9,
+#    pp. 55 a 57. Texto tomado de la capa de texto de la edición.
+# 2. Ley Orgánica de Educación Financiera, R.O.-4S. 298, 4-VI-2026, reformatoria primera, pp. 19 y
+#    20. Texto tomado de la capa de texto de la edición.
+# 3. Ley sobre salud mental de niñas, niños y adolescentes, R.O.-3S. 305, 15-VI-2026, Art. 12, p. 15,
+#    publicada como imagen. Lectura con OCR (Tesseract, 170 ppp) revisada contra la página.
+# 4. Ley Orgánica Reformatoria de Diversos Cuerpos Legales para el Fortalecimiento de la Educación
+#    Ambiental para el Desarrollo Sostenible, R.O.-3S. 375, 23-IX-2026, Art. 2, pp. 13 a 19,
+#    publicada como imagen. Transcripción: lectura con OCR (Tesseract, 300 ppp) revisada a mano
+#    contra las páginas.
+# 5. Ley Orgánica Reformatoria para la Prevención y Erradicación del Reclutamiento, Uso o Utilización de
+#    Niñas, Niños y Adolescentes, R.O.-7S. 382, 2-X-2026, Arts. 39 a 49, pp. 39 a 44, publicada como
+#    imagen. Lectura con OCR (Tesseract, 170 ppp) revisada contra las páginas.
+# El bloque del Art. 192 no es una reforma: es la tabla de la jornada docente que la edición oficial
+# de la Codificación trae en la p. 170 (imagen) y que la copia de Ediciones Legales omite.
+# El texto es del Registro Oficial. Formato en scripts/articulos_citas.py (read_reforms).
+# Fuente: docs/fuentes.md.
+
+== 1 | sustituye | R.O.-3S. 375, Art. 2, uno, p. 13
+Objeto. La presente Ley tiene por objeto normar el Sistema Nacional de Educación con una visión
+intercultural, plurinacional y orientada al desarrollo sostenible acorde con la diversidad
+geográfica, cultural y lingüística del país y con total respeto a los derechos de las comunidades,
+pueblos y nacionalidades.
+El Sistema Nacional de Educación se articula a las instancias de protección integral de derechos,
+salud, educación para el desarrollo sostenible, gestión de riesgos, cultura física y deporte, arte,
+cultura e información, ciencia, tecnología, innovación, saberes ancestrales y producción.
+
+== 6 | reforma | R.O.-5S. 290, Art. 9, numeral 1, p. 55; R.O.-3S. 375, Art. 2, dos, p. 13
+r. El sistema educativo fomentará la seguridad digital y la ciberseguridad, promoviendo una
+educación que desarrolle habilidades de prevención de riesgos digitales y respalde la integridad
+física, psicológica y emocional de los estudiantes en entornos digitales.
+s. Educación para el Desarrollo Sostenible. La educación promoverá una comprensión crítica y
+sistémica de las relaciones de interdependencia entre los seres vivos, la naturaleza y las
+estructuras sociales y económicas, fomentando la reflexión, la acción colectiva y la
+corresponsabilidad ciudadana.
+
+== 9 | reforma | R.O.-4S. 298, reformatoria primera, uno, p. 19; R.O.-3S. 375, Art. 2, tres, p. 14
+- quita: f. El fomento y desarrollo de una conciencia ciudadana | sustentable de los recursos naturales;
+- quita: r. La potenciación de las capacidades productivas | fortalecimiento de una cultura de emprendimiento;
+f. El desarrollo de una ciudadanía ambiental activa, crítica, participativa y corresponsable, que
+promueva la protección, conservación, restauración y regeneración de la naturaleza, así como el
+reconocimiento de sus derechos, de su valor intrínseco y del respeto integral hacia ella como
+condiciones indispensables para el desarrollo de sociedades sostenibles;
+r) La potenciación de las capacidades productivas del país conforme a las diversidades geográficas,
+regionales, provinciales, cantonales, parroquiales y culturales, mediante la diversificación
+curricular; la capacitación de las personas para poner en marcha sus iniciativas productivas
+individuales o asociativas; y el fortalecimiento de una cultura financiera y de emprendimiento.
+
+== 13 | reforma | R.O.-5S. 290, Art. 9, numerales 2 y 3, p. 56; R.O.-3S. 305, Art. 12, p. 15; R.O.-3S. 375, Art. 2, cuatro, p. 14; R.O.-7S. 382, Art. 39, p. 39
+- quita: k. Garantizar el desarrollo de competencias digitales | actividades productivas y sociales;
+- quita: o. Propiciar la investigación científica, tecnológica | diversidad cultural y lingüística;
+k. Garantizar el desarrollo de competencias digitales, incluyendo la educación en seguridad digital y
+buenas prácticas de higiene digital en todos los niveles educativos, así como el acceso y el uso
+seguro de las tecnologías de la información y comunicación. Las instituciones educativas deberán
+fomentar el uso responsable de la tecnología y educar en la prevención de riesgos en línea, a fin de
+propiciar un entorno seguro de aprendizaje.
+o. Propiciar la investigación científica y tecnológica, la innovación, la creación artística y la
+práctica del deporte; promover una ciudadanía ambiental activa, crítica, participativa y
+corresponsable; y fomentar la protección, conservación, restauración y gestión sostenible del ambiente
+y del patrimonio cultural, así como la diversidad cultural y lingüística y la valoración de los
+saberes ancestrales;
+pp. Implementar programas de ciberseguridad y protección digital en todas las instituciones
+educativas, en coordinación con el Ministerio de Telecomunicaciones y de la Sociedad de la
+Información. Estos programas deberán incluir herramientas para la detección y prevención de riesgos
+digitales, así como medidas para asegurar la conectividad segura y la protección de la información
+personal de los estudiantes.
+pp) El Estado garantizará el derecho a una salud mental óptima con enfoque territorial, intercultural y
+de género, que incluye la incorporación de la materia obligatoria "Psicoeducación" en la malla
+curricular escolar en unidades educativas públicas, privadas y fiscomisionales, para las niñas, niños y
+adolescentes.
+qq) Incluir, en los procesos de formación inicial y continua de los profesionales de la educación,
+contenidos orientados a la identificación de factores de riesgo asociados al consumo de drogas y la
+violencia, a la prevención del reclutamiento, uso o utilización de niñas, niños y adolescentes, y al
+acompañamiento especializado de los estudiantes afectados.
+rr) Coordinar con el Sistema Nacional Descentralizado de Protección Integral a la Niñez y Adolescencia y
+con el ente rector en materia de seguridad ciudadana, protección interna y orden público, el desarrollo
+y activación de mecanismos de prevención y protección integral para niñas, niños y adolescentes en
+riesgo de reclutamiento, uso o utilización.
+ss) Implementar mecanismos de prevención, detección temprana, alerta y derivación frente a riesgos de
+reclutamiento, uso o utilización de niñas, niños y adolescentes con fines delictivos, incluidos aquellos
+que se produzcan a través de entornos digitales, redes sociales o plataformas tecnológicas, en
+coordinación con el Sistema Nacional Descentralizado de Protección Integral a la Niñez y Adolescencia y
+las demás entidades competentes.
+
+== 13.1 | agrega | R.O.-5S. 290, Art. 9, numeral 4, pp. 56 y 57
+Educación en Seguridad Digital y Protección contra Amenazas en el Ciberespacio. La Autoridad
+Educativa Nacional incorporará en el currículo nacional contenidos sobre seguridad digital,
+destinados a educar a estudiantes en el uso responsable de la tecnología, identificación de riesgos
+en línea, y buenas prácticas de higiene digital. Estos contenidos incluirán temas como ciberacoso,
+grooming, sexting, privacidad de la información y desinformación, y otras formas de captación o
+manipulación en entornos digitales que puedan afectar la integridad, seguridad y desarrollo de niños,
+niñas y adolescentes.
+Se implementarán programas de capacitación en seguridad digital y ciberseguridad para docentes y
+personal educativo, a fin de que puedan identificar y prevenir amenazas digitales, así como educar a
+los estudiantes en prácticas seguras en el entorno digital.
+La Autoridad Educativa Nacional establecerá protocolos de prevención y respuesta ante incidentes de
+violencia digital en el sistema educativo. Estos protocolos incluirán medidas para:
+a) La identificación temprana de ciberacoso, grooming y otros tipos de violencia digital.
+b) La creación de rutas de denuncia seguras para estudiantes y personal educativo.
+c) La coordinación con las autoridades competentes para la protección y atención de las víctimas.
+
+== 14 | reforma | R.O.-5S. 290, Art. 9, numeral 5, p. 57; R.O.-4S. 298, reformatoria primera, dos, p. 19; R.O.-7S. 382, Art. 40, pp. 39 y 40
+- quita: w. Recibir educación práctica en materia de emprendimiento | desarrollo holístico en la educación.
+w) Recibir educación práctica en materia de emprendimiento e innovación, que incluya educación
+financiera, implementando medidas de acción en el Sistema Nacional de Educación, sin que esto implique
+una restricción sobre el desarrollo holístico en la educación.
+x. Recibir educación en seguridad digital y buenas prácticas en el uso de las tecnologías de la
+información, que promueva un entorno seguro y responsable en el uso de redes sociales, plataformas de
+aprendizaje y otros espacios digitales.
+y) Recibir protección integral frente al riesgo de reclutamiento, uso o utilización con fines delictivos
+por parte de grupos de delincuencia organizada, estructuras criminales o grupos armados, mediante la
+activación oportuna de las medidas y rutas de protección correspondientes, garantizando su permanencia y
+continuidad en el Sistema Nacional de Educación.
+
+== 17 | reforma | R.O.-4S. 298, reformatoria primera, tres, pp. 19 y 20
+- quita: a. Acceder gratuitamente a procesos de desarrollo profesional | temas de emprendimiento e innovación;
+a) Acceder gratuitamente a procesos de desarrollo profesional teórico y práctico, capacitación,
+actualización, formación continua, mejoramiento pedagógico y académico en todos los niveles y
+modalidades, según sus necesidades y las del Sistema Nacional de Educación, donde se podrán incluir
+temas de emprendimiento e innovación que abarquen educación financiera.
+
+== 18 | reforma | R.O.-7S. 382, Art. 41, p. 40
+u) Poner oportunamente en conocimiento de la máxima autoridad del establecimiento educativo las señales
+o factores de riesgo que puedan afectar la integridad, seguridad o desarrollo integral de las y los
+estudiantes, incluidos aquellos asociados al consumo de sustancias catalogadas sujetas a fiscalización,
+la violencia y el reclutamiento, uso o utilización de niñas, niños y adolescentes por parte de grupos de
+delincuencia organizada, estructuras criminales o grupos armados no estatales. En estos casos, se
+activarán los protocolos y rutas de protección correspondientes y se garantizará el acompañamiento
+pedagógico y socioemocional, así como la continuidad educativa, evitando cualquier forma de
+estigmatización o criminalización del estudiante.
+
+== 20 | reforma | R.O.-7S. 382, Art. 42, pp. 40 y 41
+o) Solicitar orientación y acompañamiento institucional cuando identifiquen factores de riesgo que
+afecten la integridad o desarrollo integral de las y los estudiantes, incluidos aquellos asociados al
+consumo de sustancias catalogadas sujetas a fiscalización, la violencia y el reclutamiento, uso o
+utilización de niñas, niños y adolescentes; y colaborar en la activación de los protocolos y rutas de
+protección correspondientes, garantizando la confidencialidad y no estigmatización del estudiante.
+
+== 25 | reforma | R.O.-7S. 382, Art. 43, p. 41
+f) Activar los mecanismos interinstitucionales o comunitarios de prevención y protección integral ante
+factores de riesgo o situaciones de vulnerabilidad asociados al consumo de sustancias catalogadas
+sujetas a fiscalización o al reclutamiento, uso o utilización de niñas, niños y adolescentes por parte
+de grupos de delincuencia organizada, estructuras criminales o grupos armados, garantizando su
+acompañamiento, continuidad educativa y no estigmatización de los estudiantes o sus familias.
+
+== 26 | reforma | R.O.-3S. 375, Art. 2, cinco, p. 14
+- quita: La Autoridad Educativa Nacional transversalizará y evaluará | aprobado para cada institución educativa.
+La Autoridad Educativa Nacional transversalizará y evaluará en el currículo nacional contenidos que
+fomenten el desarrollo del pensamiento crítico; ética y valores; educación ciudadana; cívica e
+identidad nacional e interculturalidad; arte, cultura y deporte; educación vial; educación para el
+desarrollo sostenible; diálogo y solución de conflictos; prevención contra toda forma de violencia;
+y, seguridad y gestión de riesgos. Esto sin perjuicio del Plan Educativo Institucional aprobado para
+cada institución educativa.
+
+== 28 | reforma | R.O.-3S. 375, Art. 2, seis, pp. 14 y 15
+- quita: Para el cumplimiento de sus funciones y en procura | formación docente y educación superior.
+Para el cumplimiento de sus funciones y en procura de la integralidad, la Autoridad Educativa Nacional
+articulará sus acciones con las entidades y organismos públicos competentes en materia de ambiente,
+inclusión económica y social, educación intercultural bilingüe, evaluación educativa y formación
+docente; y, cuando corresponda, con los organismos del Sistema de Educación Superior, en el ámbito de
+sus respectivas competencias.
+
+== 29 | reforma | R.O.-4S. 298, reformatoria primera, cuatro, p. 20; R.O.-7S. 382, Art. 44, p. 41
+- quita: oo. Los contenidos relacionados con la innovación | considerará su especificidad y particularidades.
+oo) Los contenidos relacionados con la innovación y el emprendimiento, que incluyen educación
+financiera, se organizarán a través de actividades curriculares teórico – prácticas que permitirán a
+las y los docentes y estudiantes exponer sus productos, intercambiar experiencias y articularse con el
+sector empresarial, la economía popular y solidaria; y, comunitaria. Para el Sistema Nacional de
+Educación Intercultural Bilingüe y la Etnoeducación se considerará su especificidad y
+particularidades.
+- quita: pp. Las demás determinadas en la Ley y su reglamento;
+pp) Formular políticas educativas, lineamientos, protocolos interinstitucionales y normativa técnica
+obligatoria para la prevención, detección temprana, atención, protección integral, restitución y
+continuidad educativa frente al reclutamiento, uso o utilización de niñas, niños y adolescentes por
+grupos de delincuencia organizada, estructuras criminales o grupos armados y al consumo de sustancias
+catalogadas sujetas a fiscalización, garantizando abordajes no criminalizadores y articulación con los
+sistemas de protección. La Autoridad Educativa Nacional promoverá la participación activa de la
+comunidad en los temas relacionados con la prevención; y,
+qq) Las demás determinadas en la Ley y su Reglamento.
+
+== 48 | reforma | R.O.-3S. 375, Art. 2, siete, p. 15
+n. Garantizar, en articulación con la Autoridad Educativa Nacional y sus niveles desconcentrados, la
+gestión sostenible de los entornos educativos, respecto de los componentes y servicios que
+correspondan a sus competencias legalmente atribuidas, e impulsar iniciativas de Educación para el
+Desarrollo Sostenible, conforme a lo previsto en esta Ley, que fortalezcan la participación comunitaria
+y la corresponsabilidad en la protección del ambiente y el respeto integral de la naturaleza,
+reportando periódicamente sus resultados a la Autoridad Educativa Nacional.
+
+== 108.1 | agrega | R.O.-7S. 382, Art. 45, p. 42
+Protección integral frente a situaciones de riesgo y vulnerabilidad. Las instituciones educativas
+públicas, fiscomisionales, municipales y particulares implementarán mecanismos de prevención,
+identificación y actuación frente a situaciones de riesgo o vulnerabilidad que puedan afectar la
+integridad y el desarrollo integral de las y los estudiantes, incluidas aquellas asociadas al consumo de
+sustancias catalogadas sujetas a fiscalización y al reclutamiento, uso o utilización de niñas, niños y
+adolescentes, incluso cuando estas conductas se produzcan a través de entornos digitales. Para el
+efecto, se garantizará la activación de las rutas de protección correspondientes, la articulación
+interinstitucional y la observancia del interés superior del niño.
+
+== 109 | sustituye | R.O.-7S. 382, Art. 46, pp. 42 y 43
+Prioridad en la protección. En el Sistema Nacional de Educación se priorizará la protección de los
+derechos de las niñas, niños y adolescentes, sin distinción por sus circunstancias económicas, físicas,
+psicológicas, origen nacional, pertenencia cultural o cualquier otra condición. Para el efecto, las
+instituciones educativas, autoridades, docentes y servidores deberán escuchar, respetar, valorar e
+incorporar su opinión en las decisiones que les afecten.
+Se brindará atención prioritaria y especializada frente a situaciones de violencia, acoso escolar y otras
+formas de riesgo o vulneración de derechos, incluidas aquellas asociadas al consumo de sustancias
+catalogadas sujetas a fiscalización y al reclutamiento, uso o utilización de niñas, niños y adolescentes
+por parte de grupos de delincuencia organizada, estructuras criminales o grupos armados.
+Las instituciones educativas garantizarán entornos seguros mediante acciones permanentes de prevención,
+sensibilización y detección temprana, orientadas al fortalecimiento de los factores de protección, la
+educación digital segura y la convivencia pacífica. Cuando se identifiquen situaciones de riesgo o
+vulneración de derechos, garantizarán el acompañamiento psicosocial y la continuidad educativa, y
+coordinarán con las entidades competentes la activación oportuna de las rutas de protección integral,
+evitando la estigmatización o criminalización de las niñas, niños y adolescentes.
+
+== 112 | reforma | R.O.-7S. 382, Art. 47, p. 43
+Cuando se identifiquen indicios o factores de riesgo relacionados con el reclutamiento, uso o utilización
+de niñas, niños y adolescentes, el consumo de sustancias catalogadas sujetas a fiscalización u otras
+situaciones que amenacen o vulneren sus derechos, las autoridades de las instituciones educativas
+activarán de manera inmediata los protocolos y rutas de protección correspondientes y pondrán los hechos
+en conocimiento de las autoridades competentes, de conformidad con la naturaleza del caso. Estas
+actuaciones garantizarán el interés superior del niño, la confidencialidad, la no estigmatización y la
+continuidad educativa.
+
+== 119 | reforma | R.O.-7S. 382, Art. 48, pp. 43 y 44
+Los programas y actividades de prevención contemplarán acciones específicas para prevenir y detectar
+factores de riesgo asociados, entre otros, al reclutamiento, uso o utilización de niñas, niños y
+adolescentes, el consumo de sustancias catalogadas sujetas a fiscalización y los riesgos derivados de
+entornos digitales.
+Para el efecto, las instituciones educativas desarrollarán acciones de sensibilización, detección temprana
+y activación de las rutas de protección correspondientes, en coordinación con las entidades competentes.
+
+== 122 | reforma | R.O.-7S. 382, Art. 49, p. 44
+Cuando se identifiquen situaciones de riesgo o vulneración de derechos que requieran protección inmediata,
+incluidas aquellas asociadas al consumo de sustancias catalogadas sujetas a fiscalización o al
+reclutamiento, uso o utilización de niñas, niños y adolescentes, las instituciones educativas activarán de
+manera inmediata las rutas y mecanismos de protección integral correspondientes y coordinarán con las
+entidades competentes, de acuerdo con la naturaleza del caso, la adopción de las medidas de atención,
+acompañamiento y protección necesarias.
+
+== 134 | sustituye | R.O.-3S. 375, Art. 2, ocho, pp. 15 y 16
+Sistema Nacional de Evaluación y sus componentes. El Instituto Nacional de Evaluación Educativa
+realizará la evaluación integral interna y externa del Sistema Nacional de Educación con base en los
+estándares que establezca la Autoridad Educativa Nacional, mismos que se aplicarán a través de la
+evaluación continua de los siguientes componentes: aprendizaje de estudiantes, que incluirá el
+desarrollo de competencias en aprendizajes transversales priorizados por la Autoridad Educativa
+Nacional; desempeño de profesionales, directivos y docentes; gestión escolar, que incluirá la gestión
+sostenible de los entornos educativos; desempeño institucional; entre otros, para lo cual, el
+Instituto definirá los indicadores para la calidad de la educación y otros que considere técnicamente
+pertinentes.
+Los estándares de gestión pedagógica deberán considerar el perfil de salida de los estudiantes
+orientado a la ejecución de su proyecto de vida.
+Para asegurar la correspondencia de las evaluaciones con el currículo y los estándares de calidad
+educativa, se instrumentarán procesos de coordinación entre el Instituto y la Autoridad Educativa
+Nacional.
+La evaluación deberá producir información clave y estratégica para la retroalimentación de los diversos
+actores respecto de los objetivos de aprendizaje o a las metas que se esperan alcanzar dentro del
+Sistema Nacional de Educación y no será sancionadora.
+Este Sistema deberá transparentar y considerar dentro de los procesos de evaluación interna y externa
+las condiciones de desigualdad, vulnerabilidad y las inequidades existentes en estudiantes, docentes y
+entornos de aprendizaje, cuyos resultados e indicadores servirán para identificar, atender y corregir
+esas condiciones.
+El Sistema de Educación Intercultural Bilingüe y la Etnoeducación contará con procedimientos de
+evaluación desarrollados por el Instituto Nacional de Evaluación Educativa sobre la base de los
+estándares y currículos definidos por la Secretaría de Educación Intercultural Bilingüe y la
+Etnoeducación, en coordinación con las autoridades competentes del Sistema Nacional de Educación,
+considerando sus contextos sociales, cosmovisiones propias y particularidades lingüísticas.
+
+== 192 | reforma | R.O.-5S. 689, 22-XI-2024, p. 170 (tabla omitida en la copia)
+6 horas diarias: 25 periodos pedagógicos semanales de clase, el tiempo restante, en atención a padres de
+familia, planificaciones, registro de notas en el sistema y coordinación de área.
+2 horas diarias: Actualización pedagógica, revisión de tareas y pruebas, preparación de clase y material
+didáctico, las cuales podrán realizarse dentro o fuera de la institución educativa.
+
+== 228 | agrega | R.O.-3S. 375, Art. 2, nueve, p. 17
+Educación para el Desarrollo Sostenible. La Educación para el Desarrollo Sostenible se incorporará de
+manera obligatoria y transversal en las diferentes áreas del conocimiento y en el perfil de salida del
+bachiller ecuatoriano, dentro del Sistema Nacional de Educación.
+Su implementación será progresiva, práctica, interdisciplinaria, intercultural, inclusiva,
+contextualizada y territorialmente pertinente, y se integrará en los procesos de enseñanza, aprendizaje
+y evaluación. La Autoridad Educativa Nacional garantizará su implementación, de conformidad con las
+disposiciones que emita para el efecto.
+
+== 229 | agrega | R.O.-3S. 375, Art. 2, nueve, pp. 17 y 18
+Política Pública de Educación para el Desarrollo Sostenible. La Autoridad Educativa Nacional formulará,
+emitirá, implementará, actualizará y evaluará la Política Pública de Educación para el Desarrollo
+Sostenible, en armonía con las estrategias y políticas públicas nacionales vigentes.
+La Política Pública de Educación para el Desarrollo Sostenible se formulará considerando las
+representaciones y prácticas sociales relacionadas con el ambiente, los patrones de producción y consumo,
+la interculturalidad, los saberes ancestrales y los demás enfoques que resulten pertinentes.
+En el ámbito del Sistema Nacional de Educación, su implementación comprenderá la incorporación
+curricular, la formación continua de los profesionales de la educación, la participación ciudadana y la
+articulación con los actores de la educación no formal. Para estos efectos, la Autoridad Educativa
+Nacional coordinará, en el ámbito de sus respectivas competencias, con la Autoridad Ambiental Nacional,
+los Gobiernos Autónomos Descentralizados, las comunas, comunidades, pueblos y nacionalidades, y las
+organizaciones de la sociedad civil.
+Las instituciones de educación superior participarán en las acciones relacionadas con la Educación para
+el Desarrollo Sostenible de conformidad con la normativa que regula el Sistema de Educación Superior y
+con observancia del principio de autonomía responsable.
+
+== 230 | agrega | R.O.-3S. 375, Art. 2, nueve, p. 18
+Formación y capacitación en Educación para el Desarrollo Sostenible. La Autoridad Educativa Nacional, en
+coordinación con la Autoridad Ambiental Nacional, en el ámbito de sus respectivas competencias,
+implementará programas de formación, capacitación y actualización en Educación para el Desarrollo
+Sostenible dirigidos a docentes del Sistema Nacional de Educación, como parte de sus procesos de
+formación continua.
+La formación promoverá la incorporación transversal de la Educación para el Desarrollo Sostenible en los
+procesos de enseñanza y aprendizaje mediante metodologías activas. Asimismo, se implementarán proyectos
+educativos institucionales y comunitarios que fomenten la participación de estudiantes, docentes, familias
+y actores locales. Su implementación y cumplimiento serán objeto de seguimiento por parte de la Autoridad
+Educativa Nacional, de conformidad con la Ley.
+
+== 231 | agrega | R.O.-3S. 375, Art. 2, nueve, pp. 18 y 19
+Coordinación interinstitucional para la Educación para el Desarrollo Sostenible. La Autoridad Educativa
+Nacional liderará, en el ámbito del Sistema Nacional de Educación, las acciones necesarias para la
+implementación de la Educación para el Desarrollo Sostenible, en coordinación con la Autoridad Ambiental
+Nacional, dentro del ámbito de sus respectivas competencias. Para el efecto, promoverá la participación de
+los Gobiernos Autónomos Descentralizados, los centros de investigación, las comunas, comunidades, pueblos y
+nacionalidades, los organismos internacionales, las organizaciones gubernamentales y no gubernamentales, y
+los demás actores públicos, privados y de la sociedad civil, de conformidad con la Ley.
+La participación de las instituciones de educación superior se articulará mediante mecanismos de
+coordinación entre el Sistema Nacional de Educación y el Sistema de Educación Superior, con respeto a la
+autonomía responsable de las instituciones de educación superior y a las competencias de los organismos que
+rigen este último, de conformidad con la Ley.

@@ -1,0 +1,123 @@
+articulo,estado,archivo,nota
+1,formalizado,LeyesEcuador/ContratacionPublica/ContratacionAmbito.lean,"ámbito: 50 % de participación, más del 50 % del costo y cooperantes hasta USD 20 000 (I-2102)"
+2,sin_regla,,contratos en el extranjero y convenios internacionales; remisión
+3,sin_regla,,principios
+4,sin_regla,,interpretación y simplificación de trámites
+5,sin_regla,,remite las definiciones al Reglamento
+6,sin_regla,,define el Sistema
+7,sin_regla,,actores y certificación de operadores
+8,sin_regla,,objetivos
+9,sin_regla,,naturaleza y atribuciones del SERCOP
+10,formalizado,LeyesEcuador/ContratacionPublica/ContratacionAmbito.lean,nueve miembros y voto dirimente (I-2103)
+11,sin_regla,,funciones del Directorio
+12,sin_regla,,recursos del SERCOP
+13,formalizado,LeyesEcuador/ContratacionPublica/ContratacionAmbito.lean,término de cinco días para entregar información
+14,sin_regla,,Subsistema Nacional de Control; coordinación
+15,sin_regla,,unidad antilavado y reporte mensual a la UAFE
+16,sin_regla,,observatorios ciudadanos
+17,sin_regla,,contenido y administración del RUP
+18,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,no se piden documentos ya entregados para el RUP
+19,formalizado,LeyesEcuador/ContratacionPublica/ContratacionAmbito.lean,término de diez días para actualizar datos y exención de pagos
+20,formalizado,LeyesEcuador/ContratacionPublica/ContratacionAmbito.lean,"suspensión de cinco y tres años, y definitiva por documentación falsa"
+21,sin_regla,,Portal de Contratación Pública
+22,formalizado,LeyesEcuador/ContratacionPublica/ContratacionAmbito.lean,publicación del PAC hasta el 15 de enero
+23,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,informe del consultor si los aumentos pasan del 15 % (I-2106)
+24,sin_regla,,certificación presupuestaria; remite al COPLAFIP
+25,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,consorcio invitado y habilitado
+26,sin_regla,,modelos obligatorios de pliegos
+27,sin_regla,,herramientas informáticas y comisión técnica
+28,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,gratuidad de los pliegos y qué no se puede modificar
+29,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,vigencia de la oferta
+30,sin_regla,,define la adjudicación; mejor valor por dinero
+31,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,causas de desierto
+32,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,cancelación hasta 24 horas antes
+33,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,adjudicatario fallido y siguiente oferente
+34,sin_regla,,expediente de la contratación
+35,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPreferencias.lean,orden de prelación y una sola preferencia (I-2104)
+35.1,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPreferencias.lean,agregado por la R.O.-3S. 425 (9-XII-2026); margen territorial (I-2105)
+36,sin_regla,,criterios de participación local y de mujeres; los fija el SERCOP
+37,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPreferencias.lean,80 % local en la Amazonía
+38,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPreferencias.lean,régimen especial: 50 % de capital público y subcontratación hasta el 30 %
+39,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,consultores extranjeros tras ocho días sin interesados
+40,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,título del consultor individual
+41,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,empresas consultoras nacionales y extranjeras
+42,formalizado,LeyesEcuador/ContratacionPublica/ContratacionProcedimientos.lean,concurso público sobre USD 10 000
+43,sin_regla,,convenios marco
+44,sin_regla,,catálogo electrónico
+45,sin_regla,,obligaciones del proveedor del catálogo
+46,formalizado,LeyesEcuador/ContratacionPublica/ContratacionProcedimientos.lean,compra fuera del catálogo con mejora del 5 % (I-2108)
+47,formalizado,LeyesEcuador/ContratacionPublica/ContratacionProcedimientos.lean,subasta inversa y negociación única
+48,formalizado,LeyesEcuador/ContratacionPublica/ContratacionProcedimientos.lean,"licitación y preferencia en obras bajo 0,000002 (I-2107)"
+49,formalizado,LeyesEcuador/ContratacionPublica/ContratacionProcedimientos.lean,una obra por entidad hasta la recepción provisional (I-2109)
+50,formalizado,LeyesEcuador/ContratacionPublica/ContratacionProcedimientos.lean,ínfima cuantía hasta USD 10 000
+51,formalizado,LeyesEcuador/ContratacionPublica/ContratacionProcedimientos.lean,quién entra a la feria inclusiva
+52,sin_regla,,procedimientos especiales; aplicación supletoria
+53,sin_regla,,convenio para compras corporativas
+54,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEspeciales.lean,"precio fijo: requisitos y coeficiente 0,000007"
+55,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEspeciales.lean,precio fijo solo por licitación
+56,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEspeciales.lean,mutuo acuerdo solo por fuerza mayor
+57,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEspeciales.lean,"ingeniería, procura y construcción; trece meses entre recepciones (I-2110)"
+58,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEspeciales.lean,emergencia de hasta sesenta días (I-2111)
+59,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEspeciales.lean,contratos dentro del tiempo de la emergencia
+60,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEspeciales.lean,término de diez días para avisar a la Contraloría
+61,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,término de tres días para notificar la declaratoria
+62,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,"precio máximo, término de treinta días y pago en un mes (I-2112)"
+63,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,consignación del avalúo y puntos impugnables
+64,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,expropiación total por resto menor al 15 % o al lote mínimo
+65,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,indemnización por industria
+66,sin_regla,,remite otros daños al COGEP
+67,sin_regla,,ocupación temporal; indemnización por equidad
+68,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,pago al acreedor hipotecario; remisión desactualizada (I-2113)
+69,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,"reversión: dos años, treinta días y tres años para pedirla"
+70,sin_regla,,bienes a nombre del gobierno nacional; trámite registral
+71,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,transferencias entre entidades y venta sin subasta; inciso de la R.O.-3S. 425 (9-XII-2026)
+72,formalizado,LeyesEcuador/ContratacionPublica/ContratacionExpropiacion.lean,expropiación en asociaciones público-privadas (I-2113)
+73,sin_regla,,arrendamiento; remite al Reglamento
+74,sin_regla,,carácter administrativo y delegación
+75,formalizado,LeyesEcuador/ContratacionPublica/ContratacionInhabilidades.lean,inhabilidades generales (I-2114)
+76,formalizado,LeyesEcuador/ContratacionPublica/ContratacionInhabilidades.lean,inhabilidades especiales y excepción del autor de estudios
+77,formalizado,LeyesEcuador/ContratacionPublica/ContratacionInhabilidades.lean,contrato contra expresa prohibición
+78,formalizado,LeyesEcuador/ContratacionPublica/ContratacionInhabilidades.lean,causas de nulidad
+79,formalizado,LeyesEcuador/ContratacionPublica/ContratacionInhabilidades.lean,requisitos del contrato
+80,formalizado,LeyesEcuador/ContratacionPublica/ContratacionPrecontractual.lean,término de quince días para firmar
+81,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,término de diez días para responder
+82,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,multas por día de retardo e ilegalidad de la multa tardía (I-2116)
+83,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,modificatorios y adendas
+84,formalizado,LeyesEcuador/ContratacionPublica/ContratacionGarantias.lean,formas de garantía e inhabilitación del garante
+85,formalizado,LeyesEcuador/ContratacionPublica/ContratacionGarantias.lean,fiel cumplimiento: 5 % y 20 % de la diferencia (I-2115)
+86,formalizado,LeyesEcuador/ContratacionPublica/ContratacionGarantias.lean,garantía por igual valor del anticipo
+87,formalizado,LeyesEcuador/ContratacionPublica/ContratacionGarantias.lean,garantía técnica o su sustituta
+88,sin_regla,,principios para ejecutar pólizas
+89,formalizado,LeyesEcuador/ContratacionPublica/ContratacionGarantias.lean,devolución de las garantías
+90,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,cesión prohibida
+91,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,subcontratación hasta el 30 % del contrato reajustado
+92,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,administrador en todos y fiscalizador en obras
+93,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,una o dos recepciones y recepción presunta
+94,sin_regla,,contenido de la liquidación
+95,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,el pago de lo liquidado extingue las obligaciones
+96,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,qué contratos se reajustan (I-2117)
+97,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,prohibiciones de reajuste y silencio del INEC
+98,formalizado,LeyesEcuador/ContratacionPublica/ContratacionEjecucion.lean,sin reajuste en precio fijo
+99,formalizado,LeyesEcuador/ContratacionPublica/ContratacionComplementarios.lean,cuándo cabe un contrato complementario
+100,formalizado,LeyesEcuador/ContratacionPublica/ContratacionComplementarios.lean,precio de los rubros nuevos
+101,formalizado,LeyesEcuador/ContratacionPublica/ContratacionComplementarios.lean,"topes del 8 %, 15 % y 35 % (I-2118 e I-2119)"
+102,formalizado,LeyesEcuador/ContratacionPublica/ContratacionComplementarios.lean,diferencias de cantidades hasta el 5 %
+103,formalizado,LeyesEcuador/ContratacionPublica/ContratacionComplementarios.lean,órdenes de trabajo hasta el 2 %
+104,formalizado,LeyesEcuador/ContratacionPublica/ContratacionComplementarios.lean,certificación previa
+105,formalizado,LeyesEcuador/ContratacionPublica/ContratacionComplementarios.lean,sin complementarios en precio fijo
+106,formalizado,LeyesEcuador/ContratacionPublica/ContratacionTerminacion.lean,formas de terminar y disolución voluntaria
+107,formalizado,LeyesEcuador/ContratacionPublica/ContratacionTerminacion.lean,mutuo acuerdo y contratación directa en dos meses (I-2120 e I-2127); inciso de la R.O.-3S. 425 (9-XII-2026)
+108,formalizado,LeyesEcuador/ContratacionPublica/ContratacionTerminacion.lean,causales de terminación unilateral (I-2121)
+109,formalizado,LeyesEcuador/ContratacionPublica/ContratacionTerminacion.lean,"aviso de diez días, resolución en un mes y mora de la entidad (I-2122)"
+110,formalizado,LeyesEcuador/ContratacionPublica/ContratacionTerminacion.lean,causas imputables a la entidad
+111,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,"cinco y tres años de suspensión, igual que el Art. 20"
+112,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,destitución por invitaciones pagadas
+113,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,consultor: prescripción de cinco años y variación del 35 % (I-2123)
+114,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,pago en dos meses y multa por retención (I-2124)
+115,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,términos del reclamo ante el SERCOP
+116,sin_regla,,la apelación se rige por el COA
+117,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,arbitraje en derecho y juntas de disputas
+118,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,sede contencioso administrativa
+119,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,infracciones y culpa (I-2125)
+120,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,suspensión de 60 a 180 y de 181 a 360 días; reincidencia (I-2126)
+121,formalizado,LeyesEcuador/ContratacionPublica/ContratacionSanciones.lean,dos términos de diez días

@@ -1,0 +1,581 @@
+# Reformas a la Ley de Inquilinato: Ley Reformatoria a la Codificación de la Ley de Inquilinato,
+# R.O.-7S. 433, 21-XII-2026, publicada como imagen. Rige desde su publicación.
+# Transcripción: lectura con OCR (Tesseract, 220 y 300 ppp, comparadas entre sí) revisada contra las
+# páginas. Las páginas son las del PDF. La disposición general primera cambia "Juez de Inquilinato" por
+# "juez competente" y expresiones semejantes en los artículos que la reforma no sustituye (14, 19, 45 y
+# 53). El texto es del Registro Oficial. Formato en scripts/articulos_citas.py (read_reforms).
+# Fuente: docs/fuentes.md.
+
+== 1 | sustituye | R.O.-7S. 433, art. 1, p. 9
+Objeto y ámbito de aplicación. - La presente Ley tiene por objeto
+regular las relaciones jurídicas derivadas de los contratos de arrendamiento y
+subarrendamiento de bienes inmuebles, así como los derechos y obligaciones de
+las partes, a fin de asegurar el equilibrio de las relaciones arrendaticias; prevenir
+prácticas abusivas; regular las garantías, facilitar la solución ágil de controversias
+y los demás mecanismos de formalización contractual.
+La presente Ley es de aplicación obligatoria en los perímetros urbanos del territorio
+nacional, determinados mediante las respectivas ordenanzas municipales o
+metropolitanas, sin perjuicio de los casos especiales de aplicación previstos en el
+artículo 51 de esta Ley.
+Se excluyen del ámbito de aplicación los contratos de arrendamiento que se sujeten
+al Código de Comercio.
+
+== 2 | sustituye | R.O.-7S. 433, art. 2, p. 9
+Leyes supletorias. - En todo aquello que no se encuentre
+expresamente previsto en la presente Ley, se aplicarán de manera supletoria las
+disposiciones del Código Civil, el Código Orgánico General de Procesos y, cuando
+corresponda, la Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de
+Datos.
+
+== 3 | sustituye | R.O.-7S. 433, art. 4, p. 10
+Condiciones de los bienes inmuebles. - Los bienes inmuebles
+destinados al arrendamiento deberán reunir, a más de las condiciones que fijen las
+ordenanzas municipales, las siguientes:
+a) Disponer de servicios higiénicos completos y permanentes, siquiera uno para
+cada piso de la casa, de acuerdo con las modalidades del lugar.
+Cuando en un mismo piso hubiere dos o más departamentos independientes, cada
+uno de ellos deberá tener, por lo menos, un servicio higiénico completo y exclusivo;
+b) Tener aireación y luz suficientes para las habitaciones;
+c) Disponer, permanentemente, de los servicios de agua potable y de luz eléctrica,
+en los sectores urbanos donde existen estos servicios;
+d) No ofrecer peligro de ruina; y,
+e) Encontrarse en condiciones sanitarias adecuadas y libres de infestaciones de
+plagas y vectores, lo que se acreditará mediante un certificado de desinfección y
+control de plagas expedido por una empresa debidamente habilitada conforme a la
+ley. La obtención y el costo del certificado corresponderán al arrendador.
+
+== 4 | sustituye | R.O.-7S. 433, art. 5, pp. 10 y 11
+Reparaciones a cargo del arrendador. - El arrendador estará
+obligado a efectuar las reparaciones y obras necesarias para que el bien inmueble
+mantenga las condiciones exigidas en el artículo 3 de esta Ley, siempre que el
+deterioro no sea imputable al arrendatario.
+El arrendatario que identifique deficiencias que requieran reparaciones a cargo del
+arrendador deberá notificarlas por escrito o por cualquier medio que permita dejar
+constancia de su recepción. Si el arrendador, dentro del término de quince días
+siguientes a la notificación, objeta las reparaciones o, habiéndolas aceptado, no las
+inicia dentro del mismo término o, una vez iniciadas, no las concluye dentro de un
+plazo razonable, atendiendo a su naturaleza y complejidad, el arrendatario podrá
+ejercer los derechos previstos en esta Ley.
+Cuando las reparaciones sean ordenadas por la autoridad judicial competente o
+acordadas mediante acta de mediación, se establecerá un plazo para su ejecución
+atendiendo a su naturaleza, complejidad y urgencia.
+Cuando exista riesgo para la seguridad de las personas, afectación grave a la
+habitabilidad del inmueble o peligro de agravamiento inmediato del daño, el
+arrendatario podrá efectuar directamente las reparaciones indispensables, sin
+necesidad de autorización judicial previa. El arrendatario deberá comunicar al
+arrendador la ejecución de dichas reparaciones dentro del plazo máximo de setenta
+y dos horas contado desde su realización, y justificar su necesidad y los valores
+efectivamente pagados. El arrendador estará obligado a reembolsar los valores
+debidamente justificados que correspondan a las reparaciones indispensables
+efectuadas, siempre que el deterioro no sea imputable al arrendatario. En caso de
+controversia sobre la urgencia, necesidad, procedencia o cuantía de la reparación,
+cualquiera de las partes podrá someterla a mediación o acudir ante la autoridad
+judicial competente.
+El deterioro derivado exclusivamente del uso ordinario del inmueble o del
+transcurso del tiempo no dará lugar, por sí solo, a la aplicación del procedimiento
+previsto en este artículo, salvo que afecte las condiciones exigidas en el artículo 3
+de esta Ley y su reparación corresponda al arrendador.
+
+== 5 | sustituye | R.O.-7S. 433, art. 6, p. 12
+Derecho del arrendatario a efectuar reparaciones. - Si, vencido el
+plazo establecido por la autoridad judicial competente o previsto en el acta de
+mediación para que el arrendador efectúe las reparaciones u obras a su cargo, este
+no las hubiere ejecutado, el arrendatario podrá realizarlas a costa del arrendador
+y descontar de los cánones de arrendamiento el monto efectivamente invertido y
+debidamente justificado, incrementado en un 10 % por la mora, sin perjuicio de
+las demás acciones a que hubiere lugar.
+Cuando el arrendatario hubiere efectuado directamente una reparación urgente de
+conformidad con el artículo 4 de esta Ley, podrá reclamar al arrendador el
+reembolso de los valores razonables y debidamente justificados. El arrendador
+podrá objetar el carácter urgente de la reparación, así como su necesidad,
+procedencia o cuantía, mediante mediación o ante la autoridad judicial
+competente.
+Las controversias respecto de la pertinencia, cuantía o justificación de los valores
+descontados se sustanciarán conforme al procedimiento sumario previsto en esta
+Ley.
+
+== 6 | sustituye | R.O.-7S. 433, art. 7, pp. 12 y 13
+Sanciones al arrendador por incumplimiento de sus obligaciones.
+- El arrendador que incumpliere las reparaciones u obras dispuestas por la
+autoridad judicial competente o acordadas mediante acta de mediación;
+suspendiere, interrumpiere o provocare injustificadamente la suspensión de los
+servicios básicos del inmueble; ocasionare daños; o, realizare actos injustificados
+que impidan o perturben sustancialmente el uso y goce legítimo del inmueble
+arrendado, será sancionado por la autoridad judicial competente con una multa
+equivalente a un canon mensual de arrendamiento vigente a la fecha del
+incumplimiento, pagadera en favor del arrendatario afectado.
+En caso de reincidencia, la multa equivaldrá a tres cánones de arrendamiento. Para
+efectos de este artículo, se considerará reincidencia cuando el arrendador,
+habiendo sido sancionado mediante sentencia ejecutoriada por cualquiera de las
+conductas previstas en el inciso primero, incurra nuevamente en alguna de ellas
+durante la vigencia del mismo contrato de arrendamiento.
+Cuando, como consecuencia directa de cualquiera de las conductas previstas en
+este artículo, el arrendatario se hubiere visto obligado a desocupar el inmueble, la
+multa aplicable será equivalente a tres cánones mensuales de arrendamiento
+vigentes a la fecha de la desocupación, siempre que se acredite la relación causal
+entre la conducta del arrendador y la desocupación, sin perjuicio del derecho del
+arrendatario a reclamar los daños y perjuicios efectivamente causados y
+debidamente acreditados.
+Las multas previstas en este artículo tienen naturaleza sancionatoria y son
+independientes de la indemnización de los daños y perjuicios efectivamente
+causados y debidamente acreditados. Tratándose del incumplimiento de
+reparaciones u obras a que se refiere el inciso primero, esta multa es compatible y
+acumulable con el derecho reconocido al arrendatario en el artículo 5 de esta Ley.
+
+== 7 | sustituye | R.O.-7S. 433, art. 8, pp. 13 y 14
+Responsabilidad del arrendatario por daños. - El arrendatario será
+responsable de los daños ocasionados al inmueble o a sus instalaciones de agua
+potable, energía eléctrica, servicios sanitarios u otras existentes, derivados del uso
+indebido o negligente de él, de su familia, huéspedes, dependientes o de las demás
+personas que habiten o utilicen el inmueble con su consentimiento. En estos casos,
+estará obligado a efectuar, a su costa, las reparaciones correspondientes.
+En caso de controversia respecto de la existencia, imputabilidad o alcance de los
+daños o de las reparaciones correspondientes, cualquiera de las partes podrá
+acudir a mediación o ante la autoridad judicial competente, de conformidad con
+esta Ley.
+Si, vencido el plazo establecido en la decisión judicial o en el acta de mediación, el
+arrendatario no hubiere efectuado las reparaciones, el arrendador podrá realizarlas
+a costa del arrendatario y exigir el reembolso de los valores efectivamente invertidos
+y debidamente justificados, incrementados en un 10 % a causa del incumplimiento
+del arrendatario, sin perjuicio de las demás acciones legales que correspondan.
+
+== 11 | sustituye | R.O.-7S. 433, art. 9, p. 14
+Fijación de tasas de inscripción y certificados. - Los gobiernos
+autónomos descentralizados municipales y metropolitanos podrán establecer,
+mediante ordenanza y de conformidad con la Constitución y la ley, las tasas
+correspondientes a la inscripción de los contratos de arrendamiento y a la emisión
+de certificados relacionados con dicha inscripción.
+
+== 12 | sustituye | R.O.-7S. 433, art. 10, pp. 14 y 15
+Obligación del certificado de fijación del canon. - No podrá
+arrendarse, total o parcialmente, un predio sin contar con el correspondiente
+certificado de fijación del canon máximo de arrendamiento, expedido conforme al
+artículo 10 de esta Ley.
+Cuando el arrendador hubiere cumplido con los requisitos y actuaciones que le
+correspondan para la obtención del certificado y la autoridad competente no lo
+hubiere expedido dentro del plazo previsto en el artículo 10 de esta Ley, se tendrá
+por cumplida esta obligación respecto del arrendador y la falta del certificado no
+impedirá la celebración ni la inscripción del contrato de arrendamiento, ni dará
+lugar a la imposición de sanción alguna por esta causa, sin perjuicio de la
+obligación de la autoridad competente de expedirlo.
+Mientras el certificado de fijación del canon máximo de arrendamiento no hubiere
+sido expedido por causa no imputable al arrendador, las partes podrán pactar el
+canon de arrendamiento, sin que este pueda exceder el límite máximo determinado
+de conformidad con el artículo 17 de esta Ley. Una vez expedido el certificado, si el
+canon pactado excediere el límite máximo establecido en este, deberá ajustarse a
+dicho límite a partir de su expedición, sin perjuicio de los derechos que esta Ley
+reconozca respecto de valores cobrados en exceso.
+El arrendador que incumpliere esta obligación por causa que le sea imputable será
+sancionado por el órgano competente del gobierno autónomo descentralizado
+municipal o metropolitano, según corresponda, con una multa equivalente a seis
+cánones mensuales de arrendamiento.
+
+== 14 | reforma | R.O.-7S. 433, disposición general primera, p. 30
+- quita: Sin perjuicio de lo establecido por el artículo | cuenta única del Tesoro Nacional.
+- quita: El inquilino podrá hacer valer este derecho | beneficio al Estado.
+Sin perjuicio de lo establecido por el artículo 12, el arrendador que no hubiere inscrito el predio
+destinado a vivienda, vivienda y comercio, o vivienda y taller, el juez competente le impondrá una
+multa equivalente a seis meses de pensiones de arrendamiento, correspondiendo el cincuenta por ciento
+al inquilino y el otro cincuenta por ciento al Estado, porcentaje éste que será depositado por el
+juez competente en el Banco del Estado, en la cuenta única del Tesoro Nacional.
+El inquilino podrá hacer valer este derecho como acción o como excepción, aun reconviniendo al
+arrendador; en todo caso, el Juez aún de oficio, impondrá la multa mencionada, en el cincuenta por
+ciento de beneficio al Estado.
+
+== 17 | reforma | R.O.-7S. 433, art. 11, p. 15
+Para la determinación del límite máximo del canon de arrendamiento se utilizará el avalúo catastral
+vigente. La formación, administración y actualización del catastro corresponderá al gobierno autónomo
+descentralizado municipal o metropolitano competente, de conformidad con la normativa aplicable. La
+falta de actualización imputable a dicha autoridad no impedirá la celebración o vigencia del contrato
+ni generará responsabilidad para el propietario.
+
+== 18 | sustituye | R.O.-7S. 433, art. 12, p. 16
+Reajuste del canon de arrendamiento. - Durante la vigencia del
+contrato de arrendamiento, el canon pactado no podrá ser incrementado
+unilateralmente por el arrendador.
+El canon de arrendamiento podrá reajustarse mediante acuerdo expreso y escrito
+entre las partes, siempre que no exceda el límite máximo establecido en el artículo
+17 de esta Ley.
+En los contratos cuya duración sea superior a dos años, las partes podrán
+establecer mecanismos objetivos de reajuste periódico del canon, cuya fórmula o
+criterio de determinación deberá constar expresamente en el contrato. El reajuste
+no podrá aplicarse más de una vez por año ni dar lugar a un canon superior al
+límite previsto en el artículo 17 de esta Ley.
+
+== 19 | reforma | R.O.-7S. 433, disposición general primera, p. 30
+- quita: Quien cobrare una pensión mayor | se ordene la devolución.
+Quien cobrare una pensión mayor de la fijada por la Oficina Municipal de Arrendamientos o la Jefatura
+de Catastros, según el caso, será sancionado por el juez competente con una multa equivalente al
+valor del canon de arrendamiento mensual cobrado, sin perjuicio de la devolución al inquilino de lo
+cobrado en exceso, que deberá liquidarse con el interés legal vigente a la fecha en que se ordene la
+devolución.
+
+== 22 | sustituye | R.O.-7S. 433, art. 13, p. 16
+Irrenunciabilidad de derechos. - Los derechos reconocidos al
+arrendatario por la presente Ley son irrenunciables. Será nula toda estipulación
+contractual que implique renuncia, disminución o menoscabo de estos derechos.
+
+== 23 | sustituye | R.O.-7S. 433, art. 14, pp. 16 y 17
+Reducción del canon por deterioro del inmueble. - Cuando el
+inmueble arrendado sufriere deterioros que disminuyan sus condiciones de
+habitabilidad o limiten su goce, por causas no imputables al arrendatario, este
+tendrá derecho a solicitar una reducción proporcional del canon de arrendamiento
+mientras subsistan dichas condiciones.
+El arrendatario deberá notificar al arrendador por escrito o por cualquier medio
+que permita dejar constancia de las deficiencias existentes y solicitar su reparación
+de conformidad con esta Ley.
+La reducción del canon podrá ser acordada por las partes mediante adenda al
+contrato o constar en acta de mediación. A falta de acuerdo, podrá ser determinada
+por la autoridad judicial competente, atendiendo a la magnitud del deterioro, a la
+afectación efectiva del uso y goce del inmueble y al porcentaje de la superficie o
+funcionalidad afectada. Cuando resulte necesario para determinar dichas
+circunstancias, la autoridad judicial podrá considerar informes técnicos u otros
+elementos probatorios pertinentes.
+La reducción del canon producirá efectos desde la fecha acordada por las partes o
+establecida en el acta de mediación. Cuando sea determinada por la autoridad
+judicial competente, producirá efectos desde la fecha de ejecutoría de la sentencia.
+La reducción se mantendrá mientras subsistan las condiciones que la motivaron y
+cesará una vez efectuadas las reparaciones necesarias y restablecidas las
+condiciones del inmueble.
+
+== 24 | elimina | R.O.-7S. 433, art. 15, p. 17
+
+== 25 | elimina | R.O.-7S. 433, art. 16, p. 17
+
+== 26 | sustituye | R.O.-7S. 433, art. 17, pp. 17 y 18
+Incumplimiento en la entrega de bienes muebles. - Cuando el
+inmueble se hubiere arrendado conjuntamente con muebles, electrodomésticos,
+equipos electrónicos, enseres, elementos decorativos u otros bienes muebles que
+consten en el inventario previsto en el artículo 27.1 de esta Ley, el arrendador
+estará obligado a entregarlos en las condiciones establecidas en el contrato y en el
+inventario.
+Si el arrendador no entregare uno o varios de los bienes incluidos en el inventario,
+o los entregare en condiciones distintas a las consignadas en este, el arrendatario
+podrá exigir su entrega, reparación o sustitución, según corresponda.
+Cuando el incumplimiento afecte el uso y goce del inmueble conforme a las
+condiciones contratadas, el arrendatario tendrá derecho a una reducción
+proporcional del canon de arrendamiento mientras subsista el incumplimiento. Si
+durante dicho período hubiere pagado valores superiores al canon reducido que
+corresponda, tendrá derecho a su reintegro o compensación.
+Si los bienes no entregados o entregados en condiciones defectuosas hubieren sido
+determinantes para la celebración del contrato, y el arrendador no subsanare el
+incumplimiento dentro del término de diez días contados desde la recepción de la
+notificación efectuada por el arrendatario, este podrá dar por terminado
+unilateralmente el contrato mediante notificación escrita o por cualquier otro medio
+que permita dejar constancia de su recepción, sin perjuicio del derecho del
+arrendador a impugnar posteriormente la concurrencia de los presupuestos
+previstos en este artículo.
+
+== 27 | sustituye | R.O.-7S. 433, art. 18, pp. 18 y 19
+Contenido del contrato de arrendamiento. - Los contratos de
+arrendamiento de bienes inmuebles deberán constar por escrito, ya sea en soporte
+físico o electrónico, con fines de constancia y prueba de la relación contractual, y
+contendrán, al menos, los siguientes elementos:
+1. Identificación de las partes contratantes.
+2. Identificación y ubicación del inmueble objeto del arrendamiento.
+3. Descripción del estado de conservación del inmueble y, cuando corresponda,
+inventario de los bienes muebles entregados conjuntamente con este, de
+conformidad con el artículo 27.1 de esta Ley.
+4. Canon de arrendamiento, periodicidad, fecha y medio de pago, así como la
+identificación de la persona autorizada para recibirlo.
+5. Plazo o duración del contrato.
+6. Destino o uso del bien inmueble arrendado.
+7. Garantía entregada por el arrendatario, así como su monto, condiciones, forma
+de devolución y constancia de entrega, de conformidad con lo establecido en el
+artículo 27.7 de esta Ley.
+8. Domicilio físico o dirección electrónica señalados por las partes para recibir
+comunicaciones y notificaciones. La dirección electrónica señalada se considerará
+domicilio electrónico para efectos de la citación judicial, de conformidad con lo
+previsto en el Código Orgánico General de Procesos.
+La falta de instrumento escrito no afectará por sí sola la existencia, validez o
+eficacia del contrato cuando la relación arrendaticia pueda acreditarse por otros
+medios admitidos por la ley.
+
+== 27.1 | agrega | R.O.-7S. 433, art. 19, pp. 19 a 21
+Inventario obligatorio en el arrendamiento de inmuebles
+amoblados. - Cuando el inmueble se arriende conjuntamente con muebles,
+electrodomésticos, equipos electrónicos, enseres, elementos decorativos u otros
+bienes muebles, será obligatoria la elaboración y suscripción de un inventario
+pormenorizado, que formará parte integrante del contrato de arrendamiento.
+El inventario deberá contener, al menos, los siguientes elementos:
+1. Detalle del estado, funcionamiento, cantidad, marca y características específicas
+de cada bien mueble entregado al arrendatario.
+2. Registro fotográfico que permita acreditar el estado físico de los bienes al
+momento de su entrega, el cual formará parte integrante del inventario.
+3. Valor acordado por las partes respecto de cada bien mueble entregado.
+El valor correspondiente al uso de los bienes muebles entregados conjuntamente
+con el inmueble podrá pactarse de manera diferenciada del canon de
+arrendamiento y deberá constar expresamente en el contrato.
+El valor adicional correspondiente al uso del mobiliario deberá ser razonable y
+proporcional al valor, estado, antigüedad y vida útil de los bienes consignados en
+el inventario previsto en este artículo. En ningún caso podrá utilizarse dicho valor,
+directa o indirectamente, como mecanismo para eludir el límite máximo del canon
+de arrendamiento establecido en el artículo 17 de esta Ley.
+Para determinar si el deterioro de los bienes muebles corresponde al desgaste
+natural derivado del uso legítimo y del transcurso del tiempo, se considerarán,
+entre otros elementos, su estado y antigüedad al momento de la entrega, su
+naturaleza, vida útil razonable, intensidad de uso y las condiciones consignadas
+en el inventario y registro fotográfico.
+A falta de inventario debidamente suscrito por las partes, corresponderá al
+arrendador acreditar la existencia, cantidad, estado de conservación y
+funcionamiento de los bienes muebles al momento de su entrega.
+La garantía prevista en el artículo 27.7 de esta Ley podrá aplicarse al pago de daños
+o faltantes debidamente comprobados respecto de los bienes incluidos en el
+inventario, siempre que no correspondan al deterioro derivado del uso ordinario,
+desgaste natural o transcurso del tiempo.
+Al término de la relación contractual, las partes verificarán el inventario y el estado
+de los bienes entregados. El arrendador contará con el plazo de diez días para
+comunicar por escrito al arrendatario cualquier daño o faltante debidamente
+justificado antes de efectuar las retenciones correspondientes sobre la garantía.
+Transcurrido dicho término sin notificación, no podrán efectuarse retenciones por
+daños o faltantes no comunicados oportunamente.
+La falta de presentación de una de las partes a la verificación en el sitio no impedirá
+su realización, siempre que se deje constancia documentada del estado de los
+bienes por medios físicos o electrónicos.
+
+== 27.2 | agrega | R.O.-7S. 433, art. 19, p. 21
+Forma del contrato de arrendamiento de viviendas de interés
+social y de interés público. - Tratándose de unidades habitacionales calificadas
+como Vivienda de Interés Social o Vivienda de Interés Público, bajo el régimen de
+la Ley Orgánica de Vivienda de Interés Social, el contrato de arrendamiento o de
+arrendamiento social con opción a compra deberá celebrarse por escrito o a través
+de medios electrónicos.
+Esta formalidad constituirá requisito para el registro en el sistema de información
+que determine el ente rector de hábitat y vivienda y, cuando corresponda, para
+acceder a los subsidios estatales destinados al pago del canon de arrendamiento,
+de conformidad con la normativa aplicable.
+
+== 27.3 | agrega | R.O.-7S. 433, art. 19, pp. 21 y 22
+Contrato de arrendamiento electrónico. - El contrato de
+arrendamiento podrá celebrarse por medios electrónicos. Su celebración por dichos
+medios satisfará el requisito de forma escrita previsto en la Ley de Comercio
+Electrónico, Firmas Electrónicas y Mensajes de Datos.
+
+== 27.4 | agrega | R.O.-7S. 433, art. 19, p. 22
+Requisitos del contrato de arrendamiento electrónico. - El
+contrato de arrendamiento electrónico deberá cumplir los requisitos previstos en el
+artículo 27 de esta Ley y contar con mecanismos electrónicos que permitan
+identificar a las partes, expresar inequívocamente su consentimiento y garantizar
+la integridad y conservación del contrato, de conformidad con la legislación
+vigente.
+
+== 27.5 | agrega | R.O.-7S. 433, art. 19, p. 22
+Efectos del contrato de arrendamiento electrónico. - Los
+contratos de arrendamiento celebrados por medios electrónicos tendrán la misma
+validez y producirán los mismos efectos jurídicos que aquellos celebrados en
+soporte físico, siempre que cumplan los requisitos establecidos en esta Ley y en la
+legislación aplicable.
+
+== 27.6 | agrega | R.O.-7S. 433, art. 19, p. 22
+Eficacia probatoria del contrato de arrendamiento
+electrónico. - Los contratos de arrendamiento celebrados por medios electrónicos
+o mensajes de datos serán admisibles como medios de prueba y se valorarán de
+conformidad con las disposiciones del Código Orgánico General de Procesos y de la
+Ley de Comercio Electrónico, Firmas Electrónicas y Mensajes de Datos.
+
+== 27.7 | agrega | R.O.-7S. 433, art. 19, pp. 22 y 23
+Garantía en los contratos de arrendamiento. - Al momento de
+la celebración del contrato de arrendamiento, el arrendatario entregará al
+arrendador una garantía destinada a asegurar el cumplimiento de las obligaciones
+contractuales, entre otras, el pago de cánones de arrendamiento, expensas y
+servicios básicos, así como la adecuada conservación del inmueble y de los bienes
+entregados conjuntamente con este.
+El valor de la garantía será acordado por las partes y no podrá exceder el
+equivalente a dos cánones mensuales de arrendamiento.
+Para determinar la existencia de daños en el inmueble o en los bienes muebles
+inventariados, se considerarán las condiciones consignadas en el contrato, el
+inventario y el registro fotográfico, así como el desgaste natural derivado del uso
+legítimo y del transcurso del tiempo, de conformidad con el artículo 27.1 de esta
+Ley.
+Dentro del plazo de diez días, contado desde la entrega del inmueble, el arrendador
+deberá comunicar al arrendatario los daños, faltantes o valores pendientes por
+concepto de cánones de arrendamiento, expensas, servicios básicos u otras
+obligaciones derivadas del contrato que pretenda imputar a la garantía, para lo
+cual deberá acompañar una liquidación detallada y justificada de los valores
+correspondientes. Si, vencido dicho plazo, el arrendador no hubiere efectuado esta
+comunicación, se entenderá que no existen valores pendientes susceptibles de ser
+descontados de la garantía.
+El arrendatario podrá objetar la liquidación dentro del término de cinco días
+contado desde su notificación. En caso de objeción, la restitución de la garantía
+quedará suspendida únicamente respecto de los valores objetados, hasta que la
+controversia sea resuelta mediante acuerdo entre las partes, acta de mediación o
+decisión de la autoridad competente.
+El arrendador deberá restituir al arrendatario la garantía o, de ser el caso, el saldo
+resultante una vez efectuados los descuentos debidamente justificados, dentro del
+término máximo de quince días contado desde la entrega del inmueble.
+
+== 28 | sustituye | R.O.-7S. 433, art. 20, pp. 23 y 24
+Plazo del contrato de arrendamiento. - El plazo estipulado en el
+contrato de arrendamiento será obligatorio para el arrendador y el arrendatario.
+Sin perjuicio de lo pactado, el arrendatario tendrá derecho a una duración mínima
+de dos años, salvo las excepciones previstas en este artículo.
+Cuando se hubiere pactado un plazo inferior a dos años, el arrendatario podrá
+ejercer su derecho a permanecer en el inmueble hasta completar dicho período,
+siempre que cumpla las obligaciones establecidas en el contrato y en esta Ley.
+La duración mínima prevista en este artículo no será aplicable a:
+1. Los contratos destinados a alojamiento temporal en hoteles, hostales, pensiones,
+posadas y demás establecimientos de alojamiento regulados por la normativa
+correspondiente.
+2. Los contratos celebrados para satisfacer necesidades temporales o transitorias
+de vivienda, cuando el arrendatario mantenga su residencia habitual en otro lugar
+y dicha circunstancia conste expresamente en el contrato.
+3. Los contratos de inmuebles destinados a exhibiciones, espectáculos, ferias,
+eventos u otras actividades que, por su naturaleza, tengan una duración temporal
+determinada.
+
+== 33 | sustituye | R.O.-7S. 433, art. 21, pp. 24 y 25
+Desahucio. - El desahucio es la comunicación mediante la cual
+cualquiera de las partes manifiesta anticipadamente a la otra su voluntad de no
+continuar con la relación arrendaticia una vez cumplido el plazo legal o contractual,
+de conformidad con los términos y condiciones previstos en esta Ley.
+Cualquiera de las partes podrá efectuar el desahucio, notificándolo a la otra con al
+menos noventa días de anticipación a la fecha de expiración del contrato.
+Si ninguna de las partes efectuare el desahucio dentro del plazo establecido, el
+contrato se entenderá renovado en las mismas condiciones.
+Durante el período de renovación, cualquiera de las partes podrá dar por terminada
+la relación arrendaticia mediante desahucio, observando los plazos establecidos en
+este artículo.
+
+== 33.1 | agrega | R.O.-7S. 433, art. 22, p. 25
+Procedimiento para el desahucio. - La parte interesada
+presentará la solicitud de desahucio ante la notaria o el notario competente,
+acompañada del contrato de arrendamiento y de los documentos que sustenten su
+petición.
+Recibida la solicitud, la notaria o el notario solemnizará el desahucio y notificará a
+la otra parte, de conformidad con lo previsto en el numeral 35 del artículo 18 de la
+Ley Notarial.
+Practicada la notificación, la notaria o el notario dejará constancia de la diligencia
+y de la fecha en que el desahucio surtirá efectos, de conformidad con el plazo de
+anticipación previsto en el artículo 33 de esta Ley.
+La notificación del desahucio no extinguirá las obligaciones contractuales de las
+partes, las cuales se mantendrán vigentes hasta la fecha en que este surta efectos.
+De existir controversia respecto de la relación contractual, del cumplimiento de los
+requisitos del desahucio o de sus efectos, cualquiera de las partes podrá ejercer las
+acciones que correspondan ante la autoridad judicial competente, de conformidad
+con la ley.
+
+== 36 | sustituye | R.O.-7S. 433, art. 23, p. 26
+Subarrendamiento y cesión. - El arrendatario no podrá ceder el
+arrendamiento ni subarrendar total o parcialmente el inmueble sin autorización
+previa, expresa y escrita del arrendador, que podrá constar en soporte físico o
+electrónico.
+El subarrendamiento o cesión no podrá celebrarse por un plazo superior al que
+reste del contrato principal ni conferir al subarrendatario o cesionario mayores
+derechos que aquellos de los que sea titular el arrendatario.
+El subarrendatario no podrá subarrendar nuevamente, total o parcialmente, el
+inmueble ni ceder los derechos derivados del subarrendamiento. El cesionario
+tampoco podrá ceder nuevamente los derechos derivados del contrato de
+arrendamiento.
+El canon del subarrendamiento total no podrá exceder el canon del contrato
+principal. Cuando el subarrendamiento recaiga sobre una parte del inmueble, el
+canon deberá guardar proporción con la superficie, condiciones y prestaciones
+correspondientes a la parte subarrendada y, en ningún caso, podrá utilizarse para
+superar indirectamente el límite máximo previsto en el artículo 17 de esta Ley.
+El subarrendamiento o cesión efectuados sin autorización previa, expresa y escrita
+del arrendador constituirán causal de terminación del contrato de arrendamiento,
+de conformidad con esta Ley.
+
+== 38 | elimina | R.O.-7S. 433, art. 24, p. 26
+
+== 39 | sustituye | R.O.-7S. 433, art. 25, pp. 26 y 27
+Efectos de la terminación respecto del subarrendamiento o
+cesión no autorizados. - La terminación del contrato principal de arrendamiento
+comprenderá a los subarrendatarios o cesionarios cuando ello se hubiere efectuado
+sin la autorización previa y expresa del arrendador exigida por esta Ley.
+El arrendador deberá notificar al subarrendatario o cesionario la terminación de la
+relación arrendaticia mediante diligencia notarial o por otro mecanismo legal que
+permita dejar constancia fehaciente de su recepción. Desde dicha notificación, el
+subarrendatario o cesionario contará con un plazo de treinta días para restituir el
+inmueble, siempre que durante ese período pague al arrendador el canon que
+proporcionalmente corresponda y cumpla las demás obligaciones derivadas del uso
+del inmueble.
+Cuando el subarrendador hubiere celebrado el subarrendamiento sin contar con
+la autorización exigida por esta Ley, el subarrendatario tendrá derecho a una
+indemnización mínima equivalente a tres meses del canon de subarrendamiento,
+sin perjuicio de reclamar los daños adicionales que pueda acreditar.
+
+== 40 | sustituye | R.O.-7S. 433, art. 26, pp. 27 y 28
+Continuación del arrendamiento a favor del subarrendatario o
+cesionario. - Cuando el contrato principal de arrendamiento termine por una
+causa exclusivamente imputable al arrendatario o por abandono voluntario del
+inmueble, dicha terminación no perjudicará al subarrendatario o cesionario que
+hubiere adquirido legalmente su derecho con la autorización previa y expresa del
+arrendador, de conformidad con el artículo 36 de esta Ley.
+En estos casos, el subarrendatario o cesionario tendrá derecho a continuar como
+arrendatario directo, siempre que se encuentre al día en las obligaciones que le
+sean aplicables y manifieste al arrendador su voluntad de continuar en el inmueble
+dentro del término de diez días contado desde la notificación de la terminación del
+contrato principal.
+Para tal efecto, las partes celebrarán el correspondiente contrato de arrendamiento
+de conformidad con el artículo 27 de esta Ley. La falta de suscripción del contrato
+no afectará el derecho del subarrendatario o cesionario a continuar como
+arrendatario directo, siempre que se cumplan los requisitos previstos en este
+artículo.
+El canon será acordado entre las partes y no podrá exceder el límite máximo
+previsto en el artículo 17 de esta Ley. A falta de acuerdo, se mantendrá
+provisionalmente el canon que corresponda a la relación previa; si el
+subarrendamiento hubiere recaído únicamente sobre una parte del inmueble, se
+aplicará el valor proporcional correspondiente, hasta que el canon sea determinado
+por acuerdo o por la autoridad competente.
+La continuación de la relación arrendaticia no implicará que el subarrendatario o
+cesionario asuma las obligaciones pendientes del arrendatario principal, salvo
+aquellas que le sean directamente imputables.
+
+== 41 | sustituye | R.O.-7S. 433, art. 27, p. 28
+Extensión de derechos y obligaciones. - Los derechos y
+obligaciones que, por su naturaleza, resulten aplicables a las relaciones de
+subarrendamiento o cesión se extenderán, según corresponda, al subarrendador o
+cedente y al subarrendatario o cesionario, de conformidad con las disposiciones de
+esta Ley.
+
+== 42 | reforma | R.O.-7S. 433, art. 28, p. 28
+- quita: Trámite de las controversias | en el respectivo cantón.
+Trámite de las controversias. - Las acciones sobre inquilinato se
+tramitarán mediante procedimiento sumario ante la jueza o juez competente, de
+conformidad con el Código Orgánico General de Procesos.
+
+== 43 | elimina | R.O.-7S. 433, art. 29, p. 29
+
+== 44 | elimina | R.O.-7S. 433, art. 30, p. 29
+
+== 45 | reforma | R.O.-7S. 433, disposición general primera, p. 30
+- quita: La competencia de las juezas y los jueces | Código Orgánico de la Función Judicial.
+La competencia de las juezas y jueces competentes se fijará conforme con las reglas generales
+previstas en el Código Orgánico de la Función Judicial.
+
+== 46.1 | agrega | R.O.-7S. 433, art. 31, p. 29
+Mediación en materia de inquilinato. - Las controversias
+derivadas de los contratos de arrendamiento, subarrendamiento o cesión de
+inmuebles que versen sobre derechos transigibles podrán someterse a mediación,
+de conformidad con la Ley de Arbitraje y Mediación.
+
+== 50 | sustituye | R.O.-7S. 433, art. 32, p. 29
+Prescripción de acciones. - Las acciones y derechos que esta Ley
+reconoce al arrendador y al arrendatario, derivados de las obligaciones y sanciones
+establecidas en esta Ley, prescriben en el plazo de dos años, contado desde que la
+respectiva obligación se hizo exigible.
+
+== 53 | reforma | R.O.-7S. 433, disposición general primera, p. 30
+- quita: Si el arrendador rehusare o eludiere | prueba para el arrendatario.
+Si el arrendador rehusare o eludiere recibir la pensión de arrendamiento, el inquilino podrá
+depositarlo ante el respectivo juez competente, quien otorgará el comprobante de haberse hecho el
+depósito a la orden del arrendador. El Juez, bajo su responsabilidad y dentro de las cuarenta y ocho
+horas subsiguientes, ordenará notificar el depósito al arrendador en el lugar que, al efecto, indicará
+el arrendatario. El comprobante de depósito será suficiente prueba para el arrendatario.
+
+== 54 | elimina | R.O.-7S. 433, art. 33, p. 29
+
+== 55 | elimina | R.O.-7S. 433, art. 34, p. 29
+
+== 56 | sustituye | R.O.-7S. 433, art. 35, p. 29
+Responsabilidades de terceros. - El arrendador o subarrendador
+responderá por los actos indebidos o negligentes de sus dependientes,
+administradores, encargados o de quienes actúen por su cuenta, cuando dichos
+actos afecten el uso y goce legítimo, la conservación o la seguridad del inmueble
+arrendado.
+
+== 57 | elimina | R.O.-7S. 433, art. 36, p. 30
+
+== 60 | elimina | R.O.-7S. 433, art. 37, p. 30
+
+== 62 | elimina | R.O.-7S. 433, art. 38, p. 30

@@ -69,6 +69,8 @@ norms = {
     "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
     "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
     "lodc": ("DefensaConsumidor", "lodc-lexis-2022.pdf"),
+    "lorhuaa": ("RecursosHidricos", "lorhuaa-edicioneslegales-2026.pdf"),
+    "lomh": ("MovilidadHumana", "lomh-edicioneslegales-2025.pdf"),
     "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
     "cogep": ("COGEP", "cogep-lexis-senadi-2026.pdf"),
     "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
@@ -78,17 +80,40 @@ norms = {
     "lopd": ("Discapacidades", "lopd-edicioneslegales-2025.pdf"),
     "coplafip": ("Coplafip", "coplafip-lexis-2025.pdf"),
     "lopdp": ("LOPDP", "lopdp-lexis-cpccs-2021.pdf"),
+    "losncp": ("ContratacionPublica", "losncp-edicioneslegales-2025.pdf"),
+    "locge": ("Contraloria", "locge-edicioneslegales-2026.pdf"),
+    "loes": ("EducacionSuperior", "loes-lexis-unemi-2026.pdf"),
+    "logidc": ("IdentidadCivil", "logidc-lexis-cc-2024.pdf"),
+    "lorcpm": ("PoderDeMercado", "lorcpm-lexis-sce-2026.pdf"),
+    "inquilinato": ("Inquilinato", "inquilinato-edicioneslegales-2025.pdf"),
+    "propiedad-horizontal": (
+        "PropiedadHorizontal",
+        "propiedad-horizontal-edicioneslegales-2025.pdf",
+    ),
+    "cona": ("Ninez", "cona-edicioneslegales-2026.pdf"),
+    "coa": ("COA", "coa-edicioneslegales-2026.pdf"),
+    "lofl": ("FuncionLegislativa", "lofl-edicioneslegales-2026.pdf"),
+    "cofj": ("CodigoFuncionJudicial", "cofj-edicioneslegales-2026.pdf"),
+    "lopc": ("ParticipacionCiudadana", "lopc-edicioneslegales-2024.pdf"),
+    "lotttsv": ("Transito", "lotttsv-lexis-bomberosquito-2026.pdf"),
+    "loei": ("Educacion", "loei-edicioneslegales-2025.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
 # Tributario, el COGEP derogó los Arts. 229 a 278 (R.O.-S. 506, 22-V-2015).
 # En la Ley de Compañías, los Arts. 423 a 428 se derogaron sin dejar encabezados.
 # En el COOTAD, los Arts. 364 a 413 se derogaron sin dejar encabezados.
+# En el Código de la Niñez, la ley de alimentos sustituyó los Arts. 126 a 147 por
+# artículos sin número (R.O.-S. 643, 28-VII-2009).
+# En la LOTTTSV, los Arts. 106 a 146 se derogaron sin dejar encabezados.
 max_gaps = {
     "ley-seguridad-social": 20,
     "codigo-tributario": 55,
     "ley-companias": 7,
     "cootad": 51,
+    "cona": 23,
+    "lotttsv": 42,
+    "lomh": 7,
 }
 # Artículos del texto que el ledger cuenta dentro de otro (docs/fuentes.md).
 grouped_articles = {
@@ -98,6 +123,8 @@ grouped_articles = {
     "lopdp": {"78", "81", "82"},
     # El ledger del COMF termina en el Art. 520, con el Libro I.
     "comf": {f"innumerado-tras-520-{n}" for n in range(1, 8)},
+    # Artículos que la LORCPM agregó a las leyes de bancos y de radiodifusión.
+    "lorcpm": {"innumerado-tras-93-1", "innumerado-tras-93-2"},
 }
 lean_dirs = {folder: norm for norm, (folder, _) in norms.items()}
 current_files = {norm: file_name for norm, (_, file_name) in norms.items()}
@@ -182,6 +209,23 @@ for norm, file_name in current_files.items():
         current = re.sub(
             r"\bArt\. (\d+(?:\.\d+)?)\.(?=\s?[A-ZÁÉÍÓÚÑ(])", r"Art. \1.- ", current
         )
+    # El Código de la Niñez de Ediciones Legales escribe "Art. 82.Edad mínima",
+    # "Art. ... (1).-", "Art.- 158.3.-", "Art 168.4.-", "Art. 424- " y las letras
+    # en minúscula ("Art. 305-a.-").
+    if norm == "cona":
+        current = re.sub(r"\bArt\.? ?-? (?=\d+(?:\.\d+)?\.)", "Art. ", current)
+        current = re.sub(r"\bArt\. (\d+)\.(?=[A-Z])", r"Art. \1.- ", current)
+        current = re.sub(r"\bArt\. \.\.\. \(\d+\)\.\s?-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\. 424- ", "Art. 424.- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+)-([a-e])\.\s?-",
+            lambda m: f"Art. {m[1]}-{m[2].upper()}.-",
+            current,
+        )
+    # La copia del COFJ escribe "Art. 114. 1.- " y "Art.- 224.- ".
+    if norm == "cofj":
+        current = current.replace("Art. 114. 1.-", "Art. 114.1.-")
+        current = current.replace("Art.- 224.-", "Art. 224.-")
     current = re.sub(
         r"\((?:Reformad|Sustituid|Agregad|Derogad)[^)]*\)\.?-?", " ", current
     )
@@ -193,9 +237,66 @@ for norm, file_name in current_files.items():
     if norm == "ley-companias":
         current = re.sub(r"\bArt\. (\d+)\.(?=Nota:)", r"Art. \1.- ", current)
 
+    # La LORCPM escribe "Art. 25.Nota:" en los derogados y numera así el 27.2.
+    if norm == "lorcpm":
+        current = re.sub(r"\bArt\. (\d+(?:\.\d+)?)\.(?=Nota:)", r"Art. \1.- ", current)
+    # La Ley de Recursos Hídricos escribe tres encabezados sin punto ("Art. 48- ").
+    if norm == "lorhuaa":
+        current = re.sub(r"\bArt\. (48|61|75)- ", r"Art. \1.- ", current)
+    # La copia de Ediciones Legales de la LOMH escribe los artículos con letra de
+    # varias formas ("Art. 1.A.-", "Art. 81. A.-", "Art.- 73.A.-", "Art 77.B.-") y
+    # pone entre paréntesis notas que empiezan con "Eliminado" o "Reenumerado".
+    if norm == "lomh":
+        current = re.sub(
+            r"\bArt\.?-?\s+(\d+)\.?\s?([A-C])\.?\s?-", r"Art. \1\2.-", current
+        )
+        current = re.sub(r"\((?:Eliminad|Reenumerad)[^)]*\)\.?-?", " ", current)
+    # La LOEI escribe cinco encabezados sin guion ("Art. 18. Obligaciones.-").
+    if norm == "loei":
+        current = re.sub(
+            r"^(\f?)Art\. (\d+)\.\s(?=[A-ZÁÉÍÓÚÑ])",
+            r"\1Art. \2.- ",
+            current,
+            flags=re.MULTILINE,
+        )
+
     # El COPLAFIP escribe un innumerado con dos puntos ("Art. (..).-").
     if norm == "coplafip":
         current = current.replace("Art. (..).-", "Art. (...).-")
+
+    # La copia de la LOSNCP marca los cortes de palabra con "¬" y escribe el
+    # encabezado del Art. 89 sin punto ("Art. 89- Devolución").
+    if norm == "losncp":
+        current = re.sub(r"¬\s*", "", current)
+        current = current.replace("Art. 89- ", "Art. 89.- ")
+
+    # En la LOES, el texto de los Arts. 57 y 60 anterior a la sentencia
+    # 14-11-IN/20 va sin "Nota:" y con su propio encabezado. Ya no rige.
+    if norm == "loes":
+        current = re.sub(
+            r"El texto anterior a la inconstitucionalidad era el siguiente:.*?(?=Nota:)",
+            " ",
+            current,
+            flags=re.DOTALL,
+        )
+    # La copia de la LOFL trae tres encabezados irregulares ("Art. 95.1: Solicitud",
+    # "Art. 95.2. Calificación", "Art.- 127.1.- Sesiones virtuales").
+    if norm == "lofl":
+        current = re.sub(
+            r"\bArt\.-? (95\.1|95\.2|127\.1)(?::|\.-?)", r"Art. \1.-", current
+        )
+
+    # La LOTTTSV escribe los derogados sin guion ("Art. 10.Nota:"), dos
+    # artículos con guion en el número ("Art. 30-1.-", "Art. 30-1A.-") y cinco
+    # con letra y número ("Art. 49A.1.-"), que se cuentan como innumerados
+    # tras el 49A.
+    if norm == "lotttsv":
+        current = re.sub(r"\bArt\. 30-1(A?)\.-", r"Art. 30.1\1.-", current)
+        current = re.sub(r"\bArt\. 49A\.\d\.-", "Art. (...).-", current)
+        current = re.sub(r"\bArt\.? \(\.\.\.\)\.?(?=Nota:)", "Art. (...).- ", current)
+        current = re.sub(
+            r"\bArt\. (\d+(?:\.\d+)?[A-Z]?)\.(?=Nota:)", r"Art. \1.- ", current
+        )
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.

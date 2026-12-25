@@ -1,0 +1,213 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto y ámbito
+2,sin_regla,,la Asamblea ejerce la Función Legislativa
+3,sin_regla,,naturaleza y autonomía
+4,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+5,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+6,sin_regla,,lista de órganos
+7,formalizado,LeyesEcuador/FuncionLegislativa/LoflMayorias.lean,quórum: mayoría absoluta; suspensión de hecho si se pierde
+8,formalizado,LeyesEcuador/FuncionLegislativa/LoflMayorias.lean,definición de las tres mayorías (I-2601 a I-2603); informe favorable en las resoluciones especiales
+9,formalizado,LeyesEcuador/FuncionLegislativa/LoflAtribuciones.lean,"mayorías por atribución; numeral 24 según R.O.-6S. 142, 13-X-2025"
+10,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+11,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+12,formalizado,LeyesEcuador/FuncionLegislativa/LoflAtribuciones.lean,"numerales con medida: licencias, agenda, comparecencias, reemplazo presidencial"
+13,formalizado,LeyesEcuador/FuncionLegislativa/LoflCal.lean,
+14,formalizado,LeyesEcuador/FuncionLegislativa/LoflCal.lean,cuatro votos para las decisiones del CAL que los piden
+15,formalizado,LeyesEcuador/FuncionLegislativa/LoflCal.lean,
+16,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+17,sin_regla,,"funciones de los vocales, sin medida"
+18,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+19,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+20,formalizado,LeyesEcuador/FuncionLegislativa/LoflCal.lean,numeral 10; el resto son funciones de la Secretaría
+20.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflInstalacion.lean,
+21,formalizado,LeyesEcuador/FuncionLegislativa/LoflComisiones.lean,número y tamaño de las comisiones (I-2605); los temas de cada una no se modelan
+22,formalizado,LeyesEcuador/FuncionLegislativa/LoflComisiones.lean,
+23,formalizado,LeyesEcuador/FuncionLegislativa/LoflComisiones.lean,
+24,formalizado,LeyesEcuador/FuncionLegislativa/LoflComisiones.lean,
+25,sin_regla,,remite al reglamento y a las reglas del Pleno
+26,formalizado,LeyesEcuador/FuncionLegislativa/LoflComisiones.lean,
+27,formalizado,LeyesEcuador/FuncionLegislativa/LoflComisiones.lean,
+28,formalizado,LeyesEcuador/FuncionLegislativa/LoflComisiones.lean,
+29,sin_regla,,asesores que asisten a la comisión
+30,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,plazo de cinco días (I-2610)
+30.1,sin_regla,,funciones de la Unidad de Técnica Legislativa
+31,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+31.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,términos de los numerales 2 y 8
+31.2,sin_regla,,crea el sistema de seguimiento de la ley
+31.3,sin_regla,,funciones de la unidad de seguimiento
+31.4,sin_regla,,directrices de seguimiento
+32,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+33,sin_regla,,juramento
+34,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+35,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+36,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+37,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+38,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+39,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+40,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+41,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+42,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+43,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,primera de la terna por ley (I-2608)
+44,formalizado,LeyesEcuador/FuncionLegislativa/LoflInformes.lean,
+45,formalizado,LeyesEcuador/FuncionLegislativa/LoflInformes.lean,
+46,formalizado,LeyesEcuador/FuncionLegislativa/LoflInformes.lean,
+47,formalizado,LeyesEcuador/FuncionLegislativa/LoflInformes.lean,tercera semana de enero (I-2609)
+48,formalizado,LeyesEcuador/FuncionLegislativa/LoflInformes.lean,
+49,formalizado,LeyesEcuador/FuncionLegislativa/LoflInformes.lean,
+50,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,
+51,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresidencia.lean,arrogación y crisis; el trámite de la primera está en los Arts. 89 a 95
+52,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+53,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+54,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+55,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,"término de cinco días, contra el plazo del Art. 30 (I-2610)"
+56,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+57,sin_regla,,"avisos de inicio del tratamiento, sin plazo ni consecuencia"
+58,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+58.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+58.2,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+59,formalizado,LeyesEcuador/FuncionLegislativa/LoflUrgenciaYObjecion.lean,
+60,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,
+61,formalizado,LeyesEcuador/FuncionLegislativa/LoflLeyes.lean,prórroga sin tope (I-2611); seis meses como 180 días
+62,formalizado,LeyesEcuador/FuncionLegislativa/LoflUrgenciaYObjecion.lean,desde cuándo corren los treinta días (I-2613)
+63,formalizado,LeyesEcuador/FuncionLegislativa/LoflUrgenciaYObjecion.lean,inciso segundo expulsado por la sentencia 001-12-SIN-CC (data/reformas/lofl.txt)
+64,formalizado,LeyesEcuador/FuncionLegislativa/LoflUrgenciaYObjecion.lean,pide calificada donde el Art. 138 de la Constitución pide absoluta desde 2024 (I-2612)
+65,formalizado,LeyesEcuador/FuncionLegislativa/LoflUrgenciaYObjecion.lean,
+66,formalizado,LeyesEcuador/FuncionLegislativa/LoflTramitesEspeciales.lean,
+67,formalizado,LeyesEcuador/FuncionLegislativa/LoflTramitesEspeciales.lean,
+68,formalizado,LeyesEcuador/FuncionLegislativa/LoflTramitesEspeciales.lean,trámite ordinario contra trámite urgente (I-2623)
+69,sin_regla,,enuncia la interpretación por ley
+70,formalizado,LeyesEcuador/FuncionLegislativa/LoflTramitesEspeciales.lean,
+71,formalizado,LeyesEcuador/FuncionLegislativa/LoflTramitesEspeciales.lean,
+72,formalizado,LeyesEcuador/FuncionLegislativa/LoflTramitesEspeciales.lean,texto según la sentencia 009-13-SIN-CC
+73,formalizado,LeyesEcuador/FuncionLegislativa/LoflTramitesEspeciales.lean,
+74,sin_regla,,"reparte la fiscalización, sin regla propia"
+75,formalizado,LeyesEcuador/FuncionLegislativa/LoflFiscalizacion.lean,
+76,formalizado,LeyesEcuador/FuncionLegislativa/LoflFiscalizacion.lean,I-2614 a I-2616
+77,formalizado,LeyesEcuador/FuncionLegislativa/LoflFiscalizacion.lean,
+78,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,
+79,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,
+80,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,plazos (I-2617)
+80.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,
+81,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,plazos (I-2617)
+81.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,
+82,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,
+83,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,el numeral 3 remite a un literal b del numeral 2 que no existe
+84,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,
+85,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPolitico.lean,extiende los dos tercios a quienes tienen rectoría (I-2618)
+86,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+87,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+88,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+89,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+90,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+91,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+92,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+93,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+94,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,cinco días contra las 72 horas del Art. 129 de la Constitución (I-2621)
+95,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+95.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,habla de dos juntas (I-2622)
+95.2,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+95.3,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+95.4,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+95.5,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+95.6,formalizado,LeyesEcuador/FuncionLegislativa/LoflJuicioPresidencial.lean,
+96,formalizado,LeyesEcuador/FuncionLegislativa/LoflIndulto.lean,
+97,formalizado,LeyesEcuador/FuncionLegislativa/LoflIndulto.lean,
+98,formalizado,LeyesEcuador/FuncionLegislativa/LoflIndulto.lean,I-2619
+99,formalizado,LeyesEcuador/FuncionLegislativa/LoflIndulto.lean,lista de delitos excluidos (I-2620)
+100,formalizado,LeyesEcuador/FuncionLegislativa/LoflIndulto.lean,
+101,formalizado,LeyesEcuador/FuncionLegislativa/LoflIndulto.lean,"la copia trae al final un resto de la ley reformatoria, que no es de este artículo"
+102,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresupuestoTratados.lean,
+103,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresupuestoTratados.lean,
+104,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresupuestoTratados.lean,
+105,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresupuestoTratados.lean,
+106,sin_regla,,publicidad del presupuesto en el portal
+107,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresupuestoTratados.lean,
+108,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresupuestoTratados.lean,
+109,formalizado,LeyesEcuador/FuncionLegislativa/LoflPresupuestoTratados.lean,
+109.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.2,sin_regla,,finalidad de la consulta
+109.3,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.4,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,numeral 2
+109.5,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,numeral 1; los demás son principios
+109.6,sin_regla,,órgano responsable de la consulta
+109.7,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.8,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.9,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.10,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.11,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.12,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.13,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.14,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.15,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.17,formalizado,LeyesEcuador/FuncionLegislativa/LoflConsultaPrelegislativa.lean,
+109.18,sin_regla,,remite al reglamento
+110,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,numeral 9; los demás son deberes sin medida
+111,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,fuero; permite dos casos de privación de libertad que la Constitución no menciona (I-2625)
+112,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+113,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+114,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+115,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+116,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+117,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+118,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+119,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+120,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+121,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+122,sin_regla,,igualdad de derechos de las bancadas
+123,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+123.1,sin_regla,,"grupos parlamentarios, sin requisitos"
+124,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+125,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+126,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+127,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+127.1,sin_regla,,define la sesión virtual y remite al reglamento
+128,sin_regla,,la Presidencia clausura el período extraordinario cuando lo crea conveniente
+129,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,lo del CAL y las comisiones está en LoflCal y LoflComisiones
+130,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,tiempo de traducción (I-2627)
+131,sin_regla,,"llamado al orden, a criterio de la Presidencia"
+132,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+133,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+134,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+135,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,I-2626
+136,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+137,sin_regla,,criterios de la Presidencia para calificar mociones
+138,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+138.1,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+139,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+140,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+141,formalizado,LeyesEcuador/FuncionLegislativa/LoflSesiones.lean,
+142,formalizado,LeyesEcuador/FuncionLegislativa/LoflVotacion.lean,voto en blanco (I-2624)
+143,sin_regla,,proclamación de resultados
+144,formalizado,LeyesEcuador/FuncionLegislativa/LoflVotacion.lean,
+145,formalizado,LeyesEcuador/FuncionLegislativa/LoflVotacion.lean,
+146,formalizado,LeyesEcuador/FuncionLegislativa/LoflVotacion.lean,
+147,sin_regla,,dispositivos de votación
+148,sin_regla,,registro con huella
+148.1,sin_regla,,acceso remoto a la curul
+149,sin_regla,,uso del dispositivo; las ausencias se sancionan en los Arts. 169 a 171
+150,formalizado,LeyesEcuador/FuncionLegislativa/LoflVotacion.lean,
+151,formalizado,LeyesEcuador/FuncionLegislativa/LoflVotacion.lean,
+152,sin_regla,,sistema de información
+153,sin_regla,,componentes del sistema
+154,sin_regla,,atención a medios
+155,sin_regla,,contenido del portal
+156,sin_regla,,respaldos de la información
+157,formalizado,LeyesEcuador/FuncionLegislativa/LoflVotacion.lean,asambleísta por un día; el resto enuncia mecanismos
+157.1,sin_regla,,parlamento abierto
+158,sin_regla,,"aprobación del presupuesto propio, sin condición ni medida"
+159,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+160,formalizado,LeyesEcuador/FuncionLegislativa/LoflAsambleistas.lean,
+161,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,
+161.1,sin_regla,,"carrera legislativa, remite al reglamento"
+162,sin_regla,,deberes éticos; las consecuencias están en los Arts. 163 y 169 a 171
+163,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,
+164,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,paridad como mínimo dos de cinco (I-2629)
+165,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,
+166,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,
+167,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,
+168,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,
+169,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,I-2628
+170,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,I-2628
+171,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,I-2628
+172,sin_regla,,contenido mínimo del protocolo de acoso
+173,formalizado,LeyesEcuador/FuncionLegislativa/LoflDisciplina.lean,

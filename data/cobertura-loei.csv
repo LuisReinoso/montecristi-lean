@@ -1,0 +1,234 @@
+articulo,estado,archivo,nota
+1,sin_regla,,objeto
+2,sin_regla,,ámbito
+3,sin_regla,,fines
+4,sin_regla,,principios rectores
+5,sin_regla,,principios
+6,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,niveles obligatorios; gratuidad
+7,sin_regla,,principios de la gestión
+8,sin_regla,,principios
+9,sin_regla,,fines de la educación
+10,sin_regla,,reconoce el derecho; la gratuidad está en los Arts. 6 y 84
+11,sin_regla,,principio
+12,sin_regla,,características de la educación pública
+13,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,literales agregados en 2026; Psicoeducación (I-2304)
+13.1,sin_regla,,contenidos del currículo sobre seguridad digital
+14,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,contenidos agregados en 2026
+15,sin_regla,,deberes de los estudiantes
+16,sin_regla,,participación estudiantil
+17,formalizado,LeyesEcuador/Educacion/LoeiTraslados.lean,"permisos, vacaciones y reubicación por salud; el resto de literales son principios"
+18,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,plazo de 48 horas del literal t; el resto son deberes generales
+19,sin_regla,,derechos de las familias
+20,sin_regla,,deberes de las familias
+21,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,suspensión del presunto agresor
+22,sin_regla,,derechos de la comunidad educativa
+23,sin_regla,,derechos de la comunidad educativa
+24,sin_regla,,derechos de la comunidad educativa
+25,sin_regla,,deberes de la comunidad educativa
+26,sin_regla,,objetivos del sistema
+27,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,mínimo del 6 % del PIB y tope del gasto administrativo
+28,sin_regla,,autoridad rectora
+29,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,solo el literal nn (ferias); el resto son competencias
+30,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,sesiones y efecto de las recomendaciones
+31,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,integración
+32,sin_regla,,atribuciones
+33,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,integración
+34,sin_regla,,atribuciones
+35,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,período sin dieta
+36,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,voto dirimente
+37,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,informe vinculante
+38,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,niveles de gestión
+39,sin_regla,,competencias del nivel central
+40,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,coordinador zonal
+41,sin_regla,,remite a perfiles y reglamento
+42,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,coordinador zonal
+43,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,más de un distrito
+44,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,voto de los particulares
+45,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,gobierno escolar
+46,sin_regla,,funciones del gobierno escolar
+47,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,gobierno escolar
+48,sin_regla,,atribuciones municipales
+49,sin_regla,,composición del sistema
+50,sin_regla,,define educación formal y no formal
+51,sin_regla,,define educación informal
+52,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+53,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,edades (I-2301)
+54,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,edades (I-2301)
+55,sin_regla,,coordinación entre ministerios
+56,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+57,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+58,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+59,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+60,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+61,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+62,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+63,sin_regla,,mandato de política pública
+64,sin_regla,,mandato de política pública
+65,sin_regla,,unidad distrital de inclusión; remite al reglamento
+66,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+67,sin_regla,,centro de recursos psicopedagógicos
+68,sin_regla,,educación para estudiantes con dotación superior
+69,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+70,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,edades teóricas
+71,sin_regla,,educación comunitaria
+72,sin_regla,,describe el departamento
+73,sin_regla,,atribuciones del departamento
+74,sin_regla,,componentes de la orientación vocacional
+75,sin_regla,,componentes de la orientación profesional
+76,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,450 estudiantes por profesional
+77,sin_regla,,atribuciones distritales
+78,sin_regla,,red distrital
+79,sin_regla,,perfiles profesionales
+80,sin_regla,,mandato de política pública
+81,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+82,sin_regla,,clasificación de instituciones
+83,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+84,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,cobros
+85,sin_regla,,planteles de FF. AA. y Policía; describe su gestión
+86,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+87,sin_regla,,faculta el cobro; montos según la normativa
+88,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,gratuidad y becas en planteles de FF. AA. y Policía
+89,sin_regla,,mandato a la autoridad
+90,sin_regla,,estructura orgánica
+91,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+92,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+93,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+94,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+95,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean LeyesEcuador/Educacion/LoeiProteccion.lean,"becas (I-2302), abuso y suspensión"
+96,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+97,sin_regla,,instituciones binacionales; remite al reglamento
+98,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,mora de pensiones
+99,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+100,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+101,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+102,sin_regla,,naturaleza de las municipales
+103,sin_regla,,gestión financiera municipal
+104,sin_regla,,"remite a la LOSEP, al Código del Trabajo y al escalafón"
+105,sin_regla,,mandato a la autoridad
+106,formalizado,LeyesEcuador/Educacion/LoeiInstituciones.lean,
+107,sin_regla,,faculta asignaturas adicionales a las municipales
+108,sin_regla,,protección de derechos
+108.1,sin_regla,,mecanismos de prevención; agregado en octubre de 2026
+109,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,texto de la reforma de octubre de 2026
+110,sin_regla,,atención prioritaria
+111,sin_regla,,articulación con otros sistemas
+112,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,48 horas; inciso agregado en octubre de 2026
+113,sin_regla,,definición
+114,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+115,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,I-2319
+116,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+117,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+118,sin_regla,,mandato de prevención
+119,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,solo la obligación de prevención
+120,sin_regla,,plan nacional
+121,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,
+122,sin_regla,,medidas de detección
+123,sin_regla,,definición de reparación integral
+124,sin_regla,,medidas de reparación
+125,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,
+126,sin_regla,,obligaciones del establecimiento
+127,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,
+128,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,
+129,sin_regla,,definición
+130,sin_regla,,contenido del plan de riesgos
+131,formalizado,LeyesEcuador/Educacion/LoeiProteccion.lean,integración
+132,sin_regla,,mandato de política pública
+133,sin_regla,,naturaleza del Instituto
+134,sin_regla,,componentes de la evaluación; reforma de septiembre de 2026
+135,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,plan de cuatro años
+136,sin_regla,,órganos del Instituto
+137,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,
+138,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,
+139,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,plan de cuatro años
+140,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,remoción (I-2303)
+141,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,
+142,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,
+143,sin_regla,,coordinación interinstitucional
+144,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,gratuidad de la UNAE
+145,sin_regla,,definición del sistema
+146,formalizado,LeyesEcuador/Educacion/LoeiApoyoYConvivencia.lean,
+147,sin_regla,,fundamentos
+148,sin_regla,,fines
+149,sin_regla,,objetivos
+150,sin_regla,,obligaciones del Estado
+151,sin_regla,,estructura
+152,sin_regla,,atribuciones
+153,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,
+154,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean,
+155,sin_regla,,naturaleza de la Secretaría
+156,sin_regla,,atribuciones
+157,sin_regla,,atribuciones
+158,sin_regla,,funciones del Instituto de Idiomas
+159,sin_regla,,centros comunitarios
+160,sin_regla,,currículo bilingüe
+161,sin_regla,,definición de etnoeducación
+162,sin_regla,,mandato de política pública
+163,sin_regla,,mandato de política pública
+164,sin_regla,,definición y principios de la carrera docente
+165,sin_regla,,remite a los requisitos del Art. 5 de la LOSEP
+166,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,I-2305 e I-2306
+167,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+168,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,título en otra área
+169,formalizado,LeyesEcuador/Educacion/LoeiTraslados.lean,
+170,formalizado,LeyesEcuador/Educacion/LoeiTraslados.lean,I-2308
+171,formalizado,LeyesEcuador/Educacion/LoeiTraslados.lean,I-2309
+172,formalizado,LeyesEcuador/Educacion/LoeiTraslados.lean,
+173,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+174,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+175,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+176,sin_regla,,criterios de calificación sin ponderación
+177,formalizado,LeyesEcuador/Educacion/LoeiTraslados.lean,
+178,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+179,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+180,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+181,sin_regla,,transparencia del concurso
+182,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,"período, subrogación y encargo"
+183,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,
+184,formalizado,LeyesEcuador/Educacion/LoeiConcursos.lean,I-2307
+185,sin_regla,,definición del escalafón
+186,sin_regla,,desarrollo profesional
+187,formalizado,LeyesEcuador/Educacion/LoeiEscalafon.lean,"I-2310, I-2311 e I-2312"
+188,sin_regla,,unidad administrativa
+189,sin_regla,,lista de funciones
+190,sin_regla,,principio de remuneración
+191,formalizado,LeyesEcuador/Educacion/LoeiJornadaYJubilacion.lean,
+192,formalizado,LeyesEcuador/Educacion/LoeiJornadaYJubilacion.lean,incluye la tabla que la copia omite
+193,formalizado,LeyesEcuador/Educacion/LoeiJornadaYJubilacion.lean,
+194,formalizado,LeyesEcuador/Educacion/LoeiEscalafon.lean,
+195,formalizado,LeyesEcuador/Educacion/LoeiEscalafon.lean,
+196,formalizado,LeyesEcuador/Educacion/LoeiEscalafon.lean,
+197,formalizado,LeyesEcuador/Educacion/LoeiEscalafon.lean,
+198,formalizado,LeyesEcuador/Educacion/LoeiEscalafon.lean,I-2313
+199,formalizado,LeyesEcuador/Educacion/LoeiEscalafon.lean,I-2313
+200,sin_regla,,remite a las causales de la ley y al sumario
+201,formalizado,LeyesEcuador/Educacion/LoeiJornadaYJubilacion.lean,
+202,formalizado,LeyesEcuador/Educacion/LoeiJornadaYJubilacion.lean,
+203,formalizado,LeyesEcuador/Educacion/LoeiJornadaYJubilacion.lean,
+204,sin_regla,,competencia de control
+205,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,causales de intervención
+206,sin_regla,,definición y garantías
+207,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,infracciones que cambian de gravedad
+208,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,infracciones que cambian de gravedad
+209,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,infracciones que cambian de gravedad; I-2316
+210,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,I-2317
+211,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,
+212,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,la letra d del Art. 211 no tiene sanción
+213,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,I-2318
+214,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,violencia sexual en cualquier tiempo
+215,sin_regla,,competencia municipal para sancionar
+216,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,visto bueno en cualquier tiempo
+217,sin_regla,,deber de informar la corrupción
+218,sin_regla,,remite al COIP
+219,sin_regla,,competencia de las juntas
+220,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,competencia para faltas leves
+221,sin_regla,,deber de denunciar y remisión entre órganos
+222,sin_regla,,derechos de las víctimas
+223,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,
+224,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,remite a la LOSEP
+225,formalizado,LeyesEcuador/Educacion/LoeiSanciones.lean,
+226,sin_regla,,remite al COA
+227,formalizado,LeyesEcuador/Educacion/LoeiGobierno.lean LeyesEcuador/Educacion/LoeiTraslados.lean LeyesEcuador/Educacion/LoeiEscalafon.lean LeyesEcuador/Educacion/LoeiJornadaYJubilacion.lean,el artículo remite al reglamento; se formalizan disposiciones generales que la copia trae a continuación (I-2314 e I-2315)
+228,formalizado,LeyesEcuador/Educacion/LoeiNiveles.lean,
+229,sin_regla,,mandato de política pública
+230,sin_regla,,mandato de capacitación
+231,sin_regla,,coordinación interinstitucional

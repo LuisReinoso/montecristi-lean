@@ -1,0 +1,72 @@
+articulo,estado,archivo,nota
+1,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,ámbito urbano; excluye lo sujeto al Código de Comercio (I-3302)
+2,sin_regla,,"leyes supletorias: Código Civil, COGEP y Ley de Comercio Electrónico"
+3,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,
+4,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,silencio del arrendador (I-3303) y aviso de 72 horas (I-3304)
+5,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,
+6,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,una sola multa (I-3305)
+7,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,
+8,sin_regla,,registro de arrendamientos a cargo de los concejos cantonales
+9,sin_regla,,contenido de la inscripción del predio
+10,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,
+11,sin_regla,,las ordenanzas pueden fijar tasas de inscripción y certificados
+12,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,certificado en trámite (I-3308)
+13,sin_regla,,la oficina puede inspeccionar los predios inscritos
+14,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,acumulable con la multa del Art. 12 (I-3309)
+15,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,
+16,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,
+17,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,fórmula del canon máximo (I-3306) y de sus partes (I-3307)
+18,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,una vez por año (I-3310)
+19,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,prescripción pago por pago (I-3311)
+20,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,
+21,formalizado,LeyesEcuador/Inquilinato/InquilinatoCanon.lean,
+22,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,
+23,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,
+24,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 15"
+25,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 16"
+26,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,
+27,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,
+27.1,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,plazo o término de diez días (I-3313)
+27.2,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,
+27.3,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,
+27.4,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,
+27.5,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,
+27.6,sin_regla,,el contrato electrónico es admisible como prueba según el COGEP
+27.7,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,
+28,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,los dos años solo favorecen al arrendatario (I-3314)
+29,formalizado,LeyesEcuador/Inquilinato/InquilinatoContrato.lean,I-3312
+30,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,remisión al Art. 6 en la letra h) (I-3315)
+31,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,I-3316 e I-3317
+32,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,
+33,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,desahucio durante la renovación (I-3318)
+33.1,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,
+34,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,
+35,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,I-3319
+36,formalizado,LeyesEcuador/Inquilinato/InquilinatoSubarriendo.lean,I-3307 e I-3320
+37,formalizado,LeyesEcuador/Inquilinato/InquilinatoTerminacion.lean,
+38,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 24"
+39,formalizado,LeyesEcuador/Inquilinato/InquilinatoSubarriendo.lean,
+40,formalizado,LeyesEcuador/Inquilinato/InquilinatoSubarriendo.lean,
+41,sin_regla,,extiende derechos y obligaciones al subarrendador y al subarrendatario
+42,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,con la condición de la sentencia 007-15-SCN-CC (I-3321)
+43,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 29"
+44,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 30"
+45,sin_regla,,competencia según el Código Orgánico de la Función Judicial
+46,sin_regla,,las reclamaciones sobre condiciones del local y vecindad van por procedimiento sumario
+46.1,sin_regla,,las controversias transigibles pueden someterse a mediación
+47,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,
+48,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,no calza con el Art. 31 (I-3322)
+49,sin_regla,,menores en los juicios de inquilinato; el Tribunal de Menores que nombra ya no existe
+50,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,
+51,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,I-3302
+52,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,
+53,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,
+54,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 33"
+55,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 34"
+56,formalizado,LeyesEcuador/Inquilinato/InquilinatoReparaciones.lean,
+57,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 36"
+58,sin_regla,,acción directa del arrendador contra el subarrendatario por deterioros
+59,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,cuantía frente al COGEP (I-3323)
+60,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 37"
+61,formalizado,LeyesEcuador/Inquilinato/InquilinatoProcedimiento.lean,exención frente al COOTAD (I-3324)
+62,derogado,,"derogado por la Ley Reformatoria (R.O.-7S. 433, 21-XII-2026), art. 38"

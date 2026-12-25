@@ -1,0 +1,57 @@
+# Ley Orgánica Reformatoria de Diversos Cuerpos Legales para el Fortalecimiento de la
+# Educación Ambiental para el Desarrollo Sostenible, Art. 3
+# R.O.-3S. 375, 23-IX-2026, publicada en el Registro Oficial como imagen.
+# Transcripción de lo que cambió en la LOES: lectura con OCR (Tesseract, 300 ppp) revisada a
+# mano contra las páginas. Las páginas son las del PDF. El texto es del Registro Oficial.
+# Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 13 | reforma | R.O.-3S. 375, Art. 3, uno, p. 19
+- quita: m) Promover el respeto de los derechos de la naturaleza | educación y cultura ecológica;
+m) Promover la Educación para el Desarrollo Sostenible, el respeto de los derechos de la naturaleza,
+la preservación de un ambiente sano y una educación y cultura ecológica;
+
+== 124.1 | agrega | R.O.-3S. 375, Art. 3, dos, pp. 19 y 20
+Educación para el Desarrollo Sostenible en la educación superior. - Las instituciones de educación
+superior incorporarán la Educación para el Desarrollo Sostenible de manera transversal en las
+funciones de docencia, investigación, vinculación con la sociedad y gestión institucional, de
+conformidad con la normativa del Sistema de Educación Superior, en ejercicio de su autonomía
+responsable y atendiendo a la naturaleza y particularidades de cada carrera o programa académico.
+Su implementación estará orientada a la formación integral de las y los estudiantes y al desarrollo
+de conocimientos, capacidades y competencias que contribuyan a la protección del ambiente, el
+respeto de los derechos de la naturaleza y el desarrollo sostenible.
+Las instituciones de educación superior fortalecerán prioritariamente la Educación para el
+Desarrollo Sostenible en los programas de formación inicial de profesionales de la educación, con el
+fin de desarrollar las competencias pedagógicas necesarias para su aplicación en el Sistema Nacional
+de Educación.
+Los organismos competentes del Sistema de Educación Superior, en el ámbito de sus respectivas
+atribuciones, promoverán y realizarán el seguimiento de la implementación de la Educación para el
+Desarrollo Sostenible en dicho sistema, de conformidad con la Constitución y esta Ley. La Autoridad
+Educativa Nacional participará en los mecanismos de coordinación que correspondan exclusivamente
+para la articulación con el Sistema Nacional de Educación, en el marco de sus competencias.
+
+# Ley Orgánica Reformatoria para la Prevención y Erradicación del Reclutamiento, Uso o
+# Utilización de Niñas, Niños y Adolescentes, Arts. 50 a 52
+# R.O.-7S. 382, 2-X-2026, publicada en el Registro Oficial como imagen. Mismo método.
+
+== 77 | reforma | R.O.-7S. 382, Art. 50, pp. 44 y 45
+- quita: Serán beneficiarios quienes no cuenten con recursos económicos suficientes | mediante programas de acción afirmativa.
+Serán beneficiarios quienes no cuenten con recursos económicos suficientes; los estudiantes
+regulares con alto promedio y distinción académica o artística; los deportistas de alto rendimiento
+que representen al país en eventos internacionales; los estudiantes que hayan desarrollado proyectos
+de emprendimiento innovadores; las personas con discapacidad; las niñas, niños y adolescentes
+víctimas de reclutamiento, uso o utilización; las personas pertenecientes a pueblos y nacionalidades
+del Ecuador; los ciudadanos ecuatorianos en el exterior; los migrantes retornados o deportados; y
+los jóvenes en acogimiento institucional previo a su ingreso al sistema de educación superior,
+siempre que cumplan los requisitos académicos establecidos por cada institución. Estos últimos
+recibirán becas totales durante todo su ciclo académico, mediante programas de acción afirmativa.
+
+== 86 | reforma | R.O.-7S. 382, Art. 51, p. 45
+l) Incorporar, en los servicios existentes, acompañamiento psicoeducativo, orientación, apoyo
+emocional, nivelación académica y derivación social voluntaria para estudiantes que hayan sido
+víctimas de reclutamiento, uso o utilización, garantizando la confidencialidad, la no
+estigmatización y el respeto de sus derechos.
+
+== 183 | reforma | R.O.-7S. 382, Art. 52, p. 45
+l) Fomentar, incentivar y articular la investigación académica, interdisciplinaria y aplicada sobre
+los factores educativos, sociales, territoriales y económicos asociados al reclutamiento, uso o
+utilización de niñas, niños y adolescentes.

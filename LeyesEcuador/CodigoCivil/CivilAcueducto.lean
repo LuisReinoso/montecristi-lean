@@ -141,14 +141,15 @@ structure ExtincionDeAgua where
   faltaDeUsoJustificada : Bool := false
   objetoCumplido : Bool := false
   usoDistintoDelAutorizado : Bool := false
-  finDelPlazo : Bool := false
+  /-- Terminó el plazo de una servidumbre temporal; en las demás el fin de un plazo no cuenta. -/
+  finDelPlazoTemporal : Bool := false
   deriving DecidableEq, Repr
 
 /-- Las servidumbres de agua se extinguen con las causas de la Ley de Recursos Hídricos, Art. 102, y
 no con los diez años del Art. 929 (I-1543). La falta de uso debe ser injustificada y de más de un
 año. -/
 def extinguidaPorLaLeyDeAguas (e : ExtincionDeAgua) : Bool :=
-  e.obrasNoEjecutadasATiempo || e.objetoCumplido || e.usoDistintoDelAutorizado || e.finDelPlazo ||
+  e.obrasNoEjecutadasATiempo || e.objetoCumplido || e.usoDistintoDelAutorizado || e.finDelPlazoTemporal ||
     (!e.faltaDeUsoJustificada &&
       (decide (12 < e.mesesSinUso) || (e.mesesSinUso == 12 && e.algunDiaMas)))
 

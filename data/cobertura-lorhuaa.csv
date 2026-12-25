@@ -1,0 +1,164 @@
+articulo,estado,archivo,nota
+1,sin_regla,,naturaleza jurídica del agua
+2,sin_regla,,ámbito de aplicación
+3,sin_regla,,objeto
+4,sin_regla,,principios
+5,sin_regla,,sector estratégico
+6,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean LeyesEcuador/RecursosHidricos/AguaJuntas.lean,prohíbe delegar al sector privado y las autorizaciones indefinidas (I-2913)
+7,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,"participación privada excepcional, hasta diez años (I-2913)"
+8,sin_regla,,gestión por cuencas
+9,sin_regla,,"asignación equitativa del presupuesto, sin cifra"
+10,sin_regla,,enumera el dominio hídrico público
+11,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,uso estatal de la infraestructura en emergencia
+12,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,fuentes sin usuarios conocidos
+13,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,zona de protección junto al cauce
+14,sin_regla,,"cambio de uso del suelo, remite a estudios de impacto"
+15,sin_regla,,integrantes del sistema nacional
+16,sin_regla,,objetivos del sistema
+17,sin_regla,,define la Autoridad Única del Agua
+18,sin_regla,,competencias de la Autoridad
+19,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,una reunión por semestre
+20,sin_regla,,atribuciones del Consejo
+21,sin_regla,,naturaleza de la Agencia de Regulación
+22,sin_regla,,"directorio de tres miembros, sin regla de votación"
+23,sin_regla,,competencias de la Agencia
+24,sin_regla,,qué se inscribe en el registro público
+25,sin_regla,,consejo de cuenca
+26,sin_regla,,funciones del consejo de cuenca
+27,sin_regla,,el usuario de cuenca es quien tiene autorización
+28,sin_regla,,planificación hídrica
+29,sin_regla,,contenido de los planes
+30,sin_regla,,"quién formula y aprueba los planes, sin plazos"
+31,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,trasvases
+32,sin_regla,,gestión pública o comunitaria; la regla está en el Art. 7
+33,sin_regla,,ámbito de la gestión pública
+34,sin_regla,,repite el Art. 8
+35,sin_regla,,principios de la gestión
+36,sin_regla,,deberes estatales
+37,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,autorización de uso para agua potable
+38,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,aguas residuales
+39,sin_regla,,"riego y drenaje, reparto de responsabilidades"
+40,sin_regla,,principios y objetivos del riego
+41,sin_regla,,infraestructura pública de riego intransferible
+42,sin_regla,,coordinación con los gobiernos autónomos
+43,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,sin juntas donde el municipio cubre todo el cantón
+44,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,viabilidad técnica para obra nueva
+45,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,servicio comunitario solo por juntas inscritas
+46,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,junta con el 60 % de las familias (I-2914)
+47,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,viabilidad técnica para obra nueva
+48,sin_regla,,reconoce formas colectivas de gestión
+49,sin_regla,,autonomía de los sistemas comunitarios
+50,sin_regla,,apoyo a los prestadores
+51,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,plan de mejora e intervención (I-2915)
+52,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,prácticas obligatorias para los integrantes
+53,formalizado,LeyesEcuador/RecursosHidricos/AguaJuntas.lean,prácticas frente a terceros
+54,sin_regla,,gestión integrada de abastecimiento y riego
+55,sin_regla,,patrimonio comunitario
+56,sin_regla,,alianzas público comunitarias
+57,formalizado,LeyesEcuador/RecursosHidricos/AguaMinimoVital.lean,atributos del derecho al agua
+58,sin_regla,,exigibilidad del derecho
+59,formalizado,LeyesEcuador/RecursosHidricos/AguaMinimoVital.lean,"cantidad vital gratuita de agua cruda (I-2917, I-2918)"
+60,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,libre acceso para consumo humano
+61,sin_regla,,igualdad y no discriminación
+62,sin_regla,,perspectiva de género
+63,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,agua lluvia sin autorización (I-2905)
+64,sin_regla,,derechos de la naturaleza sobre el agua
+65,sin_regla,,gestión integrada
+66,sin_regla,,"destino de la indemnización ambiental, sin cifra"
+67,sin_regla,,define usuarios y consumidores
+68,formalizado,LeyesEcuador/RecursosHidricos/AguaMinimoVital.lean,contribución proporcional al uso
+69,sin_regla,,promoción de la organización
+70,sin_regla,,veeduría ciudadana
+71,sin_regla,,derechos colectivos sobre el agua
+72,sin_regla,,participación en la conservación
+73,sin_regla,,participación en la gestión comunitaria
+74,sin_regla,,prácticas tradicionales
+75,sin_regla,,"diferencias resueltas por la Autoridad, sin plazo"
+76,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,la autorización fija el caudal ecológico
+77,formalizado,LeyesEcuador/RecursosHidricos/AguaPrelacion.lean,caudal ecológico intangible y sus dos excepciones (I-2902)
+78,sin_regla,,áreas de protección hídrica
+79,sin_regla,,objetivos de prevención
+80,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,vertidos prohibidos (I-2916)
+81,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,permiso para descargas
+82,sin_regla,,veedurías sobre la calidad
+83,sin_regla,,políticas públicas
+84,sin_regla,,corresponsabilidad
+85,formalizado,LeyesEcuador/RecursosHidricos/AguaMinimoVital.lean,medidas regresivas
+86,formalizado,LeyesEcuador/RecursosHidricos/AguaPrelacion.lean,prelación igual a la del Art. 318 de la Constitución
+87,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,duración y renovación (I-2906 a I-2908)
+88,formalizado,LeyesEcuador/RecursosHidricos/AguaPrelacion.lean,qué es uso
+89,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,autorización de uso
+90,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,condiciones para el uso (I-2909)
+91,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,eventos no consuntivos sin autorización
+92,sin_regla,,lugares sagrados
+93,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,autorización de aprovechamiento
+94,formalizado,LeyesEcuador/RecursosHidricos/AguaPrelacion.lean,orden de las actividades productivas
+95,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,condiciones para el aprovechamiento (I-2909)
+96,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,intransferible salvo por muerte
+97,formalizado,LeyesEcuador/RecursosHidricos/AguaPrelacion.lean,reparto por escasez (I-2904)
+98,formalizado,LeyesEcuador/RecursosHidricos/AguaServidumbres.lean,servidumbre forzosa e indemnización (I-2920)
+99,formalizado,LeyesEcuador/RecursosHidricos/AguaServidumbres.lean,remediación de defectos
+100,formalizado,LeyesEcuador/RecursosHidricos/AguaServidumbres.lean,actividades prohibidas junto al acueducto
+101,formalizado,LeyesEcuador/RecursosHidricos/AguaServidumbres.lean,uso doméstico del agua que cruza el predio (I-2921)
+102,formalizado,LeyesEcuador/RecursosHidricos/AguaServidumbres.lean,extinción; coincide con CivilAcueducto.lean si el plazo es de servidumbre temporal
+103,formalizado,LeyesEcuador/RecursosHidricos/AguaServidumbres.lean,reversión de los bienes
+104,formalizado,LeyesEcuador/RecursosHidricos/AguaServidumbres.lean,quién cobra la indemnización
+105,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,agua envasada
+106,sin_regla,,preferencia a proyectos del plan de electrificación
+107,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,industria y conexión a la red
+108,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,acuicultura consuntiva paga tarifa
+109,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,manglares
+110,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,minería al final de la prelación
+111,sin_regla,,regulaciones de protección de fuentes
+112,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,devolución del agua de minas
+113,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,hidrocarburos y campamentos
+114,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,inyección de desechos
+115,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,turismo recreativo permanente
+116,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,"aguas termales, derecho preferente"
+117,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,requisitos del agua subterránea
+118,sin_regla,,corresponsabilidad sobre el agua subterránea
+119,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,exploración en terreno ajeno
+120,sin_regla,,inspección de explotaciones
+121,formalizado,LeyesEcuador/RecursosHidricos/AguaAprovechamientos.lean,aviso inmediato del hallazgo
+122,sin_regla,,"otros aprovechamientos, con estudios técnicos"
+123,sin_regla,,jurisdicción administrativa
+124,sin_regla,,remite al Estatuto Administrativo de la Función Ejecutiva (I-2925)
+125,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,"tres meses para resolver, seis con oposición (I-2910, I-2925)"
+126,formalizado,LeyesEcuador/RecursosHidricos/AguaPrelacion.lean,solicitudes que compiten y desplazamiento por déficit (I-2903)
+127,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,renovación productiva y cambio de caudal (I-2907)
+128,formalizado,LeyesEcuador/RecursosHidricos/AguaReversion.lean,"suspensión, reversión y modificación"
+129,formalizado,LeyesEcuador/RecursosHidricos/AguaReversion.lean,acaparamiento
+130,formalizado,LeyesEcuador/RecursosHidricos/AguaReversion.lean,"el riego comunitario solo se suspende (I-2911, I-2912)"
+131,sin_regla,,control por la Agencia
+132,formalizado,LeyesEcuador/RecursosHidricos/AguaAutorizaciones.lean,sesenta días para aprobar obras y aviso de no uso
+133,sin_regla,,resolución alternativa de conflictos
+134,sin_regla,,mediación y arbitraje
+135,sin_regla,,criterios de las tarifas
+136,sin_regla,,principios de las tarifas
+137,sin_regla,,"componente de conservación, sin porcentaje"
+138,sin_regla,,criterios de la tarifa de agua cruda
+139,sin_regla,,criterios de la tarifa de los servicios
+140,formalizado,LeyesEcuador/RecursosHidricos/AguaMinimoVital.lean,tarifa solo del exceso (I-2918)
+141,formalizado,LeyesEcuador/RecursosHidricos/AguaMinimoVital.lean,exentos de la tarifa del riego (I-2919)
+142,sin_regla,,criterios de la tarifa productiva
+143,sin_regla,,"tarifa de generación eléctrica, sin cifra"
+144,sin_regla,,"tarifa de la economía popular, sin cifra"
+145,formalizado,LeyesEcuador/RecursosHidricos/AguaMinimoVital.lean,pago anual por vertidos
+146,sin_regla,,inversión en infraestructura a cargo del interesado
+147,sin_regla,,jurisdicción coactiva
+148,sin_regla,,remite al procedimiento del capítulo (I-2925)
+149,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,quién sanciona y cuándo
+150,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,tres clases de infracciones
+151,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,dieciocho infracciones
+152,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,reincidencia en un año (I-2924)
+153,sin_regla,,inicio por denuncia o de oficio (I-2925)
+154,sin_regla,,debido proceso
+155,sin_regla,,"medidas preventivas, remite al Reglamento"
+156,sin_regla,,el término para atender denuncias está en el Reglamento
+157,sin_regla,,recursos del Estatuto Administrativo de la Función Ejecutiva (I-2925)
+158,sin_regla,,formas de terminar el procedimiento (I-2925)
+159,sin_regla,,acción civil y denuncia
+160,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,concurrencia: la más grave (I-2923)
+161,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,recargo de hasta el 20 %
+162,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,multas en salarios básicos (I-2922)
+163,formalizado,LeyesEcuador/RecursosHidricos/AguaSanciones.lean,la caducidad no exime

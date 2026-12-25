@@ -1,0 +1,8 @@
+# Reforma a la Ley de Propiedad Horizontal hecha por el COGEP, R.O.-S. 506, 22-V-2015, disposición
+# reformatoria primera, numeral 2: en todas las disposiciones legales, "Juicio verbal sumario" se
+# sustituye por "procedimiento sumario". El consolidado de Ediciones Legales no la recoge.
+# Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== 7 | reforma | COGEP, disposición reformatoria primera, numeral 2, R.O.-S. 506, 22-V-2015
+- quita: La reclamación se sustanciará | en juicio verbal sumario
+La reclamación se sustanciará en procedimiento sumario.

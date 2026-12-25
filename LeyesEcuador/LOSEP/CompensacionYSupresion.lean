@@ -184,6 +184,20 @@ público y cesarán en su puesto." -/
 def retiroObligatorio (edad : Nat) (requisitosDeJubilacion : Bool) : Bool :=
   decide (70 ≤ edad) && requisitosDeJubilacion
 
+/-- Art. 81, último inciso: "Será excepcional la jubilación obligatoria por razones de edad, en las
+Instituciones del Sistema de Educación Superior". Lo agregó la ley del R.O.-7S. 38, 14-V-2025. Ahí la
+regla de los setenta años solo opera si hay un caso excepcional, que la ley no define y se recibe como
+dato. A los docentes, además, los protege el Art. 70 de la Ley de Educación Superior (I-2403). -/
+def retiroObligatorioSegunInstitucion (edad : Nat)
+    (requisitosDeJubilacion educacionSuperior casoExcepcional : Bool) : Bool :=
+  retiroObligatorio edad requisitosDeJubilacion && (!educacionSuperior || casoExcepcional)
+
+/-- Con setenta años y requisitos, el servidor de un ministerio debe retirarse y el de una universidad,
+no, salvo un caso excepcional. -/
+example : retiroObligatorioSegunInstitucion 70 true false false = true ∧
+    retiroObligatorioSegunInstitucion 70 true true false = false ∧
+    retiroObligatorioSegunInstitucion 70 true true true = true := by decide
+
 /-- Quien debe retirarse por edad ya podía pedir el retiro voluntario y ya no
 podía ascender. -/
 theorem obligatorio_implica_voluntario (e : Nat) (r : Bool)

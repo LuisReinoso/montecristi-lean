@@ -1,0 +1,505 @@
+articulo,estado,archivo,nota
+1,sin_regla,,finalidad del Código
+2,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,personas a quienes protege y extensión a mayores de edad
+3,sin_regla,,"norma supletoria más favorable, sin cifra ni condición computable"
+4,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,niño hasta los 12 años no cumplidos; adolescente de 12 a 18
+5,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,presunción de edad en la duda
+6,sin_regla,,principio de igualdad
+7,sin_regla,,principio de interculturalidad
+8,sin_regla,,deberes generales de corresponsabilidad
+9,sin_regla,,función básica de la familia
+10,sin_regla,,deber de política pública
+11,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,interés superior: no se invoca contra norma expresa ni sin escuchar (I-1902)
+12,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,prioridad absoluta y preferencia para menores de 6 años
+13,sin_regla,,principio de ejercicio progresivo
+14,sin_regla,,interpretación más favorable
+15,sin_regla,,"titularidad de derechos, también de personas extranjeras"
+16,sin_regla,,naturaleza de los derechos
+17,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,deber de denunciar en 48 horas
+18,sin_regla,,exigibilidad de los derechos
+19,sin_regla,,remisión a las sanciones y a la reparación
+20,sin_regla,,"derecho a la vida y prohibición de experimentos, sin condición computable"
+21,sin_regla,,derecho a conocer a los progenitores
+22,sin_regla,,derecho a la familia; separación excepcional que valora la autoridad
+23,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,sustitución de la privación de libertad hasta 90 días después del parto y su ampliación
+24,sin_regla,,"lactancia materna, deber de fomento"
+25,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,atención al embarazo y al parto
+26,sin_regla,,derecho a una vida digna
+27,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,derecho a la salud y ventas prohibidas
+28,sin_regla,,obligaciones del Ministerio de Salud
+29,sin_regla,,deber de atención de los progenitores
+30,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,obligaciones de los establecimientos de salud
+30.1,sin_regla,,"derecho a la reintegración, agregado el 2-X-2026"
+31,sin_regla,,"derecho a la seguridad social, remisión a la ley"
+32,sin_regla,,ambiente sano
+33,sin_regla,,derecho a la identidad
+34,sin_regla,,identidad cultural
+35,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,inscripción inmediata y apellidos
+36,formalizado,LeyesEcuador/Ninez/ConaPrincipios.lean,registro sin progenitores conocidos
+37,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,educación obligatoria y sus niveles (I-1903)
+38,sin_regla,,objetivos de los programas de educación
+39,sin_regla,,deberes de los progenitores sobre la educación
+40,sin_regla,,disciplina escolar sin castigos crueles
+41,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,sanciones prohibidas en la escuela
+42,sin_regla,,inclusión educativa
+43,sin_regla,,vida cultural
+44,sin_regla,,derechos culturales de los pueblos
+45,sin_regla,,derecho a la información
+46,sin_regla,,publicaciones prohibidas; su sanción está en el Art. 250
+47,sin_regla,,deberes del Estado sobre los medios
+47.1,sin_regla,,"entornos digitales seguros, agregado el 2-X-2026"
+47.2,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,"deberes de las plataformas digitales, agregado el 2-X-2026"
+48,sin_regla,,recreación y descanso
+49,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,ingreso a espectáculos según la edad
+50,sin_regla,,"integridad personal, sustituido el 2-X-2026"
+51,sin_regla,,"libertad, dignidad e imagen"
+52,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean LeyesEcuador/Ninez/ConaInfracciones.lean,prohibiciones sobre la imagen y autorización desde los 15 años (I-1901)
+53,sin_regla,,privacidad
+54,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,reserva de antecedentes
+55,sin_regla,,discapacidad y necesidades especiales
+56,sin_regla,,hijos de personas privadas de libertad
+57,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,"reclutamiento y participación en conflictos, sustituido el 2-X-2026"
+58,sin_regla,,personas refugiadas
+59,sin_regla,,libertad de expresión
+60,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,derecho a ser consultado y a callar
+61,sin_regla,,libertad de pensamiento y religión
+62,sin_regla,,libertad de reunión
+63,sin_regla,,libertad de asociación
+64,sin_regla,,"deberes de niños, niñas y adolescentes"
+65,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,validez de los actos jurídicos y excepciones (I-1905)
+66,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,responsabilidad civil por hechos ilícitos
+67,sin_regla,,concepto de maltrato
+67.1,formalizado,LeyesEcuador/Ninez/ConaCapacidadEImagen.lean,"concepto de reclutamiento, uso o utilización, agregado el 2-X-2026 (I-1904)"
+68,sin_regla,,concepto de abuso sexual
+69,sin_regla,,concepto de explotación sexual
+70,sin_regla,,concepto de tráfico
+71,sin_regla,,concepto de pérdida
+72,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,denuncia obligatoria del personal en 24 horas
+73,sin_regla,,deber de intervenir en casos flagrantes
+74,sin_regla,,prevención y políticas
+74.1,sin_regla,,"mecanismo de coordinación contra el reclutamiento, agregado el 2-X-2026"
+74.2,sin_regla,,"factores de riesgo del reclutamiento, agregado el 2-X-2026"
+75,sin_regla,,prevención del maltrato institucional
+76,sin_regla,,las prácticas culturales no justifican el maltrato
+77,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,traslado y retención ilícitos
+78,sin_regla,,lista de abusos contra los que se protege
+79,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,medidas de protección por maltrato
+80,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,exámenes médico legales
+81,sin_regla,,protección contra la explotación laboral
+82,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,edad mínima de 15 años para trabajar
+83,sin_regla,,política de erradicación del trabajo infantil
+84,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,jornada de 6 horas y 30 semanales
+85,sin_regla,,registro de adolescentes trabajadores
+86,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,excepción de trabajos formativos y ancestrales (I-1906)
+87,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,trabajos prohibidos
+88,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,contrato y registro
+89,sin_regla,,remisión a los derechos laborales
+90,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,aprendizaje
+91,sin_regla,,"trabajo doméstico, los mismos derechos"
+92,sin_regla,,trabajo formativo en condiciones adecuadas
+93,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,trabajo por cuenta propia
+94,sin_regla,,medidas de protección que puede ordenar la autoridad
+95,formalizado,LeyesEcuador/Ninez/ConaProteccionYTrabajo.lean,sanciones por trabajo prohibido
+96,sin_regla,,naturaleza de la relación familiar
+97,sin_regla,,protección estatal de la familia
+98,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,familia biológica hasta el cuarto grado (I-1907)
+99,sin_regla,,unidad de filiación
+100,sin_regla,,corresponsabilidad parental
+101,sin_regla,,deberes recíprocos
+102,sin_regla,,deberes de los progenitores
+103,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,abandono del hogar por el hijo y reinserción
+104,sin_regla,,remisión al Código Civil
+105,sin_regla,,concepto de patria potestad
+106,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,"a quién se confía la patria potestad tras la Sentencia 28-15-IN/21 (I-1908, I-1909)"
+107,sin_regla,,el reconocimiento posterior da derecho a la patria potestad
+108,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,conflicto de intereses y curador especial
+109,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,autorización para salir del país (I-1910)
+110,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,salida sin autorización y texto de la Sentencia 71-23-IN/26
+111,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,limitación de la patria potestad
+112,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,suspensión de la patria potestad
+113,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,privación judicial
+114,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,privación de la patria potestad y tutela
+115,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,quién puede pedirla
+116,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,medidas de protección en la misma resolución
+117,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,restitución de la patria potestad
+118,sin_regla,,"la tenencia sigue las reglas del Art. 106, a criterio del juez"
+119,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,la tenencia no causa ejecutoria
+120,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,ejecución inmediata de la tenencia
+121,sin_regla,,"recuperación del hijo llevado al extranjero, sin plazo"
+122,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,régimen de visitas
+123,sin_regla,,remisión al Art. 106 para fijar las visitas
+124,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,visitas de parientes y otras personas
+125,formalizado,LeyesEcuador/Ninez/ConaPatriaPotestad.lean,retención indebida (Sentencia 200-12-JH/21)
+innumerado-tras-125-1,sin_regla,,ámbito y remisión al Código Civil
+innumerado-tras-125-2,sin_regla,,contenido del derecho de alimentos
+innumerado-tras-125-3,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,características y compensación
+innumerado-tras-125-4,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,titulares: hasta los 21 años si estudian (I-1911)
+innumerado-tras-125-5,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,orden de los obligados subsidiarios (I-1912)
+innumerado-tras-125-6,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,quién puede demandar
+innumerado-tras-125-7,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,alimentos aunque convivan
+innumerado-tras-125-8,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,desde cuándo se debe la pensión
+innumerado-tras-125-9,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,pensión provisional con piso en la tabla
+innumerado-tras-125-10,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,presunto progenitor y prueba de ADN
+innumerado-tras-125-11,sin_regla,,condiciones técnicas de la prueba de ADN
+innumerado-tras-125-12,sin_regla,,responsabilidad de los peritos
+innumerado-tras-125-13,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,suficiencia de la prueba de ADN
+innumerado-tras-125-14,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,forma de prestar los alimentos
+innumerado-tras-125-15,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,tabla de pensiones e indexación (I-1914)
+innumerado-tras-125-16,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,subsidios y dos pensiones adicionales (I-1915)
+innumerado-tras-125-17,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,sin efecto de cosa juzgada
+innumerado-tras-125-18,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,"depósito en 48 horas y sanciones (I-1916, I-1917)"
+innumerado-tras-125-19,sin_regla,,cuenta para el depósito
+innumerado-tras-125-20,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,registro de deudores por dos o más pensiones
+innumerado-tras-125-21,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,inhabilidades del deudor
+innumerado-tras-125-22,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-23,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-24,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,medidas contra obligados subsidiarios (Sentencia 012-17-SIN-CC)
+innumerado-tras-125-25,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,prohibición de salida del país
+innumerado-tras-125-26,sin_regla,,remisión a los apremios reales del COGEP
+innumerado-tras-125-27,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-28,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,otras inhabilidades del progenitor en mora
+innumerado-tras-125-29,sin_regla,,remisión: las mismas normas en otros juicios
+innumerado-tras-125-30,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,privilegio de primera clase
+innumerado-tras-125-31,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,interés por mora (I-1918)
+innumerado-tras-125-32,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,cesación de la obligación
+innumerado-tras-125-33,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-34,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-35,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-36,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-37,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-38,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-39,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-40,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-41,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-42,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+innumerado-tras-125-43,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,publicación de la tabla (I-1914)
+innumerado-tras-125-44,formalizado,LeyesEcuador/Ninez/ConaAlimentosPago.lean,la pensión no baja de la tabla
+innumerado-tras-125-45,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+126,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+127,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+128,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+129,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+130,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+131,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+132,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+133,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+134,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+135,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+136,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+137,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+138,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+139,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+140,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+141,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+142,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+143,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+144,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+145,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+146,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+147,derogado,,"derogado por la ley de alimentos (R.O.-S 643, 28-VII-2009); lo sustituyen los innumerados"
+148,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,alimentos a la mujer embarazada
+149,formalizado,LeyesEcuador/Ninez/ConaAlimentosTitulares.lean,obligados en el embarazo (I-1913)
+150,sin_regla,,remisión a las normas de alimentos del hijo
+151,sin_regla,,finalidad de la adopción
+152,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,adopción plena y edad de la persona adoptada
+153,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,principios de la adopción y orden de preferencia (I-1920)
+154,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,adopción de hermanos
+155,sin_regla,,prohibición de lucro
+156,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,límite de edad para ser adoptado
+157,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,casos de adopción de mayores de 18 (I-1919)
+158,formalizado,LeyesEcuador/Ninez/ConaAdoptabilidad.lean,aptitud legal para la adopción
+158.1,formalizado,LeyesEcuador/Ninez/ConaAdoptabilidad.lean,juez competente y declaratoria
+158.2,formalizado,LeyesEcuador/Ninez/ConaAdoptabilidad.lean,legitimación
+158.3,sin_regla,,quién presenta la petición por consentimiento
+158.4,sin_regla,,requisitos formales de la petición
+158.5,formalizado,LeyesEcuador/Ninez/ConaAdoptabilidad.lean,procedimiento y parientes dispuestos (I-1921)
+159,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,requisitos de los adoptantes (I-1901)
+160,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,adopción por el tutor
+161,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,consentimientos necesarios
+162,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,asesoramiento y plazo del consentimiento
+163,formalizado,LeyesEcuador/Ninez/ConaAdopcionRequisitos.lean,adopciones prohibidas
+164,sin_regla,,personas que deben ser oídas
+165,sin_regla,,objeto de la fase administrativa
+166,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,prohibiciones relativas a la preasignación (I-1901)
+167,sin_regla,,organismos de la fase administrativa
+168,sin_regla,,funciones de las Unidades Técnicas de Adopciones
+168.1,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,plazos de los informes
+168.2,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,notificación de la adoptabilidad en 10 días
+168.3,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,declaratoria de idoneidad
+168.4,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,asignación y sus plazos
+169,sin_regla,,"recurso contra la negativa, sin plazo propio"
+170,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,comités de asignación familiar
+171,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,requisitos de la asignación
+172,sin_regla,,notificación y no aceptación de la asignación
+173,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,negativa de asignación
+174,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,emparentamiento
+175,sin_regla,,remisión al juicio de adopción
+176,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,inscripción de la sentencia
+177,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,expediente y reserva
+178,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,nulidad de la adopción
+179,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,seguimiento posterior
+180,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,concepto de adopción internacional
+181,sin_regla,,entidades autorizadas
+182,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,requisitos de la adopción internacional
+183,sin_regla,,presentación de la solicitud desde el extranjero
+184,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,estudio de la solicitud
+185,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,seguimiento de la adopción internacional
+186,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,preferencia nacional y convenios
+187,sin_regla,,obligaciones de las entidades de adopción
+188,sin_regla,,límites a los convenios internacionales
+189,sin_regla,,derechos en la adopción receptiva
+190,sin_regla,,definición del sistema
+191,sin_regla,,principios del sistema
+192,sin_regla,,"organismos del sistema, reformado el 2-X-2026"
+192.1,sin_regla,,"interoperabilidad de registros, agregado el 2-X-2026"
+193,sin_regla,,"políticas de protección integral, reformado el 2-X-2026"
+194,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+195,sin_regla,,funciones del ministerio rector; literales b) a f) y l) a u) derogados
+196,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+197,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+198,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+199,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+200,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+201,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+202,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+203,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+204,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+205,sin_regla,,naturaleza de las juntas cantonales
+206,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,"alerta de reclutamiento en 48 horas, letra agregada el 2-X-2026"
+207,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,integración y periodo de las juntas
+208,sin_regla,,otros organismos del sistema
+209,sin_regla,,definición de las entidades de atención
+210,sin_regla,,legalidad de la acción de las entidades
+211,sin_regla,,"obligaciones generales de las entidades, reformado el 2-X-2026"
+212,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,registro por dos años
+213,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,control y sanciones a las entidades
+214,sin_regla,,deber de cumplir las medidas
+215,sin_regla,,concepto de medida de protección
+216,sin_regla,,concurrencia de medidas
+217,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,"medidas de protección, reformado el 2-X-2026"
+218,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,autoridad que dispone cada medida
+218.1,sin_regla,,"orden de investigación, sin plazo"
+219,sin_regla,,"seguimiento de las medidas, sin plazo"
+220,sin_regla,,concepto de acogimiento familiar
+221,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,la pobreza no basta para el acogimiento
+222,sin_regla,,condiciones del hogar de acogida
+223,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,aporte económico: familiares y Estado
+224,sin_regla,,ejecutores del acogimiento
+225,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,prelación para el acogimiento
+226,sin_regla,,deberes de las entidades de acogimiento
+227,sin_regla,,derechos y deberes de la familia
+228,sin_regla,,derechos de la persona acogida
+229,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,fin del acogimiento familiar
+230,sin_regla,,prohibición de lucro
+231,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,opción prioritaria para adoptar
+232,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,acogimiento institucional como último recurso
+233,sin_regla,,fin del acogimiento institucional
+234,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,la limitación por pobreza vale también para el institucional
+235,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,órgano competente en el procedimiento administrativo
+236,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,quién puede pedir protección
+237,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,avocar conocimiento en 48 horas
+238,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,audiencia de prueba en 5 días hábiles
+239,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,receso de hasta 3 días hábiles
+240,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,resolución en 2 días hábiles
+241,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,reposición y apelación
+242,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,desistimiento
+243,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,tope de 30 días hábiles
+244,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,multas por negar el trámite o demorar
+245,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,quién juzga las infracciones
+246,sin_regla,,destino y cobro de las multas
+247,formalizado,LeyesEcuador/Ninez/ConaMedidasProteccion.lean,suspensión y clausura de entidades
+248,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,multa de 100 a 500 dólares
+249,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,infracciones contra la educación
+250,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,infracciones contra la información
+251,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,infracciones contra la imagen; el numeral 3 remite al Art. 53 y la regla está en el 54
+252,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,demoras en la adopción y destitución por reincidencia
+253,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,otras infracciones; proselitismo hasta los 16 años
+254,formalizado,LeyesEcuador/Ninez/ConaInfracciones.lean,tres dólares por día hábil de retardo
+255,sin_regla,,creación de la justicia especializada
+256,sin_regla,,principios rectores
+257,sin_regla,,debido proceso
+258,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,testimonio de la persona ofendida
+259,sin_regla,,órganos jurisdiccionales
+260,sin_regla,,oficina técnica
+261,sin_regla,,norma supletoria
+262,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,juez competente si no hay especializado
+263,sin_regla,,"requisitos para ser juez, remisión"
+264,sin_regla,,finalidad de la acción judicial de protección
+265,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,"quién puede proponer la acción, desde los 15 años (I-1901)"
+266,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,juez competente a elección
+267,sin_regla,,remisión al procedimiento sumario
+268,sin_regla,,objeto de la investigación policial y técnica
+269,formalizado,LeyesEcuador/Ninez/ConaAdoptabilidad.lean,investigación y sus plazos
+269.1,formalizado,LeyesEcuador/Ninez/ConaJusticiaYAcogimiento.lean,citación a parientes hasta el tercer grado
+270,formalizado,LeyesEcuador/Ninez/ConaAdoptabilidad.lean,informe de la investigación
+271,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+272,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+273,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+274,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+275,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+276,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+277,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+278,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+279,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+280,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+281,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+282,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+283,derogado,,"la sección que lo contenía fue derogada por la Disposición Derogatoria Sexta del COGEP, R.O. 506-S, 22-V-2015"
+284,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,juicio de adopción
+285,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,legitimación en el juicio de adopción
+286,formalizado,LeyesEcuador/Ninez/ConaAdopcionTramite.lean,audiencia y sentencia de adopción
+287,sin_regla,,"segunda instancia, remisión al COGEP"
+288,sin_regla,,documentos de la demanda de adopción internacional
+289,derogado,,"derogado por el Art. 20 de la Ley s/n, R.O. 347-8S, 14-VIII-2026"
+290,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,seguimiento de la tenencia
+291,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,motivación del auto de tenencia
+292,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+293,derogado,,"derogado por la Disposición Derogatoria Sexta del Código s/n, R.O. 506-S, 22-V-2015"
+294,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,cuándo cabe la mediación
+295,formalizado,LeyesEcuador/Ninez/ConaResolucionesFamilia.lean,reglas especiales de la mediación
+296,sin_regla,,autorización de los centros de mediación
+297,sin_regla,,norma supletoria
+298,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+299,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+300,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+301,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+302,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+303,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+304,derogado,,"derogado por la Disposición Derogatoria Tercera de la Ley s/n, R.O. 283-2S, 7-VII-2014"
+305,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,inimputabilidad de adolescentes
+305-A,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,prueba de la edad sin privar de libertad
+306,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,responsabilidad por medidas socioeducativas
+307,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,inimputabilidad absoluta de niños y niñas
+308,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,legalidad y causas de exención
+309,sin_regla,,objetivos de la investigación
+310,sin_regla,,"adolescentes de comunidades indígenas, remisión a este Código"
+311,sin_regla,,presunción de inocencia
+312,sin_regla,,derecho a ser informado
+313,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,defensa pública en 24 horas
+314,sin_regla,,derecho a ser oído e interrogar
+315,sin_regla,,"celeridad, sin plazo"
+316,sin_regla,,derecho a ser instruido
+317,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,"certificado de antecedentes, reformado el 2-X-2026"
+318,sin_regla,,garantías del debido proceso
+319,sin_regla,,proporcionalidad
+320,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,cosa juzgada
+321,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,privación de libertad como último recurso
+322,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,separación de personas adultas y pena posterior
+323,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,medidas cautelares taxativas
+324,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,lista de medidas cautelares
+325,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,condiciones de la privación de libertad
+326,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,aprehensión y tope de 24 horas
+327,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,decisiones del fiscal ante una aprehensión
+328,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,detención para investigar hasta 24 horas
+329,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,detención para asegurar la comparecencia
+330,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,internamiento preventivo según la edad y el delito (I-1922)
+331,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,tope de 90 días (Sentencia 52-25-IN/25)
+332,sin_regla,,"medidas patrimoniales, remisión al Código Civil"
+333,derogado,,"derogado por el num. 14 de la Disposición Reformatoria Décima Cuarta del Código Orgánico Integral Penal, R.O. 180-S, 10-II-2014"
+334,sin_regla,,ejercicio de la acción por el fiscal
+334-A,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,prescripción (Sentencia 52-25-IN/25)
+334-B,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,delitos conexos: la medida del más grave
+335,sin_regla,,sujetos procesales
+336,sin_regla,,atribuciones del fiscal
+337,sin_regla,,derechos de la víctima
+338,derogado,,"derogado por el num. 14 de la Disposición Reformatoria Décima Cuarta del Código Orgánico Integral Penal, R.O. 180-S, 10-II-2014"
+339,derogado,,"derogado por la Disposición Reformatoria Décimo Segunda, num. 4, de la Ley s/n, R.O. 544-S, 9- III-2009"
+340,sin_regla,,etapas del juzgamiento
+341,derogado,,"derogado por el num. 14 de la Disposición Reformatoria Décima Cuarta del Código Orgánico Integral Penal, R.O. 180-S, 10-II-2014"
+342,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,investigación previa de 4 u 8 meses
+342-A,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,audiencia de flagrancia en 24 horas
+342-B,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,trastorno mental y medida de seguridad
+343,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,"instrucción de 45 o 30 días, más 20 por vinculación"
+344,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,dictamen en 5 días
+345,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,conciliación
+346,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,audiencia de conciliación en 10 días
+347,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,"conciliación promovida por el juzgador, hasta 10 años de pena"
+348,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,acuerdo conciliatorio
+348-A,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,cuándo procede la mediación
+348-B,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,momento de pedir la mediación
+348-C,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,reglas de la mediación
+348-D,sin_regla,,efectos del acuerdo cumplido
+349,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,suspensión del proceso a prueba
+349-A,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,reglas de la suspensión a prueba
+350,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,archivo por cumplimiento
+351,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,remisión con autorización judicial
+352,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,remisión por el fiscal
+353,derogado,,"derogado por el num. 14 de la Disposición Reformatoria Décima Cuarta del Código Orgánico Integral Penal, R.O. 180-S, 10-II-2014"
+354,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,audiencia de evaluación entre 6 y 10 días
+355,derogado,,"derogado por el num. 14 de la Disposición Reformatoria Décima Cuarta del Código Orgánico Integral Penal, R.O. 180-S, 10-II-2014"
+356,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,audiencia y resolución escrita en 48 horas
+357,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,juicio entre 10 y 15 días y juez distinto (Sentencia 9-17-CN/19)
+358,derogado,,"derogado por el num. 14 de la Disposición Reformatoria Décima Cuarta del Código Orgánico Integral Penal, R.O. 180-S, 10-II-2014"
+359,sin_regla,,desarrollo de la audiencia de juicio
+360,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,libertad inmediata si se ratifica la inocencia
+361,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,sentencia notificada en 3 días
+362,sin_regla,,contenido de la sentencia
+363,sin_regla,,varios adolescentes sentenciados
+363-A,sin_regla,,a quién se notifica
+363-B,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,cómputo de la medida
+363-C,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,embarazo y discapacidad
+363-D,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,reparación sin afectar la subsistencia
+363-E,sin_regla,,mecanismos de reparación
+364,sin_regla,,remisión para la apelación
+365,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,apelación en 45 días
+366,sin_regla,,remisión al COIP para los recursos
+367,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,juez de todas las contravenciones
+368,formalizado,LeyesEcuador/Ninez/ConaJuzgamiento.lean,contravenciones en 10 días
+369,derogado,,"el título que lo contenía fue derogado por el COIP, R.O. 180-S, 10-II-2014"
+370,sin_regla,,ámbito de las medidas
+371,sin_regla,,finalidad de las medidas socioeducativas
+372,sin_regla,,clases; el detalle está en los Arts. 378 y 379
+373,formalizado,LeyesEcuador/Ninez/ConaAdolescentesInfractores.lean,cuenta la edad al cometer la infracción
+374,sin_regla,,autoridad competente
+375,sin_regla,,asistencia posterior
+376,sin_regla,,convenios
+377,sin_regla,,organismo técnico
+378,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,medidas no privativas de libertad
+379,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,medidas privativas de libertad
+380,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,regímenes de ejecución
+381,sin_regla,,definición del régimen cerrado
+382,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,semiabierto con el 60 %
+383,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,abierto con el 80 %
+384,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,medidas en contravenciones
+385,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,duración de las medidas según la pena (I-1923)
+386,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,quién pide el cambio de régimen
+387,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,incumplimiento de las medidas (I-1924)
+388,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,continuidad en la mayoría de edad
+389,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,salidas emergentes
+390,sin_regla,,modelo de atención integral
+391,sin_regla,,"dónde se cumplen las medidas, reformado el 2-X-2026"
+392,formalizado,LeyesEcuador/Ninez/ConaMedidasCautelares.lean,eliminación del registro
+393,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,secciones por edad (I-1901)
+394,formalizado,LeyesEcuador/Ninez/ConaMedidasSocioeducativas.lean,ingreso al centro
+395,sin_regla,,examen de salud
+396,sin_regla,,"seguridad de los centros, sustituido el 2-X-2026"
+397,sin_regla,,supervisión y vigilancia
+398,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,traslados
+399,sin_regla,,criterios de seguridad
+400,sin_regla,,plan individual
+401,sin_regla,,programas
+402,sin_regla,,"registro de actividades, informe trimestral"
+403,sin_regla,,egreso
+404,sin_regla,,remisión al reglamento de disciplina
+405,sin_regla,,asistencia a la persona sancionada
+406,sin_regla,,aviso a la fiscalía
+407,sin_regla,,garantía de visitas
+408,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,visitas no autorizadas por el adolescente
+409,sin_regla,,características de las visitas
+410,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,sin visitas de noche
+411,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,objetos prohibidos
+412,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,visita íntima desde los 18 años (I-1901)
+413,sin_regla,,autoridad disciplinaria
+414,sin_regla,,seguridad preventiva
+415,sin_regla,,obligaciones de los adolescentes
+416,sin_regla,,"clases de faltas, detalladas en los Arts. 417 y 418"
+417,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,ocho faltas leves
+418,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,diecinueve faltas graves
+419,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,cuatro sanciones
+420,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,procedimiento disciplinario (I-1925)
+421,derogado,,"derogado por el Art. 132 de la Ley s/n, R.O. 279-S, 29-III-2023"
+422,sin_regla,,búsqueda en caso de fuga
+423,formalizado,LeyesEcuador/Ninez/ConaCentrosDisciplina.lean,COIP como norma supletoria
+424,sin_regla,,"corresponsabilidad, sustituido el 2-X-2026"
+425,sin_regla,,"supervisión y evaluación, sustituido el 2-X-2026"
+426,sin_regla,,derogatorias; las transitorias y la vigencia final van en este mismo bloque

@@ -1,0 +1,26 @@
+articulo,estado,archivo,nota
+1,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,I-3409
+2,sin_regla,,dueño exclusivo de su piso y condómino en los bienes comunes
+3,sin_regla,,lista de bienes comunes
+4,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalExpensas.lean,
+5,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalExpensas.lean,exención de escaleras (I-3401); impuestos y tasas se cobran a cada propietario como predio aislado
+6,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalAsamblea.lean,
+7,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalAsamblea.lean,conteo por personas (I-3404) y porcentajes mínimos (I-3405); la reclamación va por procedimiento sumario (COGEP)
+8,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,
+9,sin_regla,,"la hipoteca sobre la cuota del terreno se extiende al piso que se construya, sin nueva inscripción"
+10,sin_regla,,"plano general protocolizado e inscrito, y su contenido"
+innumerado-tras-10-1,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,
+11,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalAsamblea.lean,I-3404
+12,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalAsamblea.lean,"dos tercios de los asistentes, sin quórum en la ley"
+13,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalExpensas.lean,I-3402
+14,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,remisión al Art. 895 del Código Civil (I-3403)
+15,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalExpensas.lean LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,
+16,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,I-3406
+17,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,
+18,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,I-3407
+19,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,I-3408
+20,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalExpensas.lean,
+21,sin_regla,,los avalúos de las leyes tributarias se hacen por separado para cada piso
+22,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalExpensas.lean,
+23,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalExpensas.lean,
+innumerado-tras-23-1,formalizado,LeyesEcuador/PropiedadHorizontal/HorizontalBienes.lean,"el Art. Final, sobre vigencia, va en esta fila: no lleva número"
