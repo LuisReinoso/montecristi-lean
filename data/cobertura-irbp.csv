@@ -1,0 +1,14 @@
+articulo,estado,archivo,nota
+1,sin_regla,,Objeto del decreto-ley
+2,sin_regla,,Ámbito de aplicación
+3,formalizado,LeyesEcuador/ImpuestoBotellas/BotellasPlasticas.lean,Hecho generador: bebidas en botellas PET no retornables
+4,sin_regla,,Sujeto activo
+5,sin_regla,,Sujetos pasivos: embotelladores e importadores
+6,formalizado,LeyesEcuador/ImpuestoBotellas/BotellasPlasticas.lean,Base imponible: número de unidades
+7,formalizado,LeyesEcuador/ImpuestoBotellas/BotellasPlasticas.lean,Dos centavos por botella; devolución total solo al reciclador certificado
+8,formalizado,LeyesEcuador/ImpuestoBotellas/BotellasPlasticas.lean,Exención de lácteos y medicamentos
+9,formalizado,LeyesEcuador/ImpuestoBotellas/BotellasPlasticas.lean,Liquidación por unidades y declaración en el mes siguiente
+10,sin_regla,,El impuesto no es deducible
+11,sin_regla,,Facultad determinadora
+12,sin_regla,,Facultad sancionadora
+13,sin_regla,,Glosario

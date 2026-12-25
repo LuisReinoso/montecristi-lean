@@ -272,6 +272,21 @@
     "referencias": []
   },
   {
+    "clave": "irbp",
+    "nombre": "Impuesto Redimible a las Botellas Plásticas",
+    "corto": "Botellas Plásticas",
+    "detalle": "Decreto-Ley 877, Quinto Suplemento del Registro Oficial 401, 21 de septiembre de 2023",
+    "carpeta": "ImpuestoBotellas",
+    "norma_citas": "irbp",
+    "prefijos": [
+      "IRBP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-irbp.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

@@ -68,7 +68,7 @@ theorem menos_de_cuarenta_hay_segunda (v : PrimeraVuelta)
 
 /-- Art. 114: "Las autoridades de elección popular podrán reelegirse por una
 sola vez, consecutiva o no, para el mismo cargo." `veces` cuenta las veces que
-la persona fue elegida para ese cargo. -/
+la persona fue elegida para ese cargo (I-06 e I-267). -/
 def puedeReelegirseArt114 (veces : Nat) : Bool := veces ≤ 1
 
 /-- El límite del Art. 144 para la Presidencia es el mismo del Art. 114. -/

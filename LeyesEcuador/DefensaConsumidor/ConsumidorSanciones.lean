@@ -257,7 +257,8 @@ example : rangoConReincidencia multaPublicidadEnganosa 2 = ⟨usd 1000, usd 8000
 
 /-- Art. 85: para los peritajes "se concederá el plazo de hasta quince días";
 si se practican en el exterior, "el plazo antes señalado podrá extenderse
-hasta por treinta días". Días calendario (I-1305). -/
+hasta por treinta días". Son treinta en total (I-1317), en días calendario
+(I-1305). -/
 def plazoPericialMaximo (enElExterior : Bool) : Nat := if enElExterior then 30 else 15
 
 /-- El informe pericial llega a tiempo. -/

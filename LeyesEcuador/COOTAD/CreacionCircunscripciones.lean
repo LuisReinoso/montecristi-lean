@@ -79,7 +79,7 @@ la Corte según sea la primera revisión o la de un estatuto corregido. -/
 def plazoDeLaCorte (estatutoCorregido : Bool) : Nat := if estatutoCorregido then 10 else 45
 
 /-- Dictamen favorable por silencio: pasaron más días que el plazo sin
-dictamen. -/
+dictamen, también en la segunda revisión (I-742). -/
 def dictamenFavorablePorSilencio (dias : Nat) (estatutoCorregido huboDictamen : Bool) : Bool :=
   !huboDictamen && decide (plazoDeLaCorte estatutoCorregido < dias)
 
@@ -201,7 +201,7 @@ Constitución en un plazo máximo de cuarenta y cinco días contados a partir de
 la fecha de presentación. Vencido el plazo, en caso de no emitirse el dictamen
 correspondiente, se entenderá que es favorable." "Con las modificaciones, la
 Corte Constitucional emitirá su dictamen en un plazo máximo de diez días". Son
-los plazos del Art. 16, literal d). -/
+los plazos del Art. 16, literal d), con el mismo silencio (I-742). -/
 def dictamenDeDistritoPorSilencio (dias : Nat) (estatutoCorregido huboDictamen : Bool) : Bool :=
   dictamenFavorablePorSilencio dias estatutoCorregido huboDictamen
 

@@ -671,6 +671,32 @@ Notas:
 - Las tablas de la base imponible de personas naturales (Art. 36) y otras cifras en dólares las
   actualiza cada año una resolución del SRI. Los módulos reciben esas cifras como parámetro.
 
+### Texto que perdió vigencia el 31 de diciembre de 2024
+
+La Corte Constitucional declaró inconstitucional por la forma la Ley de Fomento Ambiental (R.O.-S. 583,
+24-XI-2011) en la [sentencia 58-11-IN/22](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkOGI1NGZlMC00YThjLTRlMjYtYjJlOS02MjNiNjI0ZmQzYjQucGRmJ30=).
+Difirió el efecto al 31-XII-2023, lo amplió al 31-XII-2024 y negó otra ampliación en el
+[auto 58-11-IN/24](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOic1OGYwMTZjYS0xNTBiLTRlYzAtYTNjYS1hOTg2NTMzMTI0MzkucGRmJ30=)
+(19-XII-2024). La copia conserva ese texto con una nota.
+
+- Los once innumerados que agregó esa ley y nadie sustituyó pasan a `derogado`: uno tras el Art. 66 y
+  diez tras el 89 (botellas plásticas).
+- En los Arts. 73 y 118 la copia imprime el texto de 2011 y el anterior. El de 2011 ya no rige. La
+  Corte no dijo si el anterior vuelve a regir. Pasa lo mismo con el Art. 71, que esa ley eliminó, y
+  con el innumerado sobre las formas de imposición del ICE, que agregó tras el 75. Ningún módulo los usa.
+
+## Impuesto Redimible a las Botellas Plásticas (Decreto-Ley 877)
+
+| Texto | Publicación | Enlace |
+|-------|-------------|--------|
+| SRI, Departamento de Normativa y Consultas | R.O.-5S. 401, 21-IX-2023 | <https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/e3c2ed1d-503f-4f04-9769-8b077d7481ae/Ley_creacion_imp.redimible_botellas_plasticas_21_sept_2023.pdf> |
+
+Se guarda como `data/raw/comparacion/decreto-ley-877-sri-2023.pdf`. La edición del Registro Oficial
+está en imagen; se leyó con OCR el 25-XII-2026 y las siete citas coinciden. No se encontró ninguna
+reforma. La [página del SRI](https://www.sri.gob.ec/impuesto-redimible-botellas-plasticas-no-retornables)
+cita este decreto-ley como base legal, pero todavía dice "hasta" dos centavos y que se declara en el
+mes subsiguiente; el Art. 9 dice el mes siguiente.
+
 ## Código Orgánico Monetario y Financiero, Libro I
 
 Segundo Suplemento del R.O. 332, 12-IX-2014.

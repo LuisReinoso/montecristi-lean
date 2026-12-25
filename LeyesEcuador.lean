@@ -264,6 +264,7 @@ import LeyesEcuador.Discapacidades.LopdVehiculos
 import LeyesEcuador.Discapacidades.LopdSeguridadSocial
 import LeyesEcuador.Discapacidades.LopdSanciones
 import LeyesEcuador.RegimenTributario.LrtiPagosIvaIce
+import LeyesEcuador.ImpuestoBotellas.BotellasPlasticas
 import LeyesEcuador.COIP.COIPRangos
 import LeyesEcuador.COIP.COIPGravesViolaciones
 import LeyesEcuador.COIP.COIPDerechoHumanitario

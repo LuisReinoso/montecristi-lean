@@ -1,14 +1,15 @@
 import LeyesEcuador.RegimenTributario.Iva
 
 /-!
-# Impuesto a los consumos especiales e impuesto a las botellas plásticas (LRTI, Arts. 82, 83, 85
-e innumerados)
+# Impuesto a los consumos especiales (LRTI, Arts. 82, 83 y 85 e innumerado tras el 82)
 
 Autor: Daniel Sánchez
 
 Tarifas del ICE para vehículos, cigarrillos, bebidas azucaradas y fundas plásticas; el descuento
-por elementos de seguridad; los decretos que reducen tarifas; el plazo de declaración, y el
-impuesto ambiental a las botellas plásticas no retornables.
+por elementos de seguridad; los decretos que reducen tarifas, y el plazo de declaración.
+
+El impuesto a las botellas plásticas ya no está en la LRTI: lo rige el Decreto-Ley 877 (ver
+`ImpuestoBotellas/BotellasPlasticas.lean`).
 
 Las tarifas específicas (dólares por unidad, por litro o por gramo) las ajusta el SRI cada año con
 el índice de precios; aquí se usan las que trae el texto vigente. Los montos van en centavos.
@@ -159,43 +160,5 @@ theorem iva_e_ice_coinciden (m p : Nat) (h : p ≠ 1) :
     mesDeDeclaracionIva m p = mesDeDeclaracionIce m p := by
   simp only [mesDeDeclaracionIva, mesDeDeclaracionIce]
   split <;> split <;> omega
-
-/-! ## Innumerados tras el Art. 89: botellas plásticas no retornables -/
-
-/-- `innumerado-tras-89-4`: "Por cada botella plástica gravada con este impuesto, se aplicará la
-tarifa de hasta dos centavos de dólar de los Estados Unidos de América del Norte (0,02 USD)". El
-SRI fija la tarifa de cada caso; aquí es un dato, y una tarifa mayor no vale. -/
-def tarifaBotellaValida (centavosPorBotella : Nat) : Bool := decide (centavosPorBotella ≤ 2)
-
-/-- `innumerado-tras-89-7`: "Se encuentra exento del pago de este impuesto el embotellamiento de
-productos lácteos y medicamentos en botellas de plástico no retornables." -/
-inductive ContenidoBotella where
-  | lacteo
-  | medicamento
-  | otraBebida
-  deriving Repr, DecidableEq
-
-/-- `innumerado-tras-89-8`: "el contribuyente multiplicará el número de unidades embotelladas o
-importadas por la correspondiente tarifa." Con la exención del `innumerado-tras-89-7`. -/
-def impuestoBotellas (contenido : ContenidoBotella) (unidades centavosPorBotella : Nat) : Nat :=
-  match contenido with
-  | .otraBebida => unidades * centavosPorBotella
-  | _ => 0
-
-/-- Con una tarifa válida, nunca más de dos centavos por botella. -/
-theorem botellas_le_dos_centavos (c : ContenidoBotella) (u t : Nat)
-    (h : tarifaBotellaValida t = true) : impuestoBotellas c u t ≤ 2 * u := by
-  simp only [tarifaBotellaValida, decide_eq_true_eq] at h
-  cases c <;> simp only [impuestoBotellas]
-  all_goals (try exact Nat.zero_le _)
-  rw [Nat.mul_comm 2 u]
-  exact Nat.mul_le_mul_left u h
-
-example : impuestoBotellas .otraBebida 10000 2 = usd 200 := by decide
-example : impuestoBotellas .lacteo 10000 2 = 0 := by decide
-
-/-- `innumerado-tras-89-8`: las operaciones se declaran "dentro del mes subsiguiente al que las
-efectuó". -/
-def mesDeDeclaracionBotellas (mesDeLaOperacion : Nat) : Nat := mesDeLaOperacion + 2
 
 end LeyesEcuador.RegimenTributario

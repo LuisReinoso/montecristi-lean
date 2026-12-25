@@ -40,7 +40,8 @@ permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola
 vez." -/
 def aniosPeriodo : Nat := 4
 
-/-- Art. 144: se puede postular quien no ha sido elegido o lo fue una vez. -/
+/-- Art. 144: se puede postular quien no ha sido elegido o lo fue una vez. Las elecciones de los
+Arts. 130 y 148 cuentan (I-06); la Corte Constitucional dijo lo contrario en 2010 (I-267). -/
 def puedeReelegirse (c : Candidatura) : Bool := c.vecesElecto ≤ 1
 
 /-- Una candidatura es admisible si cumple los Arts. 142 y 144. -/

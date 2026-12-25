@@ -172,7 +172,7 @@ Art. 685: el despliegue de las Fuerzas Armadas "procederá previa justificación
 del Cuerpo de Seguridad y Vigilancia Penitenciaria y Policía Nacional han sido superadas."
 
 `alteracionGrave` es el motín o la alteración grave, declarada por el órgano competente. No cubre el estado de excepción,
-que se rige por su decreto. -/
+que se rige por su decreto. Las Fuerzas Armadas pueden entrar también a la zona interna (I-544). -/
 def puedeIntervenir (z : ZonaDelCentro) (f : FuerzaDeSeguridad) (alteracionGrave capacidadesSuperadas : Bool) :
     Bool :=
   match f, z with

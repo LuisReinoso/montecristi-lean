@@ -1,0 +1,34 @@
+# Ley de Régimen Tributario Interno: normas de la Ley de Fomento Ambiental (R.O.-S. 583, 24-XI-2011)
+# La Corte Constitucional la declaró inconstitucional por la forma (58-11-IN/22, R.O. E.C. 6,
+# 25-II-2022), mantuvo su vigencia hasta el 31-XII-2024 (auto 58-11-IN/23) y negó otra ampliación
+# (auto 58-11-IN/24, 19-XII-2024). El consolidado conserva ese texto con una nota.
+# Aquí solo se quita lo que ninguna ley posterior sustituyó.
+# Formato en scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+
+== innumerado-tras-66-3 | elimina | auto 58-11-IN/24
+
+== 73 | reforma | auto 58-11-IN/24
+- quita: Compensación presupuestaria del valor equivalente | parte de los ingresos permanentes del Estado Central.
+
+== innumerado-tras-89-2 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-3 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-4 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-5 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-6 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-7 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-8 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-9 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-10 | elimina | auto 58-11-IN/24
+
+== innumerado-tras-89-11 | elimina | auto 58-11-IN/24
+
+== 118 | reforma | auto 58-11-IN/24
+- quita: Prohíbase la tenencia de todo producto | sanciones administrativas que correspondan
