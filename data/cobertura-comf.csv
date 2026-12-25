@@ -38,7 +38,7 @@ innumerado-tras-6-1,sin_regla,,"Los reguladores procuran acoger estándares inte
 30.1,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,"Orden de reparto de utilidades, 30 % y tope de 500 % del capital (I-1408)"
 31,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Plazos de presentación y publicación de estados financieros
 32,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe sobre el estado de la economía dentro de los cuatro meses del cierre fiscal
-33,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Regla de respaldo: cobertura en orden de los tres primeros sistemas
+33,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Regla de respaldo: cobertura en orden de los tres primeros sistemas; exigible desde 2040 (transitoria quincuagésima tercera)
 34,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Presupuesto hasta noviembre y proforma quince días antes (I-1407)
 35,sin_regla,,Preferencia de los créditos del Banco Central en los términos del código; el lugar en la prelación no lo da este artículo
 36,formalizado,LeyesEcuador/CodigoMonetario/ComfServidores.lean,Informe anual de sostenibilidad de las reservas (numeral 7); las otras funciones no tienen cifra
@@ -156,7 +156,7 @@ innumerado-tras-6-1,sin_regla,,"Los reguladores procuran acoger estándares inte
 125,derogado,,"Derogado por el artículo 75 de la ley del R.O.-S. 443, 3-V-2021"
 126,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Títulos del Banco Central a menos de 360 días
 127,formalizado,LeyesEcuador/CodigoMonetario/ComfOperacionesBCE.lean,Mercado abierto solo por reporto o compra definitiva de valores del propio Banco Central
-128,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,Redescuento solo con la regla de respaldo cumplida (I-1409)
+128,formalizado,LeyesEcuador/CodigoMonetario/ComfBancoCentral.lean,"Redescuento solo con la regla de respaldo cumplida (I-1409, I-1464)"
 129,derogado,,"Derogado por el artículo 79 de la ley del R.O.-S. 443, 3-V-2021"
 130,formalizado,LeyesEcuador/CodigoMonetario/ComfSanciones.lean,Tasa máxima como parámetro; anatocismo probado igual al Art. 308 de la Constitución
 131,sin_regla,,La Junta determina las tasas y tarifas del Banco Central; el artículo no da ninguna
@@ -183,6 +183,7 @@ innumerado-tras-6-1,sin_regla,,"Los reguladores procuran acoger estándares inte
 152,sin_regla,,"Derechos de los usuarios a servicios de calidad, información precisa y libre elección"
 152.1,sin_regla,,Los derechos de los usuarios financieros son irrenunciables; la estipulación contraria no vale
 152.2,sin_regla,,"En la duda, las entidades resuelven a favor de los usuarios; regla de interpretación"
+152.3,sin_regla,,Inclusión y educación financiera; agregado por la ley del R.O.-4S. 298 (4-VI-2026)
 153,sin_regla,,La Junta regula los estándares de calidad de los servicios financieros
 154,formalizado,LeyesEcuador/CodigoMonetario/ComfUsuarios.lean,El cargo exige aceptación expresa y previa
 155,sin_regla,,Derecho del usuario a la confidencialidad de su información personal
@@ -467,7 +468,7 @@ innumerado-tras-360-1,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,L
 416,sin_regla,,Permite a las entidades privadas contratar servicios auxiliares de sociedades no financieras
 417,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Grupo financiero: más de una entidad y al menos un banco
 418,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,"Las subsidiarias y afiliadas no invierten en su grupo, en sus accionistas ni en empresas no financieras"
-419,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Presunción de grupo desde el 20 % de las operaciones y cupo del 1 % en finanzas tecnológicas (I-1457)
+419,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Presunción de grupo desde el 20 % de las operaciones y cupo del 1 % en finanzas tecnológicas (I-1463)
 420,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Las operaciones dentro del grupo van en las mismas condiciones que con terceros
 421,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,La cabeza de grupo responde por las pérdidas según su porcentaje de participación
 422,sin_regla,,"Somete a los integrantes del grupo, uno por uno y consolidados, a las normas de solvencia y al control de la Superintendencia de Bancos; los límites están en otros artículos"
@@ -490,7 +491,7 @@ innumerado-tras-360-1,formalizado,LeyesEcuador/CodigoMonetario/ComfSigilo.lean,L
 439,formalizado,LeyesEcuador/CodigoMonetario/ComfSupervision.lean,Control societario y control del servicio en las auxiliares del sector privado
 439.1,sin_regla,,"Define los servicios financieros tecnológicos (crédito digital, intermediación digital, finanzas personales) con lista abierta a la Junta"
 439.2,sin_regla,,"Las compañías de servicios tecnológicos son sociedades anónimas de objeto exclusivo, regidas por la Ley de Compañías"
-439.3,formalizado,LeyesEcuador/CodigoMonetario/ComfPrivadas.lean,Un banco no puede tener capital de estas compañías; relación con el cupo del Art. 419 (I-1457)
+439.3,derogado,,Expulsado por la sentencia 6-23-IN/26 (notificada el 24-XII-2026)
 439.4,sin_regla,,Calificación de las compañías tecnológicas con criterios diferenciados por riesgo que elaboran expertos del regulador
 439.5,sin_regla,,Reparte entre las juntas financiera y monetaria la regulación de las operaciones tecnológicas
 439.6,sin_regla,,"Control de las compañías tecnológicas de alto riesgo por tres organismos ""según sus competencias""; qué es alto riesgo lo determina la Junta"

@@ -787,7 +787,13 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   10-XII-2024), declarado inconstitucional con efecto retroactivo (R.O. Edición Constitucional 8,
   27-III-2025). Lexis los deja sin texto; el ledger los marca derogados.
 - En diciembre de 2026 la Asamblea tramitaba otro proyecto de reforma del código (informe para
-  primer debate de junio de 2026). No se encontró una reforma publicada después del 13-X-2025.
+  primer debate de junio de 2026). Según la prensa la aprobó el 21-XII-2026; al 24 de diciembre no
+  estaba en el Registro Oficial.
+- La Ley Orgánica de Educación Financiera (R.O.-4S. 298, 4-VI-2026) reformó el Art. 18, numeral 4, y
+  agregó el Art. 152.3. Ninguno trae una regla que se calcule. El texto está en
+  `data/reformas/comf.txt`.
+- Los porcentajes de la regla de respaldo (Art. 33) se exigen desde 2040, según la disposición
+  transitoria quincuagésima tercera del código.
 - En el texto vigente quedan nombres anteriores de la Junta ("Junta de Política y Regulación
   Monetaria", "Junta de Política y Regulación Financiera"). La nota general de Lexis, con base en
   el artículo 1, numeral 49 de la ley del R.O.-6S. 142, manda entenderlos como la Junta de
@@ -807,8 +813,11 @@ El PDF se guarda como `data/raw/comparacion/comf-lexis-bce-2025.pdf`. Lexis lo g
   3-V-2021 (I-1448). El Art. 441.1 habla de las "prohibiciones determinadas en el artículo 412", que
   no las tiene (I-1456).
 - El Art. 419 (ley del R.O.-S. 443, 3-V-2021) deja a los bancos invertir en finanzas tecnológicas y
-  el Art. 439.3 (R.O.-S. 215, 22-XII-2022) les prohíbe tener capital de las compañías que prestan esos
-  servicios (I-1457).
+  el Art. 439.3 (R.O.-S. 215, 22-XII-2022) les prohibía tener capital de las compañías que prestan esos
+  servicios. La sentencia
+  [6-23-IN/26](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicwNWY0YmIyMS01Njg4LTQ2OWMtYjNjZS1lNWQ4YmU4NDc4NzcucGRmJ30=)
+  (19-XI-2026) expulsó el Art. 439.3 con efectos hacia el futuro. La Corte la notificó el 24-XII-2026;
+  no se encontró su publicación en el Registro Oficial (I-1463).
 
 
 ## Código Orgánico de Planificación y Finanzas Públicas (COPLAFIP)

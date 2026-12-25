@@ -6924,14 +6924,14 @@ ComfBancoCentral.lean,149,comf,29,sí,no,1.0,31,31,sí,dentro del plazo de trein
 ComfBancoCentral.lean,155,comf,27,sí,no,1.0,31,31,sí,el banco central del ecuador deberá publicar los estados financieros mensuales dentro del término de quince 15 días post
 ComfBancoCentral.lean,163,comf,22,sí,no,1.0,34,34,sí,hasta noviembre de cada año la junta de política y regulación financiera y monetaria aprobará el presupuesto anual del s
 ComfBancoCentral.lean,168,comf,14,sí,no,1.0,34,34,sí,hasta quince 15 días antes de la fecha límite para la aprobación del presupuesto
-ComfBancoCentral.lean,189,comf,12,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con las reservas internacionales
-ComfBancoCentral.lean,194,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con el monto remanente de las reservas internacionales una vez cubiertos los p
-ComfBancoCentral.lean,200,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con los activos de la reserva internacional una vez que se haya cubierto plena
-ComfBancoCentral.lean,206,comf,17,sí,no,1.0,33,33,sí,una vez cubierto el tercer sistema su remanente se adicionará a los activos que cubren este sistema
-ComfBancoCentral.lean,229,comf,30,sí,no,1.0,128,128,sí,las operaciones de redescuento se podrán realizar cuando se haya cumplido la regla de respaldo y únicamente con la liqui
-ComfBancoCentral.lean,278,comf,14,sí,no,1.0,56,56,sí,el banco central del ecuador no proporcionará financiamiento directo ni indirecto al gobierno central
-ComfBancoCentral.lean,279,comf,19,sí,no,1.0,56,56,sí,se exceptúa de éstas prohibiciones a las operaciones contingentes necesarias para la actividad de comercio exterior del
-ComfBancoCentral.lean,281,comf,32,sí,no,1.0,56,56,sí,el banco central del ecuador no comprará valores emitidos por el estado por ninguna entidad estatal del sector público s
+ComfBancoCentral.lean,193,comf,12,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con las reservas internacionales
+ComfBancoCentral.lean,198,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con el monto remanente de las reservas internacionales una vez cubiertos los p
+ComfBancoCentral.lean,204,comf,25,sí,no,1.0,33,33,sí,deben ser cubiertos en un cien por ciento con los activos de la reserva internacional una vez que se haya cubierto plena
+ComfBancoCentral.lean,210,comf,17,sí,no,1.0,33,33,sí,una vez cubierto el tercer sistema su remanente se adicionará a los activos que cubren este sistema
+ComfBancoCentral.lean,252,comf,30,sí,no,1.0,128,128,sí,las operaciones de redescuento se podrán realizar cuando se haya cumplido la regla de respaldo y únicamente con la liqui
+ComfBancoCentral.lean,302,comf,14,sí,no,1.0,56,56,sí,el banco central del ecuador no proporcionará financiamiento directo ni indirecto al gobierno central
+ComfBancoCentral.lean,303,comf,19,sí,no,1.0,56,56,sí,se exceptúa de éstas prohibiciones a las operaciones contingentes necesarias para la actividad de comercio exterior del
+ComfBancoCentral.lean,305,comf,32,sí,no,1.0,56,56,sí,el banco central del ecuador no comprará valores emitidos por el estado por ninguna entidad estatal del sector público s
 ComfCheques.lean,43,comf,16,sí,no,1.0,479,479,sí,el cheque en el que falte alguno de los requisitos indicados no tendrá validez como cheque
 ComfCheques.lean,55,comf,16,sí,no,1.0,480,480,sí,el importe del cheque no genera intereses por tanto toda estipulación sobre intereses se reputa inexistente
 ComfCheques.lean,65,comf,13,sí,no,1.0,481,481,sí,las obligaciones de cualesquiera otros firmantes no dejarán por eso de ser válidas
@@ -7198,10 +7198,9 @@ ComfPrivadas.lean,320,comf,21,sí,no,1.0,419,419,sí,relaciones de negocio depen
 ComfPrivadas.lean,338,comf,23,sí,no,1.0,418,418,sí,no podrán adquirir ni ser propietarias de acciones del banco que haga cabeza de grupo financiero o de cualquier otra ent
 ComfPrivadas.lean,339,comf,7,sí,no,1.0,418,418,sí,personas jurídicas que sean accionistas de ellas
 ComfPrivadas.lean,340,comf,11,sí,no,1.0,418,418,sí,personas jurídicas mercantiles que operen en un ámbito distinto al financiero
-ComfPrivadas.lean,346,comf,11,sí,no,1.0,419 439.2 439.3,419,sí,hasta el 1 de su patrimonio en entidades de finanzas tecnológicas
-ComfPrivadas.lean,347,comf,13,sí,no,1.0,419 439.2 439.3,439.3,sí,las entidades financieras privadas no podrán participar en el capital de estas compañías
-ComfPrivadas.lean,364,comf,20,sí,no,1.0,420,420,sí,en condiciones de plazo precios tasas montos garantías y comisiones diferentes a las que utilicen en operaciones similar
-ComfPrivadas.lean,372,comf,19,sí,no,1.0,421,421,sí,responderá por las pérdidas patrimoniales de las integrantes del grupo financiero hasta por el valor porcentual de su pa
+ComfPrivadas.lean,346,comf,11,sí,no,1.0,419 439.3,419,sí,hasta el 1 de su patrimonio en entidades de finanzas tecnológicas
+ComfPrivadas.lean,363,comf,20,sí,no,1.0,420,420,sí,en condiciones de plazo precios tasas montos garantías y comisiones diferentes a las que utilicen en operaciones similar
+ComfPrivadas.lean,371,comf,19,sí,no,1.0,421,421,sí,responderá por las pérdidas patrimoniales de las integrantes del grupo financiero hasta por el valor porcentual de su pa
 ComfProhibiciones.lean,22,comf,20,sí,no,1.0,254,254,sí,captar recursos de terceros o realizar en forma habitual las actividades financieras definidas en el artículo 143 de est
 ComfProhibiciones.lean,24,comf,6,sí,no,1.0,254,254,sí,hacer publicidad o uso de avisos
 ComfProhibiciones.lean,37,comf,13,sí,no,1.0,255 261 262,261,sí,artículo 255 numerales 1 2 3 4 5 6 7 8 y 9
@@ -7786,23 +7785,23 @@ CoplafipPresupuesto.lean,20,coplafip,22,sí,no,1.0,106,106,sí,en caso de reelec
 CoplafipPresupuesto.lean,30,coplafip,28,sí,no,1.0,106 295,106,sí,cada entidad y organismo que no forma parte del presupuesto general del estado deberá aprobar su presupuesto hasta el úl
 CoplafipPresupuesto.lean,31,coplafip,33,sí,no,1.0,106 295,106,sí,en los gobiernos autónomos descentralizados los plazos de aprobación de presupuesto del año en que se posesiona su máxim
 CoplafipPresupuesto.lean,59,coplafip,42,sí,no,1.0,107,107,sí,regirá el presupuesto codificado al 31 de diciembre del año anterior a excepción de los gobiernos autónomos descentraliz
-CoplafipPresupuesto.lean,83,coplafip,31,sí,no,1.0,108,108,sí,todo flujo de recurso público deberá estar contemplado obligatoriamente en el presupuesto general del estado o en los pr
-CoplafipPresupuesto.lean,89,coplafip,25,sí,no,1.0,109,109,sí,serán obligatorios a partir del 1 de enero de cada año con excepción del año en el cual se posesiona el presidente de la
-CoplafipPresupuesto.lean,93,coplafip,22,sí,no,1.0,110,110,sí,el ejercicio presupuestario o año fiscal se inicia el primer día de enero y concluye el 31 de diciembre de cada año
-CoplafipPresupuesto.lean,100,coplafip,6,sí,no,1.0,111,111,sí,no podrán aprobar presupuestos que impliquen
-CoplafipPresupuesto.lean,101,coplafip,18,sí,no,1.0,111,111,sí,transferencias de recursos desde el presupuesto general del estado que no hayan estado previamente consideradas en dicho
-CoplafipPresupuesto.lean,102,coplafip,23,sí,no,1.0,111,111,sí,supuestos diferentes de los que se utilizan para la formulación del presupuesto general del estado y costos e inversione
-CoplafipPresupuesto.lean,112,coplafip,22,sí,no,1.0,112,112,sí,serán enviados con fines informativos al ente rector de las finanzas públicas en el plazo de 30 días posteriores a su ap
-CoplafipPresupuesto.lean,117,coplafip,18,sí,no,1.0,112,112,sí,las empresas públicas nacionales y la banca pública tendrán además la misma obligación respecto a la asamblea nacional
-CoplafipPresupuesto.lean,124,coplafip,23,sí,no,1.0,115 116,115,sí,ninguna entidad u organismo público podrán contraer compromisos celebrar contratos ni autorizar o contraer obligaciones
-CoplafipPresupuesto.lean,127,coplafip,17,sí,no,1.0,115 116,116,sí,en ningún caso se adquirirán compromisos para una finalidad distinta a la prevista en el respectivo presupuesto
-CoplafipPresupuesto.lean,133,coplafip,38,sí,no,1.0,116,116,sí,el compromiso subsistirá hasta que las obras se realicen los bienes se entreguen o los servicios se presten en tanto no
-CoplafipPresupuesto.lean,138,coplafip,5,sí,no,1.0,117,117,sí,deban realizarse pagos sin contraprestación
-CoplafipPresupuesto.lean,139,coplafip,22,sí,no,1.0,117,117,sí,se reciban de terceros obras bienes o servicios adquiridos por autoridad competente mediante acto administrativo válido
-CoplafipPresupuesto.lean,150,coplafip,25,sí,no,1.0,117,117,sí,que tengan una antigüedad igual o superior a cinco años podrán ser dadas de baja mediante informe favorable de la máxima
-CoplafipPresupuesto.lean,151,coplafip,24,sí,no,1.0,117,117,sí,siempre que no existan soportes que justifiquen o permitan comprobar la regularidad de su registro o cuando no se manten
-CoplafipPresupuesto.lean,166,coplafip,22,sí,no,1.0,117,117,sí,en cualquier momento se podrá incluir en la contabilidad pública a requerimiento de parte interesada cualquier obligació
-CoplafipPresupuesto.lean,167,coplafip,7,sí,no,1.0,117,117,sí,cuando esta se hubiere justificado y comprobado
+CoplafipPresupuesto.lean,98,coplafip,31,sí,no,1.0,108,108,sí,todo flujo de recurso público deberá estar contemplado obligatoriamente en el presupuesto general del estado o en los pr
+CoplafipPresupuesto.lean,104,coplafip,25,sí,no,1.0,109,109,sí,serán obligatorios a partir del 1 de enero de cada año con excepción del año en el cual se posesiona el presidente de la
+CoplafipPresupuesto.lean,108,coplafip,22,sí,no,1.0,110,110,sí,el ejercicio presupuestario o año fiscal se inicia el primer día de enero y concluye el 31 de diciembre de cada año
+CoplafipPresupuesto.lean,115,coplafip,6,sí,no,1.0,111,111,sí,no podrán aprobar presupuestos que impliquen
+CoplafipPresupuesto.lean,116,coplafip,18,sí,no,1.0,111,111,sí,transferencias de recursos desde el presupuesto general del estado que no hayan estado previamente consideradas en dicho
+CoplafipPresupuesto.lean,117,coplafip,23,sí,no,1.0,111,111,sí,supuestos diferentes de los que se utilizan para la formulación del presupuesto general del estado y costos e inversione
+CoplafipPresupuesto.lean,127,coplafip,22,sí,no,1.0,112,112,sí,serán enviados con fines informativos al ente rector de las finanzas públicas en el plazo de 30 días posteriores a su ap
+CoplafipPresupuesto.lean,132,coplafip,18,sí,no,1.0,112,112,sí,las empresas públicas nacionales y la banca pública tendrán además la misma obligación respecto a la asamblea nacional
+CoplafipPresupuesto.lean,139,coplafip,23,sí,no,1.0,115 116,115,sí,ninguna entidad u organismo público podrán contraer compromisos celebrar contratos ni autorizar o contraer obligaciones
+CoplafipPresupuesto.lean,142,coplafip,17,sí,no,1.0,115 116,116,sí,en ningún caso se adquirirán compromisos para una finalidad distinta a la prevista en el respectivo presupuesto
+CoplafipPresupuesto.lean,148,coplafip,38,sí,no,1.0,116,116,sí,el compromiso subsistirá hasta que las obras se realicen los bienes se entreguen o los servicios se presten en tanto no
+CoplafipPresupuesto.lean,153,coplafip,5,sí,no,1.0,117,117,sí,deban realizarse pagos sin contraprestación
+CoplafipPresupuesto.lean,154,coplafip,22,sí,no,1.0,117,117,sí,se reciban de terceros obras bienes o servicios adquiridos por autoridad competente mediante acto administrativo válido
+CoplafipPresupuesto.lean,165,coplafip,25,sí,no,1.0,117,117,sí,que tengan una antigüedad igual o superior a cinco años podrán ser dadas de baja mediante informe favorable de la máxima
+CoplafipPresupuesto.lean,166,coplafip,24,sí,no,1.0,117,117,sí,siempre que no existan soportes que justifiquen o permitan comprobar la regularidad de su registro o cuando no se manten
+CoplafipPresupuesto.lean,181,coplafip,22,sí,no,1.0,117,117,sí,en cualquier momento se podrá incluir en la contabilidad pública a requerimiento de parte interesada cualquier obligació
+CoplafipPresupuesto.lean,182,coplafip,7,sí,no,1.0,117,117,sí,cuando esta se hubiere justificado y comprobado
 CoplafipProgramacion.lean,20,coplafip,10,sí,no,1.0,innumerado-tras-86-1,innumerado-tras-86-1,sí,será presentada hasta el 15 de abril de cada año
 CoplafipProgramacion.lean,24,coplafip,9,sí,no,1.0,87,87,sí,hasta el 30 de abril de cada ejercicio fiscal
 CoplafipProgramacion.lean,37,coplafip,12,sí,no,1.0,87,87,sí,será anual y plurianual para un periodo no menor de cuatro años

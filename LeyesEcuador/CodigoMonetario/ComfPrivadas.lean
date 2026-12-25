@@ -2,7 +2,7 @@ import LeyesEcuador.CodigoMonetario.ComfProhibiciones
 import LeyesEcuador.CodigoMonetario.ComfLiquidacion
 
 /-!
-# Entidades financieras privadas y sus grupos (Código Orgánico Monetario y Financiero, Arts. 389, 391, 393 a 397, 401, 403, 406, 408, 411, 412, 414, 417 a 421 y 439.3, con el Art. 441)
+# Entidades financieras privadas y sus grupos (Código Orgánico Monetario y Financiero, Arts. 389, 391, 393 a 397, 401, 403, 406, 408, 411, 412, 414 y 417 a 421, con el Art. 441)
 
 Autor: Daniel Sánchez
 
@@ -297,7 +297,7 @@ aprobación del directorio (Art. 410). -/
 example : entraEnInformeMensual [15, 15] 1000 = true ∧ entraEnInformeMensual [15] 1000 = false := by
   decide
 
-/-! ## Arts. 417 a 421 y 439.3: grupos financieros -/
+/-! ## Arts. 417 a 421: grupos financieros -/
 
 /-- Integrante posible de un grupo. -/
 inductive IntegranteDeGrupo where
@@ -343,15 +343,14 @@ def subsidiariaPuedeInvertir : DestinoDeInversion → Bool
   | .otraFinanciera => true
   | _ => false
 
-/-- Cuánto puede invertir un banco en una empresa de finanzas tecnológicas. Art. 419: "hasta el 1% de su
-patrimonio en entidades de finanzas tecnológicas". Art. 439.3: "Las entidades financieras privadas no
-podrán participar en el capital de estas compañías", las de servicios financieros tecnológicos. Rige el
-Art. 439.3 para las compañías del Art. 439.2 y el cupo queda para las demás (I-1457). -/
-def cupoFintech (esCompaniaDeServiciosTecnologicos : Bool) (patrimonio : Nat) : Nat :=
-  if esCompaniaDeServiciosTecnologicos then 0 else porcentaje 1 patrimonio
+/-- Cuánto puede invertir un banco en empresas de finanzas tecnológicas. Art. 419: "hasta el 1% de su
+patrimonio en entidades de finanzas tecnológicas". La sentencia 6-23-IN/26 expulsó el Art. 439.3, que
+prohibía a los bancos tener capital de las compañías de servicios financieros tecnológicos. Si el cupo
+también alcanza a esas compañías está abierto en I-1463; la inversión sigue sujeta a las
+autorizaciones y controles que correspondan. -/
+def cupoFintech (patrimonio : Nat) : Nat := porcentaje 1 patrimonio
 
-example : cupoFintech false (usd 80000000) = usd 800000 ∧ cupoFintech true (usd 80000000) = 0 := by
-  decide
+example : cupoFintech (usd 80000000) = usd 800000 := by decide
 
 /-- Condiciones de una operación. -/
 structure CondicionesDeOperacion where
