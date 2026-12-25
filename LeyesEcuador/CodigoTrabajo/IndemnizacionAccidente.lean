@@ -386,7 +386,7 @@ def numeral4 (a : Aspirante) : Bool :=
 
 /-- Numeral 5: "Las hermanas casadas, así como las solteras, que no hubieren
 vivido a cargo del trabajador cuando menos el año anterior a la fecha de su
-fallecimiento". -/
+fallecimiento". La condición se aplica solo a las solteras (I-268). -/
 def numeral5 (a : Aspirante) : Bool :=
   decide (a.vinculo = .hermano) && !a.esVaron
     && (a.casado || decide (a.diasACargoDelTrabajadorEnElAnioPrevio < 365))

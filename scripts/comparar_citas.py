@@ -73,6 +73,7 @@ norms = {
     "cogep": ("COGEP", "cogep-lexis-senadi-2026.pdf"),
     "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
     "lrti": ("RegimenTributario", "lrti-ediciones-legales-espol-2026.pdf"),
+    "irbp": ("ImpuestoBotellas", "decreto-ley-877-sri-2023.pdf"),
     "comf": ("CodigoMonetario", "comf-lexis-bce-2025.pdf"),
     "lopd": ("Discapacidades", "lopd-edicioneslegales-2025.pdf"),
     "coplafip": ("Coplafip", "coplafip-lexis-2025.pdf"),

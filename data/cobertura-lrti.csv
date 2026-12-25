@@ -131,7 +131,7 @@ innumerado-tras-65-1,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Tarifa 
 66,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Proporción del crédito tributario y plazo de cinco años (I-302)
 innumerado-tras-66-1,formalizado,LeyesEcuador/RegimenTributario/LrtiPagosIvaIce.lean,IVA no compensado de materiales de construcción: gasto solo en el ejercicio del pago
 innumerado-tras-66-2,sin_regla,,Crédito tributario por el IVA de tricimotos; condiciones en el reglamento
-innumerado-tras-66-3,sin_regla,,Agregado por una ley declarada inconstitucional por la forma (58-11-IN/22)
+innumerado-tras-66-3,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24)
 67,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Declaración mensual o semestral y mes de vencimiento
 68,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Liquidación: impuesto menos crédito tributario
 69,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,"Pago, saldo a favor y plazo de devolución de retenciones (I-302)"
@@ -144,7 +144,7 @@ innumerado-tras-72-3,derogado,,
 innumerado-tras-72-4,derogado,,
 innumerado-tras-72-5,derogado,,
 innumerado-tras-72-6,sin_regla,,Devolución del IVA en vivienda de interés social; remite al reglamento
-73,sin_regla,,Compensación presupuestaria del IVA a entidades nombradas
+73,sin_regla,,"El texto de 2011 perdió vigencia (auto 58-11-IN/24); la Corte no dijo si rige otra vez el anterior, que da 30 días para reintegrar el IVA"
 innumerado-tras-73-1,derogado,,
 74,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,"Devolución a personas con discapacidad: tope de dos salarios básicos, multa y 90 días (I-303)"
 innumerado-tras-74-1,formalizado,LeyesEcuador/RegimenTributario/Iva.lean,Devolución a personas adultas mayores desde los 65 años (I-304)
@@ -168,16 +168,16 @@ innumerado-tras-82-1,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Un decr
 88,sin_regla,,Sanciones del ICE: remite al ordenamiento
 89,sin_regla,,Destino del ICE
 innumerado-tras-89-1,sin_regla,,Facultad determinadora sobre el ICE
-innumerado-tras-89-2,sin_regla,,Objeto del impuesto a las botellas plásticas
-innumerado-tras-89-3,sin_regla,,Hecho generador del impuesto a las botellas plásticas
-innumerado-tras-89-4,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Botellas plásticas: hasta dos centavos por unidad
-innumerado-tras-89-5,sin_regla,,Sujeto activo del impuesto a las botellas plásticas
-innumerado-tras-89-6,sin_regla,,Sujetos pasivos del impuesto a las botellas plásticas
-innumerado-tras-89-7,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Exención de lácteos y medicamentos
-innumerado-tras-89-8,formalizado,LeyesEcuador/RegimenTributario/Ice.lean,Liquidación por unidades y declaración en el mes subsiguiente
-innumerado-tras-89-9,sin_regla,,El impuesto a las botellas no es deducible
-innumerado-tras-89-10,sin_regla,,Facultad determinadora
-innumerado-tras-89-11,sin_regla,,Glosario
+innumerado-tras-89-2,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-3,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-4,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-5,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-6,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-7,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-8,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-9,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-10,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
+innumerado-tras-89-11,derogado,,Perdió vigencia el 31-XII-2024 (58-11-IN/22 y auto 58-11-IN/24); hoy el Decreto-Ley 877
 90,sin_regla,,Contratistas petroleros: sin reducción por reinversión
 91,derogado,,
 92,derogado,,
@@ -222,7 +222,7 @@ innumerado-tras-105-1,formalizado,LeyesEcuador/RegimenTributario/RetencionesYMul
 115,sin_regla,,Valor de las especies fiscales
 116,sin_regla,,Tasas por sistemas de marcación
 117,sin_regla,,Uso del aguardiente
-118,sin_regla,,Prohibición de tenencia de productos sin ICE
+118,sin_regla,,El texto de 2011 perdió vigencia (auto 58-11-IN/24); la Corte no dijo si rige otra vez el anterior
 119,sin_regla,,Residuos de destilación
 120,sin_regla,,Entregas a consignación
 innumerado-tras-120-1,sin_regla,,Regímenes simplificados por reglamento

@@ -307,7 +307,7 @@ def informacionCatastralATiempo (diaDelMes : Nat) : Bool := 1 ≤ diaDelMes && d
 setenta por ciento (70%) y el cien por ciento (100%) del valor del avalúo
 comercial solicitado por la institución financiera", "siempre y cuando dicho
 valor sea mayor al avalúo registrado en su catastro." Si el avalúo actualizado
-es válido. -/
+es válido. "Dicho valor" se lee como el avalúo comercial (I-741). -/
 def avaluoActualizadoValido (avaluoCatastral valorDeReferencia nuevoAvaluo : Nat) : Bool :=
   if avaluoCatastral < valorDeReferencia then
     valorDeReferencia * 70 ≤ nuevoAvaluo * 100 && nuevoAvaluo ≤ valorDeReferencia
