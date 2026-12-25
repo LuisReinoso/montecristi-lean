@@ -6,11 +6,11 @@ Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/).
 Página del proyecto: <https://danielstats.io/montecristi/>. La Constitución se redactó en
 Montecristi y es la base de todo el ordenamiento; por eso el proyecto empieza por ella y lleva su nombre.
 
-Cubre la Constitución de 2008, el Código del Trabajo y otras veintiséis leyes; el avance de
+Cubre la Constitución de 2008, el Código del Trabajo y otras treinta y tres leyes; el avance de
 cada una está en `data/cobertura-<norma>.csv`.
 
 *English summary: a Lean 4 formalization of Ecuadorian law, starting with the
-2008 Constitution, the Labour Code and twenty-six other laws. Each article becomes a definition that
+2008 Constitution, the Labour Code and thirty-three other laws. Each article becomes a definition that
 computes what the law says, plus theorems that Lean checks: bounds,
 monotonicity, and conformity of the Labour Code with the Constitution.*
 
@@ -127,6 +127,13 @@ LeyesEcuador/
 ├── LOGJCC/                         LOGJCC: 10 módulos
 ├── LOSEP/                          LOSEP: 10 módulos
 ├── LOPDP/                          Protección de Datos: 4 módulos
+├── Educacion/                      Educación Intercultural: 10 módulos
+├── MovilidadHumana/                Movilidad Humana: 16 módulos
+├── Transito/                       Ley de Tránsito: 10 módulos
+├── RecursosHidricos/               Ley de Aguas: 9 módulos
+├── ParticipacionCiudadana/         Participación Ciudadana: 8 módulos
+├── CodigoFuncionJudicial/          Función Judicial: 18 módulos
+├── FuncionLegislativa/             Función Legislativa: 20 módulos
 ├── COA/                            Código Administrativo: 18 módulos
 ├── Ninez/                          Niñez y Adolescencia: 18 módulos
 ├── PropiedadHorizontal/            Propiedad Horizontal: 3 módulos
@@ -211,7 +218,7 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | COIP | 838 | 614 | 215 | 9 | 0 | 1.304 |
 | Código Monetario | 579 | 291 | 257 | 31 | 0 | 645 |
 | COPLAFIP | 234 | 133 | 96 | 5 | 0 | 310 |
-| COOTAD | 649 | 195 | 360 | 94 | 0 | 385 |
+| COOTAD | 650 | 195 | 361 | 94 | 0 | 385 |
 | Código Tributario | 415 | 150 | 151 | 114 | 0 | 235 |
 | Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 345 |
 | Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 106 |
@@ -232,9 +239,16 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Propiedad Horizontal | 25 | 20 | 5 | 0 | 0 | 47 |
 | Niñez y Adolescencia | 504 | 231 | 195 | 78 | 0 | 432 |
 | Código Administrativo | 344 | 206 | 138 | 0 | 0 | 461 |
+| Función Legislativa | 212 | 172 | 40 | 0 | 0 | 516 |
+| Función Judicial | 370 | 244 | 105 | 21 | 0 | 526 |
+| Participación Ciudadana | 109 | 64 | 45 | 0 | 0 | 169 |
+| Ley de Aguas | 163 | 76 | 87 | 0 | 0 | 163 |
+| Ley de Tránsito | 286 | 95 | 156 | 35 | 0 | 205 |
+| Movilidad Humana | 211 | 94 | 101 | 16 | 0 | 258 |
+| Educación Intercultural | 233 | 120 | 113 | 0 | 0 | 277 |
 
-Suman 9.646 artículos: 4.347 formalizados, 4.710 sin regla, 535 derogados y 54
-pendientes, con 8.864 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 11.231 artículos: 5.212 formalizados, 5.358 sin regla, 607 derogados y 54
+pendientes, con 10.978 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 

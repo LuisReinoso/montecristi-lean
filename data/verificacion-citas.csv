@@ -5477,6 +5477,264 @@ AguaVigencia.lean,118,lorhuaa,7,sí,no,1.0,163,163,sí,con informes de avance de
 AguaVigencia.lean,128,lorhuaa,32,sí,no,1.0,163,163,sí,que no hayan sido impulsados por más de dieciocho meses que se contarán desde la última diligencia que se haya practicad
 AguaVigencia.lean,139,lorhuaa,16,sí,no,1.0,163,163,sí,otorgadas a plazo indefinido o por el período de vida útil de la empresa serán canceladas
 AguaVigencia.lean,141,lorhuaa,18,sí,no,1.0,163,163,sí,en un plazo no mayor de treinta días que se contará a partir de la fecha de cancelación
+MovilidadApatridia.lean,31,lomh,26,sí,no,1.0,112A,112A,sí,se realizará una gestión de insistencia de persistir la falta de respuesta se presumirá que la persona solicitante no es
+MovilidadApatridia.lean,45,lomh,8,sí,no,1.0,111,111,sí,será excluida de esta protección la persona que
+MovilidadApatridia.lean,45,lomh,7,sí,no,1.0,111,111,sí,un delito grave de carácter no político
+MovilidadApatridia.lean,46,lomh,14,sí,no,1.0,111,111,sí,sea responsable de actos contrarios a los propósitos y principios de las naciones unidas
+MovilidadApatridia.lean,51,lomh,15,sí,no,1.0,110,110,sí,toda persona que no sea considerada como nacional por ningún estado conforme a su legislación
+MovilidadApatridia.lean,74,lomh,21,sí,no,1.0,112A,112A,sí,en los casos en los cuales se haya determinado que la persona solicitante es refugiada no se realizará la consulta menci
+MovilidadApatridia.lean,85,lomh,13,sí,no,1.0,111,111,sí,se resolverá primero la solicitud de refugio y posteriormente la solicitud de apatridia
+MovilidadApatridia.lean,93,lomh,13,sí,no,1.0,112,112,sí,en un plazo máximo de ciento días el reconocimiento de la persona apátrida
+MovilidadApatridia.lean,99,lomh,14,sí,no,1.0,113,113,sí,no se le impondrá sanción por motivo de ingreso o permanencia irregular al país
+MovilidadApatridia.lean,104,lomh,27,sí,no,1.0,114,114,sí,transcurridos los primeros dos años como apátrida la persona protegida podrá solicitar la renovación de su visa temporal
+MovilidadDeportacion.lean,37,lomh,30,sí,no,1.0,141,141,sí,no podrá reingresar al país por un plazo de tres años contados a partir de su salida de ecuador salvo en las causales 2
+MovilidadDeportacion.lean,38,lomh,27,sí,no,1.0,141,141,sí,en los casos de deportación o expulsión por grave conmoción interna originada en el ámbito de seguridad el plazo de proh
+MovilidadDeportacion.lean,77,lomh,10,sí,no,1.0,61 143A,143A,sí,presente necesidades de protección internacional o protección por razones humanitarias
+MovilidadDeportacion.lean,78,lomh,6,sí,no,1.0,61 143A,143A,sí,dentro del primer grado de consanguinidad
+MovilidadDeportacion.lean,79,lomh,10,sí,no,1.0,61 143A,143A,sí,al menos dos años anteriores al cometimiento de la causal
+MovilidadDeportacion.lean,81,lomh,27,sí,no,1.0,61 143A,143A,sí,lo dispuesto en el presente literal no será aplicable en los casos de delitos contra la seguridad del estado el orden pú
+MovilidadDeportacion.lean,94,lomh,12,sí,no,1.0,143 143A,143,sí,por un lugar no autorizado salvo las personas sujetas a protección internacional
+MovilidadDeportacion.lean,129,lomh,29,sí,no,1.0,143 144,143,sí,en el caso de las causales números 8 y 9 del presente artículo el proceso de deportación iniciará inmediatamente después
+MovilidadDeportacion.lean,132,lomh,22,sí,no,1.0,143 144,144,sí,los extranjeros que han iniciado con anterioridad el procedimiento para el cambio de su condición migratoria hasta que s
+MovilidadDeportacion.lean,152,lomh,12,sí,no,1.0,142 143,142,sí,la obligación de salir del país en un plazo de treinta días
+MovilidadDeportacion.lean,153,lomh,34,sí,no,1.0,142 143,142,sí,en caso de que la persona extranjera salga del país luego del tiempo establecido no podrá retornar al ecuador por un pla
+MovilidadDeportacion.lean,174,lomh,9,sí,no,1.0,145,138 145,sí,el pago en garantía de una remuneración básica unificada
+MovilidadDeportacion.lean,174,lomh,8,sí,no,1.0,145,145,sí,dispondrá la deportación inmediata de la persona extranjera
+MovilidadDeportacion.lean,178,lomh,8,sí,no,1.0,145A,145A,sí,se ejecutarán en el plazo máximo de doce
+MovilidadDeportacion.lean,178,lomh,13,sí,no,1.0,145A,145A,sí,pasado este tiempo sin que la deportación se haya ejecutado la misma prescribirá
+MovilidadDerechos.lean,27,lomh,25,sí,no,1.0,13,13,sí,tienen derecho a la participación democrática organización política en los diferentes procesos electorales al voto facul
+MovilidadDerechos.lean,44,lomh,12,sí,no,1.0,49,49,sí,siempre que hayan residido legalmente en el país al menos cinco años
+MovilidadDerechos.lean,45,lomh,17,sí,no,1.0,49,49,sí,las personas visitantes temporales en el ecuador no podrán inmiscuirse en asuntos de política interna del ecuador
+MovilidadDerechos.lean,69,lomh,34,sí,no,1.0,15,15,sí,siempre que el peso sea igual o menor a los cuatro kilogramos por paquete y el valor fob sea menor o igual a un salario
+MovilidadDerechos.lean,71,lomh,10,sí,no,1.0,15,15,sí,que se hayan registrado para el efecto en los consulados
+MovilidadDerechos.lean,75,lomh,15,sí,no,1.0,15,15,sí,cuando el número de paquetes enviados por la misma persona supere los treinta y seis
+MovilidadDerechos.lean,93,lomh,22,sí,no,1.0,21,21,sí,ser familiar hasta cuarto grado de parentesco por consanguinidad y segundo de afinidad de un ecuatoriano que ha fallecid
+MovilidadDerechos.lean,120,lomh,11,sí,no,1.0,21,21,sí,cuando se cumpla al menos con una de las siguientes condiciones
+MovilidadDerechos.lean,121,lomh,21,sí,no,1.0,21,21,sí,se encuentre en situación irregular en el país de destino y no cuente con los recursos suficientes para retornar al ecua
+MovilidadDerechos.lean,122,lomh,37,sí,no,1.0,21,21,sí,se encuentre privado de la libertad y no cuente con los recursos económicos suficientes para ejercer su derecho a la def
+MovilidadDerechos.lean,125,lomh,10,sí,no,1.0,21,21 52A,sí,no contar con tutores curadores familiares o recursos económicos suficientes
+MovilidadDerechos.lean,143,lomh,40,sí,no,1.0,40,40,sí,el estado costeará el servicio de repatriación de cadáveres o restos mortales de las personas ecuatorianas fallecidas en
+MovilidadDerechos.lean,176,lomh,7,sí,no,1.0,52A,52A,sí,procede por cualquiera de las siguientes causales
+MovilidadDerechos.lean,177,lomh,20,sí,no,1.0,52A,52A,sí,encontrarse en situación migratoria irregular en el ecuador y no estar en condición de retornar a su país de origen
+MovilidadDerechos.lean,178,lomh,6,sí,no,1.0,52A,52A,sí,se encuentre en situación de riesgo
+MovilidadDerechos.lean,195,lomh,23,sí,no,1.0,2 52,52,sí,no podrán en ningún caso negarse a prestar atención de emergencia en razón de la nacionalidad o la situación migratoria
+MovilidadDocumentos.lean,19,lomh,16,sí,no,1.0,150,150,sí,los tipos de pasaportes que confiere el estado ecuatoriano son ordinario diplomático oficial y de emergencia
+MovilidadDocumentos.lean,28,lomh,11,sí,no,1.0,155,155,sí,ordinario diplomático y oficial tendrán una vigencia mínima de diez años
+MovilidadDocumentos.lean,29,lomh,11,sí,no,1.0,155,155,sí,el pasaporte de emergencia tendrá una vigencia de hasta tres meses
+MovilidadDocumentos.lean,36,lomh,22,sí,no,1.0,155,155,sí,mientras sus portadores desempeñen las funciones que sustentaron la expedición de tales pasaportes concluidas las funcio
+MovilidadDocumentos.lean,60,lomh,11,sí,no,1.0,153,153,sí,hasta quince días posteriores a la conclusión del contrato de trabajo
+MovilidadDocumentos.lean,85,lomh,15,sí,no,1.0,154,154,sí,en caso de pérdida o robo de su pasaporte vigente o necesidad urgente debidamente comprobada
+MovilidadDocumentos.lean,86,lomh,12,sí,no,1.0,154,154,sí,sin que esto implique la obligación de otorgar dicho documento de viaje
+MovilidadDocumentos.lean,110,lomh,8,sí,no,1.0,157,157,sí,ser declarado falso por la autoridad judicial competente
+MovilidadDocumentos.lean,110,lomh,10,sí,no,1.0,157,157,sí,no constar la firma o sello de la autoridad competente
+MovilidadDocumentos.lean,111,lomh,12,sí,no,1.0,157,157,sí,tener adulteraciones o estar destruido con la finalidad de modificar su contenido
+MovilidadDocumentos.lean,111,lomh,12,sí,no,1.0,157,157,sí,no haber sido otorgado conforme lo dispone esta ley y su reglamento
+MovilidadDocumentos.lean,122,lomh,30,sí,no,1.0,159,159,sí,está prohibida la retención de los documentos de viaje de cualquier persona que ingrese salga o permanezca en el territo
+MovilidadDocumentos.lean,124,lomh,22,sí,no,1.0,159,159,sí,cuando existiendo una obligación legal de devolver el pasaporte diplomático oficial o documento especial de viaje la per
+MovilidadExpulsion.lean,23,lomh,20,sí,no,1.0,141A,141A,sí,comprenderá una audiencia única y simplificada que deberá ser convocada y efectuada dentro de un plazo no superior a vei
+MovilidadExpulsion.lean,24,lomh,6,sí,no,1.0,141A,141A,sí,garantizando el derecho a la defensa
+MovilidadExpulsion.lean,43,lomh,18,sí,no,1.0,141B,141B,sí,en los casos en que determine el ente rector de la seguridad ciudadana protección interna y orden público
+MovilidadExpulsion.lean,44,lomh,37,sí,no,1.0,141B,141B,sí,cualquier delito sancionado con pena privativa de libertad y no se requerirá sentencia condenatoria ejecutoriada o que s
+MovilidadExpulsion.lean,66,lomh,13,sí,no,1.0,141B,141B,sí,queda prohibida de retornar a territorio ecuatoriano por un plazo de cuarenta años
+MovilidadExpulsion.lean,66,lomh,37,sí,no,1.0,141B,141B,sí,comete el delito de incumplimiento de decisiones legítimas de autoridad competente además volverá a cumplir la pena priv
+MovilidadExpulsion.lean,96,lomh,44,sí,no,1.0,147,147,sí,no se dispondrá la expulsión en los casos en que la persona extranjera con anterioridad a la fecha del cometimiento de l
+MovilidadExpulsion.lean,98,lomh,9,sí,no,1.0,147,147,sí,no se aplicará lo previsto en el inciso anterior
+MovilidadExpulsion.lean,122,lomh,8,sí,no,1.0,147,147,sí,ha cumplido una pena privativa de la libertad
+MovilidadExpulsion.lean,127,lomh,18,sí,no,1.0,141 147,147,sí,quedando prohibido su retorno al ecuador por un lapso de diez años según lo establece la ley penal
+MovilidadInadmision.lean,46,lomh,11,sí,no,1.0,137,137,sí,no podrán iniciarse procesos de inadmisión contra niños niñas y adolescentes
+MovilidadInadmision.lean,46,lomh,14,sí,no,1.0,137,137,sí,no serán aplicables las causales de inadmisión a las personas solicitantes de protección internacional
+MovilidadInadmision.lean,48,lomh,13,sí,no,1.0,137,137,sí,las personas extranjeras que cuenten con una visa de residencia temporal o permanente
+MovilidadInadmision.lean,65,lomh,14,sí,no,1.0,137 138,138,sí,por motivo de las causales 1 y 7 del articulo 137 de esta ley
+MovilidadInadmision.lean,66,lomh,24,sí,no,1.0,137 138,137,sí,el retorno automático de la persona inadmitida sin la necesidad de realizar una audiencia ni acogerse al procedimiento d
+MovilidadInadmision.lean,70,lomh,31,sí,no,1.0,140,140,sí,por un lapso de dos años exceptuando de esta prohibición las causales contempladas en los numerales 2 3 4 5 6 8 9 10 11
+MovilidadInadmision.lean,81,lomh,15,sí,no,1.0,137,137,sí,podrá con posterioridad ingresar al país una vez que haya subsanado la causal de inadmisión
+MovilidadInadmision.lean,90,lomh,11,sí,no,1.0,137,137,sí,mientras no cumpla con el pago de la sanción pecuniaria impuesta
+MovilidadInadmision.lean,91,lomh,13,sí,no,1.0,137,137,sí,siempre que obtengan una visa consular o mantengan tiempo disponible para su permanencia
+MovilidadInadmision.lean,101,lomh,12,sí,no,1.0,136A,136A,sí,ninguna persona podrá permanecer en zonas de inadmisión por más de veinticuatro
+MovilidadInadmision.lean,105,lomh,14,sí,no,1.0,138A 138B,138A,sí,permanecerá en la zona de inadmisión hasta la ejecución efectiva de la resolución dictada
+MovilidadInadmision.lean,106,lomh,11,sí,no,1.0,138A 138B,138A,sí,exceder el tiempo máximo previsto para la ejecución de la inadmisión
+MovilidadInadmision.lean,117,lomh,13,sí,no,1.0,138,138,sí,superado el plazo de 24 horas y de no haberse resuelto la inadmisión
+MovilidadInadmision.lean,117,lomh,34,sí,no,1.0,138,138,sí,por causas imputables a la autoridad de migración o las empresas de transporte la autoridad migratoria deberá permitir e
+MovilidadInadmision.lean,128,lomh,25,sí,no,1.0,138,138,sí,debe resolver la inadmisión y notificar su resolución en el término máximo de 10 días contados desde la fecha de arribo
+MovilidadInadmision.lean,133,lomh,6,sí,no,1.0,138,138,sí,en el plazo de dos meses
+MovilidadInadmision.lean,133,lomh,15,sí,no,1.0,138,138,sí,caducará su potestad para ordenar la inadmisión y deberá ordenar inmediatamente el archivo del expediente
+MovilidadInadmision.lean,150,lomh,8,sí,no,1.0,138B,138B,sí,se ejecutarán en el plazo máximo de cuatro
+MovilidadInadmision.lean,150,lomh,11,sí,no,1.0,138B,138B,sí,por razones no atribuibles a la persona inadmitida la inadmisión prescribirá
+MovilidadInadmision.lean,151,lomh,12,sí,no,1.0,138B,138B,sí,por razones atribuibles a la persona inadmitida la autoridad de control migratorio
+MovilidadInadmision.lean,170,lomh,22,sí,no,1.0,138,138,sí,el ingreso regular de la persona extranjera con la condición migratoria que le hubiese correspondido previamente a inici
+MovilidadInadmision.lean,176,lomh,9,sí,no,1.0,138,138 145,sí,el pago en garantía de una remuneración básica unificada
+MovilidadIngreso.lean,35,lomh,10,sí,no,1.0,123,123,sí,documento de viaje o documento de identificación válido y vigente
+MovilidadIngreso.lean,36,lomh,14,sí,no,1.0,123,123,sí,estos requisitos no serán considerados para las personas de los pueblos y nacionalidades transfronterizos
+MovilidadIngreso.lean,41,lomh,13,sí,no,1.0,125,125,sí,las personas ecuatorianas tienen libertad de ingresar al territorio ecuatoriano sin restricción alguna
+MovilidadIngreso.lean,52,lomh,12,sí,no,1.0,126,126,sí,demuestren ser descendientes hasta el tercer grado de consanguinidad de persona ecuatoriana
+MovilidadIngreso.lean,81,lomh,6,sí,no,1.0,128,128,sí,orden de la autoridad judicial competente
+MovilidadIngreso.lean,81,lomh,15,sí,no,1.0,128,128,sí,no contar con una visa vigente para el caso de los países que lo requieran
+MovilidadIngreso.lean,82,lomh,14,sí,no,1.0,128,128,sí,documentación falsificada o adulterada de lo cual se dejará constancia en un informe motivado
+MovilidadIngreso.lean,101,lomh,17,sí,no,1.0,129,129,sí,de sus padres de uno de ellos de tutores legales o de quien ejerza la patria potestad
+MovilidadIngreso.lean,102,lomh,17,sí,no,1.0,129,129,sí,de quien o quienes ejerzan la patria potestad o de la autoridad competente en su respectivo país
+MovilidadIngreso.lean,115,lomh,7,sí,no,1.0,129 129A,129A,sí,no serán sujetos del proceso de inadmisión
+MovilidadIngreso.lean,115,lomh,12,sí,no,1.0,129 129A,129A,sí,las autoridades de control migratorio deberán permitir su ingreso regular y registro
+MovilidadIngreso.lean,116,lomh,12,sí,no,1.0,129 129A,129A,sí,deberá ser puesto bajo la protección de la autoridad competente según corresponda
+MovilidadIngreso.lean,119,lomh,16,sí,no,1.0,129 129A,129,sí,sea ecuatoriano e ingrese sin acompañante será asimismo puesto bajo la protección de la autoridad competente
+MovilidadIngreso.lean,130,lomh,29,sí,no,1.0,129 130,130,sí,acompañados de sus padres tutores legales o quien ejerza la patria potestad o con uno de sus padres previa autorización
+MovilidadIngreso.lean,131,lomh,17,sí,no,1.0,129 130,130,sí,solos o con terceras personas previa autorización de los padres tutores o quienes ejerzan la patria potestad
+MovilidadIngreso.lean,133,lomh,12,sí,no,1.0,129 130,130,sí,podrán acudir ante un juez competente y obtener una resolución al respecto
+MovilidadIngreso.lean,135,lomh,15,sí,no,1.0,129 130,130,sí,ingresaron por motivos de turismo se sujetarán a los requisitos para su ingreso al país
+MovilidadNacionalidad.lean,47,lomh,10,sí,no,1.0,77C,77C,sí,se dicta sentencia condenatoria ejecutoriada con pena privativa de libertad
+MovilidadNacionalidad.lean,54,lomh,11,sí,no,1.0,77C,77C,sí,la suspensión se mantendrá mientras subsistan las circunstancias que la provocan
+MovilidadNacionalidad.lean,55,lomh,13,sí,no,1.0,77C,77C,sí,la autoridad de movilidad humana resolverá el archivo definitivo del expediente de naturalización
+MovilidadNacionalidad.lean,74,lomh,9,sí,no,1.0,79,79,sí,no cumplir con los requisitos previstos en esta ley
+MovilidadNacionalidad.lean,74,lomh,5,sí,no,1.0,79,79,sí,haber recibido sentencia condenatoria ejecutoriada
+MovilidadNacionalidad.lean,75,lomh,8,sí,no,1.0,79,79,sí,por cualquier delito previsto en la ley ecuatoriana
+MovilidadNacionalidad.lean,76,lomh,18,sí,no,1.0,79,79,sí,ser considerado una amenaza o riesgo para la seguridad interna según la información que dispone el estado ecuatoriano
+MovilidadNacionalidad.lean,99,lomh,42,sí,no,1.0,80,80,sí,las personas que han adquirido la misma por naturalización y quienes han adquirido la nacionalidad por adopción o por na
+MovilidadNacionalidad.lean,101,lomh,11,sí,no,1.0,80,80,sí,la renuncia a la nacionalidad deberá ser manifestada de forma expresa
+MovilidadNacionalidad.lean,108,lomh,18,sí,no,1.0,80,80,sí,la nacionalidad ecuatoriana por nacimiento no es susceptible de renuncia conforme lo establece la constitución de la rep
+MovilidadNacionalidad.lean,127,lomh,28,sí,no,1.0,81 81A,81,sí,cuando esta haya sido otorgada sobre la base de ocultación de hechos relevantes documentos falsos o el cometimiento de f
+MovilidadNacionalidad.lean,131,lomh,12,sí,no,1.0,81 81A,81A,sí,previo a obtener la carta de naturalización hayan sido reconocidas como apátridas
+MovilidadNacionalidad.lean,132,lomh,7,sí,no,1.0,81 81A,81A,sí,hayan renunciado a su nacionalidad de origen
+MovilidadNaturalizacion.lean,32,lomh,28,sí,no,1.0,71,71,sí,ostenten visa de residencia permanente y se encuentren domiciliadas en el ecuador de forma regular al menos por tres año
+MovilidadNaturalizacion.lean,33,lomh,22,sí,no,1.0,71,71,sí,las personas reconocidas por el estado ecuatoriano como refugiadas y apátridas que hayan permanecido en el país al menos
+MovilidadNaturalizacion.lean,87,lomh,26,sí,no,1.0,72,72,sí,se exceptúan del cumplimiento de los requisitos establecidos en los numerales 5 y 6 de este artículo quienes comprueben
+MovilidadNaturalizacion.lean,91,lomh,17,sí,no,1.0,72,72,sí,quienes tuvieren más de 65 años de edad en la fecha en la que ingresen la solicitud
+MovilidadNaturalizacion.lean,92,lomh,8,sí,no,1.0,72,72,sí,pero deberán hablar y escribir en idioma castellano
+MovilidadNaturalizacion.lean,95,lomh,20,sí,no,1.0,72,72,sí,quedan exonerados de los requisitos establecidos en los numerales 5 y 9 de este artículo las niñas niños y adolescentes
+MovilidadNaturalizacion.lean,105,lomh,15,sí,no,1.0,71 72,72,sí,residir de forma regular y continua en el país con una visa de residencia permanente
+MovilidadNaturalizacion.lean,107,lomh,16,sí,no,1.0,71 72,72,sí,excepto en el caso de aquellas personas reconocidas por el ecuador como refugiados y o apátridas
+MovilidadNaturalizacion.lean,110,lomh,14,sí,no,1.0,71 72,72,sí,tener más de 18 años de edad cumplidos a la fecha de la solicitud
+MovilidadNaturalizacion.lean,110,lomh,22,sí,no,1.0,71 72,72,sí,para las personas menores de 18 años de edad se requerirá el consentimiento de quienes tengan la patria potestad o tutel
+MovilidadNaturalizacion.lean,114,lomh,19,sí,no,1.0,71 72,72,sí,la persona en quien se amparan podrá acreditar los medios de vida necesarios para la subsistencia de los amparados
+MovilidadNaturalizacion.lean,153,lomh,11,sí,no,1.0,73,73,sí,luego de transcurridos 2 años desde la fecha de su celebración
+MovilidadNaturalizacion.lean,154,lomh,10,sí,no,1.0,73,73,sí,luego de transcurridos 2 años desde la fecha de inscripción
+MovilidadNaturalizacion.lean,155,lomh,16,sí,no,1.0,73,73,sí,luego de transcurridos 2 años contados a partir de la fecha de inscripción de la misma
+MovilidadNaturalizacion.lean,178,lomh,10,sí,no,1.0,73 73A,73,sí,siempre que el domicilio se encuentre establecido en el país
+MovilidadNaturalizacion.lean,179,lomh,23,sí,no,1.0,73 73A,73A,sí,en cualquiera de las categorías migratorias señaladas en esta ley a excepción de las categorías de visitante temporal y
+MovilidadNaturalizacion.lean,195,lomh,22,sí,no,1.0,73,73,sí,el procedimiento administrativo en ningún caso podrá exceder de noventa días contados a partir de la fecha de presentaci
+MovilidadNaturalizacion.lean,201,lomh,28,sí,no,1.0,76,76,sí,que haya permanecido de forma regular por más de 3 años en el territorio ecuatoriano y haya prestado servicios relevante
+MovilidadNaturalizacion.lean,233,lomh,22,sí,no,1.0,8 74 75,74,sí,la persona ecuatoriana que adopte niños niñas y adolescentes extranjeros podrá solicitar el registro de la nacionalidad
+MovilidadNaturalizacion.lean,235,lomh,9,sí,no,1.0,8 74 75,75,sí,conservarán la nacionalidad ecuatoriana si no expresan voluntad contraria
+MovilidadNaturalizacion.lean,251,lomh,27,sí,no,1.0,77,77,sí,desde el día en que la autoridad de movilidad humana emite el acto administrativo que acredita tal condición y el benefi
+MovilidadNaturalizacion.lean,256,lomh,21,sí,no,1.0,77A,77A,sí,en un plazo no mayor de 45 días contados a partir de la fecha de entrega de la resolución de naturalización
+MovilidadProteccion.lean,23,lomh,29,sí,no,1.0,105,105,sí,transcurridos dos años en calidad de refugiado la persona protegida obligatoriamente debe solicitar la renovación de su
+MovilidadProteccion.lean,44,lomh,34,sí,no,1.0,105A,105A,sí,no haber abandonado el territorio ecuatoriano sin la autorización de la autoridad de movilidad humana a menos que su aus
+MovilidadProteccion.lean,46,lomh,20,sí,no,1.0,105A,105A,sí,si se incumple cualquiera de estos requisitos el trámite de renovación de la visa de residencia temporal no podrá contin
+MovilidadProteccion.lean,52,lomh,21,sí,no,1.0,105B,105B,sí,sin causa justificada debidamente acreditada dará lugar a la apertura de un procedimiento administrativo de revisión del
+MovilidadProteccion.lean,59,lomh,14,sí,no,1.0,106,106,sí,grave delito común fuera del estado ecuatoriano antes de ser admitida como persona refugiada
+MovilidadProteccion.lean,60,lomh,22,sí,no,1.0,106,106,sí,se entenderá como grave delito cuando el ordenamiento jurídico ecuatoriano prevea una sanción superior a cinco años de p
+MovilidadProteccion.lean,84,lomh,11,sí,no,1.0,107,107,sí,cuando la persona se haya establecido voluntariamente en un tercer país
+MovilidadProteccion.lean,85,lomh,8,sí,no,1.0,107,107,sí,no ha renovado su visa de protección internacional
+MovilidadProteccion.lean,85,lomh,10,sí,no,1.0,107,107,sí,teniéndola ha sobrepasado su vigencia por más de un mes
+MovilidadProteccion.lean,90,lomh,20,sí,no,1.0,107,107,sí,siempre y cuando no existan razones imperiosas derivadas de persecuciones anteriores por las cuales se reconoció su cond
+MovilidadProteccion.lean,103,lomh,28,sí,no,1.0,108,108,sí,no debió ser reconocida debido a la inexistencia de los elementos que configuran tal condición o debido a alguna de las
+MovilidadProteccion.lean,118,lomh,22,sí,no,1.0,108,108,sí,exista sentencia condenatoria ejecutoriada contra la persona reconocida como refugiada por el cometimiento de un delito
+MovilidadProteccion.lean,167,lomh,10,sí,no,1.0,109,109,sí,por un tiempo limitado que no podrá exceder de noventa
+MovilidadProteccion.lean,168,lomh,15,sí,no,1.0,109,109,sí,cuando se trate del país donde se produjo el hecho generador de la protección internacional
+MovilidadProteccion.lean,175,lomh,10,sí,no,1.0,109,109,sí,la persona que se ausente del país sin la autorización
+MovilidadProteccion.lean,175,lomh,16,sí,no,1.0,109,109,sí,o exceda el plazo autorizado será sujeta de la revisión de su estatus de persona refugiada
+MovilidadRefugio.lean,37,lomh,22,sí,no,1.0,98,98,sí,ha huido o no pueda retornar a su país porque su vida seguridad o libertad ha sido amenazada por la violencia generaliza
+MovilidadRefugio.lean,38,lomh,15,sí,no,1.0,98,98,sí,y no pueda acogerse a la protección de su país de nacionalidad o residencia habitual
+MovilidadRefugio.lean,60,lomh,12,sí,no,1.0,99 100,100,sí,dentro de los noventa días posteriores a su ingreso al territorio nacional
+MovilidadRefugio.lean,61,lomh,9,sí,no,1.0,99 100,100,sí,razones de caso fortuito o fuerza mayor debidamente comprobadas
+MovilidadRefugio.lean,64,lomh,14,sí,no,1.0,99 100,99,sí,no podrá aplicarse la inadmisión de su solicitud por haberla presentado de manera extemporánea
+MovilidadRefugio.lean,78,lomh,32,sí,no,1.0,101,101,sí,un plazo máximo de ciento ochenta días que podrá extenderse por una sola ocasión por treinta días cuando el caso requier
+MovilidadRefugio.lean,82,lomh,13,sí,no,1.0,102,102,sí,dentro del plazo de los ciento ochenta días previstos para resolver la solicitud
+MovilidadRefugio.lean,92,lomh,28,sí,no,1.0,102,102,sí,sin la debida justificación dentro del término de 8 días se entenderá que ha desistido de la solicitud de refugio y por
+MovilidadRefugio.lean,130,lomh,17,sí,no,1.0,103,103,sí,aquellas que no guardan relación con los criterios establecidos para la concesión de la condición de refugiado
+MovilidadRefugio.lean,131,lomh,11,sí,no,1.0,103,103,sí,aquellas que conlleven engaño o la intención de inducir a error
+MovilidadRefugio.lean,131,lomh,10,sí,no,1.0,103,103,sí,para evadir controles o cumplimiento de requisitos o disposiciones migratorias
+MovilidadRefugio.lean,134,lomh,10,sí,no,1.0,103,103,sí,sentencias condenatorias ejecutoriadas emitidas en contra de la persona solicitante
+MovilidadRefugio.lean,140,lomh,16,sí,no,1.0,103,103,sí,deberá regularizar su situación migratoria o abandonar el país en un plazo máximo de quince días
+MovilidadRefugio.lean,160,lomh,20,sí,no,1.0,104,104,sí,no haber retornado a su país de origen desde que presentó la solicitud salvo las excepciones debidamente fundamentadas y
+MovilidadRefugio.lean,162,lomh,15,sí,no,1.0,104,104,sí,no tener sentencias condenatorias ejecutoriadas en el ecuador emitidas en contra de la persona solicitante
+MovilidadResidencia.lean,38,lomh,14,sí,no,1.0,60,60,sí,la estadía de hasta dos años en el territorio ecuatoriano renovable por múltiples ocasiones
+MovilidadResidencia.lean,40,lomh,9,sí,no,1.0,60,60,sí,se les concederá una residencia temporal por cinco años
+MovilidadResidencia.lean,45,lomh,11,sí,no,1.0,60,60,sí,la visa no podrá tener una duración menor a seis meses
+MovilidadResidencia.lean,46,lomh,11,sí,no,1.0,60,60,sí,cuya vigencia de la visa no podrá exceder la del titular
+MovilidadResidencia.lean,68,lomh,9,sí,no,1.0,62,62,sí,esta residencia podrá ser renovada por una sola vez
+MovilidadResidencia.lean,97,lomh,28,sí,no,1.0,63,63,sí,cumplir al menos veintiún meses continuos de permanencia en el ecuador en calidad de residente y presentar la solicitud
+MovilidadResidencia.lean,102,lomh,19,sí,no,1.0,63,63,sí,haber contraído matrimonio o mantener unión de hecho legalmente reconocida con una persona ecuatoriana o extranjera con
+MovilidadResidencia.lean,104,lomh,14,sí,no,1.0,63,63,sí,ser pariente hasta el segundo grado de consanguinidad o afinidad de un ciudadano ecuatoriano
+MovilidadResidencia.lean,110,lomh,8,sí,no,1.0,63,63,sí,cumplan al menos una de las siguientes condiciones
+MovilidadResidencia.lean,153,lomh,24,sí,no,1.0,64,64,sí,la persona en quien se amparan para su solicitud de residencia podrá acreditar los medios de vida necesarios para la sub
+MovilidadResidencia.lean,158,lomh,17,sí,no,1.0,64,64,sí,no haber obtenido sentencia condenatoria ejecutoriada en el ecuador por delitos sancionados con pena privativa de libert
+MovilidadResidencia.lean,159,lomh,16,sí,no,1.0,64,64,sí,el certificado tendrá una vigencia de ciento ochenta 180 días desde la fecha de su emisión
+MovilidadResidencia.lean,177,lomh,25,sí,no,1.0,64,64,sí,se exceptúan en lo que corresponda los requisitos previstos en este artículo a las personas reconocidas como sujetas de
+MovilidadResidencia.lean,205,lomh,29,sí,no,1.0,65 170,65,sí,no podrá permanecer en el exterior más de ciento ochenta días en cada año contados desde la fecha de obtención de la con
+MovilidadResidencia.lean,207,lomh,21,sí,no,1.0,65 170,65,sí,transcurridos los dos primeros años podrá ausentarse del país hasta por dos años continuos pasado este tiempo perderá la
+MovilidadResidencia.lean,230,lomh,34,sí,no,1.0,65 109,65,sí,permite entradas y salidas múltiples durante el tiempo de vigencia de la visa y no se limitará su permanencia fuera del
+MovilidadResidencia.lean,245,lomh,12,sí,no,1.0,65A,65A,sí,la persona amparante ha fallecido la persona extranjera amparada conservará su visa
+MovilidadResidencia.lean,246,lomh,6,sí,no,1.0,65A,65A,sí,terminen por causas imputables al amparante
+MovilidadResidencia.lean,246,lomh,15,sí,no,1.0,65A,65A,sí,en las visas de residencia permanente de amparo cuando el amparante se naturalice como ecuatoriano
+MovilidadRetornados.lean,38,lomh,16,sí,no,1.0,25,25,sí,haber permanecido más de dos años en el exterior y retornar de manera voluntaria o forzada
+MovilidadRetornados.lean,39,lomh,12,sí,no,1.0,25,25,sí,estar en condiciones de vulnerabilidad calificada por la autoridad de movilidad humana
+MovilidadRetornados.lean,40,lomh,16,sí,no,1.0,25,25,sí,las y los ecuatorianos nacidos en el exterior que ingresen al ecuador para domiciliarse en él
+MovilidadRetornados.lean,43,lomh,25,sí,no,1.0,25,25,sí,se exceptúa de este grupo a las personas ecuatorianas que prestan sus servicios en las misiones diplomáticas u oficinas
+MovilidadRetornados.lean,49,lomh,15,sí,no,1.0,38,38,sí,en forma ininterrumpida y lo acrediten mediante el certificado de movimiento migratorio o declaración juramentada
+MovilidadRetornados.lean,85,lomh,7,sí,no,1.0,41,41,sí,serán concedidos una vez cada diez años
+MovilidadRetornados.lean,85,lomh,10,sí,no,1.0,41,41,sí,hasta sesenta meses después de su regreso al territorio nacional
+MovilidadRetornados.lean,106,lomh,19,sí,no,1.0,36,36,sí,las importaciones del equipo de trabajo cuyo valor no exceda de ciento sesenta salarios básicos del trabajador en genera
+MovilidadRetornados.lean,115,lomh,30,sí,no,1.0,36,36,sí,los vehículos cuyo valor no exceda de ochenta salarios básicos del trabajador en general y las motocicletas que no exced
+MovilidadRetornados.lean,121,lomh,16,sí,no,1.0,36,36,sí,siempre que el año del modelo corresponda a los últimos cinco años anteriores a la importación
+MovilidadRetornados.lean,122,lomh,13,sí,no,1.0,36,36,sí,no supere el máximo de recorrido establecido en el reglamento de la ley
+MovilidadRetornados.lean,127,lomh,25,sí,no,1.0,36,36,sí,se exceptúan del beneficio configurado para la importación del vehículo automotor a las personas ecuatorianas que se aus
+MovilidadRetornados.lean,135,lomh,12,sí,no,1.0,36,36,sí,el valor equivalente a diez salarios básicos unificados del trabajador en general
+MovilidadRetornados.lean,136,lomh,18,sí,no,1.0,36,36,sí,únicamente sobre la diferencia entre el precio del vehículo o motocicleta y el valor máximo de la exención
+MovilidadRetornados.lean,181,lomh,21,sí,no,1.0,36A,36A,sí,deben ser nuevos y no pueden exceder un valor equivalente a ochenta o veinticinco salarios básicos del trabajador en gen
+MovilidadRetornados.lean,202,lomh,23,sí,no,1.0,36,36,sí,transcurrido el plazo de cuatro años contados desde la fecha en que dichos bienes fueron nacionalizados podrán ser enaje
+MovilidadRetornados.lean,203,lomh,8,sí,no,1.0,36,36,sí,el propietario del vehículo o motocicleta ha fallecido
+MovilidadRetornados.lean,204,lomh,11,sí,no,1.0,36,36,sí,el ecuador estuviese sumido en crisis grave conmoción o emergencia nacional
+MovilidadRetornados.lean,211,lomh,16,sí,no,1.0,36,36,sí,con el pago de los tributos proporcionales por el tiempo restante para completar el plazo establecido
+MovilidadRetornados.lean,233,lomh,26,sí,no,1.0,36,36,sí,no podrá durar en ningún caso más de diez días contados a partir de la fecha en la que los interesados presenten toda la
+MovilidadSanciones.lean,62,lomh,11,sí,no,1.0,170,170,sí,las faltas migratorias se clasifican en leves graves y muy graves
+MovilidadSanciones.lean,71,lomh,10,sí,no,1.0,170,170,sí,multa de un salario básico unificado del trabajador en general
+MovilidadSanciones.lean,72,lomh,16,sí,no,1.0,170,170,sí,una multa correspondiente al cincuenta por ciento de un salario básico unificado del trabajador en general
+MovilidadSanciones.lean,73,lomh,8,sí,no,1.0,170,170,sí,una multa correspondiente a una remuneración básica unificada
+MovilidadSanciones.lean,73,lomh,12,sí,no,1.0,170,170,sí,será sancionada con el cincuenta por ciento de un salario básico unificado
+MovilidadSanciones.lean,74,lomh,25,sí,no,1.0,170,137 170,sí,una multa equivalente al cincuenta por ciento de una remuneración básica unificada en caso de reincidencia la multa será
+MovilidadSanciones.lean,75,lomh,21,sí,no,1.0,170,170,sí,será sancionada con el cincuenta por ciento de un salario básico unificado en caso de reincidencia con un salario básico
+MovilidadSanciones.lean,79,lomh,6,sí,no,1.0,170,170,sí,multa de cinco salarios básicos unificados
+MovilidadSanciones.lean,80,lomh,7,sí,no,1.0,170,170,sí,una multa de tres salarios básicos unificados
+MovilidadSanciones.lean,82,lomh,6,sí,no,1.0,170,170,sí,multa de quince salarios básicos unificados
+MovilidadSanciones.lean,123,lomh,35,sí,no,1.0,170,170,sí,compuestos por padres e hijos menores de edad y cuya integración sea igual o mayor a tres integrantes el valor de la mul
+MovilidadSanciones.lean,147,lomh,20,sí,no,1.0,170,170,sí,que se ausente más de ciento ochenta días dentro del año contado desde la fecha de obtención de su condición
+MovilidadSanciones.lean,169,lomh,12,sí,no,1.0,170,170,sí,y no podrá solicitar una nueva por un plazo de dos años
+MovilidadSanciones.lean,170,lomh,18,sí,no,1.0,170,170,sí,se pondrá en conocimiento de la autoridad de movilidad humana para que revise la continuidad de la visa
+MovilidadSanciones.lean,185,lomh,5,sí,no,1.0,170A,170A,sí,por la situación migratoria irregular
+MovilidadSanciones.lean,185,lomh,16,sí,no,1.0,170A,170A,sí,y cuya demora del trámite corresponda a hechos ajenos a su voluntad debidamente justificados y comprobados
+MovilidadSanciones.lean,186,lomh,21,sí,no,1.0,170A,170A,sí,están exentos del pago de multas u otras sanciones migratorias las personas declaradas en situación de vulnerabilidad po
+MovilidadSanciones.lean,195,lomh,15,sí,no,1.0,171,171,sí,dentro del plazo de treinta días contados a partir del día siguiente a su notificación
+MovilidadVisas.lean,23,lomh,12,sí,no,1.0,67,67,sí,la condición migratoria cambia o se extingue por terminación cancelación o revocatoria
+MovilidadVisas.lean,50,lomh,18,sí,no,1.0,68,68,sí,la persona residente permanente que transcurridos los dos primeros años con su visa se ha ausentado del país
+MovilidadVisas.lean,56,lomh,5,sí,no,1.0,65,65,sí,hasta por dos años continuos
+MovilidadVisas.lean,85,lomh,12,sí,no,1.0,65 68,68,sí,han desaparecido los hechos que justificaron la concesión de la condición migratoria
+MovilidadVisas.lean,86,lomh,17,sí,no,1.0,65 68,68,sí,la persona que reincida en la práctica de actos de naturaleza distinta a la categoría migratoria otorgada
+MovilidadVisas.lean,87,lomh,18,sí,no,1.0,65 68,68,sí,la persona residente que se ausente del país por dos ocasiones superando los plazos autorizados por esta ley
+MovilidadVisas.lean,94,lomh,15,sí,no,1.0,68,68,sí,el titular ha obtenido sentencia condenatoria ejecutoriada por delitos sancionados con pena privativa de libertad
+MovilidadVisas.lean,95,lomh,5,sí,no,1.0,68,68,sí,de manera fraudulenta debidamente comprobada
+MovilidadVisas.lean,96,lomh,11,sí,no,1.0,68,68,sí,actos que atenten contra la seguridad pública y estructura del estado
+MovilidadVisas.lean,97,lomh,17,sí,no,1.0,68,68,sí,se excepcionan de esta sanción administrativa las víctimas de trata de personas o tráfico ilícito de migrantes
+MovilidadVisas.lean,103,lomh,20,sí,no,1.0,68 143,68,sí,la terminación de la visa se produce cuando se ha cumplido el tiempo para el cual fue autorizada la permanencia
+MovilidadVisas.lean,132,lomh,24,sí,no,1.0,69,69,sí,podrá cambiar su condición o categoría migratoria mientras tenga vigente su permanencia autorizada en el país con excepc
+MovilidadVisas.lean,133,lomh,6,sí,no,1.0,69,69,sí,por razones de vulnerabilidad debidamente motivadas
+MovilidadVisas.lean,134,lomh,6,sí,no,1.0,69,69,sí,podrán realizarse excepciones a esta disposición
+MovilidadVisas.lean,144,lomh,12,sí,no,1.0,68 69,69,sí,en ningún caso se mantendrá más de una condición o categoría migratoria
+MovilidadVisitantes.lean,22,lomh,7,sí,no,1.0,54,54,sí,son categorías migratorias de personas visitantes temporales
+MovilidadVisitantes.lean,23,lomh,17,sí,no,1.0,54,54,sí,visitantes temporales que ingresan a ejercer actos de comercio y otras actividades lícitas reconocidos por esta ley
+MovilidadVisitantes.lean,34,lomh,15,sí,no,1.0,3,3,sí,periodo de 365 días contados a partir del ingreso de la persona extranjera al país
+MovilidadVisitantes.lean,50,lomh,18,sí,no,1.0,56,56,sí,el plazo de permanencia autorizado como turista será de hasta 90 días en el período de un año
+MovilidadVisitantes.lean,51,lomh,8,sí,no,1.0,56,56,sí,prorrogable en territorio ecuatoriano por una sola vez
+MovilidadVisitantes.lean,51,lomh,28,sí,no,1.0,56,56,sí,para los turistas suramericanos el plazo de permanencia será de hasta ciento ochenta días en el periodo de un año cronol
+MovilidadVisitantes.lean,56,lomh,14,sí,no,1.0,56,56,sí,en el caso de acuerdos internacionales específicos se observará lo determinado por dichos instrumentos
+MovilidadVisitantes.lean,77,lomh,8,sí,no,1.0,56 56A,56,sí,están prohibidos de realizar actividades laborales o económicas
+MovilidadVisitantes.lean,78,lomh,8,sí,no,1.0,56 56A,56A,sí,con el propósito de realizar actos de comercio
+MovilidadVisitantes.lean,86,lomh,23,sí,no,1.0,56A,56A,sí,sin que el tiempo total de permanencia autorizado exceda ciento ochenta 180 dias contados a partir de la fecha de su pri
+MovilidadVisitantes.lean,108,lomh,24,sí,no,1.0,57 58,57,sí,se le concederá una visa humanitaria hasta que cuente con una resolución en firme de su pretensión de reconocimiento de
+MovilidadVisitantes.lean,111,lomh,7,sí,no,1.0,57 58,58 66,sí,por un lapso de hasta dos años
+MovilidadVisitantes.lean,111,lomh,18,sí,no,1.0,57 58,58,sí,siempre y cuando no sean considerados una amenaza o riesgo para la seguridad pública y estructura del estado
+MovilidadVisitantes.lean,112,lomh,29,sí,no,1.0,57 58,58,sí,de persistir las razones por las cuales solicitó la visa humanitaria esta se podrá prorrogar hasta que cesen los motivos
+MovilidadVisitantes.lean,131,lomh,23,sí,no,1.0,66,66,sí,las personas extranjeras que deseen transitar ingresar y permanecer en el territorio ecuatoriano deben optar por uno de
+MovilidadVisitantes.lean,145,lomh,12,sí,no,1.0,66,66,sí,a los solicitantes de protección internacional hasta que se resuelva su solicitud
+MovilidadVisitantes.lean,153,lomh,6,sí,no,1.0,66,66,sí,esta visa no tendrá costo alguno
 CompaniasAccionesDeResponsabilidad.lean,19,ley-companias,12,sí,no,1.0,272,272,sí,siempre que no se opusiere a ello ningún accionista de la compañía
 CompaniasAccionesDeResponsabilidad.lean,23,ley-companias,25,sí,no,1.0,272,272,sí,el acuerdo de promover la acción de transigir o de acudir a la mediación de un centro especializado implica la destituci
 CompaniasAccionesDeResponsabilidad.lean,36,ley-companias,23,sí,no,1.0,272,272,sí,no la presentare dentro del plazo de un mes contado desde la fecha en que la junta general acordó ejercer la acción corr
@@ -11746,3 +12004,280 @@ TransitoVehiculos.lean,157,lotttsv,21,sí,no,1.0,innumerado-tras-214Z-2,innumera
 TransitoVehiculos.lean,158,lotttsv,24,sí,no,1.0,innumerado-tras-214Z-2,innumerado-tras-214Z-2,sí,se exonera el pago de multas y recargos adeudados al sistema público para pago de accidentes de tránsito a los vehículos
 TransitoVehiculos.lean,174,lotttsv,7,sí,no,1.0,innumerado-tras-214Z-5,innumerado-tras-214Z-5,sí,seguirá constituyendo responsabilidad del causante del accidente
 TransitoVehiculos.lean,183,lotttsv,11,sí,no,1.0,innumerado-tras-214Z-7,innumerado-tras-214Z-7,sí,de manera proporcional al período de permanencia autorizado en el país
+LoeiApoyoYConvivencia.lean,25,loei,18,sí,no,1.0,30 37,37,sí,un informe diagnóstico con carácter vinculante para el diseño de la política pública de la autoridad educativa nacional
+LoeiApoyoYConvivencia.lean,36,loei,8,sí,no,1.0,44,44,sí,con voz y voto exclusivamente en temas pedagógicos
+LoeiApoyoYConvivencia.lean,45,loei,14,sí,no,1.0,66,66,sí,deberán contar con al menos una o un docente de apoyo a la inclusión
+LoeiApoyoYConvivencia.lean,49,loei,15,sí,no,1.0,76,76,sí,cada profesional de los departamentos de consejería estudiantil atenderá un máximo de cuatrocientos cincuenta estudiante
+LoeiApoyoYConvivencia.lean,70,loei,23,sí,no,1.0,76,76,sí,con menos de cuatrocientos cincuenta estudiantes lo realizarán las instituciones educativas núcleo que son aquellas que
+LoeiApoyoYConvivencia.lean,81,loei,27,sí,no,1.0,81,81,sí,en ningún caso las autoridades del ramo dictarán resoluciones que limiten el derecho a la educación de persona alguna si
+LoeiApoyoYConvivencia.lean,86,loei,12,sí,no,1.0,96,96,sí,con algún tipo de vulnerabilidad y que lo soliciten a la institución
+LoeiApoyoYConvivencia.lean,104,loei,11,sí,no,1.0,59 61,59,sí,todos los bachilleratos habilitan el acceso al sistema de educación superior
+LoeiApoyoYConvivencia.lean,105,loei,10,sí,no,1.0,59 61,61,sí,habilitan para las diferentes carreras que ofrece la educación superior
+LoeiApoyoYConvivencia.lean,108,loei,11,sí,no,1.0,58,58,sí,será requisito indispensable para continuar con estudios artísticos de nivel superior
+LoeiApoyoYConvivencia.lean,129,loei,20,sí,no,1.0,86,86,sí,exclusivamente para atender las necesidades de mantenimiento de la infraestructura equipamiento tecnológico e investigac
+LoeiApoyoYConvivencia.lean,158,loei,15,sí,no,1.0,114,114,sí,que cause muerte daño o sufrimiento físico sexual emocional o psicológico al o los estudiantes
+LoeiApoyoYConvivencia.lean,163,loei,13,sí,no,1.0,115,115,sí,directa o indirecta repetitiva realizada fuera o dentro del establecimiento educativo por estudiantes
+LoeiApoyoYConvivencia.lean,164,loei,11,sí,no,1.0,115,115,sí,valiéndose para ello de una situación de superioridad o de indefensión
+LoeiApoyoYConvivencia.lean,170,loei,22,sí,no,1.0,116,116,sí,el maltrato cruel que exhibe una autoridad o un docente contra uno o varios estudiantes con el fin de maltratarlo o humi
+LoeiApoyoYConvivencia.lean,175,loei,7,sí,no,1.0,117,117,sí,sin que medie una relación de poder
+LoeiApoyoYConvivencia.lean,175,loei,15,sí,no,1.0,117,117,sí,que no sea considerada en los términos de la ley como violencia o acoso escolar
+LoeiApoyoYConvivencia.lean,197,loei,9,sí,no,1.0,135 139,135,sí,de acuerdo con un plan estratégico de cuatro años
+LoeiApoyoYConvivencia.lean,198,loei,6,sí,no,1.0,135 139,139,sí,por lo menos cada cuatro años
+LoeiApoyoYConvivencia.lean,203,loei,6,sí,no,1.0,144,144,sí,será gratuita hasta el tercer nivel
+LoeiApoyoYConvivencia.lean,224,loei,34,sí,no,1.0,146,146,sí,los administradores y docentes tendrán la obligación de hablar y escribir el idioma de la nacionalidad respectiva y a re
+LoeiConcursos.lean,39,loei,16,sí,no,1.0,166,166,sí,el o la docente debe acreditar el dominio de un idioma ancestral o dialecto según corresponda
+LoeiConcursos.lean,40,loei,21,sí,no,1.0,166,166,sí,título de tercer nivel de grado o de nivel técnico tecnológico en una rama de especialidad artística o reconocimiento de
+LoeiConcursos.lean,48,loei,6,sí,no,1.0,166,166,sí,ser ecuatoriano mayor de 18 años
+LoeiConcursos.lean,48,loei,9,sí,no,1.0,166,166,sí,poseer uno de los títulos señalados en esta ley
+LoeiConcursos.lean,49,loei,7,sí,no,1.0,166,166,sí,constar en el registro de candidatos aptos
+LoeiConcursos.lean,49,loei,10,sí,no,1.0,166,166,sí,participar y ganar los correspondientes concursos de méritos y oposición
+LoeiConcursos.lean,50,loei,11,sí,no,1.0,166,166,sí,superar las evaluaciones psicológicas acreditadas por el sistema nacional de salud
+LoeiConcursos.lean,82,loei,11,sí,no,1.0,167,167,sí,se prohíbe el ingreso o reingreso a la carrera educativa pública
+LoeiConcursos.lean,83,loei,6,sí,no,1.0,167,167,sí,sentencia condenatoria ejecutoriada en materia penal
+LoeiConcursos.lean,83,loei,14,sí,no,1.0,167,167,sí,haber sido cesado en sus funciones dentro de la carrera educativa pública por destitución
+LoeiConcursos.lean,84,loei,8,sí,no,1.0,167,167,sí,haberse jubilado por edad y años de servicio
+LoeiConcursos.lean,98,loei,9,sí,no,1.0,168,168,sí,no correspondan a los de ciencias de la educación
+LoeiConcursos.lean,99,loei,11,sí,no,1.0,168,168,sí,deberán aprobar programas de capacitación en pedagogía didáctica y profesionalización docente
+LoeiConcursos.lean,100,loei,7,sí,no,1.0,168,168,sí,caso contrario no podrán ascender de categoría
+LoeiConcursos.lean,114,loei,17,sí,no,1.0,173,173,sí,inmediatamente y de manera temporal mediante el otorgamiento de nombramientos provisionales o la contratación por servic
+LoeiConcursos.lean,115,loei,12,sí,no,1.0,173,173,sí,en los casos de que la vacante se produzca por ausencia definitiva
+LoeiConcursos.lean,116,loei,6,sí,no,1.0,173,173,sí,en base al banco de elegibles
+LoeiConcursos.lean,122,loei,13,sí,no,1.0,173,173,sí,los concursos deberán llevarse a término en un plazo máximo de sesenta días
+LoeiConcursos.lean,126,loei,24,sí,no,1.0,174,174,sí,solo podrán permanecer en el registro hasta 6 años y cuando sean llamadas se verificará que no estén incursos en ningún
+LoeiConcursos.lean,135,loei,19,sí,no,1.0,175,175,sí,el derecho de apelación caducará en el plazo de 30 días después de notificado los resultados a los aspirantes
+LoeiConcursos.lean,141,loei,10,sí,no,1.0,178,178,sí,en el plazo de 30 días posterior a este proceso
+LoeiConcursos.lean,152,loei,19,sí,no,1.0,178,178,sí,al candidato que obtenga la mejor calificación en la sumatoria de las pruebas méritos clase demostrativa y puntajes adic
+LoeiConcursos.lean,153,loei,16,sí,no,1.0,178,178,sí,no se posesione de conformidad con la ley se expedirá el nombramiento al siguiente mejor puntuado
+LoeiConcursos.lean,166,loei,15,sí,no,1.0,179,179,sí,dentro del término de cinco días contados a partir de la publicación de los resultados
+LoeiConcursos.lean,170,loei,11,sí,no,1.0,179,179,sí,será resuelta y notificada en un término de treinta días improrrogables
+LoeiConcursos.lean,174,loei,12,sí,no,1.0,180,180,sí,exclusivamente de las resoluciones de recalificación y declaratoria de vencedores del concurso
+LoeiConcursos.lean,175,loei,6,sí,no,1.0,180,180,sí,se interpondrán en el efecto devolutivo
+LoeiConcursos.lean,181,loei,21,sí,no,1.0,182,182,sí,durarán cinco años en funciones y podrán postular para un nuevo periodo en la misma institución educativa por una sola v
+LoeiConcursos.lean,200,loei,9,sí,no,1.0,182,182,sí,el director o rector por el subdirector o vicerrector
+LoeiConcursos.lean,200,loei,15,sí,no,1.0,182,182,sí,el subdirector o vicerrector por el primer vocal del consejo ejecutivo de la institución educativa
+LoeiConcursos.lean,201,loei,15,sí,no,1.0,182,182,sí,los vocales principales del consejo ejecutivo por los suplentes en el orden de su elección
+LoeiConcursos.lean,209,loei,9,sí,no,1.0,182,182,sí,el encargo tendrá una duración máxima de tres meses
+LoeiConcursos.lean,212,loei,24,sí,no,1.0,183,183,sí,convocado en los medios de comunicación pública a nivel nacional en un máximo de tres meses posteriores a la declaratori
+LoeiConcursos.lean,223,loei,16,sí,no,1.0,183,183,sí,la diferencia del valor entre su sueldo y el del cargo directivo que se le encargue
+LoeiConcursos.lean,247,loei,17,sí,no,1.0,184,184,sí,acreditar por lo menos diez años de docente en el sector público acumulados en cualquier modalidad contractual
+LoeiConcursos.lean,248,loei,6,sí,no,1.0,184,184,sí,los vicerrectores directores subdirectores inspectores subinspectores
+LoeiConcursos.lean,249,loei,10,sí,no,1.0,184,184,sí,por lo menos cinco años de docente con nombramiento definitivo
+LoeiConcursos.lean,273,loei,14,sí,no,1.0,184,184,sí,tener título profesional de tercer o cuarto nivel en el campo de la educación
+LoeiConcursos.lean,274,loei,11,sí,no,1.0,184,184,sí,aprobar las evaluaciones realizadas por la entidad pública de evaluación educativa
+LoeiConcursos.lean,275,loei,7,sí,no,1.0,184,175 184,sí,en el caso de instituciones interculturales bilingües
+LoeiConcursos.lean,285,loei,14,sí,no,1.0,184,184,sí,deberán ser al menos los exigidos para las autoridades de los establecimientos educativos públicos
+LoeiEscalafon.lean,15,loei,8,sí,no,1.0,187,187,sí,el escalafón docente se divide en diez categorías
+LoeiEscalafon.lean,28,loei,10,sí,no,1.0,187,187,sí,una remuneración equivalente a la escala de servidor público 1
+LoeiEscalafon.lean,30,loei,10,sí,no,1.0,187,187 190,sí,de la escala de remuneraciones mensuales unificadas del sector público
+LoeiEscalafon.lean,60,loei,8,sí,no,1.0,187,187,sí,que laboren mediante contratos ocasionales o nombramientos provisionales
+LoeiEscalafon.lean,61,loei,10,sí,no,1.0,187,187,sí,en otras áreas del conocimiento distintas a las de educación
+LoeiEscalafon.lean,62,loei,9,sí,no,1.0,187,187,sí,títulos de tercer nivel técnico o tecnológico en educación
+LoeiEscalafon.lean,62,loei,13,sí,no,1.0,187,187,sí,títulos de tercer nivel de grado en educación o cuarto nivel en educación
+LoeiEscalafon.lean,70,loei,36,sí,no,1.0,187,187,sí,es la categoría de ingreso a la carrera docente pública en los casos en que el título sea de licenciado en ciencias de l
+LoeiEscalafon.lean,83,loei,5,sí,no,1.0,187,187,sí,ingresen en la categoría g
+LoeiEscalafon.lean,95,loei,7,sí,no,1.0,187,187,sí,los docentes con título técnico o tecnológico
+LoeiEscalafon.lean,97,loei,6,sí,no,1.0,187,187,sí,treinta y dos años de experiencia
+LoeiEscalafon.lean,98,loei,16,sí,no,1.0,187,187,sí,los docentes con título de licenciado en ciencias de la educación y veinticuatro años de experiencia
+LoeiEscalafon.lean,139,loei,19,sí,no,1.0,187,187,sí,los cursos de formación requeridos o que hayan aprobado el programa de mentoría y el proceso de evaluación correspondien
+LoeiEscalafon.lean,146,loei,30,sí,no,1.0,187,187,sí,docentes con cuatro años de experiencia que ingresen en la categoría g de la carrera docente pública y aprueben los curs
+LoeiEscalafon.lean,161,loei,14,sí,no,1.0,187,187,sí,es requisito para ascender a la categoría d tener un título de cuarto nivel
+LoeiEscalafon.lean,162,loei,9,sí,no,1.0,187,187,sí,tener un título de maestría en el ámbito educativo
+LoeiEscalafon.lean,169,loei,21,sí,no,1.0,187,187,sí,los docentes que se encuentren en comisión de servicios no podrán participar del proceso de promoción hasta que finalice
+LoeiEscalafon.lean,199,loei,31,sí,no,1.0,187,187,sí,también categoría de ascenso para los docentes de categoría h con ocho años de experiencia en el magisterio que aprueben
+LoeiEscalafon.lean,221,loei,13,sí,no,1.0,227,227,sí,pasa de la escala en que se encuentra ubicado a la inmediata superior
+LoeiEscalafon.lean,222,loei,19,sí,no,1.0,227,227,sí,el proceso de cambio de categoría de forma acelerada que se tramita por una sola vez en la carrera
+LoeiEscalafon.lean,248,loei,17,sí,no,1.0,195 196 197 198 199,196,sí,acreditar título de tercer nivel y especialización en áreas relacionadas a gestión o administración educativa o afines
+LoeiEscalafon.lean,249,loei,11,sí,no,1.0,195 196 197 198 199,197,sí,título de tercer o cuarto nivel en áreas de la educación
+LoeiEscalafon.lean,254,loei,19,sí,no,1.0,198 199,198 199,sí,haber ejercido un cargo o función directiva en el sistema educativo o haber desempeñado la función de docente mentor
+LoeiEscalafon.lean,279,loei,8,sí,no,1.0,194 195 196,194,sí,únicamente mediante concurso público de méritos y oposición
+LoeiEscalafon.lean,280,loei,11,sí,no,1.0,194 195 196,195 196 197 198 199,sí,superar las evaluaciones tomadas por el instituto nacional de evaluación educativa
+LoeiEscalafon.lean,282,loei,9,sí,no,1.0,194 195 196,196 197 198 199,sí,acreditar su pertenencia en la categoría mínima del escalafón
+LoeiEscalafon.lean,283,loei,8,sí,no,1.0,194 195 196,195 196 197 198 199,sí,solvencia en el manejo de la lengua ancestral
+LoeiGobierno.lean,19,loei,24,sí,no,1.0,27,27,sí,incluirán una asignación para el sector educación de mínimo el 6 del producto interno bruto estimado para los años fisca
+LoeiGobierno.lean,25,loei,8,sí,no,1.0,27,27,sí,no podrá ser disminuida durante el ejercicio fiscal
+LoeiGobierno.lean,36,loei,26,sí,no,1.0,27,27,sí,no se ejecute en su totalidad los valores comprometidos y no devengados y los no comprometidos se adicionarán automática
+LoeiGobierno.lean,50,loei,15,sí,no,1.0,227,227,sí,el incremento anual equivalente al 0 5 del producto interno bruto para el sector educación
+LoeiGobierno.lean,51,loei,26,sí,no,1.0,227,227,sí,sobre la base del presupuesto inicial o del codificado el que sea mayor hasta alcanzar el mínimo equivalente al 6 del pi
+LoeiGobierno.lean,68,loei,33,sí,no,1.0,27,27,sí,el financiamiento de los niveles desconcentrados de gestión y nivel central de la autoridad educativa nacional no podrá
+LoeiGobierno.lean,79,loei,10,sí,no,1.0,29,29,sí,en las instituciones educativas al menos dos veces al año
+LoeiGobierno.lean,95,loei,5,sí,no,1.0,31 33,31,sí,cuatro representantes del sector docente
+LoeiGobierno.lean,95,loei,11,sí,no,1.0,31 33,31,sí,un delegado o delegada de los promotores de la educación municipal
+LoeiGobierno.lean,96,loei,9,sí,no,1.0,31 33,31 33,sí,cuatro representantes de las organizaciones nacionales de los estudiantes
+LoeiGobierno.lean,97,loei,9,sí,no,1.0,31 33,31 33,sí,cuatro representantes de las organizaciones nacionales de los estudiantes
+LoeiGobierno.lean,98,loei,11,sí,no,1.0,31 33,33,sí,cuatro representantes de las organizaciones nacionales de los padres de familia
+LoeiGobierno.lean,99,loei,16,sí,no,1.0,31 33,33,sí,un representante de los estudiantes de las universidades públicas y un representante de las universidades particulares
+LoeiGobierno.lean,110,loei,6,sí,no,1.0,31 36,31,sí,lo presidirá y tendrá voto dirimente
+LoeiGobierno.lean,111,loei,15,sí,no,1.0,31 36,36,sí,ejercer el voto dirimente en caso de empate en la votación de resoluciones del pleno
+LoeiGobierno.lean,123,loei,24,sí,no,1.0,30,30,sí,las recomendaciones de la instancia veedora no tendrán el carácter vinculante en las decisiones que legalmente le corres
+LoeiGobierno.lean,128,loei,11,sí,no,1.0,30,30,sí,se reunirá ordinaria y obligatoriamente al menos una vez cada semestre
+LoeiGobierno.lean,136,loei,8,sí,no,1.0,35,35,sí,serán elegidos para un periodo de cuatro años
+LoeiGobierno.lean,136,loei,12,sí,no,1.0,35,35,sí,no percibirán remuneración o dieta alguna por su participación en el mismo
+LoeiGobierno.lean,142,loei,21,sí,no,1.0,38,38,sí,está conformada por tres niveles de gestión uno de carácter central y dos de gestión desconcentrada que son zonal y dist
+LoeiGobierno.lean,150,loei,8,sí,no,1.0,40,40,sí,están conformadas por los niveles zonales y distritales
+LoeiGobierno.lean,156,loei,21,sí,no,1.0,40 42,40 42,sí,el coordinador o coordinadora de la zona donde exista mayoría de un pueblo o nacionalidad pertenecerá a ese pueblo o nac
+LoeiGobierno.lean,168,loei,20,sí,no,1.0,43,43,sí,en las ciudades con más de doscientos mil habitantes se podrá crear más de un distrito educativo intercultural y bilingü
+LoeiGobierno.lean,185,loei,18,sí,no,1.0,45 47,45,sí,corresponde al gobierno escolar realizar la veeduría ciudadana de la gestión administrativa y la rendición social de cue
+LoeiGobierno.lean,186,loei,12,sí,no,1.0,45 47,47,sí,no podrán manejar fondos ni intervenir en la administración de los establecimientos
+LoeiGobierno.lean,192,loei,17,sí,no,1.0,45 47,45,sí,la persona designada por voto universal de entre sus miembros para el período de un año lectivo
+LoeiGobierno.lean,193,loei,10,sí,no,1.0,45 47,47,sí,sus miembros no perciben remuneración o dieta por tal servicio
+LoeiGobierno.lean,212,loei,12,sí,no,1.0,137 142,137,sí,un delegado de la autoridad educativa nacional con voz y sin voto
+LoeiGobierno.lean,214,loei,14,sí,no,1.0,137 142,142,sí,en las sesiones de la junta directiva con derecho a voz pero sin voto
+LoeiGobierno.lean,236,loei,14,sí,no,1.0,138 141,138 141,sí,haber ejercido su profesión con probidad por un lapso no menor a diez años
+LoeiGobierno.lean,237,loei,7,sí,no,1.0,138 141,138 141,sí,un lapso no menor a diez años
+LoeiGobierno.lean,238,loei,5,sí,no,1.0,138 141,141,sí,ciencias sociales o ciencias exactas
+LoeiGobierno.lean,242,loei,13,sí,no,1.0,140,140,sí,durará cuatro años en el cargo podrá ser nombrado por un periodo adicional
+LoeiGobierno.lean,251,loei,22,sí,no,1.0,140,140,sí,en caso de incumplir con sus funciones podrá ser removido del cargo por mayoría simple de los miembros de la junta direc
+LoeiGobierno.lean,261,loei,27,sí,no,1.0,153,153,sí,durarán en sus funciones dos años con opción a una reelección por un período del mismo tiempo después de lo cual no podr
+LoeiGobierno.lean,270,loei,18,sí,no,1.0,154,154,sí,extraordinariamente a petición de la mayoría absoluta de sus integrantes o cuando lo convoque la autoridad educativa nac
+LoeiInstituciones.lean,27,loei,34,sí,no,1.0,88,88,sí,garantizarán la gratuidad de por lo menos el cinco por ciento 5 del total de los estudiantes matriculados quienes serán
+LoeiInstituciones.lean,34,loei,6,sí,no,1.0,88,88,sí,concederán becas y descuentos a estudiantes
+LoeiInstituciones.lean,34,loei,24,sí,no,1.0,88,88,sí,en una proporción de por lo menos el cinco por ciento 5 del monto total que perciben anualmente por concepto de matrícul
+LoeiInstituciones.lean,55,loei,13,sí,no,1.0,95,95,sí,proporcionar un mínimo de becas en los términos establecidos en la normativa vigente
+LoeiInstituciones.lean,67,loei,20,sí,no,1.0,91,91,sí,en el caso de no existir una institución educativa fiscomisional de fuerzas armadas o policía nacional en un determinado
+LoeiInstituciones.lean,69,loei,15,sí,no,1.0,91,91,sí,para las hijas e hijos del personal activo militar en situación de pase o trasbordo
+LoeiInstituciones.lean,76,loei,19,sí,no,1.0,92,92,sí,todo cobro de rubros no autorizados por la autoridad educativa nacional deberá ser reembolsado a quien lo haya efectuado
+LoeiInstituciones.lean,87,loei,27,sí,no,1.0,92,92,sí,no podrán ser promotores de otros establecimientos educativos particulares en el plazo de cinco años concluido este plaz
+LoeiInstituciones.lean,89,loei,25,sí,no,1.0,92,92,sí,no se concederá un nuevo permiso de funcionamiento cuando la sanción de revocatoria tenga origen en casos de violencia s
+LoeiInstituciones.lean,111,loei,8,sí,no,1.0,93,93 107,sí,podrán ofertar asignaturas adicionales a las que constan
+LoeiInstituciones.lean,112,loei,10,sí,no,1.0,93,93,sí,sus estudiantes no podrán recibir ninguna asignatura de formación militar
+LoeiInstituciones.lean,129,loei,11,sí,no,1.0,94,94,sí,en caso de que la mora supere los tres meses acumulados
+LoeiInstituciones.lean,130,loei,20,sí,no,1.0,94,94,sí,a fin de que verificado el no pago se proceda a la reubicación del estudiante en una institución educativa pública
+LoeiInstituciones.lean,135,loei,22,sí,no,1.0,94,94,sí,en ningún caso el establecimiento educativo privará del acceso al estudiante hasta que el distrito educativo haga la asi
+LoeiInstituciones.lean,163,loei,15,sí,no,1.0,98,95 98,sí,garantizar la utilización de medidas de acción afirmativa en favor de los titulares de derechos
+LoeiInstituciones.lean,164,loei,10,sí,no,1.0,98,98,sí,propuesta pedagógica a la que se adscribe la institución educativa
+LoeiInstituciones.lean,165,loei,23,sí,no,1.0,98,98,sí,certificación otorgada por el nivel zonal de que las edificaciones de la institución en trámite de creación cumplen con
+LoeiInstituciones.lean,167,loei,18,sí,no,1.0,98,98 99,sí,plan de reducción de riesgos en el cual consten las acciones para enfrentar situaciones de emergencia o desastre
+LoeiInstituciones.lean,183,loei,6,sí,no,1.0,99,99,sí,tener registrado el plan educativo institucional
+LoeiInstituciones.lean,183,loei,13,sí,no,1.0,99,99,sí,acreditar el cumplimiento de los indicadores de calidad establecidos en la normativa aplicable
+LoeiInstituciones.lean,185,loei,24,sí,no,1.0,99,99,sí,los promotores de instituciones educativas particulares deben presentar una declaración juramentada de que no se hallan
+LoeiInstituciones.lean,198,loei,10,sí,no,1.0,100,100,sí,los fondos aportados no podrán ser deducidos de obligaciones tributarias
+LoeiInstituciones.lean,202,loei,46,sí,no,1.0,101,101,sí,de los centros permanentes de trabajo ubicados a más de dos kilómetros de distancia de los centros poblados siempre que
+LoeiInstituciones.lean,235,loei,17,sí,no,1.0,106,106,sí,deberán contar con un sistema de cupos que prevea prioritariamente el acceso de niños niñas y adolescentes
+LoeiJornadaYJubilacion.lean,24,loei,11,sí,no,1.0,192,192,sí,las cuales podrán realizarse dentro o fuera de la institución educativa
+LoeiJornadaYJubilacion.lean,27,loei,15,sí,no,1.0,192,192,sí,la jornada ordinaria semanal de trabajo será de cuarenta horas reloj de lunes a viernes
+LoeiJornadaYJubilacion.lean,37,loei,26,sí,no,1.0,192,192,sí,25 periodos pedagógicos semanales de clase el tiempo restante en atención a padres de familia planificaciones registro d
+LoeiJornadaYJubilacion.lean,50,loei,21,sí,no,1.0,192,192,sí,no podrá ser superior a las ocho horas diarias caso contrario el empleador deberá pagar las horas extraordinarias o supl
+LoeiJornadaYJubilacion.lean,63,loei,24,sí,no,1.0,193,193,sí,en todos los casos se deberá garantizar el derecho a la desconexión así como al equipamiento tecnológico y acceso a inte
+LoeiJornadaYJubilacion.lean,73,loei,6,sí,no,1.0,191,191,sí,aquellos que hayan obtenido altas calificaciones
+LoeiJornadaYJubilacion.lean,74,loei,6,sí,no,1.0,191,191,sí,aquellos cuyas instituciones tengan altas calificaciones
+LoeiJornadaYJubilacion.lean,79,loei,14,sí,no,1.0,201,201,sí,que al 13 de abril de cada año hayan cumplido 25 años de servicio
+LoeiJornadaYJubilacion.lean,84,loei,5,sí,no,1.0,202,202,sí,deben someterse a las evaluaciones
+LoeiJornadaYJubilacion.lean,84,loei,34,sí,no,1.0,202,202,sí,no se requerirá de evaluación para el caso de docentes que impartan materias tales como religión catecismo y las relacio
+LoeiJornadaYJubilacion.lean,96,loei,19,sí,no,1.0,203,203,sí,deberán sin excepción alguna percibir una remuneración no menor al salario básico unificado establecido en el código del
+LoeiJornadaYJubilacion.lean,109,loei,22,sí,no,1.0,227,227,sí,la aportación patronal será de nueve punto quince por ciento y la personal será de once punto treinta y cinco por ciento
+LoeiJornadaYJubilacion.lean,111,loei,10,sí,no,1.0,227,227,sí,sobre el cien por ciento de la remuneración mensual unificada
+LoeiJornadaYJubilacion.lean,126,loei,42,sí,no,1.0,227,227,sí,tendrán derecho a recibir por una sola vez cinco salarios básicos unificados del trabajador privado por cada año de serv
+LoeiJornadaYJubilacion.lean,165,loei,16,sí,no,1.0,227,227,sí,un nombramiento provisional por seis años período en el cual deberán obtener un título profesional docente
+LoeiJornadaYJubilacion.lean,167,loei,7,sí,no,1.0,227,227,sí,un nombramiento provisional por cinco 05 años
+LoeiJornadaYJubilacion.lean,170,loei,18,sí,no,1.0,227,227,sí,se revocará el nombramiento provisional a los bachilleres que no obtengan su título profesional docente en este periodo
+LoeiJornadaYJubilacion.lean,180,loei,11,sí,no,1.0,227,227,sí,por más de cuatro años se les otorgará el nombramiento respectivo
+LoeiJornadaYJubilacion.lean,180,loei,6,sí,no,1.0,227,227,sí,previo concurso de oposición y méritos
+LoeiNiveles.lean,23,loei,16,sí,no,1.0,52,52,sí,tiene tres niveles nivel de educación inicial nivel de educación básico y nivel de educación bachillerato
+LoeiNiveles.lean,37,loei,32,sí,no,1.0,6,6,sí,se establece la obligatoriedad de la educación desde el nivel de educación inicial hasta el nivel de bachillerato o su e
+LoeiNiveles.lean,57,loei,26,sí,no,1.0,6 83 84,6,sí,se garantiza la gratuidad de la educación pública a través de la eliminación de cualquier cobro de valores por conceptos
+LoeiNiveles.lean,59,loei,20,sí,no,1.0,6 83 84,83,sí,son fiscales municipales o comunitarias la educación impartida por estas instituciones es laica y gratuita sin costo par
+LoeiNiveles.lean,61,loei,13,sí,no,1.0,6 83 84,84,sí,que cuenten con financiamiento total del estado deberán garantizar el principio de gratuidad
+LoeiNiveles.lean,62,loei,11,sí,no,1.0,6 83 84,84,sí,que reciban financiamiento parcial del estado contarán con el cobro de
+LoeiNiveles.lean,89,loei,12,sí,no,1.0,56,56,sí,la educación general básica está compuesta por diez años de atención obligatoria
+LoeiNiveles.lean,92,loei,16,sí,no,1.0,57,57,sí,el bachillerato general comprende tres años de educación obligatoria a continuación de la educación general básica
+LoeiNiveles.lean,96,loei,13,sí,no,1.0,53 54 56 57,53,sí,está dirigida a personas desde el nacimiento hasta los tres años de edad
+LoeiNiveles.lean,97,loei,14,sí,no,1.0,53 54 56 57,54,sí,los niños y niñas desde los tres años hasta los cinco años de edad
+LoeiNiveles.lean,148,loei,22,sí,no,1.0,54,54,sí,la educación de los niños y niñas desde su nacimiento hasta los tres años de edad es responsabilidad principal de la fam
+LoeiNiveles.lean,149,loei,13,sí,no,1.0,54,54,sí,los niños y niñas entre tres a cinco años es obligación del estado
+LoeiNiveles.lean,169,loei,20,sí,no,1.0,60,60,sí,es de carácter optativo dura un año y el único requisito de ingreso es haber obtenido el título de bachiller
+LoeiNiveles.lean,188,loei,14,sí,no,1.0,62,62,sí,durante el año lectivo cuya duración es de doscientos días laborables de régimen escolar
+LoeiNiveles.lean,195,loei,14,sí,no,1.0,62,62,sí,tendrán que cumplir con los mismos estándares y exigencia académica de la educación presencial
+LoeiNiveles.lean,204,loei,16,sí,no,1.0,69,69,sí,una oferta alternativa al bachillerato para estudiantes que tengan aprobado el séptimo año de educación básica
+LoeiNiveles.lean,213,loei,43,sí,no,1.0,70,70,sí,las personas mayores de quince años que no han culminado la educación general básica y las mayores de dieciocho años que
+LoeiNiveles.lean,252,loei,8,sí,no,1.0,13 14 228,13,sí,que incluye la incorporación de la materia obligatoria
+LoeiNiveles.lean,253,loei,12,sí,no,1.0,13 14 228,13,sí,en la malla curricular escolar en unidades educativas públicas privadas y fiscomisionales
+LoeiNiveles.lean,255,loei,13,sí,no,1.0,13 14 228,14,sí,recibir educación práctica en materia de emprendimiento e innovación que incluya educación financiera
+LoeiNiveles.lean,256,loei,17,sí,no,1.0,13 14 228,14,sí,recibir educación en seguridad digital y buenas prácticas en el uso de las tecnologías de la información
+LoeiNiveles.lean,258,loei,22,sí,no,1.0,13 14 228,228,sí,se incorporará de manera obligatoria y transversal en las diferentes áreas del conocimiento y en el perfil de salida del
+LoeiProteccion.lean,19,loei,15,sí,no,1.0,112,112,sí,un acto de vulneración de derechos contra estudiantes u otra persona de la comunidad educativa
+LoeiProteccion.lean,20,loei,14,sí,no,1.0,112,112,sí,denunciarlo a las autoridades competentes en el plazo máximo de cuarenta y ocho horas
+LoeiProteccion.lean,24,loei,32,sí,no,1.0,18,18,sí,que impliquen cualquier forma de violencia en especial de naturaleza sexual en un plazo máximo de cuarenta y ocho horas
+LoeiProteccion.lean,58,loei,17,sí,no,1.0,109 112,112,sí,indicios o factores de riesgo relacionados con el reclutamiento uso o utilización de niñas niños y adolescentes
+LoeiProteccion.lean,60,loei,21,sí,no,1.0,109 112,112,sí,activarán de manera inmediata los protocolos y rutas de protección correspondientes y pondrán los hechos en conocimiento
+LoeiProteccion.lean,61,loei,7,sí,no,1.0,109 112,109,sí,el acompañamiento psicosocial y la continuidad educativa
+LoeiProteccion.lean,85,loei,6,sí,no,1.0,21,21,sí,denunciará ante la autoridad judicial respectiva
+LoeiProteccion.lean,85,loei,40,sí,no,1.0,21,21,sí,en caso de amenaza o afectación a la integridad sexual de los y las estudiantes la junta distrital de resolución de conf
+LoeiProteccion.lean,99,loei,13,sí,no,1.0,95,95,sí,dictando la suspensión inmediata de funciones o actividades de el o los implicados
+LoeiProteccion.lean,100,loei,7,sí,no,1.0,95,95,sí,contra su integridad física psicológica o sexual
+LoeiProteccion.lean,115,loei,14,sí,no,1.0,119,119,sí,supervisará quimestralmente los planes y programas que se estén instaurando en las instituciones educativas
+LoeiProteccion.lean,119,loei,26,sí,no,1.0,121,121,sí,en caso de solicitud de reingreso al sistema nacional de educación la autoridad educativa nacional procederá de manera o
+LoeiProteccion.lean,136,loei,18,sí,no,1.0,125,125,sí,son aplicables a aquellos casos que no constituyan delitos hechos de violencia escolar acoso escolar y hostigamiento aca
+LoeiProteccion.lean,154,loei,7,sí,no,1.0,127,127,sí,se conformará por tres abogados o abogadas
+LoeiProteccion.lean,154,loei,16,sí,no,1.0,127,127,sí,nombrados mediante concurso público de méritos y oposición y durarán en el cargo por seis años
+LoeiProteccion.lean,165,loei,33,sí,no,1.0,127,127,sí,se concederá únicamente en el efecto devolutivo por excepción podrá solicitarse el efecto suspensivo cuando se justifiqu
+LoeiProteccion.lean,191,loei,14,sí,no,1.0,128,128,sí,los sumarios administrativos que se hayan dispuesto sobre las faltas graves o muy graves
+LoeiProteccion.lean,192,loei,13,sí,no,1.0,128,128,sí,las apelaciones a las sanciones leves que presentaren los estudiantes docentes y directivos
+LoeiProteccion.lean,200,loei,31,sí,no,1.0,131,131,sí,estará integrado por el rector o su delegado el inspector general el presidente de padres de familia el representante es
+LoeiSanciones.lean,19,loei,9,sí,no,1.0,205,205,sí,la existencia de irregularidades e incumplimientos de la normativa
+LoeiSanciones.lean,20,loei,10,sí,no,1.0,205,205,sí,atenten a los derechos y garantías de la comunidad educativa
+LoeiSanciones.lean,21,loei,15,sí,no,1.0,205,205,sí,por situaciones de violencia que no hayan sido resueltas bajo sus mecanismos y procedimientos internos
+LoeiSanciones.lean,45,loei,10,sí,no,1.0,207 208 209,207,sí,retener bajo cualquier consideración los documentos académicos de los estudiantes
+LoeiSanciones.lean,47,loei,7,sí,no,1.0,207 208 209,208,sí,a actos públicos de proselitismo político partidista
+LoeiSanciones.lean,48,loei,10,sí,no,1.0,207 208 209,208,sí,negar matricula o separar de la institución educativa a estudiantes
+LoeiSanciones.lean,49,loei,7,sí,no,1.0,207 208 209,208,sí,que re victimicen a la persona agredida
+LoeiSanciones.lean,50,loei,17,sí,no,1.0,207 208 209,209,sí,retener destruir o desaparecer deliberadamente documentos oficiales de la institución educativa o documentos académicos
+LoeiSanciones.lean,51,loei,15,sí,no,1.0,207 208 209,209,sí,cobrar valores por servicios educativos sin contar con la autorización de la autoridad educativa nacional
+LoeiSanciones.lean,52,loei,10,sí,no,1.0,207 208 209,209,sí,incumplir con la obligación de denunciar a las autoridades jurisdiccionales
+LoeiSanciones.lean,53,loei,5,sí,no,1.0,207 208 209,209 211,sí,cometer fraude o deshonestidad académica
+LoeiSanciones.lean,54,loei,6,sí,no,1.0,207 208 209,209,sí,a personas que hubieren sido sancionadas
+LoeiSanciones.lean,73,loei,9,sí,no,1.0,210,210,sí,multa equivalente al diez por ciento de su remuneración
+LoeiSanciones.lean,73,loei,15,sí,no,1.0,210,210,sí,en caso de reincidencia el infractor será sancionado con suspensión sin sueldo por treinta días
+LoeiSanciones.lean,75,loei,11,sí,no,1.0,210,210,sí,suspensión sin sueldo de entre treinta y un y sesenta días
+LoeiSanciones.lean,127,loei,11,sí,no,1.0,210 220,210,sí,estará a cargo del rector o director de la institución educativa
+LoeiSanciones.lean,128,loei,9,sí,no,1.0,210 220,210 213,sí,a cargo del director distrital de la jurisdicción correspondiente
+LoeiSanciones.lean,129,loei,11,sí,no,1.0,210 220,210,sí,a cargo de la autoridad nominadora de la autoridad educativa nacional
+LoeiSanciones.lean,130,loei,5,sí,no,1.0,210 220,220,sí,que hayan cometido faltas leves
+LoeiSanciones.lean,150,loei,10,sí,no,1.0,211 212,212,sí,la falta contenida en la letra b del art 211
+LoeiSanciones.lean,151,loei,12,sí,no,1.0,211 212,212,sí,las faltas contenidas en las letras e y f del art 211
+LoeiSanciones.lean,151,loei,13,sí,no,1.0,211 212,212,sí,las faltas contenidas en las letras a c y g del art 211
+LoeiSanciones.lean,159,loei,9,sí,no,1.0,15 211 212 223,211,sí,deteriorar o destruir en forma voluntaria las instalaciones institucionales
+LoeiSanciones.lean,161,loei,13,sí,no,1.0,15 211 212 223,223,sí,en ningún caso se impondrá sanción que no esté prevista en la ley
+LoeiSanciones.lean,166,loei,7,sí,no,1.0,212,212,sí,la reincidencia en casos de amonestación escrita
+LoeiSanciones.lean,166,loei,7,sí,no,1.0,212,212,sí,la reincidencia en casos de suspensión temporal
+LoeiSanciones.lean,183,loei,7,sí,no,1.0,212,212,sí,se le reubicará en otra institución educativa
+LoeiSanciones.lean,184,loei,13,sí,no,1.0,212,212,sí,que la o el estudiante continúe con su proceso escolar desde el hogar
+LoeiSanciones.lean,193,loei,9,sí,no,1.0,213,213,sí,una multa entre once a veinte remuneraciones básicas unificadas
+LoeiSanciones.lean,194,loei,9,sí,no,1.0,213,213,sí,una multa entre veintiuno a cincuenta remuneraciones básicas unificadas
+LoeiSanciones.lean,202,loei,11,sí,no,1.0,213,213,sí,una multa de uno 1 hasta cincuenta 50 remuneraciones básicas unificadas
+LoeiSanciones.lean,221,loei,18,sí,no,1.0,213,213,sí,en caso de reincidencia de faltas muy graves se procederá con la revocatoria de la autorización de funcionamiento
+LoeiSanciones.lean,222,loei,11,sí,no,1.0,213,213,sí,se considerará el cometimiento de faltas dentro del mismo año lectivo
+LoeiSanciones.lean,232,loei,10,sí,no,1.0,214 224,214,sí,podrá ejercer en cualquier tiempo la potestad disciplinaria y sancionadora
+LoeiSanciones.lean,233,loei,9,sí,no,1.0,214 224,214,sí,en todos los casos de violencia o abuso sexual
+LoeiSanciones.lean,233,loei,15,sí,no,1.0,214 224,224,sí,se tendrán en cuenta los términos señalados en la ley que regula el servicio público
+LoeiSanciones.lean,244,loei,22,sí,no,1.0,216 636,216,sí,no se someterá a los plazos previstos para la prescripción liberatoria del visto bueno por lo que podrá tramitarlo en cu
+LoeiSanciones.lean,264,loei,15,sí,no,1.0,216,216,sí,obligación de inmediato cumplimiento en estos casos la separación de los presuntos agresor y agredido
+LoeiSanciones.lean,265,loei,6,sí,no,1.0,216,216,sí,la desvinculación inmediata del establecimiento educativo
+LoeiSanciones.lean,274,loei,11,sí,no,1.0,223,223,sí,se garantizará la debida separación entre la función sustanciadora y sancionadora
+LoeiSanciones.lean,291,loei,6,sí,no,1.0,225,225,sí,deberá ser reincorporada de manera inmediata
+LoeiSanciones.lean,292,loei,7,sí,no,1.0,225,225,sí,destituidos en caso de demostrarse su responsabilidad
+LoeiTraslados.lean,27,loei,37,sí,no,1.0,17,17,sí,dos horas de permiso diario remunerado cuando a su cargo responsabilidad y cuidado tenga un familiar hasta el cuarto gra
+LoeiTraslados.lean,47,loei,10,sí,no,1.0,17,17,sí,treinta días de vacaciones anuales ininterrumpidos según el régimen correspondiente
+LoeiTraslados.lean,62,loei,16,sí,no,1.0,17,17,sí,los permisos por salud o calamidad doméstica debidamente justificados y feriados no serán imputables a vacaciones
+LoeiTraslados.lean,70,loei,12,sí,no,1.0,17,17,sí,podrá pasar a desempeñar otro cargo sin que sea disminuida su remuneración
+LoeiTraslados.lean,76,loei,16,sí,no,1.0,17,17,sí,el distrito educativo suscribirá un contrato de servicios ocasionales por el tiempo que dure el reemplazo
+LoeiTraslados.lean,95,loei,9,sí,no,1.0,170,170,sí,previo análisis y justificación técnica del área de planificación
+LoeiTraslados.lean,96,loei,8,sí,no,1.0,170,170,sí,siempre que aquello no implique cambio de residencia
+LoeiTraslados.lean,97,loei,29,sí,no,1.0,170,170,sí,por una sola vez y dentro de una misma zona por un máximo de dos años y dentro de los cinco primeros años de permanencia
+LoeiTraslados.lean,130,loei,17,sí,no,1.0,171,171,sí,se gestionará a petición de parte y no por necesidad institucional el cuál será de manera permanente
+LoeiTraslados.lean,131,loei,8,sí,no,1.0,171,171,sí,a petición de parte o por necesidad institucional
+LoeiTraslados.lean,144,loei,18,sí,no,1.0,171,171,sí,únicamente cuando un puesto quede vacante y éste sea de igual clase categoría pero siempre de igual remuneración
+LoeiTraslados.lean,145,loei,14,sí,no,1.0,171,171,sí,será dentro de la misma unidad educativa y no implicará un cambio de domicilio
+LoeiTraslados.lean,160,loei,12,sí,no,1.0,171,171,sí,se contará con la autorización de la persona que ocupa la partida
+LoeiTraslados.lean,163,loei,5,sí,no,1.0,171,171,sí,bajo las mismas condiciones laborales
+LoeiTraslados.lean,163,loei,11,sí,no,1.0,171,171,sí,por un periodo máximo de diez meses en un año calendario
+LoeiTraslados.lean,186,loei,26,sí,no,1.0,171,171,sí,propia o de un familiar hasta el segundo grado de consanguinidad o primero de afinidad que dependa económicamente de él
+LoeiTraslados.lean,188,loei,10,sí,no,1.0,171,171,sí,amenaza a su integridad física o acoso laboral debidamente comprobada
+LoeiTraslados.lean,189,loei,8,sí,no,1.0,171,171,sí,a su cargo hijos menores de doce años
+LoeiTraslados.lean,190,loei,13,sí,no,1.0,171,171,sí,de un familiar dentro del cuarto grado de consanguinidad y segundo de afinidad
+LoeiTraslados.lean,190,loei,6,sí,no,1.0,171,171,sí,laborado en áreas o zonas rurales
+LoeiTraslados.lean,218,loei,15,sí,no,1.0,227,227,sí,sin posibilidad de que pueda solicitar su traslado o traspaso administrativo a otro establecimiento educativo
+LoeiTraslados.lean,228,loei,10,sí,no,1.0,172,172,sí,siempre que sean puestos de los mismos niveles y categoría
+LoeiTraslados.lean,251,loei,12,sí,no,1.0,177,177,sí,tengan su domicilio y residan en el lugar donde exista la vacante
+LoeiTraslados.lean,252,loei,18,sí,no,1.0,177,177,sí,los docentes fiscales que hayan laborado por más de dos años en zonas rurales y soliciten su traslado
+LoeiTraslados.lean,253,loei,6,sí,no,1.0,177,177,sí,las docentes mujeres jefas de familia
+LoeiTraslados.lean,263,loei,20,sí,no,1.0,169,169,sí,que tengan discapacidad debidamente acreditada y de aquellos que tengan una antigüedad superior a dos años en la carrera

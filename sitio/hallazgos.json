@@ -253,5 +253,93 @@
       "La Ley de Protección de Datos hace públicos el nombre, el cargo, el contacto, la declaración patrimonial y la remuneración de los servidores públicos. Ninguno de esos datos es sensible. La huella de voz que sirve para identificarlos es un dato biométrico y sigue protegida."
     ],
     "teorema": "publico_no_es_sensible"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "lofl",
+    "articulos": "Art. 142",
+    "titulo": "Una ley puede pasar con 39 votos a favor de 151",
+    "citas": [],
+    "texto": [
+      "En la Asamblea, el voto en blanco se suma a la votación mayoritaria. Con 39 votos a favor, 38 en contra y 38 en blanco, la ley se aprueba. Si esas 38 personas se abstienen, no se aprueba."
+    ],
+    "teorema": "los_blancos_hacen_mayoria"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "lopc",
+    "articulos": "Art. 26",
+    "titulo": "Un votante más, 249 firmas menos",
+    "citas": [],
+    "texto": [
+      "Para revocar a una autoridad local, el porcentaje de firmas baja según el tamaño del padrón. El cambio es brusco: con 5.000 electores hacen falta 1.250 firmas y con 5.001 bastan 1.001."
+    ],
+    "teorema": "un_elector_mas_menos_firmas"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "inquilinato",
+    "articulos": "Art. 27.7",
+    "titulo": "Si el arrendador no avisa en diez días, devuelve toda la garantía",
+    "citas": [],
+    "texto": [
+      "Desde diciembre de 2026, el arrendador debe comunicar qué descuenta de la garantía dentro de los diez días de recibir el inmueble. Si no lo hace, la devuelve entera, aunque haya daños."
+    ],
+    "teorema": "sin_comunicacion_devuelve_todo"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "cona",
+    "articulos": "Innumerados 14 y 16 (alimentos)",
+    "titulo": "Un año tiene catorce pensiones de alimentos",
+    "citas": [],
+    "texto": [
+      "Además de las doce mensuales, se pagan dos pensiones adicionales al año. El total es el mismo en la Sierra y en la Costa; cambia el mes en que se paga una de ellas."
+    ],
+    "teorema": "catorce_pensiones_al_anio"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "locge",
+    "articulos": "Arts. 71 y 82",
+    "titulo": "Los papeles se pueden botar antes de que termine el control",
+    "citas": [],
+    "texto": [
+      "La Contraloría tiene hasta siete años para examinar una operación. Una entidad privada que recibió dinero público debe guardar su contabilidad solo cinco. En los dos últimos años, la Contraloría puede pedir cuentas de documentos que esa entidad ya no debe conservar."
+    ],
+    "teorema": "los_registros_vencen_antes"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "coa",
+    "articulos": "Art. 207",
+    "titulo": "El silencio puede aceptar un pedido antes de que venza el plazo para negarlo",
+    "citas": [],
+    "texto": [
+      "Si la administración no contesta en treinta días hábiles, el pedido se entiende aceptado. Con un período de prueba, el plazo para resolver puede vencer después. Sin contar feriados, un pedido del 1 de septiembre de 2026 queda aceptado el 13 de octubre, y el plazo para resolver llega al 14 de noviembre."
+    ],
+    "teorema": "silencio_antes_del_plazo_para_resolver"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "loes",
+    "articulos": "Arts. 112 y 169",
+    "titulo": "El silencio autoriza una carrera, pero no una universidad",
+    "citas": [],
+    "texto": [
+      "Si el Consejo de Educación Superior no responde a tiempo, la carrera queda autorizada. Para crear una universidad, el mismo silencio no vale como informe favorable."
+    ],
+    "teorema": "silencio_carrera_y_universidad"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "loei",
+    "articulos": "Art. 187",
+    "titulo": "Un docente con título técnico no puede subir a la categoría C",
+    "citas": [],
+    "texto": [
+      "El escalafón le da una ruta para las categorías F, E, D, B y A, pero no para la C, que está en medio. En las demás, su ruta pide ocho años más que la del licenciado."
+    ],
+    "teorema": "tecnico_no_llega_a_C"
   }
 ]
