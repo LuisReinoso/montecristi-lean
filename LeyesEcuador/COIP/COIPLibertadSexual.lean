@@ -143,6 +143,28 @@ def desaparicionInvoluntaria (agravada muerte : Bool) : Rango :=
 theorem desaparicion_involuntaria_con_muerte (a : Bool) :
     desaparicionInvoluntaria a true = desaparicionForzada := by cases a <;> rfl
 
+/-- Dos leyes de noviembre de 2026 agregaron cada una un Art. 163.2 distinto, y los dos rigen.
+
+Art. 163.2 (R.O.-6S. 405): obligar a otra persona a casarse o a una unión de hecho "será sancionada con
+pena privativa de libertad de tres a cinco años."
+
+Art. 163.2 (R.O.-6S. 405): "La pena privativa de libertad será de cinco a siete años cuando concurra
+cualquiera de las siguientes circunstancias agravantes", entre ellas que la víctima sea menor de
+dieciocho años. -/
+def matrimonioForzoso (agravado : Bool) : Rango :=
+  if agravado then rangoAnios 5 7 else rangoAnios 3 5
+
+/-- Art. 163.2 (R.O.-8S. 407): el desplazamiento interno forzado por violencia criminal "será sancionada
+con pena privativa de libertad de siete a diez años." La misma pena lleva impedir el retorno. -/
+def desplazamientoForzado : Rango := rangoAnios 7 10
+
+/-- Art. 163.3: el confinamiento forzado por violencia criminal "será sancionada con pena privativa de
+libertad de cinco a siete años". -/
+def confinamientoForzado : Rango := rangoAnios 5 7
+
+/-- Expulsar a una comunidad pesa más que encerrarla en su territorio. -/
+theorem desplazar_mas_que_confinar : confinamientoForzado.max = desplazamientoForzado.min := rfl
+
 /-! ## Sección Cuarta: delitos contra la integridad sexual y reproductiva -/
 
 /-- Art. 164: la inseminación no consentida "será sancionada con pena privativa de libertad de
@@ -273,7 +295,8 @@ def libertadSexual : List Rango :=
   [violenciaPsicologica false, violenciaPsicologica true, privacionIlegalLibertad false,
     privacionIlegalLibertad true, secuestro, secuestroExtorsivo false false,
     secuestroExtorsivo false true, simulacionSecuestro, desaparicionInvoluntaria false false,
-    desaparicionInvoluntaria true false, inseminacionNoConsentida false,
+    desaparicionInvoluntaria true false, matrimonioForzoso false,
+    matrimonioForzoso true, desplazamientoForzado, confinamientoForzado, inseminacionNoConsentida false,
     inseminacionNoConsentida true, privacionReproduccion false, privacionReproduccion true,
     acosoSexual true false false, estupro, distribucionPornografiaMenores, corrupcionMenores false,
     corrupcionMenores true, abusoSexual 20 false false, abusoSexual 10 false false,

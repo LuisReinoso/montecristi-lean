@@ -144,4 +144,24 @@ hasta 365. -/
 example : pisoCooperacionEficaz (rangoAnios 10 13) false = 730 ∧
     pisoCooperacionEficaz (rangoAnios 10 13) true = 365 := by decide
 
+/-- Art. 493.1: en delitos de delincuencia organizada el cooperador "podrá acceder a una pena no menor al
+siete por ciento del mínimo de la pena fijada para la infracción, sin que la pena resultante pueda ser
+inferior a un año de privación de libertad".
+
+Art. 493.1: "La reducción de la pena privativa de libertad no se aplicará a las penas impuestas por
+delitos contra la vida o contra la integridad sexual y reproductiva de niñas, niños o adolescentes". En
+esos casos no hay piso reducido (`none`). -/
+def pisoCooperacionReforzada (r : Rango) (contraLaVidaOSexualDeMenores : Bool) : Option Nat :=
+  if contraLaVidaOSexualDeMenores then none else some (max (porcentaje 7 r.min) (anios 1))
+
+/-- Constituir un grupo (mínimo de veintidós años) puede bajar hasta 562 días. Colaborar desde fuera
+(mínimo de diez) topa con el año. -/
+example : pisoCooperacionReforzada (rangoAnios 22 26) false = some 562 ∧
+    pisoCooperacionReforzada (rangoAnios 10 13) false = some (anios 1) := by decide
+
+/-- El año de piso puede dejar la cooperación reforzada por encima de la común: con un mínimo de cinco
+años, el diez por ciento son 182 días. -/
+example : pisoCooperacionEficaz (rangoAnios 5 7) true = 182 ∧
+    pisoCooperacionReforzada (rangoAnios 5 7) false = some 365 := by decide
+
 end LeyesEcuador.COIP

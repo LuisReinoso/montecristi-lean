@@ -266,9 +266,27 @@ theorem multa_mineria_organizada_como_tabla :
 pena privativa de libertad de tres a cinco años." -/
 def financiamientoMineria : Rango := rangoAnios 3 5
 
-/-- Art. 262: la paralización del servicio de combustibles "será sancionada con pena privativa de
-libertad de seis meses a un año." -/
-def paralizacionCombustibles : Rango := ⟨meses 6, anios 1⟩
+/-- Las tres formas de paralizar el servicio de combustibles (Art. 262). -/
+inductive CasoParalizacion where
+  | simple
+  /-- Falta combustible en cantones de una provincia, o se afectan servicios esenciales. -/
+  | cantonesOServicios
+  /-- Falta combustible en dos o más provincias, o se busca financiar el crimen organizado. -/
+  | provinciasOCrimenOrganizado
+  deriving Repr, DecidableEq
+
+/-- Art. 262: quien paralice el servicio de combustibles "será sancionada con pena privativa de
+libertad de uno a tres años."
+
+Art. 262: "La pena será de tres a cinco años cuando la conducta produzca desabastecimiento en uno o más
+cantones de una misma provincia".
+
+Art. 262: "La pena será de cinco a siete años cuando la conducta produzca desabastecimiento en dos o más
+provincias". -/
+def paralizacionCombustibles : CasoParalizacion → Rango
+  | .simple => rangoAnios 1 3
+  | .cantonesOServicios => rangoAnios 3 5
+  | .provinciasOCrimenOrganizado => rangoAnios 5 7
 
 def ambiente : List Rango :=
   [invasionAreasProtegidas false, CasoIncendio.simple.pena, CasoIncendio.muerte.pena,
@@ -278,7 +296,9 @@ def ambiente : List Rango :=
     peleasAnimales 2, aguaOSuelo false, contaminacionAire, sustanciasPeligrosas 0,
     sustanciasPeligrosas 1, sustanciasPeligrosas 2, falsedadAmbiental false,
     CasoMineria.artesanal.pena, CasoMineria.danioAmbiental.pena,
-    CasoMineria.delincuenciaOrganizada.pena, financiamientoMineria, paralizacionCombustibles]
+    CasoMineria.delincuenciaOrganizada.pena, financiamientoMineria,
+    paralizacionCombustibles .simple, paralizacionCombustibles .cantonesOServicios,
+    paralizacionCombustibles .provinciasOCrimenOrganizado]
 
 /-- Todos los rangos de los Arts. 245 a 262 están bien formados y caben en el Art. 59. -/
 theorem ambiente_validos :

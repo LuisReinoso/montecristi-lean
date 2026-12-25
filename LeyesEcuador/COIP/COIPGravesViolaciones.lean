@@ -74,27 +74,33 @@ def gravesViolaciones : List Rango :=
 
 /-! ## Sección Segunda: trata de personas -/
 
-/-- Art. 92, numeral 1: la trata de personas será sancionada "Con pena privativa de libertad de
-dieciséis a diecinueve años."
+/-- Art. 92, numeral 1: la trata de personas se sanciona "Con pena privativa de libertad de diecinueve a
+veintidós años."
 
-Art. 92, numeral 2: "Con pena privativa de libertad de diecinueve a veintidós años, si la
-infracción recae en personas de uno de los grupos de atención prioritaria o en situación de doble
+Art. 92, numeral 2: "Con pena privativa de libertad de veintidós a veintiséis años, si la infracción
+recae en una persona perteneciente a un grupo de atención prioritaria o en situación de doble
 vulnerabilidad".
 
-Art. 92, numeral 3: "Con pena privativa de libertad de veintidós a veintiséis años, si con ocasión
-de la trata de personas, la víctima ha sufrido enfermedades o daños psicológicos o físicos graves o
-de carácter irreversible."
+Art. 92, numeral 3: "Con pena privativa de libertad de veintiséis a treinta años, si como consecuencia de
+la trata de personas, la víctima sufre lesiones, enfermedades o daños psicológicos o físicos graves,
+permanentes o irreversibles."
 
-Art. 92, numeral 4: "Con pena privativa de libertad de veintiséis a treinta años, si por motivo de
-la trata de personas se produce la muerte de la víctima." -/
+Art. 92, numeral 4: "Con pena privativa de libertad de treinta a treinta y cinco años, si como
+consecuencia de la trata de personas se produce la muerte de la víctima."
+
+Son las penas de la ley del R.O.-6S. 405, desde el 9 de noviembre de 2026. -/
 def trata (prioritariaOVinculo danioGrave muerte : Bool) : Rango :=
-  if muerte then rangoAnios 26 30
-  else if danioGrave then rangoAnios 22 26
-  else if prioritariaOVinculo then rangoAnios 19 22
-  else rangoAnios 16 19
+  if muerte then rangoAnios 30 35
+  else if danioGrave then rangoAnios 26 30
+  else if prioritariaOVinculo then rangoAnios 22 26
+  else rangoAnios 19 22
 
-/-- La trata que causa la muerte se castiga como el asesinato (Art. 140). -/
-theorem trata_con_muerte_como_asesinato (p d : Bool) : trata p d true = asesinato := by
+/-- La trata que causa la muerte empieza donde termina la pena del asesinato (Art. 140). -/
+theorem trata_con_muerte_sobre_asesinato (p d : Bool) : (trata p d true).min = asesinato.max := by
+  cases p <;> cases d <;> decide
+
+/-- Treinta a treinta y cinco años no tiene numeral en la tabla de multas del Art. 70 (I-506). -/
+theorem trata_con_muerte_sin_multa (p d : Bool) : escalaDe (trata p d true) = none := by
   cases p <;> cases d <;> decide
 
 /-- Cada circunstancia del Art. 92 sube el rango un escalón entero: el mínimo de una es el máximo
@@ -247,7 +253,7 @@ theorem multa_trata_y_explotacion :
     multaTrataPersonaJuridica.max = multaExplotacionPersonaJuridica.max := by decide
 
 def explotacion : List Rango :=
-  [trata false false false, trata true false false, trata false true false, trata false false true,
+  [trata false false false, trata true false false, trata false true false,
     ExtraccionOrganos.basica.pena, ExtraccionOrganos.grupoPrioritario.pena,
     ExtraccionOrganos.noVitales.pena, ExtraccionOrganos.muerte.pena,
     ExtraccionOrganos.cadaver.pena, traficoOrganos, publicidadTraficoOrganos,
@@ -260,10 +266,12 @@ def explotacion : List Rango :=
 /-! ## Comprobaciones -/
 
 /-- Todos los rangos de los Arts. 79 a 108 están bien formados y caben en el Art. 59. -/
-theorem graves_violaciones_validas : rangosValidos (gravesViolaciones ++ explotacion) = true := by
+theorem graves_violaciones_validas : rangosValidos
+    (trata false false true :: gravesViolaciones ++ explotacion) = true := by
   decide
 
-/-- Todos tienen numeral en la tabla del Art. 70: la multa queda determinada. -/
+/-- Todos, salvo la trata con muerte, tienen numeral en la tabla del Art. 70: la multa queda
+determinada. -/
 theorem graves_violaciones_con_multa : rangosConMulta (gravesViolaciones ++ explotacion) = true := by
   decide
 

@@ -209,5 +209,16 @@
       "El recurso de revisión por error evidente se cierra al año. Desde octubre de 2026 los errores de cálculo se corrigen mientras corre la prescripción. A los dos años el recurso ya no procede y la corrección sí."
     ],
     "teorema": "corregir_dura_mas_que_revisar"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "coip",
+    "articulos": "Arts. 70 y 92",
+    "titulo": "La trata con muerte no tiene multa en la tabla",
+    "citas": [],
+    "texto": [
+      "Desde noviembre de 2026 la trata de personas que causa la muerte se castiga con treinta a treinta y cinco años. La tabla de multas del Art. 70 no se cambió y no tiene un numeral para ese rango. La trata sin muerte sí tiene multa."
+    ],
+    "teorema": "trata_con_muerte_sin_multa"
   }
 ]

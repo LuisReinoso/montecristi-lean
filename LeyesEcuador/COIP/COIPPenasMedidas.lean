@@ -326,6 +326,8 @@ inductive CasoInhabilitacion where
   | relacionConElOficio (plazoDelTipo : Nat)
   | sexualContraMenores (oficioEnContactoConMenores : Bool)
   | aduanaOPropiedadIntelectual (funcionarioPublico : Bool)
+  /-- Abogados y contadores que usaron su profesión para un grupo de delincuencia organizada. -/
+  | profesionalDelCrimenOrganizado (minimoDelTipo fijadaPorElJuez : Nat)
   deriving Repr, DecidableEq
 
 /-- Art. 65: por relación con el oficio, la inhabilitación dura "por el tiempo determinado en cada tipo
@@ -338,11 +340,16 @@ público ponga a la persona en contacto directo con este grupo de atención prio
 Art. 65: en los delitos aduaneros o contra la propiedad intelectual dura lo mismo que la pena, y "En el
 caso de funcionarios públicos la inhabilidad corresponderá al duplo de la pena privativa de libertad."
 
+Art. 65: a la abogada, abogado, contadora o contador que sirvió a un grupo de delincuencia organizada
+se le inhabilita "por un tiempo que no podrá ser menor al mínimo de la pena prevista para el delito
+cometido, contado desde el cumplimiento de la pena privativa de libertad."
+
 Días de inhabilitación, que corren desde que termina la pena. -/
 def inhabilitacion (pena : Nat) : CasoInhabilitacion → Nat
   | .relacionConElOficio t => t
   | .sexualContraMenores contacto => if contacto then pena else 0
   | .aduanaOPropiedadIntelectual funcionario => if funcionario then 2 * pena else pena
+  | .profesionalDelCrimenOrganizado minimo fijada => max minimo fijada
 
 /-- Un funcionario condenado a tres años por un delito aduanero queda fuera del cargo nueve años desde
 que empieza la pena: tres presos y seis inhabilitado. -/

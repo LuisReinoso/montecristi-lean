@@ -1,0 +1,589 @@
+# Reformas de noviembre de 2026 al Código Orgánico Integral Penal
+# R.O.-6S. 405, 9-XI-2026 (ley contra la trata de personas) y R.O.-8S. 407, 11-XI-2026 (Ley
+# Antimafias). El consolidado de la Defensoría llega al R.O.-7S. 382, 2-X-2026.
+# El R.O.-6S. 405 tiene texto. El R.O.-8S. 407 se publicó como imagen: transcripción con OCR
+# (Tesseract) revisada contra las páginas. Las páginas son las del PDF. Formato en
+# scripts/articulos_citas.py (read_reforms). Fuente: docs/fuentes.md.
+# Las dos leyes agregan un Art. 163.2 distinto; aquí van juntos.
+
+== 20 | sustituye | R.O.-8S. 407, 11-XI-2026, pp. 20 y 21
+Concurso real de infracciones. - Cuando a una persona se le atribuyan dos o más delitos autónomos e
+independientes, las penas se acumularán hasta un máximo equivalente al doble de la pena más grave,
+sin que la pena acumulada exceda de cuarenta años, salvo la excepción prevista en el inciso
+siguiente. Cuando concurran tres o más delitos dolosos, autónomos e independientes, y la suma de las
+penas privativas de libertad individualmente determinadas para cada uno exceda de cuarenta años, la
+pena acumulada podrá superar ese límite, hasta un máximo equivalente al doble de la pena más grave,
+sin que exceda de sesenta años
+
+== 47 | reforma | R.O.-8S. 407, 11-XI-2026, p. 22
+25. Aprovecharse de la situación de desplazamiento interno forzado o de confinamiento forzado en que
+se encuentre la víctima para cometer la infracción
+
+== 48.1 | agrega | R.O.-8S. 407, 11-XI-2026, p. 22
+Circunstancias agravantes específicas de los delitos de desplazamiento interno forzado por violencia
+criminal y confinamiento forzado por violencia criminal. - Constituyen circunstancias agravantes
+específicas de estos delitos las siguientes: 1. Cometer la infracción contra defensoras o defensores
+de derechos humanos, dirigentes comunitarios, docentes, personal de salud, periodistas, servidores
+públicos, denunciantes, testigos o colaboradores con la justicia, por razón de sus actividades o
+funciones. 2. Obtener un beneficio económico mediante actos ilícitos de arrendamiento,
+administración, transferencia o explotación de la vivienda o de otro inmueble perteneciente a la
+víctima
+
+== 55 | reforma | R.O.-8S. 407, 11-XI-2026, p. 21
+- quita: La acumulación de penas privativas | un máximo de cuarenta años.
+Acumulación de penas. - La acumulación de penas privativas de libertad procede hasta un máximo
+equivalente al doble de la pena más grave, sin que exceda de cuarenta años, salvo cuando la
+acumulación corresponda a tres o más delitos dolosos, autónomos e independientes y la suma de las
+penas privativas de libertad individualmente determinadas para cada infracción exceda los cuarenta
+años. En estos casos, la acumulación procederá hasta el doble de la pena más grave, sin que la pena
+resultante exceda de sesenta años
+
+== 59 | reforma | R.O.-8S. 407, 11-XI-2026, p. 21
+- quita: Las penas privativas de libertad tienen | hasta cuarenta años.
+Penas privativas de libertad. - Las penas privativas de libertad tienen una duración de hasta
+cuarenta años. Cuando se trate de la acumulación correspondiente a tres o más delitos dolosos,
+autónomos e independientes y la suma de las penas privativas de libertad determinadas para cada
+infracción exceda de dicho límite, la pena resultante no excederá del doble de la pena más grave ni,
+en ningún caso, de sesenta años
+
+== 65 | reforma | R.O.-8S. 407, 11-XI-2026, p. 29
+Cuando una abogada, abogado, contadora o contador sea condenado por los delitos de delincuencia
+organizada, lavado de activos, cohecho, concusión, tráfico de influencias, asociación ilícita,
+fraude procesal, obstrucción de la justicia, testaferrismo o enriquecimiento ilícito y se determine,
+en sentencia, que, como integrante o colaborador de un grupo de delincuencia organizada, realizó
+dolosamente actos propios del ejercicio profesional como medio directo y esencial para cometer,
+facilitar u ocultar la infracción, la o el juzgador dispondrá, de manera motivada, la inhabilitación
+para ejercer la profesión correspondiente por un tiempo que no podrá ser menor al mínimo de la pena
+prevista para el delito cometido, contado desde el cumplimiento de la pena privativa de libertad. La
+sentencia ejecutoriada será comunicada al Consejo de la Judicatura o a la autoridad competente,
+según corresponda, para el registro y cumplimiento de la inhabilitación. No dará lugar a esta
+inhabilitación el ejercicio legítimo de la defensa técnica ni la prestación lícita de servicios
+jurídicos o contables, realizados dentro del ámbito legal y propio del ejercicio profesional
+
+== 69 | reforma | R.O.-8S. 407, 11-XI-2026, pp. 30 y 31
+En los delitos contra la actividad hidrocarburífera, derivados de hidrocarburos, gas licuado de
+petróleo y biocombustibles, la o el juzgador dispondrá el comiso penal de los medios de transporte,
+maquinaria, equipos, contenedores, tanqueros, plataformas, depósitos u otros bienes muebles o
+inmuebles utilizados como instrumentos para la comisión de la infracción, sin perjuicio de los
+derechos de terceros de buena fe
+
+== 78.2 | agrega | R.O.-8S. 407, 11-XI-2026, p. 9
+Mecanismos de reparación integral en delitos contra la actividad hidrocarburífera, derivados de
+hidrocarburos, gas licuado de petróleo y biocombustibles. - En los delitos contra la actividad
+hidrocarburífera, derivados de hidrocarburos, gas licuado de petróleo y biocombustibles, la
+reparación material al Estado por el producto involucrado se calculará multiplicando la cantidad de
+producto, expresada en galones o kilogramos, por la suma del doble del precio unitario oficial de
+venta en terminal y el valor unitario del subsidio estatal aplicable a ese producto, vigentes al
+momento de la comisión de la infracción. En los casos en que se produzcan daños en la
+infraestructura petrolera, se incorporarán al cálculo los costos de reparación y restitución de los
+bienes afectados, según corresponda, determinados mediante informes técnicos, documentación de
+respaldo y, cuando sea necesario, peritaje técnico especializado. De manera independiente, cuando
+como consecuencia de la infracción se produzcan daños ambientales, se incluirán los costos de
+restauración, remediación y, cuando corresponda, compensación ambiental, determinados mediante
+peritaje técnico especializado. Este mecanismo se aplicará sin perjuicio de otras medidas de
+reparación integral que correspondan conforme a este Código
+
+== 91 | sustituye | R.O.-6S. 405, 9-XI-2026, pp. 37 a 39
+Trata de personas. - Constituye delito de trata de personas cuando se capte, transporte, traslade,
+retenga o reciba a una persona en el país, desde o hacia otros países con fines de explotación; para
+lo cual recurra a la amenaza, uso de la fuerza u otras formas de coacción, al rapto, al fraude, al
+engaño, al abuso de poder o de una situación de vulnerabilidad, a la concesión o aceptación de pagos
+o beneficios, o a la retención, sustracción, ocultamiento, destrucción o inutilización ilegítima de
+pasaportes o documentos oficiales de identidad o de viaje. Cuando la víctima sea niña, niño o
+adolescente, para la configuración del delito no será necesaria la concurrencia de ninguno de los
+medios comisivos previstos en el primer inciso de este artículo. Bastará que se ejecute cualquiera
+de las conductas allí descritas con fines de explotación. Constituye explotación toda actividad de
+la que resulte un provecho material o económico, una ventaja inmaterial o cualquier otro beneficio,
+para sí o para un tercero, mediante el sometimiento de una persona o la imposición de condiciones de
+vida o de trabajo, en cualquiera de las siguientes modalidades: 1. La extracción o comercialización
+ilegal de órganos, tejidos, fluidos o material genético de personas vivas, incluido el turismo para
+la donación o trasplante de órganos. 2. La explotación sexual de personas, incluida la prostitución
+forzada, el turismo sexual y delitos relacionados con material de abuso sexual infantil. 3. La
+explotación laboral, incluido el trabajo forzoso, la servidumbre por deudas, la servidumbre de la
+gleba y el trabajo infantil. 4. La promesa de matrimonio o unión de hecho servil, incluida la unión
+de hecho precoz, arreglada, como indemnización o transacción, temporal o para fines de procreación.
+5. La adopción ilegal de niñas, niños y adolescentes. 6. La mendicidad. 7. El reclutamiento forzoso
+para conflictos armados o para el cometimiento de delitos. 8. Cualquier otra modalidad de
+explotación análoga que implique el sometimiento o aprovechamiento de una persona.
+
+== 92 | sustituye | R.O.-6S. 405, 9-XI-2026, p. 39
+1. Con pena privativa de libertad de diecinueve a veintidós años. 2. Con pena privativa de libertad
+de veintidós a veintiséis años, si la infracción recae en una persona perteneciente a un grupo de
+atención prioritaria o en situación de doble vulnerabilidad, o si entre la víctima y la persona
+responsable ha existido relación afectiva, consensual de pareja, conyugal, convivencia, de familia o
+de dependencia económica o exista vínculo de autoridad civil, militar, educativa, religiosa o
+laboral. 3. Con pena privativa de libertad de veintiséis a treinta años, si como consecuencia de la
+trata de personas, la víctima sufre lesiones, enfermedades o daños psicológicos o físicos graves,
+permanentes o irreversibles. 4. Con pena privativa de libertad de treinta a treinta y cinco años, si
+como consecuencia de la trata de personas se produce la muerte de la víctima. La trata de personas
+se perseguirá y sancionará independientemente de los demás delitos cometidos durante su ejecución o
+como consecuencia de esta, de conformidad con las reglas concursales de este Código. No se aplicará
+nuevamente el concurso respecto del resultado que ya hubiere sido valorado para configurar las
+circunstancias agravantes previstas en los numerales 3 o 4 de este artículo, sin perjuicio de la
+responsabilidad por otras conductas autónomas que constituyan infracciones distintas.
+
+== 163.2 | agrega | R.O.-6S. 405, 9-XI-2026, pp. 40 y 41; R.O.-8S. 407, 11-XI-2026, pp. 22 y 23
+Matrimonio forzoso y unión de hecho forzado. - La persona que, mediante violencia, amenaza,
+intimidación, engaño u otra forma de coacción obligue a otra persona a contraer matrimonio o a
+establecer una unión de hecho sin su consentimiento libre, pleno e informado, será sancionada con
+pena privativa de libertad de tres a cinco años. La misma pena se impondrá a quien, mediante
+cualquiera de los medios señalados en el inciso anterior y con la finalidad de obligar a una persona
+a contraer matrimonio o establecer una unión de hecho, la traslade fuera del territorio nacional,
+impida su retorno o la retenga en el extranjero. La pena privativa de libertad será de cinco a siete
+años cuando concurra cualquiera de las siguientes circunstancias agravantes: 1. Cuando la víctima
+sea una persona menor de dieciocho años. 2. Cuando la víctima, siendo mayor de edad, no tenga
+capacidad para manifestar libremente su voluntad o comprender el significado del acto matrimonial o
+de la convivencia de pareja que se pretende establecer. 3. Cuando la persona infractora integre el
+núcleo familiar de la víctima, ejerza sobre ella tutela, cuidado, representación, autoridad, o
+cualquier posición de poder, o cuando la víctima se encuentre en situación de dependencia económica
+respecto de la persona infractora. Para efectos exclusivamente de aplicación de este artículo, se
+entenderá por matrimonio al contrato solemne por el cual dos personas se unen con el fin de vivir
+juntos y auxiliarse mutuamente, considerándose también las particularidades aplicables a cualquier
+vínculo de naturaleza consuetudinaria, tradicional o ancestral. Para los mismos efectos, se
+entenderá por unión de hecho toda convivencia de pareja actual o proyectada, estable y orientada a
+la conformación de un hogar de hecho, sin que sea exigible, para efectos penales, un tiempo mínimo
+de convivencia, ni los requisitos legales para su reconocimiento o produzca efectos jurídicos.
+Cuando la víctima sea niña, niño o adolescente, la conducta prevista en el inciso primero se
+sancionará aun cuando no concurra ninguno de los medios comisivos señalados en este artículo. En
+estos casos, será responsable quien organice, promueva, concierte, facilite, autorice o celebre de
+manera directa el matrimonio o la unión de hecho de la niña, niño o adolescente.
+Desplazamiento interno forzado por violencia criminal. - La persona que, como parte de la actividad
+delictiva de un grupo de delincuencia organizada, mediante violencia, amenaza grave, intimidación,
+coacción, despojo, ocupación ilícita o destrucción de la vivienda, lugar de trabajo, bienes o medios
+de subsistencia, obligue a una o más personas a abandonar su lugar habitual de residencia, barrio,
+recinto, comuna, comunidad o territorio y a desplazarse dentro del territorio nacional, o que,
+mediante cualquiera de esos actos, cause que se produzca dicho desplazamiento, será sancionada con
+pena privativa de libertad de siete a diez años. Con la misma pena será sancionada la persona que,
+como parte de la actividad delictiva de un grupo de delincuencia organizada y mediante cualquiera de
+los medios previstos en el inciso anterior, impida u obstaculice el retorno de las personas
+desplazadas a su lugar habitual de residencia, barrio, recinto, comuna, comunidad o territorio
+
+== 163.3 | agrega | R.O.-8S. 407, 11-XI-2026, p. 23
+Confinamiento forzado por violencia criminal. - La persona que, como parte de la actividad delictiva
+de un grupo de delincuencia organizada, mediante violencia, amenaza grave, intimidación o coacción,
+imponga restricciones sobre los accesos, vías o zonas de tránsito de un barrio, recinto, comuna,
+comunidad o territorio y, como consecuencia de ello, impida o restrinja la libre movilidad de dos o
+más de sus habitantes, obligándolos a permanecer dentro de dicho ámbito territorial contra su
+voluntad, será sancionada con pena privativa de libertad de cinco a siete años
+
+== 262 | sustituye | R.O.-8S. 407, 11-XI-2026, pp. 9 y 10
+Paralización del servicio de abastecimiento y distribución de combustibles. - La persona que, de
+manera injustificada, paralice o suspenda el abastecimiento, transporte, expendio o distribución de
+hidrocarburos o sus derivados, incluidos el gas natural, el petróleo crudo, el gas licuado de
+petróleo o biocombustibles, será sancionada con pena privativa de libertad de uno a tres años. La
+pena será de tres a cinco años cuando la conducta produzca desabastecimiento en uno o más cantones
+de una misma provincia o interrumpa, total o parcialmente, o perturbe la prestación de servicios de
+salud, de bomberos, de transporte público o de atención de emergencias. La pena será de cinco a
+siete años cuando la conducta produzca desabastecimiento en dos o más provincias o se cometa con la
+finalidad de financiar o facilitar las actividades ilícitas de un grupo de delincuencia organizada
+
+== 264 | sustituye | R.O.-8S. 407, 11-XI-2026, pp. 10 y 11
+Almacenamiento, transporte, envasado, comercialización, distribución o refinación ilegal de
+hidrocarburos, sus derivados, productos petrolíferos y biocombustibles. - La persona que, sin la
+debida autorización, almacene, transporte, envase, comercialice, distribuya o refine petróleo crudo,
+productos hidrocarburíferos o sus derivados, productos petrolíferos, gas natural, gas licuado de
+petróleo, biocombustibles, gasolina base o cemento asfáltico; o que, estando autorizada, los desvíe
+a un segmento distinto del autorizado, será sancionada, según las cantidades señaladas en las
+escalas previstas en la normativa expedida por la autoridad competente, con pena privativa de
+libertad de la siguiente manera: a) Mínima escala, de uno a tres años. b) Mediana escala, de tres a
+cinco años. c) Alta escala, de cinco a siete años. d) Gran escala, de siete a diez años. La persona
+que elimine, altere o neutralice intencionalmente la sustancia trazadora cuya adición sea
+obligatoria, o que, a sabiendas de que la sustancia trazadora fue eliminada, alterada o
+neutralizada, almacene, transporte, comercialice o distribuya combustibles, será sancionada con la
+pena prevista para la escala aplicable. Cuando, para ejecutar cualquiera de las conductas previstas
+en este artículo, la persona utilice vehículos, tanqueros, contenedores, depósitos u otros medios de
+transporte o almacenamiento cuya estructura original haya sido modificada o adaptada sin
+autorización de la entidad competente, y la persona actúe con conocimiento de dichas modificaciones
+o adaptaciones para facilitar la comisión de la infracción, se impondrá el máximo de la escala
+aplicable. Cuando la conducta se cometa con la finalidad de financiar o facilitar las actividades
+ilícitas de un grupo de delincuencia organizada, se impondrá el máximo de la pena prevista para la
+escala aplicable, incrementado en un tercio. El almacenamiento destinado exclusivamente a
+actividades de transporte en territorios de comunas, comunidades, pueblos y nacionalidades
+indígenas, así como en comunidades del pueblo afroecuatoriano y del pueblo montubio, donde no
+existan mecanismos accesibles de aprovisionamiento, queda excluido de la presente disposición y será
+regulado de conformidad con la reglamentación expedida por la autoridad nacional competente. Esta
+exclusión no comprende la comercialización, reventa o destinación del producto a fines distintos de
+los previstos en este inciso
+
+== 264.1 | agrega | R.O.-8S. 407, 11-XI-2026, p. 12
+Contravención de almacenamiento, transporte, envasado, comercialización, distribución o refinación
+ilegal de hidrocarburos, sus derivados, productos petrolíferos y biocombustibles. - La persona que,
+sin la debida autorización, almacene, transporte, envase, comercialice, distribuya o refine petróleo
+crudo, productos hidrocarburíferos o sus derivados, productos petrolíferos, gas natural, gas licuado
+de petróleo, biocombustibles, gasolina base o cemento asfáltico; o que, estando autorizada, los
+desvíe a un segmento distinto del autorizado, en cantidades inferiores a la mínima escala prevista
+en la normativa expedida por la autoridad competente, será sancionada con pena privativa de libertad
+de treinta días. La aplicación de este artículo no excluirá la responsabilidad por otros delitos que
+se configuren, siempre que se acrediten sus elementos y la participación individual de la persona.
+En particular, no bastará la cantidad transportada o almacenada, por sí sola, para atribuir
+participación en actividades de delincuencia organizada o en el fraccionamiento deliberado de una
+operación de mayor escala
+
+== 265 | sustituye | R.O.-8S. 407, 11-XI-2026, pp. 12 y 13
+Almacenamiento, transporte, envasado, comercialización, distribución o refinación ilegal de
+hidrocarburos, sus derivados, productos petrolíferos y biocombustibles en provincias fronterizas, en
+puertos marítimos o fluviales o en el mar territorial. - Cuando las conductas previstas en el
+artículo 264 de este Código se cometan en provincias fronterizas, puertos marítimos o fluviales, o
+en el mar territorial, se aplicarán las siguientes penas: a) Mínima escala, de tres a cinco años. b)
+Mediana escala, de cinco a siete años. c) Alta escala, de siete a diez años. d) Gran escala, de diez
+a trece años. Cuando la conducta tenga por finalidad financiar o facilitar las actividades ilícitas
+de un grupo de delincuencia organizada, o introducir ilícitamente el producto al territorio
+nacional, extraerlo ilícitamente de este o evadir los controles fronterizos, portuarios o marítimos,
+se impondrá el máximo de la pena prevista para la escala aplicable, incrementado en un tercio. El
+almacenamiento destinado exclusivamente a actividades de transporte en territorios de comunas,
+comunidades, pueblos y nacionalidades indígenas, así como en comunidades del pueblo afroecuatoriano
+y del pueblo montubio, donde no existan mecanismos accesibles de aprovisionamiento, queda excluido
+de la presente disposición y será regulado de conformidad con la reglamentación expedida por la
+autoridad nacional competente. Esta exclusión no comprende la comercialización, reventa o
+destinación del producto a fines distintos de los previstos en este inciso
+
+== 266 | sustituye | R.O.-8S. 407, 11-XI-2026, pp. 13 y 14
+Sustracción, extracción o apoderamiento de petróleo crudo y demás hidrocarburos, sus derivados,
+productos petrolíferos y biocombustibles. - La persona que, por medios fraudulentos o clandestinos,
+incluso mediante la intervención, perforación, derivación, alteración o manipulación no autorizada
+de infraestructura, equipos, válvulas o sistemas de medición y control, sustraiga, extraiga o se
+apodere de petróleo crudo, productos hidrocarburíferos o sus derivados, productos petrolíferos, gas
+natural, gas licuado de petróleo, biocombustibles, gasolina base o cemento asfáltico, cuando estos
+se encuentren en yacimientos, pozos, sistemas de almacenamiento, refinerías, estaciones de bombeo,
+instalaciones de producción, refinación o transporte, terminales, estaciones de servicio u otros
+semejantes, o cuando sean transportados a través de oleoductos, gasoductos, poliductos u otros
+medios autorizados, será sancionada según la cantidad involucrada y de conformidad con los límites
+cuantitativos establecidos en la normativa técnica vigente, expedida por la autoridad nacional
+competente, con pena privativa de libertad de la siguiente manera: a) Mínima escala, de tres a cinco
+años. b) Mediana escala, de cinco a siete años. c) Alta escala, de siete a diez años. d) Gran
+escala, de diez a trece años. Se impondrá el máximo de la pena correspondiente a la escala
+aplicable, incrementado en un tercio, cuando como consecuencia directa de la conducta se produzca
+una o más de las siguientes circunstancias: 1. Se genere un peligro concreto para la vida o la
+integridad de una o más personas. 2. Se cause daño a la infraestructura hidrocarburífera o se
+interrumpa total o parcialmente su funcionamiento. 3. Se cause daño ambiental
+
+== 267 | sustituye | R.O.-8S. 407, 11-XI-2026, p. 15
+Sanción a la persona jurídica. - Si se determina responsabilidad penal de una persona jurídica por
+las infracciones previstas en esta sección, será sancionada con multa de quinientos a mil salarios
+básicos unificados del trabajador en general. Para determinar el monto de la multa, la o el juzgador
+considerará, según corresponda, la gravedad de la infracción, la cantidad de producto involucrada,
+el daño ocasionado, el beneficio económico obtenido y la capacidad económica de la persona jurídica
+debidamente acreditada. Además de la multa, se impondrá la clausura temporal, por un plazo de
+treinta a ciento ochenta días, del local o establecimiento en el que se haya cometido la infracción.
+En caso de reincidencia, se impondrá la clausura definitiva. La disolución procederá cuando se
+determine que la persona jurídica fue constituida con la finalidad de cometer una o más infracciones
+previstas en esta sección. La responsabilidad penal de las personas naturales que intervengan en la
+infracción es independiente de la responsabilidad de la persona jurídica y se determinará conforme a
+su participación en la infracción
+
+== 267.1 | sustituye | R.O.-8S. 407, 11-XI-2026, pp. 15 y 16
+Uso indebido de información institucional para facilitar delitos hidrocarburíferos. - La o el
+servidor público que, en razón de su cargo o función, utilice, revele, suministre, comercialice o
+permita el acceso a información institucional relacionada directamente con la operación, el control,
+la seguridad o la vigilancia de la actividad hidrocarburífera, con el propósito de facilitar la
+comisión de uno de los delitos previstos en este parágrafo, será sancionado con pena privativa de
+libertad de tres a cinco años
+
+== 369 | sustituye | R.O.-8S. 407, 11-XI-2026, pp. 17 y 18
+Delincuencia organizada. - La persona que, mediante acuerdo o concertación, constituya un grupo
+estructurado de tres o más personas, existente durante cierto tiempo y que actúe concertadamente con
+el propósito de cometer uno o más delitos sancionados con pena privativa de libertad de más de cinco
+años, para obtener, directa o indirectamente, un beneficio económico u otro beneficio de orden
+material, será sancionada con pena privativa de libertad de veintidós a veintiséis años. Será
+sancionada con pena privativa de libertad de veintiséis a treinta años la persona que, además de
+constituir el grupo o con posterioridad a su constitución, ejerza funciones de dirección, mando,
+control, coordinación estratégica o planificación de sus actividades o financie de manera permanente
+o reiterada su funcionamiento. La persona que actúe como colaborador externo de un grupo de
+delincuencia organizada, sin integrarse funcionalmente al grupo ni ejercer las funciones previstas
+en los incisos anteriores, con conocimiento de la existencia y finalidad delictiva del grupo y con
+el propósito de facilitar su funcionamiento o sus actividades ilícitas, realice cualquiera de las
+siguientes conductas: preste asesoramiento técnico, contable, financiero o tecnológico; proporcione
+información, documentos o conocimientos idóneos para dicho propósito; o aporte ocasionalmente
+dinero, fondos o activos financieros, será sancionada con pena privativa de libertad de diez a trece
+años. La prestación lícita de servicios profesionales, incluida la defensa técnica, no constituirá,
+por sí sola, colaboración externa. La pena privativa de libertad será de veintiséis a treinta años
+para la persona que realice cualquiera de las conductas previstas en el primer inciso, y de treinta
+a treinta y cuatro años para quien realice las conductas previstas en el segundo inciso, cuando el
+grupo tenga como propósito cometer delitos de producción o tráfico ilícito de sustancias catalogadas
+sujetas a fiscalización, terrorismo o financiación del terrorismo, actividad ilícita de recursos
+mineros, sicariato, secuestro o secuestro extorsivo, trata de personas, tráfico ilícito de
+migrantes, delitos contra la integridad sexual y reproductiva de niñas, niños o adolescentes,
+tráfico ilícito de armas de fuego, armas químicas, nucleares o biológicas, o lavado de activos. En
+estos casos, el colaborador externo será sancionado con pena privativa de libertad de diecinueve a
+veintidós años
+
+== 369.2 | agrega | R.O.-8S. 407, 11-XI-2026, p. 18
+Captación de personas mayores de dieciocho años con fines de delincuencia organizada. - La persona
+que, con conocimiento de la finalidad delictiva de un grupo de delincuencia organizada, por
+cualquier medio, capte, reclute, incorpore o entrene a una o más personas de dieciocho años o más,
+con el propósito de que cometan uno o más delitos para contribuir a los fines delictivos del grupo,
+será sancionada con pena privativa de libertad de diez a trece años. La pena será de trece a
+dieciséis años cuando cualquiera de las conductas descritas se cometa abusando de una relación de
+autoridad, cuidado, confianza o subordinación respecto de la persona captada, reclutada, incorporada
+o entrenada
+
+== 369.3 | agrega | R.O.-8S. 407, 11-XI-2026, p. 19
+Puesta a disposición de infraestructura para un grupo de delincuencia organizada. - La persona que
+ponga a disposición de un grupo de delincuencia organizada uno o varios inmuebles, instalaciones,
+medios de transporte u otra infraestructura física, con conocimiento de que se empleen con el
+propósito de contribuir a su funcionamiento o a la comisión de uno o más delitos, será sancionada
+con pena privativa de libertad de diez a trece años. La pena privativa de libertad será de trece a
+dieciséis años cuando la persona tenga conocimiento de que la infraestructura es empleada para
+almacenar u ocultar armas de fuego, municiones o explosivos destinados a la actividad delictiva del
+grupo, sustancias catalogadas sujetas a fiscalización destinadas al tráfico ilícito, maquinaria
+destinada a la actividad ilícita de recursos mineros, activos provenientes de actividades ilícitas,
+o para mantener personas retenidas contra su voluntad
+
+== 369.4 | agrega | R.O.-8S. 407, 11-XI-2026, pp. 19 y 20
+Pertenencia funcional a un grupo de delincuencia organizada. - La persona que, con conocimiento de
+la existencia y finalidad delictiva de un grupo de delincuencia organizada, se integre a este y
+desempeñe, de manera estable o reiterada, una o varias funciones operativas, aunque estas cambien o
+se alternen, mediante tareas de vigilancia, alerta, control de accesos, comunicación operativa,
+movilidad de integrantes, bienes o recursos, abastecimiento logístico, protección de rutas o puntos
+de operación, o enlace entre sus integrantes o unidades, será sancionada con pena privativa de
+libertad de trece a dieciséis años. La pena privativa de libertad será de veintidós a veintiséis
+años cuando la persona conozca que el grupo tenga como finalidad cometer delitos de producción o
+tráfico ilícito de sustancias catalogadas sujetas a fiscalización, terrorismo o financiación del
+terrorismo, actividad ilícita de recursos mineros, sicariato, secuestro o secuestro extorsivo, trata
+de personas, tráfico ilícito de migrantes, delitos contra la integridad sexual y reproductiva de
+niñas, niños o adolescentes, tráfico ilícito de armas de fuego, armas químicas, nucleares o
+biológicas, o lavado de activos. La existencia de relaciones familiares, afectivas, vecinales,
+laborales, profesionales, comerciales o de convivencia con integrantes del grupo no constituye, por
+sí sola, pertenencia funcional. El cambio o alternancia de funciones dentro del grupo de
+delincuencia organizada no excluirá, por sí solo, la configuración de la pertenencia funcional,
+siempre que concurran los demás elementos previstos en este artículo
+
+== 417 | reforma | R.O.-8S. 407, 11-XI-2026, p. 24
+7. En los delitos de terrorismo, financiación del terrorismo y delincuencia organizada, el ejercicio
+público de la acción prescribirá: a) Si no se ha iniciado el proceso penal, en el tiempo equivalente
+al máximo de la pena privativa de libertad prevista para la conducta atribuida, aumentada en la
+mitad, contado desde la fecha de comisión del delito. b) Si se ha iniciado el proceso penal, en el
+tiempo equivalente al máximo de la pena privativa de libertad prevista para la conducta atribuida,
+aumentada en la mitad, contado desde la fecha de inicio de la respectiva instrucción fiscal
+
+== 444 | reforma | R.O.-8S. 407, 11-XI-2026, pp. 24, 25 y 27
+- quita: Disponer la práctica de las demás diligencias | que considere necesarias.
+14. Disponer la práctica de las demás diligencias investigativas que considere necesarias para
+obtener elementos de convicción, incluidas las solicitadas por la persona investigada o la víctima
+18. Disponer, con carácter prioritario, la inmovilización de las unidades de carga que contengan
+mercancías perecibles, para practicar su inspección. La diligencia se practicará dentro del plazo
+máximo de tres días contado desde la fecha en la que se ejecute la inmovilización. Cuando la
+inmovilización sea practicada por una autoridad distinta de la Fiscalía General del Estado, deberá
+ser comunicada inmediatamente a la o el fiscal, dejando constancia de la fecha y hora de la
+inmovilización y de su comunicación. La falta o demora en esta comunicación no suspenderá ni
+reiniciará el cómputo del plazo previsto en el primer párrafo de este numeral. Cuando la diligencia
+no pueda practicarse dentro de dicho plazo por imposibilidad material o técnica, caso fortuito,
+fuerza mayor o demora en la comunicación de la inmovilización no imputable a la Fiscalía que impida
+practicarla oportunamente, la o el fiscal dejará constancia motivada de esta circunstancia. Vencido
+el plazo, la inmovilización solo podrá mantenerse mediante decisión judicial motivada, a solicitud
+de la o el fiscal, por el tiempo estrictamente necesario para practicar la diligencia. Practicada la
+diligencia y asegurados los indicios indispensables, la o el fiscal dispondrá inmediatamente la
+liberación de la unidad de carga y de las mercancías lícitas no vinculadas con la infracción, salvo
+que, a solicitud motivada de la o el fiscal, la o el juzgador disponga la retención temporal de la
+unidad de carga por resultar estrictamente necesaria para la investigación. Si la retención recae
+únicamente sobre la estructura de la unidad de carga, las mercancías lícitas no vinculadas con la
+infracción serán liberadas inmediatamente
+
+== 459 | reforma | R.O.-8S. 407, 11-XI-2026, p. 25
+6. En las inspecciones de mercancías, unidades de carga o medios de transporte, ninguna persona
+podrá ser obligada a suscribir documentos que contengan declaraciones de autoría, posesión o
+responsabilidad penal. La firma del acta dejará constancia únicamente de la presencia de la persona
+en la diligencia y no implicará aceptación de su contenido ni reconocimiento de responsabilidad. La
+persona podrá formular observaciones, que se incorporarán al acta. El acceso y la entrega de copias
+se sujetarán a las reglas aplicables a la investigación previa o al proceso penal, según corresponda
+
+== 493.1 | agrega | R.O.-8S. 407, 11-XI-2026, pp. 25 a 27
+Cooperación eficaz reforzada en delincuencia organizada. - La persona investigada o procesada por
+delitos de delincuencia organizada que, voluntariamente, con asistencia de su defensa técnica y
+mediante acuerdo escrito con la Fiscalía, proporcione información precisa, verídica y comprobable, o
+aporte elementos documentales o materiales concretos, pertinentes y verificables, vinculados
+directamente con los hechos investigados, podrá acceder a una pena no menor al siete por ciento del
+mínimo de la pena fijada para la infracción, sin que la pena resultante pueda ser inferior a un año
+de privación de libertad, siempre que dichos aportes contribuyan de manera determinante a que las
+autoridades competentes alcancen al menos uno de los siguientes resultados: 1. La identificación,
+localización o captura de personas que ejerzan funciones de dirección, financiamiento, mando o
+control. 2. La localización, inmovilización o recuperación de bienes y activos vinculados con la
+organización. 3. La prevención de un delito grave e inminente o la desarticulación total o parcial
+de la organización. La o el fiscal acreditará motivadamente el resultado concreto de la cooperación
+y el cumplimiento del acuerdo, y propondrá a la o al juzgador la pena aplicable. La o el juzgador
+verificará su eficacia y determinará motivadamente la pena considerando la oportunidad, relevancia y
+eficacia de la cooperación y el resultado obtenido. Una vez verificado el cumplimiento de los
+requisitos legales y la eficacia de la cooperación, la pena impuesta no podrá ser superior a la
+acordada con la Fiscalía. Quien haya ejercido funciones de dirección, financiamiento, mando o
+control solo podrá acceder al beneficio cuando la información permita identificar, localizar o
+capturar a otros responsables que ejerzan funciones equivalentes o de superior jerarquía dentro de
+la misma u otra organización, o contribuya directamente a la desarticulación total o parcial del
+grupo de delincuencia organizada. La reducción de la pena privativa de libertad no se aplicará a las
+penas impuestas por delitos contra la vida o contra la integridad sexual y reproductiva de niñas,
+niños o adolescentes
+
+== 523 | reforma | R.O.-8S. 407, 11-XI-2026, p. 27
+De manera adicional al impedimento, se podrá disponer la entrega inmediata del pasaporte u otro
+documento de viaje de la persona procesada a la autoridad que se designe para su custodia. La
+entrega del pasaporte u otro documento de viaje será registrada en actas y su devolución procederá
+de manera inmediata una vez que la prohibición de ausentarse del país haya cesado o haya sido
+revocada conforme a las reglas de este Código
+
+== 534 | reforma | R.O.-8S. 407, 11-XI-2026, pp. 27 y 28
+En los procesos por delitos de delincuencia organizada, lavado de activos, terrorismo y financiación
+del terrorismo, trata de personas, secuestro extorsivo, extorsión, sicariato, tráfico ilícito de
+armas y actividad ilícita de recursos mineros, y delitos por la producción o tráfico ilícito de
+sustancias catalogadas sujetas a fiscalización, para determinar el riesgo procesal, la o el juzgador
+valorará de manera individualizada los elementos de convicción relacionados con la estructura,
+permanencia, capacidad económica, armada o logística, control territorial o redes de apoyo de la
+organización, que estén vinculados con la persona procesada, cuando estos evidencien un riesgo
+concreto de fuga, obstaculización de la investigación o intimidación de víctimas, testigos, peritos
+u otros intervinientes en el proceso. La o el fiscal podrá justificar, con base en estos elementos,
+la insuficiencia de las medidas cautelares no privativas de libertad
+
+== 536 | reforma | R.O.-8S. 407, 11-XI-2026, pp. 28 y 29
+La falta de pronunciamiento o comparecencia de la o el fiscal no constituirá, por sí sola,
+fundamento para sustituir la medida de prisión preventiva. La o el juzgador resolverá de manera
+motivada conforme a los presupuestos constitucionales y legales aplicables. La sustitución de la
+prisión preventiva procederá cuando la o el juzgador verifique que han variado o desaparecido las
+circunstancias que justificaron su imposición y que los riesgos procesales pueden ser
+suficientemente controlados mediante medidas cautelares menos gravosas. Para resolver, la o el
+juzgador valorará de manera individualizada, cuando corresponda, los elementos de convicción
+relacionados con la estructura criminal, redes de apoyo, recursos económicos, armas, control
+territorial o mecanismos de intimidación vinculados a la persona procesada, cuando estos evidencien
+un riesgo concreto de fuga, obstaculización de la investigación o intimidación de víctimas,
+testigos, peritos u otros intervinientes en el proceso
+
+== 557 | reforma | R.O.-8S. 407, 11-XI-2026, pp. 31 y 32
+- quita: El ente encargado de la administración y gestión inmobiliaria del sector público regulará | entrega o compensación económica.
+- quita: En caso de que hubiera transcurrido un año | podrán ser enajenados anticipadamente.
+3. El ente encargado de la administración y gestión inmobiliaria del sector público regulará la
+forma de administración, custodia, enajenación, producción y cuidado de los bienes incautados, de
+conformidad con este Código y la normativa aplicable, a fin de procurar su adecuada conservación y,
+en caso de devolución, su entrega o compensación económica
+12. Tratándose de bienes incautados susceptibles de aprovechamiento social, comunitario, productivo,
+educativo, sanitario, asistencial, cultural o ambiental, el ente encargado de la administración y
+gestión inmobiliaria del sector público podrá asignarlos, a través de convenios de uso, a entidades
+del sector público y a personas jurídicas de derecho privado sin fines de lucro legalmente
+constituidas, cuando esta medida resulte idónea para preservar su valor, utilidad o función social.
+La asignación será temporal, revocable e individualizada, no implicará transferencia de dominio y
+estará sujeta a inventario, trazabilidad, control periódico y a la prohibición de enajenar, gravar,
+transferir o destinar el bien a fines distintos de los autorizados. La entidad o persona jurídica
+asignataria será responsable del mantenimiento y restitución del bien durante el período de
+asignación, sin perjuicio de los derechos de terceros de buena fe
+
+== 557.1 | agrega | R.O.-8S. 407, 11-XI-2026, p. 32
+Régimen especial de administración y custodia de bienes incautados. - La incautación y la entrega de
+los bienes al ente encargado de la administración y gestión inmobiliaria del sector público no
+transfieren su dominio al Estado ni los incorporan a su patrimonio. Su administración tendrá como
+finalidad principal la custodia y el resguardo mientras se determine su situación jurídica, sin
+perjuicio de los casos de enajenación anticipada previstos en este Código. La administración y
+custodia se sujetarán al régimen especial previsto en este Código y a la normativa aplicable, de
+conformidad con la naturaleza jurídica de los bienes. No se aplicarán las disposiciones del régimen
+general de administración, utilización y manejo de bienes e inventarios del sector público que
+resulten incompatibles con ese régimen especial, sin perjuicio de la adopción de las medidas
+necesarias para su custodia y conservación. Mientras mantengan la condición de incautados, los
+bienes serán inembargables e imprescriptibles, sin perjuicio de los derechos de terceros de buena
+fe. Las disposiciones sobre mantenimiento preventivo o correctivo previstas para los bienes que
+forman parte del patrimonio de las entidades del sector público no serán aplicables a los bienes
+incautados, sin perjuicio de las acciones necesarias para su adecuada custodia y conservación
+
+== 557.2 | agrega | R.O.-8S. 407, 11-XI-2026, pp. 32 y 33
+Venta anticipada de bienes incautados. - La venta anticipada de bienes incautados procederá
+únicamente en los casos previstos en este Código y cuando resulte necesaria para evitar el
+perecimiento, deterioro, depreciación o pérdida significativa de valor del bien, o cuando los costos
+de conservación sean manifiestamente desproporcionados respecto de su valor. La procedencia y
+necesidad de la venta se sustentarán en un informe técnico emitido por el ente encargado de la
+administración y gestión inmobiliaria del sector público y en un avalúo actualizado, conforme a la
+normativa aplicable. La venta anticipada de bienes muebles, incluidos los perecibles y semovientes,
+así como de bienes inmuebles, requerirá autorización de la o el juzgador, a petición del ente
+encargado de su administración, quien resolverá en audiencia mediante decisión motivada, en el
+término máximo de tres días, contado desde la recepción de la solicitud. Efectuada la venta, el ente
+administrador comunicará su resultado a la o al juzgador competente y notificará a los sujetos
+procesales y a los terceros que hubieren comparecido invocando derechos sobre el bien, dentro del
+término de tres días. El producto íntegro de la venta sustituirá al bien para efectos de la medida
+cautelar y, junto con los rendimientos que genere, permanecerá depositado en la cuenta prevista para
+el efecto, debidamente individualizado y sujeto al resultado del proceso. Cuando una decisión
+ejecutoriada ordene la restitución, se entregará a quien corresponda el producto de la venta y la
+totalidad de los rendimientos financieros efectivamente generados, previa deducción correspondiente
+de los gastos necesarios, razonables y directamente atribuibles a la custodia y conservación del
+bien incautado
+
+== 557.3 | agrega | R.O.-8S. 407, 11-XI-2026, pp. 33 y 34
+Identificación y regularización de vehículos incautados. - Cuando un vehículo incautado presente
+alteraciones o supresiones en sus señas, marcas o elementos de identificación, la autoridad
+competente practicará las pericias necesarias para determinar su identidad y procedencia. La
+asignación de un identificador especial y su registro provisional solo procederán cuando dichas
+pericias hayan concluido y la Fiscalía y la o el juzgador determinen que la actuación no compromete
+la investigación, la prueba ni la cadena de custodia, dentro del término máximo de treinta días
+contado desde la recepción de la solicitud. La marcación o remarcación será ejecutada, cuando
+corresponda, por el órgano técnico especializado, previa disposición de la autoridad judicial
+competente, de conformidad con la normativa aplicable. Una vez realizada esta actuación, la entidad
+nacional competente en materia de registro vehicular efectuará el registro correspondiente. El
+registro dejará constancia de la condición de bien incautado y de la medida cautelar vigente. El
+remarcado y el registro no implicarán transferencia de dominio ni alterarán la titularidad del
+vehículo. Una vez regularizado, y siempre que no exista orden de devolución ni se afecten derechos
+de terceros de buena fe, el vehículo podrá ser objeto de asignación provisional de uso conforme al
+régimen previsto en este Código
+
+== 557.4 | agrega | R.O.-8S. 407, 11-XI-2026, pp. 34 y 35
+Destino de los frutos y recursos generados por los bienes incautados. - Los frutos o recursos
+generados por la administración de los bienes incautados se destinarán a cubrir los gastos de
+mantenimiento y administración de dichos bienes y, si hubiese excedente, este podrá invertirse en
+depósitos o pólizas a plazo fijo en cualquiera de las entidades financieras del país, conforme a la
+normativa aplicable y bajo criterios de seguridad, liquidez y preservación del capital, a efectos de
+obtener mayores rendimientos, hasta que una sentencia ejecutoriada determine su destino definitivo.
+Ordenada la restitución del bien y debidamente notificada la persona a cuyo favor se haya dispuesto,
+los gastos de custodia y conservación que se generen con posterioridad al vencimiento del término
+para su retiro serán a su cargo, siempre que se encuentren debidamente justificados
+
+== 557.5 | agrega | R.O.-8S. 407, 11-XI-2026, pp. 35 y 36
+Bienes no reclamados y declaratoria de abandono. - Transcurridos noventa días desde la incautación
+de un bien, sin que haya sido posible identificar a su titular o, habiendo sido identificado y
+debidamente notificado, este no haya comparecido a acreditar sus derechos sobre el bien, la o el
+juzgador, de oficio o a petición del ente encargado de la administración y gestión inmobiliaria del
+sector público, dispondrá la publicación de tres avisos, en días distintos, dentro del término de
+treinta días, en un medio de comunicación de alcance nacional. Si dentro del término de treinta días
+contado desde la última publicación ninguna persona comparece acreditando derechos sobre el bien, la
+o el juzgador, mediante decisión motivada, podrá autorizar su venta anticipada, siempre que se
+acrediten los requisitos legales para la venta anticipada de bienes incautados. El producto obtenido
+sustituirá al bien para efectos de la medida cautelar, permanecerá debidamente individualizado y
+quedará sujeto al resultado del proceso. Cuando mediante decisión judicial ejecutoriada se haya
+dispuesto la devolución de un bien y la persona a cuyo favor se ordenó haya sido debidamente
+notificada, si el bien no es retirado dentro del término de treinta días contado desde dicha
+notificación, el ente encargado de la administración y gestión inmobiliaria del sector público podrá
+solicitar a la o al juzgador que lo declare en situación de abandono, siempre que en dicha
+notificación se haya advertido expresamente esta consecuencia. La o el juzgador, previa verificación
+del cumplimiento de estas condiciones, resolverá mediante decisión motivada sobre la declaratoria de
+abandono y, de ser procedente, podrá autorizar la enajenación del bien o disponer, según su estado o
+naturaleza, su tratamiento o disposición final, conforme a la regulación aplicable. El producto
+obtenido, de haberlo, será depositado en la cuenta especial para su administración y destino
+conforme a la normativa aplicable, sin perjuicio de los derechos de su titular
+
+== 557.6 | agrega | R.O.-8S. 407, 11-XI-2026, p. 36
+Productos hidrocarburíferos incautados. - Los productos hidrocarburíferos incautados no estarán
+sujetos a la administración o custodia del ente encargado de la administración y gestión
+inmobiliaria del sector público. Una vez practicadas las diligencias probatorias previstas en este
+Código, la o el juzgador dispondrá, mediante decisión motivada, que EP PETROECUADOR ejecute el
+tratamiento o la disposición final de los productos hidrocarburíferos incautados, de conformidad con
+la normativa técnica, ambiental y de seguridad aplicable, garantizando la preservación de los
+elementos probatorios
+
+== 557.7 | agrega | R.O.-8S. 407, 11-XI-2026, pp. 36 y 37
+Custodia especializada de bienes incautados. - Cuando, por su naturaleza, peligrosidad o
+requerimientos técnicos, sanitarios, ambientales o de bienestar animal, los bienes incautados
+requieran condiciones especiales de custodia o conservación, serán entregados a la entidad
+competente conforme a la normativa aplicable. Cuando no exista una entidad expresamente determinada,
+la o el juzgador dispondrá su entrega a una entidad pública o depositario que cuente con la
+capacidad técnica necesaria acreditada. A partir de la entrega material, las obligaciones de
+custodia y conservación corresponderán a la entidad o depositario designado, sin perjuicio de las
+responsabilidades derivadas de actuaciones u omisiones anteriores. La entrega se realizará sin
+perjuicio de la preservación de los elementos probatorios y de la cadena de custodia. Cuando exista
+regulación especial sobre determinados bienes, se aplicará dicha normativa
+
+== 557.8 | agrega | R.O.-8S. 407, 11-XI-2026, p. 37
+Inversiones de dinero incautado. - El ente encargado de la administración y gestión inmobiliaria del
+sector público podrá realizar inversiones con el dinero incautado que se encuentra en las cuentas
+creadas para el efecto, en depósitos a plazo fijo en cualquiera de las entidades financieras del
+país. El capital y la totalidad de los rendimientos efectivamente generados permanecerán sujetos a
+la decisión judicial definitiva. Cuando una decisión ejecutoriada ordene la restitución, se
+devolverán a quien corresponda el capital y la totalidad de los rendimientos atribuibles a este,
+previa deducción correspondiente de los gastos necesarios, razonables y directamente atribuibles a
+las gestiones de administración correspondientes
+
+== 630 | reforma | R.O.-8S. 407, 11-XI-2026, p. 16
+- quita: contra los recursos mineros | contra los recursos mineros
+- quita: oferta de tráfico de influencias | oferta de tráfico de influencias
+contra los recursos mineros, delitos contra la actividad hidrocarburífera, derivados de
+hidrocarburos, gas licuado de petróleo y biocombustibles,
+oferta de realizar tráfico de influencias,

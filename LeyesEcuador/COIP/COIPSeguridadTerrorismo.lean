@@ -249,26 +249,75 @@ def inhabilitacionFinanciacion (condena : Nat) : Nat := 2 * condena
 /-- Financiar pesa lo mismo que los numerales agravados del terrorismo. -/
 theorem financiar_como_terrorismo_agravado : financiacionTerrorismo = terrorismo 1 := rfl
 
-/-- Art. 369: quien financie, dirija o planifique la organización delictiva "será sancionada con
-pena privativa de libertad de veintidós a veintiséis años."
+/-- Qué hace la persona en el grupo de delincuencia organizada (Arts. 369 y 369.4). -/
+inductive RolDelictivo where
+  | colaboradorExterno
+  /-- Se integra y cumple funciones operativas de manera estable o reiterada (Art. 369.4). -/
+  | integranteFuncional
+  | constituyeElGrupo
+  | dirigeOFinancia
+  deriving Repr, DecidableEq
 
-Art. 369: "Los demás colaboradores serán sancionados con pena privativa de libertad de diez a trece
-años."
+/-- Art. 369: quien constituye el grupo "será sancionada con pena privativa de libertad de veintidós a
+veintiséis años."
 
-Art. 369: "La pena privativa de libertad será de veintiséis a treinta años" si el propósito es uno de
-los delitos de la lista; "En este caso, los colaboradores serán sancionados con pena privativa de
-libertad de diecinueve a veintidós años." -/
-def delincuenciaOrganizada (colaborador delitoListado : Bool) : Rango :=
-  match colaborador, delitoListado with
-  | false, false => rangoAnios 22 26
-  | true, false => rangoAnios 10 13
-  | false, true => rangoAnios 26 30
-  | true, true => rangoAnios 19 22
+Art. 369: "Será sancionada con pena privativa de libertad de veintiséis a treinta años" la persona que
+lo dirija o "financie de manera permanente o reiterada su funcionamiento."
 
-/-- El colaborador siempre arriesga menos que quien dirige o financia. -/
-theorem colaborador_menos (l : Bool) :
-    (delincuenciaOrganizada true l).max < (delincuenciaOrganizada false l).min := by
+Art. 369: el colaborador externo "será sancionada con pena privativa de libertad de diez a trece años."
+
+Art. 369: con un propósito de la lista, la pena "será de veintiséis a treinta años para la persona que
+realice cualquiera de las conductas previstas en el primer inciso, y de treinta a treinta y cuatro años
+para quien realice las conductas previstas en el segundo inciso". En ese caso "el colaborador externo
+será sancionado con pena privativa de libertad de diecinueve a veintidós años".
+
+Art. 369.4: la pertenencia funcional "será sancionada con pena privativa de libertad de trece a
+dieciséis años."
+
+Art. 369.4: "La pena privativa de libertad será de veintidós a veintiséis años cuando la persona conozca
+que el grupo tenga como finalidad cometer" los delitos de la lista. -/
+def delincuenciaOrganizada (rol : RolDelictivo) (delitoListado : Bool) : Rango :=
+  match rol, delitoListado with
+  | .colaboradorExterno, false => rangoAnios 10 13
+  | .integranteFuncional, false => rangoAnios 13 16
+  | .constituyeElGrupo, false => rangoAnios 22 26
+  | .dirigeOFinancia, false => rangoAnios 26 30
+  | .colaboradorExterno, true => rangoAnios 19 22
+  | .integranteFuncional, true => rangoAnios 22 26
+  | .constituyeElGrupo, true => rangoAnios 26 30
+  | .dirigeOFinancia, true => rangoAnios 30 34
+
+/-- A más responsabilidad en el grupo, más pena: el máximo de un rol no pasa del mínimo del
+siguiente. -/
+theorem roles_escalonados (l : Bool) :
+    (delincuenciaOrganizada .colaboradorExterno l).max ≤
+      (delincuenciaOrganizada .integranteFuncional l).min ∧
+    (delincuenciaOrganizada .integranteFuncional l).max ≤
+      (delincuenciaOrganizada .constituyeElGrupo l).min ∧
+    (delincuenciaOrganizada .constituyeElGrupo l).max ≤
+      (delincuenciaOrganizada .dirigeOFinancia l).min := by
   cases l <;> decide
+
+/-- Treinta a treinta y cuatro años no tiene numeral en la tabla de multas del Art. 70 (I-506). -/
+theorem dirigir_con_delito_listado_sin_multa :
+    escalaDe (delincuenciaOrganizada .dirigeOFinancia true) = none := by decide
+
+/-- Art. 369.2: captar a personas adultas para el grupo "será sancionada con pena privativa de libertad de
+diez a trece años."
+
+Art. 369.2: "La pena será de trece a dieciséis años cuando cualquiera de las conductas descritas se
+cometa abusando de una relación de autoridad, cuidado, confianza o subordinación". -/
+def captacionDeAdultos (abusoDeRelacion : Bool) : Rango :=
+  if abusoDeRelacion then rangoAnios 13 16 else rangoAnios 10 13
+
+/-- Art. 369.3: poner infraestructura a disposición del grupo "será sancionada con pena privativa de
+libertad de diez a trece años."
+
+Art. 369.3: "La pena privativa de libertad será de trece a dieciséis años cuando la persona tenga
+conocimiento de que la infraestructura es empleada para almacenar u ocultar armas de fuego", drogas,
+maquinaria minera o activos ilícitos, o para retener personas. -/
+def infraestructuraParaElGrupo (sabeDelUsoGrave : Bool) : Rango :=
+  if sabeDelUsoGrave then rangoAnios 13 16 else rangoAnios 10 13
 
 /-- Art. 369: la organización tiene el propósito de cometer "delitos sancionados con pena privativa
 de libertad de más de cinco años". La pena del delito fin se mide por su máximo (I-524). -/
@@ -303,13 +352,17 @@ def seguridadTerrorismo : List Rango :=
     armasNoAutorizadas false, armasNoAutorizadas true, traficoArmas 0, traficoArmas 1, traficoArmas 2,
     usoFraudulentoUniformes 0, usoFraudulentoUniformes 1, usoFraudulentoUniformes 2,
     instigacion, incendio, terrorismo 0, terrorismo 1, terrorismo 2, financiacionTerrorismo,
-    delincuenciaOrganizada false false, delincuenciaOrganizada true false,
-    delincuenciaOrganizada false true, delincuenciaOrganizada true true, reclutamientoFinesDelictivos,
+    delincuenciaOrganizada .colaboradorExterno false, delincuenciaOrganizada .integranteFuncional false,
+    delincuenciaOrganizada .constituyeElGrupo false, delincuenciaOrganizada .dirigeOFinancia false,
+    delincuenciaOrganizada .colaboradorExterno true, delincuenciaOrganizada .integranteFuncional true,
+    delincuenciaOrganizada .constituyeElGrupo true, captacionDeAdultos false, captacionDeAdultos true,
+    infraestructuraParaElGrupo false, infraestructuraParaElGrupo true, reclutamientoFinesDelictivos,
     asociacionIlicita]
 
 /-- Todos los rangos de los Arts. 346 a 370 están bien formados y caben en el Art. 59. -/
 theorem seguridad_terrorismo_validos :
     rangosValidos (desercion :: armaUsoCivil false :: apologia :: penaDesercion true ::
+      delincuenciaOrganizada .dirigeOFinancia true ::
       seguridadTerrorismo) = true := by decide
 
 /-- Los de la lista tienen numeral en el Art. 70. Tres meses a un año (Arts. 357 y 358) no lo

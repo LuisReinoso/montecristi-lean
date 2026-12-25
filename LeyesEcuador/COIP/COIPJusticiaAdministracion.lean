@@ -26,33 +26,114 @@ open Acuerdos
 a tres años." -/
 def adulteracionCombustibles : Rango := rangoAnios 1 3
 
-/-- Art. 264, literal a: "Mínima escala, de dos a seis meses."
+/-- Art. 264, literal a: "Mínima escala, de uno a tres años."
 
-Art. 264, literal b: "Mediana escala, de seis meses a un año."
+Art. 264, literal b: "Mediana escala, de tres a cinco años."
 
-Art. 264, literal c: "Alta Escala, de uno a tres años."
+Art. 264, literal c: "Alta escala, de cinco a siete años."
 
-Art. 264, literal d: "Gran Escala, de tres a cinco años."
+Art. 264, literal d: "Gran escala, de siete a diez años."
 
-Art. 265: en provincias fronterizas, puertos o mar territorial se sanciona "Con las mismas penas del
-artículo anterior". La escala la fija la Autoridad competente y el modelo la recibe como dato. -/
-def comercioIlegalCombustibles : Escala → Rango
-  | .minima => rangoMeses 2 6
-  | .mediana => ⟨meses 6, anios 1⟩
-  | .alta => rangoAnios 1 3
-  | .gran => rangoAnios 3 5
+Art. 265: en provincias fronterizas, puertos o mar territorial cada escala tiene su pena.
 
-/-- La gran escala de combustibles pesa como la mínima escala de drogas (Art. 220). -/
-theorem combustibles_gran_como_drogas_minima :
-    comercioIlegalCombustibles .gran = Escala.minima.pena := rfl
+Art. 265, literal a: "Mínima escala, de tres a cinco años."
 
-/-- Art. 266: la sustracción de hidrocarburos "será sancionada con pena privativa de libertad de
-cinco a siete años." -/
-def sustraccionHidrocarburos : Rango := rangoAnios 5 7
+Art. 265, literal b: "Mediana escala, de cinco a siete años."
+
+Art. 265, literal c: "Alta escala, de siete a diez años."
+
+Art. 265, literal d: "Gran escala, de diez a trece años."
+
+Las cantidades de cada escala las fija la autoridad competente y el modelo recibe la escala como
+dato. -/
+def comercioIlegalCombustibles (zonaFronteriza : Bool) : Escala → Rango
+  | .minima => if zonaFronteriza then rangoAnios 3 5 else rangoAnios 1 3
+  | .mediana => if zonaFronteriza then rangoAnios 5 7 else rangoAnios 3 5
+  | .alta => if zonaFronteriza then rangoAnios 7 10 else rangoAnios 5 7
+  | .gran => if zonaFronteriza then rangoAnios 10 13 else rangoAnios 7 10
+
+/-- En la frontera cada escala lleva la pena de la escala siguiente. -/
+theorem frontera_sube_una_escala :
+    comercioIlegalCombustibles true .minima = comercioIlegalCombustibles false .mediana ∧
+    comercioIlegalCombustibles true .mediana = comercioIlegalCombustibles false .alta ∧
+    comercioIlegalCombustibles true .alta = comercioIlegalCombustibles false .gran := by decide
+
+/-- La mediana escala de combustibles pesa como la mínima escala de drogas (Art. 220). -/
+theorem combustibles_mediana_como_drogas_minima :
+    comercioIlegalCombustibles false .mediana = Escala.minima.pena := rfl
+
+/-- Art. 266, literal a: "Mínima escala, de tres a cinco años."
+
+Art. 266, literal b: "Mediana escala, de cinco a siete años."
+
+Art. 266, literal c: "Alta escala, de siete a diez años."
+
+Art. 266, literal d: "Gran escala, de diez a trece años." -/
+def sustraccionHidrocarburos : Escala → Rango
+  | .minima => rangoAnios 3 5
+  | .mediana => rangoAnios 5 7
+  | .alta => rangoAnios 7 10
+  | .gran => rangoAnios 10 13
+
+/-- Sustraer hidrocarburos pesa lo mismo que comerciarlos en la frontera. -/
+theorem sustraer_como_comerciar_en_frontera (e : Escala) :
+    sustraccionHidrocarburos e = comercioIlegalCombustibles true e := by cases e <;> rfl
+
+/-- Cómo suben las penas de los Arts. 264 a 266. -/
+inductive AgravanteHidrocarburos where
+  | ninguna
+  /-- Solo en el Art. 264: vehículos o depósitos modificados a sabiendas. -/
+  | medioModificado
+  /-- Arts. 264 y 265: financiar el crimen organizado; en el 265, también el contrabando. Art. 266:
+  peligro para la vida, daño a la infraestructura o daño ambiental. -/
+  | maximoMasUnTercio
+  deriving Repr, DecidableEq
+
+/-- Art. 264: con medios de transporte modificados "se impondrá el máximo de la escala aplicable."
+
+Art. 264: si se financia o facilita a un grupo de delincuencia organizada, "se impondrá el máximo de la
+pena prevista para la escala aplicable, incrementado en un tercio." -/
+def penaHidrocarburosAgravada (r : Rango) : AgravanteHidrocarburos → Rango
+  | .ninguna => r
+  | .medioModificado => ⟨r.max, r.max⟩
+  | .maximoMasUnTercio => ⟨r.max + r.max / 3, r.max + r.max / 3⟩
+
+/-- El tercio adicional es el mismo que da una agravante general del Art. 47. -/
+theorem tercio_como_agravante_general (r : Rango) :
+    (penaHidrocarburosAgravada r .maximoMasUnTercio).max = (penaSegunCircunstancias r 0 1).max := by
+  simp [penaHidrocarburosAgravada, penaSegunCircunstancias]
+
+/-- Art. 264.1: las cantidades menores a la mínima escala son contravención, con "pena privativa de
+libertad de treinta días." -/
+def contravencionCombustibles : Nat := 30
 
 /-- Art. 267: la persona jurídica "será sancionada con multa de quinientos a mil salarios básicos
-unificados del trabajador en general y clausura temporal o definitiva". -/
+unificados del trabajador en general." -/
 def multaHidrocarburosPersonaJuridica : Rango := multaSBU 500 1000
+
+/-- Art. 267: "Además de la multa, se impondrá la clausura temporal, por un plazo de treinta a ciento
+ochenta días, del local o establecimiento en el que se haya cometido la infracción."
+
+Art. 267: "En caso de reincidencia, se impondrá la clausura definitiva." `none` es la definitiva. -/
+def clausuraHidrocarburos (reincidente : Bool) : Option Rango :=
+  if reincidente then none else some ⟨30, 180⟩
+
+/-- Art. 267.1: el servidor público que use o entregue información institucional para facilitar estos
+delitos "será sancionado con pena privativa de libertad de tres a cinco años". -/
+def informacionHidrocarburos : Rango := rangoAnios 3 5
+
+/-- Art. 78.2: la reparación material al Estado "se calculará multiplicando la cantidad de producto,
+expresada en galones o kilogramos, por la suma del doble del precio unitario oficial de venta en
+terminal y el valor unitario del subsidio estatal aplicable a ese producto".
+
+Art. 78.2: además "se incorporarán al cálculo los costos de reparación y restitución de los bienes
+afectados" y los de restauración ambiental. Todo en centavos. -/
+def reparacionHidrocarburos (cantidad precioTerminal subsidio danioInfraestructura
+    danioAmbiental : Nat) : Nat :=
+  cantidad * (2 * precioTerminal + subsidio) + danioInfraestructura + danioAmbiental
+
+/-- Cien galones a US$ 2 con un subsidio de US$ 0,50 obligan a reparar US$ 450. -/
+example : reparacionHidrocarburos 100 200 50 0 0 = 45000 := by decide
 
 /-! ## Arts. 268 a 277: tutela judicial efectiva -/
 
@@ -344,9 +425,10 @@ def incumplimientoDecisiones : Fin 3 → Rango
   | 2 => ⟨anios 5, anios 5⟩
 
 def justiciaAdministracion : List Rango :=
-  [adulteracionCombustibles, comercioIlegalCombustibles .minima,
-    comercioIlegalCombustibles .mediana, comercioIlegalCombustibles .alta,
-    comercioIlegalCombustibles .gran, sustraccionHidrocarburos, prevaricatoJueces false,
+  [adulteracionCombustibles, comercioIlegalCombustibles false .minima,
+    comercioIlegalCombustibles false .mediana, comercioIlegalCombustibles false .alta,
+    comercioIlegalCombustibles false .gran, comercioIlegalCombustibles true .gran,
+    informacionHidrocarburos, prevaricatoJueces false,
     prevaricatoJueces true, prevaricatoAbogados, perjurioOFalsoTestimonio true true,
     perjurioOFalsoTestimonio true false, perjurioOFalsoTestimonio false true,
     perjurioOFalsoTestimonio false false, obstruccionJusticia false, denunciaMaliciosa,

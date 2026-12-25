@@ -50,6 +50,11 @@ inductive ClasePena where
 /-- Art. 59: "Las penas privativas de libertad tienen una duración de hasta cuarenta años." -/
 def penaMaxima : Nat := anios 40
 
+/-- Art. 59: al acumular tres o más delitos dolosos cuyas penas suman más de cuarenta años, "la pena
+resultante no excederá del doble de la pena más grave ni, en ningún caso, de sesenta años". Rige
+para hechos desde el 11 de noviembre de 2026 (R.O.-8S. 407). -/
+def penaMaximaAcumulada : Nat := anios 60
+
 /-- Una pena privativa de libertad cabe en el Art. 59 si no pasa de cuarenta años. -/
 def penaValida (dias : Nat) : Bool := decide (dias ≤ penaMaxima)
 
@@ -80,29 +85,57 @@ theorem masGrave_le_sum (penas : List Nat) : masGrave penas ≤ penas.sum := by
     simp only [masGrave, List.foldr_cons, List.sum_cons] at *
     exact Nat.max_le.2 ⟨Nat.le_add_right a _, Nat.le_trans ih (Nat.le_add_left _ a)⟩
 
-/-- Art. 20: "Cuando a una persona le son atribuibles varios delitos autónomos e independientes se
-acumularán las penas hasta un máximo del doble de la pena más grave, sin que por ninguna razón
-exceda los cuarenta años." Las penas se suman y la suma se corta en el doble de la más grave y en
-cuarenta años (I-503). -/
-def concursoReal (penas : List Nat) : Nat :=
-  min penas.sum (min (2 * masGrave penas) penaMaxima)
+/-- Tope de años de la acumulación. Art. 20: la regla es "sin que la pena acumulada exceda de cuarenta
+años, salvo la excepción prevista en el inciso siguiente."
 
-/-- Art. 55: "La acumulación de penas privativas de libertad procede hasta un máximo de cuarenta
-años." Ningún concurso pasa de ese techo. -/
-theorem concurso_real_hasta_cuarenta (penas : List Nat) : concursoReal penas ≤ penaMaxima := by
+Art. 20: la excepción rige "Cuando concurran tres o más delitos dolosos, autónomos e independientes, y
+la suma de las penas privativas de libertad individualmente determinadas para cada uno exceda de
+cuarenta años". Ahí el tope es de sesenta. Solo cuentan las penas de los delitos dolosos (I-545). -/
+def topeAcumulacion (dolosas : List Nat) : Nat :=
+  if 3 ≤ dolosas.length ∧ penaMaxima < dolosas.sum then penaMaximaAcumulada else penaMaxima
+
+/-- Art. 20: "Cuando a una persona se le atribuyan dos o más delitos autónomos e independientes, las
+penas se acumularán hasta un máximo equivalente al doble de la pena más grave". Las penas se suman y
+la suma se corta en el doble de la más grave y en el tope de años (I-503). -/
+def concursoReal (dolosas otras : List Nat) : Nat :=
+  min (dolosas ++ otras).sum (min (2 * masGrave (dolosas ++ otras)) (topeAcumulacion dolosas))
+
+theorem tope_acumulacion_entre_40_y_60 (dolosas : List Nat) :
+    penaMaxima ≤ topeAcumulacion dolosas ∧ topeAcumulacion dolosas ≤ penaMaximaAcumulada := by
+  have : penaMaxima ≤ penaMaximaAcumulada := by decide
+  simp only [topeAcumulacion]
+  split <;> omega
+
+/-- Art. 55: tres o más delitos dolosos se acumulan "sin que la pena resultante exceda de sesenta
+años". Ningún concurso pasa de ese techo. -/
+theorem concurso_real_hasta_sesenta (dolosas otras : List Nat) :
+    concursoReal dolosas otras ≤ penaMaximaAcumulada := by
+  have := (tope_acumulacion_entre_40_y_60 dolosas).2
   simp only [concursoReal]
   omega
 
+/-- Con menos de tres delitos dolosos el techo sigue en cuarenta años. -/
+theorem concurso_real_hasta_cuarenta (dolosas otras : List Nat) (h : dolosas.length < 3) :
+    concursoReal dolosas otras ≤ penaMaxima := by
+  have ht : topeAcumulacion dolosas = penaMaxima := by
+    simp only [topeAcumulacion]
+    rw [ite_eq_right]
+    omega
+  simp only [concursoReal, ht]
+  omega
+
 /-- Nunca se acumula más que el doble de la pena más grave. -/
-theorem concurso_real_hasta_el_doble (penas : List Nat) :
-    concursoReal penas ≤ 2 * masGrave penas := by
+theorem concurso_real_hasta_el_doble (dolosas otras : List Nat) :
+    concursoReal dolosas otras ≤ 2 * masGrave (dolosas ++ otras) := by
   simp only [concursoReal]
   omega
 
 /-- Acumular nunca da menos que la pena más grave, si esta cabe en los cuarenta años. -/
-theorem concurso_real_no_baja_de_la_mas_grave (penas : List Nat)
-    (h : masGrave penas ≤ penaMaxima) : masGrave penas ≤ concursoReal penas := by
-  have := masGrave_le_sum penas
+theorem concurso_real_no_baja_de_la_mas_grave (dolosas otras : List Nat)
+    (h : masGrave (dolosas ++ otras) ≤ penaMaxima) :
+    masGrave (dolosas ++ otras) ≤ concursoReal dolosas otras := by
+  have := masGrave_le_sum (dolosas ++ otras)
+  have := (tope_acumulacion_entre_40_y_60 dolosas).1
   simp only [concursoReal]
   omega
 
@@ -112,19 +145,24 @@ def concursoIdeal (penas : List Nat) : Nat := masGrave penas
 
 /-- Una sola conducta que encaja en varios tipos nunca se castiga más que varios delitos
 independientes con las mismas penas. -/
-theorem ideal_no_supera_real (penas : List Nat) (h : masGrave penas ≤ penaMaxima) :
-    concursoIdeal penas ≤ concursoReal penas :=
-  concurso_real_no_baja_de_la_mas_grave penas h
+theorem ideal_no_supera_real (dolosas otras : List Nat)
+    (h : masGrave (dolosas ++ otras) ≤ penaMaxima) :
+    concursoIdeal (dolosas ++ otras) ≤ concursoReal dolosas otras :=
+  concurso_real_no_baja_de_la_mas_grave dolosas otras h
 
 /-- Diez y tres años se suman: trece, menos que el doble de diez. -/
-example : concursoReal [anios 10, anios 3] = anios 13 := by decide
+example : concursoReal [anios 10, anios 3] [] = anios 13 := by decide
 
 /-- Seis delitos de un año y uno de cinco suman once años; el tope es el doble de cinco. -/
-example : concursoReal [anios 5, anios 1, anios 1, anios 1, anios 1, anios 1, anios 1] =
+example : concursoReal [anios 5, anios 1, anios 1, anios 1, anios 1, anios 1, anios 1] [] =
     anios 10 := by decide
 
-/-- Tres penas de veintiséis años se cortan en cuarenta. -/
-example : concursoReal [anios 26, anios 26, anios 26] = penaMaxima := by decide
+/-- Tres delitos dolosos de veintiséis años llegan al doble de la pena más grave, cincuenta y dos. Con
+la ley anterior se cortaban en cuarenta. -/
+example : concursoReal [anios 26, anios 26, anios 26] [] = anios 52 := by decide
+
+/-- Si uno de los tres no es doloso, rige el techo de cuarenta. -/
+example : concursoReal [anios 26, anios 26] [anios 26] = penaMaxima := by decide
 
 /-! ## Arts. 39 y 43: tentativa y complicidad -/
 

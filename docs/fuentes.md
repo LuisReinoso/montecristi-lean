@@ -274,6 +274,20 @@ R.O.-S. 180, 10-II-2014. El texto base está en `data/raw/registro-oficial/coip.
 | Ediciones Legales, publicado por la Defensoría Pública | 2-X-2026 (R.O.-7S. 382) | <https://biblioteca.defensoria.gob.ec/bitstream/37000/3817/19/C%c3%b3digo%20Org%c3%a1nico%20Integral%20Penal%2c%20COIP......pdf> |
 | Lexis, publicado por la Presidencia de la República | 26-II-2024 | <https://www.presidencia.gob.ec/wp-content/uploads/2024/04/CODIGO_ORGANICO_INTEGRAL_PENAL_COIP.pdf> |
 
+La copia de Ediciones Legales es anterior a dos leyes de noviembre de 2026:
+
+| Ley | Registro Oficial | Qué cambia |
+|-----|------------------|------------|
+| Trata de personas | [R.O.-6S. 405, 9-XI-2026](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiMWJjMzM4ZDAtOGNlZC00NmUxLWI1ZmYtNzEyYmE4ZTExNzFmLnBkZiJ9) | Arts. 91, 92 y un 163.2 nuevo |
+| Ley Antimafias | [R.O.-8S. 407, 11-XI-2026](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNDhmODk3ZDktMTRhNC00YTM1LWEyN2EtZGMxOWI2ZjU1Y2UyLnBkZiJ9) | Arts. 20, 47, 55, 59, 65, 69, 262, 264 a 267, 369, 417, 444, 459, 523, 534, 536, 557 y 630; 17 artículos nuevos y un 267.1 con otro contenido |
+
+Las dos rigen desde su publicación. Su texto está en `data/reformas/coip.txt`; el del R.O.-8S. 407 se
+publicó como imagen y se transcribió. No se encontró otra copia con la que compararlo. Las dos agregan
+un Art. 163.2 distinto (matrimonio forzoso y desplazamiento forzado) y no se encontró una fe de
+erratas: el ledger les da una sola fila. Las penas nuevas rigen para hechos posteriores; para los
+anteriores, el modelo ya no da la pena que regía. El 17 de diciembre de 2026 la prensa informó que la
+Asamblea aprobó otra reforma al COIP; hasta el 24 no estaba en el Registro Oficial.
+
 Las citas se comparan con la copia de Ediciones Legales, la más reciente que se encontró en un
 sitio del Estado. La copia de Lexis del SERCOP (2026) no respondió desde este entorno. La de la
 Presidencia no trae las reformas de 2024 a 2026.
