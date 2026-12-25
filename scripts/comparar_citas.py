@@ -78,6 +78,7 @@ norms = {
     "lopd": ("Discapacidades", "lopd-edicioneslegales-2025.pdf"),
     "coplafip": ("Coplafip", "coplafip-lexis-2025.pdf"),
     "lopdp": ("LOPDP", "lopdp-lexis-cpccs-2021.pdf"),
+    "losncp": ("ContratacionPublica", "losncp-edicioneslegales-2025.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -196,6 +197,12 @@ for norm, file_name in current_files.items():
     # El COPLAFIP escribe un innumerado con dos puntos ("Art. (..).-").
     if norm == "coplafip":
         current = current.replace("Art. (..).-", "Art. (...).-")
+
+    # La copia de la LOSNCP marca los cortes de palabra con "¬" y escribe el
+    # encabezado del Art. 89 sin punto ("Art. 89- Devolución").
+    if norm == "losncp":
+        current = re.sub(r"¬\s*", "", current)
+        current = current.replace("Art. 89- ", "Art. 89.- ")
 
     # Cuando una sentencia cambia un artículo, Lexis copia el texto anterior
     # en una nota (Art. 459 del Código del Trabajo). Ese texto ya no rige.

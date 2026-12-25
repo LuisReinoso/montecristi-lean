@@ -903,6 +903,52 @@ El 25-XII-2026 se buscó en la web y en el buscador de la Corte Constitucional: 
 ni una sentencia que cambie los artículos formalizados.
 
 
+## Ley Orgánica del Sistema Nacional de Contratación Pública
+
+R.O.-S. 395, 4-VIII-2008. Los 121 artículos de hoy son los que puso la ley reformatoria del
+R.O.-4S. 140, 7-X-2025, más el Art. 35.1 y dos incisos de diciembre de 2026.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Ediciones Legales, publicado por la ESPE | R.O.-4S. 140, 7-X-2025 | <https://usgn.espe.edu.ec/wp-content/uploads/2026/01/1.-Ley-Organica-del-Sistema-Nacional-de-Contratacion-Publica.pdf> |
+| Ley Orgánica Reformatoria a la LOSNCP, R.O.-4S. 140 (imagen) | 7-X-2025 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiNjU4MDg5ZDYtZmJlZC00NDk0LTkyZjktZDZhYjk5NWMzYTkyLnBkZiJ9> |
+| Fe de erratas, R.O.-7S. 141 | 8-X-2025 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTBiMmIyZjAtYThhOS00ZDY1LWE1ZDYtZDVjMjAwNjZkNTUyLnBkZiJ9> |
+| Ley Orgánica Reformatoria al COOTAD, R.O.-3S. 425 (imagen) | 9-XII-2026 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiZDQ1OTgxMTQtOTYwOS00ZWVkLWJkOGEtODZlYmQzM2MxOGFmLnBkZiJ9> |
+
+El archivo local es `data/raw/comparacion/losncp-edicioneslegales-2025.pdf`. Los Arts. 1 a 121 de la copia se
+compararon palabra por palabra con el OCR del R.O.-4S. 140 y no hay diferencias de texto.
+
+### Qué texto rige
+
+- La Ley Orgánica de Integridad Pública (R.O.-3S. 68, 26-VI-2025) reformó esta ley. La sentencia 52-25-IN/25
+  (R.O. E.C. 96, 3-X-2025) la declaró inconstitucional.
+- Cuatro días después, el R.O.-4S. 140 sustituyó todo el articulado. La fe de erratas corrige la numeración de
+  dos artículos de la ley reformatoria y la fecha de aprobación, no el texto de la LOSNCP.
+- La Ley Reformatoria del COOTAD agregó el Art. 35.1 y un inciso a los Arts. 71 y 107. La copia no los trae: están
+  transcritos en `data/reformas/losncp.txt`, revisados contra las páginas 53 y 54 de la edición.
+- El R.O.-6S. 142 (13-X-2025) reforma el Código Monetario, no esta ley.
+- Transitoria primera del R.O.-4S. 140: los procedimientos y contratos anteriores, también los que empezaron con
+  la Ley de Integridad Pública, siguen con la norma de la fecha en que empezaron. El modelo cubre solo el texto
+  de hoy.
+- Las disposiciones generales y transitorias no están en el ledger. El Reglamento (Decreto 193, R.O.-9S. 153,
+  28-X-2025) tampoco: donde la Ley le deja una cifra, entra como dato.
+
+### Corte Constitucional
+
+- Sentencia 36-22-IN/26, 19-II-2026 (R.O. E.C. 189, 26-III-2026): <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiOTJmNjE5NWUtNzg4ZS00ZThjLWIzM2MtOWZlMTUwY2NkNGViLnBkZiJ9>. Desestima la
+  demanda. Dice que el Art. 63 de hoy reproduce el anterior Art. 58.2 (párr. 23) y que la restricción de impugnar
+  solo el precio ya se examinó en la sentencia 2-14-IN/21 (párrs. 31 y 32).
+- La misma sentencia recuerda que la 87-20-IN/23 anuló la frase del anterior Art. 95 que cerraba las acciones
+  constitucionales contra la terminación unilateral (párr. 35). El texto de hoy no la repite.
+- En la búsqueda de la Corte no apareció una sentencia que anule artículos del texto de octubre de 2025.
+
+### Errores del texto
+
+- La copia corta palabras con "¬" y escribe "Art. 89- Devolución" sin punto; `scripts/comparar_citas.py` lo corrige
+  solo para esta norma. Dice "precio jijo" por "precio fijo" (Art. 99).
+- El Art. 68 remite al "artículo 58.3", de la numeración anterior, y el Art. 72 al "artículo precedente", que hoy
+  trata de otra cosa (I-2113). Son errores de la ley, no de la copia.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en

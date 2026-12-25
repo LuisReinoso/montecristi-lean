@@ -7988,3 +7988,231 @@ LopdpSensibles.lean,41,lopdp,11,sí,no,1.0,7 26,26 30,sí,respetar en lo esencia
 LopdpSensibles.lean,43,lopdp,14,sí,no,1.0,7 26,26 30,sí,establecer medidas adecuadas y específicas para proteger los intereses y derechos fundamentales del titular
 LopdpSensibles.lean,46,lopdp,18,sí,no,1.0,7 26,26,sí,cuando el tratamiento de los datos de salud se sujete a las disposiciones contenidas en la presente ley
 LopdpSensibles.lean,64,lopdp,16,sí,no,1.0,26,26,sí,queda prohibido el tratamiento de datos personales sensibles salvo que concurra alguna de las siguientes circunstancias
+ContratacionAmbito.lean,38,losncp,39,sí,no,1.0,1,1,sí,esté integrado en el cincuenta 50 por ciento o más con participación estatal y en general toda contratación en que se ut
+ContratacionAmbito.lean,57,losncp,35,sí,no,1.0,1,1,sí,individualmente o en su sumatoria lleguen hasta a un monto máximo equivalente a usd 20 000 dólares de los estados unidos
+ContratacionAmbito.lean,78,losncp,15,sí,no,1.0,10,10,sí,el presidente de la república o su delegado quien lo presidirá y tendrá voto dirimente
+ContratacionAmbito.lean,95,losncp,17,sí,no,1.0,13,13,sí,en forma obligatoria y gratuita en un término máximo de cinco 5 días de producida la solicitud
+ContratacionAmbito.lean,102,losncp,17,sí,no,1.0,19,19,sí,dentro del término de diez 10 días posterior a la fecha en la cual ocurrió la detección
+ContratacionAmbito.lean,103,losncp,10,sí,no,1.0,19,19,sí,dentro del mismo plazo contado desde la ocurrencia del hecho
+ContratacionAmbito.lean,124,losncp,32,sí,no,1.0,19 35,19,sí,los actores de la economía popular y solidaria artesanos las microempresas así como los pertenecientes a la agricultura
+ContratacionAmbito.lean,158,losncp,19,sí,no,1.0,20 113,20,sí,ser declarado contratista incumplido o adjudicatario fallido durante el tiempo de cinco 5 años y tres 3 años respectivam
+ContratacionAmbito.lean,160,losncp,13,sí,no,1.0,20 113,113,sí,el consultor sea suspendido del rup por el plazo de cinco 5 años
+ContratacionAmbito.lean,160,losncp,20,sí,no,1.0,20 113,20,sí,es causa de suspensión definitiva de un proveedor en el rup haber utilizado y entregado para su registro documentación f
+ContratacionAmbito.lean,170,losncp,25,sí,no,1.0,20 33,20,sí,contados a partir de la inscripción de la resolución de terminación unilateral del contrato o de la resolución con la qu
+ContratacionAmbito.lean,184,losncp,10,sí,no,1.0,20,20,sí,una vez superadas las causas o los tiempos de sanción
+ContratacionAmbito.lean,197,losncp,11,sí,no,1.0,20,20 119,sí,recaerán sobre el procurador común y todos los consorciados o partícipes
+ContratacionAmbito.lean,206,losncp,19,sí,no,1.0,22,22,sí,se elaborará y publicará a través del portal de contratación pública hasta el 15 de enero de cada año
+ContratacionComplementarios.lean,20,losncp,10,sí,no,1.0,99,99,sí,causas imprevistas o técnicas debidamente motivadas presentadas con su ejecución
+ContratacionComplementarios.lean,21,losncp,9,sí,no,1.0,99,99,sí,no cabe ninguna de las modalidades de contratos complementarios
+ContratacionComplementarios.lean,27,losncp,16,sí,no,1.0,105,98 105,sí,no serán aplicables las disposiciones contenidas en este capítulo a los contratos integrales por precio fijo
+ContratacionComplementarios.lean,46,losncp,25,sí,no,1.0,102,102,sí,directamente sin necesidad de contrato complementario hasta el cinco por ciento 5 del valor del contrato principal siemp
+ContratacionComplementarios.lean,52,losncp,21,sí,no,1.0,103,103,sí,hasta del dos por ciento 2 del valor del contrato principal para la realización de rubros nuevos mediante órdenes de tra
+ContratacionComplementarios.lean,56,losncp,23,sí,no,1.0,101,101,sí,la suma total de las cuantías de los contratos complementarios no podrá exceder del ocho por ciento 8 del valor del cont
+ContratacionComplementarios.lean,57,losncp,14,sí,no,1.0,101,101,sí,en ningún caso excederá del quince por ciento 15 del valor del contrato principal
+ContratacionComplementarios.lean,83,losncp,21,sí,no,1.0,101,101,sí,el valor de los contratos complementarios de consultoría no podrá exceder del quince por ciento 15 del valor del contrat
+ContratacionComplementarios.lean,90,losncp,8,sí,no,1.0,101,101,sí,el valor de los contratos complementarios de consultoría
+ContratacionComplementarios.lean,105,losncp,21,sí,no,1.0,101,101,sí,la contraloría general del estado tendrá el término de treinta 30 días para emitir su informe caso contrario se consider
+ContratacionComplementarios.lean,119,losncp,13,sí,no,1.0,101,101,sí,solo en casos excepcionales y previo informe favorable del contralor general del estado
+ContratacionComplementarios.lean,120,losncp,15,sí,no,1.0,101,101,sí,podrán alcanzar hasta el treinta y cinco por ciento 35 del valor del contrato principal
+ContratacionComplementarios.lean,143,losncp,20,sí,no,1.0,101,101,sí,la máxima autoridad deberá dar por terminado el contrato iniciar un nuevo proceso de contratación previo los estudios de
+ContratacionComplementarios.lean,158,losncp,24,sí,no,1.0,100,100,sí,a los precios referenciales actualizados de la entidad contratante si los tuviere en caso contrario se los determinará d
+ContratacionComplementarios.lean,171,losncp,17,sí,no,1.0,104,104,sí,excepto en el caso de diferencia en cantidades de obra que no impliquen erogación de recursos adicionales
+ContratacionEjecucion.lean,18,losncp,26,sí,no,1.0,81,81,sí,en el término máximo fijado en cada contrato que no excederá el término de diez 10 días contados desde la fecha de recep
+ContratacionEjecucion.lean,29,losncp,7,sí,no,1.0,81,81,sí,primará la postura del administrador del contrato
+ContratacionEjecucion.lean,43,losncp,17,sí,no,1.0,82,82,sí,se impondrán por cada día de retardo y se calcularán sobre la valoración de la obligación incumplida
+ContratacionEjecucion.lean,45,losncp,6,sí,no,1.0,82,82,sí,en razón del monto del contrato
+ContratacionEjecucion.lean,67,losncp,16,sí,no,1.0,82,82,sí,de manera paralela a la terminación unilateral del contrato o posterior a ella acarrea su ilegalidad
+ContratacionEjecucion.lean,77,losncp,13,sí,no,1.0,82,82,sí,no se podrá exigir el cumplimiento o avance de la ejecución del contrato
+ContratacionEjecucion.lean,97,losncp,16,sí,no,1.0,83,83,sí,errores manifiestos de hecho de transcripción o de cálculo que se hubieren producido de buena fe
+ContratacionEjecucion.lean,98,losncp,25,sí,no,1.0,83,83,sí,no podrán alterar en ningún momento el objeto y alcance de contratación aumentar el precio o el plazo ni tampoco podrán
+ContratacionEjecucion.lean,114,losncp,13,sí,no,1.0,90,90,sí,el contratista está prohibido de ceder los derechos y obligaciones emanados del contrato
+ContratacionEjecucion.lean,118,losncp,23,sí,no,1.0,91,91,sí,con personas inhabilitadas para contratar de acuerdo con esta ley ni podrán superar el treinta 30 por ciento del monto d
+ContratacionEjecucion.lean,133,losncp,19,sí,no,1.0,92,92,sí,exclusivamente en los contratos de obras la entidad contratante designará de manera expresa un fiscalizador o equipo de
+ContratacionEjecucion.lean,144,losncp,7,sí,no,1.0,93,93,sí,existirán una recepción provisional y una definitiva
+ContratacionEjecucion.lean,148,losncp,15,sí,no,1.0,93,93,sí,en el término de diez días contado desde el requerimiento formal de la entidad contratante
+ContratacionEjecucion.lean,157,losncp,30,sí,no,1.0,93,93,sí,no formulare ningún pronunciamiento ni iniciare la recepción dentro de los períodos determinados en el reglamento de est
+ContratacionEjecucion.lean,165,losncp,18,sí,no,1.0,95,95,sí,solo con el pago efectivo de los valores liquidados se extinguen absolutamente las obligaciones derivadas del contrato a
+ContratacionEjecucion.lean,188,losncp,24,sí,no,1.0,96 97,97,sí,cuando el plazo de ejecución contractual sea inferior a sesenta días siempre y cuando la ejecución contractual se la rea
+ContratacionEjecucion.lean,189,losncp,13,sí,no,1.0,96 97,96,sí,serán también reajustables los contratos de consultoría que se suscribieran bajo cualquier modalidad
+ContratacionEjecucion.lean,201,losncp,16,sí,no,1.0,54 98,98 105,sí,no serán aplicables las disposiciones contenidas en este capítulo a los contratos integrales por precio fijo
+ContratacionEjecucion.lean,207,losncp,14,sí,no,1.0,97,97,sí,en el término de cinco 5 días contado desde la recepción de la solicitud
+ContratacionEjecucion.lean,208,losncp,9,sí,no,1.0,97,97,sí,se considerarán calificados tales precios e índice de precios
+ContratacionEspeciales.lean,31,losncp,16,sí,no,1.0,54,54,sí,si el presupuesto referencial de dicha contratación sobrepasa el valor que resulte de multiplicar el coeficiente
+ContratacionEspeciales.lean,32,losncp,11,sí,no,1.0,54,54,sí,el monto del presupuesto inicial del estado del correspondiente ejercicio económico
+ContratacionEspeciales.lean,33,losncp,12,sí,no,1.0,54,54,sí,que la entidad contratante cuente con los estudios completos definitivos y actualizados
+ContratacionEspeciales.lean,75,losncp,20,sí,no,1.0,54 57,54 57,sí,el plazo de ejecución no será sujeto a modificaciones salvo exclusivamente en los casos de fuerza mayor o caso fortuito
+ContratacionEspeciales.lean,76,losncp,9,sí,no,1.0,54 57,57,sí,o por variaciones en el alcance de la ejecución
+ContratacionEspeciales.lean,84,losncp,32,sí,no,1.0,54 57,57,sí,cualquier otro mecanismo de variación de precios salvo variaciones por causales contractualmente estipuladas en el alcan
+ContratacionEspeciales.lean,87,losncp,18,sí,no,1.0,54 57,54,sí,contratos complementarios la inclusión de fórmulas de reajustes de precios o cualquier otro mecanismo de variación de pr
+ContratacionEspeciales.lean,96,losncp,20,sí,no,1.0,54 57,57,sí,si el monto previsto para la contratación cumple con el monto mínimo determinado en el reglamento general de esta ley
+ContratacionEspeciales.lean,97,losncp,10,sí,no,1.0,54 57,57,sí,serán a nivel de diseños e ingeniería básica o conceptual
+ContratacionEspeciales.lean,104,losncp,12,sí,no,1.0,57,57,sí,el período mínimo entre recepción provisional y definitiva será de trece meses
+ContratacionEspeciales.lean,109,losncp,15,sí,no,1.0,54 55 59,55,sí,mediante el procedimiento de licitación sin que se puedan aplicar procedimientos especiales o de excepción
+ContratacionEspeciales.lean,111,losncp,15,sí,no,1.0,54 55 59,59,sí,de manera excepcional se podrá emplear el mecanismo de contratación definido en el artículo 57
+ContratacionEspeciales.lean,112,losncp,12,sí,no,1.0,54 55 59,59,sí,con la aprobación de la máxima autoridad sustentada en informes técnicos respectivos
+ContratacionEspeciales.lean,121,losncp,18,sí,no,1.0,56 107,56,sí,la terminación por mutuo acuerdo de estos contratos procederá exclusivamente por causas de fuerza mayor o caso fortuito
+ContratacionEspeciales.lean,130,losncp,30,sí,no,1.0,58,58,sí,el plazo de duración de toda declaratoria de emergencia no podrá ser mayor a sesenta 60 días y en casos excepcionales po
+ContratacionEspeciales.lean,141,losncp,6,sí,no,1.0,58,58,sí,concreta inmediata imprevista probada y objetiva
+ContratacionEspeciales.lean,151,losncp,8,sí,no,1.0,58,58,sí,la imposibilidad de realizar procedimientos de contratación comunes
+ContratacionEspeciales.lean,162,losncp,22,sí,no,1.0,59,59,sí,tampoco se podrá realizar contrataciones cuyo plazo de ejecución contractual se extienda más allá del tiempo previsto pa
+ContratacionEspeciales.lean,179,losncp,26,sí,no,1.0,59,59,sí,para realizar contrataciones que se encontraban planificadas en la entidad salvo que la contratación fuese estrictamente
+ContratacionEspeciales.lean,185,losncp,17,sí,no,1.0,60,60,sí,en el término máximo de diez 10 días contados desde la fecha de emisión del respectivo informe
+ContratacionExpropiacion.lean,22,losncp,11,sí,no,1.0,61,61,sí,dentro del término de tres 3 días contados desde su expedición
+ContratacionExpropiacion.lean,27,losncp,16,sí,no,1.0,62 63,62,sí,dentro del término máximo de treinta 30 días contados desde la notificación de la resolución respectiva
+ContratacionExpropiacion.lean,28,losncp,6,sí,no,1.0,62 63,62,sí,plazo establecido en el inciso anterior
+ContratacionExpropiacion.lean,33,losncp,33,sí,no,1.0,62,62,sí,el precio acordado no podrá exceder el diez por ciento 10 sobre el valor del avalúo registrado en el catastro municipal
+ContratacionExpropiacion.lean,34,losncp,19,sí,no,1.0,62,62,sí,del cual se deducirá la plusvalía proveniente de obras públicas y de otras ajenas a la acción del propietario
+ContratacionExpropiacion.lean,43,losncp,6,sí,no,1.0,63,63,sí,tomando como precio el avalúo establecido
+ContratacionExpropiacion.lean,44,losncp,13,sí,no,1.0,63,63,sí,consignando el cien por ciento 100 del avalúo certificado por el órgano competente
+ContratacionExpropiacion.lean,67,losncp,6,sí,no,1.0,62,62,sí,se deducirán del precio de venta
+ContratacionExpropiacion.lean,71,losncp,28,sí,no,1.0,62,62,sí,el pago del precio acordado no podrá exceder en ningún caso el plazo de un mes contados a partir de la inscripción de la
+ContratacionExpropiacion.lean,90,losncp,17,sí,no,1.0,63,63,sí,únicamente en cuanto a la determinación de la justa valoración indemnización y el pago por la expropiación
+ContratacionExpropiacion.lean,103,losncp,10,sí,no,1.0,63,63,sí,hasta cinco 5 días hábiles antes de la audiencia única
+ContratacionExpropiacion.lean,115,losncp,27,sí,no,1.0,64,64,sí,una parte inferior al quince por ciento 15 de la propiedad por extensión o precio este podrá exigir que la expropiación
+ContratacionExpropiacion.lean,117,losncp,15,sí,no,1.0,64,64,sí,si no cumple con el tamaño del lote mínimo exigido por el gobierno autónomo descentralizado
+ContratacionExpropiacion.lean,148,losncp,26,sí,no,1.0,65,65,sí,dentro de la misma localidad la indemnización se reducirá al costo del desmontaje remoción transporte y nuevo montaje y
+ContratacionExpropiacion.lean,150,losncp,9,sí,no,1.0,65,65,sí,como un componente adicional del pago por la expropiación
+ContratacionExpropiacion.lean,158,losncp,21,sí,no,1.0,63 68,68,sí,que el precio a pagar se destine a cubrir el monto de la deuda previo acuerdo con el propietario del bien
+ContratacionExpropiacion.lean,160,losncp,6,sí,no,1.0,63 68,68,sí,artículo 58 3 de esta ley
+ContratacionExpropiacion.lean,181,losncp,47,sí,no,1.0,69,69,sí,dentro del plazo de dos 2 años contado desde la fecha en que quede inscrita en el registro de la propiedad la transferen
+ContratacionExpropiacion.lean,190,losncp,16,sí,no,1.0,69,69,sí,en el plazo de tres 3 años contados a partir de la configuración de la causal
+ContratacionExpropiacion.lean,205,losncp,7,sí,no,1.0,69,69,sí,cuando no se hubiere iniciado la acción
+ContratacionExpropiacion.lean,206,losncp,15,sí,no,1.0,69,69,sí,dentro del término de treinta 30 días contados desde la finalización del plazo de negociación
+ContratacionExpropiacion.lean,221,losncp,11,sí,no,1.0,71,71,sí,no se requerirá de declaratoria de utilidad pública o interés social
+ContratacionExpropiacion.lean,225,losncp,11,sí,no,1.0,71,71,sí,los bienes de uso público no estarán sujetos a procesos expropiatorios
+ContratacionExpropiacion.lean,226,losncp,14,sí,no,1.0,71,71,sí,siempre que no se afecte la finalidad al uso o servicio público del bien
+ContratacionExpropiacion.lean,231,losncp,27,sí,no,1.0,71,71,sí,se exceptúan del procedimiento de pública subasta o remate las transferencias de dominio de bienes inmuebles de dominio
+ContratacionExpropiacion.lean,234,losncp,13,sí,no,1.0,71,71,sí,de conformidad con las condiciones requisitos y procedimientos establecidos en el artículo 445
+ContratacionExpropiacion.lean,249,losncp,7,sí,no,1.0,61 72,72,sí,el requisito de certificación y disponibilidad presupuestaria
+ContratacionExpropiacion.lean,250,losncp,14,sí,no,1.0,61 72,72,sí,un certificado acerca de la modalidad de financiamiento empleada para la ejecución del proyecto
+ContratacionExpropiacion.lean,258,losncp,13,sí,no,1.0,72,72,sí,la ocupación del respectivo bien en un plazo no mayor a quince días
+ContratacionGarantias.lean,27,losncp,6,sí,no,1.0,84,84,sí,incondicional irrevocable y de cobro inmediato
+ContratacionGarantias.lean,28,losncp,21,sí,no,1.0,84,84,sí,a la orden de la entidad contratante y cuyo plazo de vigencia sea mayor al estimado para la ejecución del contrato
+ContratacionGarantias.lean,43,losncp,16,sí,no,1.0,84,84,sí,hasta el cumplimiento de su obligación en caso de reincidencia será inhabilitada por dos 2 años
+ContratacionGarantias.lean,66,losncp,23,sí,no,1.0,85,85,sí,si la oferta económica adjudicada fuese inferior al presupuesto referencial en un porcentaje igual o superior al diez 10
+ContratacionGarantias.lean,73,losncp,23,sí,no,1.0,85,85,sí,en los contratos de compraventa de bienes inmuebles y de adquisición de bienes muebles que se entreguen al momento de ef
+ContratacionGarantias.lean,74,losncp,19,sí,no,1.0,85,85,sí,en los contratos cuya cuantía sea menor a multiplicar el coeficiente 0 000002 por el presupuesto inicial del estado
+ContratacionGarantias.lean,80,losncp,13,sí,no,1.0,85,85,sí,por un monto equivalente al cinco 5 por ciento del valor de aquel
+ContratacionGarantias.lean,81,losncp,23,sí,no,1.0,85,85,sí,deberá incrementarse en un monto equivalente al veinte 20 por ciento de la diferencia entre el presupuesto referencial y
+ContratacionGarantias.lean,115,losncp,23,sí,no,1.0,86,86,sí,para recibir el anticipo deberá rendir previamente garantías por igual valor del anticipo que se reducirán en la proporc
+ContratacionGarantias.lean,117,losncp,6,sí,no,1.0,86,86,sí,no deberá rendir la garantía correspondiente
+ContratacionGarantias.lean,126,losncp,12,sí,no,1.0,86,86,sí,descontando de ellas el porcentaje de anticipo contractual que haya sido entregado
+ContratacionGarantias.lean,143,losncp,25,sí,no,1.0,86,86,sí,las cartas de crédito no se considerarán anticipo si su pago está condicionado a la entrega recepción de los bienes u ob
+ContratacionGarantias.lean,149,losncp,17,sí,no,1.0,87,87,sí,el contratista entregará una de las previstas en esta ley por igual valor del bien a suministrarse
+ContratacionGarantias.lean,174,losncp,15,sí,no,1.0,89,89,sí,la garantía de fiel cumplimiento se mantendrá vigente hasta la recepción definitiva real o presunta
+ContratacionGarantias.lean,175,losncp,9,sí,no,1.0,89,89,sí,se reducirá en la proporción que se vaya amortizando
+ContratacionGarantias.lean,175,losncp,7,sí,no,1.0,89,89,sí,subsistirá luego de cumplida la obligación principal
+ContratacionInhabilidades.lean,20,losncp,14,sí,no,1.0,75 76,75,sí,los cónyuges o parientes dentro del cuarto grado de consanguinidad y segundo de afinidad
+ContratacionInhabilidades.lean,57,losncp,12,sí,no,1.0,75,75,sí,no podrán celebrar contratos previstos en esta ley con las entidades contratantes
+ContratacionInhabilidades.lean,58,losncp,6,sí,no,1.0,75,75,sí,quienes consten suspendidos en el rup
+ContratacionInhabilidades.lean,58,losncp,8,sí,no,1.0,75,75,sí,los deudores morosos del estado o sus instituciones
+ContratacionInhabilidades.lean,71,losncp,18,sí,no,1.0,75,75,sí,los que no habiendo estado inhabilitados en el procedimiento precontractual al momento de celebrar el contrato lo estuvi
+ContratacionInhabilidades.lean,117,losncp,17,sí,no,1.0,76,76,sí,salvo que el contrato se refiera a fiscalización supervisión o actualización de los estudios diseños o proyectos
+ContratacionInhabilidades.lean,118,losncp,30,sí,no,1.0,76,76,sí,quedan exentas de esta inhabilidad especial los proveedores que participen en las modalidades de contratación previstas
+ContratacionInhabilidades.lean,121,losncp,19,sí,no,1.0,76,76,sí,en su respectiva jurisdicción su cónyuge o sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad
+ContratacionInhabilidades.lean,122,losncp,26,sí,no,1.0,76,76,sí,en las que los indicados funcionarios servidores o empleados su cónyuge o sus parientes hasta el cuarto grado de consang
+ContratacionInhabilidades.lean,173,losncp,8,sí,no,1.0,78,78,sí,por las causas generales establecidas en la ley
+ContratacionInhabilidades.lean,173,losncp,11,sí,no,1.0,78,78,sí,por haberse prescindido de los procedimientos y las solemnidades legalmente establecidas
+ContratacionInhabilidades.lean,174,losncp,11,sí,no,1.0,78,78,sí,por haber sido adjudicados o celebrados por un órgano manifiestamente incompetente
+ContratacionInhabilidades.lean,179,losncp,6,sí,no,1.0,77,77 108,sí,contra expresa prohibición de esta ley
+ContratacionInhabilidades.lean,180,losncp,8,sí,no,1.0,77,77,sí,sin que proceda reconocer indemnización alguna al contratista
+ContratacionInhabilidades.lean,183,losncp,10,sí,no,1.0,77,77,sí,salvo el que resultare de la liquidación que se practicará
+ContratacionInhabilidades.lean,189,losncp,17,sí,no,1.0,79,79,sí,la existencia de disponibilidad presupuestaria y de los recursos financieros necesarios para el cumplimiento de las obli
+ContratacionInhabilidades.lean,190,losncp,5,sí,no,1.0,79,79,sí,en los casos que corresponda
+ContratacionPrecontractual.lean,19,losncp,18,sí,no,1.0,18,18,sí,exigir a sus oferentes o proveedores la presentación de los documentos ya solicitados para la obtención del rup
+ContratacionPrecontractual.lean,28,losncp,42,sí,no,1.0,23,23,sí,en el término máximo de quince 15 días contados desde la notificación sobre la existencia de justificación para suscribi
+ContratacionPrecontractual.lean,41,losncp,36,sí,no,1.0,19 25,25,sí,no se podrán presentar ofertas en compromiso de consorcio o asociación cuando se trate de procedimientos en los que se c
+ContratacionPrecontractual.lean,43,losncp,10,sí,no,1.0,19 25,19,sí,los integrantes deben constar inscritos y habilitados en el rup
+ContratacionPrecontractual.lean,59,losncp,20,sí,no,1.0,28,28,sí,en ningún procedimiento de contratación sea cual sea su monto o modalidad se cobrará valor alguno por derecho de inscrip
+ContratacionPrecontractual.lean,60,losncp,32,sí,no,1.0,28,28,sí,pagará a la entidad el valor previsto en forma previa en los pliegos y con el cual se cubra exclusivamente los costos de
+ContratacionPrecontractual.lean,81,losncp,13,sí,no,1.0,28,28,sí,en ningún caso se podrán modificar el objeto contractual y el presupuesto referencial
+ContratacionPrecontractual.lean,90,losncp,32,sí,no,1.0,29,29,sí,de no preverse el plazo de vigencia se entenderá que la oferta está vigente hasta la fecha de celebración del contrato p
+ContratacionPrecontractual.lean,119,losncp,56,sí,no,1.0,31,31,sí,a por no haberse presentado oferta alguna b por haber sido inhabilitadas todas las ofertas o la única presentada de conf
+ContratacionPrecontractual.lean,149,losncp,29,sí,no,1.0,32,32,sí,en cualquier momento entre la convocatoria y 24 horas antes de la fecha de presentación de las ofertas la máxima autorid
+ContratacionPrecontractual.lean,166,losncp,24,sí,no,1.0,80,80,sí,una vez que cause estado la resolución de adjudicación correspondiente los contratos de manera general se suscribirán en
+ContratacionPrecontractual.lean,191,losncp,41,sí,no,1.0,33 80,33,sí,adjudicará el contrato al siguiente oferente según un orden de prelación de convenir a los intereses nacionales o instit
+ContratacionPrecontractual.lean,193,losncp,25,sí,no,1.0,33 80,80,sí,si el contrato no se celebrare por causas imputables a la entidad contratante el adjudicatario podrá demandar la corresp
+ContratacionPrecontractual.lean,202,losncp,11,sí,no,1.0,20 33,33,sí,será inhabilitado del rup por el plazo de tres 3 años
+ContratacionPrecontractual.lean,208,losncp,33,sí,no,1.0,39,39,sí,si en un plazo de ocho 8 días de solicitada dicha expresión de interés no existen interesados nacionales o los que manif
+ContratacionPrecontractual.lean,220,losncp,8,sí,no,1.0,40,40,sí,por lo menos título profesional de tercer nivel
+ContratacionPrecontractual.lean,221,losncp,8,sí,no,1.0,40,40,sí,reconocido en el país conforme a la ley
+ContratacionPrecontractual.lean,221,losncp,7,sí,no,1.0,40,40,sí,cuyo plazo sea de hasta seis meses
+ContratacionPrecontractual.lean,230,losncp,8,sí,no,1.0,41,41,sí,tener en su objeto social incluida esta actividad
+ContratacionPrecontractual.lean,231,losncp,18,sí,no,1.0,41,41,sí,ejercer en el país ninguna otra actividad que no sea la consultoría en los campos de su registro
+ContratacionPreferencias.lean,34,losncp,15,sí,no,1.0,35,35,sí,para la aplicación de las medidas de preferencia se utilizará el siguiente orden de prelación
+ContratacionPreferencias.lean,35,losncp,21,sí,no,1.0,35,35,sí,actores de la economía popular y solidaria negocios populares artesanos micro y pequeñas empresas o productores agricult
+ContratacionPreferencias.lean,60,losncp,17,sí,no,1.0,35,35,sí,los proveedores participantes solo podrán beneficiarse de una única medida de preferencia que le resulte más ventajosa
+ContratacionPreferencias.lean,69,losncp,31,sí,no,1.0,37,37,sí,al menos el ochenta por ciento 80 de los servicios contratados y de la mano de obra empleada deberá provenir de dicha ju
+ContratacionPreferencias.lean,91,losncp,45,sí,no,1.0,35.1,35.1,sí,a favor de los proveedores locales y de aquellos oferentes que garanticen que al menos el ochenta por ciento 80 de los s
+ContratacionPreferencias.lean,116,losncp,21,sí,no,1.0,38,38,sí,cuyo capital suscrito pertenezca por lo menos en el 50 a entidades de derecho público o sus subsidiarias nacionales o in
+ContratacionPreferencias.lean,121,losncp,18,sí,no,1.0,38,38,sí,participación accionaria o de capital superior al cincuenta 50 por ciento exclusivamente para actividades específicas en
+ContratacionPreferencias.lean,132,losncp,32,sí,no,1.0,38,38,sí,en actividades complementarias y no esenciales y no podrá exceder del 30 del valor total del contrato cualquier subcontr
+ContratacionPreferencias.lean,140,losncp,8,sí,no,1.0,38,38,sí,la totalidad o la mayor parte del contrato
+ContratacionProcedimientos.lean,53,losncp,12,sí,no,1.0,42 47 48 50,42 47 48 50,sí,diez mil dólares de los estados unidos de américa usd 10 000
+ContratacionProcedimientos.lean,57,losncp,12,sí,no,1.0,42 46 48 50,42,sí,cuando el presupuesto referencial del contrato sea superior a diez mil dólares
+ContratacionProcedimientos.lean,59,losncp,10,sí,no,1.0,42 46 48 50,50,sí,cuya cuantía sea igual o inferior a diez mil dólares
+ContratacionProcedimientos.lean,59,losncp,8,sí,no,1.0,42 46 48 50,50,sí,siempre que no consten en el catálogo electrónico
+ContratacionProcedimientos.lean,60,losncp,22,sí,no,1.0,42 46 48 50,48,sí,cuando la subasta inversa electrónica no sea el procedimiento idóneo y el bien o servicio no se encuentre en el catálogo
+ContratacionProcedimientos.lean,90,losncp,26,sí,no,1.0,50,50,sí,no podrán emplearse como medio de evasión de los procedimientos precontractuales o como una contratación constante y rec
+ContratacionProcedimientos.lean,111,losncp,12,sí,no,1.0,46,46,sí,sin excepción con todas las condiciones establecidas en la ficha técnica correspondiente
+ContratacionProcedimientos.lean,112,losncp,21,sí,no,1.0,46,46,sí,la oferta externa representa una mejora mínima del cinco por ciento 5 en relación con el precio vigente en el catálogo
+ContratacionProcedimientos.lean,121,losncp,17,sí,no,1.0,46,46,sí,cuando las especificaciones técnicas o términos de referencia del bien o servicio requerido difieren de lo catalogado
+ContratacionProcedimientos.lean,145,losncp,30,sí,no,1.0,31 47,47,sí,de existir una sola oferta técnica calificada no se realizará la puja y en su lugar se efectuará la sesión única de nego
+ContratacionProcedimientos.lean,153,losncp,11,sí,no,1.0,47,47,sí,el único objetivo de la sesión será mejorar la oferta económica
+ContratacionProcedimientos.lean,158,losncp,7,sí,no,1.0,47,47,sí,pujan hacia la baja el precio ofertado
+ContratacionProcedimientos.lean,172,losncp,19,sí,no,1.0,48 54 85,48,sí,con un presupuesto referencial que sea inferior al 0 000002 del presupuesto general del estado del correspondiente ejerc
+ContratacionProcedimientos.lean,173,losncp,16,sí,no,1.0,48 54 85,48,sí,micro empresas o profesionales individuales de manera individual o consorciada preferentemente domiciliados en la circun
+ContratacionProcedimientos.lean,192,losncp,39,sí,no,1.0,49,49,sí,no podrá obtener la adjudicación de un nuevo contrato de obra en la misma entidad contratante y por el mismo procedimien
+ContratacionProcedimientos.lean,206,losncp,16,sí,no,1.0,51,51,sí,únicamente podrán participar los proveedores de origen local y que a su vez sean productores nacionales
+ContratacionProcedimientos.lean,208,losncp,9,sí,no,1.0,51,51,sí,o a través de las micro y pequeñas empresas
+ContratacionSanciones.lean,20,losncp,12,sí,no,1.0,20 111,111,sí,suspendidos en el rup por cinco 5 y tres 3 años respectivamente
+ContratacionSanciones.lean,26,losncp,17,sí,no,1.0,113,113,sí,prescribe en el plazo de cinco años contados a partir de la recepción definitiva de los estudios
+ContratacionSanciones.lean,37,losncp,23,sí,no,1.0,113,113,sí,sufriere una variación superior al treinta y cinco por ciento 35 del valor del contrato de obra por causas imputables a
+ContratacionSanciones.lean,38,losncp,24,sí,no,1.0,113,113,sí,se considerará el presupuesto referencial y los rubros a ejecutar según el estudio frente al precio final de la obra sin
+ContratacionSanciones.lean,55,losncp,10,sí,no,1.0,113,113,sí,suspendido del rup por el plazo de cinco 5 años
+ContratacionSanciones.lean,56,losncp,17,sí,no,1.0,113,113,sí,perjuicios técnicos o económicos en la ejecución de los contratos establecidos por la vía judicial o arbitral
+ContratacionSanciones.lean,58,losncp,12,sí,no,1.0,113,113,sí,con la destitución sin derecho a indemnización previo el sumario administrativo respectivo
+ContratacionSanciones.lean,84,losncp,20,sí,no,1.0,114,114,sí,en el plazo máximo de dos 2 meses una vez cumplida la condición de pago establecida en el contrato respectivo
+ContratacionSanciones.lean,92,losncp,22,sí,no,1.0,114,114,sí,una multa no menor de diez 10 salarios básicos unificados que podrá llegar al diez 10 por ciento del valor indebidamente
+ContratacionSanciones.lean,115,losncp,9,sí,no,1.0,112,112,sí,aceptar invitaciones viajes de observación giras promocionales atenciones sociales
+ContratacionSanciones.lean,116,losncp,26,sí,no,1.0,112,112,sí,o cualquier otro tipo de evento solventado por el oferente o contratante para sí para miembros de su familia o terceros
+ContratacionSanciones.lean,122,losncp,17,sí,no,1.0,112,112,sí,los eventos de transferencia de conocimiento que sea en fábrica o para eventos de alta especialidad tecnológica
+ContratacionSanciones.lean,123,losncp,10,sí,no,1.0,112,112,sí,los costos de estas actividades los cubrirá la entidad contratante
+ContratacionSanciones.lean,130,losncp,19,sí,no,1.0,115,115,sí,una vez transcurrido el término de tres 3 días después de concluida cada etapa del procedimiento de contratación pública
+ContratacionSanciones.lean,149,losncp,8,sí,no,1.0,115,115,sí,en el término máximo de siete 7 días
+ContratacionSanciones.lean,149,losncp,7,sí,no,1.0,115,115,sí,en el término de siete 7 días
+ContratacionSanciones.lean,150,losncp,12,sí,no,1.0,115,115,sí,el sercop tendrá el término máximo de quince 15 días para pronunciarse
+ContratacionSanciones.lean,162,losncp,10,sí,no,1.0,117 190,117,sí,podrán utilizar los procesos de mediación y arbitraje en derecho
+ContratacionSanciones.lean,173,losncp,14,sí,no,1.0,117,117,sí,en el caso de obras se podrá utilizar las juntas de resolución de disputas
+ContratacionSanciones.lean,182,losncp,13,sí,no,1.0,118,118,sí,el proceso se lo ventilará ante los tribunales distritales de lo contencioso administrativo
+ContratacionSanciones.lean,197,losncp,6,sí,no,1.0,119,119,sí,aún si la conducta fue culposa
+ContratacionSanciones.lean,212,losncp,12,sí,no,1.0,120,120,sí,la reiteración en el cometimiento de una conducta tipificada y previamente sancionada
+ContratacionSanciones.lean,213,losncp,14,sí,no,1.0,120,120,sí,es cometida dentro de los tres 3 años posteriores a la primera infracción sancionada
+ContratacionSanciones.lean,230,losncp,12,sí,no,1.0,120,120,sí,por un plazo entre sesenta 60 y ciento ochenta 180 días calendario
+ContratacionSanciones.lean,231,losncp,13,sí,no,1.0,120,120,sí,de entre ciento ochenta y un 181 y trescientos sesenta 360 días calendario
+ContratacionSanciones.lean,245,losncp,26,sí,no,1.0,120,120,sí,no impide al contratista continuar ejecutando los contratos o convenios corporativos que se hayan suscrito con anteriori
+ContratacionSanciones.lean,251,losncp,10,sí,no,1.0,121,121,sí,en el término de diez días justifique los hechos producidos
+ContratacionSanciones.lean,256,losncp,10,sí,no,1.0,121,121,sí,resolverá lo que corresponda en el término de diez días
+ContratacionTerminacion.lean,36,losncp,23,sí,no,1.0,106,106,sí,por disolución de la persona jurídica contratista que no se origine en decisión interna voluntaria de los órganos compet
+ContratacionTerminacion.lean,47,losncp,20,sí,no,1.0,106,106,sí,en el término de diez 10 días informen si la persona jurídica cuya disolución se tramita no tiene contratos pendientes
+ContratacionTerminacion.lean,49,losncp,11,sí,no,1.0,106,106,sí,o vencido el antedicho término se dará trámite a la resolución
+ContratacionTerminacion.lean,55,losncp,17,sí,no,1.0,107,107,sí,la entidad no podrá contratar lo que faltare por ejecutar del contrato terminado con el mismo contratista
+ContratacionTerminacion.lean,57,losncp,20,sí,no,1.0,107,107,sí,deberá realizarse en un plazo máximo de dos 2 meses caso contrario la entidad contratante deberá iniciar un nuevo proced
+ContratacionTerminacion.lean,68,losncp,15,sí,no,1.0,107,107,sí,que hayan sido objeto de evaluación técnica jurídica y financiera conforme al artículo 274 1
+ContratacionTerminacion.lean,69,losncp,12,sí,no,1.0,107,107,sí,y cuya terminación contractual se hubiera declarado de conformidad con esta ley
+ContratacionTerminacion.lean,70,losncp,16,sí,no,1.0,107,107,sí,podrá proceder a la contratación inmediata y directa del saldo pendiente de ejecución de la obra
+ContratacionTerminacion.lean,94,losncp,17,sí,no,1.0,108,108,sí,si el valor de las multas supera el monto de la garantía de fiel cumplimiento del contrato
+ContratacionTerminacion.lean,95,losncp,23,sí,no,1.0,108,108,sí,por suspensión de los trabajos por decisión del contratista por más de sesenta 60 días sin que medie fuerza mayor o caso
+ContratacionTerminacion.lean,119,losncp,17,sí,no,1.0,108 109,108,sí,no se ejecutará la garantía de fiel cumplimiento del contrato ni se inscribirá al contratista como incumplido
+ContratacionTerminacion.lean,126,losncp,15,sí,no,1.0,108,108,sí,en el término de treinta 30 días de haberse notificado la terminación unilateral del contrato
+ContratacionTerminacion.lean,128,losncp,5,sí,no,1.0,108,108,sí,por el monto no devengado
+ContratacionTerminacion.lean,137,losncp,14,sí,no,1.0,109,109,sí,con la anticipación de diez 10 días término sobre su intención de terminarlo unilateralmente
+ContratacionTerminacion.lean,142,losncp,17,sí,no,1.0,109,109,sí,en un plazo máximo de un mes contado desde que finalizó el término de diez 10 días
+ContratacionTerminacion.lean,153,losncp,10,sí,no,1.0,109,109,sí,el incumplimiento o mora en que ha incurrido el contratista
+ContratacionTerminacion.lean,154,losncp,7,sí,no,1.0,109,109,sí,de no remediarlo en el término señalado
+ContratacionTerminacion.lean,161,losncp,7,sí,no,1.0,108 109,109,sí,se remitirán los informes técnico y económico
+ContratacionTerminacion.lean,173,losncp,32,sí,no,1.0,109 110,109,sí,solo se aducirá mora en el cumplimiento de las obligaciones económicas de la entidad contratante cuando esté amortizado
+ContratacionTerminacion.lean,190,losncp,12,sí,no,1.0,109,109,sí,el plazo término de diez 10 días para realizar el pago respectivo
+ContratacionTerminacion.lean,208,losncp,12,sí,no,1.0,110,110,sí,por incumplimiento de las obligaciones contractuales por más de sesenta 60 días
+ContratacionTerminacion.lean,209,losncp,24,sí,no,1.0,110,110,sí,por la suspensión de los trabajos por más de sesenta 60 días dispuestos por la entidad sin que medie fuerza mayor o caso
+ContratacionTerminacion.lean,227,losncp,18,sí,no,1.0,110,110,sí,una vez calificada y citada la entidad contratante con la demanda no podrá iniciar terminaciones unilaterales del contra

@@ -302,6 +302,21 @@
     "referencias": []
   },
   {
+    "clave": "losncp",
+    "nombre": "Ley Orgánica del Sistema Nacional de Contratación Pública",
+    "corto": "Contratación Pública",
+    "detalle": "Registro Oficial Suplemento 395, 4 de agosto de 2008, con sus reformas hasta el 9 de diciembre de 2026",
+    "carpeta": "ContratacionPublica",
+    "norma_citas": "losncp",
+    "prefijos": [
+      "LOSNCP"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-losncp.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

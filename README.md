@@ -6,11 +6,11 @@ Formalización de normas ecuatorianas en [Lean 4](https://lean-lang.org/).
 Página del proyecto: <https://danielstats.io/montecristi/>. La Constitución se redactó en
 Montecristi y es la base de todo el ordenamiento; por eso el proyecto empieza por ella y lleva su nombre.
 
-Cubre la Constitución de 2008, el Código del Trabajo y otras dieciséis leyes; el avance de
+Cubre la Constitución de 2008, el Código del Trabajo y otras dieciocho leyes; el avance de
 cada una está en `data/cobertura-<norma>.csv`.
 
 *English summary: a Lean 4 formalization of Ecuadorian law, starting with the
-2008 Constitution, the Labour Code and sixteen other laws. Each article becomes a definition that
+2008 Constitution, the Labour Code and eighteen other laws. Each article becomes a definition that
 computes what the law says, plus theorems that Lean checks: bounds,
 monotonicity, and conformity of the Labour Code with the Constitution.*
 
@@ -127,6 +127,7 @@ LeyesEcuador/
 ├── LOGJCC/                         LOGJCC: 10 módulos
 ├── LOSEP/                          LOSEP: 10 módulos
 ├── LOPDP/                          Protección de Datos: 4 módulos
+├── ContratacionPublica/            Contratación Pública: 12 módulos
 ├── LeyCompanias/                   Ley de Compañías: 25 módulos
 ├── LeySeguridadSocial/             Ley de Seguridad Social: 11 módulos
 ├── RegimenTributario/              LRTI: 11 módulos
@@ -214,9 +215,10 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Botellas Plásticas | 13 | 5 | 8 | 0 | 0 | 7 |
 | Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 248 |
 | Protección de Datos | 77 | 13 | 10 | 0 | 54 | 53 |
+| Contratación Pública | 122 | 88 | 34 | 0 | 0 | 228 |
 
-Suman 8.027 artículos: 3.417 formalizados, 4.129 sin regla, 427 derogados y 54
-pendientes, con 6.687 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 8.149 artículos: 3.505 formalizados, 4.163 sin regla, 427 derogados y 54
+pendientes, con 6.915 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 
