@@ -502,3 +502,12 @@ import LeyesEcuador.ParticipacionCiudadana.LopcInstancias
 import LeyesEcuador.ParticipacionCiudadana.LopcAudienciasYSillaVacia
 import LeyesEcuador.ParticipacionCiudadana.LopcConsultaPrevia
 import LeyesEcuador.ParticipacionCiudadana.LopcControlSocial
+import LeyesEcuador.RecursosHidricos.AguaPrelacion
+import LeyesEcuador.RecursosHidricos.AguaAutorizaciones
+import LeyesEcuador.RecursosHidricos.AguaReversion
+import LeyesEcuador.RecursosHidricos.AguaJuntas
+import LeyesEcuador.RecursosHidricos.AguaMinimoVital
+import LeyesEcuador.RecursosHidricos.AguaServidumbres
+import LeyesEcuador.RecursosHidricos.AguaAprovechamientos
+import LeyesEcuador.RecursosHidricos.AguaSanciones
+import LeyesEcuador.RecursosHidricos.AguaVigencia

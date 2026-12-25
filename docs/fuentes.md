@@ -1545,6 +1545,61 @@ desde el 28-VIII-2025 que esos índices listan (las que están en imagen, con OC
 esta ley. No se leyeron nueve leyes en imagen de julio de 2024 a mayo de 2025, anteriores a la
 última reforma.
 
+## Ley Orgánica de Recursos Hídricos, Usos y Aprovechamiento del Agua
+
+Ley s/n, R.O.-2S. 305, 6-VIII-2014. No tiene reformas.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Ediciones Legales, publicado por el municipio de Antonio Ante | No reformado | <https://www.antonioante.gob.ec/AntonioAnte/wp-content/documentos/BaseLegal20260305/LEY_ORGANICA_DE_RECURSOS_H%C3%8DDRICOS_APROVECHAMIENTO_%20AGUA.pdf> |
+| Edición de la Asamblea Nacional (texto del R.O.-2S. 305) | 6-VIII-2014 | <https://www.asambleanacional.gob.ec/sites/default/files/recuros-hidricos-ocr_0.pdf> |
+
+El archivo local es `data/raw/comparacion/lorhuaa-edicioneslegales-2026.pdf`. La carpeta del municipio lleva
+la fecha 5-III-2026. De la edición de la Asamblea se comprobaron los plazos y las cifras de los Arts. 19, 46,
+87, 102, 125, 132, 141, 161 y 162 y de las transitorias, y la palabra "inferior" del Art. 126, literal d).
+
+### Vigencia: sentencia 45-15-IN/22
+
+Sentencia de 12-I-2022, R.O. E.C. 34, 6-V-2022, leída completa el 25-XII-2026:
+<https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidkMjZkZDQ3ZC03NzQyLTRhMzQtOGFmOS1hY2M2OWY4NGEyYTYucGRmJ30=>.
+
+- Declara inconstitucionales por la forma la ley y su reglamento (Decreto Ejecutivo 650), por defectos de la
+  consulta prelegislativa (Constitución, Art. 57, numeral 17). No analiza el fondo de los artículos (párr. 83).
+- Las dos normas siguen vigentes hasta que se apruebe una nueva ley (decisión 2 y párr. 97). No hay fecha fija.
+- El plazo de doce meses desde la publicación es del Presidente de la República, para elaborar y presentar el
+  proyecto. Venció el 6-V-2023. A la Asamblea Nacional la sentencia no le fijó plazo.
+- Mientras rija, la ley se interpreta de la manera más favorable a los derechos (párr. 100).
+
+Después de la sentencia, la Asamblea archivó dos proyectos de reforma: uno por 133 votos en 2022
+(<https://www.asambleanacional.gob.ec/es/noticia/79795-asamblea-trabajara-en-un-nuevo-proyecto-de-ley-de>) y otro
+por 140 votos el 8-XII-2026
+(<https://www.asambleanacional.gob.ec/es/noticia/120971-pleno-archivo-propuesta-de-reformas-sobre>). Su lista de
+leyes aprobadas no trae una nueva ley de aguas hasta el 11-XI-2026. La Corte aplicó el Art. 59 como derecho
+vigente en la sentencia 7-23-EI/26 (párr. 70; R.O. E.C. 367, 14-XII-2026).
+
+### Cantidad vital de agua
+
+La fija un acuerdo ministerial: 200 litros por habitante y día (Acuerdo 2017-1523, R.O. 41, 21-VII-2017) y 121
+litros desde el R.O.-3S. 726, 21-I-2025 (Acuerdo MAATE-MAATE-2024-0083-A). Se abrió la edición de 2025; el
+acuerdo de 2017 se conoce por lo que esa edición transcribe. No se citan entre comillas en los módulos.
+
+### Remisiones
+
+Los Arts. 124 y 157 remiten al Estatuto del Régimen Jurídico Administrativo de la Función Ejecutiva. El Código
+Orgánico Administrativo derogó las disposiciones sobre procedimiento administrativo (derogatorias Primera y
+Novena); ver la I-2925.
+
+### Errores de la copia
+
+- Los encabezados de los Arts. 48, 61 y 75 no llevan punto ("Art. 48-"). Se corrigen al leer el archivo.
+- Las disposiciones generales, transitorias y derogatorias quedan dentro del Art. 163 al separar los artículos.
+
+### Reformas posteriores a la copia
+
+Se bajaron 87 leyes de la lista de leyes aprobadas de la Asamblea (diciembre de 2021 a 11-XI-2026) y se buscó en
+ellas el nombre de esta ley: ninguna la reforma. Catorce están publicadas en imagen y se leyeron con OCR el
+25-XII-2026, solo para esa búsqueda.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en
@@ -1566,5 +1621,5 @@ los módulos y el verificador no las compara. Leídas el 24 y el 25 de diciembre
 | Sentencia 3-21-IN/26 | I-1722 | <https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOicxNDllNDVkNC03MTJjLTQyNzktYjlmZC1lMDI0NWNhYzA5MzEucGRmJ30=> |
 
 La ley del R.O.-8S. 347 está publicada en imagen y se leyó con OCR. No cambió el Art. 157 ni los
-numerales 4, 5 y 6 del Art. 159. La sentencia 45-15-IN/22 se conoce por la nota de la copia de la Ley de
-Recursos Hídricos.
+numerales 4, 5 y 6 del Art. 159. La sentencia 45-15-IN/22 se leyó completa;
+ver la sección de la Ley de Recursos Hídricos.

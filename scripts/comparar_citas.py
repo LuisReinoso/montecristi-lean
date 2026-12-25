@@ -69,6 +69,7 @@ norms = {
     "losep": ("LOSEP", "losep-edicioneslegales-2026.pdf"),
     "codigo-civil": ("CodigoCivil", "codigo-civil-lexis-2025.pdf"),
     "lodc": ("DefensaConsumidor", "lodc-lexis-2022.pdf"),
+    "lorhuaa": ("RecursosHidricos", "lorhuaa-edicioneslegales-2026.pdf"),
     "ley-companias": ("LeyCompanias", "ley-companias-lexis-2025.pdf"),
     "cogep": ("COGEP", "cogep-lexis-senadi-2026.pdf"),
     "codigo-democracia": ("CodigoDemocracia", "codigo-democracia-lexis-tce-2025.pdf"),
@@ -233,6 +234,9 @@ for norm, file_name in current_files.items():
     # La LORCPM escribe "Art. 25.Nota:" en los derogados y numera así el 27.2.
     if norm == "lorcpm":
         current = re.sub(r"\bArt\. (\d+(?:\.\d+)?)\.(?=Nota:)", r"Art. \1.- ", current)
+    # La Ley de Recursos Hídricos escribe tres encabezados sin punto ("Art. 48- ").
+    if norm == "lorhuaa":
+        current = re.sub(r"\bArt\. (48|61|75)- ", r"Art. \1.- ", current)
 
     # El COPLAFIP escribe un innumerado con dos puntos ("Art. (..).-").
     if norm == "coplafip":

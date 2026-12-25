@@ -482,6 +482,21 @@
     "referencias": []
   },
   {
+    "clave": "lorhuaa",
+    "nombre": "Ley Orgánica de Recursos Hídricos, Usos y Aprovechamiento del Agua",
+    "corto": "Ley de Aguas",
+    "detalle": "Segundo Suplemento del Registro Oficial 305, 6 de agosto de 2014, sin reformas; inconstitucional por la forma y vigente hasta que se apruebe otra (sentencia 45-15-IN/22)",
+    "carpeta": "RecursosHidricos",
+    "norma_citas": "lorhuaa",
+    "prefijos": [
+      "LORHUAA"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-lorhuaa.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",
