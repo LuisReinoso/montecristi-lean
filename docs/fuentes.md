@@ -886,6 +886,20 @@ ley, gob.ec tiene la ficha sin el archivo y el Ministerio del Trabajo todavía p
 2012. No se encontró; la fuente sigue siendo la copia de la ESPOL, que coincide con el Registro
 Oficial más su fe de erratas en los dos artículos corregidos.
 
+## Ley Orgánica de Protección de Datos Personales
+
+Ley s/n, R.O.-5S. 459, 26-V-2021. La compilación de Lexis dice "Fecha de última reforma: No
+aplica".
+
+| Texto consolidado | Última reforma | Enlace |
+|-------------------|----------------|--------|
+| Lexis, publicado por el CPCCS | sin reformas | <https://www.cpccs.gob.ec/wp-content/uploads/2025/07/LEY-ORGANICA-DE-PROTECCION-DE-DATOS.pdf> |
+
+El archivo local es `data/raw/comparacion/lopdp-lexis-cpccs-2021.pdf` (descargado el 19-XII-2026;
+SHA-256 empieza por `0f4d0c0bcd80f178`). La edición del Registro Oficial no se bajó: las citas se
+comprobaron solo contra este consolidado.
+
+
 ## Normas y sentencias de fuera de las 18 leyes
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en
