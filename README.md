@@ -201,7 +201,7 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | COIP | 821 | 603 | 208 | 10 | 0 | 1.259 |
 | Código Monetario | 578 | 292 | 256 | 30 | 0 | 646 |
 | COPLAFIP | 234 | 133 | 96 | 5 | 0 | 310 |
-| COOTAD | 649 | 196 | 360 | 93 | 0 | 388 |
+| COOTAD | 649 | 195 | 360 | 94 | 0 | 385 |
 | Código Tributario | 415 | 150 | 151 | 114 | 0 | 236 |
 | Código de la Democracia | 424 | 176 | 223 | 25 | 0 | 345 |
 | Defensa del Consumidor | 104 | 48 | 43 | 13 | 0 | 106 |
@@ -213,8 +213,8 @@ una regla que aún no se formaliza. Para contar una ley: `python scripts/cobertu
 | Botellas Plásticas | 13 | 5 | 8 | 0 | 0 | 7 |
 | Ley de Seguridad Social | 352 | 132 | 187 | 33 | 0 | 247 |
 
-Suman 7.932 artículos: 3.395 formalizados, 4.111 sin regla, 426 derogados y 0
-pendientes, con 6.592 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
+Suman 7.932 artículos: 3.394 formalizados, 4.111 sin regla, 427 derogados y 0
+pendientes, con 6.589 citas. Del Código Monetario y Financiero solo se cubre el Libro I.
 
 ## Cómo agregar un artículo
 

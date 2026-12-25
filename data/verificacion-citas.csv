@@ -210,24 +210,24 @@ FuerzasArmadas.lean,127,constitucion-2008,7,sí,sí,1.0,161,161,sí,se prohíbe 
 FuerzasArmadas.lean,131,constitucion-2008,14,sí,sí,1.0,161,161,sí,quienes participen en este servicio no serán destinados a áreas de alto riesgo militar
 FuncionEjecutiva.lean,29,constitucion-2008,50,sí,sí,1.0,142,142,sí,la presidenta o presidente de la república debe ser ecuatoriano por nacimiento haber cumplido treinta y cinco años de ed
 FuncionEjecutiva.lean,38,constitucion-2008,21,sí,sí,1.0,144,144,sí,la presidenta o presidente de la república permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola ve
-FuncionEjecutiva.lean,64,constitucion-2008,33,sí,sí,1.0,146,146 148,sí,se considerará ausencia temporal la enfermedad u otra circunstancia de fuerza mayor que le impida ejercer su función dur
-FuncionEjecutiva.lean,85,constitucion-2008,29,sí,sí,1.0,146,146 148,sí,en el caso de que faltare un año o menos la presidenta o presidente de la asamblea nacional asumirá la presidencia de la
-FuncionEjecutiva.lean,87,constitucion-2008,8,sí,sí,1.0,146,146 148,sí,en el término de cuarenta y ocho horas
-FuncionEjecutiva.lean,103,constitucion-2008,28,sí,sí,1.0,144 149,149,sí,cumplirá los mismos requisitos estará sujeto a las mismas inhabilidades y prohibiciones establecidas para la presidenta
-FuncionEjecutiva.lean,132,constitucion-2008,23,sí,sí,1.0,152,152,sí,los parientes hasta el cuarto grado de consanguinidad y segundo de afinidad de quienes ejerzan la presidencia o la vicep
-FuncionEjecutiva.lean,143,constitucion-2008,12,sí,sí,1.0,151 152,151,sí,ninguno de los casos de inhabilidad o incompatibilidad previstos en la constitución
-FuncionEjecutiva.lean,164,constitucion-2008,9,sí,sí,1.0,153,153,sí,hayan ejercido la titularidad de los ministerios de estado
-FuncionEjecutiva.lean,165,constitucion-2008,13,sí,sí,1.0,153,153,sí,una vez hayan cesado en su cargo y durante los siguientes dos años
-FuncionEjecutiva.lean,167,constitucion-2008,13,sí,no,1.0,153,153,sí,las servidoras y servidores públicos de nivel jerárquico superior definidos por la ley
-FuncionEjecutiva.lean,168,constitucion-2008,12,sí,no,1.0,153,153,sí,ni ser funcionarias o funcionarios de instituciones financieras internacionales acreedoras del país
-FuncionEjecutiva.lean,191,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
-FuncionEjecutiva.lean,209,constitucion-2008,16,sí,sí,1.0,147,147,sí,presentar anualmente a la asamblea nacional el informe sobre el cumplimiento del plan nacional de desarrollo
-FuncionEjecutiva.lean,212,constitucion-2008,12,sí,sí,1.0,147,147,sí,enviar la proforma del presupuesto general del estado a la asamblea nacional
-FuncionEjecutiva.lean,214,constitucion-2008,10,sí,sí,1.0,147,147,sí,convocar a la asamblea nacional a períodos extraordinarios de sesiones
-FuncionEjecutiva.lean,216,constitucion-2008,10,sí,sí,1.0,147,147,sí,sancionar los proyectos de ley aprobados por la asamblea nacional
-FuncionEjecutiva.lean,218,constitucion-2008,11,sí,sí,1.0,147,147,sí,indultar rebajar o conmutar las penas de acuerdo con la ley
-FuncionEjecutiva.lean,234,constitucion-2008,23,sí,sí,1.0,154,154,sí,ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas
-FuncionEjecutiva.lean,236,constitucion-2008,9,sí,sí,1.0,154,154,sí,comparecer cuando sean convocados o sometidos a enjuiciamiento político
+FuncionEjecutiva.lean,97,constitucion-2008,33,sí,sí,1.0,146,146 148,sí,se considerará ausencia temporal la enfermedad u otra circunstancia de fuerza mayor que le impida ejercer su función dur
+FuncionEjecutiva.lean,118,constitucion-2008,29,sí,sí,1.0,146,146 148,sí,en el caso de que faltare un año o menos la presidenta o presidente de la asamblea nacional asumirá la presidencia de la
+FuncionEjecutiva.lean,120,constitucion-2008,8,sí,sí,1.0,146,146 148,sí,en el término de cuarenta y ocho horas
+FuncionEjecutiva.lean,136,constitucion-2008,28,sí,sí,1.0,144 149,149,sí,cumplirá los mismos requisitos estará sujeto a las mismas inhabilidades y prohibiciones establecidas para la presidenta
+FuncionEjecutiva.lean,165,constitucion-2008,23,sí,sí,1.0,152,152,sí,los parientes hasta el cuarto grado de consanguinidad y segundo de afinidad de quienes ejerzan la presidencia o la vicep
+FuncionEjecutiva.lean,176,constitucion-2008,12,sí,sí,1.0,151 152,151,sí,ninguno de los casos de inhabilidad o incompatibilidad previstos en la constitución
+FuncionEjecutiva.lean,197,constitucion-2008,9,sí,sí,1.0,153,153,sí,hayan ejercido la titularidad de los ministerios de estado
+FuncionEjecutiva.lean,198,constitucion-2008,13,sí,sí,1.0,153,153,sí,una vez hayan cesado en su cargo y durante los siguientes dos años
+FuncionEjecutiva.lean,200,constitucion-2008,13,sí,no,1.0,153,153,sí,las servidoras y servidores públicos de nivel jerárquico superior definidos por la ley
+FuncionEjecutiva.lean,201,constitucion-2008,12,sí,no,1.0,153,153,sí,ni ser funcionarias o funcionarios de instituciones financieras internacionales acreedoras del país
+FuncionEjecutiva.lean,224,constitucion-2008,14,sí,sí,1.0,157,157,sí,se integrarán de forma paritaria por representantes de la sociedad civil y del estado
+FuncionEjecutiva.lean,242,constitucion-2008,16,sí,sí,1.0,147,147,sí,presentar anualmente a la asamblea nacional el informe sobre el cumplimiento del plan nacional de desarrollo
+FuncionEjecutiva.lean,245,constitucion-2008,12,sí,sí,1.0,147,147,sí,enviar la proforma del presupuesto general del estado a la asamblea nacional
+FuncionEjecutiva.lean,247,constitucion-2008,10,sí,sí,1.0,147,147,sí,convocar a la asamblea nacional a períodos extraordinarios de sesiones
+FuncionEjecutiva.lean,249,constitucion-2008,10,sí,sí,1.0,147,147,sí,sancionar los proyectos de ley aprobados por la asamblea nacional
+FuncionEjecutiva.lean,251,constitucion-2008,11,sí,sí,1.0,147,147,sí,indultar rebajar o conmutar las penas de acuerdo con la ley
+FuncionEjecutiva.lean,267,constitucion-2008,23,sí,sí,1.0,154,154,sí,ejercer la rectoría de las políticas públicas del área a su cargo y expedir los acuerdos y resoluciones administrativas
+FuncionEjecutiva.lean,269,constitucion-2008,9,sí,sí,1.0,154,154,sí,comparecer cuando sean convocados o sometidos a enjuiciamiento político
 FuncionJudicial.lean,24,constitucion-2008,16,sí,no,1.0,77,77,sí,no podrá mantenerse a la persona detenida sin formula de juicio por más de veinticuatro horas
 FuncionJudicial.lean,42,constitucion-2008,29,sí,sí,1.0,77,77,sí,la prisión preventiva no podrá exceder de seis meses en las causas por delitos sancionados con prisión ni de un año en l
 FuncionJudicial.lean,50,constitucion-2008,13,sí,sí,1.0,77,77,sí,si se exceden estos plazos la orden de prisión preventiva quedará sin efecto
@@ -893,11 +893,11 @@ IndemnizacionAccidente.lean,383,codigo-trabajo,11,sí,sí,1.0,365 366 367 368 36
 IndemnizacionAccidente.lean,387,codigo-trabajo,26,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,las hermanas casadas así como las solteras que no hubieren vivido a cargo del trabajador cuando menos el año anterior a
 IndemnizacionAccidente.lean,394,codigo-trabajo,9,sí,sí,1.0,365 366 367 368 369 371 372 374 377 378 379 380 381 382 385 386 387 388 390 398,378,sí,los nietos que subsistieren a expensas de su padre
 IndemnizacionAccidente.lean,398,codigo-trabajo,6,sí,sí,1.0,378,378,sí,no tendrán derecho a la indemnización
-IndemnizacionAccidente.lean,433,codigo-trabajo,37,sí,sí,1.0,382,382,sí,el empleador podrá otorgar pensiones vitalicias en vez de las indemnizaciones establecidas en el inciso primero del artí
-IndemnizacionAccidente.lean,440,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales pensiones serán equivalentes al cuarenta por ciento de la última remuneración percibida por el trabajador
-IndemnizacionAccidente.lean,445,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
-IndemnizacionAccidente.lean,462,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
-IndemnizacionAccidente.lean,472,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
+IndemnizacionAccidente.lean,441,codigo-trabajo,37,sí,sí,1.0,382,382,sí,el empleador podrá otorgar pensiones vitalicias en vez de las indemnizaciones establecidas en el inciso primero del artí
+IndemnizacionAccidente.lean,448,codigo-trabajo,16,sí,sí,1.0,382,382,sí,tales pensiones serán equivalentes al cuarenta por ciento de la última remuneración percibida por el trabajador
+IndemnizacionAccidente.lean,453,codigo-trabajo,27,sí,sí,1.0,382,382,sí,estas pensiones cesarán respecto de las beneficiarias que contrajeren matrimonio y de los beneficiarios que llegaren a l
+IndemnizacionAccidente.lean,470,codigo-trabajo,37,sí,sí,1.0,383,383,sí,serán cubiertas íntegramente sin deducción de las remuneraciones o gastos de curación que haya pagado el empleador duran
+IndemnizacionAccidente.lean,480,codigo-trabajo,35,sí,sí,1.0,384,384,sí,si el trabajador a quien se indemnizó por incapacidad absoluta fallece a consecuencia del accidente o enfermedad profesi
 IndemnizacionRiesgos.lean,34,codigo-trabajo,22,sí,sí,1.0,401,401,sí,lo que se deba por concepto de indemnizaciones según este título se tendrá como crédito privilegiado con preferencia aun
 IndemnizacionRiesgos.lean,57,codigo-trabajo,20,sí,sí,1.0,402,402,sí,dentro del plazo que se le conceda el que no podrá exceder de sesenta días ni ser menor de treinta
 IndemnizacionRiesgos.lean,67,codigo-trabajo,9,sí,sí,1.0,402,402,sí,se recargarán las indemnizaciones en un cincuenta por ciento
@@ -1927,23 +1927,23 @@ Salud.lean,55,ley-seguridad-social,12,sí,no,1.0,107,107,sí,doce 12 imposicione
 Salud.lean,56,ley-seguridad-social,11,sí,no,1.0,107,107,sí,seis 6 imposiciones mensuales ininterrumpidas para el subsidio monetario de enfermedad
 Salud.lean,65,ley-seguridad-social,29,sí,no,1.0,107,107,sí,el afiliado o la afiliada que dejaren de aportar conservarán su derecho a las prestaciones de enfermedad o maternidad ha
 Salud.lean,67,ley-seguridad-social,21,sí,no,1.0,107,107,sí,se exceptúa del tiempo de espera para contingencia de enfermedad al jubilado y al derechohabiente de orfandad en goce de
-Salud.lean,103,ley-seguridad-social,23,sí,no,1.0,104,104,sí,un subsidio monetario de duración transitoria cuando la enfermedad produzca incapacidad en el trabajo los familiares del
-Salud.lean,116,ley-seguridad-social,36,sí,no,1.0,105,105,sí,la asistencia médica preventiva y curativa del hijo con inclusión de la prestación farmacológica y quirúrgica durante el
-Salud.lean,122,ley-seguridad-social,14,sí,no,1.0,117,117,sí,su cónyuge o conviviente con derecho e hijos hasta dieciocho 18 años de edad
-Salud.lean,134,ley-seguridad-social,27,sí,no,1.0,117,117,sí,el seguro general de salud individual y familiar se financiará con una aportación obligatoria de hasta el diez por cient
-Salud.lean,142,ley-seguridad-social,46,sí,no,1.0,42 106,106,sí,será de cargo del empleador la prestación señalada en los artículos 42 numeral 19 y 153 del código del trabajo cuando el
-Salud.lean,165,ley-seguridad-social,28,sí,no,1.0,106,106,sí,será de cargo del empleador el pago del cincuenta por ciento 50 del sueldo o salario del trabajador durante los tres 3 p
+Salud.lean,109,ley-seguridad-social,23,sí,no,1.0,104,104,sí,un subsidio monetario de duración transitoria cuando la enfermedad produzca incapacidad en el trabajo los familiares del
+Salud.lean,122,ley-seguridad-social,36,sí,no,1.0,105,105,sí,la asistencia médica preventiva y curativa del hijo con inclusión de la prestación farmacológica y quirúrgica durante el
+Salud.lean,128,ley-seguridad-social,14,sí,no,1.0,117,117,sí,su cónyuge o conviviente con derecho e hijos hasta dieciocho 18 años de edad
+Salud.lean,140,ley-seguridad-social,27,sí,no,1.0,117,117,sí,el seguro general de salud individual y familiar se financiará con una aportación obligatoria de hasta el diez por cient
+Salud.lean,148,ley-seguridad-social,46,sí,no,1.0,42 106,106,sí,será de cargo del empleador la prestación señalada en los artículos 42 numeral 19 y 153 del código del trabajo cuando el
+Salud.lean,171,ley-seguridad-social,28,sí,no,1.0,106,106,sí,será de cargo del empleador el pago del cincuenta por ciento 50 del sueldo o salario del trabajador durante los tres 3 p
 SeguroCampesino.lean,27,ley-seguridad-social,45,sí,no,1.0,15,15,sí,la aportación diferenciada de la familia campesina protegida por el régimen especial del seguro social campesino se calc
 SeguroCampesino.lean,36,ley-seguridad-social,11,sí,no,1.0,15,15,sí,en la forma que definirá el reglamento general de esta ley
 SeguroCampesino.lean,53,ley-seguridad-social,26,sí,no,1.0,128,128,sí,acreditados al momento de la afiliación o en algún otro momento anterior a la solicitud de prestación con una antelación
 SeguroCampesino.lean,62,ley-seguridad-social,29,sí,no,1.0,132,132,sí,cuando el afiliado haya acreditado a seis 6 imposiciones mensuales ininterrumpidas para contingencias de enfermedad y b
 SeguroCampesino.lean,65,ley-seguridad-social,13,sí,no,1.0,132,132,sí,se exceptúa del tiempo de espera para contingencia de enfermedad al campesino jubilado
 SeguroCampesino.lean,67,ley-seguridad-social,9,sí,no,1.0,132,132,sí,hasta dos 2 meses posteriores al cese de aportaciones
-SeguroCampesino.lean,74,ley-seguridad-social,11,sí,no,1.0,107 131 132,131,sí,las mismas prestaciones del seguro general de salud individual y familiar
-SeguroCampesino.lean,92,ley-seguridad-social,52,sí,no,1.0,134,134,sí,la pensión por invalidez total y permanente se otorgará sólo al jefe de familia en una cuantía equivalente al setenta y
-SeguroCampesino.lean,101,ley-seguridad-social,59,sí,no,1.0,134,134,sí,esté comprendido entre los sesenta y cinco 65 y setenta 70 años de edad y hubiere completado diez 10 años de aportes por
-SeguroCampesino.lean,129,ley-seguridad-social,32,sí,no,1.0,134,134,sí,la pensión por invalidez o vejez respectivamente no será inferior a cien dólares usd 100 valor que se incrementará de ma
-SeguroCampesino.lean,156,ley-seguridad-social,29,sí,no,1.0,134,134,sí,el auxilio para funerales se concederá al fallecimiento de cualquier miembro afiliado de la familia en una cuantía equiv
+SeguroCampesino.lean,74,ley-seguridad-social,11,sí,no,1.0,131,131,sí,las mismas prestaciones del seguro general de salud individual y familiar
+SeguroCampesino.lean,104,ley-seguridad-social,52,sí,no,1.0,134,134,sí,la pensión por invalidez total y permanente se otorgará sólo al jefe de familia en una cuantía equivalente al setenta y
+SeguroCampesino.lean,113,ley-seguridad-social,59,sí,no,1.0,134,134,sí,esté comprendido entre los sesenta y cinco 65 y setenta 70 años de edad y hubiere completado diez 10 años de aportes por
+SeguroCampesino.lean,141,ley-seguridad-social,32,sí,no,1.0,134,134,sí,la pensión por invalidez o vejez respectivamente no será inferior a cien dólares usd 100 valor que se incrementará de ma
+SeguroCampesino.lean,168,ley-seguridad-social,29,sí,no,1.0,134,134,sí,el auxilio para funerales se concederá al fallecimiento de cualquier miembro afiliado de la familia en una cuantía equiv
 TrabajoHogar.lean,42,ley-seguridad-social,14,sí,no,1.0,innumerado-tras-219-2,innumerado-tras-219-2,sí,cuando la unidad económica familiar obtenga ingresos inferiores al 50 del salario básico unificado
 TrabajoHogar.lean,44,ley-seguridad-social,11,sí,no,1.0,innumerado-tras-219-2,innumerado-tras-219-2,sí,iguales o superiores al cincuenta 50 e inferiores al cien 100
 TrabajoHogar.lean,44,ley-seguridad-social,12,sí,no,1.0,innumerado-tras-219-2,innumerado-tras-219-2,sí,iguales o superiores al cien 100 e inferiores al ciento cincuenta 150
@@ -3538,9 +3538,6 @@ PredialMunicipal.lean,275,cootad,45,sí,no,1.0,523,523,sí,el pago del impuesto 
 PredialMunicipal.lean,289,cootad,18,sí,no,1.0,525,525,sí,que fluctúe entre el 25 y el 125 de la remuneración mínima unificada del trabajador privado en general
 PredialMunicipal.lean,291,cootad,20,sí,no,1.0,525,525,sí,multa equivalente al 12 5 y hasta el 250 de la remuneración mensual mínima unificada del trabajador privado en general
 PredialMunicipal.lean,302,cootad,9,sí,no,1.0,526,526,sí,dentro de los diez primeros días de cada mes
-PredialMunicipal.lean,306,cootad,26,sí,no,1.0,526.1,526.1,sí,a un valor comprendido entre el setenta por ciento 70 y el cien por ciento 100 del valor del avalúo comercial solicitado
-PredialMunicipal.lean,308,cootad,13,sí,no,1.0,526.1,526.1,sí,siempre y cuando dicho valor sea mayor al avalúo registrado en su catastro
-PredialMunicipal.lean,316,cootad,33,sí,no,1.0,526.1,526.1,sí,el plazo para la notificación y entrega del certificado de actualización del avalúo catastral no podrá ser mayor a cinco
 PresupuestoGAD.lean,40,cootad,25,sí,no,1.0,216,216,sí,el ejercicio financiero de los gobiernos autónomos descentralizados se iniciará el primero de enero y terminará el trein
 PresupuestoGAD.lean,42,cootad,12,sí,no,1.0,216,216,sí,no podrá mantenerse ni prorrogarse la vigencia del presupuesto del año anterior
 PresupuestoGAD.lean,54,cootad,17,sí,no,1.0,235,235,sí,efectuar antes del 30 de julio una estimación provisional de los ingresos para el próximo ejercicio financiero
@@ -3669,19 +3666,19 @@ Ingreso.lean,123,losep,11,sí,no,1.0,9,9,sí,no podrá aducirse inhabilidad espe
 Ingreso.lean,138,losep,38,sí,no,1.0,14,14,sí,podrá reingresar al sector público solamente si devuelve el monto de la indemnización recibida menos el valor resultante
 Ingreso.lean,169,losep,9,sí,no,1.0,5 9 14 228 231,14,sí,retiro voluntario venta de renuncia y otras figuras similares
 Ingreso.lean,171,losep,5,sí,no,1.0,5 9 14 228 231,14,sí,compra de renuncia con indemnización
-Ingreso.lean,179,losep,8,sí,no,1.0,14,14,sí,si devolviere el valor de la indemnización percibida
-Ingreso.lean,181,losep,19,sí,no,1.0,14,14,sí,para reingresar al sector público a cualquier puesto deberá devolver en forma previa la totalidad de la indemnización pe
-Ingreso.lean,182,losep,20,sí,no,1.0,14,14,sí,las ex servidoras o los ex servidores que habiendo renunciado voluntariamente no recibieron indemnización alguna podrán
-Ingreso.lean,186,losep,20,sí,no,1.0,14,14,sí,únicamente a cargos de nombramiento provisional y a cargos o funciones de libre nombramiento y remoción establecidos en
-Ingreso.lean,219,losep,42,sí,no,1.0,15,15,sí,la servidora o servidor público legalmente destituido no podrá reingresar al sector público en un período de dos años co
-Ingreso.lean,235,losep,24,sí,no,1.0,16,16,sí,el término para posesionarse del cargo público será de quince días contados a partir de la notificación y en caso de no
-Ingreso.lean,245,losep,23,sí,no,1.0,18,18,sí,los nombramientos deberán ser registrados dentro del plazo de quince días en la unidad de administración de talento huma
-Ingreso.lean,254,losep,36,sí,no,1.0,17,17,sí,se encuentra sujeto a evaluación durante un periodo de tres meses superado el cual o en caso de no haberse practicado se
-Ingreso.lean,268,losep,10,sí,no,1.0,17,17,sí,serán evaluados dentro de un periodo máximo de seis meses
-Ingreso.lean,274,losep,10,sí,no,1.0,17,17,sí,no podrá exceder el tiempo determinado para la señalada licencia
-Ingreso.lean,281,losep,17,sí,no,1.0,20,20,sí,no inscribirá nombramientos o contratos de las personas que no cumplan los requisitos previstos en esta ley
-Ingreso.lean,288,losep,18,sí,no,1.0,86,86,sí,haber sido declarado ganador del concurso de méritos y oposición lo que debe constar en el acta respectiva
-Ingreso.lean,289,losep,6,sí,no,1.0,86,86,sí,haber sido posesionado en el cargo
+Ingreso.lean,182,losep,8,sí,no,1.0,14,14,sí,si devolviere el valor de la indemnización percibida
+Ingreso.lean,184,losep,19,sí,no,1.0,14,14,sí,para reingresar al sector público a cualquier puesto deberá devolver en forma previa la totalidad de la indemnización pe
+Ingreso.lean,185,losep,20,sí,no,1.0,14,14,sí,las ex servidoras o los ex servidores que habiendo renunciado voluntariamente no recibieron indemnización alguna podrán
+Ingreso.lean,189,losep,20,sí,no,1.0,14,14,sí,únicamente a cargos de nombramiento provisional y a cargos o funciones de libre nombramiento y remoción establecidos en
+Ingreso.lean,224,losep,42,sí,no,1.0,15,15,sí,la servidora o servidor público legalmente destituido no podrá reingresar al sector público en un período de dos años co
+Ingreso.lean,240,losep,24,sí,no,1.0,16,16,sí,el término para posesionarse del cargo público será de quince días contados a partir de la notificación y en caso de no
+Ingreso.lean,250,losep,23,sí,no,1.0,18,18,sí,los nombramientos deberán ser registrados dentro del plazo de quince días en la unidad de administración de talento huma
+Ingreso.lean,259,losep,36,sí,no,1.0,17,17,sí,se encuentra sujeto a evaluación durante un periodo de tres meses superado el cual o en caso de no haberse practicado se
+Ingreso.lean,273,losep,10,sí,no,1.0,17,17,sí,serán evaluados dentro de un periodo máximo de seis meses
+Ingreso.lean,279,losep,10,sí,no,1.0,17,17,sí,no podrá exceder el tiempo determinado para la señalada licencia
+Ingreso.lean,286,losep,17,sí,no,1.0,20,20,sí,no inscribirá nombramientos o contratos de las personas que no cumplan los requisitos previstos en esta ley
+Ingreso.lean,293,losep,18,sí,no,1.0,86,86,sí,haber sido declarado ganador del concurso de méritos y oposición lo que debe constar en el acta respectiva
+Ingreso.lean,294,losep,6,sí,no,1.0,86,86,sí,haber sido posesionado en el cargo
 JornadaYHorasExtra.lean,19,losep,25,sí,no,1.0,25,25,sí,se cumple por ocho horas diarias efectivas y continuas de lunes a viernes y durante los cinco días de cada semana con cu
 JornadaYHorasExtra.lean,33,losep,23,sí,no,1.0,25,25,sí,con períodos de descanso desde treinta minutos hasta dos horas diarias para el almuerzo que no estarán incluidos en la j
 JornadaYHorasExtra.lean,49,losep,34,sí,no,1.0,25,25,sí,ejecuten trabajos peligrosos realicen sus actividades en ambientes insalubres o en horarios nocturnos tendrán derecho a
@@ -3800,32 +3797,32 @@ RegimenDisciplinario.lean,22,losep,8,sí,no,1.0,42,42,sí,las faltas se clasific
 RegimenDisciplinario.lean,28,losep,10,sí,no,1.0,43,43,sí,las sanciones disciplinarias por orden de gravedad son las siguientes
 RegimenDisciplinario.lean,46,losep,21,sí,no,1.0,42 43,42,sí,las faltas leves darán lugar a la imposición de sanciones de amonestación verbal amonestación escrita o sanción pecuniar
 RegimenDisciplinario.lean,48,losep,19,sí,no,1.0,42 43,42,sí,las faltas graves darán lugar a la imposición de sanciones de suspensión o destitución previo el correspondiente sumario
-RegimenDisciplinario.lean,68,losep,11,sí,no,1.0,42,42,sí,la reincidencia del cometimiento de faltas leves se considerará falta grave
-RegimenDisciplinario.lean,73,losep,22,sí,no,1.0,43,43,sí,la amonestación escrita se impondrá cuando la servidora o servidor haya recibido durante un mismo mes calendario dos o m
-RegimenDisciplinario.lean,79,losep,31,sí,no,1.0,43,43,sí,la sanción pecuniaria administrativa o multa no excederá el monto del diez por ciento de la remuneración y se impondrá p
-RegimenDisciplinario.lean,102,losep,60,sí,no,1.0,innumerado-tras-43-1,innumerado-tras-43-1,sí,el cien por ciento de la sanción pecuniaria administrativa o multa que se imponga a una o un servidor público de una ins
-RegimenDisciplinario.lean,120,losep,13,sí,no,1.0,45,45,sí,no se suspenderá y continuará aún en ausencia de la servidora o servidor
-RegimenDisciplinario.lean,125,losep,38,sí,no,1.0,46,46,sí,los valores que dejó de recibir con los correspondientes intereses valores a los cuales deberá imputarse y descontarse l
-RegimenDisciplinario.lean,133,losep,28,sí,no,1.0,46,46,sí,el pago se efectuará dentro de un término no mayor de sesenta días contado a partir de la fecha en que se ejecutorió el
-RegimenDisciplinario.lean,142,losep,15,sí,no,1.0,23,23,sí,dentro del término de cinco días posteriores a la ejecutoria de la sentencia o resolución
-RegimenDisciplinario.lean,148,losep,14,sí,no,1.0,23,23,sí,podrá ejercitarse hasta treinta días después de haber sido licenciados de las fuerzas armadas
-RegimenDisciplinario.lean,153,losep,24,sí,no,1.0,23,23,sí,mantener a sus hijos e hijas hasta los cinco 5 años en un centro de cuidado infantil pagado y elegido por la entidad púb
-RegimenDisciplinario.lean,177,losep,5,sí,no,1.0,43 47,47,sí,la remoción no constituye sanción
-RegimenDisciplinario.lean,197,losep,11,sí,no,1.0,48,48,sí,abandono injustificado del trabajo por tres o más días laborables consecutivos
-RegimenDisciplinario.lean,198,losep,22,sí,no,1.0,48,48,sí,incurrir durante el lapso de un año en más de dos infracciones que impliquen sanción disciplinaria de suspensión sin goc
-RegimenDisciplinario.lean,200,losep,17,sí,no,1.0,48,48,sí,haber obtenido la calificación de insuficiente en el proceso de evaluación del desempeño por segunda vez consecutiva
-RegimenDisciplinario.lean,214,losep,32,sí,no,1.0,49,49,sí,por asuntos relacionados con una indebida administración manejo custodia o depósito de recursos públicos bienes públicos
-RegimenDisciplinario.lean,223,losep,15,sí,no,1.0,78,78,sí,el resultado de la evaluación del desempeño se sujetará a la siguiente escala de calificaciones
-RegimenDisciplinario.lean,233,losep,19,sí,no,1.0,78,78,sí,los resultados de la evaluación serán notificados a la servidora o servidor evaluado en un plazo de ocho días
-RegimenDisciplinario.lean,235,losep,7,sí,no,1.0,78,78,sí,en un plazo máximo de ocho días
-RegimenDisciplinario.lean,238,losep,22,sí,no,1.0,78,78,sí,un tribunal integrado por tres servidores incluidos en la escala del nivel jerárquico superior que no hayan intervenido
-RegimenDisciplinario.lean,254,losep,20,sí,no,1.0,80,80,sí,la servidora o servidor que obtuviere la calificación de insuficiente será destituido de su puesto previo el respectivo
-RegimenDisciplinario.lean,256,losep,23,sí,no,1.0,80,80,sí,será nuevamente evaluado en el plazo de tres meses y si nuevamente mereciere la calificación de regular dará lugar a que
-RegimenDisciplinario.lean,259,losep,8,sí,no,1.0,80,80,sí,será considerado para los ascensos promociones o reconocimientos
-RegimenDisciplinario.lean,267,losep,28,sí,no,1.0,77,77,sí,las evaluaciones a las y los servidores públicos se realizarán una vez al año a excepción de las y los servidores que hu
-RegimenDisciplinario.lean,306,losep,13,sí,no,1.0,90,90,sí,en el término de noventa días contados desde la notificación del acto administrativo
-RegimenDisciplinario.lean,311,losep,25,sí,no,1.0,91,91,sí,caducarán en el término de noventa días contados desde la fecha en que pudieron hacerse efectivos salvo que tuvieren otr
-RegimenDisciplinario.lean,318,losep,51,sí,no,1.0,92,92,sí,igualmente prescribirán en el término de noventa días las acciones de la autoridad para imponer las sanciones disciplina
+RegimenDisciplinario.lean,68,losep,11,sí,no,1.0,42 85,42,sí,la reincidencia del cometimiento de faltas leves se considerará falta grave
+RegimenDisciplinario.lean,74,losep,22,sí,no,1.0,43,43,sí,la amonestación escrita se impondrá cuando la servidora o servidor haya recibido durante un mismo mes calendario dos o m
+RegimenDisciplinario.lean,80,losep,31,sí,no,1.0,43,43,sí,la sanción pecuniaria administrativa o multa no excederá el monto del diez por ciento de la remuneración y se impondrá p
+RegimenDisciplinario.lean,107,losep,60,sí,no,1.0,innumerado-tras-43-1,innumerado-tras-43-1,sí,el cien por ciento de la sanción pecuniaria administrativa o multa que se imponga a una o un servidor público de una ins
+RegimenDisciplinario.lean,125,losep,13,sí,no,1.0,45,45,sí,no se suspenderá y continuará aún en ausencia de la servidora o servidor
+RegimenDisciplinario.lean,130,losep,38,sí,no,1.0,46,46,sí,los valores que dejó de recibir con los correspondientes intereses valores a los cuales deberá imputarse y descontarse l
+RegimenDisciplinario.lean,138,losep,28,sí,no,1.0,46,46,sí,el pago se efectuará dentro de un término no mayor de sesenta días contado a partir de la fecha en que se ejecutorió el
+RegimenDisciplinario.lean,147,losep,15,sí,no,1.0,23,23,sí,dentro del término de cinco días posteriores a la ejecutoria de la sentencia o resolución
+RegimenDisciplinario.lean,153,losep,14,sí,no,1.0,23,23,sí,podrá ejercitarse hasta treinta días después de haber sido licenciados de las fuerzas armadas
+RegimenDisciplinario.lean,158,losep,24,sí,no,1.0,23,23,sí,mantener a sus hijos e hijas hasta los cinco 5 años en un centro de cuidado infantil pagado y elegido por la entidad púb
+RegimenDisciplinario.lean,182,losep,5,sí,no,1.0,43 47,47,sí,la remoción no constituye sanción
+RegimenDisciplinario.lean,202,losep,11,sí,no,1.0,48,48,sí,abandono injustificado del trabajo por tres o más días laborables consecutivos
+RegimenDisciplinario.lean,203,losep,22,sí,no,1.0,48,48,sí,incurrir durante el lapso de un año en más de dos infracciones que impliquen sanción disciplinaria de suspensión sin goc
+RegimenDisciplinario.lean,205,losep,17,sí,no,1.0,48,48,sí,haber obtenido la calificación de insuficiente en el proceso de evaluación del desempeño por segunda vez consecutiva
+RegimenDisciplinario.lean,219,losep,32,sí,no,1.0,49,49,sí,por asuntos relacionados con una indebida administración manejo custodia o depósito de recursos públicos bienes públicos
+RegimenDisciplinario.lean,228,losep,15,sí,no,1.0,78,78,sí,el resultado de la evaluación del desempeño se sujetará a la siguiente escala de calificaciones
+RegimenDisciplinario.lean,238,losep,19,sí,no,1.0,78,78,sí,los resultados de la evaluación serán notificados a la servidora o servidor evaluado en un plazo de ocho días
+RegimenDisciplinario.lean,240,losep,7,sí,no,1.0,78,78,sí,en un plazo máximo de ocho días
+RegimenDisciplinario.lean,243,losep,22,sí,no,1.0,78,78,sí,un tribunal integrado por tres servidores incluidos en la escala del nivel jerárquico superior que no hayan intervenido
+RegimenDisciplinario.lean,259,losep,20,sí,no,1.0,80,80,sí,la servidora o servidor que obtuviere la calificación de insuficiente será destituido de su puesto previo el respectivo
+RegimenDisciplinario.lean,261,losep,23,sí,no,1.0,80,80,sí,será nuevamente evaluado en el plazo de tres meses y si nuevamente mereciere la calificación de regular dará lugar a que
+RegimenDisciplinario.lean,264,losep,8,sí,no,1.0,80,80,sí,será considerado para los ascensos promociones o reconocimientos
+RegimenDisciplinario.lean,272,losep,28,sí,no,1.0,77,77,sí,las evaluaciones a las y los servidores públicos se realizarán una vez al año a excepción de las y los servidores que hu
+RegimenDisciplinario.lean,311,losep,13,sí,no,1.0,90,90,sí,en el término de noventa días contados desde la notificación del acto administrativo
+RegimenDisciplinario.lean,316,losep,25,sí,no,1.0,91,91,sí,caducarán en el término de noventa días contados desde la fecha en que pudieron hacerse efectivos salvo que tuvieren otr
+RegimenDisciplinario.lean,323,losep,51,sí,no,1.0,92,92,sí,igualmente prescribirán en el término de noventa días las acciones de la autoridad para imponer las sanciones disciplina
 RemuneracionUnificada.lean,28,losep,33,sí,no,1.0,innumerado-tras-4.1-2,innumerado-tras-4.1-2,sí,en caso de duda sobre el alcance de las disposiciones de esta ley las y los funcionarios judiciales y administrativos la
 RemuneracionUnificada.lean,62,losep,16,sí,no,1.0,96,96,sí,en esta remuneración mensual unificada no se sumarán aquellos ingresos que correspondan a los siguientes conceptos
 RemuneracionUnificada.lean,69,losep,12,sí,no,1.0,96,96,sí,resulta de dividir para doce la suma de todos los ingresos anuales
@@ -7052,26 +7049,26 @@ ComfLiquidacion.lean,112,comf,10,sí,no,1.0,296 298,298,sí,se procederá a la l
 ComfLiquidacion.lean,135,comf,19,sí,no,1.0,313,313,sí,a causa de las obligaciones contraídas con anterioridad a la fecha en que se resolvió la suspensión de operaciones
 ComfLiquidacion.lean,137,comf,31,sí,no,1.0,313,313,sí,excepto las hipotecas constituidas por la institución financiera a favor de terceros en garantía de operaciones hasta po
 ComfLiquidacion.lean,152,comf,21,sí,no,1.0,297 313,297,sí,no podrán iniciarse o proseguirse acciones administrativas o judiciales sobre los activos de la entidad financiera cuyas
-ComfLiquidacion.lean,167,comf,20,sí,no,1.0,297,297,sí,los acreedores de la entidad financiera inviable no tendrán acción o derecho alguno contra los adquirentes de los activo
-ComfLiquidacion.lean,174,comf,22,sí,no,1.0,313,313,sí,de las empresas vinculadas a las personas con propiedad patrimonial con influencia o administradores celebrados con post
-ComfLiquidacion.lean,193,comf,19,sí,no,1.0,300,300,sí,operará de pleno derecho sin necesidad de endosos notificaciones ni inscripciones salvo en el caso de los bienes raíces
-ComfLiquidacion.lean,195,comf,5,sí,no,1.0,300,300,sí,se efectuará mediante escritura pública
-ComfLiquidacion.lean,206,comf,6,sí,no,1.0,301,301,sí,por vencimiento del plazo de duración
-ComfLiquidacion.lean,210,comf,10,sí,no,1.0,301,301,sí,por conclusión de las actividades para las cuales se formaron
-ComfLiquidacion.lean,213,comf,7,sí,no,1.0,301,301,sí,por traslado del domicilio principal al extranjero
-ComfLiquidacion.lean,216,comf,24,sí,no,1.0,364,364,sí,el presidente de la república mediante decreto ejecutivo por razones de interés público podrá disponer el cierre de las
-ComfLiquidacion.lean,223,comf,10,sí,no,1.0,301,301,sí,también se liquidarán por acuerdo de los accionistas o socios
-ComfLiquidacion.lean,224,comf,13,sí,no,1.0,301,301,sí,también por razones de interés público dispuestas por el presidente de la república
-ComfLiquidacion.lean,230,comf,15,sí,no,1.0,302,302,sí,que disponga de los recursos necesarios para atender todas sus obligaciones financieras y no financieras
-ComfLiquidacion.lean,232,comf,5,sí,no,1.0,302,302,sí,se negará la liquidación voluntaria
-ComfLiquidacion.lean,252,comf,25,sí,no,1.0,307,307,sí,será de hasta tres 3 años pudiendo ser prorrogado por dos 2 años previa solicitud debidamente sustentada por el liquidad
-ComfLiquidacion.lean,259,comf,22,sí,no,1.0,312,312,sí,el fiduciario tendrá hasta dos 2 años contados desde la respectiva transferencia al fideicomiso para enajenar los activo
-ComfLiquidacion.lean,274,comf,31,sí,no,1.0,312,312,sí,la corporación financiera nacional b p o la corporación de finanzas populares y solidarias el primero para la banca priv
-ComfLiquidacion.lean,281,comf,31,sí,no,1.0,312,312,sí,adquirir directa o indirectamente los bienes de la entidad financiera en liquidación esta prohibición se extiende al cón
-ComfLiquidacion.lean,295,comf,19,sí,no,1.0,310,310,sí,la interposición de un recurso o acción no suspenderá los efectos del acto de liquidación de una entidad financiera
-ComfLiquidacion.lean,300,comf,21,sí,no,1.0,310,310,sí,todos los actos celebrados por el liquidador en el ejercicio de sus funciones serán válidos excepto que se comprobase ju
-ComfLiquidacion.lean,311,comf,18,sí,no,1.0,314,314,sí,a partir de la fecha de su liquidación forzosa no devengarán intereses frente a la masa de acreedores
-ComfLiquidacion.lean,322,comf,34,sí,no,1.0,314,314,sí,los créditos concedidos por una entidad financiera en proceso de liquidación forzosa mantendrán los plazos y condiciones
+ComfLiquidacion.lean,178,comf,20,sí,no,1.0,297,297,sí,los acreedores de la entidad financiera inviable no tendrán acción o derecho alguno contra los adquirentes de los activo
+ComfLiquidacion.lean,185,comf,22,sí,no,1.0,313,313,sí,de las empresas vinculadas a las personas con propiedad patrimonial con influencia o administradores celebrados con post
+ComfLiquidacion.lean,204,comf,19,sí,no,1.0,300,300,sí,operará de pleno derecho sin necesidad de endosos notificaciones ni inscripciones salvo en el caso de los bienes raíces
+ComfLiquidacion.lean,206,comf,5,sí,no,1.0,300,300,sí,se efectuará mediante escritura pública
+ComfLiquidacion.lean,217,comf,6,sí,no,1.0,301,301,sí,por vencimiento del plazo de duración
+ComfLiquidacion.lean,221,comf,10,sí,no,1.0,301,301,sí,por conclusión de las actividades para las cuales se formaron
+ComfLiquidacion.lean,224,comf,7,sí,no,1.0,301,301,sí,por traslado del domicilio principal al extranjero
+ComfLiquidacion.lean,227,comf,24,sí,no,1.0,364,364,sí,el presidente de la república mediante decreto ejecutivo por razones de interés público podrá disponer el cierre de las
+ComfLiquidacion.lean,234,comf,10,sí,no,1.0,301,301,sí,también se liquidarán por acuerdo de los accionistas o socios
+ComfLiquidacion.lean,235,comf,13,sí,no,1.0,301,301,sí,también por razones de interés público dispuestas por el presidente de la república
+ComfLiquidacion.lean,241,comf,15,sí,no,1.0,302,302,sí,que disponga de los recursos necesarios para atender todas sus obligaciones financieras y no financieras
+ComfLiquidacion.lean,243,comf,5,sí,no,1.0,302,302,sí,se negará la liquidación voluntaria
+ComfLiquidacion.lean,263,comf,25,sí,no,1.0,307,307,sí,será de hasta tres 3 años pudiendo ser prorrogado por dos 2 años previa solicitud debidamente sustentada por el liquidad
+ComfLiquidacion.lean,270,comf,22,sí,no,1.0,312,312,sí,el fiduciario tendrá hasta dos 2 años contados desde la respectiva transferencia al fideicomiso para enajenar los activo
+ComfLiquidacion.lean,285,comf,31,sí,no,1.0,312,312,sí,la corporación financiera nacional b p o la corporación de finanzas populares y solidarias el primero para la banca priv
+ComfLiquidacion.lean,292,comf,31,sí,no,1.0,312,312,sí,adquirir directa o indirectamente los bienes de la entidad financiera en liquidación esta prohibición se extiende al cón
+ComfLiquidacion.lean,306,comf,19,sí,no,1.0,310,310,sí,la interposición de un recurso o acción no suspenderá los efectos del acto de liquidación de una entidad financiera
+ComfLiquidacion.lean,311,comf,21,sí,no,1.0,310,310,sí,todos los actos celebrados por el liquidador en el ejercicio de sus funciones serán válidos excepto que se comprobase ju
+ComfLiquidacion.lean,322,comf,18,sí,no,1.0,314,314,sí,a partir de la fecha de su liquidación forzosa no devengarán intereses frente a la masa de acreedores
+ComfLiquidacion.lean,333,comf,34,sí,no,1.0,314,314,sí,los créditos concedidos por una entidad financiera en proceso de liquidación forzosa mantendrán los plazos y condiciones
 ComfOperacionesBCE.lean,33,comf,8,sí,no,1.0,36.2,36.2,sí,entidades financieras nacionales y entidades del sector público
 ComfOperacionesBCE.lean,35,comf,8,sí,no,1.0,36.2,36.2,sí,entidades participantes del mercado de valores excepto emisores
 ComfOperacionesBCE.lean,36,comf,12,sí,no,1.0,36.2,36.2,sí,el banco central del ecuador no abrirá cuentas corrientes para personas naturales

@@ -170,6 +170,9 @@ inductive Separacion where
   | retiroVoluntario
   /-- "compra de renuncia con indemnización". -/
   | compraDeRenuncia
+  /-- Compra de renuncia que la institución impuso, figura que la Corte Constitucional
+  expulsó (sentencia 26-18-IN/20). -/
+  | compraDeRenunciaObligatoria
   /-- Renuncia voluntaria sin indemnización. -/
   | renunciaSinIndemnizacion
   deriving Repr, DecidableEq
@@ -187,7 +190,7 @@ Art. 14: no devuelve nada quien reingresa "únicamente a cargos de
 nombramiento provisional y a cargos o funciones de libre nombramiento y
 remoción establecidos en esta ley", ni quien vuelve a la docencia
 universitaria o la investigación. El modelo aplica esa exención también a la compra de
-renuncia (I-917). -/
+renuncia. Si la compra fue obligatoria no se devuelve nada en ningún puesto (I-917). -/
 def devolucionParaReingresar (s : Separacion) (puestoExento : Bool)
     (indemnizacion ultimaRemuneracion : Centavos) (mesesSinServicio : Nat) : Centavos :=
   if puestoExento then 0 else
@@ -195,6 +198,7 @@ def devolucionParaReingresar (s : Separacion) (puestoExento : Bool)
   | .supresion => devolucionPorSupresion indemnizacion ultimaRemuneracion mesesSinServicio
   | .retiroVoluntario => indemnizacion
   | .compraDeRenuncia => indemnizacion
+  | .compraDeRenunciaObligatoria => 0
   | .renunciaSinIndemnizacion => 0
 
 /-- Sea cual sea la causa, nadie devuelve más de lo que recibió. -/
@@ -207,6 +211,7 @@ theorem devolucion_acotada (s : Separacion) (e : Bool) (i r : Centavos) (m : Nat
     · exact devolucion_le_indemnizacion i r m
     · exact Nat.le_refl _
     · exact Nat.le_refl _
+    · exact Nat.zero_le _
     · exact Nat.zero_le _
 
 /-- La supresión es la única separación indemnizada en que el tiempo fuera

@@ -66,9 +66,10 @@ theorem sin_sumario_no_hay_grave (s : Sancion) : sancionAdmisible .grave s false
   simp [sancionAdmisible]
 
 /-- Art. 42: "La reincidencia del cometimiento de faltas leves se considerará
-falta grave." Clase de la falta según las faltas leves anteriores (I-916). -/
-def claseDeLaFalta (esGraveEnSi : Bool) (faltasLevesAnteriores : Nat) : Falta :=
-  if esGraveEnSi || 0 < faltasLevesAnteriores then .grave else .leve
+falta grave." El Art. 85 del Reglamento General precisa que es la reincidencia en faltas
+que ya recibieron una multa dentro de un año calendario (I-916). -/
+def claseDeLaFalta (esGraveEnSi : Bool) (multasEnElAnio : Nat) : Falta :=
+  if esGraveEnSi || 0 < multasEnElAnio then .grave else .leve
 
 /-- Art. 43: "La amonestación escrita se impondrá cuando la servidora o
 servidor haya recibido, durante un mismo mes calendario, dos o más
@@ -83,6 +84,10 @@ def multaMaxima (remuneracion : Centavos) : Centavos := porcentaje 10 remuneraci
 
 /-- Art. 43: la multa supone al menos una falta leve anterior (I-916). -/
 def correspondeMulta (faltasLevesAnteriores : Nat) : Bool := decide (1 ≤ faltasLevesAnteriores)
+
+/-- Quien reincide sin multas en el año puede recibir una; la falta leve siguiente ya es grave. -/
+example : correspondeMulta 1 = true ∧ claseDeLaFalta false 0 = .leve ∧
+    claseDeLaFalta false 1 = .grave := by decide
 
 def multaValida (multa remuneracion : Centavos) : Bool :=
   decide (multa ≤ multaMaxima remuneracion)

@@ -14,8 +14,8 @@ que volvió a limitar la reelección a una sola vez.
 namespace LeyesEcuador.Constitucion
 
 /-- Lo que los Arts. 142 y 144 necesitan saber de una candidatura.
-`vecesElecto` cuenta las veces que la persona ya fue elegida Presidenta o
-Presidente (I-06). -/
+`vecesElecto` cuenta los períodos regulares para los que la persona ya fue elegida
+Presidenta o Presidente (I-06, `mandatosQueCuentan`). -/
 structure Candidatura where
   ecuatorianoPorNacimiento : Bool
   edadAlInscribirse : Nat
@@ -40,18 +40,51 @@ permanecerá cuatro años en sus funciones y podrá ser reelecto por una sola
 vez." -/
 def aniosPeriodo : Nat := 4
 
-/-- Art. 144: se puede postular quien no ha sido elegido o lo fue una vez. Las elecciones de los
-Arts. 130 y 148 cuentan (I-06); la Corte Constitucional dijo lo contrario en 2010 (I-267). -/
+/-- Cómo llegó una persona al cargo. -/
+inductive OrigenDelMandato where
+  /-- La elección de cada cuatro años. -/
+  | eleccionRegular
+  /-- La elección que sigue a la destitución (Art. 130). -/
+  | eleccionTrasDestitucion
+  /-- La elección que sigue a la disolución de la Asamblea (Art. 148). -/
+  | eleccionTrasDisolucion
+  /-- La Vicepresidencia que asume la Presidencia (Art. 146). -/
+  | sucesion
+  deriving Repr, DecidableEq
+
+/-- Si un mandato cuenta para el límite de reelección de los Arts. 114 y 144. La Corte
+Constitucional interpretó que quien llega por los Arts. 130, 146 o 148 solo completa el período
+de otro (sentencia 002-10-SIC-CC, puntos 2 a 4; I-267). -/
+def cuentaParaReeleccion : OrigenDelMandato → Bool
+  | .eleccionRegular => true
+  | _ => false
+
+/-- Los mandatos de una persona que cuentan para el límite. -/
+def mandatosQueCuentan (mandatos : List OrigenDelMandato) : Nat :=
+  (mandatos.filter cuentaParaReeleccion).length
+
+/-- Completar el período de otro no acerca a nadie al límite. -/
+theorem completar_no_cuenta (o : OrigenDelMandato) (ms : List OrigenDelMandato)
+    (h : o ≠ .eleccionRegular) : mandatosQueCuentan (o :: ms) = mandatosQueCuentan ms := by
+  cases o <;> simp_all [mandatosQueCuentan, cuentaParaReeleccion]
+
+/-- Art. 144: se puede postular quien no ha sido elegido o lo fue una vez, sin contar las
+elecciones para completar un período (I-06 e I-267). -/
 def puedeReelegirse (c : Candidatura) : Bool := c.vecesElecto ≤ 1
 
 /-- Una candidatura es admisible si cumple los Arts. 142 y 144. -/
 def admisible (c : Candidatura) : Bool := cumpleArt142 c && puedeReelegirse c
 
-/-- Nadie puede ser elegido una tercera vez. -/
+/-- Nadie puede ser elegido para un tercer período regular. -/
 theorem sin_tercer_periodo (c : Candidatura) (h : 2 ≤ c.vecesElecto) :
     admisible c = false := by
   simp [admisible, puedeReelegirse]
   omega
+
+/-- Quien completó un período tras la muerte cruzada y después ganó una elección regular puede
+postularse una vez más; con dos elecciones regulares, ya no. -/
+example : decide (mandatosQueCuentan [.eleccionTrasDisolucion, .eleccionRegular] ≤ 1) = true ∧
+    decide (mandatosQueCuentan [.eleccionRegular, .eleccionRegular] ≤ 1) = false := by decide
 
 /-- Nadie llega a la Presidencia antes de los 35 años. -/
 theorem edad_minima (c : Candidatura) (h : admisible c = true) :
@@ -104,11 +137,11 @@ example : sucesorVacanteDoble 366 = .eleccion := by decide
 estará sujeto a las mismas inhabilidades y prohibiciones establecidas para la
 Presidenta o Presidente de la República, y desempeñará sus funciones por igual
 período". Las prohibiciones incluyen el límite de reelección del Art. 144
-(I-30); aquí `vecesElecto` cuenta las veces que la persona fue elegida para la
-Vicepresidencia. -/
+(I-30); aquí `vecesElecto` cuenta los períodos regulares para los que la persona
+fue elegida a la Vicepresidencia. -/
 def cumpleArt149 (c : Candidatura) : Bool := admisible c
 
-/-- Nadie puede ser elegido una tercera vez para la Vicepresidencia. -/
+/-- Nadie puede ser elegido para un tercer período regular en la Vicepresidencia. -/
 theorem vicepresidencia_sin_tercer_periodo (c : Candidatura) (h : 2 ≤ c.vecesElecto) :
     cumpleArt149 c = false :=
   sin_tercer_periodo c h

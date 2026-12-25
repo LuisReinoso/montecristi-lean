@@ -72,14 +72,26 @@ def derechoSaludCampesino (maternidad : Bool) (imposiciones mesesDesdeElCese : N
     ((if maternidad then 12 else 6) ≤ imposiciones && mesesDesdeElCese ≤ 2)
 
 /-- Art. 131: el seguro campesino da "las mismas prestaciones del Seguro
-General de Salud Individual y Familiar". Y con el mismo tiempo de espera: el
-Art. 132 pide lo mismo que el Art. 107, fuera de accidentes y emergencias. -/
-theorem campesino_misma_espera (i m : Nat) (j : Bool) :
-    derechoSaludCampesino false i m j = derechoAPrestacionDeSalud .asistenciaPorEnfermedad i m j false ∧
-      derechoSaludCampesino true i m false =
-        derechoAPrestacionDeSalud .asistenciaPorMaternidad i m false false := by
-  cases j <;> simp [derechoSaludCampesino, derechoAPrestacionDeSalud, imposicionesRequeridas] <;>
-    first | exact ⟨rfl, rfl⟩ | rfl
+General de Salud Individual y Familiar". En maternidad, con el mismo tiempo de espera. -/
+theorem campesino_misma_espera_por_maternidad (i m : Nat) :
+    derechoSaludCampesino true i m false =
+      derechoAPrestacionDeSalud .asistenciaPorMaternidad i m false false := by
+  simp [derechoSaludCampesino, derechoAPrestacionDeSalud, imposicionesRequeridas] <;> rfl
+
+/-- En enfermedad, quien tiene derecho en el seguro campesino lo tendría en el general. -/
+theorem campesino_no_espera_menos (i m : Nat) (j : Bool)
+    (h : derechoSaludCampesino false i m j = true) :
+    derechoAPrestacionDeSalud .asistenciaPorEnfermedad i m j false = true := by
+  cases j
+  · have h' : 6 ≤ i ∧ m ≤ 2 := by simpa [derechoSaludCampesino] using h
+    have h3 : 3 ≤ i := by omega
+    simp [derechoAPrestacionDeSalud, imposicionesRequeridas, h3, h'.2]
+  · simp [derechoAPrestacionDeSalud]
+
+/-- Defecto: con cuatro meses de aportes, el afiliado general tiene atención médica y el
+campesino no. La Disposición General Tercera no cambió el Art. 132 (I-826). -/
+example : derechoAPrestacionDeSalud .asistenciaPorEnfermedad 4 0 false false = true ∧
+    derechoSaludCampesino false 4 0 false = false := by decide
 
 /-- Las contingencias de salud del seguro campesino están cubiertas por el
 Art. 373 de la Constitución. -/

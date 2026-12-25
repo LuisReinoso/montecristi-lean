@@ -151,12 +151,23 @@ theorem acreedor_comun_no_demanda (m s : Nat) : accionPermitida true true false 
 
 /-- Art. 297: "No podrán iniciarse o proseguirse acciones administrativas o judiciales sobre
 los activos de la entidad financiera cuyas operaciones hayan sido suspendidas". No distingue la
-fecha de la obligación ni repite la excepción de las hipotecas del Art. 313 (I-1461). -/
-def accionSobreActivosPermitida (suspendida : Bool) : Bool := !suspendida
+fecha de la obligación. La excepción de las hipotecas del Art. 313 vale también aquí: ejecutar
+una hipoteca es actuar sobre un activo (I-1461). -/
+def accionSobreActivosPermitida (suspendida esHipotecaDeTercero : Bool)
+    (monto salarioBasico : Nat) : Bool :=
+  accionPermitida suspendida true esHipotecaDeTercero monto salarioBasico
+
+/-- Lo que se permite sobre los activos también se permite contra la entidad. -/
+theorem sobre_activos_es_mas_estricto (s o h : Bool) (m b : Nat)
+    (hp : accionSobreActivosPermitida s h m b = true) : accionPermitida s o h m b = true := by
+  cases o <;> simp_all [accionSobreActivosPermitida, accionPermitida]
 
 /-- Una obligación posterior a la suspensión se puede demandar, pero no sobre los activos. -/
-example : accionPermitida true false false 1 1 = true ∧ accionSobreActivosPermitida true = false := by
-  decide
+example : accionPermitida true false false 1 1 = true ∧
+    accionSobreActivosPermitida true false 1 1 = false := by decide
+
+/-- El tercero con una hipoteca de US$ 90.000 sí puede ejecutarla. -/
+example : accionSobreActivosPermitida true true (usd 90000) (usd 482) = true := by decide
 
 /-- Contra quién puede ir un acreedor de la entidad inviable. -/
 inductive DemandadoPorAcreedor where

@@ -252,6 +252,11 @@ Notas sobre el texto:
   (2015) y el anterior, que la Corte Constitucional mandó aplicar al modular sus efectos en 2018.
 - **Arts. 199 a 203.** Son del régimen solidario del sistema mixto de pensiones. Se formalizan
   tal como están escritos.
+Para la I-826 se consultaron la
+[Resolución C.D. 357](https://www.iess.gob.ec/documents/10162/33703/C.D.+357) del IESS y su
+[página de preguntas](https://iess.gob.ec/?p=4489), leída el 25-XII-2026: tres meses de aportes para la
+atención médica y doce para la maternidad. La Resolución C.D. 622 no se pudo descargar.
+
 ## Código Orgánico Integral Penal (COIP)
 
 R.O.-S. 180, 10-II-2014. El texto base está en `data/raw/registro-oficial/coip.pdf`.
@@ -333,6 +338,10 @@ Notas sobre el texto:
   regir, así que una cita del texto anterior falla. Las citas de esos artículos se apoyan en la
   transcripción, no en un consolidado; cuando salga uno hay que compararlas con él y borrar el
   archivo. Los artículos nuevos tienen fila en el ledger.
+- **Ley de Plusvalía.** Agregó los Arts. 526.1 y 561.1 a 561.18 y reformó el 197 y el 526 (R.O.-S. 913,
+  30-XII-2016). La [ley derogatoria](https://www.asambleanacional.gob.ec/es/system/files/ro-derog-plusv-ro-206-2s-22-03-2018.pdf)
+  (R.O.-2S. 206, 22-III-2018) la derogó entera, sin nombrar los artículos del COOTAD. Lexis conserva
+  el texto con una nota. El ledger marca como derogados los artículos agregados (I-741).
 - **Arts. 364 a 413.** Los derogó la Disposición Derogatoria Séptima del Código Orgánico
   Administrativo (R.O.-S. 31, 7-VII-2017) y Lexis no deja sus encabezados.
   `scripts/comparar_citas.py` acepta un salto de numeración de hasta 51 artículos en esta ley.
@@ -369,6 +378,14 @@ Notas:
 - En la copia, los encabezados de los Arts. 118 y 133 no llevan guion, y
   ocho artículos innumerados se escriben "Art. (…).-" o "Art. (...)-".
   `scripts/comparar_citas.py` los normaliza para identificar los artículos.
+Para la I-916 y la I-917 se consultaron además el
+[Reglamento General a la LOSEP](https://www.uea.edu.ec/web/v2/wp-content/uploads/2025/01/REGLAMENTO-LOSEP.pdf)
+(R.O.-S. 418, 1-IV-2011, copia de enero de 2025), la
+[sentencia 26-18-IN/20](https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/e2NhcnBldGE6J3RyYW1pdGUnLCB1dWlkOidjNjk1MDQ4Zi00NjNlLTQ5NTgtYTI4NS02YzhlYmNmYzFlMzgucGRmJ30=)
+de la Corte Constitucional y la
+[Resolución 10-2024](https://fielweb.com/App_Themes/InformacionInteres/r102024cnj.pdf) de la Corte
+Nacional. El proyecto no cita su texto.
+
 ## Código Civil
 
 Codificación 2005-010, R.O.-S. 46, 24-VI-2005.
