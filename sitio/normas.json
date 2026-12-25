@@ -527,6 +527,21 @@
     "referencias": []
   },
   {
+    "clave": "loei",
+    "nombre": "Ley Orgánica de Educación Intercultural",
+    "corto": "Educación Intercultural",
+    "detalle": "Codificación publicada en el Registro Oficial Quinto Suplemento 689, 22 de noviembre de 2024 (la ley original es del Registro Oficial Segundo Suplemento 417, 31 de marzo de 2011), con sus reformas hasta el 2 de octubre de 2026",
+    "carpeta": "Educacion",
+    "norma_citas": "loei",
+    "prefijos": [
+      "LOEI"
+    ],
+    "total_articulos": null,
+    "ledger": "data/cobertura-loei.csv",
+    "tipo": "norma",
+    "referencias": []
+  },
+  {
     "clave": "acuerdos",
     "nombre": "Acuerdos ministeriales",
     "corto": "Acuerdos",

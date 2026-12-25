@@ -96,6 +96,7 @@ norms = {
     "cofj": ("CodigoFuncionJudicial", "cofj-edicioneslegales-2026.pdf"),
     "lopc": ("ParticipacionCiudadana", "lopc-edicioneslegales-2024.pdf"),
     "lotttsv": ("Transito", "lotttsv-lexis-bomberosquito-2026.pdf"),
+    "loei": ("Educacion", "loei-edicioneslegales-2025.pdf"),
 }
 # Saltos de numeración mayores que cinco: en la Ley de Seguridad Social, el
 # Título VIII (Arts. 255 a 273) se derogó sin dejar encabezados; en el Código
@@ -250,6 +251,14 @@ for norm, file_name in current_files.items():
             r"\bArt\.?-?\s+(\d+)\.?\s?([A-C])\.?\s?-", r"Art. \1\2.-", current
         )
         current = re.sub(r"\((?:Eliminad|Reenumerad)[^)]*\)\.?-?", " ", current)
+    # La LOEI escribe cinco encabezados sin guion ("Art. 18. Obligaciones.-").
+    if norm == "loei":
+        current = re.sub(
+            r"^(\f?)Art\. (\d+)\.\s(?=[A-ZÁÉÍÓÚÑ])",
+            r"\1Art. \2.- ",
+            current,
+            flags=re.MULTILINE,
+        )
 
     # El COPLAFIP escribe un innumerado con dos puntos ("Art. (..).-").
     if norm == "coplafip":

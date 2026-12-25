@@ -537,3 +537,13 @@ import LeyesEcuador.MovilidadHumana.MovilidadDeportacion
 import LeyesEcuador.MovilidadHumana.MovilidadExpulsion
 import LeyesEcuador.MovilidadHumana.MovilidadSanciones
 import LeyesEcuador.MovilidadHumana.MovilidadDocumentos
+import LeyesEcuador.Educacion.LoeiApoyoYConvivencia
+import LeyesEcuador.Educacion.LoeiConcursos
+import LeyesEcuador.Educacion.LoeiEscalafon
+import LeyesEcuador.Educacion.LoeiGobierno
+import LeyesEcuador.Educacion.LoeiInstituciones
+import LeyesEcuador.Educacion.LoeiJornadaYJubilacion
+import LeyesEcuador.Educacion.LoeiNiveles
+import LeyesEcuador.Educacion.LoeiProteccion
+import LeyesEcuador.Educacion.LoeiSanciones
+import LeyesEcuador.Educacion.LoeiTraslados

@@ -1700,6 +1700,62 @@ numeral 11), "Punciones Judicial" por "Funciones Judicial" (Art. 152), "número 
 (Art. 15), "jitera del país" por "fuera del país" (Art. 111), "salados" por "salarios", "mulla" por "multa" y
 "uisa" por "visa" (Art. 170).
 
+## Ley Orgánica de Educación Intercultural (LOEI)
+
+Codificación de la Ley Orgánica de Educación Intercultural, R.O.-5S. 689, 22-XI-2024. Tiene 227
+artículos numerados de nuevo y deroga la ley original (R.O.-2S. 417, 31-III-2011), la reforma del R.O.-S.
+434, 19-IV-2021, y la del R.O.-S. 115, 28-VII-2022 (derogatorias décima, décima quinta y vigésima). Un
+artículo citado con el número de 2011 o de 2021 no tiene el mismo número en este proyecto.
+
+| Texto | Última reforma | Enlace |
+|-------|----------------|--------|
+| Consolidado de Ediciones Legales, publicado en gob.ec | R.O.-5S. 689, 22-XI-2024 | <https://www.gob.ec/sites/default/files/regulations/2025-02/codificado_de_la_ley_org%C3%A1nica_de_educaci%C3%B3n_intercultural.pdf> |
+
+Las citas se comparan con esa copia (`loei-edicioneslegales-2025.pdf`) y con `data/reformas/loei.txt`.
+
+Reformas posteriores a la copia, leídas en la edición oficial:
+
+- **R.O.-5S. 290, 22-V-2026** (Ley Orgánica para el Fortalecimiento de la Ciberseguridad, Art. 9, pp. 55
+  a 57). Reforma los Arts. 6, 13 y 14 y agrega el 13.1.
+- **R.O.-4S. 298, 4-VI-2026** (Ley Orgánica de Educación Financiera, reformatoria primera, pp. 19 y 20).
+  Reforma los Arts. 9, 14, 17 y 29.
+- **R.O.-3S. 305, 15-VI-2026** (Ley Orgánica de Promoción, Prevención y Atención Psicológica para Niñas,
+  Niños y Adolescentes, Art. 12, p. 15). Agrega al Art. 13 la materia obligatoria Psicoeducación, con la
+  letra pp, que ya estaba ocupada (I-2304). La transitoria primera da doce meses para el cronograma y los
+  contenidos. Publicada como imagen.
+- **R.O.-3S. 375, 23-IX-2026** (Ley Orgánica Reformatoria de Diversos Cuerpos Legales para el
+  Fortalecimiento de la Educación Ambiental para el Desarrollo Sostenible, Art. 2, pp. 13 a 19). Sustituye
+  los Arts. 1 y 134, reforma los Arts. 6, 9, 13, 26, 28 y 48 y agrega los Arts. 228 a 231. La disposición
+  final segunda pide al menos un proyecto anual por institución. Publicada como imagen.
+- **R.O.-7S. 382, 2-X-2026** (Ley Orgánica Reformatoria para la Prevención y Erradicación del
+  Reclutamiento, Uso o Utilización de Niñas, Niños y Adolescentes, Arts. 39 a 49, pp. 39 a 44). Sustituye
+  el Art. 109, reforma los Arts. 13, 14, 18, 20, 25, 29, 112, 119 y 122 y agrega el 108.1. Publicada como
+  imagen.
+
+Las tres ediciones en imagen se leyeron con OCR y se revisaron contra la página. En las demás leyes
+publicadas entre el 22-XI-2024 y el 24-XII-2026 que se descargaron se buscó "intercultural" y "LOEI", en el
+texto o en OCR, y no apareció otra reforma. Es una búsqueda de palabras, no una lectura completa.
+
+Sentencias de la Corte Constitucional leídas:
+
+- **32-21-IN/21 y acumulado** (2021). Examinó la reforma del R.O.-S. 434. Encontró vicios de trámite en el
+  régimen especial de jubilación (Arts. 368 y 369 de la Constitución) y en el aumento salarial (Arts. 286 y
+  287), los suspendió y dio a la Asamblea la oportunidad de corregirlos.
+- **2-22-OP/22** (20-V-2022). Rechazó la objeción total del Presidente a los textos corregidos, que se
+  publicaron en el R.O.-S. 115.
+- **32-21-IN/22** (21-VII-2022). Desestimó los cargos sobre salarios, porque el vicio se corrigió, y rechazó
+  por falta de objeto los de la jubilación especial, que la Asamblea eliminó. La Codificación recoge los
+  textos corregidos: ningún artículo quedó anulado ni condicionado por este caso.
+- **58-21-IN/24** (8-II-2024). Desestimó la demanda contra el antiguo Art. 76, que pone a la Universidad
+  Nacional de Educación bajo la dirección de la Autoridad Educativa. Hoy es el Art. 144.
+- **120-26-IN/26** (10-IX-2026). Anuló los Arts. 1, 2 y 5 del Acuerdo MINEDEC-MINEDEC-2026-00045-A por
+  reserva de ley. No cambia la ley.
+
+La copia tiene errores de digitalización ("de ¡a siguiente manera" en el Art. 192, "0" por "o" en los Arts.
+17 y 182). También omite la tabla del Art. 192 con el reparto de la jornada (seis horas y dos horas
+diarias), que está en la p. 170 del Registro Oficial. La tabla se transcribió en `data/reformas/loei.txt`.
+Las disposiciones generales y transitorias se citan con el Art. 227, porque la copia las trae después.
+
 ## Normas y sentencias de fuera de las leyes cubiertas
 
 Se usan para decidir qué regla se aplica (ver `docs/interpretaciones.md`). No se citan entre comillas en
