@@ -453,6 +453,12 @@ Notas sobre el texto:
   demencia" en lugar de "demente". Lexis lo escribe entre comillas dentro del texto; las citas lo
   evitan.
 
+La Ley Reformatoria a la Codificación de la Ley de Inquilinato (R.O.-7S. 433, 21-XII-2026), publicada
+como imagen y leída con OCR, no reforma el Código Civil. Se aplica en los perímetros urbanos y deja al
+Código Civil como ley supletoria (Art. 2). Fija un desahucio de noventa días y una duración mínima de
+dos años con excepciones (Arts. 28 y 33), distintos de los plazos de los Arts. 1892, 1897 y 1917. La
+Ley de Inquilinato no se formaliza.
+
 ## Ley Orgánica de Defensa del Consumidor
 
 Ley 21, R.O.-S. 116, 10-VII-2000.

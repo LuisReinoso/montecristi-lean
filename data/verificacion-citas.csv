@@ -1455,12 +1455,12 @@ Contencioso.lean,15,codigo-tributario,5,sí,no,1.0,229 279 280 286,51 80 103 125
 Contencioso.lean,25,codigo-tributario,31,sí,no,1.0,279,279,sí,el funcionario ejecutor remitirá al tribunal distrital de lo fiscal dentro del plazo de cinco días copia del proceso coa
 Contencioso.lean,30,codigo-tributario,23,sí,no,1.0,286,286,sí,el ejecutor suspenderá el procedimiento de ejecución y dentro de las 48 horas siguientes remitirá el proceso al tribunal
 Contencioso.lean,35,codigo-tributario,21,sí,no,1.0,301,301,sí,remitirán a las salas de lo contencioso tributario de corte provincial dentro de las 48 horas de contradicha las actuaci
-Contencioso.lean,46,codigo-tributario,17,sí,no,1.0,287,287,sí,correrá traslado de la demanda al coactivado para que la conteste en el plazo de diez días
-Contencioso.lean,50,codigo-tributario,26,sí,no,1.0,288,288,sí,se concederá a las partes término probatorio por el plazo de diez días vencido el cual y actuadas las diligencias solici
-Contencioso.lean,55,codigo-tributario,25,sí,no,1.0,295,295,sí,la demanda se citará a quienes ejerzan la representación legal de las respectivas administraciones tributarias concedién
-Contencioso.lean,60,codigo-tributario,5,sí,no,1.0,288,288,sí,de haber hechos que justificar
-Contencioso.lean,82,codigo-tributario,34,sí,no,1.0,302,302,sí,la queja se presentará ante el presidente de este organismo quien oirá al funcionario respectivo por el plazo de cinco d
-Contencioso.lean,97,codigo-tributario,27,sí,no,1.0,308,308,sí,el término para el reembolso en ningún caso será mayor de sesenta días contados desde la fecha en que el acto administra
+Contencioso.lean,49,codigo-tributario,17,sí,no,1.0,287,287,sí,correrá traslado de la demanda al coactivado para que la conteste en el plazo de diez días
+Contencioso.lean,53,codigo-tributario,26,sí,no,1.0,288,288,sí,se concederá a las partes término probatorio por el plazo de diez días vencido el cual y actuadas las diligencias solici
+Contencioso.lean,58,codigo-tributario,25,sí,no,1.0,295,295,sí,la demanda se citará a quienes ejerzan la representación legal de las respectivas administraciones tributarias concedién
+Contencioso.lean,63,codigo-tributario,5,sí,no,1.0,288,288,sí,de haber hechos que justificar
+Contencioso.lean,85,codigo-tributario,34,sí,no,1.0,302,302,sí,la queja se presentará ante el presidente de este organismo quien oirá al funcionario respectivo por el plazo de cinco d
+Contencioso.lean,100,codigo-tributario,27,sí,no,1.0,308,308,sí,el término para el reembolso en ningún caso será mayor de sesenta días contados desde la fecha en que el acto administra
 Intereses.lean,32,codigo-tributario,39,sí,no,1.0,21,21,sí,este interés se calculará de acuerdo con las tasas de interés aplicables a cada período trimestral que dure la mora por
 Intereses.lean,60,codigo-tributario,58,sí,no,1.0,21,21,sí,la obligación tributaria que no fuera satisfecha en el tiempo que la ley establece causará a favor del respectivo sujeto
 Intereses.lean,71,codigo-tributario,41,sí,no,1.0,21,21,sí,en el caso de obligaciones tributarias establecidas luego del ejercicio de las respectivas facultades de la administraci
@@ -4079,36 +4079,36 @@ CivilAperturaSucesion.lean,255,codigo-civil,11,sí,no,1.0,1010 1011 1012 1013 10
 CivilAperturaSucesion.lean,275,codigo-civil,17,sí,no,1.0,1012,1012,sí,transcurrido el año recaerá la obligación antedicha en los llamados en segundo grado a la sucesión intestada
 CivilAperturaSucesion.lean,283,codigo-civil,10,sí,no,1.0,1013,1013,sí,a los asignatarios forzosos en la cuantía que lo son
 CivilAperturaSucesion.lean,286,codigo-civil,8,sí,no,1.0,1004 1015 1016,1004,sí,la ley no haya declarado incapaz o indigna
-CivilArrendamiento.lean,6,codigo-civil,34,sí,no,1.0,1848 1869 1892 1917 1954,1917,sí,art 1917 el desahucio en los casos en que tenga lugar deberá darse con anticipación de un período entero de los designad
-CivilArrendamiento.lean,6,codigo-civil,32,sí,no,1.0,1848 1869 1892 1917 1954,1917,sí,el desahucio en los casos en que tenga lugar deberá darse con anticipación de un período entero de los designados por la
-CivilArrendamiento.lean,25,codigo-civil,23,sí,no,1.0,1848,1848,sí,sino hasta el monto del precio o emolumento que hubiere reportado de la cesión a menos que expresamente se haya estipula
-CivilArrendamiento.lean,31,codigo-civil,37,sí,no,1.0,1854 1855,1854,sí,el deudor no estará obligado a pagar al cesionario sino el valor de lo que éste haya dado por el derecho cedido con los
-CivilArrendamiento.lean,35,codigo-civil,17,sí,no,1.0,1854 1855,1855,sí,después de transcurridos nueve días desde la notificación del decreto en que se manda ejecutar la sentencia
-CivilArrendamiento.lean,57,codigo-civil,30,sí,no,1.0,1863,1863,sí,el arrendatario a quien se haya entregado la cosa será preferido si se ha entregado a los dos la entrega posterior no va
-CivilArrendamiento.lean,73,codigo-civil,19,sí,no,1.0,1869,1869,sí,pero tendrá derecho a que se le rebaje entre tanto el precio o renta a proporción de dicha parte
-CivilArrendamiento.lean,86,codigo-civil,23,sí,no,1.0,1884,1884,sí,se estará al justiprecio de peritos y los costos de esta operación se dividirán entre el arrendador y el arrendatario po
-CivilArrendamiento.lean,108,codigo-civil,15,sí,no,1.0,1885,1885,sí,la renta de predios urbanos se pagará por meses la de predios rústicos por años
-CivilArrendamiento.lean,110,codigo-civil,19,sí,no,1.0,1885,1885,sí,cada una de las pensiones periódicas se deberá inmediatamente después de la expiración del respectivo año mes o día
-CivilArrendamiento.lean,118,codigo-civil,36,sí,no,1.0,1892,1892,sí,la anticipación se ajustará al período o medida del tiempo que regula los pagos si se arrienda a tanto por día semana me
-CivilArrendamiento.lean,123,codigo-civil,8,sí,no,1.0,1917,1917,sí,deberá darse con anticipación de un período entero
-CivilArrendamiento.lean,130,codigo-civil,9,sí,no,1.0,1927,1927,sí,deberá darse el desahucio con anticipación de un año
-CivilArrendamiento.lean,131,codigo-civil,24,sí,no,1.0,1927,1927,sí,el día del año en que principió la entrega del fundo al colono se mirará como el día inicial de todos los años sucesivos
-CivilArrendamiento.lean,144,codigo-civil,6,sí,no,1.0,1943,1943,sí,de medio período a lo menos
-CivilArrendamiento.lean,154,codigo-civil,26,sí,no,1.0,1896,1896,sí,el arrendatario estará obligado a pagar la renta de todos los días que falten para que cese aunque voluntariamente resti
-CivilArrendamiento.lean,159,codigo-civil,19,sí,no,1.0,1886,1886,sí,la renta por el tiempo que falte hasta el día en que desahuciando hubiera podido hacer cesar el arriendo
-CivilArrendamiento.lean,161,codigo-civil,23,sí,no,1.0,1886,1886,sí,proponiendo bajo su responsabilidad persona idónea que le sustituya por el tiempo que falte y prestando al efecto fianza
-CivilArrendamiento.lean,175,codigo-civil,22,sí,no,1.0,1897,1897,sí,pero no por más tiempo que el de tres meses en los predios urbanos salvo lo dispuesto en la ley de inquilinato
-CivilArrendamiento.lean,189,codigo-civil,14,sí,no,1.0,1903,1903,sí,1 aquel a quien se transfiere el derecho del arrendador por un título lucrativo
-CivilArrendamiento.lean,190,codigo-civil,26,sí,no,1.0,1903,1903,sí,2 aquel a quien se transfiere el derecho del arrendador a título oneroso si el arrendamiento se ha hecho por escritura p
-CivilArrendamiento.lean,192,codigo-civil,28,sí,no,1.0,1903,1903,sí,3 los acreedores hipotecarios si el arrendamiento se ha hecho por escritura pública inscrita en el libro correspondiente
-CivilArrendamiento.lean,209,codigo-civil,11,sí,no,1.0,1918,1918,sí,la mora de un período entero en el pago de pensiones
-CivilArrendamiento.lean,210,codigo-civil,42,sí,no,1.0,1918,1918,sí,después de dos reconvenciones entre las cuales medien a lo menos cuatro días para hacer cesar inmediatamente el arriendo
-CivilArrendamiento.lean,232,codigo-civil,10,sí,no,1.0,1926,1926,sí,igual número de cabezas de las mismas edades y calidades
-CivilArrendamiento.lean,233,codigo-civil,33,sí,no,1.0,1926,1926,sí,si al fin del arriendo no hubiere en el predio suficientes animales de las edades y calidades dichas para efectuar la re
-CivilArrendamiento.lean,242,codigo-civil,24,sí,no,1.0,1937,1937,sí,si el edificio perece o amenaza ruina en todo o parte en los diez años subsiguientes a su entrega por vicio de la constr
-CivilArrendamiento.lean,248,codigo-civil,22,sí,no,1.0,1939,1939,sí,lo que corresponda en razón de los trabajos hechos se calculará proporcionalmente tomando en consideración el precio est
-CivilArrendamiento.lean,257,codigo-civil,10,sí,no,1.0,1954,1954,sí,estará obligado a pagar la mitad del precio o flete
-CivilArrendamiento.lean,257,codigo-civil,15,sí,no,1.0,1954,1954,sí,igual pena sufrirá el acarreador que no se presentare en el paraje y tiempo convenidos
+CivilArrendamiento.lean,6,codigo-civil,34,sí,no,1.0,1848 1869 1892 1897 1917 1954,1917,sí,art 1917 el desahucio en los casos en que tenga lugar deberá darse con anticipación de un período entero de los designad
+CivilArrendamiento.lean,6,codigo-civil,32,sí,no,1.0,1848 1869 1892 1897 1917 1954,1917,sí,el desahucio en los casos en que tenga lugar deberá darse con anticipación de un período entero de los designados por la
+CivilArrendamiento.lean,31,codigo-civil,23,sí,no,1.0,1848,1848,sí,sino hasta el monto del precio o emolumento que hubiere reportado de la cesión a menos que expresamente se haya estipula
+CivilArrendamiento.lean,37,codigo-civil,37,sí,no,1.0,1854 1855,1854,sí,el deudor no estará obligado a pagar al cesionario sino el valor de lo que éste haya dado por el derecho cedido con los
+CivilArrendamiento.lean,41,codigo-civil,17,sí,no,1.0,1854 1855,1855,sí,después de transcurridos nueve días desde la notificación del decreto en que se manda ejecutar la sentencia
+CivilArrendamiento.lean,63,codigo-civil,30,sí,no,1.0,1863,1863,sí,el arrendatario a quien se haya entregado la cosa será preferido si se ha entregado a los dos la entrega posterior no va
+CivilArrendamiento.lean,79,codigo-civil,19,sí,no,1.0,1869,1869,sí,pero tendrá derecho a que se le rebaje entre tanto el precio o renta a proporción de dicha parte
+CivilArrendamiento.lean,92,codigo-civil,23,sí,no,1.0,1884,1884,sí,se estará al justiprecio de peritos y los costos de esta operación se dividirán entre el arrendador y el arrendatario po
+CivilArrendamiento.lean,114,codigo-civil,15,sí,no,1.0,1885,1885,sí,la renta de predios urbanos se pagará por meses la de predios rústicos por años
+CivilArrendamiento.lean,116,codigo-civil,19,sí,no,1.0,1885,1885,sí,cada una de las pensiones periódicas se deberá inmediatamente después de la expiración del respectivo año mes o día
+CivilArrendamiento.lean,124,codigo-civil,36,sí,no,1.0,1892,1892,sí,la anticipación se ajustará al período o medida del tiempo que regula los pagos si se arrienda a tanto por día semana me
+CivilArrendamiento.lean,129,codigo-civil,8,sí,no,1.0,1917,1917,sí,deberá darse con anticipación de un período entero
+CivilArrendamiento.lean,136,codigo-civil,9,sí,no,1.0,1927,1927,sí,deberá darse el desahucio con anticipación de un año
+CivilArrendamiento.lean,137,codigo-civil,24,sí,no,1.0,1927,1927,sí,el día del año en que principió la entrega del fundo al colono se mirará como el día inicial de todos los años sucesivos
+CivilArrendamiento.lean,150,codigo-civil,6,sí,no,1.0,1943,1943,sí,de medio período a lo menos
+CivilArrendamiento.lean,160,codigo-civil,26,sí,no,1.0,1896,1896,sí,el arrendatario estará obligado a pagar la renta de todos los días que falten para que cese aunque voluntariamente resti
+CivilArrendamiento.lean,165,codigo-civil,19,sí,no,1.0,1886,1886,sí,la renta por el tiempo que falte hasta el día en que desahuciando hubiera podido hacer cesar el arriendo
+CivilArrendamiento.lean,167,codigo-civil,23,sí,no,1.0,1886,1886,sí,proponiendo bajo su responsabilidad persona idónea que le sustituya por el tiempo que falte y prestando al efecto fianza
+CivilArrendamiento.lean,181,codigo-civil,22,sí,no,1.0,1897,1897,sí,pero no por más tiempo que el de tres meses en los predios urbanos salvo lo dispuesto en la ley de inquilinato
+CivilArrendamiento.lean,195,codigo-civil,14,sí,no,1.0,1903,1903,sí,1 aquel a quien se transfiere el derecho del arrendador por un título lucrativo
+CivilArrendamiento.lean,196,codigo-civil,26,sí,no,1.0,1903,1903,sí,2 aquel a quien se transfiere el derecho del arrendador a título oneroso si el arrendamiento se ha hecho por escritura p
+CivilArrendamiento.lean,198,codigo-civil,28,sí,no,1.0,1903,1903,sí,3 los acreedores hipotecarios si el arrendamiento se ha hecho por escritura pública inscrita en el libro correspondiente
+CivilArrendamiento.lean,215,codigo-civil,11,sí,no,1.0,1918,1918,sí,la mora de un período entero en el pago de pensiones
+CivilArrendamiento.lean,216,codigo-civil,42,sí,no,1.0,1918,1918,sí,después de dos reconvenciones entre las cuales medien a lo menos cuatro días para hacer cesar inmediatamente el arriendo
+CivilArrendamiento.lean,238,codigo-civil,10,sí,no,1.0,1926,1926,sí,igual número de cabezas de las mismas edades y calidades
+CivilArrendamiento.lean,239,codigo-civil,33,sí,no,1.0,1926,1926,sí,si al fin del arriendo no hubiere en el predio suficientes animales de las edades y calidades dichas para efectuar la re
+CivilArrendamiento.lean,248,codigo-civil,24,sí,no,1.0,1937,1937,sí,si el edificio perece o amenaza ruina en todo o parte en los diez años subsiguientes a su entrega por vicio de la constr
+CivilArrendamiento.lean,254,codigo-civil,22,sí,no,1.0,1939,1939,sí,lo que corresponda en razón de los trabajos hechos se calculará proporcionalmente tomando en consideración el precio est
+CivilArrendamiento.lean,263,codigo-civil,10,sí,no,1.0,1954,1954,sí,estará obligado a pagar la mitad del precio o flete
+CivilArrendamiento.lean,263,codigo-civil,15,sí,no,1.0,1954,1954,sí,igual pena sufrirá el acarreador que no se presentare en el paraje y tiempo convenidos
 CivilBienes.lean,6,codigo-civil,11,sí,no,1.0,584 587 609,584,sí,art 584 las cosas corporales se dividen en muebles e inmuebles
 CivilBienes.lean,6,codigo-civil,9,sí,no,1.0,584 587 609,584,sí,las cosas corporales se dividen en muebles e inmuebles
 CivilBienes.lean,20,codigo-civil,9,sí,no,1.0,584,584,sí,las cosas corporales se dividen en muebles e inmuebles

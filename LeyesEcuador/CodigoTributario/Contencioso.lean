@@ -41,7 +41,10 @@ def horasParaRemitirConflicto : Nat := 48
 horas. -/
 theorem misma_urgencia : horasParaRemitirTerceria = horasParaRemitirConflicto := rfl
 
-/-! ## Arts. 287, 288 y 295: traslados y prueba -/
+/-! ## Arts. 287, 288 y 295: traslados y prueba
+
+El Art. 222A manda sustanciar estas acciones según el COGEP. Si estos plazos siguen aplicándose está
+abierto en I-427. -/
 
 /-- Art. 287: "correrá traslado de la demanda al coactivado, para que la
 conteste, en el plazo de diez días." -/
