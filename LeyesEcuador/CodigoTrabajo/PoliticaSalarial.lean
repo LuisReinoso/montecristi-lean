@@ -147,6 +147,23 @@ theorem reajuste_no_baja (actual : Centavos) (c : Nat) :
 example : remuneracionReajustada (usd 470) 0 = usd 470 := by decide
 example : remuneracionReajustada (usd 400) 500 = usd 420 := by decide
 
+/-- Salario básico de 2027 que el Decreto Ejecutivo 538 (R.O.-3S. 419, 30-XI-2026) dispone fijar por
+acuerdo ministerial. Ese acuerdo no estaba en el Registro Oficial hasta el 24-XII-2026, así que
+`Acuerdos.salarioBasico` todavía no tiene el dato de 2027. -/
+def salarioBasicoDispuesto2027 : Centavos := usd 500
+
+/-- Art. 118, inciso 2: sin consenso en ninguna de las dos reuniones, pasar de US$ 482 a US$ 500 pide un
+índice de precios proyectado de al menos 3,74 %. -/
+theorem quinientos_sin_consenso_pide_374 (ipc : Nat) :
+    salarioBasicoDispuesto2027 ≤ remuneracionReajustada (usd 482) (incrementoFijado none none ipc) ↔
+      374 ≤ ipc := by
+  simp only [salarioBasicoDispuesto2027, remuneracionReajustada, incrementoFijado, usd, Centavos]
+  omega
+
+/-- Con el 2,2 % de inflación que el decreto prevé para 2027, el salario básico sin consenso sería
+US$ 492,60. El modelo no dice si hubo consenso. -/
+example : remuneracionReajustada (usd 482) (incrementoFijado none none 220) = 49260 := by decide
+
 /-! ## Art. 122: comisiones sectoriales -/
 
 /-- Quién nombra a cada vocal de la comisión sectorial. -/
