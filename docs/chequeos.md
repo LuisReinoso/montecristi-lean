@@ -18,8 +18,8 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 12.373 citas: 511 de la Constitución, 793 del Código
-del Trabajo y 11.069 de las otras 33 leyes (el detalle por ley está en la
+El informe contiene 12.581 citas: 511 de la Constitución, 793 del Código
+del Trabajo y 11.277 de las otras 33 leyes (el detalle por ley está en la
 cobertura del README). Los controles de cobertura de las 35 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
@@ -113,11 +113,33 @@ I-2634, I-2824, I-3031, I-3127, I-3128 e I-3228 a I-3230.
 
 ## Ley de Protección de Datos Personales
 
-Los cuatro módulos son de Luis Reinoso (PR #19). El 25 de diciembre de 2026 se fusionaron con las
+Los cuatro primeros módulos son de Luis Reinoso (PR #19). El 25 de diciembre de 2026 se fusionaron con las
 correcciones de la revisión: la condición que faltaba en el literal f del Art. 26, las excepciones al
 aviso del Art. 46 y sus dos umbrales de riesgo, los días de inicio de los Arts. 43 y 46, los principios
 que rigen los casos excluidos del Art. 2 y las comunicaciones anteriores a la obtención de los datos
-(Art. 12). Quedan 54 artículos pendientes.
+(Art. 12).
+
+El 26 de diciembre se leyeron los 54 artículos que faltaban: 39 tienen una regla que se puede calcular y
+están en cinco módulos nuevos (`LopdpLegitimidad`, `LopdpDerechos`, `LopdpCrediticiosYSalud`,
+`LopdpTransferencias` y `LopdpInfracciones`); los otros 15 se marcaron sin regla. Abrieron 18 lecturas, de la
+I-1812 a la I-1829. No queda ningún artículo pendiente.
+
+## Registro Oficial del 24 de noviembre al 24 de diciembre de 2026
+
+El 26 de diciembre se revisaron las ediciones ordinarias, los suplementos y las ediciones constitucionales
+publicados en esas fechas en busca de reformas a las leyes formalizadas. Solo hay dos, y ya estaban
+incorporadas: la del COOTAD (R.O.-3S. 425, 9-XII-2026) y la de la Ley de Inquilinato (R.O.-7S. 433,
+21-XII-2026). La reforma a la ley de diabetes (R.O.-6S. 433) solo cambia esa ley.
+
+- **Impuesto a la renta de 2027.** La Resolución NAC-DGERCGC26-00000045 del SRI (R.O.-7S. 434, 22-XII-2026)
+  trae las tablas, que se agregaron en `LrtiTablas2027.lean`.
+- **Salario básico de 2027.** El Decreto Ejecutivo 538 (R.O.-3S. 419, 30-XI-2026) dispone que sea de US$ 500 y
+  que el Ministerio emita el acuerdo. El acuerdo no aparece, así que `Acuerdos/SalarioBasico.lean` no tiene el
+  dato. `PoliticaSalarial.lean` calcula qué resultaría del Art. 118 del Código del Trabajo sin consenso.
+- **COIP y Código Monetario.** No aparecen las reformas que la prensa dio por aprobadas en diciembre.
+- **Corte Constitucional.** La sentencia 171-21-JD/26 (R.O.-E.C. 372, 17-XII-2026) interpreta la LOPDP y se
+  agregó a `LopdpDerechos.lean`. La 56-23-IN/26 (R.O.-E.C. 349, 24-XI-2026) desestimó la demanda contra los
+  Arts. 264 y 291 del Código Orgánico de la Función Judicial, que siguen igual.
 
 ## Citas y reformas
 
