@@ -121,7 +121,7 @@ que rigen los casos excluidos del Art. 2 y las comunicaciones anteriores a la ob
 
 El 26 de diciembre se leyeron los 54 artículos que faltaban: 39 tienen una regla que se puede calcular y
 están en cinco módulos nuevos (`LopdpLegitimidad`, `LopdpDerechos`, `LopdpCrediticiosYSalud`,
-`LopdpTransferencias` y `LopdpInfracciones`); los otros 15 se marcaron sin regla. Abrieron 14 lecturas, de la
+`LopdpTransferencias` y `LopdpInfracciones`); los otros 15 se marcaron sin regla. Abrieron 18 lecturas, de la
 I-1812 a la I-1829. No queda ningún artículo pendiente.
 
 ## Registro Oficial del 24 de noviembre al 24 de diciembre de 2026
