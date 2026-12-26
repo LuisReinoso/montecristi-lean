@@ -1030,19 +1030,19 @@ Paro.lean,66,codigo-trabajo,27,sí,,1.0,535,535,sí,si no se presentaren durante
 PoliticaSalarial.lean,26,codigo-trabajo,30,sí,,1.0,81,81,sí,los sueldos y salarios se estipularán libremente pero en ningún caso podrán ser inferiores a los mínimos legales de conf
 PoliticaSalarial.lean,64,codigo-trabajo,87,sí,,1.0,81,81,sí,se entiende por salario básico la retribución económica mínima que debe recibir una persona por su trabajo de parte de s
 PoliticaSalarial.lean,105,codigo-trabajo,85,sí,,1.0,118,118,sí,respecto de la fijación de remuneraciones si el consejo nacional del trabajo y salarios no adoptare una resolución por c
-PoliticaSalarial.lean,159,codigo-trabajo,38,sí,,1.0,122,122,sí,estarán integradas de la siguiente manera a un vocal nombrado por el ministro de trabajo y empleo quien las presidirá b
-PoliticaSalarial.lean,181,codigo-trabajo,24,sí,,1.0,123,123,sí,las comisiones realizarán su trabajo orientado a revisar los sueldos y salarios básicos y remuneración básica mínima uni
-PoliticaSalarial.lean,183,codigo-trabajo,11,sí,,1.0,123,123,sí,durante los tres meses posteriores a la convocatoria efectuada por el
-PoliticaSalarial.lean,187,codigo-trabajo,19,sí,,1.0,123,123,sí,concluido el estudio y las investigaciones o vencido el plazo antes anotado remitirá su informe técnico para conocimient
-PoliticaSalarial.lean,201,codigo-trabajo,27,sí,,1.0,127,127,sí,si las resoluciones de la comisión no fueren tomadas por unanimidad los miembros no conformes podrán apelar de ellas en
-PoliticaSalarial.lean,214,codigo-trabajo,81,sí,,1.0,133,133,sí,mantiénese exclusivamente para fines referenciales el salario mínimo vital general de cuatro dólares de los estados unid
-PoliticaSalarial.lean,234,codigo-trabajo,24,sí,,1.0,128,128,sí,será sancionada con multa del veinticinco al ciento por ciento del salario mínimo vital a juicio del subsecretario de tr
-PoliticaSalarial.lean,257,codigo-trabajo,37,sí,,1.0,130 133,130,sí,prohíbese establecer el sueldo o remuneración básica mínima unificada o el salario sectorial unificado como referentes p
-PoliticaSalarial.lean,275,codigo-trabajo,47,sí,,1.0,132,132,sí,congelase los valores correspondientes a la compensación por el incremento del costo de vida y a la bonificación complem
-PoliticaSalarial.lean,283,codigo-trabajo,32,sí,,1.0,132,132,sí,prohíbese expresamente la revisión e incremento de la bonificación complementaria y de la compensación por el incremento
-PoliticaSalarial.lean,289,codigo-trabajo,18,sí,,1.0,131 132,131,sí,cuya suma a la fecha es de cuarenta dólares de los estados unidos de américa us 40 mensuales
-PoliticaSalarial.lean,297,codigo-trabajo,41,sí,,1.0,133.1,133.1,sí,el ministerio rector del trabajo para establecer la remuneración máxima de los gerentes generales o altos directivos tom
-PoliticaSalarial.lean,304,codigo-trabajo,47,sí,,1.0,133.1,133.1,sí,el exceso del límite de remuneraciones que establezca el ministerio rector del trabajo no será deducible para efectos de
+PoliticaSalarial.lean,176,codigo-trabajo,38,sí,,1.0,122,122,sí,estarán integradas de la siguiente manera a un vocal nombrado por el ministro de trabajo y empleo quien las presidirá b
+PoliticaSalarial.lean,198,codigo-trabajo,24,sí,,1.0,123,123,sí,las comisiones realizarán su trabajo orientado a revisar los sueldos y salarios básicos y remuneración básica mínima uni
+PoliticaSalarial.lean,200,codigo-trabajo,11,sí,,1.0,123,123,sí,durante los tres meses posteriores a la convocatoria efectuada por el
+PoliticaSalarial.lean,204,codigo-trabajo,19,sí,,1.0,123,123,sí,concluido el estudio y las investigaciones o vencido el plazo antes anotado remitirá su informe técnico para conocimient
+PoliticaSalarial.lean,218,codigo-trabajo,27,sí,,1.0,127,127,sí,si las resoluciones de la comisión no fueren tomadas por unanimidad los miembros no conformes podrán apelar de ellas en
+PoliticaSalarial.lean,231,codigo-trabajo,81,sí,,1.0,133,133,sí,mantiénese exclusivamente para fines referenciales el salario mínimo vital general de cuatro dólares de los estados unid
+PoliticaSalarial.lean,251,codigo-trabajo,24,sí,,1.0,128,128,sí,será sancionada con multa del veinticinco al ciento por ciento del salario mínimo vital a juicio del subsecretario de tr
+PoliticaSalarial.lean,274,codigo-trabajo,37,sí,,1.0,130 133,130,sí,prohíbese establecer el sueldo o remuneración básica mínima unificada o el salario sectorial unificado como referentes p
+PoliticaSalarial.lean,292,codigo-trabajo,47,sí,,1.0,132,132,sí,congelase los valores correspondientes a la compensación por el incremento del costo de vida y a la bonificación complem
+PoliticaSalarial.lean,300,codigo-trabajo,32,sí,,1.0,132,132,sí,prohíbese expresamente la revisión e incremento de la bonificación complementaria y de la compensación por el incremento
+PoliticaSalarial.lean,306,codigo-trabajo,18,sí,,1.0,131 132,131,sí,cuya suma a la fecha es de cuarenta dólares de los estados unidos de américa us 40 mensuales
+PoliticaSalarial.lean,314,codigo-trabajo,41,sí,,1.0,133.1,133.1,sí,el ministerio rector del trabajo para establecer la remuneración máxima de los gerentes generales o altos directivos tom
+PoliticaSalarial.lean,321,codigo-trabajo,47,sí,,1.0,133.1,133.1,sí,el exceso del límite de remuneraciones que establezca el ministerio rector del trabajo no será deducible para efectos de
 Prescripcion.lean,23,codigo-trabajo,47,sí,,1.0,635,635,sí,las acciones provenientes de los actos y contratos de trabajo prescriben en tres años contados desde la terminación de l
 Prescripcion.lean,26,codigo-trabajo,24,sí,,1.0,637,637,sí,pero transcurridos cinco años desde que la obligación se hizo exigible no se aceptará motivo alguno de suspensión y toda
 Prescripcion.lean,95,codigo-trabajo,6,sí,,1.0,636,636,sí,prescriben en un mes estas acciones
@@ -8412,15 +8412,15 @@ LopdpCrediticiosYSalud.lean,107,lopdp,12,sí,,1.0,31,31,sí,el interesado no est
 LopdpCrediticiosYSalud.lean,110,lopdp,33,sí,,1.0,31,31,sí,medicina preventiva o laboral evaluación de la capacidad laboral del trabajador diagnóstico médico prestación de asisten
 LopdpCrediticiosYSalud.lean,114,lopdp,20,sí,,1.0,31,31,sí,sobre la base de la legislación especializada sobre la materia o en virtud de un contrato con un profesional sanitario
 LopdpCrediticiosYSalud.lean,117,lopdp,13,sí,,1.0,31,31,sí,un profesional sujeto a la obligación de secreto profesional o bajo su responsabilidad
-LopdpCrediticiosYSalud.lean,122,lopdp,7,sí,,1.0,30 31,30,sí,no se requerirá el consentimiento del titular
-LopdpCrediticiosYSalud.lean,123,lopdp,19,sí,,1.0,30 31,31,sí,el titular de la información deberá brindar su consentimiento previo conforme lo determina esta ley salvo en los casos
-LopdpCrediticiosYSalud.lean,146,lopdp,12,sí,,1.0,32,32,sí,que consten en las instituciones que conforman el sistema nacional de salud
-LopdpCrediticiosYSalud.lean,147,lopdp,5,sí,,1.0,32,32,sí,con fines de investigación científica
-LopdpCrediticiosYSalud.lean,151,lopdp,19,sí,,1.0,31 32,31,sí,todo tratamiento de datos de salud anonimizados deberá ser autorizado previamente por la autoridad de protección de dato
-LopdpCrediticiosYSalud.lean,153,lopdp,12,sí,,1.0,31 32,32,sí,siempre que según el caso encuentren anonimizados o dicho tratamiento sea autorizado
-LopdpCrediticiosYSalud.lean,164,lopdp,8,sí,,1.0,31,31,sí,un protocolo técnico que contenga los parámetros necesarios
-LopdpCrediticiosYSalud.lean,166,lopdp,7,sí,,1.0,32,32,sí,previo informe de la autoridad sanitaria nacional
-LopdpCrediticiosYSalud.lean,168,lopdp,9,sí,,1.0,31,31,sí,el informe previo favorable emitido por la autoridad sanitaria
+LopdpCrediticiosYSalud.lean,123,lopdp,7,sí,,1.0,26 30 31,30,sí,no se requerirá el consentimiento del titular
+LopdpCrediticiosYSalud.lean,124,lopdp,19,sí,,1.0,26 30 31,31,sí,el titular de la información deberá brindar su consentimiento previo conforme lo determina esta ley salvo en los casos
+LopdpCrediticiosYSalud.lean,147,lopdp,12,sí,,1.0,32,32,sí,que consten en las instituciones que conforman el sistema nacional de salud
+LopdpCrediticiosYSalud.lean,148,lopdp,5,sí,,1.0,32,32,sí,con fines de investigación científica
+LopdpCrediticiosYSalud.lean,152,lopdp,19,sí,,1.0,31 32,31,sí,todo tratamiento de datos de salud anonimizados deberá ser autorizado previamente por la autoridad de protección de dato
+LopdpCrediticiosYSalud.lean,154,lopdp,12,sí,,1.0,31 32,32,sí,siempre que según el caso encuentren anonimizados o dicho tratamiento sea autorizado
+LopdpCrediticiosYSalud.lean,166,lopdp,8,sí,,1.0,31,31,sí,un protocolo técnico que contenga los parámetros necesarios
+LopdpCrediticiosYSalud.lean,168,lopdp,7,sí,,1.0,32,32,sí,previo informe de la autoridad sanitaria nacional
+LopdpCrediticiosYSalud.lean,170,lopdp,9,sí,,1.0,31,31,sí,el informe previo favorable emitido por la autoridad sanitaria
 LopdpDerechos.lean,42,lopdp,20,sí,,1.0,18,18,sí,si el solicitante no es el titular de los datos personales o su representante legal no se encuentre debidamente acredita
 LopdpDerechos.lean,45,lopdp,9,sí,,1.0,18,18,sí,para el cumplimiento de una obligación legal o contractual
 LopdpDerechos.lean,47,lopdp,15,sí,,1.0,18,18,sí,para el cumplimiento de una orden judicial resolución o mandato motivado de autoridad pública competente
@@ -8440,105 +8440,108 @@ LopdpDerechos.lean,115,lopdp,9,sí,,1.0,17,17,sí,en el ámbito del derecho labo
 LopdpDerechos.lean,118,lopdp,17,sí,,1.0,17,17,sí,información inferida derivada creada generada u obtenida a partir del análisis o tratamiento efectuado por el responsabl
 LopdpDerechos.lean,123,lopdp,12,sí,,1.0,17 18,17,sí,es necesario que se produzca al menos una de las siguientes condiciones
 LopdpDerechos.lean,123,lopdp,10,sí,,1.0,17 18,17,sí,no procederá este derecho cuando se trate de información inferida
-LopdpDerechos.lean,140,lopdp,17,sí,,1.0,17,17,sí,cuando la operación sea técnicamente posible en caso contrario los datos deberán ser transmitidos directamente al titula
-LopdpDerechos.lean,145,lopdp,11,sí,,1.0,17,17,sí,procederá a su eliminación salvo que el titular disponga su conservación
-LopdpDerechos.lean,153,lopdp,21,sí,,1.0,19,19,sí,cuando el titular impugne la exactitud de los datos personales mientras el responsable de tratamiento verifica la exacti
-LopdpDerechos.lean,158,lopdp,19,sí,,1.0,19,19,sí,se oponga a la supresión de los datos personales y solicite en su lugar la limitación de su uso
-LopdpDerechos.lean,161,lopdp,13,sí,,1.0,19,19,sí,el responsable ya no necesite los datos personales para los fines del tratamiento
-LopdpDerechos.lean,164,lopdp,10,sí,,1.0,19,16 19 60,sí,para la formulación el ejercicio o la defensa de reclamaciones
-LopdpDerechos.lean,167,lopdp,14,sí,,1.0,19,19,sí,mientras se verifica si los motivos legítimos del responsable prevalecen sobre los del interesado
-LopdpDerechos.lean,173,lopdp,8,sí,,1.0,19,19,sí,cuando se cumpla alguna de las condiciones siguientes
-LopdpDerechos.lean,182,lopdp,10,sí,,1.0,19,19,sí,esta suspensión se extenderá hasta la resolución del procedimiento administrativo
-LopdpDerechos.lean,193,lopdp,10,sí,,1.0,19,16 19 60,sí,para la formulación el ejercicio o la defensa de reclamaciones
-LopdpDerechos.lean,195,lopdp,13,sí,,1.0,19,19,sí,con el objeto de proteger los derechos de otra persona natural o jurídica
-LopdpDerechos.lean,197,lopdp,6,sí,,1.0,19,19,sí,por razones de interés pública importante
-LopdpDerechos.lean,203,lopdp,5,sí,,1.0,19,19,sí,únicamente en los siguientes supuestos
-LopdpDerechos.lean,213,lopdp,17,sí,,1.0,20,20,sí,basada única o parcialmente en valoraciones que sean producto de procesos automatizados incluida la elaboración de perfi
-LopdpDerechos.lean,218,lopdp,6,sí,,1.0,20,20,sí,que produzcan efectos jurídicos en él
-LopdpDerechos.lean,220,lopdp,8,sí,,1.0,20,20,sí,que atenten contra sus derechos y libertades fundamentales
-LopdpDerechos.lean,222,lopdp,9,sí,,1.0,20,20,sí,necesaria para la celebración o ejecución de un contrato
-LopdpDerechos.lean,224,lopdp,15,sí,,1.0,20,20,sí,autorizada por la normativa aplicable orden judicial resolución o mandato motivado de autoridad técnica competente
-LopdpDerechos.lean,227,lopdp,11,sí,,1.0,20,20,sí,medidas adecuadas para salvaguardar los derechos fundamentales y libertades del titular
-LopdpDerechos.lean,230,lopdp,8,sí,,1.0,20,20,sí,se base en el consentimiento explícito del titular
-LopdpDerechos.lean,232,lopdp,12,sí,,1.0,20,20,sí,la decisión no conlleve impactos graves o riesgos verificables para el titular
-LopdpDerechos.lean,237,lopdp,6,sí,,1.0,20,20,sí,no se aplicará este derecho cuando
-LopdpDerechos.lean,243,lopdp,23,sí,,1.0,20,20,sí,el titular tiene derecho a no ser sometido a una decisión basada única o parcialmente en valoraciones que sean producto
-LopdpDerechos.lean,260,lopdp,15,sí,,1.0,20,20,sí,para informar una decisión basada únicamente en valoraciones automatizadas este derecho le será informado explícitamente
-LopdpDerechos.lean,266,lopdp,23,sí,,1.0,21 24,21,sí,los adolescentes en ejercicio progresivo de sus derechos a partir de los 15 años podrán otorgar en calidad de titulares
-LopdpDerechos.lean,267,lopdp,16,sí,,1.0,21 24,24,sí,mayores de quince 15 años y menores de dieciocho 18 años podrán ejercitarlos de forma directa
-LopdpDerechos.lean,268,lopdp,28,sí,,1.0,21 24,24,sí,mayores de doce 12 años y menores de quince 15 años así como las niñas y niños para el ejercicio de sus derechos necesit
-LopdpDerechos.lean,279,lopdp,5,sí,,1.0,21,21,sí,salvaguardar un interés público esencial
-LopdpDerechos.lean,281,lopdp,10,sí,,1.0,21,21,sí,como mínimo satisfaga los criterios de legalidad proporcionalidad y necesidad
-LopdpDerechos.lean,283,lopdp,10,sí,,1.0,21,21,sí,salvaguardas específicas para proteger los derechos fundamentales de los interesados
-LopdpDerechos.lean,287,lopdp,16,sí,,1.0,21,21,sí,a menos que se cuente con la autorización expresa del titular o de su representante legal
-LopdpDerechos.lean,294,lopdp,9,sí,,1.0,21,21,sí,datos sensibles o datos de niñas niños y adolescentes
-LopdpDerechos.lean,308,lopdp,9,sí,,1.0,27,27,sí,los titulares de derechos sucesorios de las personas fallecidas
-LopdpDerechos.lean,310,lopdp,14,sí,,1.0,27,27,sí,las personas o instituciones que la o el fallecido haya designado expresamente para ello
-LopdpDerechos.lean,313,lopdp,7,sí,,1.0,27,27,sí,quien hubiese sido su último representante legal
-LopdpDerechos.lean,319,lopdp,19,sí,,1.0,27,27,sí,siempre que el titular de los datos no haya en vida indicado otra utilización o destino para sus datos
-LopdpDerechos.lean,321,lopdp,6,sí,,1.0,27,27,sí,con arreglo a las instrucciones recibidas
+LopdpDerechos.lean,140,lopdp,6,sí,,1.0,17,17,sí,o a transmitirlos a otros responsables
+LopdpDerechos.lean,141,lopdp,17,sí,,1.0,17,17,sí,cuando la operación sea técnicamente posible en caso contrario los datos deberán ser transmitidos directamente al titula
+LopdpDerechos.lean,149,lopdp,11,sí,,1.0,17,17,sí,procederá a su eliminación salvo que el titular disponga su conservación
+LopdpDerechos.lean,157,lopdp,21,sí,,1.0,19,19,sí,cuando el titular impugne la exactitud de los datos personales mientras el responsable de tratamiento verifica la exacti
+LopdpDerechos.lean,162,lopdp,19,sí,,1.0,19,19,sí,se oponga a la supresión de los datos personales y solicite en su lugar la limitación de su uso
+LopdpDerechos.lean,165,lopdp,13,sí,,1.0,19,19,sí,el responsable ya no necesite los datos personales para los fines del tratamiento
+LopdpDerechos.lean,168,lopdp,10,sí,,1.0,19,16 19 60,sí,para la formulación el ejercicio o la defensa de reclamaciones
+LopdpDerechos.lean,171,lopdp,14,sí,,1.0,19,19,sí,mientras se verifica si los motivos legítimos del responsable prevalecen sobre los del interesado
+LopdpDerechos.lean,177,lopdp,8,sí,,1.0,19,19,sí,cuando se cumpla alguna de las condiciones siguientes
+LopdpDerechos.lean,186,lopdp,10,sí,,1.0,19,19,sí,esta suspensión se extenderá hasta la resolución del procedimiento administrativo
+LopdpDerechos.lean,203,lopdp,10,sí,,1.0,19,16 19 60,sí,para la formulación el ejercicio o la defensa de reclamaciones
+LopdpDerechos.lean,205,lopdp,13,sí,,1.0,19,19,sí,con el objeto de proteger los derechos de otra persona natural o jurídica
+LopdpDerechos.lean,207,lopdp,6,sí,,1.0,19,19,sí,por razones de interés pública importante
+LopdpDerechos.lean,213,lopdp,5,sí,,1.0,19,19,sí,únicamente en los siguientes supuestos
+LopdpDerechos.lean,223,lopdp,17,sí,,1.0,20,20,sí,basada única o parcialmente en valoraciones que sean producto de procesos automatizados incluida la elaboración de perfi
+LopdpDerechos.lean,228,lopdp,6,sí,,1.0,20,20,sí,que produzcan efectos jurídicos en él
+LopdpDerechos.lean,230,lopdp,8,sí,,1.0,20,20,sí,que atenten contra sus derechos y libertades fundamentales
+LopdpDerechos.lean,232,lopdp,9,sí,,1.0,20,20,sí,necesaria para la celebración o ejecución de un contrato
+LopdpDerechos.lean,234,lopdp,15,sí,,1.0,20,20,sí,autorizada por la normativa aplicable orden judicial resolución o mandato motivado de autoridad técnica competente
+LopdpDerechos.lean,237,lopdp,11,sí,,1.0,20,20,sí,medidas adecuadas para salvaguardar los derechos fundamentales y libertades del titular
+LopdpDerechos.lean,240,lopdp,8,sí,,1.0,20,20,sí,se base en el consentimiento explícito del titular
+LopdpDerechos.lean,242,lopdp,12,sí,,1.0,20,20,sí,la decisión no conlleve impactos graves o riesgos verificables para el titular
+LopdpDerechos.lean,247,lopdp,6,sí,,1.0,20,20,sí,no se aplicará este derecho cuando
+LopdpDerechos.lean,253,lopdp,23,sí,,1.0,20,20,sí,el titular tiene derecho a no ser sometido a una decisión basada única o parcialmente en valoraciones que sean producto
+LopdpDerechos.lean,270,lopdp,15,sí,,1.0,20,20,sí,para informar una decisión basada únicamente en valoraciones automatizadas este derecho le será informado explícitamente
+LopdpDerechos.lean,276,lopdp,23,sí,,1.0,21 24,21,sí,los adolescentes en ejercicio progresivo de sus derechos a partir de los 15 años podrán otorgar en calidad de titulares
+LopdpDerechos.lean,277,lopdp,16,sí,,1.0,21 24,24,sí,mayores de quince 15 años y menores de dieciocho 18 años podrán ejercitarlos de forma directa
+LopdpDerechos.lean,278,lopdp,28,sí,,1.0,21 24,24,sí,mayores de doce 12 años y menores de quince 15 años así como las niñas y niños para el ejercicio de sus derechos necesit
+LopdpDerechos.lean,289,lopdp,5,sí,,1.0,21,21,sí,salvaguardar un interés público esencial
+LopdpDerechos.lean,291,lopdp,10,sí,,1.0,21,21,sí,como mínimo satisfaga los criterios de legalidad proporcionalidad y necesidad
+LopdpDerechos.lean,293,lopdp,10,sí,,1.0,21,21,sí,salvaguardas específicas para proteger los derechos fundamentales de los interesados
+LopdpDerechos.lean,297,lopdp,16,sí,,1.0,21,21,sí,a menos que se cuente con la autorización expresa del titular o de su representante legal
+LopdpDerechos.lean,304,lopdp,9,sí,,1.0,21,21,sí,datos sensibles o datos de niñas niños y adolescentes
+LopdpDerechos.lean,318,lopdp,9,sí,,1.0,27,27,sí,los titulares de derechos sucesorios de las personas fallecidas
+LopdpDerechos.lean,320,lopdp,14,sí,,1.0,27,27,sí,las personas o instituciones que la o el fallecido haya designado expresamente para ello
+LopdpDerechos.lean,323,lopdp,7,sí,,1.0,27,27,sí,quien hubiese sido su último representante legal
+LopdpDerechos.lean,329,lopdp,19,sí,,1.0,27,27,sí,siempre que el titular de los datos no haya en vida indicado otra utilización o destino para sus datos
+LopdpDerechos.lean,331,lopdp,6,sí,,1.0,27,27,sí,con arreglo a las instrucciones recibidas
 LopdpInfracciones.lean,34,lopdp,11,sí,,1.0,42,42,sí,conlleve un alto riesgo para los derechos y libertades del titular
 LopdpInfracciones.lean,36,lopdp,10,sí,,1.0,42,42,sí,cuando la autoridad de protección de datos personales lo requiera
-LopdpInfracciones.lean,38,lopdp,17,sí,,1.0,42,42,sí,evaluación sistemática y exhaustiva de aspectos personales de personas físicas que se base en un tratamiento automatizad
-LopdpInfracciones.lean,41,lopdp,21,sí,,1.0,42,42,sí,tratamiento a gran escala de las categorías especiales de datos o de los datos personales relativos a condenas e infracc
-LopdpInfracciones.lean,44,lopdp,11,sí,,1.0,42,42,sí,observación sistemática a gran escala de una zona de acceso público
-LopdpInfracciones.lean,48,lopdp,15,sí,,1.0,42,42,sí,la evaluación de impacto relativa a la protección de los datos será de carácter obligatoria
-LopdpInfracciones.lean,54,lopdp,14,sí,,1.0,42,42,sí,la evaluación de impacto deberá efectuarse previo al inicio del tratamiento de datos personales
-LopdpInfracciones.lean,69,lopdp,30,sí,,1.0,45,45,sí,únicamente por orden judicial los prestadores de servicios de telecomunicaciones podrán utilizar equipos infraestructura
-LopdpInfracciones.lean,79,lopdp,20,sí,,1.0,48,48,sí,quienes conforman el sector público de acuerdo con lo establecido en el artículo 225 de la constitución de la república
-LopdpInfracciones.lean,82,lopdp,14,sí,,1.0,48,48,sí,un control permanente y sistematizado por su volumen naturaleza alcance o finalidades del tratamiento
-LopdpInfracciones.lean,85,lopdp,9,sí,,1.0,48,48,sí,tratamiento a gran escala de categorías especiales de datos
-LopdpInfracciones.lean,87,lopdp,14,sí,,1.0,48,48,sí,datos relacionados con la seguridad nacional y defensa del estado que adolezcan de reserva
-LopdpInfracciones.lean,92,lopdp,13,sí,,1.0,48,48,sí,se designará un delegado de protección de datos personales en los siguientes casos
-LopdpInfracciones.lean,102,lopdp,19,sí,,1.0,50,50,sí,no podrán destituir o sancionar al delegado de protección de datos personales por el correcto desempeño de sus funciones
-LopdpInfracciones.lean,117,lopdp,19,sí,,1.0,62,62,sí,contará con un término de diez 10 días para contestar afirmativa o negativamente notificar y ejecutar lo que corresponda
-LopdpInfracciones.lean,130,lopdp,16,sí,,1.0,64,64,sí,no conteste el requerimiento en el término establecido en la presente ley o éste fuere negado
-LopdpInfracciones.lean,160,lopdp,18,sí,,1.0,67,67,sí,no tramitar tramitar fuera del término previsto o negar injustificadamente las peticiones o quejas realizadas por el tit
-LopdpInfracciones.lean,163,lopdp,11,sí,,1.0,67,67,sí,no implementar protección de datos desde el diseño y por defecto
-LopdpInfracciones.lean,165,lopdp,9,sí,,1.0,67,67,sí,no mantener disponibles políticas de protección de datos personales
-LopdpInfracciones.lean,167,lopdp,13,sí,,1.0,67,67,sí,elegir un encargado del tratamiento de datos personales que no ofrezca garantías suficientes
-LopdpInfracciones.lean,170,lopdp,13,sí,,1.0,67,67 69,sí,incumplir las medidas correctivas dispuestas por la autoridad de protección de datos personales
-LopdpInfracciones.lean,173,lopdp,10,sí,,1.0,68,68,sí,no implementar medidas administrativas técnicas y físicas organizativas y jurídicas
-LopdpInfracciones.lean,176,lopdp,10,sí,,1.0,68,68,sí,utilizar información o datos para fines distintos a los declarados
-LopdpInfracciones.lean,178,lopdp,10,sí,,1.0,68,68,sí,ceder o comunicar datos personales sin cumplir con los requisitos
-LopdpInfracciones.lean,180,lopdp,9,sí,,1.0,68,68,sí,no utilizar metodologías de análisis y gestión de riesgos
-LopdpInfracciones.lean,182,lopdp,17,sí,,1.0,68,68,sí,no realizar evaluaciones de impacto al tratamiento de datos en los casos en que era necesario realizarlas
-LopdpInfracciones.lean,185,lopdp,15,sí,,1.0,68,68,sí,los riesgos y las vulneraciones a la seguridad de datos personales que hayan sido identificadas
-LopdpInfracciones.lean,188,lopdp,23,sí,,1.0,68,68,sí,no notificar a la autoridad de protección de datos personales y al titular de vulneraciones a la seguridad y protección
-LopdpInfracciones.lean,191,lopdp,21,sí,,1.0,68,68,sí,no notificar a la autoridad de protección de datos personales del titular las vulneraciones de seguridad y protección de
-LopdpInfracciones.lean,194,lopdp,8,sí,,1.0,68,68,sí,no suscribir contratos que incluyan cláusulas de confidencialidad
-LopdpInfracciones.lean,196,lopdp,11,sí,,1.0,68,68,sí,no mantener actualizado el registro nacional de protección de datos personales
-LopdpInfracciones.lean,199,lopdp,17,sí,,1.0,68,68,sí,no consignar en el registro nacional de protección de datos personales lo dispuesto en la presente ley
-LopdpInfracciones.lean,202,lopdp,11,sí,,1.0,68,68,sí,no designar al delegado de protección de datos personales cuando corresponda
-LopdpInfracciones.lean,205,lopdp,12,sí,,1.0,68,68,sí,no permitir y no contribuir a la realización de auditorías o inspecciones
-LopdpInfracciones.lean,207,lopdp,12,sí,,1.0,68,68,sí,incumplir las medidas correctivas o cumplir de forma tardía parcial o defectuosa
-LopdpInfracciones.lean,210,lopdp,9,sí,,1.0,69,69,sí,no colaborar con el responsable del tratamiento datos personales
-LopdpInfracciones.lean,212,lopdp,15,sí,,1.0,69,69,sí,no facilitar el acceso al responsable del tratamiento de datos personales a toda la información
-LopdpInfracciones.lean,215,lopdp,12,sí,,1.0,69,69,sí,no permitir o no contribuir a la realización de auditorías o inspecciones
-LopdpInfracciones.lean,217,lopdp,13,sí,,1.0,69,67 69,sí,incumplir las medidas correctivas dispuestas por la autoridad de protección de datos personales
-LopdpInfracciones.lean,220,lopdp,11,sí,,1.0,70,70,sí,realizar tratamientos de datos personales sin observar los principios y derechos
-LopdpInfracciones.lean,223,lopdp,9,sí,,1.0,70,70,sí,el contrato que mantenga con el responsable del tratamiento
-LopdpInfracciones.lean,226,lopdp,8,sí,,1.0,70,70,sí,no suscribir contratos que contengan cláusulas de confidencialidad
-LopdpInfracciones.lean,228,lopdp,16,sí,,1.0,70,70,sí,no implementar mecanismos destinados a mantener la confidencialidad integridad disponibilidad y resiliencia de los datos
-LopdpInfracciones.lean,231,lopdp,13,sí,,1.0,70,70,sí,no implementar medidas preventivas y correctivas en la seguridad de los datos personales
-LopdpInfracciones.lean,234,lopdp,10,sí,,1.0,70,70,sí,no suprimir los datos personales transferidos o comunicados al responsable
-LopdpInfracciones.lean,236,lopdp,12,sí,,1.0,70,70,sí,proceder a la comunicación de datos personales sin cumplir con los requisitos
-LopdpInfracciones.lean,238,lopdp,12,sí,,1.0,70,70,sí,incumplir las medidas correctivas o cumplirlas de forma tardía parcial o defectuosa
-LopdpInfracciones.lean,241,lopdp,15,sí,,1.0,70,70,sí,no notificar al responsable del tratamiento de datos personales sobre cualquier vulneración de la seguridad
-LopdpInfracciones.lean,242,lopdp,5,sí,,1.0,70,70,sí,o hacerlo con retraso injustificado
-LopdpInfracciones.lean,246,lopdp,6,sí,,1.0,67 68 69 70,67 69,sí,se consideran infracciones leves las siguientes
-LopdpInfracciones.lean,247,lopdp,6,sí,,1.0,67 68 69 70,68 70,sí,se consideran infracciones graves las siguientes
-LopdpInfracciones.lean,263,lopdp,16,sí,,1.0,67 68 70,68 70,sí,siempre y cuando hubiese precedido por dicha causa la aplicación de una sanción por infracción leve
-LopdpInfracciones.lean,265,lopdp,8,sí,,1.0,67 68 70,68,sí,e incurrir de forma reiterada en faltas leves
-LopdpInfracciones.lean,293,lopdp,7,sí,,1.0,66,66,sí,cumplidas de forma tardía parcial o defectuosa
-LopdpInfracciones.lean,307,lopdp,7,sí,,1.0,66,66 77,sí,registro único de responsables y encargados incumplidos
-LopdpInfracciones.lean,308,lopdp,6,sí,,1.0,66,66,sí,activará directamente el procedimiento administrativo sancionatorio
-LopdpInfracciones.lean,309,lopdp,6,sí,,1.0,66,66,sí,aplicará en primera instancia medidas correctivas
-LopdpInfracciones.lean,323,lopdp,9,sí,,1.0,66,66,sí,aplicará las sanciones que corresponden a las infracciones graves
-LopdpInfracciones.lean,331,lopdp,44,sí,,1.0,73,73,sí,la cuantía resultante de la venta de productos y de la prestación de servicios realizados por operadores económicos dura
-LopdpInfracciones.lean,352,lopdp,13,sí,,1.0,77,77,sí,un profesional del derecho de sistemas de información de comunicación o de tecnologías
-LopdpInfracciones.lean,361,lopdp,23,sí,,1.0,77,77,sí,título de cuarto nivel y experiencia de al menos 10 años con áreas afines a la materia objeto de regulación de esta ley
-LopdpInfracciones.lean,370,lopdp,9,sí,,1.0,77,77,sí,ejercerá sus funciones por un período de 5 años
+LopdpInfracciones.lean,39,lopdp,17,sí,,1.0,42,42,sí,evaluación sistemática y exhaustiva de aspectos personales de personas físicas que se base en un tratamiento automatizad
+LopdpInfracciones.lean,42,lopdp,21,sí,,1.0,42,42,sí,tratamiento a gran escala de las categorías especiales de datos o de los datos personales relativos a condenas e infracc
+LopdpInfracciones.lean,45,lopdp,11,sí,,1.0,42,42,sí,observación sistemática a gran escala de una zona de acceso público
+LopdpInfracciones.lean,49,lopdp,15,sí,,1.0,42,42,sí,la evaluación de impacto relativa a la protección de los datos será de carácter obligatoria
+LopdpInfracciones.lean,55,lopdp,14,sí,,1.0,42,42,sí,la evaluación de impacto deberá efectuarse previo al inicio del tratamiento de datos personales
+LopdpInfracciones.lean,71,lopdp,30,sí,,1.0,45,45,sí,únicamente por orden judicial los prestadores de servicios de telecomunicaciones podrán utilizar equipos infraestructura
+LopdpInfracciones.lean,81,lopdp,20,sí,,1.0,48,48,sí,quienes conforman el sector público de acuerdo con lo establecido en el artículo 225 de la constitución de la república
+LopdpInfracciones.lean,84,lopdp,14,sí,,1.0,48,48,sí,un control permanente y sistematizado por su volumen naturaleza alcance o finalidades del tratamiento
+LopdpInfracciones.lean,87,lopdp,9,sí,,1.0,48,48,sí,tratamiento a gran escala de categorías especiales de datos
+LopdpInfracciones.lean,89,lopdp,14,sí,,1.0,48,48,sí,datos relacionados con la seguridad nacional y defensa del estado que adolezcan de reserva
+LopdpInfracciones.lean,94,lopdp,13,sí,,1.0,48,48,sí,se designará un delegado de protección de datos personales en los siguientes casos
+LopdpInfracciones.lean,104,lopdp,19,sí,,1.0,50,50,sí,no podrán destituir o sancionar al delegado de protección de datos personales por el correcto desempeño de sus funciones
+LopdpInfracciones.lean,119,lopdp,19,sí,,1.0,62,62,sí,contará con un término de diez 10 días para contestar afirmativa o negativamente notificar y ejecutar lo que corresponda
+LopdpInfracciones.lean,129,lopdp,10,sí,,1.0,62,62,sí,contestar afirmativa o negativamente notificar y ejecutar lo que corresponda
+LopdpInfracciones.lean,135,lopdp,16,sí,,1.0,64,64,sí,no conteste el requerimiento en el término establecido en la presente ley o éste fuere negado
+LopdpInfracciones.lean,166,lopdp,18,sí,,1.0,67,67,sí,no tramitar tramitar fuera del término previsto o negar injustificadamente las peticiones o quejas realizadas por el tit
+LopdpInfracciones.lean,169,lopdp,11,sí,,1.0,67,67,sí,no implementar protección de datos desde el diseño y por defecto
+LopdpInfracciones.lean,171,lopdp,9,sí,,1.0,67,67,sí,no mantener disponibles políticas de protección de datos personales
+LopdpInfracciones.lean,173,lopdp,13,sí,,1.0,67,67,sí,elegir un encargado del tratamiento de datos personales que no ofrezca garantías suficientes
+LopdpInfracciones.lean,176,lopdp,13,sí,,1.0,67,67 69,sí,incumplir las medidas correctivas dispuestas por la autoridad de protección de datos personales
+LopdpInfracciones.lean,179,lopdp,10,sí,,1.0,68,68,sí,no implementar medidas administrativas técnicas y físicas organizativas y jurídicas
+LopdpInfracciones.lean,182,lopdp,10,sí,,1.0,68,68,sí,utilizar información o datos para fines distintos a los declarados
+LopdpInfracciones.lean,184,lopdp,10,sí,,1.0,68,68,sí,ceder o comunicar datos personales sin cumplir con los requisitos
+LopdpInfracciones.lean,186,lopdp,9,sí,,1.0,68,68,sí,no utilizar metodologías de análisis y gestión de riesgos
+LopdpInfracciones.lean,188,lopdp,17,sí,,1.0,68,68,sí,no realizar evaluaciones de impacto al tratamiento de datos en los casos en que era necesario realizarlas
+LopdpInfracciones.lean,191,lopdp,15,sí,,1.0,68,68,sí,los riesgos y las vulneraciones a la seguridad de datos personales que hayan sido identificadas
+LopdpInfracciones.lean,194,lopdp,23,sí,,1.0,68,68,sí,no notificar a la autoridad de protección de datos personales y al titular de vulneraciones a la seguridad y protección
+LopdpInfracciones.lean,197,lopdp,21,sí,,1.0,68,68,sí,no notificar a la autoridad de protección de datos personales del titular las vulneraciones de seguridad y protección de
+LopdpInfracciones.lean,200,lopdp,8,sí,,1.0,68,68,sí,no suscribir contratos que incluyan cláusulas de confidencialidad
+LopdpInfracciones.lean,202,lopdp,11,sí,,1.0,68,68,sí,no mantener actualizado el registro nacional de protección de datos personales
+LopdpInfracciones.lean,205,lopdp,17,sí,,1.0,68,68,sí,no consignar en el registro nacional de protección de datos personales lo dispuesto en la presente ley
+LopdpInfracciones.lean,208,lopdp,11,sí,,1.0,68,68,sí,no designar al delegado de protección de datos personales cuando corresponda
+LopdpInfracciones.lean,211,lopdp,12,sí,,1.0,68,68,sí,no permitir y no contribuir a la realización de auditorías o inspecciones
+LopdpInfracciones.lean,213,lopdp,12,sí,,1.0,68,68,sí,incumplir las medidas correctivas o cumplir de forma tardía parcial o defectuosa
+LopdpInfracciones.lean,216,lopdp,9,sí,,1.0,69,69,sí,no colaborar con el responsable del tratamiento datos personales
+LopdpInfracciones.lean,218,lopdp,15,sí,,1.0,69,69,sí,no facilitar el acceso al responsable del tratamiento de datos personales a toda la información
+LopdpInfracciones.lean,221,lopdp,12,sí,,1.0,69,69,sí,no permitir o no contribuir a la realización de auditorías o inspecciones
+LopdpInfracciones.lean,223,lopdp,13,sí,,1.0,69,67 69,sí,incumplir las medidas correctivas dispuestas por la autoridad de protección de datos personales
+LopdpInfracciones.lean,226,lopdp,11,sí,,1.0,70,70,sí,realizar tratamientos de datos personales sin observar los principios y derechos
+LopdpInfracciones.lean,229,lopdp,9,sí,,1.0,70,70,sí,el contrato que mantenga con el responsable del tratamiento
+LopdpInfracciones.lean,232,lopdp,8,sí,,1.0,70,70,sí,no suscribir contratos que contengan cláusulas de confidencialidad
+LopdpInfracciones.lean,234,lopdp,16,sí,,1.0,70,70,sí,no implementar mecanismos destinados a mantener la confidencialidad integridad disponibilidad y resiliencia de los datos
+LopdpInfracciones.lean,237,lopdp,13,sí,,1.0,70,70,sí,no implementar medidas preventivas y correctivas en la seguridad de los datos personales
+LopdpInfracciones.lean,240,lopdp,10,sí,,1.0,70,70,sí,no suprimir los datos personales transferidos o comunicados al responsable
+LopdpInfracciones.lean,242,lopdp,12,sí,,1.0,70,70,sí,proceder a la comunicación de datos personales sin cumplir con los requisitos
+LopdpInfracciones.lean,244,lopdp,12,sí,,1.0,70,70,sí,incumplir las medidas correctivas o cumplirlas de forma tardía parcial o defectuosa
+LopdpInfracciones.lean,247,lopdp,15,sí,,1.0,70,70,sí,no notificar al responsable del tratamiento de datos personales sobre cualquier vulneración de la seguridad
+LopdpInfracciones.lean,248,lopdp,5,sí,,1.0,70,70,sí,o hacerlo con retraso injustificado
+LopdpInfracciones.lean,252,lopdp,6,sí,,1.0,67 68 69 70,67 69,sí,se consideran infracciones leves las siguientes
+LopdpInfracciones.lean,253,lopdp,6,sí,,1.0,67 68 69 70,68 70,sí,se consideran infracciones graves las siguientes
+LopdpInfracciones.lean,269,lopdp,16,sí,,1.0,67 68 70,68 70,sí,siempre y cuando hubiese precedido por dicha causa la aplicación de una sanción por infracción leve
+LopdpInfracciones.lean,271,lopdp,8,sí,,1.0,67 68 70,68,sí,e incurrir de forma reiterada en faltas leves
+LopdpInfracciones.lean,283,lopdp,5,sí,,1.0,42 48 62 68,68,sí,no realizar evaluaciones de impacto
+LopdpInfracciones.lean,307,lopdp,7,sí,,1.0,66,66,sí,cumplidas de forma tardía parcial o defectuosa
+LopdpInfracciones.lean,321,lopdp,7,sí,,1.0,66,66 77,sí,registro único de responsables y encargados incumplidos
+LopdpInfracciones.lean,322,lopdp,6,sí,,1.0,66,66,sí,activará directamente el procedimiento administrativo sancionatorio
+LopdpInfracciones.lean,323,lopdp,6,sí,,1.0,66,66,sí,aplicará en primera instancia medidas correctivas
+LopdpInfracciones.lean,337,lopdp,9,sí,,1.0,66,66,sí,aplicará las sanciones que corresponden a las infracciones graves
+LopdpInfracciones.lean,345,lopdp,44,sí,,1.0,73,73,sí,la cuantía resultante de la venta de productos y de la prestación de servicios realizados por operadores económicos dura
+LopdpInfracciones.lean,366,lopdp,13,sí,,1.0,77,77,sí,un profesional del derecho de sistemas de información de comunicación o de tecnologías
+LopdpInfracciones.lean,375,lopdp,23,sí,,1.0,77,77,sí,título de cuarto nivel y experiencia de al menos 10 años con áreas afines a la materia objeto de regulación de esta ley
+LopdpInfracciones.lean,384,lopdp,9,sí,,1.0,77,77,sí,ejercerá sus funciones por un período de 5 años
 LopdpLegitimidad.lean,26,lopdp,6,sí,,1.0,3,3,sí,en cualquier parte del territorio nacional
 LopdpLegitimidad.lean,28,lopdp,7,sí,,1.0,3,3,sí,domiciliado en cualquier parte del territorio nacional
 LopdpLegitimidad.lean,31,lopdp,7,sí,,1.0,3,3,sí,de titulares que residan en el ecuador
@@ -8559,14 +8562,15 @@ LopdpLegitimidad.lean,135,lopdp,6,sí,,1.0,7,7,sí,en cumplimiento de una obliga
 LopdpLegitimidad.lean,137,lopdp,11,sí,,1.0,7,7,sí,por orden judicial debiendo observarse los principios de la presente ley
 LopdpLegitimidad.lean,139,lopdp,16,sí,,1.0,7,7,sí,una misión realizada en interés público o en el ejercicio de poderes públicos conferidos al responsable
 LopdpLegitimidad.lean,142,lopdp,12,sí,,1.0,7,7,sí,derivados de una competencia atribuida por una norma con rango de ley
-LopdpLegitimidad.lean,144,lopdp,17,sí,,1.0,7,7,sí,para la ejecución de medidas precontractuales a petición del titular o para el cumplimiento de obligaciones contractuale
-LopdpLegitimidad.lean,147,lopdp,17,sí,,1.0,7,7,sí,para proteger intereses vitales del interesado o de otra persona natural como su vida salud o integridad
-LopdpLegitimidad.lean,150,lopdp,9,sí,,1.0,7,7,sí,que consten en bases de datos de acceso público
-LopdpLegitimidad.lean,152,lopdp,12,sí,,1.0,7,7,sí,para satisfacer un interés legítimo del responsable de tratamiento o de tercero
-LopdpLegitimidad.lean,155,lopdp,12,sí,,1.0,7,7,sí,siempre que no prevalezca el interés o derechos fundamentales de los titulares
-LopdpLegitimidad.lean,165,lopdp,15,sí,,1.0,7,7,sí,el tratamiento será legítimo y lícito si se cumple con alguna de las siguientes condiciones
-LopdpLegitimidad.lean,190,lopdp,16,sí,,1.0,9,9,sí,únicamente podrán ser tratados los datos que sean estrictamente necesarios para la realización de la finalidad
-LopdpLegitimidad.lean,191,lopdp,12,sí,,1.0,9,9,sí,el responsable debe garantizar que el tratamiento sea transparente para el titular
+LopdpLegitimidad.lean,145,lopdp,9,sí,,1.0,7,7 18,sí,y a los criterios de legalidad proporcionalidad y necesidad
+LopdpLegitimidad.lean,148,lopdp,17,sí,,1.0,7,7,sí,para la ejecución de medidas precontractuales a petición del titular o para el cumplimiento de obligaciones contractuale
+LopdpLegitimidad.lean,151,lopdp,17,sí,,1.0,7,7,sí,para proteger intereses vitales del interesado o de otra persona natural como su vida salud o integridad
+LopdpLegitimidad.lean,154,lopdp,9,sí,,1.0,7,7,sí,que consten en bases de datos de acceso público
+LopdpLegitimidad.lean,156,lopdp,12,sí,,1.0,7,7,sí,para satisfacer un interés legítimo del responsable de tratamiento o de tercero
+LopdpLegitimidad.lean,159,lopdp,12,sí,,1.0,7,7,sí,siempre que no prevalezca el interés o derechos fundamentales de los titulares
+LopdpLegitimidad.lean,170,lopdp,15,sí,,1.0,7,7,sí,el tratamiento será legítimo y lícito si se cumple con alguna de las siguientes condiciones
+LopdpLegitimidad.lean,198,lopdp,16,sí,,1.0,9,9,sí,únicamente podrán ser tratados los datos que sean estrictamente necesarios para la realización de la finalidad
+LopdpLegitimidad.lean,199,lopdp,12,sí,,1.0,9,9,sí,el responsable debe garantizar que el tratamiento sea transparente para el titular
 LopdpPlazos.lean,37,lopdp,10,sí,,1.0,13 14 15 16,13,sí,deberá ser atendido dentro del plazo de quince 15 días
 LopdpPlazos.lean,38,lopdp,15,sí,,1.0,13 14 15 16,14,sí,el responsable de tratamiento deberá atender el requerimiento en un plazo de quince 15 días
 LopdpPlazos.lean,39,lopdp,20,sí,,1.0,13 14 15 16,15,sí,esta obligación la deberá cumplir en el plazo de quince 15 días de recibida la solicitud por parte del titular
@@ -8636,7 +8640,7 @@ LopdpTransferencias.lean,175,lopdp,12,sí,,1.0,60,60,sí,cuando el interesado es
 LopdpTransferencias.lean,195,lopdp,11,sí,,1.0,59,59,sí,se requerirá la autorización de la autoridad de protección de datos
 LopdpTransferencias.lean,197,lopdp,13,sí,,1.0,59,59,sí,deberá ser registradas previamente en el registro nacional de protección de datos personales
 LopdpTransferencias.lean,202,lopdp,21,sí,,1.0,56 61,56,sí,se podrán transferir o comunicar datos personales a países organizaciones y personas jurídicas en general que brinden ni
-LopdpTransferencias.lean,218,lopdp,13,sí,,1.0,61,61,sí,no procederán transferencias de datos personales salvo que operen otros mecanismos de transferencia
+LopdpTransferencias.lean,219,lopdp,13,sí,,1.0,61,61,sí,no procederán transferencias de datos personales salvo que operen otros mecanismos de transferencia
 ContratacionAmbito.lean,38,losncp,39,sí,,1.0,1,1,sí,esté integrado en el cincuenta 50 por ciento o más con participación estatal y en general toda contratación en que se ut
 ContratacionAmbito.lean,57,losncp,35,sí,,1.0,1,1,sí,individualmente o en su sumatoria lleguen hasta a un monto máximo equivalente a usd 20 000 dólares de los estados unidos
 ContratacionAmbito.lean,78,losncp,15,sí,,1.0,10,10,sí,el presidente de la república o su delegado quien lo presidirá y tendrá voto dirimente

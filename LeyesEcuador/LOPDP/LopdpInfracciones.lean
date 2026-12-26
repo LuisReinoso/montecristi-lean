@@ -16,10 +16,10 @@ Art. 66 dice cuándo se sanciona directamente y cuándo se empieza por medidas c
 Lean prueba una consecuencia del Art. 66: a quien ya consta en el registro de incumplidos se lo sanciona
 directamente por una infracción leve, pero por una grave recibe primero medidas correctivas.
 
-El régimen sancionatorio rige desde el 26 de mayo de 2023, dos años después de publicada la ley
-(Disposición Transitoria Primera).
+El régimen sancionatorio rige desde mayo de 2023, dos años después de publicada la ley (Disposición
+Transitoria Primera).
 
-Las lecturas que el texto no fija son I-1809 e I-1821 a I-1825 en `docs/interpretaciones.md`.
+Las lecturas que el texto no fija son I-1809, I-1821 a I-1827 e I-1829 en `docs/interpretaciones.md`.
 -/
 
 namespace LeyesEcuador.LOPDP
@@ -33,7 +33,8 @@ open CodigoCivil (Fecha finPlazoAnios)
 structure RiesgoDelTratamiento where
   /-- Art. 42: el tratamiento "conlleve un alto riesgo para los derechos y libertades del titular". -/
   altoRiesgo : Bool := false
-  /-- Art. 42: "cuando la Autoridad de Protección de Datos Personales lo requiera". -/
+  /-- Art. 42: "cuando la Autoridad de Protección de Datos Personales lo requiera". Si lo pide con el
+  tratamiento en marcha, el inicio que cuenta es el del tratamiento posterior al pedido. -/
   loPideLaAutoridad : Bool := false
   /-- Art. 42, literal a: "Evaluación sistemática y exhaustiva de aspectos personales de personas físicas que
   se base en un tratamiento automatizado", para decisiones con efectos jurídicos. -/
@@ -52,7 +53,8 @@ def debeEvaluarImpacto (r : RiesgoDelTratamiento) : Bool :=
     r.categoriasEspecialesAGranEscala || r.vigilanciaDeZonaPublica
 
 /-- Art. 42: "La evaluación de impacto deberá efectuarse previo al inicio del tratamiento de datos
-personales." `evaluacion` es el día en que se hizo, si se hizo. -/
+personales." `evaluacion` es el día en que se hizo, si se hizo. Tiene que ser un día anterior al inicio
+(I-1829). -/
 def cumpleEvaluacionDeImpacto (r : RiesgoDelTratamiento) (evaluacion : Option Nat) (inicio : Nat) : Bool :=
   !debeEvaluarImpacto r ||
     match evaluacion with
@@ -123,6 +125,9 @@ def contestadoATiempo (cal : Calendario) (r : Requerimiento) (presentacion respu
 
 /-- La respuesta del responsable. -/
 structure RespuestaDelResponsable where
+  /-- Día en que contestó y, si aceptó, terminó de ejecutar lo pedido: el término del Art. 62 es para
+  "contestar afirmativa o negativamente, notificar y ejecutar lo que corresponda". Una aceptación sin
+  ejecutar no es respuesta. -/
   dia : Nat
   acepta : Bool
   deriving Repr, DecidableEq
@@ -132,6 +137,7 @@ requerimiento, en el término establecido en la presente Ley, o éste fuere nega
 quita el reclamo por no haber contestado a tiempo. -/
 def puedeReclamar (cal : Calendario) (r : Requerimiento) (presentacion hoy : Nat)
     (respuesta : Option RespuestaDelResponsable) : Bool :=
+  decide (presentacion ≤ hoy) &&
   match respuesta with
   | none => !contestadoATiempo cal r presentacion hoy
   | some x =>
@@ -139,11 +145,11 @@ def puedeReclamar (cal : Calendario) (r : Requerimiento) (presentacion hoy : Nat
     else !contestadoATiempo cal r presentacion hoy
 
 /-- Una negativa abre el reclamo de inmediato, sin esperar a que venza el tiempo para contestar. -/
-theorem negativa_abre_el_reclamo (cal : Calendario) (r : Requerimiento) {p d hoy : Nat} (h : d ≤ hoy) :
-    puedeReclamar cal r p hoy (some ⟨d, false⟩) = true := by
-  simp [puedeReclamar, h]
+theorem negativa_abre_el_reclamo (cal : Calendario) (r : Requerimiento) {p d hoy : Nat}
+    (hp : p ≤ d) (h : d ≤ hoy) : puedeReclamar cal r p hoy (some ⟨d, false⟩) = true := by
+  simp [puedeReclamar, h, Nat.le_trans hp h]
 
-/-- Aceptar a tiempo cierra el reclamo. -/
+/-- Aceptar y ejecutar a tiempo cierra el reclamo. -/
 theorem aceptar_a_tiempo_cierra (cal : Calendario) (r : Requerimiento) {p d hoy : Nat} (h : d ≤ hoy)
     (ht : contestadoATiempo cal r p d = true) : puedeReclamar cal r p hoy (some ⟨d, true⟩) = false := by
   simp [puedeReclamar, h, ht]
@@ -273,17 +279,25 @@ theorem primer_incumplimiento_es_leve (o : Obligado) (r : Bool) :
     gravedadDe (incumplirMedidas o false r) = .leve := by
   cases o <;> cases r <;> rfl
 
-/-- Las omisiones de los Arts. 42, 48 y 62 que son infracción del responsable. -/
+/-- Las omisiones de los Arts. 42, 48 y 62 que son infracción del responsable. El Art. 68, numeral 5,
+sanciona "No realizar evaluaciones de impacto"; hacerla tarde incumple el Art. 42, pero no es esa infracción
+(I-1826). -/
 def infraccionesPorOmision (cal : Calendario) (riesgo : RiesgoDelTratamiento) (evaluacion : Option Nat)
-    (inicio : Nat) (n : NecesidadDeDelegado) (tieneDelegado : Bool) (r : Requerimiento)
+    (n : NecesidadDeDelegado) (tieneDelegado : Bool) (r : Requerimiento)
     (presentacion respuesta : Nat) : List Infraccion :=
-  (if cumpleEvaluacionDeImpacto riesgo evaluacion inicio then [] else [.r68_5]) ++
+  (if debeEvaluarImpacto riesgo && evaluacion.isNone then [.r68_5] else []) ++
     (if debeDesignarDelegado n && !tieneDelegado then [.r68_12] else []) ++
     (if contestadoATiempo cal r presentacion respuesta then [] else [.r67_1])
 
 /-- Una entidad pública sin delegado que contesta tarde una queja comete una infracción grave y una leve. -/
-example : (infraccionesPorOmision (semanaHabil []) {} none 0 { sectorPublico := true } false .otro 0 15).map
+example : (infraccionesPorOmision (semanaHabil []) {} none { sectorPublico := true } false .otro 0 15).map
     gravedadDe = [.grave, .leve] := by decide
+
+/-- Evaluar el impacto un día después de empezar incumple el Art. 42, sin infracción del Art. 68. -/
+example : cumpleEvaluacionDeImpacto { altoRiesgo := true } (some 11) 10 = false ∧
+    infraccionesPorOmision (semanaHabil []) { altoRiesgo := true } (some 11) {} false .otro 0 1 = [] ∧
+    infraccionesPorOmision (semanaHabil []) { altoRiesgo := true } none {} false .otro 0 1 = [.r68_5] := by
+  decide
 
 /-! ## Art. 66: medidas correctivas y sanción -/
 
@@ -316,14 +330,14 @@ def primerPaso (g : Gravedad) (constaEnElRegistro : Bool) : PrimerPaso :=
 
 /-- Quien ya consta como incumplido recibe sanción directa por una infracción leve y medidas correctivas por
 una grave. -/
-theorem reincidente_sancion_directa_solo_por_leve :
+theorem registrado_sancion_directa_solo_por_leve :
     primerPaso .leve true = .sancionDirecta ∧ primerPaso .grave true = .medidasPrimero := by decide
 
 /-- Hay sanción por la infracción grave. Art. 66, numeral 2: si las medidas fueron cumplidas mal, la Autoridad
 "aplicará las sanciones que corresponden a las infracciones graves". -/
 def graveTerminaEnSancion (c : Cumplimiento) : Bool := decide (c ≠ .aTiempoYCompleto)
 
-/-- Quien corrige a tiempo y por completo una infracción grave no recibe multa por ella. -/
+/-- Quien corrige a tiempo y por completo una infracción grave no recibe multa por ella (I-1827). -/
 theorem corregir_a_tiempo_evita_la_multa : graveTerminaEnSancion .aTiempoYCompleto = false := by decide
 
 /-! ## Art. 73: volumen de negocio -/
@@ -335,8 +349,8 @@ centavos. -/
 def volumenDeNegocio (ventas servicios iva otrosImpuestos : Nat) : Nat :=
   ventas + servicios - iva - otrosImpuestos
 
-/-- Descontar los impuestos nunca sube la multa. -/
-theorem descontar_impuestos_no_sube_multa (g : Gravedad) (v s i o : Nat) :
+/-- Descontar los impuestos nunca sube el tope de la multa. -/
+theorem descontar_impuestos_no_sube_el_tope (g : Gravedad) (v s i o : Nat) :
     (multaEntidad g (volumenDeNegocio v s i o)).max ≤ (multaEntidad g (v + s)).max := by
   have h : volumenDeNegocio v s i o ≤ v + s := by simp only [volumenDeNegocio]; omega
   cases g <;> simp only [multaEntidad, porMil] <;>

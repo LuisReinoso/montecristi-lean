@@ -13,7 +13,7 @@ Lean prueba que revocar el consentimiento no vuelve ilícito lo que se hizo ante
 detiene un tratamiento con otra base, y que un dato sensible necesita además una excepción del Art. 26.
 
 Qué es un interés legítimo, qué es necesario o qué está viciado lo decide quien aplica la ley; el
-modelo lo recibe como dato. Las lecturas que el texto no fija son I-1812 e I-1813 en
+modelo lo recibe como dato. Las lecturas que el texto no fija son I-1812, I-1813, I-1828 e I-1829 en
 `docs/interpretaciones.md`.
 -/
 
@@ -92,7 +92,7 @@ def consentimientoValido (c : Consentimiento) : Bool :=
   c.libre && c.especifica && c.informada && c.inequivoca
 
 /-- El consentimiento está vigente el día `dia`. Art. 8: "El consentimiento podrá revocarse en cualquier
-momento sin que sea necesaria una justificación". Desde el día de la revocación ya no ampara. -/
+momento sin que sea necesaria una justificación". Desde el día de la revocación ya no ampara (I-1829). -/
 def consentimientoVigente (c : Consentimiento) (dia : Nat) : Bool :=
   decide (c.otorgado ≤ dia) &&
     match c.revocado with
@@ -139,8 +139,12 @@ structure Bases where
   /-- Art. 7, numeral 4: "una misión realizada en interés público o en el ejercicio de poderes públicos
   conferidos al responsable". -/
   misionPublica : Bool := false
-  /-- Art. 7, numeral 4: "derivados de una competencia atribuida por una norma con rango de ley". -/
+  /-- Art. 7, numeral 4: "derivados de una competencia atribuida por una norma con rango de ley". Se exige
+  también a la misión de interés público (I-1828). -/
   competenciaPorLey : Bool := false
+  /-- Art. 7, numeral 4: sujeto a los estándares de derechos humanos, a los principios de la ley "y a los
+  criterios de legalidad, proporcionalidad y necesidad". -/
+  legalProporcionalYNecesaria : Bool := false
   /-- Art. 7, numeral 5: "Para la ejecución de medidas precontractuales a petición del titular o para el
   cumplimiento de obligaciones contractuales". -/
   contrato : Bool := false
@@ -159,7 +163,8 @@ structure Bases where
 
 /-- Las bases distintas del consentimiento. -/
 def otraBase (b : Bases) : Bool :=
-  b.obligacionLegal || b.ordenJudicial || (b.misionPublica && b.competenciaPorLey) || b.contrato ||
+  b.obligacionLegal || b.ordenJudicial || 
+    (b.misionPublica && b.competenciaPorLey && b.legalProporcionalYNecesaria) || b.contrato ||
     b.interesesVitales || b.baseDeAccesoPublico || (b.interesLegitimo && !b.prevaleceElTitular)
 
 /-- Art. 7: "El tratamiento será legítimo y lícito si se cumple con alguna de las siguientes
@@ -181,11 +186,14 @@ example : tratamientoLegitimo { interesLegitimo := true, prevaleceElTitular := t
 def tratamientoPermitido (d : TipoDato) (b : Bases) (c : Circunstancias) : Bool :=
   tratamientoLegitimo b && !prohibidoPorElArt26 d c
 
-/-- El contrato y el interés legítimo bastan para un dato común, pero no para uno de salud si no concurre
-una circunstancia del Art. 26. -/
+/-- Si el Art. 26 prohíbe tratar un dato, ninguna base del Art. 7 lo permite. -/
 theorem sensible_pide_excepcion (d : TipoDato) (b : Bases) (c : Circunstancias)
     (h : prohibidoPorElArt26 d c = true) : tratamientoPermitido d b c = false := by
   simp [tratamientoPermitido, h]
+
+/-- El contrato basta para tratar el nombre, pero no un dato de salud. -/
+example : tratamientoPermitido .nombresYApellidos { contrato := true } {} = true ∧
+    tratamientoPermitido .salud { contrato := true } {} = false := by decide
 
 /-- Art. 9, literal a: "Únicamente podrán ser tratados los datos que sean estrictamente necesarios para la
 realización de la finalidad." Literal b: "El responsable debe garantizar que el tratamiento sea

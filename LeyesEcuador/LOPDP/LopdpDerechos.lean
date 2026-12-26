@@ -137,10 +137,14 @@ inductive Destino where
   | titular
   deriving Repr, DecidableEq
 
-/-- Art. 17, numeral 1: la entrega se hace entre responsables "cuando la operación sea técnicamente
-posible; en caso contrario los datos deberán ser transmitidos directamente al titular." -/
-def destinoDeLosDatos (tecnicamentePosible : Bool) : Destino :=
-  if tecnicamentePosible then .otroResponsable else .titular
+/-- Art. 17: el titular puede recibir sus datos "o a transmitirlos a otros responsables". Si pide lo segundo,
+numeral 1: la entrega se hace entre responsables "cuando la operación sea técnicamente posible; en caso
+contrario los datos deberán ser transmitidos directamente al titular." -/
+def destinoDeLosDatos (pideTransferirlos tecnicamentePosible : Bool) : Destino :=
+  if pideTransferirlos && tecnicamentePosible then .otroResponsable else .titular
+
+/-- Quien pide sus datos para sí los recibe, aunque se pudieran transferir. -/
+theorem quien_pide_sus_datos_los_recibe (t : Bool) : destinoDeLosDatos false t = .titular := rfl
 
 /-- Art. 17: completada la transferencia, el responsable que la hizo "procederá a su eliminación, salvo que
 el titular disponga su conservación". -/
@@ -180,13 +184,19 @@ example : procedeSuspension { ilicito := true } = false ∧
     procedeSuspension { ilicito := true, prefiereLimitarASuprimir := true } = true := by decide
 
 /-- Art. 19: si el responsable se niega y el titular recurre ante la Autoridad, "esta suspensión se
-extenderá hasta la resolución del procedimiento administrativo". -/
+extenderá hasta la resolución del procedimiento administrativo". El recurso alarga la suspensión y no la
+acorta: después de la resolución sigue si la causa subsiste. -/
 def suspensionSigue (causa negativa recurso hayResolucion : Bool) : Bool :=
-  if negativa && recurso then !hayResolucion else causa
+  causa || (negativa && recurso && !hayResolucion)
 
 /-- Con recurso pendiente, la suspensión sigue aunque el responsable ya haya terminado de verificar. -/
 theorem recurso_mantiene_la_suspension (causa : Bool) :
-    suspensionSigue causa true true false = true := rfl
+    suspensionSigue causa true true false = true := by cases causa <;> rfl
+
+/-- Recurrir nunca deja al titular peor que no hacerlo. -/
+theorem recurrir_no_acorta_la_suspension (causa n h : Bool) (hs : suspensionSigue causa n false h = true) :
+    suspensionSigue causa n true h = true := by
+  revert hs; cases causa <;> cases n <;> cases h <;> decide
 
 /-- Para qué se quieren usar datos suspendidos. -/
 inductive UsoDuranteSuspension where

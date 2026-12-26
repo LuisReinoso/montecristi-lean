@@ -353,6 +353,6 @@
     "texto": [
       "A quien ya consta en el registro de incumplidos se le abre el procedimiento sancionatorio por una infracción leve de protección de datos. Por una grave, recibe primero medidas correctivas. Si las cumple a tiempo y por completo, no hay multa."
     ],
-    "teorema": "reincidente_sancion_directa_solo_por_leve"
+    "teorema": "registrado_sancion_directa_solo_por_leve"
   }
 ]

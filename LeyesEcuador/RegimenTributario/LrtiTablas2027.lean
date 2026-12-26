@@ -59,6 +59,15 @@ theorem nadie_paga_mas_en_2027 (b : Nat) :
   repeat' split
   all_goals omega
 
+set_option maxHeartbeats 4000000 in
+/-- Lo mismo con las herencias: la tabla de 2027 nunca da más impuesto que la de 2026. -/
+theorem herencias_no_pagan_mas_en_2027 (b : Nat) :
+    impuestoPorTabla tablaHerencias2027 b ≤ impuestoPorTabla tablaHerencias2026 b := by
+  simp only [impuestoPorTabla, tablaHerencias2027, tablaHerencias2026, impuestoDesdeTramo, usd, porcentaje,
+    Nat.zero_mul, Nat.zero_le, ↓reduceIte, Nat.zero_add, Nat.mul_zero, Nat.zero_div]
+  repeat' split
+  all_goals omega
+
 /-- En cinco límites de la tabla de 2027, un centavo más de base baja el impuesto. -/
 theorem tabla_2027_baja_en_cinco_limites :
     [15860, 27234, 35839, 84334, 112157].all (fun d =>

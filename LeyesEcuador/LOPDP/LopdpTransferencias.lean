@@ -81,7 +81,7 @@ theorem art36_no_exime_de_lo_demas (e : Entrega) (h : transferenciaPermitida e =
   exact h.1
 
 /-- Tener contrato con el titular es base para tratar sus datos, pero no para entregarlos a un tercero sin
-su consentimiento. -/
+su consentimiento, si no concurre un caso del Art. 36. -/
 example : transferenciaPermitida ⟨true, { contrato := true }, false, false, []⟩ = false ∧
     transferenciaPermitida ⟨true, { contrato := true }, true, true, []⟩ = true := by decide
 
@@ -211,7 +211,8 @@ def otroMecanismo (e : Envio) : Bool :=
     e.casosArt60.any casoArt60Concurre || e.autorizacion
 
 /-- El envío es posible: tiene un mecanismo y está registrado antes. El registro se exige con cualquier
-mecanismo (I-1820). -/
+mecanismo (I-1820). Solo revisa las reglas de los Arts. 56 a 61: el Art. 55 remite además a "la presente Ley",
+y la base y el consentimiento de la entrega se revisan con `transferenciaPermitida`. -/
 def envioPermitido (e : Envio) : Bool :=
   (nivelAdecuadoVigente e || otroMecanismo e) && e.registradoAntes
 

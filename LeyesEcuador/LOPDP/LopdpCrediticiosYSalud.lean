@@ -14,7 +14,7 @@ Los Arts. 30 y 31 dicen cuándo se tratan datos de salud sin consentimiento, y l
 falta autorización de la Autoridad.
 
 Lean prueba que una deuda que ya no se puede comunicar tampoco se podrá comunicar después, y que la
-investigación con datos de salud identificables siempre necesita autorización.
+investigación con datos de salud identificables del Sistema Nacional de Salud siempre necesita autorización.
 
 Las lecturas que el texto no fija son I-1817, I-1818 e I-1819 en `docs/interpretaciones.md`.
 -/
@@ -119,7 +119,8 @@ structure MotivoDeSalud where
   profesionalConSecreto : Bool := false
   deriving Repr, DecidableEq
 
-/-- Se pueden tratar datos de salud sin consentimiento. Art. 30: "No se requerirá el consentimiento del
+/-- Se pueden tratar datos de salud sin consentimiento por los motivos propios de los Arts. 30 y 31. Los del
+Art. 26, como la orden judicial, van aparte en `LopdpLegitimidad.lean`. Art. 30: "No se requerirá el consentimiento del
 titular" en los dos casos de interés público; Art. 31, numeral 1: "El titular de la información deberá
 brindar su consentimiento previo conforme lo determina esta Ley, salvo en los casos" que siguen. El secreto
 profesional se exige en todos los fines médicos (I-1818). -/
@@ -155,7 +156,8 @@ autorizado". Para la investigación rige el Art. 32, que es la regla especial (I
 def necesitaAutorizacion (u : UsoDeSalud) : Bool :=
   if u.investigacionConDatosDelSistema then !u.anonimizados else u.anonimizados
 
-/-- Investigar con datos de salud que identifican al paciente siempre necesita autorización. -/
+/-- Investigar con datos del Sistema Nacional de Salud que identifican al paciente siempre necesita
+autorización. -/
 theorem investigar_con_identidad_pide_autorizacion :
     necesitaAutorizacion ⟨false, true⟩ = true := rfl
 
