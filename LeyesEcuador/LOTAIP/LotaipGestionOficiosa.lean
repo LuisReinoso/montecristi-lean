@@ -108,7 +108,8 @@ determinado para que el sujeto obligado cumpla con lo contenido en el informe, d
 incumplimiento, deberá notificar a la Contraloría General del Estado". `vencimiento` es el fin del
 plazo que fijó el informe, no la fecha del informe. El mismo día del vencimiento la entidad todavía
 puede cumplir, así que el aviso cabe desde el día siguiente. -/
-def avisoAContraloriaATiempo (vencimiento aviso : Nat) : Bool := COGEP.enPlazo 10 vencimiento aviso
+def avisoAContraloriaATiempo (vencimiento aviso : Nat) : Bool :=
+  decide (vencimiento < aviso) && COGEP.enPlazo 10 vencimiento aviso
 
 /-- Sin incumplimiento verificado no hay aviso, aunque el plazo del informe haya vencido. -/
 def procedeAvisoAContraloria (incumplio : Bool) (vencimiento aviso : Nat) : Bool :=

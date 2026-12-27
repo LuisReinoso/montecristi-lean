@@ -18,8 +18,8 @@ identificador del ledger entre acentos graves, por ejemplo
 del artículo 77. El comparador escribe el CSV y devuelve un error si alguna
 cita falta en el consolidado o está fuera de los artículos indicados.
 
-El informe contiene 12.306 citas: 511 de la Constitución, 793 del Código
-del Trabajo y 11.002 de las otras 34 leyes (el detalle por ley está en la
+El informe contiene 12.605 citas: 511 de la Constitución, 793 del Código
+del Trabajo y 11.301 de las otras 34 leyes (el detalle por ley está en la
 cobertura del README). Los controles de cobertura de las 36 normas
 cruzan cada artículo formalizado con el módulo, la línea y los primeros
 120 caracteres normalizados de la cita actual. La integración continua
@@ -33,9 +33,10 @@ que nombra el encabezado del archivo). Para eso parte el texto vigente por
 encabezados "Art. N.-", y descarta los que no siguen la numeración, como los
 de las notas de Lexis que copian artículos de otras normas.
 
-Tres normas tienen reformas posteriores a su consolidado, publicadas como imagen: el
-COOTAD (R.O.-3S. 425, 9-XII-2026) y el Código Tributario (R.O.-9S. 392, 19-X-2026, que también
-cambia cinco artículos del COGEP). Los artículos que se citan están transcritos en `data/reformas/<norma>.txt`, con su página. El
+Varias normas tienen reformas que su consolidado no recoge, casi todas publicadas como imagen:
+entre ellas el COOTAD, el Código Tributario, el COGEP, el COIP, el CONA, la LOES y la LOSNCP. La
+lista completa son los archivos de `data/reformas/`, y el encabezado de cada uno dice de qué edición
+sale. Los artículos que se citan están transcritos ahí, con su página. El
 script quita del consolidado lo que dejó de regir y pone lo nuevo; si no encuentra el tramo
 que debe quitar, o si el consolidado ya trae el artículo nuevo, se detiene. Esas citas se
 apoyan en una transcripción revisada contra la imagen, no en un consolidado (ver
@@ -45,8 +46,8 @@ El 24 de diciembre de 2026 se volvieron a bajar los consolidados de las 17 norma
 compararon todas las citas; el 25, tras la revisión del código, se repitió la comparación:
 7.936 de 7.936 en el texto vigente y en su artículo. Con las 53 citas de la Ley de Protección de Datos
 son 7.989 de 7.989. La columna
-`en_original` del Código del Trabajo, el COIP y el COGEP viene de la corrida anterior, porque
-su texto original no estaba en ese entorno.
+`en_original` solo se llena para las normas cuyo texto original está en `data/texto/`; en las demás
+queda vacía.
 
 Desde el 25 de diciembre la comparación es por palabras enteras ("embargable" ya no pasa por
 "inembargable") y no cuenta como ley las sentencias que Lexis copia tras cada artículo. Para los
@@ -87,13 +88,58 @@ Cuando otra norma desplaza un artículo que sigue en el texto, el módulo conser
 lo dice en el comentario y agrega la que se aplica. Las normas de fuera de las 18 leyes no se citan entre
 comillas, porque el verificador no las compara. Están en la última sección de `docs/fuentes.md`.
 
+## Segunda revisión del código
+
+El 26 de diciembre de 2026, 16 agentes compararon con el texto vigente los módulos de la LOPDP y de las
+dieciséis leyes agregadas en diciembre, los archivos que cambiaron después de la primera revisión, las
+decisiones registradas y la página. Otros 4 intentaron refutar cada hallazgo. De 157 hallazgos quedaron
+150 confirmados, uno dudoso y 6 refutados. Los 150 están corregidos. El dudoso (pasaporte de emergencia,
+Art. 154 de la LOMH) no se tocó.
+
+Los cambios que alcanzan a más de una ley:
+
+- **Actos del mismo día.** `enTermino` y `enPlazo` rechazaban el acto hecho el día de la notificación.
+  Ahora lo aceptan (I-601). El mínimo de días, cuando la ley lo fija, se comprueba aparte.
+- **Actos tardíos.** Varias definiciones recibían solo si el acto ocurrió. Ahora reciben el día, y el
+  acto posterior al plazo no cuenta.
+- **Mayoría simple de los integrantes.** En el Art. 27 de la ley de tránsito y en la remoción del Director
+  Ejecutivo de la LOEI se cuenta sobre los integrantes y no sobre los votos emitidos (I-2203, I-2303).
+
+La fila I-2710 pedía el 10 % de firmas también sin desacato; ahora aplica la escala del Art. 26 de la LOPC.
+Las correcciones que dependen de una lectura del texto abrieron 23 filas, decididas el
+mismo día a pedido del titular con la lectura que ya usaba el modelo:
+I-1811, I-1927 a I-1929, I-2030, I-2031, I-2230, I-2231, I-2321, I-2322, I-2434, I-2435, I-2541 a I-2543,
+I-2634, I-2824, I-3031, I-3127, I-3128 e I-3228 a I-3230.
+
 ## Ley de Protección de Datos Personales
 
-Los cuatro módulos son de Luis Reinoso (PR #19). El 25 de diciembre de 2026 se fusionaron con las
+Los cuatro primeros módulos son de Luis Reinoso (PR #19). El 25 de diciembre de 2026 se fusionaron con las
 correcciones de la revisión: la condición que faltaba en el literal f del Art. 26, las excepciones al
 aviso del Art. 46 y sus dos umbrales de riesgo, los días de inicio de los Arts. 43 y 46, los principios
 que rigen los casos excluidos del Art. 2 y las comunicaciones anteriores a la obtención de los datos
-(Art. 12). Quedan 54 artículos pendientes.
+(Art. 12).
+
+El 26 de diciembre se leyeron los 54 artículos que faltaban: 39 tienen una regla que se puede calcular y
+están en cinco módulos nuevos (`LopdpLegitimidad`, `LopdpDerechos`, `LopdpCrediticiosYSalud`,
+`LopdpTransferencias` y `LopdpInfracciones`); los otros 15 se marcaron sin regla. Abrieron 18 lecturas, de la
+I-1812 a la I-1829. No queda ningún artículo pendiente.
+
+## Registro Oficial del 24 de noviembre al 24 de diciembre de 2026
+
+El 26 de diciembre se revisaron las ediciones ordinarias, los suplementos y las ediciones constitucionales
+publicados en esas fechas en busca de reformas a las leyes formalizadas. Solo hay dos, y ya estaban
+incorporadas: la del COOTAD (R.O.-3S. 425, 9-XII-2026) y la de la Ley de Inquilinato (R.O.-7S. 433,
+21-XII-2026). La reforma a la ley de diabetes (R.O.-6S. 433) solo cambia esa ley.
+
+- **Impuesto a la renta de 2027.** La Resolución NAC-DGERCGC26-00000045 del SRI (R.O.-7S. 434, 22-XII-2026)
+  trae las tablas, que se agregaron en `LrtiTablas2027.lean`.
+- **Salario básico de 2027.** El Decreto Ejecutivo 538 (R.O.-3S. 419, 30-XI-2026) dispone que sea de US$ 500 y
+  que el Ministerio emita el acuerdo. El acuerdo no aparece, así que `Acuerdos/SalarioBasico.lean` no tiene el
+  dato. `PoliticaSalarial.lean` calcula qué resultaría del Art. 118 del Código del Trabajo sin consenso.
+- **COIP y Código Monetario.** No aparecen las reformas que la prensa dio por aprobadas en diciembre.
+- **Corte Constitucional.** La sentencia 171-21-JD/26 (R.O.-E.C. 372, 17-XII-2026) interpreta la LOPDP y se
+  agregó a `LopdpDerechos.lean`. La 56-23-IN/26 (R.O.-E.C. 349, 24-XI-2026) desestimó la demanda contra los
+  Arts. 264 y 291 del Código Orgánico de la Función Judicial, que siguen igual.
 
 ## Citas y reformas
 

@@ -316,7 +316,7 @@
     "titulo": "El silencio puede aceptar un pedido antes de que venza el plazo para negarlo",
     "citas": [],
     "texto": [
-      "Si la administración no contesta en treinta días hábiles, el pedido se entiende aceptado. Con un período de prueba, el plazo para resolver puede vencer después. Sin contar feriados, un pedido del 1 de septiembre de 2026 queda aceptado el 13 de octubre, y el plazo para resolver llega al 14 de noviembre."
+      "Si la administración no contesta en treinta días hábiles, el pedido se entiende aceptado. Con un período de prueba, el plazo para resolver puede vencer después. Sin contar feriados, un pedido del 1 de septiembre de 2026 queda aceptado si no hay respuesta hasta el 13 de octubre, y el plazo para resolver llega al 14 de noviembre."
     ],
     "teorema": "silencio_antes_del_plazo_para_resolver"
   },
@@ -341,5 +341,18 @@
       "El escalafón le da una ruta para las categorías F, E, D, B y A, pero no para la C, que está en medio. En las demás, su ruta pide ocho años más que la del licenciado."
     ],
     "teorema": "tecnico_no_llega_a_C"
+  },
+  {
+    "tipo": "teorema",
+    "norma": "lopdp",
+    "articulos": "Art. 66",
+    "titulo": "Una infracción leve puede ir directo a sanción; una grave empieza por medidas correctivas",
+    "citas": [
+      "aplicará en primera instancia medidas correctivas"
+    ],
+    "texto": [
+      "A quien ya consta en el registro de incumplidos se le abre el procedimiento sancionatorio por una infracción leve de protección de datos. Por una grave, recibe primero medidas correctivas. Si las cumple a tiempo y por completo, no hay multa."
+    ],
+    "teorema": "registrado_sancion_directa_solo_por_leve"
   }
 ]

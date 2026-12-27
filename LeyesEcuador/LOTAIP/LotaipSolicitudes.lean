@@ -23,14 +23,13 @@ open COGEP
 /-! ## Días dentro de un plazo -/
 
 /-- Un acto está dentro de un plazo de `dias` días si ocurre el mismo día en que nace el plazo o dentro
-de los `dias` días de calendario siguientes. `COGEP.enPlazo` empieza a contar al día siguiente y no
-incluye el mismo día: responder de inmediato también es responder a tiempo (I-3503). -/
-def dentroDelPlazo (dias desde acto : Nat) : Bool := acto == desde || enPlazo dias desde acto
+de los `dias` días de calendario siguientes: responder de inmediato también es responder a tiempo
+(I-3503). -/
+def dentroDelPlazo (dias desde acto : Nat) : Bool := enPlazo dias desde acto
 
 theorem dentroDelPlazo_iff (n d a : Nat) :
     dentroDelPlazo n d a = true ↔ d ≤ a ∧ a ≤ d + n := by
-  simp only [dentroDelPlazo, enPlazo, Bool.or_eq_true, beq_iff_eq, Bool.and_eq_true,
-    decide_eq_true_eq]
+  simp only [dentroDelPlazo, enPlazo, Bool.and_eq_true, decide_eq_true_eq]
   omega
 
 /-! ## Art. 34: diez días, y cinco más -/
@@ -98,9 +97,8 @@ example : respondidaATiempo ⟨0, some ⟨true, some 10⟩⟩ 15 = true ∧
     respondidaATiempo ⟨0, some ⟨true, some 11⟩⟩ 11 = false := by decide
 
 /-- Lo que se responde a tiempo contando días de calendario también está a tiempo si los días se
-cuentan como hábiles (I-3501). El término de `COGEP.enTermino` empieza al día siguiente, y por eso se
-pide que la respuesta no sea del mismo día. -/
-theorem a_tiempo_tambien_en_termino (cal : Calendario) (s : Solicitud) {r : Nat} (hr : s.dia < r)
+cuentan como hábiles (I-3501), también si se responde el mismo día. -/
+theorem a_tiempo_tambien_en_termino (cal : Calendario) (s : Solicitud) {r : Nat}
     (h : respondidaATiempo s r = true) : enTermino cal (diasParaResponder s) s.dia r = true := by
   apply plazo_dentro_de_termino
   have := (respondidaATiempo_iff s r).mp h
